@@ -1,0 +1,94 @@
+PYQ Lab Physics — Subscript / Superscript / Vector / Symbol Warnings
+====================================================================
+Flagged items: 89 / 780
+Author every card from the rendered PNGs — never copy raw extracted formulas.
+
+aneesh-u01-ch02-q11        u1   p04 | vector_or_hat_lost: v0
+kamil-u01-pyq-q14-14       u1   p05 | flattened_exponent_or_unit: m-3
+apt-u01-q10                u1   p04 | flattened_exponent_or_unit: 10-10, 10-15, 1010, 1015
+apt-u01-q11                u1   p04 | flattened_exponent_or_unit: N m-2, m2
+apt-u01-q13                u1   p04 | flattened_kinematic_eq: v2
+apt-u01-q14                u1   p04 | flattened_dimension_formula: L2T-2], T-2], [M-1L2, [M-1L3
+apt-u01-q16                u1   p05 | flattened_exponent_or_unit: m-3
+march2023-q01              u1   p02 | flattened_exponent_or_unit: 10-10, 10-15, 1010, 1015
+march2023-q22              u1   p08 | flattened_exponent_or_unit: N m-2, m2
+march2024-q01              u1   p02 | flattened_dimension_formula: L2T-2, M-1L2T-2, M-1L3T-2, T-2
+march2024-q09              u1   p02 | flattened_exponent_or_unit: m-3
+aneesh-u02-ch03-q6         u2   p10 | flattened_kinematic_eq: x = v 0 t; vector_or_hat_lost: v 0
+aneesh-u02-ch03-q11        u2   p11 | flattened_kinematic_eq: x =v 0 t; vector_or_hat_lost: v 0
+aneesh-u02-ch03-q13        u2   p11 | flattened_kinematic_eq: x =v 0 t; vector_or_hat_lost: v 0
+aneesh-u02-ch03-q20        u2   p14 | vector_or_hat_lost: v0
+aneesh-u02-ch03-q35        u2   p17 | flattened_exponent_or_unit: m/s2
+kamil-u02-pyq-q04-04       u2   p05 | flattened_kinematic_eq: x=v 0t
+kamil-u02-pyq-q06-06       u2   p05 | flattened_kinematic_eq: x=v 0t; vector_or_hat_lost: v0
+apt-u02-q03                u2   p06 | flattened_kinematic_eq: v2, x=v0 t; vector_or_hat_lost: v0
+apt-u02-q06                u2   p07 | flattened_kinematic_eq: x=v0 t; vector_or_hat_lost: v0
+apt-u02-q08                u2   p08 | flattened_exponent_or_unit: m/s2
+apt-u02-q10                u2   p09 | flattened_kinematic_eq: v2, x=v0t
+march2021-q37              u2   p12 | flattened_kinematic_eq: v2, x = v0t
+march2022-q23              u2   p10 | flattened_exponent_or_unit: ms-2
+aneesh-u03-ch04-q1         u3   p17 | vector_or_hat_lost: v0
+aneesh-u03-ch04-q12        u3   p19 | vector_or_hat_lost: i+4j, ⃗
+aneesh-u03-ch04-q13        u3   p19 | vector_or_hat_lost: ⃗
+aneesh-u03-ch04-q21        u3   p21 | vector_or_hat_lost: v 0
+aneesh-u03-ch04-q29        u3   p22 | vector_or_hat_lost: ⃗
+aneesh-u03-ch04-q37        u3   p24 | flattened_exponent_or_unit: 100
+aneesh-u03-ch04-q39        u3   p24 | vector_or_hat_lost: ⃗
+kamil-u03-pyq-q04-04       u3   p07 | vector_or_hat_lost: v0
+kamil-u03-pyq-q10-10       u3   p08 | vector_or_hat_lost: ⃗
+kamil-u03-pyq-q14-14       u3   p08 | vector_or_hat_lost: ⃗
+apt-u03-q04                u3   p11 | vector_or_hat_lost: ⃗
+apt-u03-q05                u3   p11 | flattened_exponent_or_unit: ms-1
+apt-u03-q06                u3   p11 | vector_or_hat_lost: v0
+apt-u03-q14                u3   p13 | flattened_exponent_or_unit: ms-1
+apt-u03-q15                u3   p13 | flattened_exponent_or_unit: ms-1
+march2022-q09              u3   p04 | flattened_exponent_or_unit: ms-1
+march2024-q27              u3   p06 | flattened_exponent_or_unit: ms-1
+aneesh-u04-ch05-q1         u4   p25 | vector_or_hat_lost: ⃗
+aneesh-u04-ch05-q2         u4   p25 | flattened_exponent_or_unit: m/s2
+aneesh-u04-ch05-q14        u4   p27 | flattened_exponent_or_unit: 100
+kamil-u04-pyq-q05-05       u4   p06 | flattened_exponent_or_unit: m/s2
+kamil-u04-pyq-q09-09       u4   p06 | flattened_exponent_or_unit: 100
+apt-u04-q19                u4   p17 | flattened_exponent_or_unit: 100
+apt-u04-q20                u4   p18 | flattened_exponent_or_unit: m/s2
+march2022-q10              u4   p04 | flattened_exponent_or_unit: 100, ms-1
+march2022-q24              u4   p10 | flattened_exponent_or_unit: ms-2
+aneesh-u05-ch06-q2         u5   p33 | flattened_exponent_or_unit: m1, m2
+aneesh-u05-ch06-q10        u5   p34 | flattened_exponent_or_unit: 100
+kamil-u05-pyq-q02-02       u5   p06 | flattened_exponent_or_unit: m1, m2
+march2021-q29              u5   p08 | flattened_exponent_or_unit: 100
+aneesh-u06-ch07-q3         u6   p39 | vector_or_hat_lost: ⃗
+aneesh-u06-ch07-q9         u6   p40 | flattened_exponent_or_unit: 100
+aneesh-u06-ch07-q22        u6   p43 | vector_or_hat_lost: ⃗
+aneesh-u06-ch07-q29        u6   p44 | flattened_exponent_or_unit: 100
+aneesh-u06-ch07-q33        u6   p46 | flattened_exponent_or_unit: 1000
+aneesh-u06-ch07-q36        u6   p46 | flattened_exponent_or_unit: 100
+aneesh-u06-ch07-q39        u6   p47 | flattened_exponent_or_unit: 100
+kamil-u06-pyq-q05-05       u6   p08 | vector_or_hat_lost: ⃗
+kamil-u06-pyq-q11-11       u6   p08 | vector_or_hat_lost: ⃗
+kamil-u06-pyq-q18-18       u6   p09 | flattened_exponent_or_unit: 100
+kamil-u06-pyq-q22-22       u6   p09 | flattened_exponent_or_unit: 10-11; vector_or_hat_lost: ⃗
+apt-u06-q06                u6   p23 | flattened_exponent_or_unit: 100
+apt-u06-q19                u6   p26 | vector_or_hat_lost: ⃗
+kamil-u07-pyq-q12-12       u7   p06 | flattened_kinematic_eq: t2
+apt-u07-q05                u7   p28 | flattened_dimension_formula: T2022
+apt-u07-q06                u7   p29 | flattened_dimension_formula: M-1L3T-2, T2022
+apt-u07-q10                u7   p30 | flattened_kinematic_eq: t2
+apt-u07-q15                u7   p31 | flattened_dimension_formula: T2023
+apt-u07-q18                u7   p32 | flattened_dimension_formula: T2022
+march2023-q12              u7   p04 | flattened_kinematic_eq: t2
+aneesh-u08-ch09-q2         u8   p54 | flattened_exponent_or_unit: 100, 1011, Nm-2
+aneesh-u08-ch09-q8         u8   p55 | flattened_exponent_or_unit: 104
+aneesh-u08-ch09-q20        u8   p58 | alpha_used_as_proportional: stress α
+aneesh-u08-ch09-q26        u8   p59 | flattened_exponent_or_unit: 1011
+kamil-u08-pyq-q04-04       u8   p05 | flattened_exponent_or_unit: 100, Nm-2
+apt-u08-q05                u8   p33 | flattened_exponent_or_unit: 109, Nm-2
+march2023-q17              u8   p06 | flattened_exponent_or_unit: 109, N m-2
+aneesh-u09-ch10-q1         u9   p60 | flattened_exponent_or_unit: m/s2
+aneesh-u09-ch10-q4         u9   p60 | flattened_kinematic_eq: v2
+aneesh-u09-ch10-q5         u9   p60 | flattened_exponent_or_unit: ms-2
+aneesh-u09-ch10-q7         u9   p60 | flattened_exponent_or_unit: m3
+aneesh-u09-ch10-q41        u9   p68 | flattened_exponent_or_unit: 1000
+aneesh-u09-ch10-q44        u9   p68 | flattened_exponent_or_unit: 103
+kamil-u09-pyq-q21-18       u9   p10 | flattened_exponent_or_unit: m2
+kamil-u09-pyq-q22-19       u9   p10 | flattened_exponent_or_unit: 103, Nm-1, kgm-3

@@ -1,0 +1,447 @@
+{
+  "number": 10,
+  "title": "Thermal Properties of Matter",
+  "blurb": "Newton's law of cooling, the modes of heat transfer and changes of state — grouped by repeated topic, two to four questions each.",
+  "questions": [
+    {
+      "id": "ch10-q11",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch10-t03"
+      ],
+      "question": "<p>Name the substance that has the highest specific heat capacity.</p>",
+      "steps": [
+        "Water has a specific heat capacity of about $4200\\ \\text{J kg}^{-1}\\text{K}^{-1}$, much larger than most common substances.",
+        "This means water needs a large amount of heat to raise its temperature, and it releases a large amount when it cools.",
+        "This property moderates the climate near large water bodies and is used in cooling systems."
+      ],
+      "finalAnswer": "<p>Water.</p>",
+      "boardTip": "One word is enough, but add the approximate value 4200 J kg⁻¹ K⁻¹ and one consequence for the explanation mark.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 0,
+        "number": 1,
+        "part": "",
+        "page": 43,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 1,
+        "page": 43
+      }
+    },
+    {
+      "id": "ch10-q01",
+      "marks": "1+1+1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch10-t01"
+      ],
+      "question": "<p>(a) State Newton's law of cooling.</p><p>(b) Draw the graph showing the cooling of hot water with time.</p><p>(c) State one drawback of Newton's law of cooling.</p>",
+      "steps": [
+        "(a) The rate of loss of heat from a body is directly proportional to the temperature difference between the body and its surroundings, provided this difference is small.",
+        "In symbols, $\\frac{dQ}{dt} \\propto (T - T_s)$, where $T_s$ is the surrounding temperature.",
+        "(b) Plot the temperature difference $\\Delta T = T - T_s$ against time. The curve falls steeply at first and then flattens as $\\Delta T$ approaches zero (see figure).",
+        "(c) The law is valid only when the temperature difference between the body and the surroundings is small; for large differences, radiation and other effects make it inaccurate."
+      ],
+      "finalAnswer": "<p>(a) Rate of heat loss $\\propto$ temperature difference from surroundings. (b) Exponential-decay-type cooling curve. (c) Valid only for a small temperature difference.</p>",
+      "boardTip": "The graph is ΔT against time, not temperature alone — label the asymptote at ΔT = 0. The drawback is the “small temperature difference” condition.",
+      "figures": [
+        {
+          "src": "assets/figures/ch10-q02-cooling.png",
+          "alt": "Graph of temperature difference versus time, falling steeply and then flattening towards zero",
+          "caption": "Model answer: cooling curve for hot water.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 10,
+        "kind": "march",
+        "year": 2024,
+        "number": 2,
+        "part": "",
+        "page": 43,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 2,
+        "page": 43
+      }
+    },
+    {
+      "id": "ch10-q12",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch10-t03"
+      ],
+      "question": "<p>Explain the anomalous behaviour of water related to thermal expansion.</p>",
+      "steps": [
+        "Most substances expand when heated and contract when cooled. Water behaves differently between $0^\\circ$C and $4^\\circ$C.",
+        "When water is heated from $0^\\circ$C to $4^\\circ$C, it contracts instead of expanding. When it is cooled from $4^\\circ$C to $0^\\circ$C, it expands instead of contracting.",
+        "Therefore water has its maximum density at $4^\\circ$C. This is called the anomalous expansion of water."
+      ],
+      "finalAnswer": "<p>Water contracts when heated from $0^\\circ$C to $4^\\circ$C and expands when cooled from $4^\\circ$C to $0^\\circ$C; its density is maximum at $4^\\circ$C.</p>",
+      "boardTip": "State the two temperature ranges explicitly: 0 → 4°C (contracts) and 4 → 0°C (expands). The maximum-density temperature is the marked result.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 0,
+        "number": 3,
+        "part": "",
+        "page": 43,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 3,
+        "page": 43
+      }
+    },
+    {
+      "id": "ch10-q02",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch10-t01"
+      ],
+      "question": "<p>State Newton's law of cooling.</p>",
+      "steps": [
+        "Newton's law of cooling states that the rate of loss of heat of a body is directly proportional to the temperature difference between the body and its surroundings.",
+        "If the body is at temperature $T$ and the surroundings at $T_s$, then $\\frac{dQ}{dt} = k(T - T_s)$ for small $(T - T_s)$.",
+        "The law assumes the temperature difference is small, so that the body cools mainly by forced convection and the emission is nearly proportional to the excess temperature."
+      ],
+      "finalAnswer": "<p>The rate of loss of heat is directly proportional to the temperature difference between the body and the surroundings (for a small difference).</p>",
+      "boardTip": "Add the “small temperature difference” condition — without it the statement is incomplete and the second mark is often lost.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "march",
+        "year": 2023,
+        "number": 4,
+        "part": "",
+        "page": 43,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 4,
+        "page": 43
+      }
+    },
+    {
+      "id": "ch10-q07",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch10-t07"
+      ],
+      "question": "<p>The change of state from liquid to solid is called ______.</p>",
+      "steps": [
+        "The change from liquid to solid is freezing (also called fusion or solidification).",
+        "The reverse change, from solid to liquid, is melting.",
+        "During freezing the substance releases its latent heat of fusion at constant temperature."
+      ],
+      "finalAnswer": "<p>Fusion (freezing / solidification).</p>",
+      "boardTip": "Any of the three accepted names earns the mark; add “at constant temperature” if a second mark is offered.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 0,
+        "number": 5,
+        "part": "",
+        "page": 43,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 5,
+        "page": 43
+      }
+    },
+    {
+      "id": "ch10-q04",
+      "marks": "2",
+      "examTags": [
+        "2022"
+      ],
+      "topicIds": [
+        "ch10-t02"
+      ],
+      "question": "<p>The modes of heat transfer are shown in the figure. Identify A and B.</p>",
+      "steps": [
+        "A: heat travels along the metal rod from the hot end to the hand. The particles of the rod vibrate and pass energy to neighbouring particles without the material itself moving. This is conduction.",
+        "B: the air heated by the fire rises while cooler air moves in to take its place, carrying heat with the moving fluid. This is convection.",
+        "The third mode, radiation, does not need a medium; it is not the process marked here."
+      ],
+      "finalAnswer": "<p>A — conduction; B — convection.</p>",
+      "boardTip": "Say what moves in each case. Conduction transfers energy without bulk motion of matter; convection transfers heat by the actual movement of the fluid.",
+      "figures": [
+        {
+          "src": "assets/figures/ch10-q06-modes.png",
+          "alt": "Hand holding a metal rod over a fire: A marks heat travelling along the rod, B marks hot air rising",
+          "caption": "Question figure: modes of heat transfer.",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 2022,
+        "number": 6,
+        "part": "",
+        "page": 43,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 6,
+        "page": 43
+      }
+    },
+    {
+      "id": "ch10-q03",
+      "marks": "1+2",
+      "examTags": [
+        "2021"
+      ],
+      "topicIds": [
+        "ch10-t01"
+      ],
+      "question": "<p>(a) Among the various modes of heat transfer, which one is the fastest?</p><p>(b) A pan filled with hot water cools from $94$ °C to $86$ °C in $2$ minutes when the room temperature is $20$ °C. How long will it take to cool from $71$ °C to $69$ °C?</p>",
+      "steps": [
+        "(a) Radiation is the fastest mode of heat transfer; it needs no medium and travels with the speed of light.",
+        "(b) By Newton's law of cooling the rate of cooling is proportional to the average excess temperature: $\\frac{\\Delta T}{t} = K(\\bar T - T_s)$.",
+        "First interval: average temperature $\\frac{94 + 86}{2} = 90$ °C, so the excess is $90 - 20 = 70$ °C. Hence $\\frac{8}{2} = K(70)$.",
+        "Second interval: average temperature $\\frac{71 + 69}{2} = 70$ °C, so the excess is $70 - 20 = 50$ °C. Hence $\\frac{2}{t} = K(50)$.",
+        "Dividing the two equations: $\\frac{8/2}{2/t} = \\frac{70}{50}$, so $2t = 1.4$ and $t = 0.7$ min $= 42$ s.",
+        "Because the excess temperature is smaller, the pan cools more slowly in the second interval."
+      ],
+      "finalAnswer": "<p>(a) Radiation. (b) $t = 0.7$ min $= 42$ s.</p>",
+      "boardTip": "Use the average temperature of each interval for ΔT; that is the standard trick. Dividing the two rate equations cancels the constant K.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 2021,
+        "number": 7,
+        "part": "",
+        "page": 44,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 7,
+        "page": 44
+      }
+    },
+    {
+      "id": "ch10-q08",
+      "marks": "3+1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch10-t07"
+      ],
+      "question": "<p>(a) What is the difference between the latent heat of fusion and the latent heat of vaporisation?</p><p>(b) Why are burns from steam usually more serious than those from boiling water?</p>",
+      "steps": [
+        "(a) Latent heat of fusion is the heat required to convert one kilogram of a solid into liquid at its melting point, without any change of temperature.",
+        "Latent heat of vaporisation is the heat required to convert one kilogram of a liquid into vapour at its boiling point, without any change of temperature.",
+        "(b) Steam at 100 °C carries the latent heat of vaporisation in addition to the heat of the hot water.",
+        "When steam condenses on the skin it releases this large latent heat, so the skin receives much more energy than from the same mass of boiling water."
+      ],
+      "finalAnswer": "<p>(a) Fusion: solid → liquid at the melting point; vaporisation: liquid → vapour at the boiling point, both at constant temperature. (b) Steam releases its large latent heat on condensing on the skin.</p>",
+      "boardTip": "Define both latent heats with the same sentence pattern “heat needed to convert 1 kg … at constant temperature”. For (b), mention condensation and the latent heat explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 8,
+        "part": "",
+        "page": 44,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 8,
+        "page": 44
+      }
+    },
+    {
+      "id": "ch10-q13",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch10-t03"
+      ],
+      "question": "<p>At what temperature does water have maximum density and minimum volume?</p>",
+      "steps": [
+        "Due to anomalous expansion, water contracts when heated from $0^\\circ$C to $4^\\circ$C.",
+        "Its volume is minimum, and therefore its density is maximum, at $4^\\circ$C.",
+        "Above $4^\\circ$C, water expands normally on heating."
+      ],
+      "finalAnswer": "<p>$4^\\circ$C.</p>",
+      "boardTip": "Do not say 0°C. The maximum density is at 4°C, which is why ice forms at the surface of a lake and water at the bottom stays at about 4°C.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 0,
+        "number": 9,
+        "part": "",
+        "page": 44,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 9,
+        "page": 44
+      }
+    },
+    {
+      "id": "ch10-q05",
+      "marks": "1+2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch10-t02"
+      ],
+      "question": "<p>Heat is transferred from one place to another because of a temperature difference.</p><p>(a) What is convection?</p><p>(b) How does a sea breeze occur? Explain.</p>",
+      "steps": [
+        "(a) Convection is the mode of transfer of heat in liquids and gases by the actual movement of their particles from one place to another.",
+        "(b) During the day the land heats up faster than the sea, because land has a smaller specific heat capacity.",
+        "The air above the land becomes hot, expands and rises, lowering the pressure there.",
+        "Cooler air from over the sea moves towards the land to fill the region of lower pressure.",
+        "This movement of cool air from the sea towards the land is called the sea breeze."
+      ],
+      "finalAnswer": "<p>(a) Heat transfer in fluids by the actual movement of particles. (b) Hot air over the land rises; cooler air from the sea moves in to replace it.</p>",
+      "boardTip": "State the cause (unequal heating, land heats faster) before describing the airflow. The direction — sea to land — is the mark the examiner looks for.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 10,
+        "part": "",
+        "page": 44,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 10,
+        "page": 44
+      }
+    },
+    {
+      "id": "ch10-q09",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch10-t07"
+      ],
+      "question": "<p>What is sublimation?</p>",
+      "steps": [
+        "Sublimation is the change of state directly from solid to vapour without passing through the liquid state.",
+        "The reverse process, vapour to solid directly, is called deposition.",
+        "Camphor and dry ice (solid carbon dioxide) sublime at ordinary conditions."
+      ],
+      "finalAnswer": "<p>The direct change of a solid into vapour without passing through the liquid state.</p>",
+      "boardTip": "The keyword is “without passing through the liquid state”. Give an example such as camphor or dry ice for the explanation mark.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 0,
+        "number": 11,
+        "part": "",
+        "page": 44,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 11,
+        "page": 44
+      }
+    },
+    {
+      "id": "ch10-q06",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch10-t02"
+      ],
+      "question": "<p>Why do metal utensils have wooden handles?</p>",
+      "steps": [
+        "Heat reaches the handle of a metal utensil mainly by conduction along the metal.",
+        "Wood has a very low thermal conductivity compared with metal.",
+        "So very little heat flows through the wooden handle, and it stays cool enough to hold without burning the hand.",
+        "A good conductor would carry the heat to the hand; wood acts as a thermal insulator."
+      ],
+      "finalAnswer": "<p>Because wood has a very low thermal conductivity, it conducts little heat from the hot utensil to the hand.</p>",
+      "boardTip": "Name the mode (conduction) and the property (low thermal conductivity of wood). Just saying “wood is a bad conductor” may not earn the full mark.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 12,
+        "part": "",
+        "page": 45,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 12,
+        "page": 45
+      }
+    },
+    {
+      "id": "ch10-q10",
+      "marks": "1+1+2",
+      "examTags": [],
+      "topicIds": [
+        "ch10-t07"
+      ],
+      "question": "<p>A transition of matter from one state to another is called a change of state.</p><p>(a) The temperature at which the solid and liquid states of a substance are in thermal equilibrium is called its ______.</p><p>(b) “The value of the latent heat of a substance depends on its pressure.” State whether this statement is true or false.</p><p>(c) $0.3$ kg of ice melts completely by absorbing $10^5$ J of heat. Calculate the heat of fusion of ice.</p>",
+      "steps": [
+        "(a) The temperature at which the solid and liquid states coexist in thermal equilibrium is the melting point (for ice, 0 °C at normal pressure).",
+        "(b) True: latent heat depends on the pressure, because the boiling point and melting point change with pressure.",
+        "(c) The heat absorbed is $Q = mL$, so $L = \\frac{Q}{m}$.",
+        "Here $Q = 10^5$ J and $m = 0.3$ kg, so $L = \\frac{10^5}{0.3} \\approx 3.3 \\times 10^5$ J kg$^{-1}$."
+      ],
+      "finalAnswer": "<p>(a) Melting point. (b) True. (c) $L \\approx 3.3 \\times 10^5$ J kg$^{-1}$.</p>",
+      "boardTip": "Write Q = mL before substituting, and keep the unit J kg^−1. The quoted source value 105 J is a typesetting of 10^5 J — use 10^5 J.",
+      "figures": [],
+      "source": {
+        "chapter": 10,
+        "kind": "curated",
+        "year": 0,
+        "number": 13,
+        "part": "",
+        "page": 45,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 10,
+        "question": 13,
+        "page": 45
+      }
+    }
+  ]
+}

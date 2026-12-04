@@ -1,0 +1,556 @@
+PYQ Lab Physics (Units 1-9) — Master Source Inventory
+===================================================
+NOTE on Unit 1: Pre-2023 compilations (Aneesh G, Saju K John, HSPTA) include
+Ch 1 'Physical World' before Ch 2 'Units & Measurements'. NCERT 2023+ deleted
+Physical World and content/topics.json Unit 1 covers Units & Measurements only.
+Pre-2023 Ch 1 Physical World questions are kept clearly tagged (pre2023PhysicalWorld=true)
+in unit01.json/unit01.txt so the Unit 1 author can review/exclude them cleanly.
+
+UNIT 01 Units and Measurements — Aneesh=49(PW:13), Saju=28(new:1), KamilPYQ=17(+10extra), APT=18, March21-24=12, HSPTA=28, APTNum=20
+  aneesh-u01-ch01-q1 p01 [PW] [Improvement 2020] (1m) Which one of the following fundamental forces in nature binds protons and neutrons to
+  aneesh-u01-ch01-q2 p01 [PW] [March 2020] (1m) Which one of the following fundamental forces in nature binds protons and neutrons in
+  aneesh-u01-ch01-q3 p01 [PW] [Improvement 2019] (1m) Select the strongest force from the following list. (Electromagnetic force, Gravitati
+  aneesh-u01-ch01-q4 p01 [PW] [March 2019] (1m) "The weak nuclear force is stronger than gravitational force". State whether this sta
+  aneesh-u01-ch01-q5 p01 [PW] [Improvement 2018] (1m) State TRUE or FALSE. "Some conservation laws are true for one fundamental force, but 
+  aneesh-u01-ch01-q6 p01 [PW] [March 2018] (1m) The branch of Physics that was developed to understand and improve the working of hea
+  aneesh-u01-ch01-q7 p01 [PW] [Improvement 2017] (1m) The gravitational force is always attractive whereas electro static force is attracti
+  aneesh-u01-ch01-q8 p02 [PW] [March 2017] (1m) Pick the odd one out among the following forces: a. Gravitational force b. Weak nucle
+  aneesh-u01-ch01-q9 p02 [PW] [Improvement 2016] (1m) Which one of the following fundamental forces in nature binds Protons and neutrons in
+  aneesh-u01-ch01-q10 p02 [PW] [March 2016] (1m) Which one of the following is present between all object in universe? a. Electromagne
+  aneesh-u01-ch01-q11 p02 [PW] [Improvement 2015] (1m) Choose the WRONG statement from the following statements. a. Electromagnetic force is
+  aneesh-u01-ch01-q12 p02 [PW] [March 2015] (1+1m) Choose the correct answer from the brackets: Weakest force in nature is.... (Strong n
+  aneesh-u01-ch01-q13 p02 [PW] [Improvement 2013] (1m) The weakest force found in nature a. Strong Nuclear Force b. Weak Nuclear Force c. Gr
+  aneesh-u01-ch02-q1 p03 [Improvement 2020] (2m) Match the following :
+  aneesh-u01-ch02-q2 p03 [Improvement 2020] (1+2m) The correctness of an equation can be checked using the principle of homogeneity in d
+  aneesh-u01-ch02-q3 p03 [March 2020] (1+2m) The volume of water flowing out through a pipe in a given time is V = KA2ut, where A 
+  aneesh-u01-ch02-q4 p03 [March 2020] (2m) The centripetal force on a body of mass 'm' and velocity 'v' moving in circular orbit
+  aneesh-u01-ch02-q5 p03 [Improvement 2019] (1+2+2m) The correctness of equation can be checked using the principle of homogeneity in dime
+  aneesh-u01-ch02-q6 p03 [March 2019] (1+1m) The lengths of two bodies measured by a meter scale are l1 = (20 ± 0.5) cm and l2 = (
+  aneesh-u01-ch02-q7 p04 [March 2019] (1+2m) "Velocity cannot be added to temperature" (a) This is in accordance with which law of
+  aneesh-u01-ch02-q8 p04 [Improvement 2018] (3+2m) a. The centripetal force depends on the mass of the body, velocity, and radius of a c
+  aneesh-u01-ch02-q9 p04 [March 2018] (1m) Select a TRUE statement from the following: a. A year and light year have the same di
+  aneesh-u01-ch02-q10 p04 [March 2018] (1+3m) "The accuracy in measurement depends on the limit or the resolution of the measuring 
+  aneesh-u01-ch02-q11 p04 [Improvement 2017] (2+1+1m) The nature of a physical quantity is described by its dimensions. a) Check the correc
+  aneesh-u01-ch02-q12 p05 [March 2017] (2+2m) a. The figure below shows the 'parallax method' to measure the distance 'D' of a plan
+  aneesh-u01-ch02-q13 p05 [Improvement 2016] (2+2m) a) Length of a sheet is 17.3 ± 0.3 cm and breadth is 3.12 ± 0.08 cm. Calculate the pe
+  aneesh-u01-ch02-q14 p05 [March 2016] (2+1+1m) a) The error in the measurement of radius of a circle is 0.6%. Find the percentage er
+  aneesh-u01-ch02-q15 p05 [Improvement 2015] (1+2+1m) The correctness of equations can be checked using the principle of homogeneity. a) St
+  aneesh-u01-ch02-q16 p05 [March 2015] (1+1+2m) a) Suggest a method to measure the diameter of the Moon. b) Length, breadth and thick
+  aneesh-u01-ch02-q17 p06 [Improvement 2014] (1+2m) Dimensional method helps in converting the units from one system to another. a) Name 
+  aneesh-u01-ch02-q18 p06 [March 2014] (1+1+1m) The centripetal force on a body in circular motion is given by F =mv 2 r . a) Write t
+  aneesh-u01-ch02-q19 p06 [Improvement 2013] (1m) The correctness of an equation is checked using the principle of homogeneity. For an 
+  aneesh-u01-ch02-q20 p06 [Improvement 2013] (1+1m) Significant figures determine the accuracy of the measurement of a physical quantity.
+  aneesh-u01-ch02-q21 p06 [March 2013] (1m) Pick out the fundamental unit from the following: Second, m/s, Newton, Joule
+  aneesh-u01-ch02-q22 p06 [March 2013] (1+3m) Velocity of sound depends on density ρ and modulus of elasticity E. (The dimensional 
+  aneesh-u01-ch02-q23 p06 [Improvement 2012] (1+1m) a) Which measurement is most precise? i. Vernier Calipers having 5 divisions on slidi
+  aneesh-u01-ch02-q24 p06 [Improvement 2012] (3+2m) a) A boy recalls the relativistic mass wrongly as m = m0 √1-v 2 . Using dimensional m
+  aneesh-u01-ch02-q25 p07 [March 2012] (1+1m) Select the correct answer: a) Light year is the unit of........... i) time ii) length
+  aneesh-u01-ch02-q26 p07 [March 2012] (1+3m) All physical quantities can be expressed in terms of dimension. a) Write the physical
+  aneesh-u01-ch02-q27 p07 [Improvement 2011] (1m) To measure distance we use different units. Which of the following is the largest uni
+  aneesh-u01-ch02-q28 p07 [Improvement 2011] (1m) Which of the following measurement is more accurate? Why? i. 500.00kg. ii. 0.0005kg. 
+  aneesh-u01-ch02-q29 p07 [March 2011] (1+1m) a) Pick out the odd one in the given pairs. i. Angular velocity and frequency. ii. Wo
+  aneesh-u01-ch02-q30 p07 [March 2011] (Unprinted) a) A student was asked to write the equation for displacement at any instant in a sim
+  aneesh-u01-ch02-q31 p08 [Improvement 2010] (Unprinted) Give examples for the following: a) A dimensionless, unit less physical quantity. b) 
+  aneesh-u01-ch02-q32 p08 [Improvement 2010] (Unprinted) A company manufacturing PVC pipes claims in an advertisement that the volume of water
+  aneesh-u01-ch02-q33 p08 [March 2010] (Unprinted) Mechanical power is represented by P = Fv + Av3 ρ. where, F is the force, v is the ve
+  aneesh-u01-ch02-q34 p08 [Improvement 2009] (Unprinted) Match the following:
+  aneesh-u01-ch02-q35 p08 [March 2009] (Unprinted) Fill in the blanks: a) I micron =.................m. b) Hertz is the unit of ........
+  aneesh-u01-ch02-q36 p09 [March 2009] (Unprinted) a) A student writes the equations for the relativistic variation of mass with velocit
+  kamil-u01-pyq-q01-01 p05 [March 2020] (Unprinted) The centripetal force on a body of mass 'm' and velocity 'v' moving in circular orbit
+  kamil-u01-pyq-q02-02 p05 [March 2020] (Unprinted) a) b) The volume of water flowing out through a pipe in a given time is V = KA 2 ut, 
+  kamil-u01-pyq-q03-03 p05 [March 2020] (Unprinted) a) b) The correctness of an equation can be checked using the principle of homogeneit
+  kamil-u01-pyq-q04-04 p05 [March 2020] (Unprinted) Define plane angle. 2
+  kamil-u01-pyq-q05-05 p05 [March 2020] (Unprinted) Write the SI unit and dimensional formula of energy 2
+  kamil-u01-pyq-q06-06 p05 [March 2021] (Unprinted) Fill in the blankS Fundamental quantity Unit Length metre Mass ......................
+  kamil-u01-pyq-q07-07 p05 [Improvement 2021] (Unprinted) a) b) State the principle of Homogeneity of dimensions. A planet moves around the Sun
+  kamil-u01-pyq-q08-08 p05 [March 2022] (Unprinted) The restoring force developed in a spring extended by a length x is F = -kx. The dime
+  kamil-u01-pyq-q09-09 p05 [March 2022] (Unprinted) Check the dimensional correctness of the relation : v=√ GM R where v is orbital veloc
+  kamil-u01-pyq-q10-10 p05 [Improvement 2022] (Unprinted) 1 A0 = -------------- m 1
+  kamil-u01-pyq-q11-11 p05 [March 2023] (Unprinted) 1 A0 = -------------- m 1
+  kamil-u01-pyq-q12-12 p05 [March 2023] (Unprinted) a) b) c) State principle of homogeneity Using this principle , check whether the eqat
+  kamil-u01-pyq-q13-13 p05 [March 2024] (Unprinted) The dimensional formula of gravitational constant is ................ 1
+  kamil-u01-pyq-q14-14 p05 [March 2024] (Unprinted) State the number of significant figures in (i) 6.320 J (ii) 2370 gcm-3 2
+  kamil-u01-pyq-q15-15 p05 [March 2024] (Unprinted) Write two uses of dimensional analysis 2
+  kamil-u01-pyq-q16-16 p05 [March 2025] (Unprinted) a) b) State the principle of homogeneity of dimensions. Consider a simple pendulum, h
+  kamil-u01-pyq-q17-17 p05 [March 2026] (Unprinted) a) What is meant by unit of a physical 1 b) quantity ? Distance moved by a body is ex
+
+UNIT 02 Motion in a Straight Line — Aneesh=36, Saju=22(new:0), KamilPYQ=19(+6extra), APT=19, March21-24=9, HSPTA=62, APTNum=12
+  aneesh-u02-ch03-q1 p09 [Improvement 2020] (1+1+2m) (a) Define uniform motion. (b) Draw the velocity - time graph of an uniformly acceler
+  aneesh-u02-ch03-q2 p09 [Improvement 2020] (1m) The slope of the position-time graph of uniform motion gives (a) acceleration (b) vel
+  aneesh-u02-ch03-q3 p09 [March 2020] (1+1.5+1.5m) Velocity-time graph of a ball thrown vertically upwards with an initial velocity is s
+  aneesh-u02-ch03-q4 p09 [March 2020] (1m) Four pairs of initial and final positions of a body along an x axis are given. Which 
+  aneesh-u02-ch03-q5 p09 [Improvement 2019] (1+1m) The position - time graph of two objects A and B are shown below. (a) Which body has 
+  aneesh-u02-ch03-q6 p10 [Improvement 2019] (1+2m) The velocity - time graph of an object is given below. (a) The area under this graph 
+  aneesh-u02-ch03-q7 p10 [March 2019] (1+3m) Free fall is a uniformly accelerated motion. a) Draw the velocity - time graph of fre
+  aneesh-u02-ch03-q8 p10 [March 2019] (1m) Position (r) - time (t) graphs of two objects A and B are shown below. At what time t
+  aneesh-u02-ch03-q9 p10 [Improvement 2018] (2m) A car travelling at a speed 54 km/hr is brought to rest in the 90s. Find the distance
+  aneesh-u02-ch03-q10 p10 [Improvement 2018] (1+1+1m) Two parallel rail tracks run north-south. Train A moves north with a speed of 15 m/s 
+  aneesh-u02-ch03-q11 p11 [March 2018] (2m) Using a suitable velocity-time graph, derive the relation x =v 0 t + 1 2 at 2 .
+  aneesh-u02-ch03-q12 p11 [March 2018] (1+1+1m) A body falling under the effect of gravity is said to be in free fall. a. Draw the ve
+  aneesh-u02-ch03-q13 p11 [Improvement 2017] (1+2+1m) An object moving along a straight line covers equal distances in equal intervals of t
+  aneesh-u02-ch03-q14 p12 [March 2017] (1+3+1m) An object released near the surface of the earth is said to be in free fall. (Neglect
+  aneesh-u02-ch03-q15 p12 [Improvement 2016] (1+1+2m) Velocity - time graph of a body is given below. a) Which portion of the graph represe
+  aneesh-u02-ch03-q16 p12 [March 2016] (1+2+1m) Velocity - time graph of an object is given below. a) What type of motion is indicate
+  aneesh-u02-ch03-q17 p13 [Improvement 2015] (1+2+1m) Figure 1 shows displacement-time graph of runner A. Figure 2 shows velocity-time grap
+  aneesh-u02-ch03-q18 p13 [March 2015] (1+2m) Position - time graph of a body is given. a) Estimate the velocity during the time in
+  aneesh-u02-ch03-q19 p13 [Improvement 2014] (2+1+2m) Velocity is defined as the rate of change of displacement. a) Distinguish between ave
+  aneesh-u02-ch03-q20 p14 [March 2014] (1+1+2m) Acceleration is defined as the rate of change of velocity. a) Is it possible for a bo
+  aneesh-u02-ch03-q21 p14 [Improvement 2013] (1+1+2m) Acceleration - time graph of a body is shown below: a) Drawn the corresponding veloci
+  aneesh-u02-ch03-q22 p14 [March 2013] (Unprinted) Figure given below shows the motion of a school bus starting from the point O and tra
+  aneesh-u02-ch03-q23 p14 [Improvement 2012] (Unprinted) a) State in the following cases whether the motion is one, two or three dimensions. i
+  aneesh-u02-ch03-q24 p15 [Improvement 2012] (Unprinted) A car is moving along the circumference of a circle of radius r. a) What is the dista
+  aneesh-u02-ch03-q25 p15 [March 2012] (Unprinted) Acceleration - time graph of a body starts from rest as shown below: a) What is the u
+  aneesh-u02-ch03-q26 p15 [Improvement 2011] (Unprinted) Acceleration is the time rate of change of velocity. Give an example of a body posses
+  aneesh-u02-ch03-q27 p15 [Improvement 2011] (Unprinted) Graph representing the motion of two bodies are shown below. State with reason whethe
+  aneesh-u02-ch03-q28 p16 [March 2011] (Unprinted) a) The figure shown the position - time graph of a body moving along a straight line.
+  aneesh-u02-ch03-q29 p16 [March 2011] (Unprinted) When breaks are applied on a moving vehicle, it stops after travelling a distance. Th
+  aneesh-u02-ch03-q30 p16 [Improvement 2010] (Unprinted) If v is the velocity and a is the acceleration, give an example of a physical situati
+  aneesh-u02-ch03-q31 p16 [March 2010] (Unprinted) A ball is thrown horizontally from the top of a tower with a velocity of 40 ms -1 . T
+  aneesh-u02-ch03-q32 p16 [Improvement 2009] (Unprinted) a) Acceleration is the time rate at which velocity of a body changes. Show that for a
+  aneesh-u02-ch03-q33 p17 [Improvement 2009] (Unprinted) a ) A ball thrown vertically upwards from the top of a tower with a velocity V. Anoth
+  aneesh-u02-ch03-q34 p17 [Improvement 2009] (Unprinted) a) To describe the motion of a body we require a frame of reference. What are the ine
+  aneesh-u02-ch03-q35 p17 [Improvement 2009] (Unprinted) In situations demanding our immediate action, normally it takes sometime before we re
+  aneesh-u02-ch03-q36 p17 [March 2009] (Unprinted) Motion is common to everything in the Universe. It is the change of position of an ob
+  kamil-u02-pyq-q01-01 p05 [March 2020] (Unprinted) Four pairs of initial and final positions of a body along an x axis are given. Which 
+  kamil-u02-pyq-q02-02 p05 [March 2020] (Unprinted) a) b) c) Velocity-time graph of a ball thrown vertically upwards with an initial velo
+  kamil-u02-pyq-q03-03 p05 [Improvement 2020] (Unprinted) The slope of position-time graph of uniform motion gives (a) acceleration (b) velocit
+  kamil-u02-pyq-q04-04 p05 [Improvement 2020] (Unprinted) a) b) c) Define uniform motion Draw velocity-time graph of a uniformly accelerated mo
+  kamil-u02-pyq-q05-05 p05 [Improvement 2021] (Unprinted) An astronaut in a space shuttle moves along a straight line. The data given below giv
+  kamil-u02-pyq-q06-06 p05 [Improvement 2021] (Unprinted) v-t curve for an object with uniform acceleration is given below. Using this graph de
+  kamil-u02-pyq-q07-07 p05 [March 2022] (Unprinted) The position - time graph of an object is shown below. Draw the velocity - time graph
+  kamil-u02-pyq-q08-08 p06 [March 2022] (Unprinted) a) b) A particle is moving along X-axis with uniform positive acceleration. Obtain an
+  kamil-u02-pyq-q09-09 p06 [Improvement 2022] (Unprinted) a) b) Draw velocity time graph of a uniformly accelerated body Using the graph derive
+  kamil-u02-pyq-q10-10 p06 [Improvement 2022] (Unprinted) a) b) An object is released near the surface of the earth is accelerated downward und
+  kamil-u02-pyq-q11-11 p06 [March 2023] (Unprinted) A ball is thrown vertically upwards with an initial velocity u. Calculate the time ta
+  kamil-u02-pyq-q12-12 p06 [March 2023] (Unprinted) a) b) Give an example for a body possessing zero velocity which is accelerating. Show
+  kamil-u02-pyq-q13-13 p06 [March 2024] (Unprinted) Derive the relation v = u + at 2
+  kamil-u02-pyq-q14-14 p06 [March 2024] (Unprinted) a) b) c) Draw velocity-time graph for uniformly accelerated motion Write significance
+  kamil-u02-pyq-q15-15 p06 [March 2025] (Unprinted) A graph of position- time of an object is given. Choose the correct answer related to
+  kamil-u02-pyq-q16-16 p06 [March 2025] (Unprinted) A car moving along a straight highway with speed of 126 km h -1 is brought to a stop 
+  kamil-u02-pyq-q17-17 p06 [March 2025] (Unprinted) Draw the following graphs related to freely falling particle : (a) position time grap
+  kamil-u02-pyq-q18-18 p06 [March 2026] (Unprinted) The Velocity-time graph of a body with uniform acceleration is shown below. Obtain th
+  kamil-u02-pyq-q19-19 p06 [March 2026] (Unprinted) a) (i) (ii) Differentiate between distance and displacement. Assume that your school 
+
+UNIT 03 Motion in a Plane — Aneesh=39, Saju=24(new:1), KamilPYQ=21(+8extra), APT=15, March21-24=13, HSPTA=59, APTNum=23
+  aneesh-u03-ch04-q1 p17 [Improvement 2020] (1+3m) An object is projected with an initial velocity v0 making an angle Θ with the horizon
+  aneesh-u03-ch04-q2 p17 [Improvement 2020] (3m) Derive an expression for centripetal acceleration with neat figure.
+  aneesh-u03-ch04-q3 p18 [March 2020] (1+1+1m) The position vector r of a particle P located in an x-y plane is shown in figure. (a)
+  aneesh-u03-ch04-q4 p18 [March 2020] (3+1m) The figure shows three paths for a football kicked from ground level with same veloci
+  aneesh-u03-ch04-q5 p18 [Improvement 2019] (2m) Obtain the relation between linear velocity and angular velocity.
+  aneesh-u03-ch04-q6 p18 [Improvement 2019] (3+1m) The figure below shows the path of a projectile motion. (a) Obtain the expressions fo
+  aneesh-u03-ch04-q7 p18 [March 2019] (3m) Find the magnitude of the resultant of two vectors A and B in terms of their magnitud
+  aneesh-u03-ch04-q8 p18 [March 2019] (1+2m) a) Figure shows the path of an object in uniform circular motion. Redraw the figure a
+  aneesh-u03-ch04-q9 p19 [Improvement 2018] (1+2m) An insect trapped in a circular groove of radius 12 cm moves along the groove steadil
+  aneesh-u03-ch04-q10 p19 [March 2018] (2m) A boy throws a ball of mass 200 g with a velocity 20 ms -1 at an angle of 40° with th
+  aneesh-u03-ch04-q11 p19 [March 2018] (1+3m) A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with
+  aneesh-u03-ch04-q12 p19 [March 2018] (1+3m) a. If ⃗A is perpendicular to ⃗B. What is the value of ⃗A.⃗B? b. Find the angle betwee
+  aneesh-u03-ch04-q13 p19 [March 2018] (1m) The angle between ⃗A = (^i+^j) and ⃗B = (^i-^j) a. 45° b. 90° c. 60° d. 180°
+  aneesh-u03-ch04-q14 p19 [March 2018] (2m) The parallelogram law is used to find the resultant of two vectors. Find the magnitud
+  aneesh-u03-ch04-q15 p19 [Improvement 2017] (1+2+2m) A projectile is anybody that is given an initial velocity and then follows a path det
+  aneesh-u03-ch04-q16 p20 [March 2017] (2+2m) a. Choose the correct statement/statements related to uniform circular motion. i. The
+  aneesh-u03-ch04-q17 p20 [Improvement 2016] (1+2m) Observe the following diagram. a) The forces F 1 , F 2 , F 3 are together called ....
+  aneesh-u03-ch04-q18 p20 [Improvement 2016] (1+2+2m) a) Identify the scalar quantity from the following alternatives. (i) Momentum (ii) Wo
+  aneesh-u03-ch04-q19 p20 [March 2016] (1+4+1m) When a body is projected into air with certain initial velocity making an angle with 
+  aneesh-u03-ch04-q20 p21 [Improvement 2015] (1+2+2m) A body is projected into air at an angle θ with the horizontal. a) What is the trajec
+  aneesh-u03-ch04-q21 p21 [March 2015] (1+1+1m) A stone is thrown with the help of a sling with initial velocity v 0 at an angle 'θ' 
+  aneesh-u03-ch04-q22 p21 [Improvement 2014] (1+1+2m) Projectile is a particle which is projected into the air with an initial velocity aga
+  aneesh-u03-ch04-q23 p21 [Improvement 2014] (1+1+1m) Uniform circular motion is a special case of two - dimensional motion having centripe
+  aneesh-u03-ch04-q24 p21 [March 2014] (1+3+1m) A and B are two objects moving with velocities V A and V B . a) What is the velocity 
+  aneesh-u03-ch04-q25 p22 [Improvement 2013] (1+3+1m) A stone is thrown upward from a moving train. a) Name the path followed by the stone.
+  aneesh-u03-ch04-q26 p22 [March 2013] (Unprinted) An athlete jumps at an angle of 30 0 with a maxim um speed of 9.4m/s. a) What is the 
+  aneesh-u03-ch04-q27 p22 [Improvement 2012] (Unprinted) a) Find whether the given vectors (2 ^i+3 ^j+4 ^j) and (4 ^i+6 ^j+8 ^j) are parallel 
+  aneesh-u03-ch04-q28 p22 [Improvement 2012] (Unprinted) a) Obtain expression for Time of flight for a projectile motion. b) What is the angle
+  aneesh-u03-ch04-q29 p22 [March 2012] (Unprinted) A parallelogram law helps to find the magnitude and direction of the resultant of two
+  aneesh-u03-ch04-q30 p23 [March 2012] (Unprinted) A boy throws a cricket ball with a velocity u at an angle θ with the horizontal. a) N
+  aneesh-u03-ch04-q31 p23 [Improvement 2011] (Unprinted) A food packet is dropped from a plane flying horizontally. a) Sketch the path of the 
+  aneesh-u03-ch04-q32 p23 [Improvement 2011] (Unprinted) A physical quantity having both magnitude and direction is a vector and if has only m
+  aneesh-u03-ch04-q33 p23 [March 2011] (Unprinted) Motion along a plane is called two dimensional motion. A body moving in two dimension
+  aneesh-u03-ch04-q34 p23 [Improvement 2010] (Unprinted) A stone is thrown up with the velocity u which makes an angle θ with the horizontal. 
+  aneesh-u03-ch04-q35 p24 [March 2010] (Unprinted) Ramesh observes the motion of an insect in a circle. He finds that it travels 6 revol
+  aneesh-u03-ch04-q36 p24 [March 2010] (Unprinted) Imagine yourself in a rain steadily falling vertically with a speed of 2ms -1 . a) If
+  aneesh-u03-ch04-q37 p24 [Improvement 2009] (Unprinted) a) A body, moving along a circle has uniform speed but the velocity is varying. This 
+  aneesh-u03-ch04-q38 p24 [March 2009] (Unprinted) A boy throws a cricket ball with a velocity 'u' at an angle 'θ' with the horizontal. 
+  aneesh-u03-ch04-q39 p24 [March 2009] (Unprinted) A and B are two non-zero vectors. a) If (⃗A x⃗B ) = ⃗A.⃗B, what is the angle between 
+  kamil-u03-pyq-q01-01 p07 [March 2020] (Unprinted) a) b) c) The position vector r of a particle P located in an x-y plane is shown In fi
+  kamil-u03-pyq-q02-02 p07 [March 2020] (Unprinted) a) b) The figure shows three paths for a football kicked from ground level with same 
+  kamil-u03-pyq-q03-03 p07 [Improvement 2020] (Unprinted) Derive an expression for centripetal acceleration with neat diagram 3
+  kamil-u03-pyq-q04-04 p07 [Improvement 2020] (Unprinted) a) b) An object is projected with an initial velocity v0 making an angle θ with the h
+  kamil-u03-pyq-q05-05 p08 [Improvement 2021] (Unprinted) A player throws a ball vertically upwards. What is the velocity and acceleration of t
+  kamil-u03-pyq-q06-06 p08 [Improvement 2021] (Unprinted) Two vectors A and B are given below. Redraw the figure and show the vector sum using 
+  kamil-u03-pyq-q07-07 p08 [Improvement 2021] (Unprinted) What are the conditions for equality of two vectors ?
+  kamil-u03-pyq-q08-08 p08 [Improvement 2021] (Unprinted) A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with
+  kamil-u03-pyq-q09-09 p08 [Improvement 2021] (Unprinted) Derive an expression for maximum height, H and horizontal range, R of a projectile us
+  kamil-u03-pyq-q10-10 p08 [March 2022] (Unprinted) If |⃗A+⃗B|=|⃗A-⃗B| .Then the angle between vectors |⃗Aand⃗B| is 1
+  kamil-u03-pyq-q11-11 p08 [March 2022] (Unprinted) A javeline is projected at an angle of 30o with an initial velocity of 5 ms -1 from t
+  kamil-u03-pyq-q12-12 p08 [March 2022] (Unprinted) Obtain an expression for centripetal 2 acceleration of a body in uniform circular mot
+  kamil-u03-pyq-q13-13 p08 [Improvement 2022] (Unprinted) Magnitude of null vector is
+  kamil-u03-pyq-q14-14 p08 [Improvement 2022] (Unprinted) Find the magnitude of the resultant of two vectors⃗A and⃗B in terms of their magnitud
+  kamil-u03-pyq-q15-15 p08 [Improvement 2022] (Unprinted) a) b) A stone is projected at an angle θ with the horizontal Name the path followed b
+  kamil-u03-pyq-q16-16 p08 [Improvement 2022] (Unprinted) What is a null (zero) vector ? Give any two properties. 2
+  kamil-u03-pyq-q17-17 p08 [Improvement 2022] (Unprinted) a) b) c) A boy throws a cricket ball with velocity u at an angle θ with the horizonta
+  kamil-u03-pyq-q18-18 p08 [March 2024] (Unprinted) Figure shows the path of a projectile motion of a body. Derive the expression for the
+  kamil-u03-pyq-q19-19 p08 [March 2025] (Unprinted) a) b) c) It was Galileo who first stated the independency of the horizontal and the v
+  kamil-u03-pyq-q20-20 p08 [March 2025] (Unprinted) a) Define vector product of two vectors A and B. (b)Two forces 5N and 7N act on a par
+  kamil-u03-pyq-q21-21 p09 [March 2025] (Unprinted) a) b) c) What is a projectile ? Complete the following figure showing the variation o
+
+UNIT 04 Laws of Motion — Aneesh=41, Saju=24(new:1), KamilPYQ=23(+7extra), APT=25, March21-24=11, HSPTA=69, APTNum=16
+  aneesh-u04-ch05-q1 p25 [Improvement 2020] (2m) Using Newton's second law of motion, derive the equation ⃗F=m⃗a
+  aneesh-u04-ch05-q2 p25 [Improvement 2020] (1+3+1m) A vehicle of mass m is moving on a banked road of radius r. (a) What are various forc
+  aneesh-u04-ch05-q3 p25 [Improvement 2020] (1m) When a moving bus suddenly stops passengers tends to fall forward. This is due to ...
+  aneesh-u04-ch05-q4 p25 [March 2020] (1m) Newton's first law of motion describes the ........... (a) energy (b) work (c) inerti
+  aneesh-u04-ch05-q5 p25 [March 2020] (2+2+1m) Circular motion of a car on a banked road is shown in figure (a) Write the name of fo
+  aneesh-u04-ch05-q6 p25 [March 2020] (2m) State the law of conservation of linear momentum.
+  aneesh-u04-ch05-q7 p25 [Improvement 2019] (1+2+2m) The static friction comes into play at the moment the force is applied. (a) Write the
+  aneesh-u04-ch05-q8 p25 [Improvement 2019] (1+2m) A large force acting for a short interval of time is called impulsive force. (a) What
+  aneesh-u04-ch05-q9 p26 [March 2019] (1+2m) A light bullet is fired from a heavy gun. a) Choose the correct i. Speed of the gun a
+  aneesh-u04-ch05-q10 p26 [March 2019] (1+1+3m) Static friction opposes impending motion. a) Write the mathematical equation connecti
+  aneesh-u04-ch05-q11 p26 [Improvement 2018] (1m) The rate of change of total momentum of a system of many-particle systems is proporti
+  aneesh-u04-ch05-q12 p26 [Improvement 2018] (1+2+1m) A man jumping out of a slow moving bus falls forward. a. This is due to....... b. Whi
+  aneesh-u04-ch05-q13 p26 [Improvement 2018] (1+1+2m) To reduce friction and accident by skidding the roads are banked at curves. a. What i
+  aneesh-u04-ch05-q14 p27 [March 2018] (1+2m) A gun moves backward when a shot is fired from it. a. Choose the correct statement. i
+  aneesh-u04-ch05-q15 p27 [March 2018] (1+3+1m) a. What is the condition for the equilibrium of concurrent forces? b. A mass of 6 kg 
+  aneesh-u04-ch05-q16 p27 [Improvement 2017] (1+2+3m) A man pulls a rope of negligible mass attached to a block. The man wears shoes that d
+  aneesh-u04-ch05-q17 p28 [March 2017] (4+1m) The schematic diagram of the circular motion of a car on a banked road is shown in th
+  aneesh-u04-ch05-q18 p28 [Improvement 2016] (2+1m) A person drives a car along a circular track on a level ground. a) Derive an expressi
+  aneesh-u04-ch05-q19 p28 [March 2016] (2+2+1m) When a horse suddenly starts moving, the rider fails backward. a) Name and state the 
+  aneesh-u04-ch05-q20 p28 [Improvement 2015] (2+2+1m) The given graph ABCD shows variation of force with time for a body placed on a smooth
+  aneesh-u04-ch05-q21 p29 [March 2015] (2+2+1m) a) State the following statements are True or False. Correct the statements if false.
+  aneesh-u04-ch05-q22 p29 [Improvement 2014] (1+1m) Newton formulated the famous laws of motion. a) Give the significance of Newton's fir
+  aneesh-u04-ch05-q23 p29 [Improvement 2014] (2+1+3m) Friction is defined as the force which opposes the relative motion between two surfac
+  aneesh-u04-ch05-q24 p29 [March 2014] (1+1+1+2m) We are familiar with Newton's laws of motion. a) State Newton's second law of motion.
+  aneesh-u04-ch05-q25 p30 [Improvement 2013] (1+3+2m) A circular track of radius 400m is kept with outer edge raised to make 5 degrees with
+  aneesh-u04-ch05-q26 p30 [March 2013] (Unprinted) Match the following.
+  aneesh-u04-ch05-q27 p30 [March 2013] (Unprinted) According to Newton's law of motion, the force depends on the rate of change of momen
+  aneesh-u04-ch05-q28 p30 [March 2013] (Unprinted) The outer side of a circular track of radius 200 m is raised to make an angle of 15 0
+  aneesh-u04-ch05-q29 p30 [Improvement 2012] (Unprinted) Write the reason for the following: a) Action and reaction are equal and opposite. Ye
+  aneesh-u04-ch05-q30 p30 [March 2012] (Unprinted) According to Newton's law of motion, the force depends on the rate of change of momen
+  aneesh-u04-ch05-q31 p31 [Improvement 2011] (Unprinted) A thief jumps from the top of a house with a box of weight 25kg.wt. on his head. What
+  aneesh-u04-ch05-q32 p31 [Improvement 2011] (1+2m) When a short is fired from a gun, the dun is moved in the backward direction. a) Stat
+  aneesh-u04-ch05-q33 p31 [Improvement 2011] (1m) Friction is a force acting between two surfaces in contact; when there is a relative 
+  aneesh-u04-ch05-q34 p31 [Improvement 2011] (1m) A stone breaks the window glass into pieces while a bullet almost pierces through the
+  aneesh-u04-ch05-q35 p31 [Improvement 2011] (1+1m) Banking of road helps to increase the centripetal force and there by increases the li
+  aneesh-u04-ch05-q36 p31 [March 2011] (Unprinted) A block of mass 'M' is suspended by a light cord 'C' from the ceiling and another str
+  aneesh-u04-ch05-q37 p31 [March 2011] (Unprinted) Raising the outer edge of a curved road a little above the inner edge is called banki
+  aneesh-u04-ch05-q38 p31 [Improvement 2010] (Unprinted) A man is standing at the centre of a large flat slab of ice. He can get himself to th
+  aneesh-u04-ch05-q39 p32 [March 2010] (Unprinted) A passenger of mass 30 kg is standing in a lift which is moving vertically downwards 
+  aneesh-u04-ch05-q40 p32 [March 2010] (Unprinted) There are different types of forces in nature. We learnt their effects and applicatio
+  aneesh-u04-ch05-q41 p32 [March 2009] (Unprinted) A child is sitting inside a lift in a multi- storeyed building. a) What will happen t
+  kamil-u04-pyq-q01-01 p06 [March 2020] (Unprinted) Newton's first law of motion describes the ........... (a) energy (b) work (c) inerti
+  kamil-u04-pyq-q02-02 p06 [March 2020] (Unprinted) State the law of conservation of linear momentum. 2
+  kamil-u04-pyq-q03-03 p06 [March 2020] (Unprinted) a) b) c) Circular motion of a car on a banked road is shown in figure Write the name 
+  kamil-u04-pyq-q04-04 p06 [Improvement 2020] (Unprinted) Using Newton's second law of motion , derive the equation F = ma 2
+  kamil-u04-pyq-q05-05 p06 [Improvement 2020] (Unprinted) a) b) c) A vehicle of mass 'm' is moving on a banked road of radius 'r' What are the 
+  kamil-u04-pyq-q06-06 p06 [Improvement 2021] (Unprinted) Momentum is a -----------quantity. (vector/scalar) 1
+  kamil-u04-pyq-q07-07 p06 [Improvement 2021] (Unprinted) State Newton's second law of motion and write the equation of force. 1
+  kamil-u04-pyq-q08-08 p06 [Improvement 2021] (Unprinted) State the law of static friction. 1
+  kamil-u04-pyq-q09-09 p06 [March 2022] (Unprinted) a) b) A person firing a bullet from a gun experiences a backward jerk : Write the pri
+  kamil-u04-pyq-q10-10 p07 [March 2022] (Unprinted) a) b) c) A child of mass 30 kg is standing inside a lift. What happens to the apparen
+  kamil-u04-pyq-q11-11 p07 [March 2022] (Unprinted) a) b) Banking of roads helps to increase the limit of maximum safe speed of a vehicle
+  kamil-u04-pyq-q12-12 p07 [Improvement 2022] (Unprinted) When a bus suddenly moves forward, a passenger gets thrown backward with a jerk. Name
+  kamil-u04-pyq-q13-13 p07 [Improvement 2022] (Unprinted) Show that impulse is equal to change in momentum 2
+  kamil-u04-pyq-q14-14 p07 [Improvement 2022] (Unprinted) A mass rests on a horizontal plane . The plane is gradually inclined with the horizon
+  kamil-u04-pyq-q15-15 p07 [Improvement 2022] (Unprinted) ----------------is the measure of inertia. 2
+  kamil-u04-pyq-q16-16 p07 [March 2023] (Unprinted) a) b) While firing a bullet the gun recoils. Which conservation law helps you to expl
+  kamil-u04-pyq-q17-17 p07 [March 2023] (Unprinted) Obtain an expression for maximum safe speed for a vehicle in the banked road. (Withou
+  kamil-u04-pyq-q18-18 p07 [March 2024] (Unprinted) State Newton's second law of motion and show F=ma
+  kamil-u04-pyq-q19-19 p07 [March 2024] (Unprinted) a) State and prove law of conservation 2 b) c) of linear momentum What is friction? M
+  kamil-u04-pyq-q20-20 p07 [March 2025] (Unprinted) a) b) State Newton's second law of motion. Derive the equation of force using the abo
+  kamil-u04-pyq-q21-21 p07 [March 2025] (Unprinted) a) b) c) A car is moving in a circular level road with uniform speed. Draw a diagram 
+  kamil-u04-pyq-q22-22 p07 [March 2026] (Unprinted) A graph is drawn with time along x axis and force along y axis. The area under the gr
+  kamil-u04-pyq-q23-23 p07 [March 2026] (Unprinted) a) b) State newton's second law of motion and hence define 1N force. A lift is going 
+
+UNIT 05 Work, Energy and Power — Aneesh=35, Saju=22(new:2), KamilPYQ=13(+7extra), APT=14, March21-24=11, HSPTA=63, APTNum=10
+  aneesh-u05-ch06-q1 p32 [Improvement 2020] (3m) An object is dropped from a height H as shown below : Show that total energy is conse
+  aneesh-u05-ch06-q2 p33 [Improvement 2020] (2m) Two bodies of masses m1 and m2 have the same linear momentum. What is the ratio of th
+  aneesh-u05-ch06-q3 p33 [March 2020] (2m) Find out the sign of work done in the following cases : (a) Work done by a man in lif
+  aneesh-u05-ch06-q4 p33 [March 2020] (Unprinted) Graphs of the potential energy, kinetic energy and total energy of an oscillating spr
+  aneesh-u05-ch06-q5 p33 [Improvement 2019] (1+3m) Several games such as billiards, marbles or czurom involve collision. (a) What is mea
+  aneesh-u05-ch06-q6 p33 [Improvement 2019] (1m) A light body and a heavy body have equal kinetic energies, which one has greater mome
+  aneesh-u05-ch06-q7 p33 [March 2019] (1+2+1m) Power is the rate at which work is done. a) Express power in terms of force and veloc
+  aneesh-u05-ch06-q8 p33 [March 2019] (1m) Write any two properties of conservative force.
+  aneesh-u05-ch06-q9 p33 [Improvement 2018] (1+1+1m) Select the CORRECT alternative. a. When a conservative force does positive work on a 
+  aneesh-u05-ch06-q10 p34 [Improvement 2018] (1+2m) A car and a truck have the same kinetic energies at a certain instant while they are 
+  aneesh-u05-ch06-q11 p34 [March 2018] (2m) Write the work done in each of the following cases as zero, positive or negative. a. 
+  aneesh-u05-ch06-q12 p34 [Improvement 2017] (2+3m) The total mechanical energy of the system is conserved, if the forces doing work on i
+  aneesh-u05-ch06-q13 p34 [March 2017] (1+3+1m) "Energy of a body is defined as its capacity of doing work". a. The energy possessed 
+  aneesh-u05-ch06-q14 p34 [Improvement 2016] (1+2+1m) a) State the work energy theorem. b) Show that the potential energy of a body is comp
+  aneesh-u05-ch06-q15 p34 [March 2016] (2+2m) Force is required to lift a body from the ground to a height h and work is measured a
+  aneesh-u05-ch06-q16 p35 [Improvement 2015] (1+2+2m) The figure shows a body of mass m placed at a height h. A, B and C are the three poin
+  aneesh-u05-ch06-q17 p35 [NoTag] (1+2+2m) The scalar product of force and displacement gives work. It can be negative, zero or 
+  aneesh-u05-ch06-q18 p35 [March 2015] (1+2+2m) Several such as billiards, marbles, or caroms involve collisions. a) When two object 
+  aneesh-u05-ch06-q19 p35 [Improvement 2014] (3m) Below figure represents two point masses, m 1 and m 2 approaching each other with spe
+  aneesh-u05-ch06-q20 p36 [March 2014] (1+1+1+2m) From the table given below: a) Draw the force - displacement graph. b) How can you fi
+  aneesh-u05-ch06-q21 p36 [Improvement 2013] (1+2+3m) A car is moving with a constant speed on straight line a) What is the network done by
+  aneesh-u05-ch06-q22 p36 [March 2013] (Unprinted) Fill in the blanks.
+  aneesh-u05-ch06-q23 p36 [March 2013] (Unprinted) a) State and explain the work done in the following situations: i) A person carrying 
+  aneesh-u05-ch06-q24 p37 [Improvement 2012] (Unprinted) a) State and prove that the law of conservation of energy for a freely falling body. 
+  aneesh-u05-ch06-q25 p37 [March 2012] (Unprinted) Fill in the blanks:
+  aneesh-u05-ch06-q26 p37 [March 2012] (Unprinted) Work is required to lift a body through a height from the ground. a) Calculate the wo
+  aneesh-u05-ch06-q27 p37 [Improvement 2011] (Unprinted) A force is required to do work. The work done by a force is the product of displaceme
+  aneesh-u05-ch06-q28 p37 [Improvement 2011] (Unprinted) Consider a body falling freely through the atmosphere. Neglecting the air resistance 
+  aneesh-u05-ch06-q29 p37 [March 2011] (Unprinted) Ramesh lifts a body of mass 'm' to a height 'h' near the surface of the earth in a ti
+  aneesh-u05-ch06-q30 p37 [March 2011] (Unprinted) According to the work-energy theorem, work done by a force on a body is equal to chan
+  aneesh-u05-ch06-q31 p38 [Improvement 2010] (Unprinted) A ball moves along a circle under the influence of centripetal force. a) What is the 
+  aneesh-u05-ch06-q32 p38 [March 2010] (Unprinted) Collision between two particles need not be the physical contact of two particles as 
+  aneesh-u05-ch06-q33 p38 [March 2010] (Unprinted) Work is related to force and displacement over which it acts. a) A man tries to pull 
+  aneesh-u05-ch06-q34 p38 [Improvement 2009] (Unprinted) a) State work-energy theorem. b) Prove work-energy principle for a particle moving wi
+  aneesh-u05-ch06-q35 p38 [March 2009] (Unprinted) Work is required to be done to lift a body from the ground. Let the body be dropped f
+  kamil-u05-pyq-q01-01 p06 [March 2020] (Unprinted) a) b) c) d) Find out the sign of work done in the following cases : Work done by a ma
+  kamil-u05-pyq-q02-02 p06 [Improvement 2020] (Unprinted) Two bodies of masses m1 ad m2 have the same linear momentum . What is the ratio of th
+  kamil-u05-pyq-q03-03 p06 [Improvement 2020] (Unprinted) An object is dropped from a height as shown in below. Shaow that total energy is cons
+  kamil-u05-pyq-q04-04 p06 [Improvement 2020] (Unprinted) a) b) Write whether the work done in the following cases is positive, negative or zer
+  kamil-u05-pyq-q05-05 p07 [Improvement 2021] (Unprinted) A light body and a heavy body have equal momentum. Which one has greater kinetic ener
+  kamil-u05-pyq-q06-06 p07 [March 2022] (Unprinted) Draw the variation of kinetic energy and potential energy of a freely falling body, w
+  kamil-u05-pyq-q07-07 p07 [March 2022] (Unprinted) a) b) c) What is meant by work done by a force Write down any two conditions in which
+  kamil-u05-pyq-q08-08 p07 [Improvement 2022] (Unprinted) a) b) Choose the correct option : The spring force is a conservative/non conservative
+  kamil-u05-pyq-q09-09 p07 [March 2023] (Unprinted) a) b) A car and a lorry have equal kinetic energy, which one will have greater moment
+  kamil-u05-pyq-q10-10 p07 [March 2024] (Unprinted) a) b) State Work Energy Theorem What is a collision? Explain its different types 2 2
+  kamil-u05-pyq-q11-11 p07 [March 2025] (Unprinted) Differentiate between elastic and inelastic collision. 2
+  kamil-u05-pyq-q12-12 p07 [March 2025] (Unprinted) a) b) Illustrate the conservation of mechanical energy for a ball of mass m dropped f
+  kamil-u05-pyq-q13-13 p07 [March 2026] (Unprinted) Differentiate between conservative and non-conservative forces. Give ONE example for 
+
+UNIT 06 System of Particles and Rotational Motion — Aneesh=39, Saju=20(new:0), KamilPYQ=22(+6extra), APT=16, March21-24=10, HSPTA=75, APTNum=14
+  aneesh-u06-ch07-q1 p39 [Improvement 2020] (2m) Fill in the blanks :
+  aneesh-u06-ch07-q2 p39 [Improvement 2020] (1m) In pure rotational motion every particle of the body has the same angular velocity at
+  aneesh-u06-ch07-q3 p39 [Improvement 2020] (2+1+1m) (a) Show that⃗τ=d⃗L dt for rotational motion. (b) State the law of conservation of an
+  aneesh-u06-ch07-q4 p39 [March 2020] (1m) The rotational analogue of force is ............ (a) energy (b) work (c) inertia (d) 
+  aneesh-u06-ch07-q5 p39 [March 2020] (2m) A cord of negligible mass is wound round the rim of a flywheel mounted on a horizonta
+  aneesh-u06-ch07-q6 p40 [March 2020] (4m) State theorem of perpendicular axes on moment of inertia. Derive an expression to fin
+  aneesh-u06-ch07-q7 p40 [Improvement 2019] (1m) The rotational analogue of mass is called............
+  aneesh-u06-ch07-q8 p40 [Improvement 2019] (2m) The moment of inertia of a thin rod of mass M and length l about an axis perpendicula
+  aneesh-u06-ch07-q9 p40 [Improvement 2019] (3m) A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad. s -
+  aneesh-u06-ch07-q10 p40 [March 2019] (1+2+1m) Starting from rest, a solid sphere rolls down an inclined plane of vertical height h 
+  aneesh-u06-ch07-q11 p40 [March 2019] (2m) Match the following
+  aneesh-u06-ch07-q12 p41 [Improvement 2018] (2+1m) A solid sphere of mass m and radius, R starts from rest and rolls down along an incli
+  aneesh-u06-ch07-q13 p41 [Improvement 2018] (1+2m) A girl rotates on a swivel chair as shown below. a. What happens to her angular speed
+  aneesh-u06-ch07-q14 p41 [March 2018] (1m) State the theorem of parallel axes on a moment of inertia
+  aneesh-u06-ch07-q15 p41 [March 2018] (1+2+2m) a. Write the equation connecting torque with force. b. A meter stick is balanced at i
+  aneesh-u06-ch07-q16 p41 [Improvement 2017] (2+2+1m) A ring of mass M and radius R rolls over a horizontal surface. a) Find the moment of 
+  aneesh-u06-ch07-q17 p42 [March 2017] (1m) The demonstration of conservation of angular momentum is schematically shown in the f
+  aneesh-u06-ch07-q18 p42 [March 2017] (1+4m) The angular momentum of a particle is the rotational analogue of its linear momentum.
+  aneesh-u06-ch07-q19 p42 [March 2017] (1+4m) Moment of inertia in rotational motion is analogous to mass in linear motion. a. The 
+  aneesh-u06-ch07-q20 p43 [Improvement 2016] (1+3+1m) a) Classical dancers bring their hands closer to their body to rotate faster. Name th
+  aneesh-u06-ch07-q21 p43 [Improvement 2016] (1+3+1m) Moment of inertia about a diameter of a ring is I0 = MR 2 2 a) Name the theorem that 
+  aneesh-u06-ch07-q22 p43 [March 2016] (1+3+1m) The rotational analogue of force is moment of force, also called torque. a) The turni
+  aneesh-u06-ch07-q23 p43 [Improvement 2015] (4+1m) a) State perpendicular axis theorem. Use this theorem to find the moment of inertia o
+  aneesh-u06-ch07-q24 p43 [Improvement 2015] (4+1m) a) Derive the mathematical relation between angular momentum and torque. State the la
+  aneesh-u06-ch07-q25 p44 [March 2015] (1+1+2m) Moment of inertia is the rotational analogue of mass in linear dynamics. Write the eq
+  aneesh-u06-ch07-q26 p44 [Improvement 2014] (1+2m) Moments of inertia of a ring about an axis passing through the centre is MR 2 . The m
+  aneesh-u06-ch07-q27 p44 [March 2014] (1+2+2m) Moment of inertia is the analogue of mass in rotational motion. But unlike mass; it i
+  aneesh-u06-ch07-q28 p44 [Improvement 2013] (1+2+2m) A thin circular ring is rotating about an axis. a) State the theorem which will help 
+  aneesh-u06-ch07-q29 p44 [March 2013] (Unprinted) In an experiment with a bicycle rim, keeping the ring in the vertical position with b
+  aneesh-u06-ch07-q30 p45 [Improvement 2012] (Unprinted) A solid sphere of mass 'm' and radius 'r' starts from rest and rolls down along an in
+  aneesh-u06-ch07-q31 p45 [March 2012] (Unprinted) Rotational inertia is the tendency of a rotating body to resist any change in its sta
+  aneesh-u06-ch07-q32 p45 [Improvement 2011] (Unprinted) Moment of inertia plays the same roll in rotational motion as mass in linear motion. 
+  aneesh-u06-ch07-q33 p46 [March 2011] (Unprinted) a) A body rolls over a horizontal, smooth surface without slipping with a translation
+  aneesh-u06-ch07-q34 p46 [Improvement 2010] (Unprinted) The moment of inertia of a uniform thin circular disc about a diametric axis of the d
+  aneesh-u06-ch07-q35 p46 [March 2010] (Unprinted) In a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long c
+  aneesh-u06-ch07-q36 p46 [March 2010] (Unprinted) Remya stands at the centre of a turn- table with her two arms outstretched. The table
+  aneesh-u06-ch07-q37 p47 [Improvement 2009] (Unprinted) a) Moment of inertia of a particle is a measure of its rotational inertia. The moment
+  aneesh-u06-ch07-q38 p47 [Improvement 2009] (Unprinted) a) Explain the term radius of gyration of a body. b) If the acceleration of a rolling
+  aneesh-u06-ch07-q39 p47 [March 2009] (Unprinted) A solid sphere, a ring and a circular disc of identical radii are rolling down an inc
+  kamil-u06-pyq-q01-01 p08 [March 2020] (1m) The rotational analogue of force is (a) energy (b) work (c) inertia (d) torque
+  kamil-u06-pyq-q02-02 p08 [March 2020] (Unprinted) A cord of negligible mass is round the rim of a fly wheel mounted on a horizontal axl
+  kamil-u06-pyq-q03-03 p08 [Improvement 2020] (1m) In pure rotational motion every particle of the body has the same angular velocity at
+  kamil-u06-pyq-q04-04 p08 [Improvement 2020] (2m) Body Axis Moment of inertia Circular disc radius R Perpendicular to disc at centre ..
+  kamil-u06-pyq-q05-05 p08 [Improvement 2020] (2+1+1m) (a) Show that⃗ τ=d⃗L dt for rotational motion (b) State the law of conservation of mo
+  kamil-u06-pyq-q06-06 p08 [Improvement 2021] (1m) What is the analogue of mass in rotational motion ?
+  kamil-u06-pyq-q07-07 p08 [Improvement 2021] (2m) Define angular velocity. Write the equation showing its relation with linear velocity
+  kamil-u06-pyq-q08-08 p08 [Improvement 2021] (2m) What are the factors on which the moment of inertia of a rigid body depends ?
+  kamil-u06-pyq-q09-09 p08 [March 2022] (2m) The angular speed of a rotating body changes from ω1to ω2 without applying an externa
+  kamil-u06-pyq-q10-10 p08 [March 2022] (2m) Calculate the duration of a day when Earth shrinks to 1/8 of its initial volume. (sub
+  kamil-u06-pyq-q11-11 p08 [March 2022] (3m) Angular momentum of a rotating body is⃗ L=⃗r X⃗P .Using this relation arrive d⃗L dt =
+  kamil-u06-pyq-q12-12 p08 [Improvement 2022] (2+3m) (a) What are the analogue of mass and force in rotational motion ? (b) Derive an expr
+  kamil-u06-pyq-q13-13 p08 [Improvement 2023] (2m) What are the factors affecting moment of inertia of an object ?
+  kamil-u06-pyq-q14-14 p09 [March 2023] (1+2+2m) (a) State the law of conservation of angular momentum. (b) Based on law of conservati
+  kamil-u06-pyq-q15-15 p09 [March 2024] (1m) The moment of inertia of a disc about an axis passing through the centre and perpendi
+  kamil-u06-pyq-q16-16 p09 [March 2024] (Unprinted) (a) State and explain : (i) Torque (ii) Angular momentum (b) Write the relation betwe
+  kamil-u06-pyq-q17-17 p09 [March 2025] (Unprinted) (a) In rotation of a rigid body about a fixed axis, every particle of the body has sa
+  kamil-u06-pyq-q18-18 p09 [March 2025] (Unprinted) (a) Write the expression for the kinetic energy of a rotating body. (b) A solid cylin
+  kamil-u06-pyq-q19-19 p09 [March 2026] (Unprinted) For which of the following shapes, the centre of mass does not lie on the body : (a)P
+  kamil-u06-pyq-q20-20 p09 [March 2026] (Unprinted) What is moment of inertia of a body? Name the factors on which moment of inertia of a
+  kamil-u06-pyq-q21-21 p09 [March 2026] (Unprinted) (a)State and prove law of conservation of angular momentum. (b)What happens when the 
+  kamil-u06-pyq-q22-22 p09 [March 2026] (Unprinted) (a)Define acceleration due to gravity at a place. (b)Obtain the value of acceleration
+
+UNIT 07 Gravitation — Aneesh=43, Saju=25(new:2), KamilPYQ=20(+4extra), APT=17, March21-24=10, HSPTA=57, APTNum=13
+  aneesh-u07-ch08-q1 p47 [Improvement 2020] (2m) State Kepler's Law of orbits and Law of periods.
+  aneesh-u07-ch08-q2 p47 [Improvement 2020] (3+1+1m) The minimum speed with which an object is projected such that it permanently escapes 
+  aneesh-u07-ch08-q3 p48 [March 2020] (2m) The escape speed of an object from the earth is 11.2 km/s. (a) Define escape speed of
+  aneesh-u07-ch08-q4 p48 [March 2020] (3+2m) (a) Choose the correct alternative : (i) Acceleration due to gravity increases/decrea
+  aneesh-u07-ch08-q5 p48 [Improvement 2019] (2m) Derive an expression for the variation of g with height (h) above the surface of the 
+  aneesh-u07-ch08-q6 p48 [Improvement 2019] (1+2+1m) Kepler formulated three laws of planetory motion. (a) State the Kepler's law of perio
+  aneesh-u07-ch08-q7 p48 [March 2019] (1+2+1m) Earth satellites are objects which revolve around the earth. a) Time period of a geos
+  aneesh-u07-ch08-q8 p48 [March 2019] (2m) Derive an expression for escape speed from a planet.
+  aneesh-u07-ch08-q9 p48 [Improvement 2018] (1m) Three objects with a mass of 40 kg each are placed in a straight line 50 cm apart. Wh
+  aneesh-u07-ch08-q10 p48 [Improvement 2018] (1+3+1m) Satellites are objects which revolve around the earth. a. The direction of revolution
+  aneesh-u07-ch08-q11 p49 [March 2018] (1m) If the zero of potential energy is at infinity, the total energy of an orbiting satel
+  aneesh-u07-ch08-q12 p49 [March 2018] (2m) Derive an expression for the escapes velocity of an object from the surface of a plan
+  aneesh-u07-ch08-q13 p49 [March 2018] (2+1m) Acceleration due to gravity decreases with depth. a. Prove the above statement by der
+  aneesh-u07-ch08-q14 p49 [Improvement 2017] (4m) The value of acceleration due to gravity (g) is same for all objects at a given place
+  aneesh-u07-ch08-q15 p49 [Improvement 2017] (4m) What is gravitational potential energy? Derive an expression for the gravitational po
+  aneesh-u07-ch08-q16 p49 [Improvement 2017] (1m) The maximum value of gravitational potential is....... a) one b) zero c) between one 
+  aneesh-u07-ch08-q17 p49 [March 2017] (1+3m) a. The escape speed from the surface of the earth is given by .......................
+  aneesh-u07-ch08-q18 p49 [Improvement 2016] (1+2+2m) a) State Kepler's second law of planetary motion. (Law of areas). b) Derive an equati
+  aneesh-u07-ch08-q19 p50 [March 2016] (2+2+1m) The acceleration due to gravity may vary with altitude and depth. a) Arrive at an exp
+  aneesh-u07-ch08-q20 p50 [March 2016] (1+2+2m) For a particle to overcome the gravitational pull of earth, it is projected with a mi
+  aneesh-u07-ch08-q21 p50 [Improvement 2015] (1+2+2m) For a body to leave from earth's gravitational field, it should be projected with a m
+  aneesh-u07-ch08-q22 p50 [March 2015] (2+2+1m) Our earth has several artificial satellites. But the moon is the only natural satelli
+  aneesh-u07-ch08-q23 p50 [Improvement 2014] (3m) Match the following
+  aneesh-u07-ch08-q24 p50 [Improvement 2014] (2+1+1m) The velocity of a satellite in its orbit is called orbital velocity. a) Find the rela
+  aneesh-u07-ch08-q25 p51 [March 2014] (1+1m) Choose the correct alternative. a) Escape velocity is independent of the mass of the 
+  aneesh-u07-ch08-q26 p51 [March 2014] (1+2+1m) Earth satellites are objects which revolve around the earth. Consider a satellite at 
+  aneesh-u07-ch08-q27 p51 [March 2014] (1+2+1m) The value of acceleration due to gravity is maximum on the surface of the earth. a) W
+  aneesh-u07-ch08-q28 p51 [Improvement 2013] (1+2+2+1m) For a particle to leave from the earth's field, it should be projected with a minimum
+  aneesh-u07-ch08-q29 p51 [Improvement 2013] (1+3+2m) The acceleration due to gravity (g) on the surface of the earth is 9.8m/s 2 a) Define
+  aneesh-u07-ch08-q30 p51 [March 2013] (Unprinted) The escape speed for an object from the earth is 11.2 km/s. a) What is mean by escape
+  aneesh-u07-ch08-q31 p52 [March 2013] (Unprinted) The acceleration due to gravity (g) on the surface of the earth is 9.8 m/s 2 . a) Def
+  aneesh-u07-ch08-q32 p52 [Improvement 2012] (Unprinted) Match the following:
+  aneesh-u07-ch08-q33 p52 [Improvement 2012] (Unprinted) Nowadays we are familiar with satellites. a) Name any two satellites. b) Differentiat
+  aneesh-u07-ch08-q34 p52 [March 2012] (Unprinted) a) The value of acceleration due to gravity is maximum at the................. i. Pol
+  aneesh-u07-ch08-q35 p52 [Improvement 2011] (Unprinted) Imagine a point mass 'm' maintained at the centre of a shell of uniform density havin
+  aneesh-u07-ch08-q36 p52 [Improvement 2011] (1+2m) The acceleration of a body due to the force exerted by earth on it is known as accele
+  aneesh-u07-ch08-q37 p53 [March 2011] (Unprinted) A person in an artificial satellite of the earth experiences weightlessness The moon 
+  aneesh-u07-ch08-q39 p53 [March 2011] (Unprinted) The earth revolves around the sun in an elliptical orbit. The closet approach of the 
+  aneesh-u07-ch08-q40 p53 [Improvement 2010] (Unprinted) Weight of a body is the force of gravitational attraction experienced by it. It is eq
+  aneesh-u07-ch08-q41 p53 [March 2010] (Unprinted) There are different types of forces in nature. We learnt their effects and applicatio
+  aneesh-u07-ch08-q42 p53 [Improvement 2009] (Unprinted) a) The minimum velocity with which a body is to be projected so that it never returns
+  aneesh-u07-ch08-q43 p53 [Improvement 2009] (Unprinted) a) What will happen to acceleration due to gravity i. If the earth stops rotating ii.
+  aneesh-u07-ch08-q44 p54 [March 2009] (Unprinted) When we throw a stone into the air, it comes back to the earth. But when we increase 
+  kamil-u07-pyq-q01-01 p06 [March 2020] (2m) The escape speed of an object from the earth is 11.2 km/s. (a) Define escape speed of
+  kamil-u07-pyq-q02-02 p06 [March 2020] (3+2m) (a) Choose the correct alternative : (i)Acceleration due to gravity increases/decreas
+  kamil-u07-pyq-q03-03 p06 [Improvement 2020] (2m) State Kepler's law of orbits and law of periods
+  kamil-u07-pyq-q04-04 p06 [Improvement 2020, Improvement 2021, Improvement 2022] (3+1m) The minimum speed with which an object is projected such that it permanently escapes 
+  kamil-u07-pyq-q05-05 p06 [Improvement 2021] (2m) State Newton's Universal Law of Gravitation.
+  kamil-u07-pyq-q06-06 p06 [Improvement 2021] (2m) Derive an expression for acceleration due to gravity at any point above the surface o
+  kamil-u07-pyq-q07-07 p06 [Improvement 2021, March 2022] (2+3m) (a) Write the unit and dimensional formula of gravitational constant. (b) Derive an e
+  kamil-u07-pyq-q08-08 p06 [March 2022] (1m) Write the value of escape velocity of an object from the surface of moon.
+  kamil-u07-pyq-q09-09 p06 [March 2022] (1m) What is the weight of a body at the centre of Earth ? (sub qn 4,ark)
+  kamil-u07-pyq-q10-10 p06 [March 2022] (3m) Assuming satellite orbits around a planet to be circular. Obtain expressions for orbi
+  kamil-u07-pyq-q11-11 p06 [March 2022] (Unprinted) (a) The vale of acceleration due to gravity is maximum at the -------------------- (P
+  kamil-u07-pyq-q12-12 p06 [March 2023] (1+1m) (a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. I
+  kamil-u07-pyq-q13-13 p06 [March 2023] (1+3+1m) Escape velocity from the earth for a body of mass m is 11 km/s. (a) If the body is pr
+  kamil-u07-pyq-q14-14 p06 [March 2024] (Unprinted) The dimensional formula for gravitational constant (a) M LT -2 (b) M L 2T -2 (c) M -1
+  kamil-u07-pyq-q15-15 p07 [March 2024] (Unprinted) State Kepler's laws of planetary motion
+  kamil-u07-pyq-q16-16 p07 [March 2024] (1+3m) (a) What do you mean by escape speed (b) Derive an expression for the escape speed fr
+  kamil-u07-pyq-q17-17 p07 [March 2025] (Unprinted) Acceleration due to gravity is independent of _____ . (mass of earth /mass of body)
+  kamil-u07-pyq-q18-18 p07 [March 2025] (1+3+1m) Potential energy is an energy relative to conservative force. (a) Define gravitationa
+  kamil-u07-pyq-q19-19 p07 [March 2026] (Unprinted) At the centre of Earth, the value of g is -------------
+  kamil-u07-pyq-q20-20 p07 [March 2026] (Unprinted) What is escape speed ? Obtain the relation between escape speed and orbital velocity 
+
+UNIT 08 Mechanical Properties of Solids — Aneesh=27, Saju=16(new:0), KamilPYQ=12(+6extra), APT=13, March21-24=6, HSPTA=51, APTNum=9
+  aneesh-u08-ch09-q1 p54 [Improvement 2020] (1m) For small deformations the stress and strain are proportional to each other. This is 
+  aneesh-u08-ch09-q2 p54 [Improvement 2020] (2m) A steel wire has a radius of 10 mm and a length of 1 m. A 100 kN force stretches it a
+  aneesh-u08-ch09-q3 p54 [March 2020] (1m) The Young's modulus of rubber is (a) greater than that of steel. (b) less than that o
+  aneesh-u08-ch09-q4 p54 [March 2020] (2m) Beam of different cross-sectional shapes are shown in figure. Why the beam B is using
+  aneesh-u08-ch09-q5 p54 [Improvement 2019] (1+1+1m) The stress-strain graph of two materials A and B are shown below. (a) State the law w
+  aneesh-u08-ch09-q6 p55 [March 2019] (2+1m) a) Figure shows the strain tress curve for a material. What is the young's modulus of
+  aneesh-u08-ch09-q7 p55 [Improvement 2018] (1m) The stress required to double the length of a wire of Young's modulus Y is ..........
+  aneesh-u08-ch09-q8 p55 [Improvement 2018] (2m) A steel wire of length 1.5 m and diameter 25 cm is loaded with a force of 98 N. The i
+  aneesh-u08-ch09-q9 p55 [March 2018] (1+1m) A typical stress-strain graph of a metallic wire is shown below. a. Write the name of
+  aneesh-u08-ch09-q10 p55 [Improvement 2017] (2m) The stress-strain curve of two bodies A and B are given in the figure. Which of the m
+  aneesh-u08-ch09-q11 p56 [March 2017] (Unprinted) A metal cube of side 10 cm is subjected to a shear stress 10 4 N/m 2. Calculate the r
+  aneesh-u08-ch09-q12 p56 [Improvement 2016] (1+1m) a) The ratio of shear stress to shear strain is ............... (i) Poisson's ratio (
+  aneesh-u08-ch09-q13 p56 [March 2016] (1+2m) The stress-strain graph for wires of two materials A and B are given below. a) Which 
+  aneesh-u08-ch09-q14 p56 [Improvement 2015] (2+1m) Young's moduli of three materials are given in the below table. a) What do you mean b
+  aneesh-u08-ch09-q15 p56 [March 2015] (1+1m) A rubber band can be pulled to several items its original length. a) Draw the stress-
+  aneesh-u08-ch09-q16 p56 [March 2015] (1+1m) A rigid is a body with a perfectly unchanging shape under the influence of an externa
+  aneesh-u08-ch09-q17 p57 [Improvement 2014] (1+2+2m) When a force is applied to a spring, it gets extended by an amount Δx as shown. (a) N
+  aneesh-u08-ch09-q18 p57 [March 2014] (2m) The graph below shows how the force applied to a metal wire is related to the extent 
+  aneesh-u08-ch09-q19 p58 [Improvement 2013] (1+1+1m) Stress - Strain graph of two materials is show below: a) State the law which relates 
+  aneesh-u08-ch09-q20 p58 [March 2013] (Unprinted) Hooke's law states that stress α strain. a) What is the necessary condition for the a
+  aneesh-u08-ch09-q21 p58 [Improvement 2012] (Unprinted) When a wire is stretched with a very large force it breaks. a) Represent the variatio
+  aneesh-u08-ch09-q22 p58 [March 2012] (Unprinted) When a mass is suspended on a metallic wire, the length of the wire increases slightl
+  aneesh-u08-ch09-q23 p58 [Improvement 2011] (1+2m) Elasticity is the property of a body by which it regains its original state on the re
+  aneesh-u08-ch09-q24 p59 [Improvement 2011] (2m) When the pressure on a sphere is increased by 80 atmospheres, its volume decreases by
+  aneesh-u08-ch09-q25 p59 [March 2011] (Unprinted) Elasticity is an internal property of matter. Fluids possess volume elasticity. Which
+  aneesh-u08-ch09-q26 p59 [Improvement 2010] (Unprinted) Modulus of elasticity of a material is the ratio of stress and strain. a) Young's mod
+  aneesh-u08-ch09-q27 p59 [March 2010] (Unprinted) Elasticity is the property of matter that is characterized by atomic packing. For an 
+  kamil-u08-pyq-q01-01 p05 [March 2020] (1m) The Young's modulus of rubber is (a) greater than that of steel (b) less than that of
+  kamil-u08-pyq-q02-02 p05 [March 2020] (2m) Beam of different cross-sectional shapes are shown in figure. Why the beam B is using
+  kamil-u08-pyq-q03-03 p05 [Improvement 2020] (1m) For small deformations the stress and strain are proportional to each other. This is 
+  kamil-u08-pyq-q04-04 p05 [Improvement 2020] (2m) A steel wire has a radius of 10 mm and a length 1 m . A 100 kN stretches it along its
+  kamil-u08-pyq-q05-05 p05 [Improvement 2021] (2m) State Hooke's Law.
+  kamil-u08-pyq-q06-06 p05 [NoTag] (2m) A typical stress-strain curve for a metal is given below. What is denoted by the poin
+  kamil-u08-pyq-q07-07 p05 [March 2023] (1+1+1m) (a) Which type of elasticity is involved in stretching a wire ? (b) Steel is more ela
+  kamil-u08-pyq-q08-08 p05 [March 2024] (Unprinted) Explain Young's modulus, write its unit
+  kamil-u08-pyq-q09-09 p05 [March 2025] (Unprinted) State true or false : 'The stretching of a coil determined by it's shear modulus.'
+  kamil-u08-pyq-q10-10 p05 [March 2025] (Unprinted) (a) Draw typical stress-strain graph. (b) Mark the following points on graph : (i) pr
+  kamil-u08-pyq-q11-11 p05 [March 2026] (Unprinted) Steel is more elastic than rubber. (True/False)
+  kamil-u08-pyq-q12-12 p05 [March 2026] (2+1m) (a)What is modulus of elasticity. Give its SI unit and dimensions. (b)What is an elas
+
+UNIT 09 Mechanical Properties of Fluids — Aneesh=55, Saju=34(new:2), KamilPYQ=19(+5extra), APT=19, March21-24=12, HSPTA=72, APTNum=19
+  aneesh-u09-ch10-q1 p60 [Improvement 2020] (2m) A car having mass 1350 kg is placed in a hydraulic lift. If the radius of the small p
+  aneesh-u09-ch10-q2 p60 [Improvement 2020] (3+2m) (a) Derive an expression for capillary rise of a liquid in a capillary tube. (b) Expl
+  aneesh-u09-ch10-q3 p60 [Improvement 2020] (2m) Define Terminal velocity. Write the equation for terminal velocity.
+  aneesh-u09-ch10-q4 p60 [March 2020] (1+3+1m) Consider a fluid moving in a pipe of varying cross-sectional area as shown in figure.
+  aneesh-u09-ch10-q5 p60 [March 2020] (2m) The given figure shows the principle behind the hydraulic lift. The radius of small p
+  aneesh-u09-ch10-q6 p60 [March 2020] (2m) What do you mean by capillary rise ? What is the phenomenon responsible for it ?
+  aneesh-u09-ch10-q7 p60 [Improvement 2019] (1+2+1m) When a metallic sphere falls through castor oil, its velocity become uniform, called 
+  aneesh-u09-ch10-q8 p61 [Improvement 2019] (2+3m) A fluid moving in a pipe of varying cross-sectional area is shown below. (a) What is 
+  aneesh-u09-ch10-q9 p61 [March 2019] (4+1m) a) Derive Bernoulli's equation for the stream line flow of an incompressible liquid. 
+  aneesh-u09-ch10-q10 p61 [March 2019] (1+1+2m) a) Define angle of contact. b) Water proofing agents are added to create a ......... 
+  aneesh-u09-ch10-q11 p61 [Improvement 2018] (3+1m) For a liquid-gas interface, the convex side has a high Pressure than the concave side
+  aneesh-u09-ch10-q12 p61 [Improvement 2018] (1+3+1m) The flow of an ideal fluid in a pipe of a varying cross-section is shown below. a. Wr
+  aneesh-u09-ch10-q13 p62 [March 2018] (2m) The terminal velocity of a copper ball of radius 2.0 mm falling through a tank of oil
+  aneesh-u09-ch10-q14 p62 [March 2018] (1+3+1m) a. Water rises up in a narrow tube in spite of gravity. This phenomenon is called....
+  aneesh-u09-ch10-q15 p62 [March 2018] (1+2m) A device used to lift automobiles is shown in the figure. a. Write the name of the de
+  aneesh-u09-ch10-q16 p62 [Improvement 2017] (4m) Bernoulli's principle has a large number of useful applications in our day-to-day lif
+  aneesh-u09-ch10-q17 p62 [Improvement 2017] (4m) Hairs of a paint brush do not cling together when dipped in water, but form a fine ti
+  aneesh-u09-ch10-q18 p63 [Improvement 2017] (2m) Portion P of a horizontal tube has uniform area of cross-section A and that of portio
+  aneesh-u09-ch10-q19 p63 [March 2017] (2m) Draw the schematic diagram of a hydraulic lift. Give its working principle.
+  aneesh-u09-ch10-q20 p63 [March 2017] (4+1m) A region of streamline flow of an incompressible fluid is shown in the figure. a. By 
+  aneesh-u09-ch10-q21 p63 [March 2017] (4+1m) Schematic diagram of capillary rise in a narrow tube is shown in the figure. a. Arriv
+  aneesh-u09-ch10-q22 p64 [Improvement 2016] (1+4+2m) Consider the flow of a liquid through a pipe of varying cross section. a) Write the e
+  aneesh-u09-ch10-q23 p64 [NoTag] (1+4+2m) Surface tension is a property of liquids and it causes capillary rise in small tubes.
+  aneesh-u09-ch10-q24 p64 [March 2016] (4+2m) In case of fluids law of conservation of energy can be explained with Bernoulli's pri
+  aneesh-u09-ch10-q25 p64 [March 2016] (4+2m) Viscosity is the frictional force in fluids. a) When a small metal ball is falling th
+  aneesh-u09-ch10-q26 p64 [Improvement 2015] (4+2m) a) State and prove Bernoulli's theorem. b) A steady flow of nonviscous liquids are sh
+  aneesh-u09-ch10-q27 p64 [Improvement 2015] (4+2m) a) What is the SI unit of pressure? Derive a mathematical expression for excess press
+  aneesh-u09-ch10-q28 p64 [March 2015] (1+3+2m) The pressure of the atmosphere at any point is the weight of the air column of a unit
+  aneesh-u09-ch10-q29 p65 [March 2015] (1+3+2m) The antiseptic used for cuts and wounds in human flesh have low surface tension. Due 
+  aneesh-u09-ch10-q30 p65 [Improvement 2014] (1+3m) Law of conservation of energy is a universal law for all states of matter. a) Which t
+  aneesh-u09-ch10-q31 p65 [Improvement 2014] (Unprinted) A liquid surface behaves like a stretched elastic membrane. a) Name the liquid proper
+  aneesh-u09-ch10-q32 p65 [March 2014] (1m) Fill in the blanks. Venturimeter : Bernoulli's theorem Hydraulic lift : .............
+  aneesh-u09-ch10-q33 p65 [March 2014] (1+3+1m) The viscous force exists when there is a relative motion between the layers of the fl
+  aneesh-u09-ch10-q34 p66 [March 2014] (1+3+1m) There is always an excess of pressure inside drops and bubbles. a) State true or fals
+  aneesh-u09-ch10-q35 p66 [Improvement 2013] (1m) Pick the odd one out from the following a) Atomiser b) Hydraulic Lift c) Venturimeter
+  aneesh-u09-ch10-q36 p66 [Improvement 2013] (1+1+3m) (a) When air is blown in between the two balls, will they attract or repel? (b) State
+  aneesh-u09-ch10-q37 p67 [Improvement 2013] (1+3+1m) When a thin tube is dipped in water, water rises in the tube through a height 'h'. a)
+  aneesh-u09-ch10-q38 p67 [March 2013] (Unprinted) A small water drop placed on a lotus leaf is spherical in shape. a) Define surface te
+  aneesh-u09-ch10-q39 p67 [March 2013] (Unprinted) Three vessels of different shapes are filled with water to the same height 'h' and th
+  aneesh-u09-ch10-q40 p67 [March 2013] (Unprinted) The flow of an ideal fluid in a pipe of varying cross section is shown. a) Differenti
+  aneesh-u09-ch10-q41 p68 [Improvement 2012] (Unprinted) Surface Tension changes with temperature. a) Hot soup is tastier than cold one. Why? 
+  aneesh-u09-ch10-q42 p68 [NoTag] (Unprinted) a) Is pressure in a liquid, scalar or vector. b) State the law associated with liquid
+  aneesh-u09-ch10-q43 p68 [March 2012] (Unprinted) Match the following:
+  aneesh-u09-ch10-q44 p68 [March 2012] (Unprinted) Raindrops falling due to gravity do not acquire high velocity. a) Define the velocity
+  aneesh-u09-ch10-q45 p68 [NoTag] (1+2m) The rise or fall of a liquid against gravitational force through fine tubes is known 
+  aneesh-u09-ch10-q46 p68 [Improvement 2011] (1+2m) When we below between two light balls suspended nearby they approach each other. Why?
+  aneesh-u09-ch10-q47 p69 [March 2011] (Unprinted) A solid sphere falling through a viscous medium attains a constant velocity called te
+  aneesh-u09-ch10-q48 p69 [March 2011] (Unprinted) a) Hydraulic lift is a device used to lift heavy loads. State the principle behind th
+  aneesh-u09-ch10-q49 p69 [Improvement 2010] (Unprinted) Water does not wet the feathers of ducks. A physical quantity called angle of contact
+  aneesh-u09-ch10-q50 p69 [Improvement 2010] (Unprinted) If air is blown through the space between two discs BC and E shown in the figure, the
+  aneesh-u09-ch10-q51 p69 [March 2010] (Unprinted) Match the following.
+  aneesh-u09-ch10-q52 p70 [March 2010] (Unprinted) Washing with water doesn't remove grease stains from clothes but addition of detergen
+  aneesh-u09-ch10-q53 p70 [Improvement 2009] (Unprinted) a) Explain the terms surface tension and surface energy. b) Show that surface tension
+  aneesh-u09-ch10-q54 p70 [Improvement 2009] (Unprinted) Mercury barometer is a device used to measure the atmospheric pressure. a) If a stude
+  aneesh-u09-ch10-q55 p70 [March 2009] (Unprinted) Rain drops are being accelerated while falling through the atmosphere. But they reach
+  kamil-u09-pyq-q01-01 p09 [NoTag] (2m) The given figure shows the principle behind the hydraulic lift. The radius of small p
+  kamil-u09-pyq-q02-02 p09 [March 2020] (2m) What do you mean by capillary rise ? What is the phenomenon responsible for it ?
+  kamil-u09-pyq-q03-03 p09 [March 2020, Improvement 2021, March 2022, Improvement 2022] (1+3+1+1m) Consider a fluid moving in a pipe of varying cross-sectional area as shown in figure.
+  kamil-u09-pyq-q04-04 p09 [Improvement 2020, March 2022] (2m) Define terminal velocity. Write equation for terminal velocity
+  kamil-u09-pyq-q05-05 p10 [Improvement 2020] (3m) Derive an expression for the capillary rise of a liquid in a capillary tube
+  kamil-u09-pyq-q06-06 p10 [Improvement 2021, March 2022] (4m) State Pascal's law. Explain the working of a hydraulic lift by drawing figure.
+  kamil-u09-pyq-q07-07 p10 [March 2022] (1m) Pick the correct one : When the temperature of a liquid increases, its surface tensio
+  kamil-u09-pyq-q08-08 p10 [March 2022] (1.5+2.5m) A solid sphere of radius 'r' and density 'ρ' is falling through a viscous medium of d
+  kamil-u09-pyq-q12-09 p10 [March 2022] (2+1m) (a) Differentiate between stream line and turbulent flow (b) What is meant by turbule
+  kamil-u09-pyq-q13-10 p10 [Improvement 2022] (1m) The point at which the whole mass of the body is supposed to be concentrated is calle
+  kamil-u09-pyq-q14-11 p10 [March 2023] (1+1m) (a) A drop of liquid under no external force is always spherical in shape. Why ? (b) 
+  kamil-u09-pyq-q15-12 p10 [March 2023] (2+1m) (a) 'When water flowing in a broader pipe enters into a narrow pipe, its pressure dec
+  kamil-u09-pyq-q16-13 p10 [March 2023] (1+3+1m) Due to capillary action, water will rise inside a glass tube. (a) The angle of contac
+  kamil-u09-pyq-q17-14 p10 [March 2024] (Unprinted) The excess pressure inside a bubble is ....................
+  kamil-u09-pyq-q18-15 p10 [March 2024, March 2025] (1+2+2m) (a) What is stream line flow ? (b) State Bernoulli's principle. (c) What is viscous f
+  kamil-u09-pyq-q19-16 p10 [March 2025] (1+2m) (a) The pressure at depth below the surface of a liquid open to the atmosphere is gre
+  kamil-u09-pyq-q20-17 p10 [March 2025] (2+3m) Hydraulic lift and hydraulic brakes are application of a famous law. (a) Name and Sta
+  kamil-u09-pyq-q21-18 p10 [March 2026] (Unprinted) Match the following (A) (B) (a)Surface tension (p) J/m2 (b)Surface energy (q) m (c)Pr
+  kamil-u09-pyq-q22-19 p10 [March 2026] (1+2+2m) .(a)What is capillary rise ? (b)With the help of a diagram, derive an expression for 
+

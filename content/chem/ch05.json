@@ -1,0 +1,2879 @@
+{
+  "number": 5,
+  "title": "Thermodynamics",
+  "blurb": "Thermodynamic systems, state and path functions, intensive and extensive properties, first law and expansion work, enthalpy, Hess’s law, Born–Haber cycle, entropy, and Gibbs energy — 105 board questions from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "c05-q001",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>Some properties are “state functions”. $q$ and $w$ are not state functions, but $(q + w)$ is a state function. Why?</p>",
+      "steps": [
+        "Heat ($q$) and work ($w$) depend on the path taken between two states, so they are path functions.",
+        "By the first law of thermodynamics, $q + w = \\Delta U$, the change in internal energy. Since internal energy ($U$) depends only on the initial and final states of the system, $(q + w)$ is a state function."
+      ],
+      "finalAnswer": "<p>$q + w = \\Delta U$, and internal energy change ($\\Delta U$) is a state function independent of the path followed.</p>",
+      "boardTip": "Always link $(q + w)$ explicitly to $\\Delta U$ via the first law of thermodynamics.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q002",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>What do you mean by saying that pressure is an intensive property?</p>",
+      "steps": [
+        "An intensive property is a macroscopic property whose value does not depend on the quantity or size of matter present in the system.",
+        "Dividing a gas sample at uniform pressure into two halves keeps the pressure in each half unchanged, showing that pressure is independent of the amount of matter."
+      ],
+      "finalAnswer": "<p>Pressure is independent of the amount or mass of matter present in the system, so it is an intensive property.</p>",
+      "boardTip": "Contrast intensive properties (pressure, temperature, density) with extensive properties (mass, volume, $U$, $H$, $S$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q003",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>What is the difference in internal energy of a system, if 100 kJ of energy is radiated out without doing any work?</p>",
+      "steps": [
+        "Since 100 kJ of heat energy is radiated out by the system, $q = -100$ kJ, and since no work is done, $w = 0$.",
+        "Applying the first law of thermodynamics: $\\Delta U = q + w = -100 + 0 = -100$ kJ."
+      ],
+      "finalAnswer": "<p>$\\Delta U = -100$ kJ</p>",
+      "boardTip": "Watch the IUPAC sign convention: heat lost (radiated out) by the system makes $q$ negative.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q004",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Enthalpy is a state function, so the total enthalpy change between given reactants and products depends only on the initial and final states.",
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps (it is independent of the path followed)."
+      ],
+      "finalAnswer": "<p>Hess’s law of constant heat summation states that if a reaction takes place in several steps, its standard reaction enthalpy is the sum of the standard enthalpies of the intermediate reactions into which the overall reaction may be divided at the same temperature.</p>",
+      "boardTip": "State clearly that enthalpy change is independent of the path followed between initial reactants and final products.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2009,
+        "number": 2,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>The equilibrium constant for a reaction is 5. What will be the value of ΔG°? Given that $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, $T = 300$ K.</p>",
+      "steps": [
+        "Use the relation $\\Delta G^\\circ = -2.303 RT \\log K$ with $K = 5$, $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 300$ K.",
+        "Substitute the values: $\\Delta G^\\circ = -2.303 \\times 8.314 \\times 300 \\times \\log 5 \\approx -2.303 \\times 8.314 \\times 300 \\times 0.6990 = -4014.98$ J mol<sup>−1</sup> $\\approx -4.015$ kJ mol<sup>−1</sup> (or $-4.01$ kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔG° = −4015 J mol<sup>−1</sup> ≈ −4.01 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Keep units consistent: $R$ in J K<sup>−1</sup> mol<sup>−1</sup> gives ΔG° in J mol<sup>−1</sup>, then divide by 1000 for kJ mol<sup>−1</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2009,
+        "number": 2,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q006",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>A system in thermodynamics refers to that part of the universe in which observations are made. What do you mean by an isolated system? Give an example.</p>",
+      "steps": [
+        "A thermodynamic system is classified by whether energy and matter can cross its boundary with the surroundings.",
+        "An isolated system is one that can exchange neither energy nor matter with the surroundings, such as hot water or tea kept in a closed, well-insulated thermos flask."
+      ],
+      "finalAnswer": "<p>An isolated system cannot exchange either energy or matter with its surroundings (e.g., hot water in a sealed thermos flask).</p>",
+      "boardTip": "Remember the three system types: open (both matter and energy), closed (energy only), and isolated (neither).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q007",
+      "marks": "3",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Distinguish between intensive and extensive properties. Give two examples for each.</p>",
+      "steps": [
+        "Extensive properties depend on the quantity or size of matter present in the system (for example, mass and volume, as well as internal energy $U$, enthalpy $H$, and entropy $S$).",
+        "Intensive properties do not depend on the quantity or size of matter present in the system (for example, temperature and pressure, as well as density and molar volume)."
+      ],
+      "finalAnswer": "<p><strong>Extensive properties</strong> depend on the amount of matter present (e.g., mass, volume). <strong>Intensive properties</strong> are independent of the amount of matter present (e.g., temperature, pressure).</p>",
+      "boardTip": "For 3 marks, state the definition of both terms clearly and give at least two distinct examples of each.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q008",
+      "marks": "1",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c05-t07"
+      ],
+      "question": "<p>Lattice enthalpy of an ionic salt is a factor that determines its stability. Define the lattice enthalpy.</p>",
+      "steps": [
+        "Lattice enthalpy measures the strength of electrostatic attraction holding oppositely charged ions in an ionic crystal.",
+        "It is defined as the enthalpy change when one mole of an ionic compound dissociates completely into its gaseous ions (or equivalently, the heat evolved when one mole of an ionic solid is formed from its gaseous ions)."
+      ],
+      "finalAnswer": "<p>Lattice enthalpy of an ionic compound is the enthalpy change that occurs when one mole of the ionic compound dissociates into its constituent ions in the gaseous state.</p>",
+      "boardTip": "Always specify “one mole of an ionic compound” and “gaseous ions” in the definition.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2010,
+        "number": 4,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q009",
+      "marks": "3",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c05-t07"
+      ],
+      "question": "<p>Draw the Born-Haber cycle for the calculation of lattice enthalpy of the ionic crystal NaCl.</p>",
+      "steps": [
+        "Represent the direct formation of solid sodium chloride: Na(s) + ½ Cl<sub>2</sub>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) with standard enthalpy of formation Δ<sub>f</sub>H°.",
+        "Break the formation into stepwise thermochemical changes: (1) sublimation Na(s) → Na(g) (Δ<sub>sub</sub>H°), (2) ionisation Na(g) → Na<sup>+</sup>(g) + e<sup>−</sup> (Δ<sub>i</sub>H°), (3) bond dissociation ½ Cl<sub>2</sub>(g) → Cl(g) (½ Δ<sub>bond</sub>H°), and (4) electron gain Cl(g) + e<sup>−</sup> → Cl<sup>−</sup>(g) (Δ<sub>eg</sub>H°).",
+        "Complete the cycle by combining gaseous ions Na<sup>+</sup>(g) + Cl<sup>−</sup>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) (enthalpy −Δ<sub>lattice</sub>H°, or +Δ<sub>lattice</sub>H° for crystal dissociation). By Hess’s law, Δ<sub>f</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>lattice</sub>H°."
+      ],
+      "finalAnswer": "<p>Born–Haber cycle for NaCl:</p><table class=\"data-table\"><thead><tr><th>Step</th><th>Process</th><th>Enthalpy term</th></tr></thead><tbody><tr><td>Direct</td><td>Na(s) + ½ Cl<sub>2</sub>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s)</td><td>Δ<sub>f</sub>H°</td></tr><tr><td>1</td><td>Na(s) → Na(g)</td><td>Δ<sub>sub</sub>H°</td></tr><tr><td>2</td><td>Na(g) → Na<sup>+</sup>(g) + e<sup>−</sup></td><td>Δ<sub>i</sub>H°</td></tr><tr><td>3</td><td>½ Cl<sub>2</sub>(g) → Cl(g)</td><td>½ Δ<sub>bond</sub>H°</td></tr><tr><td>4</td><td>Cl(g) + e<sup>−</sup> → Cl<sup>−</sup>(g)</td><td>Δ<sub>eg</sub>H°</td></tr><tr><td>5</td><td>Na<sup>+</sup>(g) + Cl<sup>−</sup>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s)</td><td>−Δ<sub>lattice</sub>H° (lattice formation)</td></tr></tbody></table><p>Hence Δ<sub>lattice</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>f</sub>H°.</p>",
+      "boardTip": "Don’t forget the factor of ½ for Cl<sub>2</sub> bond dissociation enthalpy since 1 mole of NaCl needs only 1 mole of Cl atoms.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2010,
+        "number": 4,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q010",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>The spontaneity of a process is expressed in terms of a change in Gibbs energy. What is meant by change in Gibbs energy of a system?</p>",
+      "steps": [
+        "Gibbs energy ($G = H - TS$) is a thermodynamic state function whose change at constant temperature and pressure equals $\\Delta G = G_2 - G_1$.",
+        "The decrease in Gibbs energy ($-\\Delta G$) represents the maximum amount of available energy (net non-expansion work) that can be converted into useful work."
+      ],
+      "finalAnswer": "<p>Change in Gibbs energy ($\\Delta G = G_2 - G_1$) represents the net energy available to do useful non-expansion work at constant temperature and pressure.</p>",
+      "boardTip": "Note both the state-function expression $\\Delta G = G_2 - G_1$ and its physical meaning as available useful work.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q011",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>How is change in Gibbs energy related to the enthalpy and entropy of a system?</p>",
+      "steps": [
+        "Gibbs energy is defined as $G = H - TS$.",
+        "At constant temperature $T$, taking changes gives the Gibbs equation $\\Delta G = \\Delta H - T\\Delta S$."
+      ],
+      "finalAnswer": "<p>$\\Delta G = \\Delta H - T\\Delta S$</p>",
+      "boardTip": "Remember the temperature $T$ is in Kelvin and multiplies $\\Delta S$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q012",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>How is change in Gibbs energy useful in predicting the feasibility of a process?</p>",
+      "steps": [
+        "At constant temperature and pressure, the sign of $\\Delta G$ determines the direction and spontaneity of a process.",
+        "If $\\Delta G &lt; 0$ (negative), the process is spontaneous (feasible); if $\\Delta G &gt; 0$ (positive), it is non-spontaneous; if $\\Delta G = 0$, the system is at equilibrium."
+      ],
+      "finalAnswer": "<p>For a process at constant $T$ and $P$: $\\Delta G &lt; 0$ indicates a spontaneous (feasible) process, $\\Delta G &gt; 0$ indicates a non-spontaneous process, and $\\Delta G = 0$ indicates equilibrium.</p>",
+      "boardTip": "State all three conditions ($\\Delta G &lt; 0$, $\\Delta G &gt; 0$, and $\\Delta G = 0$) to secure full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q013",
+      "marks": "2",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>A spontaneous process is an irreversible process and may only be reversed by some external agency. Decrease in enthalpy is the only criterion for spontaneity. Do you agree? Why?</p>",
+      "steps": [
+        "No, decrease in enthalpy ($\\Delta H &lt; 0$) is not the sole criterion for spontaneity.",
+        "Several endothermic processes (such as dissolution of NH<sub>4</sub>Cl in water or evaporation of water) have $\\Delta H &gt; 0$ yet occur spontaneously because entropy increases ($\\Delta S &gt; 0$) sufficiently to make $\\Delta G = \\Delta H - T\\Delta S &lt; 0$."
+      ],
+      "finalAnswer": "<p>No. Decrease in enthalpy alone cannot predict spontaneity; both enthalpy change ($\\Delta H$) and entropy change ($\\Delta S$) together determine spontaneity via $\\Delta G = \\Delta H - T\\Delta S &lt; 0$.</p>",
+      "boardTip": "Mention an endothermic spontaneous process (like melting of ice above 0 °C or evaporation) as a counterexample.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2011,
+        "number": 6,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q014",
+      "marks": "2",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>Calculate the work done for the reversible isothermal expansion of 1 mole of an ideal gas at 27 °C, from a volume of 10 dm<sup>3</sup> to a volume of 20 dm<sup>3</sup>.</p>",
+      "steps": [
+        "Given $n = 1$ mol, $T = 27 + 273 = 300$ K, $V_1 = 10$ dm<sup>3</sup>, $V_2 = 20$ dm<sup>3</sup>, and $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>.",
+        "For reversible isothermal expansion, $w = -2.303 nRT \\log\\left(\\frac{V_2}{V_1}\\right)$.",
+        "Substitute: $w = -2.303 \\times 1 \\times 8.314 \\times 300 \\times \\log\\left(\\frac{20}{10}\\right) = -2.303 \\times 8.314 \\times 300 \\times 0.30103 = -1729.2$ J (printed key writes $-1728.9$ J)."
+      ],
+      "finalAnswer": "<p>$w = -1729.2$ J (approximately −1.73 kJ)</p>",
+      "boardTip": "Always convert Celsius to Kelvin ($27 + 273 = 300$ K) and keep the negative sign for work of expansion.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2011,
+        "number": 6,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q015",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>Thermodynamics deals with energy changes of macroscopic systems. Consider a chemical reaction taking place in a closed insulated vessel. To which type of thermodynamic system does it belong?</p>",
+      "steps": [
+        "A closed vessel prevents the exchange of matter with the surroundings.",
+        "Being thermally insulated as well, it prevents heat exchange with the surroundings, so it is an isolated (adiabatic) system."
+      ],
+      "finalAnswer": "<p>Isolated system (or adiabatic system).</p>",
+      "boardTip": "Closed + insulated means neither matter nor heat crosses the boundary.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q016",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>State the first law of thermodynamics.</p>",
+      "steps": [
+        "The first law of thermodynamics is the law of conservation of energy applied to thermodynamic systems.",
+        "It states that energy can neither be created nor destroyed, although it may be transformed from one form to another (equivalently, the total energy of an isolated system is constant: $\\Delta U = q + w$)."
+      ],
+      "finalAnswer": "<p>Energy can neither be created nor destroyed; the total energy of an isolated system remains constant ($\\Delta U = q + w$).</p>",
+      "boardTip": "Adding the mathematical form $\\Delta U = q + w$ alongside the verbal statement strengthens your answer.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q017",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>3 mol of an ideal gas at 1.5 atm and 25 °C expands isothermally in a reversible manner to twice its original volume against an external pressure of 1 atm. Calculate the work done. ($R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>)</p>",
+      "steps": [
+        "Given $n = 3$ mol, $T = 25 + 273 = 298$ K, $V_2 / V_1 = 2$, and $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>.",
+        "Because the expansion is specified as isothermal and reversible, apply $w = -2.303 nRT \\log\\left(\\frac{V_2}{V_1}\\right)$.",
+        "Substitute: $w = -2.303 \\times 3 \\times 8.314 \\times 298 \\times \\log 2 = -2.303 \\times 3 \\times 8.314 \\times 298 \\times 0.30103 = -5152.9$ J (about −5.15 kJ)."
+      ],
+      "finalAnswer": "<p>$w = -5152.9$ J (or −5152.38 J using $\\log 2 = 0.3010$)</p>",
+      "boardTip": "Although the paper mentions an external pressure of 1 atm, the key treats “expands isothermally in a reversible manner” using $w = -2.303 nRT \\log(V_2/V_1)$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q018",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>Explain Hess’s law of constant heat summation, with an example.</p>",
+      "steps": [
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps.",
+        "For example, C(graphite) + O<sub>2</sub>(g) → CO<sub>2</sub>(g) has ΔH = −393.5 kJ mol<sup>−1</sup> in one step.",
+        "In two steps: (i) C(graphite) + ½ O<sub>2</sub>(g) → CO(g), ΔH<sub>1</sub> = −110.5 kJ mol<sup>−1</sup>; (ii) CO(g) + ½ O<sub>2</sub>(g) → CO<sub>2</sub>(g), ΔH<sub>2</sub> = −283.0 kJ mol<sup>−1</sup>. Adding gives ΔH = ΔH<sub>1</sub> + ΔH<sub>2</sub> = −110.5 + (−283.0) = −393.5 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>The total enthalpy change of a reaction is independent of the path followed (e.g., ΔH = ΔH<sub>1</sub> + ΔH<sub>2</sub> = −110.5 − 283.0 = −393.5 kJ mol<sup>−1</sup> for C → CO<sub>2</sub>).</p>",
+      "boardTip": "Check that the step enthalpies in your numerical example sum exactly to the single-step enthalpy (−110.5 − 283.0 = −393.5 kJ mol<sup>−1</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2012,
+        "number": 8,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q019",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c05-t04"
+      ],
+      "question": "<p>Draw the enthalpy diagram for exothermic and endothermic reactions.</p>",
+      "steps": [
+        "For an exothermic reaction ($\\Delta H &lt; 0$), the products lie at a lower potential energy/enthalpy than the reactants, and energy is released.",
+        "For an endothermic reaction ($\\Delta H &gt; 0$), the products lie at a higher potential energy/enthalpy than the reactants, and energy is absorbed."
+      ],
+      "finalAnswer": "<p>Exothermic reactions have $H_{\\text{products}} &lt; H_{\\text{reactants}}$ ($\\Delta H$ negative), whereas endothermic reactions have $H_{\\text{products}} &gt; H_{\\text{reactants}}$ ($\\Delta H$ positive), as shown in the diagrams.</p>",
+      "boardTip": "Label the axes (Potential Energy vs Reaction Progress), Reactants, Products, Activation Energy, and energy released/absorbed.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c05-q008-f1.png",
+          "placement": "answer",
+          "alt": "Side-by-side potential energy diagrams versus reaction progress for an exothermic reaction (products lower in energy than reactants, energy released) and an endothermic reaction (products higher in energy than reactants, energy absorbed), both marking activation energy.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2012,
+        "number": 8,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q020",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c05-t07"
+      ],
+      "question": "<p>Construct an enthalpy diagram for the determination of lattice enthalpy of sodium chloride.</p>",
+      "steps": [
+        "Write the direct formation reaction Na(s) + ½ Cl<sub>2</sub>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) with enthalpy Δ<sub>f</sub>H°.",
+        "Construct the stepwise path through sublimation of Na(s) (Δ<sub>sub</sub>H°), ionisation of Na(g) (Δ<sub>i</sub>H°), dissociation of ½ Cl<sub>2</sub>(g) (½ Δ<sub>bond</sub>H°), electron gain by Cl(g) (Δ<sub>eg</sub>H°), and crystal lattice formation from Na<sup>+</sup>(g) + Cl<sup>−</sup>(g) (−Δ<sub>lattice</sub>H°).",
+        "Equate the two pathways by Hess’s law: Δ<sub>lattice</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>f</sub>H°."
+      ],
+      "finalAnswer": "<p>Born–Haber enthalpy pathway for NaCl: Δ<sub>f</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>lattice</sub>H°.</p>",
+      "boardTip": "Label every arrow with its physical state (s), (g), and enthalpy symbol.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q021",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Enthalpy and entropy changes of a reaction are 40.63 kJ mol<sup>−1</sup> and 108.8 J K<sup>−1</sup> mol<sup>−1</sup>. Predict the feasibility of the reaction at 27 °C.</p>",
+      "steps": [
+        "Convert all quantities to consistent units: $\\Delta H = 40.63$ kJ mol<sup>−1</sup> $= 40630$ J mol<sup>−1</sup>, $\\Delta S = 108.8$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 27 + 273 = 300$ K.",
+        "Calculate $\\Delta G = \\Delta H - T\\Delta S = 40630 - (300 \\times 108.8) = 40630 - 32640 = +7990$ J mol<sup>−1</sup> $= +7.99$ kJ mol<sup>−1</sup>.",
+        "Since $\\Delta G &gt; 0$ (positive), the reaction is non-spontaneous (not feasible) at 27 °C."
+      ],
+      "finalAnswer": "<p>$\\Delta G = +7990$ J mol<sup>−1</sup> (+7.99 kJ mol<sup>−1</sup>); since $\\Delta G &gt; 0$, the reaction is non-spontaneous at 27 °C.</p>",
+      "boardTip": "Never subtract J from kJ directly—convert $\\Delta H$ to J (or $T\\Delta S$ to kJ) first.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q022",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Most of the naturally occurring processes are spontaneous. Give the criteria for spontaneity of a process in terms of free energy change (ΔG).</p>",
+      "steps": [
+        "At constant temperature and pressure, spontaneity is governed by the Gibbs energy change $\\Delta G$.",
+        "For a spontaneous process, $\\Delta G$ must be negative ($\\Delta G &lt; 0$)."
+      ],
+      "finalAnswer": "<p>For a spontaneous process at constant $T$ and $P$, $\\Delta G &lt; 0$ (negative).</p>",
+      "boardTip": "Keep it crisp for 1 mark: state $\\Delta G &lt; 0$ at constant temperature and pressure.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q023",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Exothermic reactions associated with a decrease in entropy are spontaneous at lower temperatures. Justify on the basis of Gibbs equation.</p>",
+      "steps": [
+        "Here the reaction is exothermic ($\\Delta H &lt; 0$) and has a decrease in entropy ($\\Delta S &lt; 0$), so $-T\\Delta S &gt; 0$.",
+        "In $\\Delta G = \\Delta H - T\\Delta S$, $\\Delta G$ is negative only when $|\\Delta H| &gt; |T\\Delta S|$, which holds at low temperatures where $T\\Delta S$ is small."
+      ],
+      "finalAnswer": "<p>With $\\Delta H &lt; 0$ and $\\Delta S &lt; 0$, $\\Delta G = \\Delta H - T\\Delta S$ is negative only when $|T\\Delta S| &lt; |\\Delta H|$, which occurs at lower temperatures.</p>",
+      "boardTip": "Explain the signs of both $\\Delta H$ and $-T\\Delta S$ in $\\Delta G = \\Delta H - T\\Delta S$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q024",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Find the temperature above which the reaction</p><p class=\"rxn\">MgO(s) + C(s) → Mg(s) + CO(g)</p><p>becomes spontaneous. (Given Δ<sub>r</sub>H° = 490 kJ mol<sup>−1</sup> and Δ<sub>r</sub>S° = 198 J K<sup>−1</sup> mol<sup>−1</sup>).</p>",
+      "steps": [
+        "At equilibrium, $\\Delta_r G^\\circ = 0$, so $\\Delta_r H^\\circ - T\\Delta_r S^\\circ = 0$, giving $T = \\frac{\\Delta_r H^\\circ}{\\Delta_r S^\\circ}$.",
+        "Convert $\\Delta_r H^\\circ = 490$ kJ mol<sup>−1</sup> $= 490 \\times 10^3$ J mol<sup>−1</sup> and divide: $T = \\frac{490000}{198} = 2474.75$ K.",
+        "Since both Δ<sub>r</sub>H° and Δ<sub>r</sub>S° are positive, Δ<sub>r</sub>G° &lt; 0 above this equilibrium temperature."
+      ],
+      "finalAnswer": "<p>Above 2474.75 K (printed key truncates to 2474.74 K), the reaction becomes spontaneous.</p>",
+      "boardTip": "Always check whether $T$ is a lower bound or upper bound: when $\\Delta H &gt; 0$ and $\\Delta S &gt; 0$, spontaneity requires $T &gt; \\Delta H / \\Delta S$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q025",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>The enthalpy of combustion of CH<sub>4</sub>(g), C(graphite) and H<sub>2</sub>(g) at 298 K are −890.3 kJ mol<sup>−1</sup>, −393.5 kJ mol<sup>−1</sup> and −285.8 kJ mol<sup>−1</sup> respectively. Calculate the enthalpy of formation of CH<sub>4</sub>(g).</p>",
+      "steps": [
+        "The target formation reaction is C(graphite) + 2 H<sub>2</sub>(g) → CH<sub>4</sub>(g).",
+        "Given combustion equations: (i) CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), ΔH<sub>1</sub> = −890.3 kJ mol<sup>−1</sup>; (ii) C(graphite) + O<sub>2</sub>(g) → CO<sub>2</sub>(g), ΔH<sub>2</sub> = −393.5 kJ mol<sup>−1</sup>; (iii) H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l), ΔH<sub>3</sub> = −285.8 kJ mol<sup>−1</sup>.",
+        "Combine as (ii) + 2 × (iii) − (i): Δ<sub>f</sub>H° = −393.5 + 2(−285.8) − (−890.3) = −393.5 − 571.6 + 890.3 = −74.8 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>f</sub>H°(CH<sub>4</sub>(g)) = −74.8 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Equivalently, $\\Delta_r H = \\sum \\Delta_c H(\\text{reactants}) - \\sum \\Delta_c H(\\text{products})$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2013,
+        "number": 11,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q026",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Column I</th><th>Column II</th></tr></thead><tbody><tr><td>1. $w = \\Delta U$</td><td>a) Enthalpy change</td></tr><tr><td>2. $\\Delta U = 0$</td><td>b) Universal gas constant</td></tr><tr><td>3. $C_p - C_v$</td><td>c) Adiabatic process</td></tr><tr><td>4. $q_p$</td><td>d) Isothermal process</td></tr><tr><td></td><td>e) Cyclic process</td></tr></tbody></table>",
+      "steps": [
+        "In an adiabatic process, no heat is exchanged ($q = 0$), so by the first law $\\Delta U = q + w = w$ (1 → c).",
+        "For an isothermal process of an ideal gas, temperature is constant ($\\Delta T = 0$), so $\\Delta U = 0$ (2 → d). (Note: $\\Delta U = 0$ also holds for a cyclic process, which is the distractor option e.)",
+        "Mayer’s relation for 1 mole of an ideal gas gives $C_p - C_v = R$, the universal gas constant (3 → b), and heat absorbed at constant pressure equals the enthalpy change $q_p = \\Delta H$ (4 → a)."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><tbody><tr><td>1. $w = \\Delta U$</td><td>c) Adiabatic process</td></tr><tr><td>2. $\\Delta U = 0$</td><td>d) Isothermal process</td></tr><tr><td>3. $C_p - C_v$</td><td>b) Universal gas constant</td></tr><tr><td>4. $q_p$</td><td>a) Enthalpy change</td></tr></tbody></table>",
+      "boardTip": "Check each thermodynamic identity directly from the first law ($\\Delta U = q + w$) and enthalpy definition ($q_p = \\Delta H$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2013,
+        "number": 11,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q027",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>For the oxidation of iron</p><p class=\"rxn\">4 Fe(s) + 3 O<sub>2</sub>(g) → 2 Fe<sub>2</sub>O<sub>3</sub>(s)</p><p>entropy change ΔS is −549.4 J K<sup>−1</sup> mol<sup>−1</sup> at 298 K. In spite of the negative entropy change of this reaction, why is the reaction spontaneous? (Δ<sub>r</sub>H° for the reaction is −1648 × 10<sup>3</sup> J mol<sup>−1</sup>).</p>",
+      "steps": [
+        "Spontaneity at constant $T$ and $P$ is governed by $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$, not by $\\Delta S^\\circ$ alone.",
+        "Substitute ΔH° = −1648 × 10<sup>3</sup> J mol<sup>−1</sup>, ΔS° = −549.4 J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 298$ K: ΔG° = −1648000 − 298 × (−549.4) = −1648000 + 163721.2 = −1484278.8 J mol<sup>−1</sup> ≈ −1484.28 × 10<sup>3</sup> J mol<sup>−1</sup>.",
+        "Because the large negative enthalpy change outweighs the $-T\\Delta S^\\circ$ term, ΔG° &lt; 0 and the reaction is spontaneous."
+      ],
+      "finalAnswer": "<p>ΔG° = −1484.28 × 10<sup>3</sup> J mol<sup>−1</sup> (−1484.28 kJ mol<sup>−1</sup>); since ΔG° &lt; 0, the reaction is spontaneous.</p>",
+      "boardTip": "Pay close attention to the double negative in $-T\\Delta S^\\circ = -298 \\times (-549.4) = +163721.2$ J mol<sup>−1</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2014,
+        "number": 12,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q028",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Write the differences between extensive and intensive properties. Give one example of each.</p>",
+      "steps": [
+        "Extensive properties depend on the quantity or size of matter present in the system (e.g., mass, volume, internal energy).",
+        "Intensive properties are independent of the quantity or size of matter present in the system (e.g., temperature, pressure, density)."
+      ],
+      "finalAnswer": "<p><strong>Extensive properties</strong> depend on the amount of matter present (e.g., mass or volume); <strong>intensive properties</strong> are independent of the amount of matter present (e.g., temperature or pressure).</p>",
+      "boardTip": "Remember that the ratio of two extensive properties (such as mass/volume = density) is intensive.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2014,
+        "number": 12,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q029",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>ΔG gives a criterion for spontaneity of reactions at a constant pressure and temperature. How is ΔG helpful in predicting the spontaneity of the reaction?</p>",
+      "steps": [
+        "For any process occurring at constant temperature and pressure, the sign of the Gibbs energy change $\\Delta G$ decides feasibility.",
+        "If $\\Delta G &lt; 0$, the reaction is spontaneous; if $\\Delta G &gt; 0$, the reaction is non-spontaneous; and if $\\Delta G = 0$, the system is in equilibrium."
+      ],
+      "finalAnswer": "<p>$\\Delta G &lt; 0$: spontaneous; $\\Delta G &gt; 0$: non-spontaneous; $\\Delta G = 0$: equilibrium.</p>",
+      "boardTip": "Include all three cases ($&lt; 0$, $&gt; 0$, $= 0$) for full credit.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "august",
+        "year": 2014,
+        "number": 13,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q030",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State and explain Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Hess’s law states that the total enthalpy change for a physical or chemical process is the same whether the reaction takes place in a single step or in several steps.",
+        "Illustration: Suppose reactant $A$ converts directly to product $B$ with enthalpy change $\\Delta H$, or via intermediates $A \\to C$ ($\\Delta H_1$), $C \\to D$ ($\\Delta H_2$), and $D \\to B$ ($\\Delta H_3$).",
+        "By Hess’s law, $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\Delta H_3$."
+      ],
+      "finalAnswer": "<p>Hess’s law states that the total enthalpy change of a process is independent of the path followed; for $A \\to B$ via $C$ and $D$, $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\Delta H_3$.</p>",
+      "boardTip": "When asked to “state and explain”, give both the formal law statement and a multi-step cycle such as $A \\to C \\to D \\to B$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "august",
+        "year": 2014,
+        "number": 13,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q031",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Classify the following into intensive and extensive properties.</p><p>i) Internal energy &nbsp;&nbsp; ii) Density &nbsp;&nbsp; iii) Heat capacity &nbsp;&nbsp; iv) Temperature</p>",
+      "steps": [
+        "Properties that scale with the amount of substance are extensive: internal energy ($U$) and heat capacity ($C$) double if the sample size doubles.",
+        "Properties that do not change with sample size are intensive: density ($\\rho = m/V$) and temperature ($T$)."
+      ],
+      "finalAnswer": "<p><strong>Intensive properties:</strong> Density, Temperature.<br><strong>Extensive properties:</strong> Internal energy, Heat capacity.</p>",
+      "boardTip": "Heat capacity ($C$) is extensive, whereas <em>specific</em> or <em>molar</em> heat capacity ($C_m$) is intensive.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q032",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Calculate the standard free energy (ΔG°) for the conversion of oxygen to ozone</p><p class=\"rxn\">3/2 O<sub>2</sub>(g) → O<sub>3</sub>(g)</p><p>at 298 K, if the equilibrium constant for the conversion is 2.47 × 10<sup>−29</sup>. (Given $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>).</p>",
+      "steps": [
+        "Use $\\Delta G^\\circ = -2.303 RT \\log K_c$ with $K_c = 2.47 \\times 10^{-29}$, $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 298$ K.",
+        "Compute $\\log(2.47 \\times 10^{-29}) = 0.3927 - 29 = -28.6073$.",
+        "Substitute: $\\Delta G^\\circ = -2.303 \\times 8.314 \\times 298 \\times (-28.6073) = +163229$ J mol<sup>−1</sup> $\\approx +163.2$ kJ mol<sup>−1</sup> (printed key rounds to 163 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔG° = +163.2 kJ mol<sup>−1</sup> (or 163 kJ mol<sup>−1</sup> to 3 significant figures)</p>",
+      "boardTip": "Since $K_c \\ll 1$, $\\log K_c$ is negative, so ΔG° must come out positive (non-spontaneous conversion).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q033",
+      "marks": "1",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>Expansion of a gas in vacuum is called free expansion. Which one of the following represents free expansion of an ideal gas under adiabatic conditions?</p><ul><li>i) $q = 0, \\Delta T \\neq 0, w = 0$</li><li>ii) $q \\neq 0, \\Delta T = 0, w = 0$</li><li>iii) $q = 0, \\Delta T = 0, w = 0$</li><li>iv) $q = 0, \\Delta T &lt; 0, w \\neq 0$</li></ul>",
+      "steps": [
+        "Under adiabatic conditions there is no heat exchange, so $q = 0$.",
+        "In free expansion into vacuum ($P_{\\text{ext}} = 0$), $w = -P_{\\text{ext}}\\Delta V = 0$. Therefore $\\Delta U = q + w = 0$, and since $U$ of an ideal gas depends only on $T$, $\\Delta T = 0$."
+      ],
+      "finalAnswer": "<p>iii) $q = 0, \\Delta T = 0, w = 0$</p>",
+      "boardTip": "Free expansion ($P_{\\text{ext}} = 0 \\implies w = 0$) + adiabatic ($q = 0$) forces $\\Delta U = 0$ and $\\Delta T = 0$ for an ideal gas.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2015,
+        "number": 15,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q034",
+      "marks": "3",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c05-t04"
+      ],
+      "question": "<p>The enthalpy change for the reaction N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g) is −91.8 kJ at 298 K. Calculate the value of internal energy change. ($R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>)</p>",
+      "steps": [
+        "Find the change in moles of gaseous species: $\\Delta n_g = n_{P(g)} - n_{R(g)} = 2 - (1 + 3) = -2$ mol.",
+        "Use $\\Delta H = \\Delta U + \\Delta n_g RT$, so $\\Delta U = \\Delta H - \\Delta n_g RT$.",
+        "Convert ΔH = −91.8 kJ = −91800 J: $\\Delta U = -91800 - (-2 \\times 8.314 \\times 298) = -91800 + 4955.14 = -86844.86$ J $= -86.845$ kJ (or −86.845 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔU = −86844.86 J mol<sup>−1</sup> = −86.845 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Always check the sign of $\\Delta n_g$: here $\\Delta n_g = -2$, so subtracting $\\Delta n_g RT$ adds +4.955 kJ.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2015,
+        "number": 15,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q035",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>The enthalpy change in a process is the same, whether the process is carried out in a single step or in several steps. Identify the law stated here.</p>",
+      "steps": [
+        "Because enthalpy is a state function, its change between two states does not depend on the reaction pathway.",
+        "This statement is Hess’s law of constant heat summation."
+      ],
+      "finalAnswer": "<p>Hess’s law of constant heat summation.</p>",
+      "boardTip": "Write the full name “Hess’s law of constant heat summation” rather than just “Hess’s law”.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q036",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>Calculate the enthalpy of formation of CH<sub>4</sub> from the following data:</p><ol type=\"i\"><li>C(s) + O<sub>2</sub>(g) → CO<sub>2</sub>(g); ΔH = −393.7 kJ mol<sup>−1</sup></li><li>H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l); ΔH = −285.8 kJ mol<sup>−1</sup></li><li>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l); ΔH = −890.4 kJ mol<sup>−1</sup></li></ol>",
+      "steps": [
+        "The target equation is C(s) + 2 H<sub>2</sub>(g) → CH<sub>4</sub>(g).",
+        "Keep equation (i) as is (−393.7 kJ mol<sup>−1</sup>), multiply equation (ii) by 2 (2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), ΔH = −571.6 kJ mol<sup>−1</sup>), and reverse equation (iii) (CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l) → CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g), ΔH = +890.4 kJ mol<sup>−1</sup>).",
+        "Add the three resulting equations: Δ<sub>f</sub>H° = −393.7 + (−571.6) + 890.4 = −74.9 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>f</sub>H°(CH<sub>4</sub>) = −74.9 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Note that the given values here are −393.7 and −890.4, yielding −74.9 kJ mol<sup>−1</sup> (distinct from −74.8 in Q11a).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q037",
+      "marks": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>Which of the following is a process taking place with increase in entropy?</p><ul><li>i) Freezing of water</li><li>ii) Condensation of steam</li><li>iii) Cooling of a liquid</li><li>iv) Dissolution of a solute</li></ul>",
+      "steps": [
+        "Entropy increases when molecular disorder or randomness increases.",
+        "Freezing, condensation, and cooling restrict molecular motion and decrease entropy, whereas dissolving a solute disperses ions or molecules throughout the solvent, increasing disorder."
+      ],
+      "finalAnswer": "<p>iv) Dissolution of a solute</p>",
+      "boardTip": "Phase changes towards greater disorder (solid → liquid → gas) and dissolution increase entropy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2016,
+        "number": 17,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q038",
+      "marks": "3",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State and illustrate Hess’s law.</p>",
+      "steps": [
+        "Hess’s law of constant heat summation states that the total enthalpy change for a process is the same whether the reaction occurs in a single step or in several steps.",
+        "Consider $A \\to B$ with enthalpy change $\\Delta H$ directly, and indirectly via $A \\to C$ ($\\Delta H_1$), $C \\to D$ ($\\Delta H_2$), and $D \\to B$ ($\\Delta H_3$).",
+        "By Hess’s law, $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\Delta H_3$ (for example, C → CO<sub>2</sub> directly −393.5 kJ mol<sup>−1</sup> equals −110.5 − 283.0 kJ mol<sup>−1</sup> via CO)."
+      ],
+      "finalAnswer": "<p>Hess’s law states that total enthalpy change is independent of the path followed: for $A \\to B$ via $C$ and $D$, $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\Delta H_3$.</p>",
+      "boardTip": "For 3 marks, include both the formal law statement and a clear multi-step illustration.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "september",
+        "year": 2016,
+        "number": 17,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q039",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Some macroscopic properties are given below. Help Reena to classify them into two groups under suitable titles.</p><p>[Heat capacity, Entropy, Refractive index, Surface tension]</p>",
+      "steps": [
+        "Heat capacity and entropy both scale directly with the amount of substance in the system, so they are extensive properties.",
+        "Refractive index and surface tension do not depend on the sample size, so they are intensive properties."
+      ],
+      "finalAnswer": "<p><strong>Extensive properties:</strong> Heat capacity, Entropy.<br><strong>Intensive properties:</strong> Refractive index, Surface tension.</p>",
+      "boardTip": "Always supply the group titles (“Extensive properties” and “Intensive properties”) as requested.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q040",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>For the reaction</p><p class=\"rxn\">2 A(g) + B(g) → 2 D(g)</p><p>ΔU° = −10.5 kJ mol<sup>−1</sup>, ΔS° = −44.1 J K<sup>−1</sup> mol<sup>−1</sup> at 298 K. Calculate ΔG° for the reaction.</p>",
+      "steps": [
+        "First find ΔH° using $\\Delta n_g = 2 - (2 + 1) = -1$ mol, $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 298$ K: $\\Delta H^\\circ = \\Delta U^\\circ + \\Delta n_g RT = -10500 + (-1)(8.314)(298) = -10500 - 2477.57 = -12977.57$ J mol<sup>−1</sup>.",
+        "Now apply $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$ with ΔS° = −44.1 J K<sup>−1</sup> mol<sup>−1</sup>: $\\Delta G^\\circ = -12977.57 - 298 \\times (-44.1) = -12977.57 + 13141.80 = +164.23$ J mol<sup>−1</sup>.",
+        "Converting to kilojoules gives ΔG° = +0.164 kJ mol<sup>−1</sup> (note: the printed answer key erroneously subtracts 13141.8 instead of adding it, obtaining −26.119 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔG° = +164.2 J mol<sup>−1</sup> ≈ +0.164 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Be extra careful with signs: $-T\\Delta S^\\circ = -298 \\times (-44.1) = +13141.8$ J mol<sup>−1</sup>, which is positive and slightly exceeds $|\\Delta H^\\circ|$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q041",
+      "marks": "3",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>i) State Hess’s law.<br>ii) Calculate Δ<sub>f</sub>H° when diamond is formed from graphite.</p><p class=\"rxn\">C(diamond) + O<sub>2</sub>(g) → CO<sub>2</sub>(g); Δ<sub>c</sub>H° = −395 kJ</p><p class=\"rxn\">C(graphite) + O<sub>2</sub>(g) → CO<sub>2</sub>(g); Δ<sub>c</sub>H° = −393.5 kJ</p>",
+      "steps": [
+        "(i) Hess’s law states that the total enthalpy change for a physical or chemical process is the same whether the process occurs in a single step or in several steps.",
+        "(ii) The required transformation is C(graphite) → C(diamond). Reverse the diamond combustion equation (CO<sub>2</sub>(g) → C(diamond) + O<sub>2</sub>(g), ΔH = +395 kJ) and add it to the graphite combustion equation (−393.5 kJ).",
+        "Thus Δ<sub>f</sub>H° = −393.5 − (−395) = +1.5 kJ mol<sup>−1</sup> (or +1.5 kJ)."
+      ],
+      "finalAnswer": "<p>i) Total enthalpy change is independent of the path followed.<br>ii) Δ<sub>f</sub>H° = +1.5 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Reversing C(diamond) + O<sub>2</sub> → CO<sub>2</sub> flips −395 kJ to +395 kJ.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "july",
+        "year": 2017,
+        "number": 19,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q042",
+      "marks": "1",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>An extensive property is ……….</p><ul><li>i) density</li><li>ii) pressure</li><li>iii) temperature</li><li>iv) mass</li></ul>",
+      "steps": [
+        "Density, pressure, and temperature are independent of the quantity of matter in the system (intensive).",
+        "Mass depends directly on the quantity of matter present, so it is an extensive property."
+      ],
+      "finalAnswer": "<p>iv) mass</p>",
+      "boardTip": "Quick check: if you cut a uniform block in half, only mass changes.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "july",
+        "year": 2017,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q043",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>What is meant by entropy of a system? What happens to the entropy during the following changes?</p><p>a) A gas condenses into liquid.<br>b) CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g)</p>",
+      "steps": [
+        "Entropy ($S$) is a thermodynamic state function that measures the degree of disorderness or randomness of a system.",
+        "(a) When a gas condenses into a liquid, molecules become much more ordered and restricted in motion, so entropy decreases ($\\Delta S &lt; 0$).",
+        "(b) Solid CaCO<sub>3</sub> decomposes to produce a gas (CO<sub>2</sub>), increasing randomness and the number of gaseous moles ($\\Delta n_g = +1$), so entropy increases ($\\Delta S &gt; 0$)."
+      ],
+      "finalAnswer": "<p>Entropy is the measure of disorderness or randomness of a system.<br>a) Entropy decreases.<br>b) Entropy increases.</p>",
+      "boardTip": "Look at $\\Delta n_g$ for reactions: formation of gas from solid/liquid gives $\\Delta S &gt; 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2018,
+        "number": 20,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q044",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c05-t05"
+      ],
+      "question": "<p>Write the thermochemical equation corresponding to the standard enthalpy of formation of benzene.</p><p>[Hint: Δ<sub>f</sub>H° of benzene = +49.0 kJ mol<sup>−1</sup>]</p>",
+      "steps": [
+        "Standard enthalpy of formation refers to forming 1 mole of C<sub>6</sub>H<sub>6</sub>(l) from its constituent elements in their most stable reference states at 298 K and 1 bar: C(s) (graphite) and H<sub>2</sub>(g).",
+        "Balance the equation for 1 mole of liquid benzene: 6 C(s) + 3 H<sub>2</sub>(g) → C<sub>6</sub>H<sub>6</sub>(l) with Δ<sub>f</sub>H° = +49.0 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p class=\"rxn\">6 C(s) + 3 H<sub>2</sub>(g) → C<sub>6</sub>H<sub>6</sub>(l); &nbsp; Δ<sub>f</sub>H° = +49.0 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Always include physical states ((s), (g), (l)) and keep the coefficient of the product C<sub>6</sub>H<sub>6</sub>(l) equal to 1.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2018,
+        "number": 21,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q045",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c05-t04"
+      ],
+      "question": "<p>The reaction of cyanamide (NH<sub>2</sub>CN) with dioxygen was carried out in a bomb calorimeter and ΔU was found to be −742.7 kJ mol<sup>−1</sup> at 298 K. Calculate enthalpy change for the reaction at 298 K.</p><p class=\"rxn\">NH<sub>2</sub>CN(g) + 3/2 O<sub>2</sub>(g) → N<sub>2</sub>(g) + CO<sub>2</sub>(g) + H<sub>2</sub>O(l)</p>",
+      "steps": [
+        "From the printed equation, count only gaseous moles: $n_{P(g)} = 1 + 1 = 2$ and $n_{R(g)} = 1 + \\frac{3}{2} = \\frac{5}{2}$, so $\\Delta n_g = 2 - \\frac{5}{2} = -\\frac{1}{2} = -0.5$ mol.",
+        "Use $\\Delta H = \\Delta U + \\Delta n_g RT$ with ΔU = −742.7 × 10<sup>3</sup> J mol<sup>−1</sup>, $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 298$ K.",
+        "Calculate: $\\Delta H = -742700 + (-0.5)(8.314)(298) = -742700 - 1238.79 = -743938.79$ J mol<sup>−1</sup> $\\approx -743.94$ kJ mol<sup>−1</sup> (printed key gives −743.938 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔH = −743.94 kJ mol<sup>−1</sup> (or −743.938 kJ mol<sup>−1</sup>)</p>",
+      "boardTip": "Omit H<sub>2</sub>O(l) when finding $\\Delta n_g$. Note: NCERT writes NH<sub>2</sub>CN(s) ($\\Delta n_g = +0.5$), whereas this paper prints NH<sub>2</sub>CN(g) ($\\Delta n_g = -0.5$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2018,
+        "number": 22,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q046",
+      "marks": "2",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>Differentiate state functions from path functions and give one example for each.</p>",
+      "steps": [
+        "A state function is a property whose value depends only on the initial and final states of the system and not on the path followed (e.g., internal energy $U$, enthalpy $H$, temperature, pressure).",
+        "A path function is a quantity whose value depends on the specific path followed between the initial and final states (e.g., heat $q$, work $w$)."
+      ],
+      "finalAnswer": "<p><strong>State functions</strong> depend only on initial and final states (e.g., temperature, pressure, or internal energy $U$). <strong>Path functions</strong> depend on the path followed (e.g., heat $q$, work $w$).</p>",
+      "boardTip": "Give a clear definition and at least one unambiguous example for each category.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "august",
+        "year": 2018,
+        "number": 23,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q047",
+      "marks": "2",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>First law of thermodynamics can be stated as $\\Delta U = q + w$. How can this equation be expressed for:</p><p>a) An isothermal reversible change?<br>b) A process carried out at constant volume?</p>",
+      "steps": [
+        "(a) For an isothermal process of an ideal gas, temperature is constant ($\\Delta T = 0$), so internal energy does not change ($\\Delta U = 0$); thus $0 = q + w$, or $q = -w$.",
+        "(b) At constant volume, $\\Delta V = 0$, so expansion work $w = -P_{\\text{ext}}\\Delta V = 0$; hence $\\Delta U = q_v$ (or $\\Delta U = q$)."
+      ],
+      "finalAnswer": "<p>a) $\\Delta U = 0$, so $q = -w$.<br>b) $\\Delta V = 0$ ($w = 0$), so $\\Delta U = q$ (or $q_v$).</p>",
+      "boardTip": "State why each term vanishes ($\\Delta U = 0$ for isothermal ideal gas; $w = 0$ when $\\Delta V = 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "august",
+        "year": 2018,
+        "number": 24,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q048",
+      "marks": "3",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c05-t05"
+      ],
+      "question": "<p>Enthalpies of formation of some compounds are given below:</p><table class=\"data-table\"><thead><tr><th>Compound</th><th>CO</th><th>CO<sub>2</sub></th><th>N<sub>2</sub>O</th><th>N<sub>2</sub>O<sub>4</sub></th></tr></thead><tbody><tr><td>Enthalpy of formation (kJ mol<sup>−1</sup>)</td><td>−110.0</td><td>−393.0</td><td>81.0</td><td>9.7</td></tr></tbody></table><p>Using these data, calculate the enthalpy of reaction for</p><p class=\"rxn\">N<sub>2</sub>O<sub>4</sub>(g) + 3 CO(g) → N<sub>2</sub>O(g) + 3 CO<sub>2</sub>(g)</p>",
+      "steps": [
+        "Use $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$.",
+        "Substitute stoichiometric coefficients: Δ<sub>r</sub>H° = [Δ<sub>f</sub>H°(N<sub>2</sub>O) + 3 Δ<sub>f</sub>H°(CO<sub>2</sub>)] − [Δ<sub>f</sub>H°(N<sub>2</sub>O<sub>4</sub>) + 3 Δ<sub>f</sub>H°(CO)].",
+        "Evaluate: $[81.0 + 3(-393.0)] - [9.7 + 3(-110.0)] = (81.0 - 1179.0) - (9.7 - 330.0) = -1098.0 - (-320.3) = -777.7$ kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>r</sub>H° = −777.7 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Multiply each Δ<sub>f</sub>H° by its stoichiometric coefficient (3 for CO and CO<sub>2</sub>) before subtracting reactants from products.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "august",
+        "year": 2018,
+        "number": 25,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q049",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>According to the first law of thermodynamics, for an isolated system, ΔU = ……….</p>",
+      "steps": [
+        "An isolated system exchanges neither heat ($q = 0$) nor work ($w = 0$) with its surroundings.",
+        "By the first law, $\\Delta U = q + w = 0 + 0 = 0$."
+      ],
+      "finalAnswer": "<p>Zero (0)</p>",
+      "boardTip": "For an isolated system, total internal energy remains constant ($\\Delta U = 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 26,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q050",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>What is meant by spontaneous processes? Give the criterion of spontaneity in terms of ΔG for a process taking place at constant temperature and pressure.</p>",
+      "steps": [
+        "A spontaneous process is a process that has a natural tendency to occur on its own without the help of any external agency (once initiated, if required).",
+        "At constant temperature and pressure, a process is spontaneous if its Gibbs energy change is negative ($\\Delta G &lt; 0$)."
+      ],
+      "finalAnswer": "<p>A spontaneous process occurs naturally without continuous external assistance. Criterion at constant $T$ and $P$: $\\Delta G &lt; 0$.</p>",
+      "boardTip": "Notice “without external agency” defines spontaneity, while $\\Delta G &lt; 0$ is the thermodynamic criterion at constant $T, P$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 27,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q051",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Enthalpy is a state function, independent of the reaction path.",
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps."
+      ],
+      "finalAnswer": "<p>Hess’s law states that the total enthalpy change for a process is the same whether it occurs in one step or in several steps.</p>",
+      "boardTip": "Keep the 1-mark statement concise and exact.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 28,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q052",
+      "marks": "3",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>Calculate the standard enthalpy of formation of methanol (CH<sub>3</sub>OH) from the following data:</p><p class=\"rxn\">CH<sub>3</sub>OH(l) + 3/2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l); &nbsp; Δ<sub>r</sub>H° = −726 kJ mol<sup>−1</sup></p><p class=\"rxn\">C(graphite) + O<sub>2</sub>(g) → CO<sub>2</sub>(g); &nbsp; Δ<sub>r</sub>H° = −393 kJ mol<sup>−1</sup></p><p class=\"rxn\">H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l); &nbsp; Δ<sub>r</sub>H° = −286 kJ mol<sup>−1</sup></p>",
+      "steps": [
+        "The required formation equation is C(graphite) + 2 H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → CH<sub>3</sub>OH(l).",
+        "Reverse the first equation (CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l) → CH<sub>3</sub>OH(l) + 3/2 O<sub>2</sub>(g), Δ<sub>r</sub>H° = +726 kJ mol<sup>−1</sup>), keep the second equation (−393 kJ mol<sup>−1</sup>), and multiply the third equation by 2 (2 H<sub>2</sub>(g) + O<sub>2</sub>(g) → 2 H<sub>2</sub>O(l), Δ<sub>r</sub>H° = −572 kJ mol<sup>−1</sup>).",
+        "Add the equations: Δ<sub>f</sub>H° = −393 + 726 − 572 = −239 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>f</sub>H°(CH<sub>3</sub>OH(l)) = −239 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Check that the O<sub>2</sub> coefficients balance automatically: 1 + 1 − 3/2 = ½ on the reactant side.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 28,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q053",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>In a process 701 J of heat is absorbed by a system and 394 J of work is done by the system. The change in internal energy for the process is …………………</p>",
+      "steps": [
+        "Heat absorbed by the system is positive ($q = +701$ J) and work done by the system is negative ($w = -394$ J).",
+        "By the first law of thermodynamics, $\\Delta U = q + w = 701 + (-394) = 307$ J."
+      ],
+      "finalAnswer": "<p>307 J</p>",
+      "boardTip": "“Work done by the system” is always negative ($w = -394$ J), while “heat absorbed” is positive ($q = +701$ J).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "july",
+        "year": 2019,
+        "number": 29,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q054",
+      "marks": "2",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c05-t05"
+      ],
+      "question": "<p>The standard enthalpies of formation of CH<sub>4</sub>(g), CO<sub>2</sub>(g) and H<sub>2</sub>O(l) at 298 K are −74.81 kJ mol<sup>−1</sup>, −393.5 kJ mol<sup>−1</sup> and −285.8 kJ mol<sup>−1</sup> respectively. Calculate the standard enthalpy of the reaction:</p><p class=\"rxn\">CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)</p>",
+      "steps": [
+        "Apply $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$, noting Δ<sub>f</sub>H°(O<sub>2</sub>(g)) = 0.",
+        "Using the given values (−285.8 kJ mol<sup>−1</sup> for H<sub>2</sub>O): Δ<sub>r</sub>H° = [−393.5 + 2(−285.8)] − [−74.81 + 0] = −965.1 + 74.81 = −890.29 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>r</sub>H° = −890.29 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Note: the paper prints H<sub>2</sub>O(g) in the equation, though the given value −285.8 kJ mol<sup>−1</sup> corresponds to H<sub>2</sub>O(l).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "july",
+        "year": 2019,
+        "number": 30,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q055",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>What is a spontaneous process?</p>",
+      "steps": [
+        "Some processes proceed naturally in one direction without continuous external driving force.",
+        "A spontaneous process is an irreversible process that has a natural tendency to take place without the help of any external agency."
+      ],
+      "finalAnswer": "<p>A process that takes place on its own without the help of any external agency is called a spontaneous process.</p>",
+      "boardTip": "Keep the 1-mark definition short and accurate.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "july",
+        "year": 2019,
+        "number": 31,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q056",
+      "marks": "3",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>For the reaction</p><p class=\"rxn\">4 Fe(s) + 3 O<sub>2</sub>(g) → 2 Fe<sub>2</sub>O<sub>3</sub>(s)</p><p>the entropy change is −549.4 J K<sup>−1</sup> mol<sup>−1</sup> at 298 K. In spite of the negative entropy change, why is the reaction spontaneous? Given ΔH° = −1648 kJ mol<sup>−1</sup>.</p>",
+      "steps": [
+        "Spontaneity at constant $T$ and $P$ is determined by $\\Delta G^\\circ = \\Delta H^\\circ - T\\Delta S^\\circ$, not by $\\Delta S^\\circ$ alone.",
+        "Convert ΔH° = −1648 kJ mol<sup>−1</sup> = −1648 × 10<sup>3</sup> J mol<sup>−1</sup>; with ΔS° = −549.4 J K<sup>−1</sup> mol<sup>−1</sup> and $T = 298$ K: $\\Delta G^\\circ = -1648000 - 298 \\times (-549.4) = -1648000 + 163721.2 = -1484278.8$ J mol<sup>−1</sup> $= -1484.28$ kJ mol<sup>−1</sup>.",
+        "Since ΔG° &lt; 0, the reaction is spontaneous (note: the printed answer key erroneously adds −163721.2 to get −1811.72 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔG° = −1484.28 kJ mol<sup>−1</sup>; since ΔG° is negative, the reaction is spontaneous.</p>",
+      "boardTip": "Compare with March 2014 Q12(a): the exact same data gives −1484.28 kJ mol<sup>−1</sup> when $-298 \\times (-549.4)$ is correctly made positive.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "july",
+        "year": 2019,
+        "number": 31,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q057",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Define extensive and intensive properties. Give examples for each.</p>",
+      "steps": [
+        "Extensive properties are properties that depend on the amount (mass or size) of matter present in the system, such as volume, mass, internal energy ($U$), enthalpy ($H$), entropy ($S$), Gibbs energy ($G$), and heat capacity.",
+        "Intensive properties are properties that are independent of the amount of matter present in the system, such as temperature ($T$), pressure ($p$), density, molar volume, refractive index, viscosity, and surface tension."
+      ],
+      "finalAnswer": "<p><strong>Extensive properties</strong> depend on the amount of matter (e.g., mass, volume, $U$, $H$). <strong>Intensive properties</strong> do not depend on the amount of matter (e.g., temperature, pressure, density).</p>",
+      "boardTip": "Give at least two clear examples for each.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 32,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q058",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>Write the mathematical expression of First Law of thermodynamics.</p>",
+      "steps": [
+        "The internal energy change of a closed system equals the sum of heat supplied to the system and work done on the system.",
+        "Thus $\\Delta U = q + w$."
+      ],
+      "finalAnswer": "<p>$\\Delta U = q + w$</p>",
+      "boardTip": "Use the NCERT sign convention $\\Delta U = q + w$ (not $q - w$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 33,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q059",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c05-t05"
+      ],
+      "question": "<p>Define standard enthalpy of formation.</p>",
+      "steps": [
+        "Standard enthalpy of formation (Δ<sub>f</sub>H°) refers to forming exactly one mole of a substance.",
+        "It is the standard enthalpy change for the formation of one mole of a compound from its elements in their most stable states of aggregation (reference states) at standard conditions (298 K, 1 bar)."
+      ],
+      "finalAnswer": "<p>Standard enthalpy of formation is the standard enthalpy change accompanying the formation of one mole of a compound from its elements in their most stable states of aggregation (reference states).</p>",
+      "boardTip": "Always mention “one mole of a compound” and “elements in their most stable (reference) states”.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 33,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q060",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Write the condition of temperature for a process to be spontaneous whose ΔH and ΔS values are positive. [Hint: $\\Delta G = \\Delta H - T\\Delta S$]</p>",
+      "steps": [
+        "Given $\\Delta H &gt; 0$ and $\\Delta S &gt; 0$, the term $-T\\Delta S$ is negative.",
+        "For $\\Delta G = \\Delta H - T\\Delta S$ to be negative, $T\\Delta S$ must exceed $\\Delta H$ ($T &gt; \\Delta H / \\Delta S$), which occurs at high temperatures."
+      ],
+      "finalAnswer": "<p>The process is spontaneous at high temperatures (specifically, when $T &gt; \\frac{\\Delta H}{\\Delta S}$).</p>",
+      "boardTip": "Writing both “at high temperatures” and the inequality $T &gt; \\Delta H / \\Delta S$ covers every marking scheme variant.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 33,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q061",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c05-t05"
+      ],
+      "question": "<p>Calculate the standard enthalpy of reaction:</p><p class=\"rxn\">CaCO<sub>3</sub>(s) → CaO(s) + CO<sub>2</sub>(g)</p><p>Given Δ<sub>f</sub>H° CaCO<sub>3</sub>(s) = −1206.92 kJ mol<sup>−1</sup>, Δ<sub>f</sub>H° CaO(s) = −635.09 kJ mol<sup>−1</sup> and Δ<sub>f</sub>H° CO<sub>2</sub>(g) = −393.51 kJ mol<sup>−1</sup>.</p>",
+      "steps": [
+        "Use $\\Delta_r H^\\circ = \\sum \\Delta_f H^\\circ(\\text{products}) - \\sum \\Delta_f H^\\circ(\\text{reactants})$.",
+        "Substitute: Δ<sub>r</sub>H° = [Δ<sub>f</sub>H°(CaO(s)) + Δ<sub>f</sub>H°(CO<sub>2</sub>(g))] − Δ<sub>f</sub>H°(CaCO<sub>3</sub>(s)) = (−635.09 − 393.51) − (−1206.92) = −1028.60 + 1206.92 = +178.32 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>r</sub>H° = +178.32 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Thermal decomposition of CaCO<sub>3</sub> is endothermic, so Δ<sub>r</sub>H° must be positive.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2020,
+        "number": 34,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q062",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>State the second law of thermodynamics.</p>",
+      "steps": [
+        "The second law gives the directional criterion for natural (spontaneous) processes in terms of entropy.",
+        "It states that the entropy of the universe always increases in the course of every spontaneous (natural) process ($\\Delta S_{\\text{total}} = \\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}} &gt; 0$)."
+      ],
+      "finalAnswer": "<p>The entropy of the universe always increases during every spontaneous process ($\\Delta S_{\\text{universe}} &gt; 0$).</p>",
+      "boardTip": "Remember it is the entropy of the <em>universe</em> (system + surroundings) that always increases, not necessarily the system alone.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2020,
+        "number": 35,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q063",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Define Gibbs energy.</p>",
+      "steps": [
+        "Gibbs energy ($G$) combines enthalpy and entropy into a single state function defined as $G = H - TS$.",
+        "Physically, the decrease in Gibbs energy at constant $T$ and $P$ measures the maximum amount of energy available to be converted into useful (non-expansion) work."
+      ],
+      "finalAnswer": "<p>Gibbs energy ($G = H - TS$) is a thermodynamic state function whose decrease gives the maximum amount of energy available to do useful work at constant temperature and pressure.</p>",
+      "boardTip": "Include the defining equation $G = H - TS$ alongside the useful-work interpretation.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2020,
+        "number": 35,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q064",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>How are Gibbs energy change and entropy change related?</p>",
+      "steps": [
+        "From $G = H - TS$, at constant temperature $T$, taking changes gives the Gibbs–Helmholtz relation.",
+        "Thus $\\Delta G = \\Delta H - T\\Delta S$."
+      ],
+      "finalAnswer": "<p>$\\Delta G = \\Delta H - T\\Delta S$</p>",
+      "boardTip": "Write $\\Delta G = \\Delta H - T\\Delta S$ (at constant temperature $T$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2020,
+        "number": 35,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q065",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>Write Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Enthalpy is a state function whose change depends only on initial and final states.",
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps."
+      ],
+      "finalAnswer": "<p>Hess’s law states that the total enthalpy change of a chemical or physical process is the same whether it occurs in one step or in multiple steps.</p>",
+      "boardTip": "You can add $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\dots$ for extra clarity.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 36,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q066",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>Name the thermodynamic system with exchange of energy and matter with surroundings.</p>",
+      "steps": [
+        "Thermodynamic systems are classified by boundary permeability.",
+        "A system that exchanges both energy and matter with its surroundings is called an open system."
+      ],
+      "finalAnswer": "<p>Open system.</p>",
+      "boardTip": "Open = energy + matter; Closed = energy only; Isolated = neither.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 37,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q067",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>State 1<sup>st</sup> law of thermodynamics.</p>",
+      "steps": [
+        "The first law of thermodynamics expresses conservation of energy.",
+        "It states that energy can neither be created nor destroyed; equivalently, the total energy of an isolated system (or the universe) remains constant, expressed mathematically as $\\Delta U = q + w$."
+      ],
+      "finalAnswer": "<p>Energy can neither be created nor destroyed; the total energy of an isolated system is constant ($\\Delta U = q + w$).</p>",
+      "boardTip": "For 2 marks, state the law verbally and write $\\Delta U = q + w$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 37,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q068",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Define extensive property.</p>",
+      "steps": [
+        "Macroscopic properties are grouped by whether they depend on system size.",
+        "An extensive property is a property whose value depends on the quantity or size of matter present in the system (e.g., mass, volume)."
+      ],
+      "finalAnswer": "<p>An extensive property is a property whose value depends on the quantity or size of matter present in the system.</p>",
+      "boardTip": "Adding a brief example like mass or volume makes a 1-mark definition complete.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 38,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q069",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Identify extensive properties from the following: density, mass, pressure, volume.</p>",
+      "steps": [
+        "Density and pressure remain unchanged when a homogeneous system is divided, so they are intensive.",
+        "Mass and volume scale directly with the amount of matter present, so they are extensive."
+      ],
+      "finalAnswer": "<p>Extensive properties: mass, volume.</p>",
+      "boardTip": "Double-check the prompt asks specifically for <em>extensive</em> properties (not intensive).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 38,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q070",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Because enthalpy is a state function, reaction enthalpy depends only on the initial reactants and final products.",
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps."
+      ],
+      "finalAnswer": "<p>The total enthalpy change for a process is the same whether it takes place in a single step or in several steps ($\\Delta H = \\Delta H_1 + \\Delta H_2 + \\dots$).</p>",
+      "boardTip": "Keep the wording close to the NCERT/board definition.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2021,
+        "number": 39,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q071",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Define extensive and intensive properties.</p>",
+      "steps": [
+        "Extensive properties depend on the quantity or size of matter present in the system (e.g., mass, volume, internal energy).",
+        "Intensive properties do not depend on the quantity or size of matter present in the system (e.g., temperature, pressure, density)."
+      ],
+      "finalAnswer": "<p><strong>Extensive properties</strong> depend on the amount of matter present in the system. <strong>Intensive properties</strong> are independent of the amount of matter present in the system.</p>",
+      "boardTip": "Write one crisp sentence with an example for each type.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2021,
+        "number": 40,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q072",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Choose the intensive property from the following:</p><ul><li>(A) Enthalpy</li><li>(B) Molar volume</li><li>(C) Heat capacity</li><li>(D) Internal energy</li></ul>",
+      "steps": [
+        "Enthalpy ($H$), heat capacity ($C$), and internal energy ($U$) all depend on the number of moles present (extensive).",
+        "Molar volume ($V_m = V/n$) is the volume per mole of substance and does not depend on total sample size, so it is intensive."
+      ],
+      "finalAnswer": "<p>(B) Molar volume</p>",
+      "boardTip": "Any “molar” or “specific” quantity (molar volume, molar enthalpy, specific heat) is an intensive property.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2021,
+        "number": 40,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q073",
+      "marks": "3",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>The enthalpy and entropy changes for a reaction are 490 kJ mol<sup>−1</sup> and 198 J K<sup>−1</sup> mol<sup>−1</sup>. Calculate the value of Gibbs energy change (Δ<sub>r</sub>G) for this reaction at 300 K. Predict whether the reaction is spontaneous at this temperature.</p>",
+      "steps": [
+        "Convert to consistent units: ΔH = 490 kJ mol<sup>−1</sup> = 490 × 10<sup>3</sup> J mol<sup>−1</sup>, ΔS = 198 J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 300$ K.",
+        "Apply the Gibbs equation: $\\Delta_r G = \\Delta H - T\\Delta S = 490000 - (300 \\times 198) = 490000 - 59400 = +430600$ J mol<sup>−1</sup> $= +430.6$ kJ mol<sup>−1</sup>.",
+        "Since Δ<sub>r</sub>G &gt; 0 (positive), the reaction is non-spontaneous at 300 K."
+      ],
+      "finalAnswer": "<p>Δ<sub>r</sub>G = +430.6 kJ mol<sup>−1</sup>; the reaction is non-spontaneous at 300 K.</p>",
+      "boardTip": "Convert ΔH from kJ to J (or $T\\Delta S$ from J to kJ) before subtracting.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "december",
+        "year": 2021,
+        "number": 41,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q074",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>Which of the following is not correct for the isothermal and free expansion of an ideal gas?</p><ul><li>(A) $w = 0$</li><li>(B) $q = 0$</li><li>(C) $P_{\\text{ex}} = 0$</li><li>(D) $\\Delta U \\neq 0$</li></ul>",
+      "steps": [
+        "Free expansion occurs against zero external pressure ($P_{\\text{ex}} = 0$), so $w = 0$.",
+        "For an isothermal process of an ideal gas, $\\Delta T = 0 \\implies \\Delta U = 0$, and consequently $q = \\Delta U - w = 0$. Thus $\\Delta U \\neq 0$ is incorrect."
+      ],
+      "finalAnswer": "<p>(D) $\\Delta U \\neq 0$</p>",
+      "boardTip": "Read carefully: the question asks which statement is <em>not</em> correct.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 42,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q075",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>Calculate the amount of work done during the expansion of an ideal gas from 2 litre to 10 litre against a constant external pressure of 1 atm.</p>",
+      "steps": [
+        "Use the irreversible expansion work formula against constant external pressure: $w = -P_{\\text{ex}}\\Delta V = -P_{\\text{ex}}(V_2 - V_1)$.",
+        "Substitute $P_{\\text{ex}} = 1$ atm, $V_1 = 2$ L, and $V_2 = 10$ L: $w = -1 \\times (10 - 2) = -8$ L·atm (or −8 litre-atm, meaning 8 L·atm of work is done by the system; in SI units, $-8 \\times 101.325 = -810.6$ J)."
+      ],
+      "finalAnswer": "<p>$w = -8$ L·atm (i.e., 8 litre-atm of work is done by the system)</p>",
+      "boardTip": "Keep the negative sign in $w = -8$ L·atm to indicate work done <em>by</em> the system during expansion.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 42,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q076",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>Define entropy.</p>",
+      "steps": [
+        "Entropy ($S$) is an extensive thermodynamic state function.",
+        "It is a measure of the degree of disorderness or randomness of a system."
+      ],
+      "finalAnswer": "<p>Entropy is a measure of the degree of disorderness or randomness of a system.</p>",
+      "boardTip": "State that entropy measures molecular disorder or randomness.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 43,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>Explain by giving reason whether entropy increases or decreases in the following process: A liquid crystallises into a solid.</p>",
+      "steps": [
+        "In a liquid, molecules move relatively freely with greater disorder.",
+        "On crystallisation into a solid, particles become fixed in a regular, ordered crystal lattice, so randomness decreases and entropy decreases."
+      ],
+      "finalAnswer": "<p>Entropy decreases, because in a solid the particles occupy highly ordered, closely packed positions.</p>",
+      "boardTip": "Always include the structural reason (ordered lattice) rather than just writing “decreases”.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 43,
+        "part": "ii-a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q078",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>Explain by giving reason whether entropy increases or decreases in the following process: Temperature of a crystalline solid is raised from 0 K to 115 K.</p>",
+      "steps": [
+        "At 0 K, a perfect crystalline solid has minimum thermal motion and minimum entropy.",
+        "Raising the temperature to 115 K increases thermal energy and lattice vibrations, increasing molecular disorder and hence increasing entropy."
+      ],
+      "finalAnswer": "<p>Entropy increases, because raising temperature increases thermal vibrations and disorder of the particles.</p>",
+      "boardTip": "Explain via increased atomic/molecular motion at higher temperature.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 43,
+        "part": "ii-b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Write the equation showing the relationship between entropy and Gibbs energy.</p>",
+      "steps": [
+        "Gibbs energy $G$ relates enthalpy $H$, absolute temperature $T$, and entropy $S$.",
+        "The relationship is $G = H - TS$ (or in terms of changes at constant temperature, $\\Delta G = \\Delta H - T\\Delta S$)."
+      ],
+      "finalAnswer": "<p>$G = H - TS$ (or $\\Delta G = \\Delta H - T\\Delta S$ at constant $T$)</p>",
+      "boardTip": "Both $G = H - TS$ and $\\Delta G = \\Delta H - T\\Delta S$ show the entropy–Gibbs energy relation.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 43,
+        "part": "iii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q080",
+      "marks": "1",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Which of the following is an intensive property?</p><ul><li>(a) Mass</li><li>(b) Volume</li><li>(c) Temperature</li><li>(d) Heat capacity</li></ul>",
+      "steps": [
+        "Mass, volume, and heat capacity depend on the amount of matter present (extensive properties).",
+        "Temperature does not depend on the size of the system, so it is an intensive property."
+      ],
+      "finalAnswer": "<p>(c) Temperature</p>",
+      "boardTip": "Intensive properties like temperature and pressure do not add up when two identical systems are combined.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2022,
+        "number": 44,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q081",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>What is meant by entropy of a system? What is the change in entropy when liquid crystallises into corresponding solid?</p>",
+      "steps": [
+        "Entropy is a measure of the degree of disorderness or randomness of a system.",
+        "When a liquid crystallises into a solid, the molecules adopt an ordered lattice arrangement, so randomness decreases and entropy decreases ($\\Delta S &lt; 0$)."
+      ],
+      "finalAnswer": "<p>Entropy is the degree of disorderness or randomness of a system. When a liquid crystallises into a solid, entropy decreases.</p>",
+      "boardTip": "Answer both questions explicitly for full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2022,
+        "number": 44,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q082",
+      "marks": "1",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Enthalpy is a state function, so its net change depends only on initial and final states.",
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps."
+      ],
+      "finalAnswer": "<p>The total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps.</p>",
+      "boardTip": "Keep the statement clear and direct for 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2022,
+        "number": 45,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q083",
+      "marks": "3",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>Calculate the standard enthalpy of formation of ethane from the following data:</p><ol type=\"a\"><li>C(s) + O<sub>2</sub>(g) → CO<sub>2</sub>(g); Δ<sub>r</sub>H° = −393.5 kJ</li><li>H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l); Δ<sub>r</sub>H° = −285.8 kJ</li><li>C<sub>2</sub>H<sub>6</sub>(g) + 7/2 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g) + 3 H<sub>2</sub>O(l); Δ<sub>r</sub>H° = −1560 kJ</li></ol>",
+      "steps": [
+        "The required formation equation is 2 C(s) + 3 H<sub>2</sub>(g) → C<sub>2</sub>H<sub>6</sub>(g).",
+        "Multiply equation (a) by 2 (2 C(s) + 2 O<sub>2</sub>(g) → 2 CO<sub>2</sub>(g), ΔH = −787.0 kJ) and equation (b) by 3 (3 H<sub>2</sub>(g) + 3/2 O<sub>2</sub>(g) → 3 H<sub>2</sub>O(l), ΔH = −857.4 kJ).",
+        "Reverse equation (c) so C<sub>2</sub>H<sub>6</sub> is on the product side: 2 CO<sub>2</sub>(g) + 3 H<sub>2</sub>O(l) → C<sub>2</sub>H<sub>6</sub>(g) + 7/2 O<sub>2</sub>(g), which flips the sign to ΔH = +1560 kJ (note: the printed answer key double-flips this sign and wrongly reports −3204.4 kJ mol<sup>−1</sup>).",
+        "Add the three equations: Δ<sub>f</sub>H°(C<sub>2</sub>H<sub>6</sub>(g)) = −787.0 − 857.4 + 1560 = −84.4 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>f</sub>H°(C<sub>2</sub>H<sub>6</sub>(g)) = −84.4 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Always double-check the sign when reversing an exothermic combustion equation: −1560 kJ becomes +1560 kJ.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2022,
+        "number": 45,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q084",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State Hess’s Law. Illustrate it with an example.</p>",
+      "steps": [
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps.",
+        "Illustration: Converting reactant $A$ to product $B$ directly involves enthalpy change $\\Delta H$; converting $A \\to C$ ($\\Delta H_1$), $C \\to D$ ($\\Delta H_2$), and $D \\to B$ ($\\Delta H_3$) gives $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\Delta H_3$."
+      ],
+      "finalAnswer": "<p>Total enthalpy change is independent of the pathway; e.g., for $A \\to B$ via $C$ and $D$, $\\Delta H = \\Delta H_1 + \\Delta H_2 + \\Delta H_3$.</p>",
+      "boardTip": "You may use either the symbolic $A \\to C \\to D \\to B$ cycle or the C → CO → CO<sub>2</sub> numerical example.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 46,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q085",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>State the second law of thermodynamics.</p>",
+      "steps": [
+        "The second law specifies the direction of spontaneous change.",
+        "It states that the entropy of the universe always increases during every spontaneous process."
+      ],
+      "finalAnswer": "<p>The entropy of the universe always increases during every spontaneous process.</p>",
+      "boardTip": "Keep it concise: $\\Delta S_{\\text{total}} = \\Delta S_{\\text{sys}} + \\Delta S_{\\text{surr}} &gt; 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 47,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q086",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>What is entropy?</p>",
+      "steps": [
+        "Entropy ($S$) is a thermodynamic state function.",
+        "It is a measure of the degree of disorderness or randomness of a system."
+      ],
+      "finalAnswer": "<p>Entropy is the degree of disorderness or randomness of a system.</p>",
+      "boardTip": "State “degree of disorderness or randomness” clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 47,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q087",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Write how spontaneity of a chemical reaction is related with Gibbs energy change.</p>",
+      "steps": [
+        "At constant temperature and pressure, the sign of $\\Delta G$ predicts spontaneity.",
+        "For a spontaneous chemical reaction, $\\Delta G$ is negative ($\\Delta G &lt; 0$)."
+      ],
+      "finalAnswer": "<p>For a spontaneous process at constant $T$ and $P$, $\\Delta G$ is negative ($\\Delta G &lt; 0$).</p>",
+      "boardTip": "Contrast briefly: $\\Delta G &lt; 0$ spontaneous, $\\Delta G &gt; 0$ non-spontaneous, $\\Delta G = 0$ equilibrium.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 47,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q088",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c05-t05"
+      ],
+      "question": "<p>What is standard enthalpy of formation?</p>",
+      "steps": [
+        "Standard enthalpy of formation applies to 1 mole of a compound.",
+        "It is the standard enthalpy change for the formation of one mole of a compound from its elements in their most stable states of aggregation (reference states)."
+      ],
+      "finalAnswer": "<p>It is the standard enthalpy change for the formation of one mole of a compound from its elements in their most stable state of aggregation (reference state).</p>",
+      "boardTip": "Do not omit “one mole” or “most stable state of aggregation”.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 48,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q089",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>Calculate the standard enthalpy of formation of CH<sub>3</sub>OH(l) from the following data:</p><p class=\"rxn\">CH<sub>3</sub>OH(l) + 3/2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), &nbsp; Δ<sub>r</sub>H° = −726 kJ mol<sup>−1</sup></p><p class=\"rxn\">C(graphite) + O<sub>2</sub>(g) → CO<sub>2</sub>(g), &nbsp; Δ<sub>c</sub>H° = −393 kJ mol<sup>−1</sup></p><p class=\"rxn\">H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → H<sub>2</sub>O(l), &nbsp; Δ<sub>f</sub>H° = −286 kJ mol<sup>−1</sup></p>",
+      "steps": [
+        "The target formation reaction is C(graphite) + 2 H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) → CH<sub>3</sub>OH(l).",
+        "Reverse the first equation (+726 kJ mol<sup>−1</sup>), keep the second equation (−393 kJ mol<sup>−1</sup>), and multiply the third equation by 2 (−572 kJ mol<sup>−1</sup>).",
+        "Sum the enthalpies: Δ<sub>f</sub>H° = −393 + 726 − 572 = −239 kJ mol<sup>−1</sup>."
+      ],
+      "finalAnswer": "<p>Δ<sub>f</sub>H°(CH<sub>3</sub>OH(l)) = −239 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Same numerical dataset as March 2019 Q28(b): reversing methanol combustion changes −726 to +726 kJ mol<sup>−1</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 48,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q090",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>What is a state function?</p>",
+      "steps": [
+        "Thermodynamic variables can either depend on history or only on the current state.",
+        "A function or property that depends only on the initial and final states of a system and not on the path followed is called a state function."
+      ],
+      "finalAnswer": "<p>A state function is a property that depends only on the initial and final states of a system and not on the path followed.</p>",
+      "boardTip": "Mention “initial and final states” and “independent of the path followed”.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2023,
+        "number": 49,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q091",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>Write any two examples for state function.</p>",
+      "steps": [
+        "State functions describe the state of a system regardless of how it was reached.",
+        "Examples include temperature ($T$), pressure ($p$), volume ($V$), internal energy ($U$), enthalpy ($H$), entropy ($S$), and Gibbs energy ($G$)."
+      ],
+      "finalAnswer": "<p>Temperature and pressure (other valid examples: internal energy $U$, enthalpy $H$, entropy $S$, Gibbs energy $G$).</p>",
+      "boardTip": "Never list heat ($q$) or work ($w$) as state functions—they are path functions.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2023,
+        "number": 49,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q092",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>What is a spontaneous process?</p>",
+      "steps": [
+        "Natural processes have an inherent direction of change.",
+        "A process that takes place without the help of any external agency (having a natural tendency to occur) is called a spontaneous process."
+      ],
+      "finalAnswer": "<p>A process that takes place without the help of any external agency is called a spontaneous process.</p>",
+      "boardTip": "Once started, a spontaneous process proceeds on its own.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2023,
+        "number": 50,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q093",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Find the temperature above which the reaction</p><p class=\"rxn\">MgO(s) + C(s) → Mg(s) + CO(g)</p><p>becomes spontaneous. (ΔH = 490 kJ mol<sup>−1</sup>, ΔS = 198 J K<sup>−1</sup> mol<sup>−1</sup>)</p>",
+      "steps": [
+        "At equilibrium, $\\Delta G = 0$, so $\\Delta H - T\\Delta S = 0$ and $T = \\frac{\\Delta H}{\\Delta S}$.",
+        "Convert ΔH = 490 kJ mol<sup>−1</sup> = 490 × 10<sup>3</sup> J mol<sup>−1</sup>, then $T = \\frac{490000}{198} = 2474.75$ K (printed key truncates to 2474.74 K).",
+        "Since $\\Delta H &gt; 0$ and $\\Delta S &gt; 0$, the reaction becomes spontaneous above 2474.75 K."
+      ],
+      "finalAnswer": "<p>Above 2474.75 K (or 2474.74 K), the reaction becomes spontaneous.</p>",
+      "boardTip": "Always convert ΔH to J mol<sup>−1</sup> to match ΔS in J K<sup>−1</sup> mol<sup>−1</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2023,
+        "number": 50,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q094",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c05-t02"
+      ],
+      "question": "<p>Define extensive and intensive properties. Give one example for each.</p>",
+      "steps": [
+        "Extensive properties depend on the amount of matter present in the system (e.g., mass or volume).",
+        "Intensive properties are independent of the amount of matter present in the system (e.g., temperature or pressure)."
+      ],
+      "finalAnswer": "<p><strong>Extensive property:</strong> depends on the amount of matter (e.g., mass).<br><strong>Intensive property:</strong> independent of the amount of matter (e.g., temperature).</p>",
+      "boardTip": "Pair each definition directly with an unmistakable example.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2023,
+        "number": 51,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q095",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>The equilibrium constant for a reaction is 5. What will be the value of ΔG°? ($R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, $T = 300$ K)</p>",
+      "steps": [
+        "Use $\\Delta G^\\circ = -2.303 RT \\log K$ with $K = 5$, $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 300$ K.",
+        "Substitute: $\\Delta G^\\circ = -2.303 \\times 8.314 \\times 300 \\times \\log 5 \\approx -4014.98$ J mol<sup>−1</sup> $\\approx -4.015$ kJ mol<sup>−1</sup> (or −4.01 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>ΔG° = −4015 J mol<sup>−1</sup> ≈ −4.01 kJ mol<sup>−1</sup></p>",
+      "boardTip": "Since $K &gt; 1$, $\\log K &gt; 0$ and ΔG° must be negative.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "october",
+        "year": 2023,
+        "number": 51,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q096",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>The spontaneity of a process is expressed in terms of Gibbs energy. Define Gibbs energy.</p>",
+      "steps": [
+        "Gibbs energy ($G$) is a thermodynamic state function defined by $G = H - TS$.",
+        "At constant temperature and pressure, its decrease ($-\\Delta G$) gives the maximum amount of available energy that can be converted into useful work."
+      ],
+      "finalAnswer": "<p>Gibbs energy ($G = H - TS$) is a state function whose decrease represents the maximum amount of available energy convertible into useful work at constant $T$ and $P$.</p>",
+      "boardTip": "Write both $G = H - TS$ and the useful-work interpretation.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 52,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q097",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>Write Gibbs equation.</p>",
+      "steps": [
+        "For a process at constant temperature $T$, taking changes in $G = H - TS$ yields the Gibbs equation.",
+        "Thus $\\Delta G = \\Delta H - T\\Delta S$."
+      ],
+      "finalAnswer": "<p>$\\Delta G = \\Delta H - T\\Delta S$</p>",
+      "boardTip": "Do not confuse Gibbs equation ($\\Delta G = \\Delta H - T\\Delta S$) with the definition ($G = H - TS$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 52,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q098",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c05-t03"
+      ],
+      "question": "<p>State first law of thermodynamics. Write its mathematical expression.</p>",
+      "steps": [
+        "Statement: Energy can neither be created nor destroyed; the total energy of an isolated system (or the universe) remains constant.",
+        "Mathematical expression: $\\Delta U = q + w$, where $\\Delta U$ is the change in internal energy, $q$ is heat absorbed, and $w$ is work done on the system."
+      ],
+      "finalAnswer": "<p>Energy can neither be created nor destroyed. Mathematically, $\\Delta U = q + w$.</p>",
+      "boardTip": "Define the symbols $\\Delta U$, $q$, and $w$ briefly alongside the equation.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 53,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q099",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c05-t08"
+      ],
+      "question": "<p>Which of the following is a process taking place with increase in entropy?</p><ul><li>(a) Freezing of water</li><li>(b) Condensation of steam</li><li>(c) Evaporation of water</li></ul>",
+      "steps": [
+        "Freezing (liquid → solid) and condensation (gas → liquid) increase order and decrease entropy.",
+        "Evaporation converts liquid water into water vapour (gas), greatly increasing molecular freedom and randomness, so entropy increases."
+      ],
+      "finalAnswer": "<p>(c) Evaporation of water</p>",
+      "boardTip": "Liquid → gas always increases entropy ($\\Delta S &gt; 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 53,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q100",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c05-t07"
+      ],
+      "question": "<p>Define Lattice enthalpy.</p>",
+      "steps": [
+        "Lattice enthalpy measures the stability of an ionic crystal lattice.",
+        "It is defined as the enthalpy change when one mole of an ionic compound dissociates into its ions in the gaseous state (or the heat evolved when one mole of the ionic solid is formed from its gaseous ions)."
+      ],
+      "finalAnswer": "<p>Lattice enthalpy of an ionic compound is the enthalpy change that occurs when one mole of an ionic compound dissociates into its ions in the gaseous state.</p>",
+      "boardTip": "Always specify “one mole of an ionic compound” and “gaseous state”.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 54,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q101",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c05-t07"
+      ],
+      "question": "<p>Construct an enthalpy diagram for the determination of lattice enthalpy of sodium chloride.</p>",
+      "steps": [
+        "Relate the direct formation Na(s) + ½ Cl<sub>2</sub>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) (Δ<sub>f</sub>H°) to the five-step Born–Haber pathway.",
+        "Steps: (1) sublimation Na(s) → Na(g) (Δ<sub>sub</sub>H°), (2) ionisation Na(g) → Na<sup>+</sup>(g) + e<sup>−</sup> (Δ<sub>i</sub>H°), (3) dissociation ½ Cl<sub>2</sub>(g) → Cl(g) (½ Δ<sub>bond</sub>H°), (4) electron gain Cl(g) + e<sup>−</sup> → Cl<sup>−</sup>(g) (Δ<sub>eg</sub>H°), and (5) lattice formation Na<sup>+</sup>(g) + Cl<sup>−</sup>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) (−Δ<sub>lattice</sub>H°).",
+        "By Hess’s law, Δ<sub>lattice</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>f</sub>H°."
+      ],
+      "finalAnswer": "<p>Born–Haber cycle for NaCl: Δ<sub>f</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>lattice</sub>H°.</p>",
+      "boardTip": "Draw the closed cycle with clear state labels (s), (g) and arrows pointing up for endothermic steps and down for exothermic steps.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 54,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q102",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c05-t01"
+      ],
+      "question": "<p>Identify the state functions and path functions out of the following: Enthalpy, heat, work, free energy.</p>",
+      "steps": [
+        "Enthalpy ($H$) and Gibbs free energy ($G$) depend only on the initial and final thermodynamic states, so they are state functions.",
+        "Heat ($q$) and work ($w$) depend on the path taken between states, so they are path functions."
+      ],
+      "finalAnswer": "<p><strong>State functions:</strong> Enthalpy, free energy.<br><strong>Path functions:</strong> Heat, work.</p>",
+      "boardTip": "Note that while $q$ and $w$ individually are path functions, $q + w = \\Delta U$ and $q_p = \\Delta H$ are state functions.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 55,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q103",
+      "marks": "3",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c05-t09"
+      ],
+      "question": "<p>At 298 K, $K_p$ for the reaction</p><p class=\"rxn\">N<sub>2</sub>O<sub>4</sub>(g) ⇌ 2 NO<sub>2</sub>(g)</p><p>is 0.98. Calculate the change in standard free energy and predict whether the reaction is spontaneous or not.</p>",
+      "steps": [
+        "Use $\\Delta G^\\circ = -2.303 RT \\log K_p$ with $K_p = 0.98$, $R = 8.314$ J K<sup>−1</sup> mol<sup>−1</sup>, and $T = 298$ K.",
+        "Calculate $\\Delta G^\\circ = -2.303 \\times 8.314 \\times 298 \\times \\log(0.98) = -5705.85 \\times (-0.008774) = +50.06$ J mol<sup>−1</sup>.",
+        "Because ΔG° &gt; 0 (positive), the reaction is non-spontaneous under standard conditions (note: the printed answer key correctly obtains +50.06 J mol<sup>−1</sup> but mistakenly concludes it is spontaneous)."
+      ],
+      "finalAnswer": "<p>ΔG° = +50.06 J mol<sup>−1</sup>; since ΔG° &gt; 0, the reaction is non-spontaneous under standard conditions.</p>",
+      "boardTip": "Always check consistency between sign and conclusion: $\\Delta G^\\circ &gt; 0$ ($K_p &lt; 1$) always means non-spontaneous under standard conditions.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 56,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q104",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c05-t06"
+      ],
+      "question": "<p>State Hess’s law of constant heat summation.</p>",
+      "steps": [
+        "Enthalpy change depends only on the initial and final states of a chemical reaction.",
+        "Hess’s law states that the total enthalpy change for a process is the same whether the reaction takes place in a single step or in several steps."
+      ],
+      "finalAnswer": "<p>Hess’s law states that the total enthalpy change for a process is the same whether it occurs in a single step or in several steps.</p>",
+      "boardTip": "State both the single-step and multi-step equivalence clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 57,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c05-q105",
+      "marks": "3",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c05-t07"
+      ],
+      "question": "<p>Construct an enthalpy diagram (Born–Haber cycle; printed as “Bohr-Haber cycle”) to calculate the lattice enthalpy of Na<sup>+</sup>Cl<sup>−</sup>(s).</p>",
+      "steps": [
+        "Write the direct standard formation reaction: Na(s) + ½ Cl<sub>2</sub>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) with enthalpy Δ<sub>f</sub>H°.",
+        "Trace the five-step thermochemical pathway: sublimation of Na(s) (Δ<sub>sub</sub>H°), ionisation of Na(g) (Δ<sub>i</sub>H°), bond dissociation of ½ Cl<sub>2</sub>(g) (½ Δ<sub>bond</sub>H°), electron gain by Cl(g) (Δ<sub>eg</sub>H°), and lattice formation Na<sup>+</sup>(g) + Cl<sup>−</sup>(g) → Na<sup>+</sup>Cl<sup>−</sup>(s) (−Δ<sub>lattice</sub>H°).",
+        "Apply Hess’s law around the cycle: Δ<sub>lattice</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>f</sub>H°."
+      ],
+      "finalAnswer": "<p>Born–Haber cycle for Na<sup>+</sup>Cl<sup>−</sup>(s): Δ<sub>f</sub>H° = Δ<sub>sub</sub>H° + Δ<sub>i</sub>H° + ½ Δ<sub>bond</sub>H° + Δ<sub>eg</sub>H° − Δ<sub>lattice</sub>H°.</p>",
+      "boardTip": "Note the source paper prints “Bohr-Haber” as a typo for Born–Haber; always write “Born–Haber cycle” in your answer.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 57,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

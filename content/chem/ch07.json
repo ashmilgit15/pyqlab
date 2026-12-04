@@ -1,0 +1,1170 @@
+{
+  "number": 7,
+  "title": "Redox Reactions",
+  "blurb": "Electronic concept of oxidation and reduction, competitive electron transfer and Daniell cells, oxidation number rules, Stock notation, types of redox and disproportionation reactions, and balancing by oxidation-number and half-reaction methods — 74 board sub-parts from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "c07-q001",
+      "marks": "2",
+      "examTags": ["February 2008"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>A compound is formed between oxygen and fluorine. Do you know whether it is oxygen fluoride or fluorine oxide? Explain.</p>",
+      "steps": [
+        "Fluorine ($\\text{EN} \\approx 4.0$) is more electronegative than oxygen ($\\text{EN} \\approx 3.44$).",
+        "In a binary compound, the more electronegative element carries the negative oxidation state ($-1$ for F) and takes the <em>-ide</em> suffix; here oxygen has oxidation state $+2$ in OF<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>It is <strong>oxygen fluoride</strong> (oxygen difluoride, OF<sub>2</sub>), because fluorine is more electronegative than oxygen.</p>",
+      "boardTip": "Always assign the negative oxidation state ($-1$) to fluorine; never write a positive oxidation state for fluorine in binary fluorides.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "february", "year": 2008, "number": 1, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q002",
+      "marks": "1",
+      "examTags": ["February 2008"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>NO and HNO<sub>3</sub> are two compounds of nitrogen. In which of them is N more oxidised?</p>",
+      "steps": [
+        "In NO, let the oxidation number of N be $x$: $x + (-2) = 0 \\implies x = +2$.",
+        "In HNO<sub>3</sub>, let the oxidation number of N be $y$: $+1 + y + 3(-2) = 0 \\implies y = +5$.",
+        "A higher positive oxidation number corresponds to a more oxidised state ($+5 > +2$)."
+      ],
+      "finalAnswer": "<p>N is more oxidised in <strong>HNO<sub>3</sub></strong>, where its oxidation number is $+5$ (compared to $+2$ in NO).</p>",
+      "boardTip": "Compare the computed oxidation numbers explicitly so the reason for choosing HNO<sub>3</sub> is clear.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "february", "year": 2008, "number": 1, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q003",
+      "marks": "2",
+      "examTags": ["June 2008"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Both HCl and NaH contain H, but the oxidation states of H in them are different. What is the oxidation state of H in each compound?</p>",
+      "steps": [
+        "In HCl, chlorine is more electronegative than hydrogen (Cl $= -1$), so $x + (-1) = 0 \\implies x = +1$.",
+        "In NaH (an ionic metal hydride), sodium has oxidation state $+1$, so $+1 + y = 0 \\implies y = -1$."
+      ],
+      "finalAnswer": "<p>Oxidation state of H in HCl is <strong>$+1$</strong> and in NaH is <strong>$-1$</strong>.</p>",
+      "boardTip": "Hydrogen is $+1$ with non-metals like Cl, O, and N, but $-1$ in metallic hydrides such as NaH, LiH, and CaH<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "june", "year": 2008, "number": 2, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q004",
+      "marks": "1",
+      "examTags": ["June 2008"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>What is the oxidation state of ‘S’ in SO<sub>4</sub><sup>2−</sup>?</p>",
+      "steps": [
+        "Let the oxidation state of S in SO<sub>4</sub><sup>2−</sup> be $x$, with each oxygen atom taken as $-2$.",
+        "Set the sum equal to the overall ionic charge: $x + 4(-2) = -2 \\implies x - 8 = -2 \\implies x = +6$."
+      ],
+      "finalAnswer": "<p>The oxidation state of S in SO<sub>4</sub><sup>2−</sup> is <strong>$+6$</strong>.</p>",
+      "boardTip": "For polyatomic ions, equate the sum of oxidation numbers to the net charge ($-2$), not to zero.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "june", "year": 2008, "number": 2, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q005",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Fill in the blank: The oxidation state of Cl in HClO<sub>4</sub> is ……….</p>",
+      "steps": [
+        "Assign standard oxidation numbers: H $= +1$ and O $= -2$, and let Cl $= x$.",
+        "Since HClO<sub>4</sub> is neutral, $+1 + x + 4(-2) = 0 \\implies x - 7 = 0 \\implies x = +7$."
+      ],
+      "finalAnswer": "<p><strong>$+7$</strong></p>",
+      "boardTip": "Write the sign ($+7$) explicitly; $+7$ is the maximum oxidation state of chlorine (group 17).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2009, "number": 3, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q006",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Fill in the blank: A reducing agent is a substance which ……………. electrons in a chemical reaction.</p>",
+      "steps": [
+        "By the electronic concept, oxidation is loss of electrons and reduction is gain of electrons.",
+        "A reducing agent (reductant) supplies electrons to reduce another species and is itself oxidised, so it donates or loses electrons."
+      ],
+      "finalAnswer": "<p><strong>donates</strong> (or <strong>loses</strong>)</p>",
+      "boardTip": "Keep the pair straight: a reducing agent <em>loses</em> electrons (gets oxidised); an oxidising agent <em>gains</em> electrons (gets reduced).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2009, "number": 3, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q007",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Fill in the blank: Among the elements Fluorine and Iodine, ……………. exhibits both positive and negative oxidation states.</p>",
+      "steps": [
+        "Fluorine is the most electronegative element, so in compounds it exhibits only the $-1$ oxidation state (never positive).",
+        "Iodine is less electronegative than F, O, and Cl, so it shows $-1$ (e.g. HI) as well as positive states $+1, +3, +5, +7$ (e.g. IF<sub>7</sub>, HIO<sub>3</sub>)."
+      ],
+      "finalAnswer": "<p><strong>Iodine</strong></p>",
+      "boardTip": "Among halogens, only Cl, Br, and I show positive oxidation states; fluorine only shows $0$ and $-1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2009, "number": 3, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q008",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Chemical reactions which involve oxidation and reduction are called redox reactions. The unbalanced equation in the ionic form of a redox reaction is shown below.</p><p class=\"rxn\">Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Acidic medium</span>⟶</span> Fe<sup>3+</sup>(aq) + Cr<sup>3+</sup>(aq)</p><p>Identify the oxidising agent in this reaction.</p>",
+      "steps": [
+        "Assign oxidation numbers: Fe changes from $+2$ to $+3$ (oxidised), while Cr in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> changes from $+6$ to $+3$ in Cr<sup>3+</sup> (reduced).",
+        "The species that accepts electrons and undergoes reduction is the oxidising agent: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (specifically Cr in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>)."
+      ],
+      "finalAnswer": "<p><strong>Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup></strong> (Cr in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>)</p>",
+      "boardTip": "Write the full dichromate ion Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> (or specify Cr in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>), not just Cr<sup>3+</sup> which is on the product side.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2010, "number": 4, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q009",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>For the unbalanced redox reaction:</p><p class=\"rxn\">Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Acidic medium</span>⟶</span> Fe<sup>3+</sup>(aq) + Cr<sup>3+</sup>(aq)</p><p>Name the species getting oxidized in the above reaction.</p>",
+      "steps": [
+        "Check the oxidation number changes: Fe in Fe<sup>2+</sup> goes from $+2$ to $+3$ in Fe<sup>3+</sup> (an increase of $+1$).",
+        "An increase in oxidation number (loss of an electron) is oxidation, so Fe<sup>2+</sup> gets oxidised."
+      ],
+      "finalAnswer": "<p><strong>Fe<sup>2+</sup></strong></p>",
+      "boardTip": "Always name the <em>reactant</em> species (Fe<sup>2+</sup>), not the product Fe<sup>3+</sup>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2010, "number": 4, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q010",
+      "marks": "3",
+      "examTags": ["March 2010"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Balance the following equation by oxidation number method:</p><p class=\"rxn\">Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Acidic medium</span>⟶</span> Fe<sup>3+</sup>(aq) + Cr<sup>3+</sup>(aq)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers:</strong> Fe changes from $+2$ to $+3$ (increase $= 1$), and Cr changes from $+6$ in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> to $+3$ in Cr<sup>3+</sup> (decrease $= 3$ per Cr atom, so $2 \\times 3 = 6$ for Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>).",
+        "<strong>Equate total oxidation number change and balance non-O/H atoms:</strong> Multiply Fe<sup>2+</sup> and Fe<sup>3+</sup> by $6$, and balance the $2$ Cr atoms on RHS: 6 Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ 6 Fe<sup>3+</sup> + 2 Cr<sup>3+</sup>.",
+        "<strong>Balance charge in acidic medium:</strong> Net charge on LHS is $6(+2) + (-2) = +10$ and on RHS is $6(+3) + 2(+3) = +24$. Add 14 H<sup>+</sup> to LHS: 6 Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> ⟶ 6 Fe<sup>3+</sup> + 2 Cr<sup>3+</sup>.",
+        "<strong>Balance H and O atoms:</strong> Add 7 H<sub>2</sub>O to RHS. Verify atom counts (6 Fe, 2 Cr, 7 O, 14 H on each side) and net charge ($+24$ on each side)."
+      ],
+      "finalAnswer": "<p class=\"rxn\">6 Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + 14 H<sup>+</sup>(aq) ⟶ 6 Fe<sup>3+</sup>(aq) + 2 Cr<sup>3+</sup>(aq) + 7 H<sub>2</sub>O(l)</p>",
+      "boardTip": "Remember there are 2 Cr atoms in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>, so the total decrease per formula unit is $2 \\times 3 = 6$, requiring 6 Fe<sup>2+</sup>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2010, "number": 4, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q011",
+      "marks": "1",
+      "examTags": ["September 2010"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>A farmer prepared 1% solution of copper sulphate using an iron rod as the stirrer for preparing Bordeaux mixture. Next day he noticed that the blue colour almost disappeared and the iron rod got coated with reddish brown material. What is the reddish brown material deposited on the iron rod?</p>",
+      "steps": [
+        "Iron is higher than copper in the reactivity/activity series, so Fe displaces Cu<sup>2+</sup> ions from CuSO<sub>4</sub> solution.",
+        "The displaced Cu<sup>2+</sup> ions are reduced to metallic copper, which deposits as a reddish-brown coating on the iron rod."
+      ],
+      "finalAnswer": "<p><strong>Copper</strong> (Cu)</p>",
+      "boardTip": "Do not store or stir CuSO<sub>4</sub> solutions with an iron vessel/rod, because iron spontaneously displaces copper.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2010, "number": 5, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q012",
+      "marks": "1",
+      "examTags": ["September 2010"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>A farmer prepared 1% solution of copper sulphate using an iron rod as the stirrer for preparing Bordeaux mixture. Next day he noticed that the blue colour almost disappeared and the iron rod got coated with reddish brown material. Account for the colour change of the solution.</p>",
+      "steps": [
+        "The blue colour of CuSO<sub>4</sub> solution is due to hydrated Cu<sup>2+</sup>(aq) ions.",
+        "Iron displaces copper from CuSO<sub>4</sub> solution to form FeSO<sub>4</sub>(aq) (pale green), removing Cu<sup>2+</sup> ions and causing the blue colour to disappear."
+      ],
+      "finalAnswer": "<p>Iron displaces copper from CuSO<sub>4</sub> solution to form FeSO<sub>4</sub> (pale green), so the blue colour of Cu<sup>2+</sup> disappears.</p>",
+      "boardTip": "Name both the product formed (FeSO<sub>4</sub>) and the reason (displacement of Cu<sup>2+</sup> by Fe) to secure the full 1 mark.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2010, "number": 5, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q013",
+      "marks": "1",
+      "examTags": ["September 2010"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>When an iron rod is placed in copper sulphate solution, the blue colour disappears and a reddish brown coating forms on the rod. Justify this phenomenon as a redox reaction.</p>",
+      "steps": [
+        "Write the chemical equation with oxidation numbers: Fe(s) [0] + CuSO<sub>4</sub>(aq) [Cu $= +2$, S $= +6$, O $= -2$] ⟶ FeSO<sub>4</sub>(aq) [Fe $= +2$, S $= +6$, O $= -2$] + Cu(s) [0].",
+        "The oxidation number of Fe increases from $0$ to $+2$ (oxidation), while that of Cu decreases from $+2$ to $0$ (reduction).",
+        "Since both oxidation and reduction occur simultaneously, it is a redox reaction."
+      ],
+      "finalAnswer": "<p>In Fe + CuSO<sub>4</sub> ⟶ FeSO<sub>4</sub> + Cu, Fe is oxidised ($0 \\to +2$) and Cu<sup>2+</sup> is reduced ($+2 \\to 0$) simultaneously; hence it is a redox reaction.</p>",
+      "boardTip": "Note that S remains at $+6$ and O at $-2$ in both CuSO<sub>4</sub> and FeSO<sub>4</sub> (spectator SO<sub>4</sub><sup>2−</sup> ion); only Fe and Cu change oxidation state.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2010, "number": 5, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q014",
+      "marks": "3",
+      "examTags": ["March 2011"],
+      "topicIds": ["c07-t08"],
+      "question": "<p>Balance the following equation by the half reaction method:</p><p class=\"rxn\">Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + H<sup>+</sup>(aq) ⟶ Fe<sup>3+</sup>(aq) + Cr<sup>3+</sup>(aq) + H<sub>2</sub>O(l)</p>",
+      "steps": [
+        "<strong>Split into half-reactions:</strong> Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup>; Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ Cr<sup>3+</sup>.",
+        "<strong>Balance atoms other than O and H:</strong> Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup>; Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ 2 Cr<sup>3+</sup>.",
+        "<strong>Balance O and H in acidic medium:</strong> Add 7 H<sub>2</sub>O to RHS and 14 H<sup>+</sup> to LHS of the reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> ⟶ 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O.",
+        "<strong>Balance charges with electrons:</strong> Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup> + e<sup>−</sup>; Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> + 6 e<sup>−</sup> ⟶ 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O.",
+        "<strong>Equalise electrons and add:</strong> Multiply the oxidation half by $6$ and add to the reduction half (6 e<sup>−</sup> cancels) to obtain 6 Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> ⟶ 6 Fe<sup>3+</sup> + 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O."
+      ],
+      "finalAnswer": "<p class=\"rxn\">6 Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + 14 H<sup>+</sup>(aq) ⟶ 6 Fe<sup>3+</sup>(aq) + 2 Cr<sup>3+</sup>(aq) + 7 H<sub>2</sub>O(l)</p>",
+      "boardTip": "Follow the requested method: here the question specifies the half-reaction (ion-electron) method, so write separate oxidation and reduction half-reactions before adding them.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2011, "number": 6, "part": "", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q015",
+      "marks": "1",
+      "examTags": ["October 2011"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>The chemical reactions taking place in electrochemical cells are redox reactions. A Daniell cell is represented below. As the reaction proceeds in this cell, one of the metal rods gets dissolved in its solution and the other metal gets deposited from the solution to the metal rod. Which metal is getting deposited?</p>",
+      "steps": [
+        "In a Daniell cell, electrons flow from the zinc anode (negative) to the copper cathode (positive).",
+        "At the copper electrode, Cu<sup>2+</sup> ions from the solution gain electrons and deposit as metallic copper: Cu<sup>2+</sup>(aq) + 2 e<sup>−</sup> ⟶ Cu(s)."
+      ],
+      "finalAnswer": "<p><strong>Copper</strong> (Cu)</p>",
+      "boardTip": "Trace the electron flow arrow in the diagram: electrons enter the copper rod, reducing Cu<sup>2+</sup> to Cu metal on the rod.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c07-q007-f1.png",
+          "placement": "question",
+          "alt": "Schematic of a Daniell cell showing a negative zinc electrode in a zinc salt solution and a positive copper electrode in a copper salt solution connected by a salt bridge, with arrows indicating electron flow from zinc to copper and conventional current from copper to zinc.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {"chapter": 7, "kind": "october", "year": 2011, "number": 7, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q016",
+      "marks": "1",
+      "examTags": ["October 2011"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>The chemical reactions taking place in electrochemical cells are redox reactions. A Daniell cell is represented below. Identify the metal (species) acting as the oxidising agent in this reaction.</p>",
+      "steps": [
+        "The overall Daniell cell reaction is Zn(s) + Cu<sup>2+</sup>(aq) ⟶ Zn<sup>2+</sup>(aq) + Cu(s).",
+        "Cu<sup>2+</sup> accepts two electrons from Zn and gets reduced to Cu, so Cu<sup>2+</sup> (copper ion) acts as the oxidising agent."
+      ],
+      "finalAnswer": "<p><strong>Cu<sup>2+</sup></strong> (copper(II) ion)</p>",
+      "boardTip": "Write Cu<sup>2+</sup> rather than Cu metal: the ion Cu<sup>2+</sup> accepts electrons and is reduced.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c07-q007-f1.png",
+          "placement": "question",
+          "alt": "Schematic of a Daniell cell showing a negative zinc electrode in a zinc salt solution and a positive copper electrode in a copper salt solution connected by a salt bridge, with arrows indicating electron flow from zinc to copper and conventional current from copper to zinc.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {"chapter": 7, "kind": "october", "year": 2011, "number": 7, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q017",
+      "marks": "1",
+      "examTags": ["October 2011"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>The chemical reactions taking place in electrochemical cells are redox reactions. A Daniell cell is represented below. Write the chemical equation of the reaction taking place at the first compartment.</p>",
+      "steps": [
+        "The first (left) compartment contains the zinc rod dipped in a zinc salt solution, which acts as the anode (negative electrode).",
+        "At the anode, zinc undergoes oxidation by losing two electrons: Zn(s) ⟶ Zn<sup>2+</sup>(aq) + 2 e<sup>−</sup>."
+      ],
+      "finalAnswer": "<p class=\"rxn\">Zn(s) ⟶ Zn<sup>2+</sup>(aq) + 2 e<sup>−</sup></p>",
+      "boardTip": "Remember “AnOx / RedCat”: oxidation occurs at the anode (left compartment in the Daniell cell diagram).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c07-q007-f1.png",
+          "placement": "question",
+          "alt": "Schematic of a Daniell cell showing a negative zinc electrode in a zinc salt solution and a positive copper electrode in a copper salt solution connected by a salt bridge, with arrows indicating electron flow from zinc to copper and conventional current from copper to zinc.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {"chapter": 7, "kind": "october", "year": 2011, "number": 7, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q018",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>In redox reactions, oxidation and reduction occur simultaneously. How are oxidation and reduction related to the oxidation number?</p>",
+      "steps": [
+        "Loss of electrons raises the effective positive state (oxidation number) of an element.",
+        "Gain of electrons lowers the oxidation number of an element."
+      ],
+      "finalAnswer": "<p><strong>Oxidation</strong> is the process of increase in the oxidation number of an element, and <strong>reduction</strong> is the process of decrease in the oxidation number of an element.</p>",
+      "boardTip": "State both definitions cleanly in one sentence each (increase = oxidation; decrease = reduction).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2012, "number": 8, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q019",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>During a group discussion, one of your friends argues that thermal decomposition of KClO<sub>3</sub> is a redox reaction while that of CaCO<sub>3</sub> is not a redox reaction. Give your opinion and substantiate.</p>",
+      "steps": [
+        "The friend's statement is correct. Consider the thermal decomposition of KClO<sub>3</sub>: 2 KClO<sub>3</sub>(s) [K $= +1$, Cl $= +5$, O $= -2$] ⟶ 2 KCl(s) [K $= +1$, Cl $= -1$] + 3 O<sub>2</sub>(g) [O $= 0$]. Here Cl is reduced ($+5 \\to -1$) and O is oxidised ($-2 \\to 0$), so it is a redox reaction.",
+        "Now consider CaCO<sub>3</sub>: CaCO<sub>3</sub>(s) [Ca $= +2$, C $= +4$, O $= -2$] ⟶ CaO(s) [Ca $= +2$, O $= -2$] + CO<sub>2</sub>(g) [C $= +4$, O $= -2$]. Since there is no change in oxidation number of any element, it is not a redox reaction."
+      ],
+      "finalAnswer": "<p>Yes, the argument is correct: in 2 KClO<sub>3</sub> ⟶ 2 KCl + 3 O<sub>2</sub>, Cl is reduced ($+5 \\to -1$) and O is oxidised ($-2 \\to 0$) (redox); in CaCO<sub>3</sub> ⟶ CaO + CO<sub>2</sub>, no oxidation numbers change (non-redox).</p>",
+      "boardTip": "Write both balanced equations with oxidation numbers marked above each atom to substantiate your answer quickly.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2012, "number": 8, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q020",
+      "marks": "1",
+      "examTags": ["September 2012"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Using Stock notation, represent the following compounds: FeO and MnO<sub>2</sub>.</p>",
+      "steps": [
+        "In FeO, O $= -2$, so Fe $= +2$; in Stock notation, write the Roman numeral II in parentheses after Fe: Fe(II)O.",
+        "In MnO<sub>2</sub>, two O atoms give $2(-2) = -4$, so Mn $= +4$; in Stock notation, write (IV) after Mn: Mn(IV)O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>Fe(II)O</strong> and <strong>Mn(IV)O<sub>2</sub></strong></p>",
+      "boardTip": "In Stock notation, place the Roman numeral directly after the metal symbol inside parentheses with no space: Fe(II)O, not FeO(II).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2012, "number": 9, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q021",
+      "marks": "2",
+      "examTags": ["September 2012"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>Redox reactions are those reactions in which oxidation and reduction take place simultaneously. Write any two redox reactions.</p>",
+      "steps": [
+        "Example 1 (combination redox reaction): 2 Na(s) + Cl<sub>2</sub>(g) ⟶ 2 NaCl(s), where Na is oxidised ($0 \\to +1$) and Cl is reduced ($0 \\to -1$).",
+        "Example 2 (displacement redox reaction): Fe(s) + 2 HCl(aq) ⟶ FeCl<sub>2</sub>(aq) + H<sub>2</sub>(g), where Fe is oxidised ($0 \\to +2$) and H is reduced ($+1 \\to 0$)."
+      ],
+      "finalAnswer": "<p class=\"rxn\">2 Na(s) + Cl<sub>2</sub>(g) ⟶ 2 NaCl(s)<br>Fe(s) + 2 HCl(aq) ⟶ FeCl<sub>2</sub>(aq) + H<sub>2</sub>(g)</p>",
+      "boardTip": "Make sure both equations you write are properly balanced and involve an actual change in oxidation numbers.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2012, "number": 9, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q022",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>Competitive electron transfer reactions are utilized in the construction of Galvanic cells. Write the redox reaction involved when metallic cobalt is placed in a nickel sulphate solution. (Note: Only the ionic reaction is required.)</p>",
+      "steps": [
+        "Cobalt is a stronger reducing agent than nickel, so metallic Co releases electrons and goes into solution as Co<sup>2+</sup>(aq).",
+        "Ni<sup>2+</sup>(aq) ions from nickel sulphate gain those two electrons and deposit as metallic Ni(s)."
+      ],
+      "finalAnswer": "<p class=\"rxn\">Co(s) + Ni<sup>2+</sup>(aq) ⟶ Co<sup>2+</sup>(aq) + Ni(s)</p>",
+      "boardTip": "Omit the spectator SO<sub>4</sub><sup>2−</sup> ion since the question asks only for the ionic equation, and include state symbols.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2013, "number": 10, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q023",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>In the reaction:</p><p class=\"rxn\">Pb(s) + PbO<sub>2</sub>(s) + 2 H<sub>2</sub>SO<sub>4</sub>(aq) ⟶ 2 PbSO<sub>4</sub>(s) + 2 H<sub>2</sub>O(l)</p><p>Identify the following: i) Substance oxidised &nbsp; ii) Substance reduced &nbsp; iii) Oxidising agent &nbsp; iv) Reducing agent</p>",
+      "steps": [
+        "Assign oxidation numbers to Pb: Pb(s) $= 0$, Pb in PbO<sub>2</sub> $= +4$, and Pb in PbSO<sub>4</sub> $= +2$ (while H $= +1$, S $= +6$, O $= -2$ throughout).",
+        "Pb(s) increases from $0$ to $+2$, so Pb is oxidised and acts as the reducing agent.",
+        "Pb in PbO<sub>2</sub> decreases from $+4$ to $+2$, so Pb in PbO<sub>2</sub> (PbO<sub>2</sub>) is reduced and acts as the oxidising agent."
+      ],
+      "finalAnswer": "<p>(i) Substance oxidised: <strong>Pb</strong><br>(ii) Substance reduced: <strong>Pb in PbO<sub>2</sub></strong> (PbO<sub>2</sub>)<br>(iii) Oxidising agent: <strong>Pb in PbO<sub>2</sub></strong> (PbO<sub>2</sub>)<br>(iv) Reducing agent: <strong>Pb</strong></p>",
+      "boardTip": "This is a comproportionation reaction (reverse of disproportionation): Pb(0) and Pb(+4) both converge to Pb(+2) in PbSO<sub>4</sub>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2013, "number": 10, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q024",
+      "marks": "1",
+      "examTags": ["September 2013"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Calculate the oxidation number of Cr in Cr<sub>2</sub>O<sub>3</sub> and S in H<sub>2</sub>SO<sub>4</sub>.</p>",
+      "steps": [
+        "For Cr<sub>2</sub>O<sub>3</sub>: let Cr $= x$. Then $2x + 3(-2) = 0 \\implies 2x = 6 \\implies x = +3$.",
+        "For H<sub>2</sub>SO<sub>4</sub>: let S $= y$. Then $2(+1) + y + 4(-2) = 0 \\implies y - 6 = 0 \\implies y = +6$."
+      ],
+      "finalAnswer": "<p>Oxidation number of Cr in Cr<sub>2</sub>O<sub>3</sub> is <strong>$+3$</strong> and S in H<sub>2</sub>SO<sub>4</sub> is <strong>$+6$</strong>.</p>",
+      "boardTip": "Divide by 2 in Cr<sub>2</sub>O<sub>3</sub> because the formula has two Cr atoms.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2013, "number": 11, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q025",
+      "marks": "2",
+      "examTags": ["September 2013"],
+      "topicIds": ["c07-t06"],
+      "question": "<p>In disproportionation reaction an element in one oxidation state is simultaneously oxidised and reduced. Identify the element undergoing disproportionation in the following reaction:</p><p class=\"rxn\">P<sub>4</sub> + 3 OH<sup>−</sup> + 3 H<sub>2</sub>O ⟶ PH<sub>3</sub> + 3 H<sub>2</sub>PO<sub>2</sub><sup>−</sup></p>",
+      "steps": [
+        "Assign oxidation numbers to phosphorus: in elemental P<sub>4</sub>, P $= 0$; in PH<sub>3</sub>, $x + 3(+1) = 0 \\implies x = -3$; in H<sub>2</sub>PO<sub>2</sub><sup>−</sup>, $2(+1) + y + 2(-2) = -1 \\implies y = +1$.",
+        "Thus phosphorus in P<sub>4</sub> is simultaneously reduced ($0 \\to -3$ in PH<sub>3</sub>) and oxidised ($0 \\to +1$ in H<sub>2</sub>PO<sub>2</sub><sup>−</sup>)."
+      ],
+      "finalAnswer": "<p><strong>Phosphorus (P<sub>4</sub>)</strong> undergoes disproportionation ($0 \\to -3$ in PH<sub>3</sub> and $0 \\to +1$ in H<sub>2</sub>PO<sub>2</sub><sup>−</sup>).</p>",
+      "boardTip": "Always show the oxidation states of the element on both sides ($0 \\to -3$ and $0 \\to +1$) to prove disproportionation.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2013, "number": 11, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q026",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Write the formula of the following compounds:</p><ol type=\"i\"><li>Nickel (II) sulphate</li><li>Tin (IV) oxide</li></ol>",
+      "steps": [
+        "Nickel(II) is Ni<sup>2+</sup> and sulphate is SO<sub>4</sub><sup>2−</sup>; combining them in a $1:1$ ratio gives NiSO<sub>4</sub>.",
+        "Tin(IV) is Sn<sup>4+</sup> and oxide is O<sup>2−</sup>; balancing the charges ($+4 + 2(-2) = 0$) gives SnO<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>(i) <strong>NiSO<sub>4</sub></strong> &nbsp; (ii) <strong>SnO<sub>2</sub></strong></p>",
+      "boardTip": "Use the Roman numeral in the Stock name directly as the positive oxidation state of the metal when balancing charges with the anion.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2014, "number": 12, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q027",
+      "marks": "2",
+      "examTags": ["March 2014"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>Fluorine reacts with ice as given below:</p><p class=\"rxn\">H<sub>2</sub>O(s) + F<sub>2</sub>(g) ⟶ HF(g) + HOF(g)</p><p>Justify that this is a redox reaction.</p>",
+      "steps": [
+        "Assign oxidation numbers using electronegativity ($\\text{F} > \\text{O} > \\text{H}$): in H<sub>2</sub>O, H $= +1$ and O $= -2$; in F<sub>2</sub>, F $= 0$; in HF, H $= +1$ and F $= -1$; in HOF, H $= +1$, F $= -1$, and O $= 0$.",
+        "The oxidation number of O increases from $-2$ in H<sub>2</sub>O to $0$ in HOF (oxidation), while the oxidation number of F decreases from $0$ in F<sub>2</sub> to $-1$ in both HF and HOF (reduction).",
+        "Because both oxidation and reduction occur simultaneously, this is a redox reaction."
+      ],
+      "finalAnswer": "<p>It is a redox reaction because O is oxidised ($-2$ in H<sub>2</sub>O $\\to 0$ in HOF) while F is reduced ($0$ in F<sub>2</sub> $\\to -1$ in HF and HOF).</p>",
+      "boardTip": "In HOF (H–O–F), fluorine is more electronegative than oxygen, so F is $-1$ and O is $0$ (fluorine never takes a $+1$ state).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2014, "number": 12, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q028",
+      "marks": "1",
+      "examTags": ["August 2014"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Using Stock notation, represent the following compounds: i) HAuCl<sub>4</sub> &nbsp; ii) MnO<sub>2</sub></p>",
+      "steps": [
+        "In HAuCl<sub>4</sub>, H $= +1$ and Cl $= -1$, so $+1 + x + 4(-1) = 0 \\implies x = +3$ for Au, giving HAu(III)Cl<sub>4</sub>.",
+        "In MnO<sub>2</sub>, O $= -2$, so $y + 2(-2) = 0 \\implies y = +4$ for Mn, giving Mn(IV)O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>(i) <strong>HAu(III)Cl<sub>4</sub></strong> &nbsp; (ii) <strong>Mn(IV)O<sub>2</sub></strong></p>",
+      "boardTip": "Always calculate the metal's oxidation state first; in HAuCl<sub>4</sub> do not forget the $+1$ contribution from H.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "august", "year": 2014, "number": 13, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q029",
+      "marks": "1",
+      "examTags": ["August 2014"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Define the electronic concept of oxidation and reduction.</p>",
+      "steps": [
+        "Oxidation is defined as the process in which an atom, ion, or molecule loses (removes) one or more electrons.",
+        "Reduction is defined as the process in which an atom, ion, or molecule gains (adds) one or more electrons."
+      ],
+      "finalAnswer": "<p>According to the electronic concept, <strong>oxidation</strong> is the removal (loss) of electrons and <strong>reduction</strong> is the addition (gain) of electrons.</p>",
+      "boardTip": "Remember the mnemonic OIL RIG: Oxidation Is Loss, Reduction Is Gain (of electrons).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "august", "year": 2014, "number": 13, "part": "b-i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q030",
+      "marks": "1",
+      "examTags": ["August 2014"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Find out the oxidiser and reducer in the following reaction on the basis of the electronic concept:</p><p class=\"rxn\">2 Na(s) + Cl<sub>2</sub>(g) ⟶ 2 NaCl(s)</p>",
+      "steps": [
+        "Split into electron-transfer half-reactions: 2 Na ⟶ 2 Na<sup>+</sup> + 2 e<sup>−</sup> (Na loses electrons, so Na is oxidised) and Cl<sub>2</sub> + 2 e<sup>−</sup> ⟶ 2 Cl<sup>−</sup> (Cl<sub>2</sub> gains electrons, so Cl<sub>2</sub> is reduced).",
+        "The electron donor (Na) is the reducer (reducing agent), and the electron acceptor (Cl<sub>2</sub>) is the oxidiser (oxidising agent)."
+      ],
+      "finalAnswer": "<p>Oxidiser: <strong>Cl<sub>2</sub></strong> &nbsp; | &nbsp; Reducer: <strong>Na</strong></p>",
+      "boardTip": "Do not swap the labels: the species that loses electrons is the <em>reducer</em>, and the one that gains electrons is the <em>oxidiser</em>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "august", "year": 2014, "number": 13, "part": "b-ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q031",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Given the redox reaction:</p><p class=\"rxn\">CuO(s) + H<sub>2</sub>(g) ⟶ Cu(s) + H<sub>2</sub>O(g)</p><ol type=\"i\"><li>Identify the species which undergo reduction and which undergo oxidation.</li><li>Identify the reductant and oxidant in the above reaction.</li></ol>",
+      "steps": [
+        "Assign oxidation numbers: Cu in CuO ($+2$) decreases to Cu ($0$), so CuO undergoes reduction; H in H<sub>2</sub> ($0$) increases to H in H<sub>2</sub>O ($+1$), so H<sub>2</sub> undergoes oxidation.",
+        "The species reduced (CuO) is the oxidant (oxidising agent), and the species oxidised (H<sub>2</sub>) is the reductant (reducing agent)."
+      ],
+      "finalAnswer": "<p>(i) Substance oxidised: <strong>H<sub>2</sub></strong>; Substance reduced: <strong>CuO</strong><br>(ii) Reductant: <strong>H<sub>2</sub></strong>; Oxidant: <strong>CuO</strong></p>",
+      "boardTip": "Both oxidant and reductant must be chosen from the reactant side (CuO and H<sub>2</sub>), not the products.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2015, "number": 14, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q032",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>Among the following reactions, identify the one which is NOT a redox reaction.</p><ol type=\"I\"><li>3 Mg(s) + N<sub>2</sub>(g) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Δ</span>⟶</span> Mg<sub>3</sub>N<sub>2</sub>(s)</li><li>Fe(s) + 2 HCl(aq) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Δ</span>⟶</span> FeCl<sub>2</sub>(aq) + H<sub>2</sub>(g)</li><li>CaCO<sub>3</sub>(s) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Δ</span>⟶</span> CaO(s) + CO<sub>2</sub>(g)</li><li>2 NaH(s) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Δ</span>⟶</span> 2 Na(s) + H<sub>2</sub>(g)</li></ol>",
+      "steps": [
+        "Check oxidation number changes: in I, Mg ($0 \\to +2$) and N ($0 \\to -3$) change; in II, Fe ($0 \\to +2$) and H ($+1 \\to 0$) change; in IV, Na ($+1 \\to 0$) and H ($-1 \\to 0$) change.",
+        "In III, Ca ($+2$), C ($+4$), and O ($-2$) have the exact same oxidation numbers in CaCO<sub>3</sub>, CaO, and CO<sub>2</sub>, so it is not a redox reaction."
+      ],
+      "finalAnswer": "<p><strong>III.</strong> <span class=\"rxn\">CaCO<sub>3</sub>(s) <span class=\"rxn-arrow\"><span class=\"rxn-cond\">Δ</span>⟶</span> CaO(s) + CO<sub>2</sub>(g)</span></p>",
+      "boardTip": "A quick shortcut: any reaction involving a free element on one side (Mg, N<sub>2</sub>, Fe, H<sub>2</sub>, Na) is always redox; CaCO<sub>3</sub> decomposition has no free elements and no oxidation-state change.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2015, "number": 14, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q033",
+      "marks": "3",
+      "examTags": ["September 2015"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Identify the oxidant and reductant in the following ionic equation and balance it using oxidation number method:</p><p class=\"rxn\">MnO<sub>4</sub><sup>−</sup>(aq) + Br<sup>−</sup>(aq) + H<sup>+</sup>(aq) ⟶ Mn<sup>2+</sup>(aq) + Br<sub>2</sub>(l) + H<sub>2</sub>O(l)</p>",
+      "steps": [
+        "<strong>Identify oxidant and reductant:</strong> Mn in MnO<sub>4</sub><sup>−</sup> decreases from $+7$ to $+2$ in Mn<sup>2+</sup> (reduced, so <strong>MnO<sub>4</sub><sup>−</sup> is the oxidant</strong>); Br<sup>−</sup> increases from $-1$ to $0$ in Br<sub>2</sub> (oxidised, so <strong>Br<sup>−</sup> is the reductant</strong>).",
+        "<strong>Equate oxidation number change and balance non-O/H atoms:</strong> Mn decreases by $5$ while Br increases by $1$ per atom ($2$ per Br<sub>2</sub>). Multiply MnO<sub>4</sub><sup>−</sup> by $2$ (total decrease $10$) and Br<sup>−</sup> by $10$ (total increase $10$): 2 MnO<sub>4</sub><sup>−</sup> + 10 Br<sup>−</sup> + H<sup>+</sup> ⟶ 2 Mn<sup>2+</sup> + 5 Br<sub>2</sub> + H<sub>2</sub>O.",
+        "<strong>Balance charge in acidic medium:</strong> Excluding H<sup>+</sup>, LHS charge is $2(-1) + 10(-1) = -12$ and RHS charge is $2(+2) = +4$. To equate charges, we need $16$ H<sup>+</sup> on LHS (total charge $+4$ on both sides).",
+        "<strong>Balance H and O atoms:</strong> With 16 H<sup>+</sup> on LHS, place 8 H<sub>2</sub>O on RHS. Atom counts match (2 Mn, 10 Br, 8 O, 16 H) and net charge is $+4$ on both sides."
+      ],
+      "finalAnswer": "<p>Oxidant: <strong>MnO<sub>4</sub><sup>−</sup></strong> &nbsp; | &nbsp; Reductant: <strong>Br<sup>−</sup></strong></p><p class=\"rxn\">2 MnO<sub>4</sub><sup>−</sup>(aq) + 10 Br<sup>−</sup>(aq) + 16 H<sup>+</sup>(aq) ⟶ 2 Mn<sup>2+</sup>(aq) + 5 Br<sub>2</sub>(l) + 8 H<sub>2</sub>O(l)</p>",
+      "boardTip": "Do not forget the first part of the question — explicitly state both the oxidant (MnO<sub>4</sub><sup>−</sup>) and the reductant (Br<sup>−</sup>) before or after balancing.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2015, "number": 15, "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q034",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>Redox reactions can be considered as electron transfer reactions. In an experiment a copper rod is dipped in AgNO<sub>3</sub> solution. What happens to the colour of the solution and why?</p>",
+      "steps": [
+        "Copper is more reactive than silver, so Cu displaces Ag<sup>+</sup> ions from AgNO<sub>3</sub> solution: Cu(s) + 2 AgNO<sub>3</sub>(aq) ⟶ Cu(NO<sub>3</sub>)<sub>2</sub>(aq) + 2 Ag(s).",
+        "Formation of hydrated Cu<sup>2+</sup>(aq) ions turns the originally colourless solution pale blue."
+      ],
+      "finalAnswer": "<p>The solution becomes <strong>pale blue</strong> because Cu displaces Ag from AgNO<sub>3</sub> to form Cu(NO<sub>3</sub>)<sub>2</sub> (Cu<sup>2+</sup> ions): Cu + 2 AgNO<sub>3</sub> ⟶ Cu(NO<sub>3</sub>)<sub>2</sub> + 2 Ag.</p>",
+      "boardTip": "Mention both the colour change (colourless to pale blue) and the reason (formation of Cu<sup>2+</sup> / Cu(NO<sub>3</sub>)<sub>2</sub>).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2016, "number": 16, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q035",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>In an experiment a copper rod is dipped in AgNO<sub>3</sub> solution: Cu(s) + 2 AgNO<sub>3</sub>(aq) ⟶ Cu(NO<sub>3</sub>)<sub>2</sub>(aq) + 2 Ag(s). Identify the oxidising and reducing agents in this reaction.</p>",
+      "steps": [
+        "Cu goes from $0$ to $+2$ in Cu(NO<sub>3</sub>)<sub>2</sub> (loses electrons, oxidised), so Cu is the reducing agent.",
+        "Ag<sup>+</sup> in AgNO<sub>3</sub> goes from $+1$ to $0$ in Ag (gains electrons, reduced), so AgNO<sub>3</sub> (Ag<sup>+</sup>) is the oxidising agent."
+      ],
+      "finalAnswer": "<p>Oxidising agent: <strong>AgNO<sub>3</sub></strong> (Ag<sup>+</sup>) &nbsp; | &nbsp; Reducing agent: <strong>Cu</strong></p>",
+      "boardTip": "Keep track of electron transfer: Cu gives electrons to Ag<sup>+</sup>, making Cu the reducer and AgNO<sub>3</sub> the oxidiser.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2016, "number": 16, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q036",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Calculate the oxidation number of Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> and P in H<sub>2</sub>P<sub>2</sub>O<sub>5</sub>.</p>",
+      "steps": [
+        "In K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>: $2(+1) + 2x + 7(-2) = 0 \\implies 2x - 12 = 0 \\implies x = +6$.",
+        "In H<sub>2</sub>P<sub>2</sub>O<sub>5</sub>: $2(+1) + 2y + 5(-2) = 0 \\implies 2y - 8 = 0 \\implies y = +4$."
+      ],
+      "finalAnswer": "<p>Oxidation number of Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> $= \\mathbf{+6}$; P in H<sub>2</sub>P<sub>2</sub>O<sub>5</sub> $= \\mathbf{+4}$.</p>",
+      "boardTip": "Check the subscript on each element carefully: both Cr<sub>2</sub> and P<sub>2</sub> have 2 atoms per formula unit.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2016, "number": 16, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q037",
+      "marks": "1",
+      "examTags": ["September 2016"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>In a redox reaction, reduction and oxidation take place simultaneously. Write the redox reaction in a Daniell cell.</p>",
+      "steps": [
+        "At the zinc anode, Zn is oxidised: Zn(s) ⟶ Zn<sup>2+</sup>(aq) + 2 e<sup>−</sup>; at the copper cathode, Cu<sup>2+</sup> is reduced: Cu<sup>2+</sup>(aq) + 2 e<sup>−</sup> ⟶ Cu(s).",
+        "Adding the two half-cell reactions gives the overall cell reaction: Zn(s) + Cu<sup>2+</sup>(aq) ⟶ Zn<sup>2+</sup>(aq) + Cu(s)."
+      ],
+      "finalAnswer": "<p class=\"rxn\">Zn(s) + Cu<sup>2+</sup>(aq) ⟶ Zn<sup>2+</sup>(aq) + Cu(s)</p>",
+      "boardTip": "Writing the ionic equation Zn + Cu<sup>2+</sup> ⟶ Zn<sup>2+</sup> + Cu (with state symbols) is the standard form for a Daniell cell.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2016, "number": 17, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q038",
+      "marks": "2",
+      "examTags": ["September 2016"],
+      "topicIds": ["c07-t02"],
+      "question": "<p>When CuSO<sub>4</sub> solution is stored in an iron vessel, the blue colour changes to pale green. Do you agree with it? Justify.</p>",
+      "steps": [
+        "Yes, I agree. Iron is more reactive (has a lower standard reduction potential) than copper.",
+        "Iron displaces Cu<sup>2+</sup> from blue CuSO<sub>4</sub> solution to form pale green FeSO<sub>4</sub> solution and metallic copper: Fe(s) + CuSO<sub>4</sub>(aq) ⟶ FeSO<sub>4</sub>(aq) + Cu(s)."
+      ],
+      "finalAnswer": "<p><strong>Yes.</strong> Iron displaces copper from CuSO<sub>4</sub> solution to form pale green FeSO<sub>4</sub>: Fe(s) + CuSO<sub>4</sub>(aq) ⟶ FeSO<sub>4</sub>(aq) + Cu(s), turning the solution from blue to pale green.</p>",
+      "boardTip": "Always include the balanced displacement equation alongside your “Yes” and colour explanation to earn both marks.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "september", "year": 2016, "number": 17, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q039",
+      "marks": "3",
+      "examTags": ["March 2017"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Permanganate ion reacts with bromide ion in basic medium to give manganese dioxide and bromate ion. Write the balanced equation for the reaction using oxidation number method. Skeletal equation is:</p><p class=\"rxn\">MnO<sub>4</sub><sup>−</sup> + Br<sup>−</sup> ⟶ MnO<sub>2</sub> + BrO<sub>3</sub><sup>−</sup></p>",
+      "steps": [
+        "<strong>Assign oxidation numbers:</strong> Mn changes from $+7$ in MnO<sub>4</sub><sup>−</sup> to $+4$ in MnO<sub>2</sub> (decrease $= 3$), and Br changes from $-1$ in Br<sup>−</sup> to $+5$ in BrO<sub>3</sub><sup>−</sup> (increase $= 6$).",
+        "<strong>Equate oxidation number changes:</strong> Multiply MnO<sub>4</sub><sup>−</sup> and MnO<sub>2</sub> by $2$ (total decrease $= 2 \\times 3 = 6$): 2 MnO<sub>4</sub><sup>−</sup> + Br<sup>−</sup> ⟶ 2 MnO<sub>2</sub> + BrO<sub>3</sub><sup>−</sup>.",
+        "<strong>Balance charge in basic medium:</strong> Net charge on LHS is $2(-1) + (-1) = -3$ and on RHS is $-1$. Add 2 OH<sup>−</sup> to RHS: 2 MnO<sub>4</sub><sup>−</sup> + Br<sup>−</sup> ⟶ 2 MnO<sub>2</sub> + BrO<sub>3</sub><sup>−</sup> + 2 OH<sup>−</sup>.",
+        "<strong>Balance H and O atoms:</strong> Add 1 H<sub>2</sub>O to LHS. Atom check: 2 Mn, 1 Br, 9 O, 2 H on each side; charge is $-3$ on both sides."
+      ],
+      "finalAnswer": "<p class=\"rxn\">2 MnO<sub>4</sub><sup>−</sup>(aq) + Br<sup>−</sup>(aq) + H<sub>2</sub>O(l) ⟶ 2 MnO<sub>2</sub>(s) + BrO<sub>3</sub><sup>−</sup>(aq) + 2 OH<sup>−</sup>(aq)</p>",
+      "boardTip": "In basic medium, balance net ionic charge with OH<sup>−</sup> ions and then balance hydrogen/oxygen with H<sub>2</sub>O.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2017, "number": 18, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q040",
+      "marks": "1",
+      "examTags": ["July 2017"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>The oxidation number of sulphur in SO<sub>4</sub><sup>2−</sup> is ……….</p><ul><li>a) $3$</li><li>b) $4$</li><li>c) $5$</li><li>d) $6$</li></ul>",
+      "steps": [
+        "Let the oxidation number of S in SO<sub>4</sub><sup>2−</sup> be $x$, with O $= -2$.",
+        "Then $x + 4(-2) = -2 \\implies x = +6$, which corresponds to option d)."
+      ],
+      "finalAnswer": "<p>d) <strong>$6$</strong></p>",
+      "boardTip": "In multiple-choice questions, write both the option letter and the value: d) 6.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "july", "year": 2017, "number": 19, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q041",
+      "marks": "2",
+      "examTags": ["July 2017"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Balance the following equation using oxidation number method (in acidic medium):</p><p class=\"rxn\">Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + SO<sub>3</sub><sup>2−</sup>(aq) ⟶ Cr<sup>3+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers:</strong> Cr changes from $+6$ to $+3$ (decrease $= 3$ per Cr, so $6$ per Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>); S changes from $+4$ in SO<sub>3</sub><sup>2−</sup> to $+6$ in SO<sub>4</sub><sup>2−</sup> (increase $= 2$).",
+        "<strong>Equate changes and balance Cr, S:</strong> Multiply SO<sub>3</sub><sup>2−</sup> and SO<sub>4</sub><sup>2−</sup> by $3$, and place coefficient $2$ before Cr<sup>3+</sup>: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 3 SO<sub>3</sub><sup>2−</sup> ⟶ 2 Cr<sup>3+</sup> + 3 SO<sub>4</sub><sup>2−</sup>.",
+        "<strong>Balance charge in acidic medium:</strong> Net charge on LHS is $-2 + 3(-2) = -8$ and on RHS is $2(+3) + 3(-2) = 0$. Add 8 H<sup>+</sup> to LHS.",
+        "<strong>Balance H and O atoms:</strong> Add 4 H<sub>2</sub>O to RHS. Verify: 2 Cr, 3 S, 16 O, 8 H and net charge $0$ on both sides."
+      ],
+      "finalAnswer": "<p class=\"rxn\">Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + 3 SO<sub>3</sub><sup>2−</sup>(aq) + 8 H<sup>+</sup>(aq) ⟶ 2 Cr<sup>3+</sup>(aq) + 3 SO<sub>4</sub><sup>2−</sup>(aq) + 4 H<sub>2</sub>O(l)</p>",
+      "boardTip": "Double-check oxygen count at the end: $7 + 3(3) = 16$ on LHS and $3(4) + 4 = 16$ on RHS.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "july", "year": 2017, "number": 19, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q042",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Balance the following Redox reaction by ion-electron method or oxidation number method (Acid medium):</p><p class=\"rxn\">Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + SO<sub>3</sub><sup>2−</sup>(aq) ⟶ Cr<sup>3+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers:</strong> Cr goes from $+6$ in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> to $+3$ in Cr<sup>3+</sup> (total decrease $= 2 \\times 3 = 6$), while S goes from $+4$ in SO<sub>3</sub><sup>2−</sup> to $+6$ in SO<sub>4</sub><sup>2−</sup> (increase $= 2$).",
+        "<strong>Equate changes and balance Cr, S:</strong> Multiply SO<sub>3</sub><sup>2−</sup> and SO<sub>4</sub><sup>2−</sup> by $3$, and write 2 Cr<sup>3+</sup>: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 3 SO<sub>3</sub><sup>2−</sup> ⟶ 2 Cr<sup>3+</sup> + 3 SO<sub>4</sub><sup>2−</sup>.",
+        "<strong>Balance charge and H/O in acidic medium:</strong> LHS charge is $-8$ and RHS charge is $0$, so add 8 H<sup>+</sup> to LHS, then add 4 H<sub>2</sub>O to RHS to balance hydrogen and oxygen."
+      ],
+      "finalAnswer": "<p class=\"rxn\">Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + 3 SO<sub>3</sub><sup>2−</sup>(aq) + 8 H<sup>+</sup>(aq) ⟶ 2 Cr<sup>3+</sup>(aq) + 3 SO<sub>4</sub><sup>2−</sup>(aq) + 4 H<sub>2</sub>O(l)</p>",
+      "boardTip": "Either method is accepted here; in ion-electron form, the half-reactions are Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> + 6 e<sup>−</sup> ⟶ 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O and 3(SO<sub>3</sub><sup>2−</sup> + H<sub>2</sub>O ⟶ SO<sub>4</sub><sup>2−</sup> + 2 H<sup>+</sup> + 2 e<sup>−</sup>).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2018, "number": 20, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q043",
+      "marks": "3",
+      "examTags": ["August 2018"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>Redox reactions are classified into four types. Describe any three of them with suitable examples.</p>",
+      "steps": [
+        "<strong>1. Combination reactions ($A + B \\longrightarrow C$):</strong> Two reactants combine to form a single product, with at least one reactant in the elemental form. Example: C(s) + O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g).",
+        "<strong>2. Decomposition reactions ($C \\longrightarrow A + B$):</strong> A single compound breaks down into two or more components, with at least one product in the elemental form. Example: 2 NH<sub>3</sub>(g) ⟶ N<sub>2</sub>(g) + 3 H<sub>2</sub>(g).",
+        "<strong>3. Displacement reactions ($X + YZ \\longrightarrow XZ + Y$):</strong> An ion or atom in a compound is replaced by an ion or atom of another element. Example: Zn(s) + CuSO<sub>4</sub>(aq) ⟶ ZnSO<sub>4</sub>(aq) + Cu(s)."
+      ],
+      "finalAnswer": "<p><strong>Combination:</strong> C(s) + O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g)<br><strong>Decomposition:</strong> 2 NH<sub>3</sub>(g) ⟶ N<sub>2</sub>(g) + 3 H<sub>2</sub>(g)<br><strong>Displacement:</strong> Zn(s) + CuSO<sub>4</sub>(aq) ⟶ ZnSO<sub>4</sub>(aq) + Cu(s)</p>",
+      "boardTip": "Remember the NCERT requirement for combination and decomposition redox reactions: at least one species must be in the elemental form (so CaCO<sub>3</sub> ⟶ CaO + CO<sub>2</sub> is excluded).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "august", "year": 2018, "number": 21, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q044",
+      "marks": "3",
+      "examTags": ["March 2019"],
+      "topicIds": ["c07-t08"],
+      "question": "<p>Balance the following Redox process by ion-electron method or oxidation number method:</p><p class=\"rxn\">P<sub>4</sub>(s) + OH<sup>−</sup>(aq) ⟶ PH<sub>3</sub>(g) + HPO<sub>2</sub><sup>−</sup>(aq)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers and split into half-reactions:</strong> P in P<sub>4</sub> ($0$) is reduced to PH<sub>3</sub> ($-3$) and oxidised to HPO<sub>2</sub><sup>−</sup> ($+2$).<br>Oxidation half: P<sub>4</sub> ⟶ 4 HPO<sub>2</sub><sup>−</sup>; Reduction half: P<sub>4</sub> ⟶ 4 PH<sub>3</sub>.",
+        "<strong>Balance O and H in basic medium:</strong><br>Oxidation half: add 8 H<sub>2</sub>O on LHS and 12 OH<sup>−</sup> on both sides to get P<sub>4</sub> + 12 OH<sup>−</sup> ⟶ 4 HPO<sub>2</sub><sup>−</sup> + 4 H<sub>2</sub>O.<br>Reduction half: add 12 H<sup>+</sup> on LHS and 12 OH<sup>−</sup> on both sides to get P<sub>4</sub> + 12 H<sub>2</sub>O ⟶ 4 PH<sub>3</sub> + 12 OH<sup>−</sup>.",
+        "<strong>Balance charge with electrons:</strong><br>Oxidation half: P<sub>4</sub> + 12 OH<sup>−</sup> ⟶ 4 HPO<sub>2</sub><sup>−</sup> + 4 H<sub>2</sub>O + 8 e<sup>−</sup>.<br>Reduction half: P<sub>4</sub> + 12 H<sub>2</sub>O + 12 e<sup>−</sup> ⟶ 4 PH<sub>3</sub> + 12 OH<sup>−</sup>.",
+        "<strong>Equate electrons and add:</strong> Multiply the oxidation half by $3$ and the reduction half by $2$ ($24\\text{ e}^-$ cancels), then simplify OH<sup>−</sup> and H<sub>2</sub>O: 5 P<sub>4</sub> + 12 OH<sup>−</sup> + 12 H<sub>2</sub>O ⟶ 8 PH<sub>3</sub> + 12 HPO<sub>2</sub><sup>−</sup>. Verify: 20 P, 36 H, 24 O, and charge $-12$ on both sides."
+      ],
+      "finalAnswer": "<p class=\"rxn\">5 P<sub>4</sub>(s) + 12 OH<sup>−</sup>(aq) + 12 H<sub>2</sub>O(l) ⟶ 8 PH<sub>3</sub>(g) + 12 HPO<sub>2</sub><sup>−</sup>(aq)</p>",
+      "boardTip": "Read the product formula carefully: this question prints HPO<sub>2</sub><sup>−</sup> (P $= +2$), whereas standard textbook disproportionation often uses H<sub>2</sub>PO<sub>2</sub><sup>−</sup> (P $= +1$).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2019, "number": 22, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q045",
+      "marks": "2",
+      "examTags": ["July 2019"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>In the reaction:</p><p class=\"rxn\">Pb(s) + PbO<sub>2</sub>(s) + 2 H<sub>2</sub>SO<sub>4</sub>(aq) ⟶ 2 PbSO<sub>4</sub>(s) + 2 H<sub>2</sub>O(l)</p><p>Identify the following: (i) The substance oxidised &nbsp; (ii) The substance reduced &nbsp; (iii) The oxidising agent &nbsp; (iv) The reducing agent</p>",
+      "steps": [
+        "Determine the oxidation numbers of Pb: Pb(s) $= 0$, Pb in PbO<sub>2</sub> $= +4$, and Pb in PbSO<sub>4</sub> $= +2$.",
+        "Pb(s) increases in oxidation number ($0 \\to +2$), so Pb is oxidised and is the reducing agent; Pb in PbO<sub>2</sub> decreases ($+4 \\to +2$), so Pb in PbO<sub>2</sub> (PbO<sub>2</sub>) is reduced and is the oxidising agent."
+      ],
+      "finalAnswer": "<p>(i) Substance oxidised: <strong>Pb</strong><br>(ii) Substance reduced: <strong>Pb in PbO<sub>2</sub></strong> (PbO<sub>2</sub>)<br>(iii) Oxidising agent: <strong>Pb in PbO<sub>2</sub></strong> (PbO<sub>2</sub>)<br>(iv) Reducing agent: <strong>Pb</strong></p>",
+      "boardTip": "Notice this is the discharge reaction of a lead storage battery; Pb is oxidised while PbO<sub>2</sub> is reduced.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "july", "year": 2019, "number": 23, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q046",
+      "marks": "1",
+      "examTags": ["July 2019"],
+      "topicIds": ["c07-t06"],
+      "question": "<p>What is disproportionation reaction?</p>",
+      "steps": [
+        "In certain redox reactions, a single element in an intermediate oxidation state splits into two different oxidation states.",
+        "One portion undergoes an increase in oxidation number (oxidation) while another portion undergoes a decrease (reduction)."
+      ],
+      "finalAnswer": "<p>A <strong>disproportionation reaction</strong> is a redox reaction in which an element in one oxidation state is simultaneously oxidised and reduced.</p>",
+      "boardTip": "For an element to disproportionate, it must be able to exist in at least three oxidation states (an intermediate state that can go both up and down).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "july", "year": 2019, "number": 23, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q047",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>The oxidation number of an atom in the elementary form is ……….</p>",
+      "steps": [
+        "In an uncombined element (such as H<sub>2</sub>, O<sub>2</sub>, Cl<sub>2</sub>, O<sub>3</sub>, P<sub>4</sub>, S<sub>8</sub>, Na, Fe), atoms are bonded only to identical atoms of the same electronegativity.",
+        "By oxidation-number rules, every atom in its free or elementary state has an oxidation number of zero."
+      ],
+      "finalAnswer": "<p><strong>zero</strong> ($0$)</p>",
+      "boardTip": "Applies equally to monatomic elements (Na, Fe) and polyatomic homonuclear molecules (O<sub>2</sub>, P<sub>4</sub>, S<sub>8</sub>).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2020, "number": 24, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q048",
+      "marks": "2",
+      "examTags": ["March 2020"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>Justify that the following reaction is a redox reaction:</p><p class=\"rxn\">H<sub>2</sub>S(g) + Cl<sub>2</sub>(g) ⟶ 2 HCl(g) + S(s)</p>",
+      "steps": [
+        "Assign oxidation numbers: in H<sub>2</sub>S, H $= +1$ and S $= -2$; in Cl<sub>2</sub>, Cl $= 0$; in HCl, H $= +1$ and Cl $= -1$; in S(s), S $= 0$.",
+        "The oxidation number of sulphur increases from $-2$ to $0$ (oxidation) and that of chlorine decreases from $0$ to $-1$ (reduction).",
+        "Since oxidation and reduction occur simultaneously, it is a redox reaction."
+      ],
+      "finalAnswer": "<p>S is oxidised ($-2$ in H<sub>2</sub>S $\\to 0$ in S) and Cl is reduced ($0$ in Cl<sub>2</sub> $\\to -1$ in HCl) simultaneously; hence it is a redox reaction.</p>",
+      "boardTip": "Point out which element increases and which decreases in oxidation number to give a complete justification.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2020, "number": 25, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q049",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Write the Stock notation of MnO<sub>2</sub>.</p>",
+      "steps": [
+        "Let the oxidation number of Mn in MnO<sub>2</sub> be $x$: $x + 2(-2) = 0 \\implies x = +4$.",
+        "Write the oxidation state in Roman numerals in parentheses after Mn: Mn(IV)O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>Mn(IV)O<sub>2</sub></strong></p>",
+      "boardTip": "Do not write Mn(II)O<sub>2</sub> by mistake — two O<sup>2−</sup> ions give $-4$, so Mn is $+4$ (IV).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2020, "number": 25, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q050",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>The oxidation number of oxygen in superoxides is:</p><ul><li>(A) $-1$</li><li>(B) $+1$</li><li>(C) $-\\frac{1}{2}$</li><li>(D) $+\\frac{1}{2}$</li></ul>",
+      "steps": [
+        "A superoxide contains the O<sub>2</sub><sup>−</sup> ion (for example, KO<sub>2</sub> or RbO<sub>2</sub>).",
+        "For O<sub>2</sub><sup>−</sup>, $2x = -1 \\implies x = -\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>(C) <strong>$-\\frac{1}{2}$</strong></p>",
+      "boardTip": "Recall oxygen's states: $-2$ in oxides, $-1$ in peroxides (H<sub>2</sub>O<sub>2</sub>), $-\\frac{1}{2}$ in superoxides (KO<sub>2</sub>), and $+2$ in OF<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2020, "number": 26, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q051",
+      "marks": "3",
+      "examTags": ["December 2020"],
+      "topicIds": ["c07-t08"],
+      "question": "<p>Balance the following Redox reaction by oxidation number method or ion-electron method (Acid medium):</p><p class=\"rxn\">Cl<sub>2</sub>O<sub>7</sub>(g) + H<sub>2</sub>O<sub>2</sub>(aq) ⟶ ClO<sub>2</sub><sup>−</sup>(aq) + O<sub>2</sub>(g) + H<sup>+</sup>(aq)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers and split into half-reactions:</strong> O in H<sub>2</sub>O<sub>2</sub> is oxidised ($-1 \\to 0$ in O<sub>2</sub>); Cl in Cl<sub>2</sub>O<sub>7</sub> is reduced ($+7 \\to +3$ in ClO<sub>2</sub><sup>−</sup>).<br>Oxidation half: H<sub>2</sub>O<sub>2</sub> ⟶ O<sub>2</sub>; Reduction half: Cl<sub>2</sub>O<sub>7</sub> ⟶ 2 ClO<sub>2</sub><sup>−</sup>.",
+        "<strong>Balance O and H in acidic medium:</strong><br>Oxidation half: H<sub>2</sub>O<sub>2</sub> ⟶ O<sub>2</sub> + 2 H<sup>+</sup>.<br>Reduction half: Cl<sub>2</sub>O<sub>7</sub> + 6 H<sup>+</sup> ⟶ 2 ClO<sub>2</sub><sup>−</sup> + 3 H<sub>2</sub>O.",
+        "<strong>Balance charge with electrons:</strong><br>Oxidation half: H<sub>2</sub>O<sub>2</sub> ⟶ O<sub>2</sub> + 2 H<sup>+</sup> + 2 e<sup>−</sup>.<br>Reduction half: Cl<sub>2</sub>O<sub>7</sub> + 6 H<sup>+</sup> + 8 e<sup>−</sup> ⟶ 2 ClO<sub>2</sub><sup>−</sup> + 3 H<sub>2</sub>O.",
+        "<strong>Equate electrons and add:</strong> Multiply the oxidation half by $4$ and add to the reduction half (8 e<sup>−</sup> cancels; 6 H<sup>+</sup> cancels from 8 H<sup>+</sup> leaving 2 H<sup>+</sup> on RHS): Cl<sub>2</sub>O<sub>7</sub> + 4 H<sub>2</sub>O<sub>2</sub> ⟶ 2 ClO<sub>2</sub><sup>−</sup> + 4 O<sub>2</sub> + 2 H<sup>+</sup> + 3 H<sub>2</sub>O."
+      ],
+      "finalAnswer": "<p class=\"rxn\">Cl<sub>2</sub>O<sub>7</sub>(g) + 4 H<sub>2</sub>O<sub>2</sub>(aq) ⟶ 2 ClO<sub>2</sub><sup>−</sup>(aq) + 4 O<sub>2</sub>(g) + 2 H<sup>+</sup>(aq) + 3 H<sub>2</sub>O(l)</p>",
+      "boardTip": "Notice O in Cl<sub>2</sub>O<sub>7</sub> stays at $-2$ (into ClO<sub>2</sub><sup>−</sup> and H<sub>2</sub>O), while only peroxide O in H<sub>2</sub>O<sub>2</sub> ($-1$) is oxidised to O<sub>2</sub> ($0$).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2020, "number": 27, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q052",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Oxidation number of oxygen atom in O<sub>2</sub> molecule is _____.</p>",
+      "steps": [
+        "O<sub>2</sub> is an element in its free (elementary) molecular state.",
+        "Since both atoms are identical, electrons are shared equally and the oxidation number is zero."
+      ],
+      "finalAnswer": "<p><strong>zero</strong> ($0$)</p>",
+      "boardTip": "Never confuse the $-2$ oxidation state of combined oxygen in oxides with the $0$ oxidation state of free O<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2021, "number": 28, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q053",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>In the reaction:</p><p class=\"rxn\">2 Cu<sub>2</sub>O + Cu<sub>2</sub>S ⟶ 6 Cu + SO<sub>2</sub></p><p>Identify the oxidising agent and reducing agent.</p>",
+      "steps": [
+        "Assign oxidation numbers: in Cu<sub>2</sub>O, Cu $= +1$ and O $= -2$; in Cu<sub>2</sub>S, Cu $= +1$ and S $= -2$; in Cu, Cu $= 0$; in SO<sub>2</sub>, S $= +4$ and O $= -2$.",
+        "Cu in both Cu<sub>2</sub>O and Cu<sub>2</sub>S decreases from $+1$ to $0$ (reduced), so Cu(+1) in Cu<sub>2</sub>O and Cu<sub>2</sub>S acts as the oxidising agent.",
+        "S in Cu<sub>2</sub>S increases from $-2$ to $+4$ (oxidised), so S in Cu<sub>2</sub>S acts as the reducing agent."
+      ],
+      "finalAnswer": "<p>Oxidising agent: <strong>Cu<sub>2</sub>O and Cu<sub>2</sub>S</strong> (Cu<sup>+</sup> in both)<br>Reducing agent: <strong>Cu<sub>2</sub>S</strong> (S in Cu<sub>2</sub>S)</p>",
+      "boardTip": "Cu<sub>2</sub>S plays a dual role here: its Cu<sup>+</sup> is reduced (oxidising role) while its S<sup>2−</sup> is oxidised (reducing role).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2021, "number": 28, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q054",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Represent the following compounds using Stock notation:</p><ol type=\"a\"><li>MnO</li><li>FeO</li></ol>",
+      "steps": [
+        "In MnO, O $= -2$, so Mn $= +2 \\implies$ Mn(II)O.",
+        "In FeO, O $= -2$, so Fe $= +2 \\implies$ Fe(II)O."
+      ],
+      "finalAnswer": "<p>(a) <strong>Mn(II)O</strong> &nbsp; (b) <strong>Fe(II)O</strong></p>",
+      "boardTip": "Both metals have $+2$ oxidation states here; do not confuse Mn(II)O with Mn(IV)O<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2021, "number": 29, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q055",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>What is oxidation and reduction in terms of oxidation number?</p>",
+      "steps": [
+        "In terms of oxidation number, oxidation corresponds to an upward shift in oxidation state (positive change).",
+        "Reduction corresponds to a downward shift in oxidation state (negative change)."
+      ],
+      "finalAnswer": "<p><strong>Oxidation</strong> is the process of increase in the oxidation number of an element, and <strong>reduction</strong> is the process of decrease in the oxidation number of an element.</p>",
+      "boardTip": "Give both definitions clearly; for 2 marks, you may also illustrate briefly (e.g. Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup> is $+2 \\to +3$, oxidation).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2021, "number": 29, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q056",
+      "marks": "3",
+      "examTags": ["December 2021"],
+      "topicIds": ["c07-t08"],
+      "question": "<p>Balance the following redox equation in acidic medium by half reaction method:</p><p class=\"rxn\">Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ Fe<sup>3+</sup> + Cr<sup>3+</sup></p>",
+      "steps": [
+        "<strong>Assign oxidation numbers and split into half-reactions:</strong> Fe is oxidised ($+2 \\to +3$) and Cr is reduced ($+6 \\to +3$).<br>Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup>; Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ Cr<sup>3+</sup>.",
+        "<strong>Balance non-O/H atoms:</strong> Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup>; Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ 2 Cr<sup>3+</sup>.",
+        "<strong>Balance O and H in acidic medium:</strong> Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> ⟶ 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O.",
+        "<strong>Balance charge and add:</strong> Oxidation half: (Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup> + e<sup>−</sup>) $\\times 6$; Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> + 6 e<sup>−</sup> ⟶ 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O. Adding both cancels 6 e<sup>−</sup>."
+      ],
+      "finalAnswer": "<p class=\"rxn\">6 Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> ⟶ 6 Fe<sup>3+</sup> + 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O</p>",
+      "boardTip": "Check both mass balance (6 Fe, 2 Cr, 7 O, 14 H) and charge balance ($+12 - 2 + 14 = +24 = 6(+3) + 2(+3)$) at the end.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2021, "number": 30, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q057",
+      "marks": "1",
+      "examTags": ["December 2021"],
+      "topicIds": ["c07-t06"],
+      "question": "<p>What are disproportionation reactions?</p>",
+      "steps": [
+        "A disproportionation reaction is a special type of redox reaction involving a single reacting element.",
+        "Part of the element is oxidised to a higher oxidation state while another part of the same element is reduced to a lower oxidation state."
+      ],
+      "finalAnswer": "<p>A <strong>disproportionation reaction</strong> is a type of redox reaction in which an element in one oxidation state is simultaneously oxidised and reduced.</p>",
+      "boardTip": "Keep the wording concise: “an element in one oxidation state is simultaneously oxidised and reduced”.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2021, "number": 31, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q058",
+      "marks": "2",
+      "examTags": ["December 2021"],
+      "topicIds": ["c07-t06"],
+      "question": "<p>Check whether the reaction</p><p class=\"rxn\">2 H<sub>2</sub>O<sub>2</sub>(l) ⟶ 2 H<sub>2</sub>O(l) + O<sub>2</sub>(g)</p><p>is a disproportionation reaction. Justify your answer.</p>",
+      "steps": [
+        "Assign oxidation numbers to oxygen: in peroxide H<sub>2</sub>O<sub>2</sub>, O $= -1$; in H<sub>2</sub>O, O $= -2$; in O<sub>2</sub>, O $= 0$ (H remains $+1$ throughout).",
+        "Oxygen in the $-1$ state is simultaneously reduced to $-2$ (in H<sub>2</sub>O) and oxidised to $0$ (in O<sub>2</sub>).",
+        "Therefore, this is a disproportionation reaction."
+      ],
+      "finalAnswer": "<p><strong>Yes, it is a disproportionation reaction</strong>, because oxygen in H<sub>2</sub>O<sub>2</sub> ($-1$) is simultaneously reduced to H<sub>2</sub>O ($-2$) and oxidised to O<sub>2</sub> ($0$).</p>",
+      "boardTip": "Hydrogen stays at $+1$ on both sides; explicitly point out the $-1 \\to -2$ and $-1 \\to 0$ changes on oxygen.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2021, "number": 31, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q059",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Consider the following redox reaction:</p><p class=\"rxn\">Zn(s) + 2 HCl(aq) ⟶ ZnCl<sub>2</sub>(aq) + H<sub>2</sub>(g)</p><p>Identify the oxidizing agent and reducing agent in the above reaction.</p>",
+      "steps": [
+        "Zn goes from $0$ to $+2$ in ZnCl<sub>2</sub> (oxidised), so Zn is the reducing agent.",
+        "H in HCl goes from $+1$ to $0$ in H<sub>2</sub> (reduced), so HCl (H<sup>+</sup>) is the oxidising agent."
+      ],
+      "finalAnswer": "<p>Oxidising agent: <strong>HCl</strong> (H<sup>+</sup>) &nbsp; | &nbsp; Reducing agent: <strong>Zn</strong></p>",
+      "boardTip": "Chloride (Cl<sup>−</sup>) remains $-1$ on both sides; it is H<sup>+</sup> in HCl that accepts electrons.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2022, "number": 32, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q060",
+      "marks": "3",
+      "examTags": ["March 2022"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Balance the following redox reaction in acidic medium:</p><p class=\"rxn\">Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) ⟶ Fe<sup>3+</sup>(aq) + Cr<sup>3+</sup>(aq)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers:</strong> Fe increases from $+2$ to $+3$ ($+1$); Cr decreases from $+6$ in Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> to $+3$ in Cr<sup>3+</sup> ($-3$ per Cr atom, $-6$ for 2 Cr atoms).",
+        "<strong>Equate oxidation number change and balance non-O/H atoms:</strong> Multiply Fe<sup>2+</sup> and Fe<sup>3+</sup> by $6$, and balance 2 Cr atoms: 6 Fe<sup>2+</sup> + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> ⟶ 6 Fe<sup>3+</sup> + 2 Cr<sup>3+</sup>.",
+        "<strong>Balance charge and H/O in acidic medium:</strong> LHS charge is $+10$ and RHS charge is $+24$, so add 14 H<sup>+</sup> to LHS, then add 7 H<sub>2</sub>O to RHS."
+      ],
+      "finalAnswer": "<p class=\"rxn\">6 Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + 14 H<sup>+</sup>(aq) ⟶ 6 Fe<sup>3+</sup>(aq) + 2 Cr<sup>3+</sup>(aq) + 7 H<sub>2</sub>O(l)</p>",
+      "boardTip": "When no method is specified, either the oxidation-number method or the half-reaction method earns full marks as long as every step is shown.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2022, "number": 33, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q061",
+      "marks": "1",
+      "examTags": ["December 2022"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Using Stock notation represent the compounds CuO and MnO<sub>2</sub>.</p>",
+      "steps": [
+        "In CuO, O $= -2$, so Cu $= +2 \\implies$ Cu(II)O.",
+        "In MnO<sub>2</sub>, O $= -2$, so $x + 2(-2) = 0 \\implies x = +4 \\implies$ Mn(IV)O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>Cu(II)O</strong> and <strong>Mn(IV)O<sub>2</sub></strong></p>",
+      "boardTip": "Do not write Cu(I)O for CuO: Cu(I) oxide is Cu<sub>2</sub>O, whereas CuO is copper(II) oxide.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2022, "number": 34, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q062",
+      "marks": "1",
+      "examTags": ["December 2022"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Calculate the oxidation number of Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub>.</p>",
+      "steps": [
+        "Let the oxidation number of Cr be $x$, with K $= +1$ and O $= -2$.",
+        "Set the sum to zero: $2(+1) + 2x + 7(-2) = 0 \\implies 2 + 2x - 14 = 0 \\implies 2x = 12 \\implies x = +6$."
+      ],
+      "finalAnswer": "<p>Oxidation number of Cr in K<sub>2</sub>Cr<sub>2</sub>O<sub>7</sub> is <strong>$+6$</strong>.</p>",
+      "boardTip": "Show the algebraic setup $2(+1) + 2x + 7(-2) = 0$ explicitly rather than writing $+6$ alone.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2022, "number": 34, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q063",
+      "marks": "3",
+      "examTags": ["December 2022"],
+      "topicIds": ["c07-t08"],
+      "question": "<p>Balance the following redox equation in acidic medium by half reaction method:</p><p class=\"rxn\">MnO<sub>4</sub><sup>−</sup> + Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup> + Mn<sup>2+</sup></p>",
+      "steps": [
+        "<strong>Assign oxidation numbers and split into half-reactions:</strong> Fe is oxidised ($+2 \\to +3$) and Mn is reduced ($+7 \\to +2$).<br>Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup>; Reduction half: MnO<sub>4</sub><sup>−</sup> ⟶ Mn<sup>2+</sup>.",
+        "<strong>Balance O and H in acidic medium:</strong> Add 4 H<sub>2</sub>O to RHS and 8 H<sup>+</sup> to LHS of the reduction half: MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> ⟶ Mn<sup>2+</sup> + 4 H<sub>2</sub>O.",
+        "<strong>Balance charges with electrons:</strong><br>Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup> + e<sup>−</sup>.<br>Reduction half: MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> + 5 e<sup>−</sup> ⟶ Mn<sup>2+</sup> + 4 H<sub>2</sub>O.",
+        "<strong>Equate electrons and add:</strong> Multiply the oxidation half by $5$ and add to the reduction half (5 e<sup>−</sup> cancels). Check: 5 Fe, 1 Mn, 4 O, 8 H and $+17$ net charge on both sides."
+      ],
+      "finalAnswer": "<p class=\"rxn\">5 Fe<sup>2+</sup> + MnO<sub>4</sub><sup>−</sup> + 8 H<sup>+</sup> ⟶ 5 Fe<sup>3+</sup> + Mn<sup>2+</sup> + 4 H<sub>2</sub>O</p>",
+      "boardTip": "Verify the final charge on both sides: $5(+2) - 1 + 8(+1) = +17$ on LHS and $5(+3) + (+2) = +17$ on RHS.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "december", "year": 2022, "number": 35, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q064",
+      "marks": "2",
+      "examTags": ["March 2023"],
+      "topicIds": ["c07-t05"],
+      "question": "<p>What is decomposition reaction? Give an example for it.</p>",
+      "steps": [
+        "A decomposition reaction is the opposite of a combination reaction: a compound breaks down into two or more simpler substances ($C \\longrightarrow A + B$).",
+        "In a redox decomposition reaction, at least one of the products must be in the elemental state, e.g., 2 NH<sub>3</sub>(g) ⟶ N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) or 2 H<sub>2</sub>O(l) ⟶ 2 H<sub>2</sub>(g) + O<sub>2</sub>(g)."
+      ],
+      "finalAnswer": "<p>A <strong>decomposition reaction</strong> involves the breakdown of a compound into two or more components (for redox decomposition, at least one product is in the elemental form).<br>Example: 2 NH<sub>3</sub>(g) ⟶ N<sub>2</sub>(g) + 3 H<sub>2</sub>(g)</p>",
+      "boardTip": "Do not give CaCO<sub>3</sub> ⟶ CaO + CO<sub>2</sub> as an example of a redox decomposition reaction — choose one that produces an element, such as NH<sub>3</sub>, H<sub>2</sub>O, or KClO<sub>3</sub>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2023, "number": 36, "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q065",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["c07-t07"],
+      "question": "<p>Balance the following redox reaction by oxidation number method (Basic medium):</p><p class=\"rxn\">MnO<sub>4</sub><sup>−</sup>(aq) + I<sup>−</sup>(aq) ⟶ MnO<sub>2</sub>(s) + I<sub>2</sub>(s)</p>",
+      "steps": [
+        "<strong>Assign oxidation numbers:</strong> Mn decreases from $+7$ in MnO<sub>4</sub><sup>−</sup> to $+4$ in MnO<sub>2</sub> ($-3$); I increases from $-1$ in I<sup>−</sup> to $0$ in I<sub>2</sub> ($+1$ per I atom).",
+        "<strong>Equate oxidation number changes and balance Mn, I:</strong> Multiply MnO<sub>4</sub><sup>−</sup> and MnO<sub>2</sub> by $2$ (total decrease $= 6$), and multiply I<sup>−</sup> by $6$ (producing 3 I<sub>2</sub>, total increase $= 6$): 2 MnO<sub>4</sub><sup>−</sup> + 6 I<sup>−</sup> ⟶ 2 MnO<sub>2</sub> + 3 I<sub>2</sub>.",
+        "<strong>Balance charge in basic medium:</strong> LHS charge is $2(-1) + 6(-1) = -8$ and RHS charge is $0$. Add 8 OH<sup>−</sup> to RHS: 2 MnO<sub>4</sub><sup>−</sup> + 6 I<sup>−</sup> ⟶ 2 MnO<sub>2</sub> + 3 I<sub>2</sub> + 8 OH<sup>−</sup>.",
+        "<strong>Balance H and O atoms:</strong> Add 4 H<sub>2</sub>O to LHS. Atom check: 2 Mn, 6 I, 12 O, 8 H and charge $-8$ on both sides."
+      ],
+      "finalAnswer": "<p class=\"rxn\">2 MnO<sub>4</sub><sup>−</sup>(aq) + 6 I<sup>−</sup>(aq) + 4 H<sub>2</sub>O(l) ⟶ 2 MnO<sub>2</sub>(s) + 3 I<sub>2</sub>(s) + 8 OH<sup>−</sup>(aq)</p>",
+      "boardTip": "Note how medium matters for MnO<sub>4</sub><sup>−</sup> + I<sup>−</sup>: in basic medium MnO<sub>4</sub><sup>−</sup> goes to MnO<sub>2</sub> and needs OH<sup>−</sup> / H<sub>2</sub>O instead of H<sup>+</sup>.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2023, "number": 37, "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q066",
+      "marks": "2",
+      "examTags": ["October 2023"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Using Stock notation, represent the following compounds:</p><ol type=\"i\"><li>HAuCl<sub>4</sub></li><li>MnO<sub>2</sub></li></ol>",
+      "steps": [
+        "In HAuCl<sub>4</sub>: $+1 + x + 4(-1) = 0 \\implies x = +3$ for Au, so Stock notation is HAu(III)Cl<sub>4</sub>.",
+        "In MnO<sub>2</sub>: $y + 2(-2) = 0 \\implies y = +4$ for Mn, so Stock notation is Mn(IV)O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>(i) <strong>HAu(III)Cl<sub>4</sub></strong> &nbsp; (ii) <strong>Mn(IV)O<sub>2</sub></strong></p>",
+      "boardTip": "Show the quick calculation for each metal's oxidation number when 2 marks are allotted.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "october", "year": 2023, "number": 38, "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q067",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c07-t01"],
+      "question": "<p>Define the electronic concept of oxidation and reduction.</p>",
+      "steps": [
+        "By the electronic concept, redox reactions involve transfer of electrons between species.",
+        "Oxidation is removal (loss) of electron(s) and reduction is addition (gain) of electron(s)."
+      ],
+      "finalAnswer": "<p><strong>Oxidation</strong> is the loss (removal) of electrons, and <strong>reduction</strong> is the gain (addition) of electrons.</p>",
+      "boardTip": "If time permits, add a one-line example such as Na ⟶ Na<sup>+</sup> + e<sup>−</sup> (oxidation) and Cl + e<sup>−</sup> ⟶ Cl<sup>−</sup> (reduction).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "october", "year": 2023, "number": 39, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q068",
+      "marks": "2",
+      "examTags": ["October 2023"],
+      "topicIds": ["c07-t06"],
+      "question": "<p>What is disproportionation reaction? Give example.</p>",
+      "steps": [
+        "Definition: A disproportionation reaction is a redox reaction in which an element in one oxidation state is simultaneously oxidised and reduced.",
+        "Example: 2 H<sub>2</sub>O<sub>2</sub>(l) ⟶ 2 H<sub>2</sub>O(l) + O<sub>2</sub>(g), where oxygen changes from $-1$ in H<sub>2</sub>O<sub>2</sub> to both $-2$ in H<sub>2</sub>O (reduction) and $0$ in O<sub>2</sub> (oxidation)."
+      ],
+      "finalAnswer": "<p>A <strong>disproportionation reaction</strong> is a redox reaction in which an element in one oxidation state is simultaneously oxidised and reduced.<br>Example: 2 H<sub>2</sub>O<sub>2</sub>(l) ⟶ 2 H<sub>2</sub>O(l) + O<sub>2</sub>(g)</p>",
+      "boardTip": "Mark the oxidation numbers ($-1 \\to -2$ and $-1 \\to 0$) on your example equation so the examiner sees both oxidation and reduction.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "october", "year": 2023, "number": 39, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q069",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Find the oxidation number of chlorine in HClO<sub>4</sub>.</p>",
+      "steps": [
+        "Let the oxidation number of Cl be $x$, with H $= +1$ and O $= -2$.",
+        "Since HClO<sub>4</sub> is neutral, $+1 + x + 4(-2) = 0 \\implies x - 7 = 0 \\implies x = +7$."
+      ],
+      "finalAnswer": "<p><strong>$+7$</strong></p>",
+      "boardTip": "Always include the $+$ sign for positive oxidation states.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2024, "number": 40, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q070",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Explain oxidation and reduction in terms of oxidation number.</p>",
+      "steps": [
+        "An increase in the oxidation number of an element indicates loss of electronic control (oxidation).",
+        "A decrease in the oxidation number of an element indicates gain of electronic control (reduction)."
+      ],
+      "finalAnswer": "<p><strong>Oxidation</strong> is the process of increasing the oxidation number of an element, and <strong>reduction</strong> is the process of decreasing the oxidation number of an element.</p>",
+      "boardTip": "Keep the electronic definition and oxidation-number definition distinct: answer with “increase/decrease in oxidation number” when asked in terms of oxidation number.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2024, "number": 40, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q071",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["c07-t06"],
+      "question": "<p>Describe disproportionation reaction with an example.</p>",
+      "steps": [
+        "In a disproportionation reaction, a single element in one oxidation state undergoes both oxidation (increase in oxidation number) and reduction (decrease in oxidation number) simultaneously.",
+        "Example: 2 H<sub>2</sub>O<sub>2</sub>(l) ⟶ 2 H<sub>2</sub>O(l) + O<sub>2</sub>(g), where O changes from $-1$ in H<sub>2</sub>O<sub>2</sub> to $-2$ in H<sub>2</sub>O and $0$ in O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>A <strong>disproportionation reaction</strong> is a redox reaction in which an element in one oxidation state is simultaneously oxidised and reduced.<br>Example: 2 H<sub>2</sub>O<sub>2</sub>(l) ⟶ 2 H<sub>2</sub>O(l) + O<sub>2</sub>(g) (O changes from $-1$ to $-2$ and $0$).</p>",
+      "boardTip": "Another classic example is P<sub>4</sub> + 3 OH<sup>−</sup> + 3 H<sub>2</sub>O ⟶ PH<sub>3</sub> + 3 H<sub>2</sub>PO<sub>2</sub><sup>−</sup> ($0 \\to -3, +1$).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2024, "number": 41, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q072",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c07-t04"],
+      "question": "<p>Write the Stock notation of the compound CuO.</p>",
+      "steps": [
+        "Let the oxidation number of Cu in CuO be $x$: $x + (-2) = 0 \\implies x = +2$.",
+        "Write the Roman numeral II in parentheses after Cu: Cu(II)O."
+      ],
+      "finalAnswer": "<p><strong>Cu(II)O</strong></p>",
+      "boardTip": "Contrast Cu(II)O (cupric oxide) with Cu<sub>2</sub>(I)O (cuprous oxide).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2024, "number": 41, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q073",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["c07-t03"],
+      "question": "<p>Arrange the following compounds in the increasing order of oxidation number of chlorine:</p><p>NaClO, KClO<sub>2</sub>, Cl<sub>2</sub>, ClO<sub>2</sub></p>",
+      "steps": [
+        "Calculate the oxidation number of Cl in each species:<br>• Cl<sub>2</sub>: $0$ (elementary form)<br>• NaClO: $+1 + x + (-2) = 0 \\implies x = +1$<br>• KClO<sub>2</sub>: $+1 + x + 2(-2) = 0 \\implies x = +3$<br>• ClO<sub>2</sub>: $x + 2(-2) = 0 \\implies x = +4$",
+        "Order from lowest to highest: $0 < +1 < +3 < +4$."
+      ],
+      "finalAnswer": "<p><strong>Cl<sub>2</sub> &lt; NaClO &lt; KClO<sub>2</sub> &lt; ClO<sub>2</sub></strong><br>(Oxidation numbers of Cl: $0, +1, +3, +4$)</p>",
+      "boardTip": "Watch the direction of ordering: “increasing order” goes from smallest ($0$ in Cl<sub>2</sub>) to largest ($+4$ in ClO<sub>2</sub>).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2025, "number": 42, "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c07-q074",
+      "marks": "3",
+      "examTags": ["March 2025"],
+      "topicIds": ["c07-t08"],
+      "question": "<p>Balance the following ionic equation:</p><p class=\"rxn\">Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + H<sup>+</sup>(aq) ⟶ Fe<sup>3+</sup>(aq) + Cr<sup>3+</sup>(aq) + H<sub>2</sub>O(l)</p>",
+      "steps": [
+        "<strong>Split into half-reactions (acidic medium due to H<sup>+</sup>):</strong><br>Oxidation half: Fe<sup>2+</sup> ⟶ Fe<sup>3+</sup> + e<sup>−</sup><br>Reduction half: Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup> + 14 H<sup>+</sup> + 6 e<sup>−</sup> ⟶ 2 Cr<sup>3+</sup> + 7 H<sub>2</sub>O",
+        "<strong>Equate electrons and combine:</strong> Multiply the oxidation half by $6$ and add to the reduction half (6 e<sup>−</sup> cancels).",
+        "<strong>Verify balance:</strong> 6 Fe, 2 Cr, 7 O, 14 H, and net charge $+24$ on both sides."
+      ],
+      "finalAnswer": "<p class=\"rxn\">6 Fe<sup>2+</sup>(aq) + Cr<sub>2</sub>O<sub>7</sub><sup>2−</sup>(aq) + 14 H<sup>+</sup>(aq) ⟶ 6 Fe<sup>3+</sup>(aq) + 2 Cr<sup>3+</sup>(aq) + 7 H<sub>2</sub>O(l)</p>",
+      "boardTip": "H<sup>+</sup> in the skeletal equation confirms acidic medium; either the half-reaction or oxidation-number method gives the exact same coefficients.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2025, "number": 43, "page": 4, "keyStatus": "key"}
+    }
+  ]
+}

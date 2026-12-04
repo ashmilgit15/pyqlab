@@ -1,0 +1,1519 @@
+{
+  "number": 1,
+  "title": "Some Basic Concepts of Chemistry",
+  "blurb": "Classification of matter, significant figures, laws of chemical combination, atomic and molar masses, mole concept, empirical and molecular formulae, stoichiometry, limiting reagent, and solution concentration — 99 board sub-parts from February 2008 to March 2025.",
+  "questions": [
+    {
+      "id": "c01-q001",
+      "marks": "1",
+      "examTags": ["February 2008"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>One gram atom of an element contains 6.02 × 10<sup>23</sup> atoms. Find the number of oxygen atoms in 4 g of O<sub>2</sub>.</p>",
+      "steps": [
+        "Molar mass of dioxygen (O<sub>2</sub>) is 2 × 16 = 32 g mol<sup>−1</sup>, so 4 g of O<sub>2</sub> corresponds to $\\frac{4}{32} = 0.125\\text{ mol}$ of O<sub>2</sub> molecules.",
+        "Each O<sub>2</sub> molecule contains 2 oxygen atoms, so 1 mol of O<sub>2</sub> contains $2 \\times 6.022 \\times 10^{23}$ oxygen atoms.",
+        "Therefore, 0.125 mol of O<sub>2</sub> contains 0.125 × 2 × 6.022 × 10<sup>23</sup> = 1.5055 × 10<sup>23</sup> oxygen atoms (or 1.505 × 10<sup>23</sup> using 6.02 × 10<sup>23</sup> from the stem)."
+      ],
+      "finalAnswer": "<p>0.125 × 2 × 6.022 × 10<sup>23</sup> = <strong>1.5055 × 10<sup>23</sup> oxygen atoms</strong></p>",
+      "boardTip": "Read carefully whether the question asks for oxygen <em>molecules</em> (O<sub>2</sub>) or oxygen <em>atoms</em> (O): multiply moles of O<sub>2</sub> by 2 for atoms.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "february", "year": 2008, "number": 1, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q002",
+      "marks": "1",
+      "examTags": ["February 2008"],
+      "topicIds": ["c01-t05"],
+      "question": "<p>Which is heavier, one oxygen atom or 10 hydrogen atoms?</p>",
+      "steps": [
+        "The atomic mass of one oxygen atom is 16 u, while the atomic mass of one hydrogen atom is 1 u (1.008 u).",
+        "Mass of 10 hydrogen atoms = 10 × 1 u = 10 u, which is less than 16 u."
+      ],
+      "finalAnswer": "<p><strong>One oxygen atom</strong> is heavier (16 u &gt; 10 u).</p>",
+      "boardTip": "Compare atomic masses directly in unified atomic mass units (u) without converting to grams.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "february", "year": 2008, "number": 1, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q003",
+      "marks": "4",
+      "examTags": ["March 2009"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the number of moles of oxygen required to produce 240 g of MgO by burning Mg metal. (Atomic mass of Mg = 24, O = 16)</p>",
+      "steps": [
+        "Molar mass of MgO = 24 + 16 = 40 g mol<sup>−1</sup>.",
+        "Number of moles of MgO = $\\frac{\\text{Mass of MgO}}{\\text{Molar mass of MgO}} = \\frac{240}{40} = 6\\text{ mol}$.",
+        "Write the balanced chemical equation for burning magnesium: 2 Mg + O<sub>2</sub> → 2 MgO.",
+        "From the stoichiometry, 2 mol of MgO requires 1 mol of O<sub>2</sub>, so 6 mol of MgO requires $\\frac{1}{2} \\times 6 = 3\\text{ mol}$ of O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>3 mol of O<sub>2</sub></strong></p>",
+      "boardTip": "Always balance the equation first—forgetting the factor of 2 in 2 Mg + O<sub>2</sub> → 2 MgO doubles the answer.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2009, "number": 2, "part": "", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q004",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>If the mass percent of various elements of a compound is known, its empirical formula can be calculated. What is mass percent?</p>",
+      "steps": [
+        "Mass percent of an element in a compound is the mass of that element present in 100 g of the compound: $\\text{Mass percent} = \\frac{\\text{Mass of that element in the compound} \\times 100}{\\text{Molar mass of the compound}}$.",
+        "For a solution, mass percent of a solute is similarly defined as $\\frac{\\text{Mass of solute} \\times 100}{\\text{Mass of solution}}$."
+      ],
+      "finalAnswer": "<p>$\\text{Mass percent} = \\frac{\\text{Mass of element in the compound} \\times 100}{\\text{Molar mass of the compound}}$ (or $\\frac{\\text{Mass of solute} \\times 100}{\\text{Mass of solution}}$ for a solution).</p>",
+      "boardTip": "Write the formula clearly with × 100 in the numerator; for compounds, divide by the molar mass of the compound.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2010, "number": 3, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q005",
+      "marks": "3",
+      "examTags": ["March 2010"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>A compound contains 4.07% hydrogen, 24.27% carbon and 71.65% chlorine. Its molecular mass is 98.96. What are the empirical and molecular formulae?</p>",
+      "steps": [
+        "Divide each element's percentage by its atomic mass (C = 12, H = 1, Cl = 35.5) and then by the smallest value (2.02) to find the simplest whole-number atomic ratio:<table class=\"data-table\"><thead><tr><th>Element</th><th>Percentage</th><th>Atomic mass</th><th>Percentage / Atomic mass</th><th>Simple ratio</th><th>Simplest whole-number ratio</th></tr></thead><tbody><tr><td>C</td><td>24.27</td><td>12</td><td>24.27 / 12 = 2.02</td><td>2.02 / 2.02 = 1</td><td>1</td></tr><tr><td>H</td><td>4.07</td><td>1</td><td>4.07 / 1 = 4.07</td><td>4.07 / 2.02 = 2.01</td><td>2</td></tr><tr><td>Cl</td><td>71.65</td><td>35.5</td><td>71.65 / 35.5 = 2.02</td><td>2.02 / 2.02 = 1</td><td>1</td></tr></tbody></table>",
+        "Thus the empirical formula is CH<sub>2</sub>Cl, with empirical formula mass (EFM) = 12 + 2(1) + 35.5 = 49.5.",
+        "Calculate the multiplier $n = \\frac{\\text{Molar mass}}{\\text{EFM}} = \\frac{98.96}{49.5} \\approx 2$.",
+        "Multiply the empirical formula by $n$: (CH<sub>2</sub>Cl) × 2 = C<sub>2</sub>H<sub>4</sub>Cl<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>Empirical formula = <strong>CH<sub>2</sub>Cl</strong>; Molecular formula = <strong>C<sub>2</sub>H<sub>4</sub>Cl<sub>2</sub></strong></p>",
+      "boardTip": "Present the percentage-to-mole conversion in a neat 6-column table and show the calculation of <em>n</em> explicitly.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2010, "number": 3, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q006",
+      "marks": "1",
+      "examTags": ["September 2010"],
+      "topicIds": ["c01-t05"],
+      "question": "<p>One mole is the amount of substance that contains as many particles as 12 g of <sup>12</sup>C isotope of carbon. What do you mean by molar mass of a compound?</p>",
+      "steps": [
+        "Molar mass is the mass of one mole of any substance expressed in grams (units: g mol<sup>−1</sup>).",
+        "For a compound, it is numerically equal to its molecular mass (or formula mass) in unified atomic mass units (u)."
+      ],
+      "finalAnswer": "<p>Molar mass of a compound is the <strong>mass of 1 mole of that compound in grams</strong> (g mol<sup>−1</sup>).</p>",
+      "boardTip": "Mention '1 mole of the substance' and its unit g mol<sup>−1</sup> to earn full credit.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2010, "number": 4, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q007",
+      "marks": "3",
+      "examTags": ["September 2010"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Calculate the number of moles in 1 L of water (Density of water 1 g/mL). Also calculate the number of water molecules in 1 L water.</p>",
+      "steps": [
+        "Convert volume to mass using density: 1 L = 1000 mL, so mass of water = density × volume = 1 g mL<sup>−1</sup> × 1000 mL = 1000 g.",
+        "Molar mass of H<sub>2</sub>O = 2(1) + 16 = 18 g mol<sup>−1</sup>, so number of moles = $\\frac{1000}{18} = 55.56\\text{ mol}$.",
+        "Number of water molecules = moles × <i>N</i><sub>A</sub> = 55.56 × 6.022 × 10<sup>23</sup> = 3.346 × 10<sup>25</sup> molecules."
+      ],
+      "finalAnswer": "<p>Moles of H<sub>2</sub>O = <strong>55.56 mol</strong>; Molecules = <strong>3.346 × 10<sup>25</sup></strong></p>",
+      "boardTip": "Keep 1000/18 = 55.56 (or 55.555...) before multiplying by 6.022 × 10<sup>23</sup>, and write the final power of 10 cleanly.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2010, "number": 4, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q008",
+      "marks": "1",
+      "examTags": ["March 2011"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>The laws of chemical combination are the basis of the atomic theory. Name the law of chemical combination illustrated by the pair of compounds, CO and CO<sub>2</sub>.</p>",
+      "steps": [
+        "In CO and CO<sub>2</sub>, carbon and oxygen combine in two different proportions: 12 g of carbon combines with 16 g of oxygen in CO and 32 g of oxygen in CO<sub>2</sub>.",
+        "The oxygen masses (16 g and 32 g) for a fixed mass of carbon (12 g) bear a simple whole-number ratio of 1 : 2, which illustrates the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "Whenever two elements form more than one binary compound (CO/CO<sub>2</sub>, H<sub>2</sub>O/H<sub>2</sub>O<sub>2</sub>, NO/NO<sub>2</sub>), the law illustrated is multiple proportions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2011, "number": 5, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q009",
+      "marks": "1½",
+      "examTags": ["March 2011"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>State and explain the law of conservation of mass.</p>",
+      "steps": [
+        "<strong>Statement:</strong> Matter can neither be created nor destroyed in a physical or chemical change; equivalently, in any chemical reaction, the total mass of reactants equals the total mass of products.",
+        "<strong>Explanation:</strong> Consider the reaction 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O. Here 4 g of H<sub>2</sub> combines with 32 g of O<sub>2</sub> to produce 36 g of H<sub>2</sub>O. Total mass of reactants = 4 + 32 = 36 g = total mass of products."
+      ],
+      "finalAnswer": "<p>Matter can neither be created nor destroyed; in a chemical reaction, <strong>total mass of reactants = total mass of products</strong> (e.g., 4 g H<sub>2</sub> + 32 g O<sub>2</sub> → 36 g H<sub>2</sub>O).</p>",
+      "boardTip": "Because the mark is 1½ and the prompt says 'State and explain', include both the statement and one balanced mass-conservation example.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2011, "number": 5, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q010",
+      "marks": "1½",
+      "examTags": ["March 2011"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>Calculate the molarity of a solution containing 8 g of NaOH in 500 mL of water.</p>",
+      "steps": [
+        "Molar mass of NaOH = 23 + 16 + 1 = 40 g mol<sup>−1</sup>. Taking the solution volume as 500 mL (0.5 L), use $\\text{Molarity} = \\frac{\\text{Mass of solute} \\times 1000}{\\text{Molar mass of solute} \\times \\text{Volume of solution in mL}}$.",
+        "Substitute the given values: $\\text{Molarity} = \\frac{8 \\times 1000}{40 \\times 500} = 0.4\\text{ M}$."
+      ],
+      "finalAnswer": "<p><strong>0.4 M</strong> (0.4 mol L<sup>−1</sup>)</p>",
+      "boardTip": "Convert volume in mL to litres (or put × 1000 in the numerator) before dividing by molar mass.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2011, "number": 5, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q011",
+      "marks": "1½",
+      "examTags": ["October 2011"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>The laws of chemical combination govern the formation of compounds from elements. State the law of conservation of mass. Who put forward this law?</p>",
+      "steps": [
+        "<strong>Statement:</strong> Matter can neither be created nor destroyed; in any chemical reaction, the total mass of reactants is equal to the total mass of products.",
+        "<strong>Scientist:</strong> This law was put forward by <strong>Antoine Lavoisier</strong> in 1789."
+      ],
+      "finalAnswer": "<p>Matter can neither be created nor destroyed (total mass of reactants = total mass of products); proposed by <strong>Antoine Lavoisier</strong>.</p>",
+      "boardTip": "Do not confuse Lavoisier (law of conservation of mass) with Joseph Proust (law of definite proportions) or John Dalton (law of multiple proportions).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2011, "number": 6, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q012",
+      "marks": "2½",
+      "examTags": ["October 2011"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>The following data are obtained when dinitrogen and dioxygen react together to form different compounds.</p><table class=\"data-table\"><thead><tr><th>Sl. No.</th><th>Mass of dinitrogen (in g)</th><th>Mass of dioxygen (in g)</th></tr></thead><tbody><tr><td>1</td><td>14</td><td>16</td></tr><tr><td>2</td><td>14</td><td>32</td></tr><tr><td>3</td><td>28</td><td>48</td></tr><tr><td>4</td><td>28</td><td>80</td></tr></tbody></table><p>Which law of chemical combination is illustrated by the above experimental data? Explain?</p>",
+      "steps": [
+        "Fix the mass of dinitrogen at 28 g across all four compounds by doubling rows 1 and 2: the corresponding masses of dioxygen are 32 g, 64 g, 48 g, and 80 g.",
+        "These masses of dioxygen bear the simple whole-number ratio 32 : 64 : 48 : 80 = 2 : 4 : 3 : 5.",
+        "Hence the data illustrate the <strong>Law of multiple proportions</strong>, which states that when two elements combine to form more than one compound, the masses of one element that combine with a fixed mass of the other element are in a ratio of small whole numbers."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong> (for a fixed 28 g of N<sub>2</sub>, the masses of O<sub>2</sub> are in the simple whole-number ratio 2 : 4 : 3 : 5).</p>",
+      "boardTip": "Since the question asks 'Explain?', actually scale rows 1 and 2 to 28 g of dinitrogen and display the 2 : 4 : 3 : 5 ratio rather than only naming the law.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2011, "number": 6, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q013",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>The combination of elements to form compounds is governed by the laws of chemical combination. Hydrogen combines with oxygen to form compounds, namely water and hydrogen peroxide. State and illustrate the related law of chemical combination.</p>",
+      "steps": [
+        "<strong>Law of multiple proportions:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a simple whole-number ratio.",
+        "<strong>Illustration:</strong> Hydrogen and oxygen form water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>):<br>H<sub>2</sub> + ½ O<sub>2</sub> → H<sub>2</sub>O (2 g H<sub>2</sub> + 16 g O<sub>2</sub> → 18 g H<sub>2</sub>O)<br>H<sub>2</sub> + O<sub>2</sub> → H<sub>2</sub>O<sub>2</sub> (2 g H<sub>2</sub> + 32 g O<sub>2</sub> → 34 g H<sub>2</sub>O<sub>2</sub>)",
+        "The masses of oxygen (16 g and 32 g) combining with a fixed mass of hydrogen (2 g) bear the simple whole-number ratio 16 : 32 = 1 : 2."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong>; in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>, 16 g and 32 g of oxygen combine with 2 g of hydrogen, giving a <strong>1 : 2</strong> ratio.</p>",
+      "boardTip": "The H<sub>2</sub>O / H<sub>2</sub>O<sub>2</sub> pair (16 : 32 = 1 : 2) is the standard textbook illustration reused across multiple board papers.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2012, "number": 7, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q014",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>What is meant by limiting reagent in a chemical reaction?</p>",
+      "steps": [
+        "When reactants are not present in exact stoichiometric proportions, one reactant runs out before the others.",
+        "The reactant that is completely consumed first in a chemical reaction, thereby limiting the amount of product formed, is called the limiting reagent."
+      ],
+      "finalAnswer": "<p>A <strong>limiting reagent</strong> is the reactant that is completely consumed in a chemical reaction and thus limits the amount of product formed.</p>",
+      "boardTip": "Keep the definition concise: mention that it is completely consumed and controls the yield of product.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2012, "number": 7, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q015",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>28 g of nitrogen is mixed with 12 g of hydrogen to form ammonia as per the reaction, N<sub>2</sub> + 3 H<sub>2</sub> ⟶ 2 NH<sub>3</sub>. Which is the limiting reagent in this reaction?</p>",
+      "steps": [
+        "Calculate the available moles: moles of N<sub>2</sub> = $\\frac{28}{28} = 1\\text{ mol}$, and moles of H<sub>2</sub> = $\\frac{12}{2} = 6\\text{ mol}$.",
+        "From the balanced equation, 1 mol of N<sub>2</sub> requires only 3 mol of H<sub>2</sub>. Since 6 mol of H<sub>2</sub> is present (excess), N<sub>2</sub> is completely consumed first."
+      ],
+      "finalAnswer": "<p><strong>N<sub>2</sub> (dinitrogen)</strong> is the limiting reagent.</p>",
+      "boardTip": "Convert all given masses to moles before comparing with the stoichiometric coefficients.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2012, "number": 7, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q016",
+      "marks": "1",
+      "examTags": ["September 2012"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Mole is a very large number to indicate the number of atoms, molecules etc. Write another name for one mole.</p>",
+      "steps": [
+        "One mole of any species contains 6.022 × 10<sup>23</sup> elementary entities (atoms, molecules, ions, etc.).",
+        "This characteristic number is named after Amedeo Avogadro as Avogadro's number or Avogadro constant (<i>N</i><sub>A</sub>)."
+      ],
+      "finalAnswer": "<p><strong>Avogadro's number</strong> (or <strong>Avogadro constant</strong>)</p>",
+      "boardTip": "Either 'Avogadro's number' or 'Avogadro constant' is accepted by the evaluation key.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2012, "number": 8, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q017",
+      "marks": "1",
+      "examTags": ["September 2012"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>How the molecular formula is different from that of empirical formula?</p>",
+      "steps": [
+        "An <strong>empirical formula</strong> represents only the simplest whole-number ratio of various atoms present in a compound.",
+        "A <strong>molecular formula</strong> shows the exact number of different types of atoms present in one molecule of the compound (e.g., for glucose, CH<sub>2</sub>O is empirical while C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> is molecular)."
+      ],
+      "finalAnswer": "<p>Empirical formula gives the <strong>simplest whole-number ratio</strong> of atoms, whereas molecular formula gives the <strong>exact number</strong> of each kind of atom in a molecule.</p>",
+      "boardTip": "Contrast 'simplest ratio' against 'exact number of atoms' in one crisp sentence.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2012, "number": 8, "part": "b-i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q018",
+      "marks": "2",
+      "examTags": ["September 2012"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>An organic compound on analysis gave the following composition. Carbon = 40%, Hydrogen = 6.66% and oxygen = 53.34%. Calculate its molecular formula if its molecular mass is 90.</p>",
+      "steps": [
+        "Convert percentage composition to simplest whole-number ratio (C = 12, H = 1, O = 16):<table class=\"data-table\"><thead><tr><th>Element</th><th>Percentage</th><th>Atomic mass</th><th>Percentage / Atomic mass</th><th>Simple ratio</th><th>Simplest whole-number ratio</th></tr></thead><tbody><tr><td>C</td><td>40</td><td>12</td><td>40 / 12 = 3.33</td><td>3.33 / 3.33 = 1</td><td>1</td></tr><tr><td>H</td><td>6.66</td><td>1</td><td>6.66 / 1 = 6.66</td><td>6.66 / 3.33 = 2</td><td>2</td></tr><tr><td>O</td><td>53.34</td><td>16</td><td>53.34 / 16 = 3.33</td><td>3.33 / 3.33 = 1</td><td>1</td></tr></tbody></table>",
+        "Empirical formula = CH<sub>2</sub>O, and empirical formula mass (EFM) = 12 + 2(1) + 16 = 30.",
+        "Find $n = \\frac{\\text{Molar mass}}{\\text{EFM}} = \\frac{90}{30} = 3$, so Molecular formula = (CH<sub>2</sub>O) × 3 = C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>."
+      ],
+      "finalAnswer": "<p><strong>C<sub>3</sub>H<sub>6</sub>O<sub>3</sub></strong></p>",
+      "boardTip": "Recognise 40% C, 6.66% H, 53.34% O immediately as empirical formula CH<sub>2</sub>O (EFM = 30); then scale by Molar mass / 30.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2012, "number": 8, "part": "b-ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q019",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>The mole concept helps in handling a large number of atoms and molecules in stoichiometric calculations. Define 1 mol.</p>",
+      "steps": [
+        "In the SI system, the mole is defined relative to the carbon-12 isotope (<sup>12</sup>C).",
+        "One mole is the amount of a substance that contains as many particles or entities as there are atoms in exactly 12 g (0.012 kg) of the <sup>12</sup>C isotope."
+      ],
+      "finalAnswer": "<p><strong>1 mol</strong> is the amount of a substance that contains as many particles as there are atoms in exactly <strong>12 g of the <sup>12</sup>C isotope</strong>.</p>",
+      "boardTip": "Include both 'exactly 12 g' and '<sup>12</sup>C isotope' in the classical board definition.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2013, "number": 9, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q020",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>What is the number of hydrogen atoms in 1 mole of methane (CH<sub>4</sub>)?</p>",
+      "steps": [
+        "Each molecule of methane (CH<sub>4</sub>) contains 4 hydrogen atoms, so 1 mole of CH<sub>4</sub> contains 4 moles of hydrogen atoms.",
+        "Number of hydrogen atoms = 4 × 6.022 × 10<sup>23</sup> = 2.4088 × 10<sup>24</sup> atoms."
+      ],
+      "finalAnswer": "<p>4 × 6.022 × 10<sup>23</sup> = <strong>2.4088 × 10<sup>24</sup> hydrogen atoms</strong></p>",
+      "boardTip": "Do not stop at 6.022 × 10<sup>23</sup> (that is the number of CH<sub>4</sub> molecules); multiply by 4 for H atoms.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2013, "number": 9, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q021",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the amount of carbon dioxide formed by the complete combustion of 80 g of methane as per the reaction:</p><p class=\"rxn\">CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)</p><p>(Atomic mass of C = 12.01 u, H = 1.008 u, O = 16 u)</p>",
+      "steps": [
+        "From the balanced equation, 1 mol of CH<sub>4</sub> produces 1 mol of CO<sub>2</sub>.",
+        "Using standard rounded molar masses (CH<sub>4</sub> = 16 g mol<sup>−1</sup>, CO<sub>2</sub> = 44 g mol<sup>−1</sup>), 16 g of CH<sub>4</sub> gives 44 g of CO<sub>2</sub>, so 80 g of CH<sub>4</sub> gives $\\frac{44 \\times 80}{16} = 220\\text{ g}$ of CO<sub>2</sub>.",
+        "Using the given exact atomic masses (CH<sub>4</sub> = 12.01 + 4 × 1.008 = 16.042 g mol<sup>−1</sup>, CO<sub>2</sub> = 12.01 + 32 = 44.01 g mol<sup>−1</sup>), mass of CO<sub>2</sub> = $\\frac{80}{16.042} \\times 44.01 = 219.47\\text{ g}$."
+      ],
+      "finalAnswer": "<p><strong>220 g of CO<sub>2</sub></strong> (using rounded molar masses; <strong>219.47 g</strong> using exact given atomic masses)</p>",
+      "boardTip": "Notice that 80/16 = 5 mol makes mental checking effortless, though exact atomic masses (16.042 and 44.01) give 219.47 g.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2013, "number": 9, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q022",
+      "marks": "1",
+      "examTags": ["October 2013"],
+      "topicIds": ["c01-t05"],
+      "question": "<p>Atoms have very small mass and so usually the mass of atoms are given relative to a standard called atomic mass unit. What is atomic mass unit (amu)?</p>",
+      "steps": [
+        "One atomic mass unit (amu, now written u for unified mass) is defined using the carbon-12 isotope as reference.",
+        "It is defined as a mass exactly equal to one-twelfth ($\\frac{1}{12}$) of the mass of one carbon-12 (<sup>12</sup>C) atom."
+      ],
+      "finalAnswer": "<p>One atomic mass unit (amu) is <strong>$\\frac{1}{12}$th the mass of one <sup>12</sup>C atom</strong>.</p>",
+      "boardTip": "Specify 'one <sup>12</sup>C atom' (not 12 g of carbon, which corresponds to 1 mole).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2013, "number": 10, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q023",
+      "marks": "1",
+      "examTags": ["October 2013"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>In a reaction A + B<sub>2</sub> → AB<sub>2</sub>, identify the limiting reagent in the reaction mixture containing 5 mol A and 2.5 mol B.</p>",
+      "steps": [
+        "According to the equation A + B<sub>2</sub> → AB<sub>2</sub>, 1 mol of A reacts with 1 mol of B<sub>2</sub> (2 mol of B atoms).",
+        "Thus 5 mol of A requires 5 mol of B<sub>2</sub>, whereas only 2.5 mol is available, so B (B<sub>2</sub>) is completely consumed first."
+      ],
+      "finalAnswer": "<p><strong>B</strong> (present as B<sub>2</sub>) is the limiting reagent.</p>",
+      "boardTip": "Compare the required stoichiometric ratio (1 : 1 between A and B<sub>2</sub>) against the available moles (5 vs 2.5).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2013, "number": 10, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q024",
+      "marks": "2",
+      "examTags": ["October 2013"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>Calculate the mass of NaOH required to make 500 ml of 0.5 M aqueous solution. (Molar mass of NaOH = 40)</p>",
+      "steps": [
+        "Use the molarity formula $\\text{Molarity} = \\frac{\\text{Mass of solute} \\times 1000}{\\text{Molar mass of solute} \\times \\text{Volume of solution in mL}}$, which rearranges to $\\text{Mass of solute} = \\frac{\\text{Molarity} \\times \\text{Molar mass} \\times V_{\\text{mL}}}{1000}$.",
+        "Substitute Molarity = 0.5 M, Molar mass = 40 g mol<sup>−1</sup>, and $V_{\\text{mL}} = 500\\text{ mL}$: $\\text{Mass of NaOH} = \\frac{0.5 \\times 40 \\times 500}{1000} = 10\\text{ g}$."
+      ],
+      "finalAnswer": "<p><strong>10 g of NaOH</strong></p>",
+      "boardTip": "Quick sanity check: 0.5 M in 0.5 L contains 0.5 × 0.5 = 0.25 mol NaOH, and 0.25 × 40 g = 10 g.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2013, "number": 10, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q025",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>How many moles of dioxygen are present in 64 g of dioxygen? (Molar mass of dioxygen is 32).</p>",
+      "steps": [
+        "Use the relation $\\text{Number of moles} = \\frac{\\text{Mass in grams}}{\\text{Molar mass}}$.",
+        "Substitute the given values: $\\text{Moles of O}_2 = \\frac{64}{32} = 2\\text{ mol}$."
+      ],
+      "finalAnswer": "<p><strong>2 moles</strong></p>",
+      "boardTip": "Dioxygen means O<sub>2</sub> (molar mass 32 g mol<sup>−1</sup>), not atomic oxygen O (16 g mol<sup>−1</sup>).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2014, "number": 11, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q026",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>The following data were obtained when dinitrogen (N<sub>2</sub>) and dioxygen (O<sub>2</sub>) react together to form different compounds.</p><table class=\"data-table\"><thead><tr><th>Mass of N<sub>2</sub></th><th>Mass of O<sub>2</sub></th></tr></thead><tbody><tr><td>14 g</td><td>16 g</td></tr><tr><td>14 g</td><td>32 g</td></tr><tr><td>28 g</td><td>32 g</td></tr><tr><td>28 g</td><td>80 g</td></tr></tbody></table><p>Name the law of chemical combination obeyed by the above experimental data.</p>",
+      "steps": [
+        "Fixing the mass of dinitrogen at 28 g gives combining masses of dioxygen equal to 32 g, 64 g, 32 g, and 80 g (ratio 2 : 4 : 2 : 5).",
+        "When two elements combine to form different compounds with the masses of one element for a fixed mass of the other in small whole-number ratios, the law of multiple proportions is obeyed."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "This is a 1-mark naming question—state the name clearly without spending time writing a long paragraph.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2014, "number": 11, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q027",
+      "marks": "2",
+      "examTags": ["March 2014"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>Define empirical formula. How is it related to the molecular formula of a compound?</p>",
+      "steps": [
+        "<strong>Definition:</strong> Empirical formula is the simplest formula that represents the simplest whole-number ratio of various atoms present in a compound.",
+        "<strong>Relationship:</strong> Molecular formula is an integral multiple of the empirical formula: $\\text{Molecular formula} = \\text{Empirical formula} \\times n$, where $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}}$."
+      ],
+      "finalAnswer": "<p>Empirical formula shows the <strong>simplest whole-number ratio</strong> of atoms in a compound; <strong>Molecular formula = Empirical formula × <i>n</i></strong>.</p>",
+      "boardTip": "Always include the definition of the integer multiplier <i>n</i> alongside the equation for full 2-mark credit.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2014, "number": 11, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q028",
+      "marks": "1",
+      "examTags": ["August 2014"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Hydrogen combines with oxygen to form two different compounds, namely water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>). Which law is obeyed by this combination?</p>",
+      "steps": [
+        "Hydrogen and oxygen combine in two different proportions to form two distinct compounds, H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>.",
+        "For a fixed mass of hydrogen (2 g), the masses of oxygen are 16 g and 32 g (ratio 1 : 2), obeying the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "Two compounds from the same pair of elements always point to the law of multiple proportions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "august", "year": 2014, "number": 12, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q029",
+      "marks": "2",
+      "examTags": ["August 2014"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Hydrogen combines with oxygen to form two different compounds, namely water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>). State the law.</p>",
+      "steps": [
+        "Identify the relevant law from part (a) as the <strong>law of multiple proportions</strong> (proposed by John Dalton).",
+        "<strong>Statement:</strong> If two elements can combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in the ratio of small whole numbers."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a small whole-number ratio.</p>",
+      "boardTip": "Do not omit the phrase 'with a fixed mass of the other element'—that is the key condition of the law.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "august", "year": 2014, "number": 12, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q030",
+      "marks": "1",
+      "examTags": ["August 2014"],
+      "topicIds": ["c01-t02"],
+      "question": "<p>How many significant figures are present in the following?</p><ol type=\"i\"><li>0.0025</li><li>285</li></ol>",
+      "steps": [
+        "In <strong>0.0025</strong>, leading zeros to the left of the first non-zero digit are not significant, leaving 2 and 5 → <strong>2 significant figures</strong>.",
+        "In <strong>285</strong>, all three digits are non-zero, so all are significant → <strong>3 significant figures</strong>."
+      ],
+      "finalAnswer": "<p>i) <strong>2</strong> &nbsp;&nbsp; ii) <strong>3</strong></p>",
+      "boardTip": "Leading zeros (like 0.00 in 0.0025) only locate the decimal point and are never significant.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "august", "year": 2014, "number": 12, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q031",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>‘A given compound always contains exactly the same proportion of elements by weight.’ Name the above law.</p>",
+      "steps": [
+        "The quoted statement says that regardless of source or method of preparation, a pure compound always has the same fixed mass ratio of its constituent elements.",
+        "This is the statement of the <strong>law of definite proportions</strong> (also called the law of constant proportions)."
+      ],
+      "finalAnswer": "<p><strong>Law of definite (constant) proportions</strong></p>",
+      "boardTip": "Both 'Law of definite proportions' and 'Law of constant composition/proportions' refer to the same law.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2015, "number": 13, "part": "a-i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q032",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>‘A given compound always contains exactly the same proportion of elements by weight.’ Write the name of the Scientist who proposed this law.</p>",
+      "steps": [
+        "The statement refers to the law of definite (constant) proportions.",
+        "It was proposed by the French chemist <strong>Joseph Proust</strong>."
+      ],
+      "finalAnswer": "<p><strong>Joseph Proust</strong></p>",
+      "boardTip": "Associate the early chemical laws with their proposers: definite proportions → Joseph Proust, conservation of mass → Antoine Lavoisier, multiple proportions → John Dalton.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2015, "number": 13, "part": "a-ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q033",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Calculate the number of molecules in each of the following:</p><ol type=\"i\"><li>1 g N<sub>2</sub></li><li>1 g CO<sub>2</sub></li></ol><p>(Given that <i>N</i><sub>A</sub> is 6.022 × 10<sup>23</sup>, molecular mass of N<sub>2</sub> = 28 and CO<sub>2</sub> = 44)</p>",
+      "steps": [
+        "Use $\\text{Number of molecules} = \\frac{\\text{Given mass in grams} \\times N_A}{\\text{Molar mass}}$.",
+        "<strong>(i) 1 g N<sub>2</sub>:</strong> $\\frac{1 \\times 6.022 \\times 10^{23}}{28} = 0.215 \\times 10^{23} = 2.15 \\times 10^{22}\\text{ molecules}$.",
+        "<strong>(ii) 1 g CO<sub>2</sub>:</strong> $\\frac{1 \\times 6.022 \\times 10^{23}}{44} = 0.137 \\times 10^{23} = 1.37 \\times 10^{22}\\text{ molecules}$."
+      ],
+      "finalAnswer": "<p>i) <strong>2.15 × 10<sup>22</sup> molecules</strong> &nbsp;&nbsp; ii) <strong>1.37 × 10<sup>22</sup> molecules</strong></p>",
+      "boardTip": "Always multiply the number of moles ($1/M$) by 6.022 × 10<sup>23</sup>—do not forget the 6.022 factor after dividing by the molar mass.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2015, "number": 13, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q034",
+      "marks": "1",
+      "examTags": ["October 2015"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>12 g of <sup>12</sup>C contains Avogadro’s number of carbon atoms. Give the Avogadro’s number.</p>",
+      "steps": [
+        "Avogadro's number (<i>N</i><sub>A</sub>) is the number of elementary particles present in 1 mole of any substance.",
+        "Its accepted value is 6.022 × 10<sup>23</sup> (more precisely 6.02214076 × 10<sup>23</sup> mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p><strong>6.022 × 10<sup>23</sup></strong></p>",
+      "boardTip": "Remember the exact placement of the decimal point: 6.022 × 10<sup>23</sup> (not 60.22 or 0.6022 without adjusting the power of 10).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2015, "number": 14, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q035",
+      "marks": "1",
+      "examTags": ["October 2015"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>The mass of 2 moles of ammonia gas is .........</p><ul><li>(i) 2 g</li><li>(ii) 1.2 × 10<sup>22</sup> g</li><li>(iii) 17 g</li><li>(iv) 34 g</li></ul>",
+      "steps": [
+        "Molar mass of ammonia (NH<sub>3</sub>) = 14 + 3(1) = 17 g mol<sup>−1</sup>.",
+        "Mass of 2 moles of NH<sub>3</sub> = 2 mol × 17 g mol<sup>−1</sup> = 34 g."
+      ],
+      "finalAnswer": "<p><strong>(iv) 34 g</strong></p>",
+      "boardTip": "Calculate molar mass first (14 + 3 × 1 = 17 g mol<sup>−1</sup>) and multiply by the number of moles (2 × 17 = 34 g).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2015, "number": 14, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q036",
+      "marks": "2",
+      "examTags": ["October 2015"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the volume of ammonia gas produced at STP when 140 g of nitrogen gas reacts with 30 g of hydrogen gas. (Atomic mass: N = 14 u, H = 1 u)</p>",
+      "steps": [
+        "Find moles of reactants: moles of N<sub>2</sub> = $\\frac{140}{28} = 5\\text{ mol}$; moles of H<sub>2</sub> = $\\frac{30}{2} = 15\\text{ mol}$.",
+        "From N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) ⟶ 2 NH<sub>3</sub>(g), 1 mol N<sub>2</sub> reacts with 3 mol H<sub>2</sub> to form 2 mol NH<sub>3</sub>. Thus 5 mol N<sub>2</sub> reacts completely with 15 mol H<sub>2</sub> to produce 10 mol NH<sub>3</sub>.",
+        "At STP (22.4 L mol<sup>−1</sup>), volume of 10 mol NH<sub>3</sub> = 10 × 22.4 L = 224 L."
+      ],
+      "finalAnswer": "<p><strong>224 L</strong></p>",
+      "boardTip": "Both reactants are in an exact 1 : 3 molar ratio here, so neither is in excess; multiply moles of NH<sub>3</sub> by 22.4 L at STP.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2015, "number": 14, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q037",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>When nitrogen and hydrogen combines to form ammonia, the ratio between the volumes of gaseous reactants and products is 1 : 3 : 2. Name the law of chemical combination illustrated here.</p>",
+      "steps": [
+        "In N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) → 2 NH<sub>3</sub>(g), all reactants and products are gases measured at the same temperature and pressure.",
+        "Their combining and produced volumes stand in a simple whole-number ratio (1 : 3 : 2), which is <strong>Gay-Lussac's law of gaseous volumes</strong>."
+      ],
+      "finalAnswer": "<p><strong>Gay-Lussac's law of gaseous volumes</strong></p>",
+      "boardTip": "Whenever a question gives a simple ratio of <em>volumes of gases</em> at the same temperature and pressure, the law is Gay-Lussac's law of gaseous volumes.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2016, "number": 15, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q038",
+      "marks": "3",
+      "examTags": ["March 2016"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>A compound is made up of two elements A and B, has A = 70% and B = 30%. The relative number of moles of A and B in the compound are 1.25 and 1.88 respectively. If the molar mass of the compound is 160, find the molecular formula of the compound.</p>",
+      "steps": [
+        "Divide the given relative numbers of moles by the smaller value (1.25) to obtain the simplest whole-number ratio:<table class=\"data-table\"><thead><tr><th>Element</th><th>%</th><th>Relative no. of moles</th><th>Simple ratio</th><th>Simplest whole-number ratio</th></tr></thead><tbody><tr><td>A</td><td>70</td><td>1.25</td><td>1.25 / 1.25 = 1</td><td>2</td></tr><tr><td>B</td><td>30</td><td>1.88</td><td>1.88 / 1.25 = 1.50</td><td>3</td></tr></tbody></table>So the empirical formula is <strong>A<sub>2</sub>B<sub>3</sub></strong>.",
+        "Find the atomic masses from percentage and relative moles: atomic mass of A = $\\frac{70}{1.25} = 56$, atomic mass of B = $\\frac{30}{1.88} \\approx 15.96$.",
+        "Empirical formula mass = 2(56) + 3(15.96) = 159.88 ≈ 160.",
+        "Hence $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}} = \\frac{160}{160} = 1$, and Molecular formula = (A<sub>2</sub>B<sub>3</sub>) × 1 = A<sub>2</sub>B<sub>3</sub>."
+      ],
+      "finalAnswer": "<p><strong>A<sub>2</sub>B<sub>3</sub></strong></p>",
+      "boardTip": "Since 'relative number of moles' is already percentage divided by atomic mass, work backwards (Atomic mass = % / relative moles) to get the empirical formula mass.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2016, "number": 15, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q039",
+      "marks": "1",
+      "examTags": ["September 2016"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>Empirical formula represents the simplest whole number ratio of various atoms present in a compound. Give the relation between empirical formula and molecular formula.</p>",
+      "steps": [
+        "A molecule contains an exact whole-number multiple of the empirical formula unit.",
+        "Therefore, $\\text{Molecular formula} = \\text{Empirical formula} \\times n$, where $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}}$."
+      ],
+      "finalAnswer": "<p><strong>Molecular formula = Empirical formula × <i>n</i></strong></p>",
+      "boardTip": "Mentioning that <i>n</i> is a positive integer ($n = \\text{Molar mass} / \\text{Empirical formula mass}$) makes the relation complete.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2016, "number": 16, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q040",
+      "marks": "2",
+      "examTags": ["September 2016"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>An organic compound has the following percentage composition: C = 12.36%, H = 2.13%, Br = 85%. Its vapour density is 94. Find its molecular formula.</p>",
+      "steps": [
+        "Determine the empirical formula (atomic masses: C = 12, H = 1, Br = 80):<table class=\"data-table\"><thead><tr><th>Element</th><th>Percentage</th><th>Atomic mass</th><th>Percentage / Atomic mass</th><th>Simple ratio</th><th>Simplest whole-number ratio</th></tr></thead><tbody><tr><td>C</td><td>12.36</td><td>12</td><td>12.36 / 12 = 1.03</td><td>1.03 / 1.03 = 1</td><td>1</td></tr><tr><td>H</td><td>2.13</td><td>1</td><td>2.13 / 1 = 2.13</td><td>2.13 / 1.03 = 2.07</td><td>2</td></tr><tr><td>Br</td><td>85</td><td>80</td><td>85 / 80 = 1.06</td><td>1.06 / 1.03 = 1.03</td><td>1</td></tr></tbody></table>Thus Empirical formula = CH<sub>2</sub>Br, and Empirical formula mass (EFM) = 12 + 2(1) + 80 = 94.",
+        "Calculate molar mass from vapour density: Molar mass = 2 × Vapour density = 2 × 94 = 188.",
+        "Find $n = \\frac{188}{94} = 2$, so Molecular formula = (CH<sub>2</sub>Br) × 2 = C<sub>2</sub>H<sub>4</sub>Br<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>C<sub>2</sub>H<sub>4</sub>Br<sub>2</sub></strong></p>",
+      "boardTip": "Remember the relation <strong>Molar mass = 2 × Vapour density</strong> whenever vapour density is given instead of molar mass.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2016, "number": 16, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q041",
+      "marks": "1",
+      "examTags": ["September 2016"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>What is mole fraction?</p>",
+      "steps": [
+        "Mole fraction ($x_A$) expresses the relative number of moles of a component in a mixture or solution.",
+        "It is defined as the ratio of the number of moles of a particular component to the total number of moles of all components present in the solution."
+      ],
+      "finalAnswer": "<p><strong>Mole fraction</strong> is the ratio of the number of moles of a particular component to the total number of moles of the solution.</p>",
+      "boardTip": "Mole fraction is dimensionless and the sum of mole fractions of all components in a solution equals 1.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2016, "number": 16, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q042",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Determine the number of moles present in 0.55 mg of electrons.</p><ol type=\"i\"><li>1 mole</li><li>2 moles</li><li>1.5 moles</li><li>0.5 mole</li></ol>",
+      "steps": [
+        "Mass of one electron = 9.1 × 10<sup>−28</sup> g = 9.1 × 10<sup>−25</sup> mg.",
+        "Mass of 1 mole of electrons = 9.1 × 10<sup>−25</sup> mg × 6.022 × 10<sup>23</sup> ≈ 0.55 mg.",
+        "Therefore, 0.55 mg of electrons corresponds to 1 mole of electrons."
+      ],
+      "finalAnswer": "<p><strong>i) 1 mole</strong></p>",
+      "boardTip": "Keep the benchmark value in mind: 1 mole of electrons weighs about 0.55 mg.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2017, "number": 17, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q043",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>Give the empirical formula of the following: C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>, C<sub>6</sub>H<sub>6</sub>, CH<sub>3</sub>COOH, C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub></p>",
+      "steps": [
+        "Express each molecular formula in its simplest whole-number atomic ratio by dividing subscripts by their greatest common divisor:",
+        "C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> (÷ 6) → <strong>CH<sub>2</sub>O</strong>; &nbsp; C<sub>6</sub>H<sub>6</sub> (÷ 6) → <strong>CH</strong>.",
+        "CH<sub>3</sub>COOH = C<sub>2</sub>H<sub>4</sub>O<sub>2</sub> (÷ 2) → <strong>CH<sub>2</sub>O</strong>; &nbsp; C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub> (÷ 6) → <strong>CHCl</strong>."
+      ],
+      "finalAnswer": "<p>C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> → <strong>CH<sub>2</sub>O</strong>; C<sub>6</sub>H<sub>6</sub> → <strong>CH</strong>; CH<sub>3</sub>COOH → <strong>CH<sub>2</sub>O</strong>; C<sub>6</sub>H<sub>6</sub>Cl<sub>6</sub> → <strong>CHCl</strong></p>",
+      "boardTip": "For condensed formulas like CH<sub>3</sub>COOH, first combine like atoms (C<sub>2</sub>H<sub>4</sub>O<sub>2</sub>) before dividing by the common factor.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2017, "number": 17, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q044",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Two elements, carbon and hydrogen combine to form C<sub>2</sub>H<sub>6</sub>, C<sub>2</sub>H<sub>4</sub> and C<sub>2</sub>H<sub>2</sub>. Identify the law illustrated here.</p>",
+      "steps": [
+        "For a fixed mass of carbon (24 g in 2 mol C), the masses of hydrogen in C<sub>2</sub>H<sub>6</sub>, C<sub>2</sub>H<sub>4</sub>, and C<sub>2</sub>H<sub>2</sub> are 6 g, 4 g, and 2 g respectively.",
+        "These hydrogen masses bear the simple whole-number ratio 6 : 4 : 2 = 3 : 2 : 1, illustrating the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "A series of compounds formed from the same two elements (C and H) always illustrates the law of multiple proportions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2017, "number": 17, "part": "c", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q045",
+      "marks": "1",
+      "examTags": ["July 2017"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>NO and NO<sub>2</sub> are two oxides of nitrogen. Which law of chemical combination is illustrated by these compounds?</p>",
+      "steps": [
+        "In NO and NO<sub>2</sub>, a fixed mass of nitrogen (14 g) combines with 16 g and 32 g of oxygen respectively.",
+        "The oxygen masses stand in the simple ratio 1 : 2, illustrating the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "Just like CO/CO<sub>2</sub> and H<sub>2</sub>O/H<sub>2</sub>O<sub>2</sub>, NO/NO<sub>2</sub> is a classic pair for the law of multiple proportions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "july", "year": 2017, "number": 18, "part": "a-i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q046",
+      "marks": "1",
+      "examTags": ["July 2017"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>NO and NO<sub>2</sub> are two oxides of nitrogen. State the law illustrated by these compounds.</p>",
+      "steps": [
+        "The law illustrated by NO and NO<sub>2</sub> is the law of multiple proportions.",
+        "It states that if two elements can combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in a small whole-number ratio."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions:</strong> If two elements combine to form more than one compound, the different masses of one element combining with a fixed mass of the other element are in a small whole-number ratio.</p>",
+      "boardTip": "Keep the wording crisp and include 'fixed mass of the other element' and 'small whole-number ratio'.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "july", "year": 2017, "number": 18, "part": "a-ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q047",
+      "marks": "1",
+      "examTags": ["July 2017"],
+      "topicIds": ["c01-t05"],
+      "question": "<p>Calculate the mass of a magnesium atom in grams.</p>",
+      "steps": [
+        "The molar atomic mass of magnesium is 24 g mol<sup>−1</sup>, meaning 6.022 × 10<sup>23</sup> atoms of Mg have a mass of 24 g.",
+        "Mass of one Mg atom = $\\frac{24}{6.022 \\times 10^{23}} = 3.985 \\times 10^{-23}\\text{ g} \\approx 3.99 \\times 10^{-23}\\text{ g}$."
+      ],
+      "finalAnswer": "<p><strong>3.985 × 10<sup>−23</sup> g</strong> (≈ 3.99 × 10<sup>−23</sup> g)</p>",
+      "boardTip": "To find the mass of one atom in grams, divide the gram atomic mass by Avogadro's number (6.022 × 10<sup>23</sup>).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "july", "year": 2017, "number": 18, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q048",
+      "marks": "1",
+      "examTags": ["July 2017"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>What is molality?</p>",
+      "steps": [
+        "Molality (denoted by <i>m</i>) is a temperature-independent concentration term based on the mass of solvent.",
+        "It is defined as the number of moles of solute present per kilogram (1 kg) of the solvent: $m = \\frac{\\text{Number of moles of solute}}{\\text{Mass of solvent in kg}}$."
+      ],
+      "finalAnswer": "<p><strong>Molality</strong> is the number of moles of solute present in <strong>1 kg of solvent</strong>.</p>",
+      "boardTip": "Do not confuse molality (moles of solute per kg of <em>solvent</em>) with molarity (moles of solute per litre of <em>solution</em>); molality is independent of temperature.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "july", "year": 2017, "number": 18, "part": "c", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "c01-q049",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>The number of oxygen atoms present in 5 moles of glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) is ..............</p>",
+      "steps": [
+        "One molecule of glucose (C<sub>6</sub>H<sub>12</sub>O<sub>6</sub>) contains 6 oxygen atoms, so 1 mole of glucose contains 6 moles of oxygen atoms.",
+        "Therefore, 5 moles of glucose contain 5 × 6 = 30 moles of oxygen atoms = 30 × 6.022 × 10<sup>23</sup> = 1.8066 × 10<sup>25</sup> atoms."
+      ],
+      "finalAnswer": "<p>30 × 6.022 × 10<sup>23</sup> = <strong>1.8066 × 10<sup>25</sup> atoms</strong></p>",
+      "boardTip": "Multiply moles of the compound by the subscript of oxygen (6) before multiplying by <i>N</i><sub>A</sub>.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 19, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q050",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>Find the molecular formula of the compound with molar mass 78 g mol<sup>−1</sup> and empirical formula CH.</p>",
+      "steps": [
+        "Calculate the empirical formula mass of CH: 12 + 1 = 13 g mol<sup>−1</sup>.",
+        "Compute the integer multiplier $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}} = \\frac{78}{13} = 6$.",
+        "Multiply the empirical formula by $n$: Molecular formula = (CH) × 6 = C<sub>6</sub>H<sub>6</sub>."
+      ],
+      "finalAnswer": "<p><strong>C<sub>6</sub>H<sub>6</sub></strong></p>",
+      "boardTip": "Show the step $n = 78 / 13 = 6$ explicitly before writing C<sub>6</sub>H<sub>6</sub> (benzene).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 20, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q051",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>Calculate the mass of oxalic acid dihydrate (H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O) required to prepare 0.1 M, 250 mL of its aqueous solution.</p>",
+      "steps": [
+        "Calculate the molar mass of oxalic acid dihydrate (H<sub>2</sub>C<sub>2</sub>O<sub>4</sub>·2H<sub>2</sub>O): 2(1) + 2(12) + 4(16) + 2(18) = 2 + 24 + 64 + 36 = 126 g mol<sup>−1</sup>.",
+        "Apply $\\text{Molarity} = \\frac{\\text{Mass of solute} \\times 1000}{\\text{Molar mass} \\times \\text{Volume in mL}}$ with Molarity = 0.1 M and Volume = 250 mL.",
+        "Solve for mass: $\\text{Mass of solute} = \\frac{0.1 \\times 126 \\times 250}{1000} = 3.15\\text{ g}$."
+      ],
+      "finalAnswer": "<p><strong>3.15 g</strong></p>",
+      "boardTip": "Do not forget to add the mass of the two water molecules of crystallisation (2 × 18 = 36) to 90 g mol<sup>−1</sup> of anhydrous H<sub>2</sub>C<sub>2</sub>O<sub>4</sub> to get 126 g mol<sup>−1</sup>.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 21, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q052",
+      "marks": "1",
+      "examTags": ["August 2018"],
+      "topicIds": ["c01-t02"],
+      "question": "<p>Which among the following measurements contains the highest number of significant figures?</p><ul><li>a) 1.123 × 10<sup>−3</sup> kg</li><li>b) 1.2 × 10<sup>−3</sup> kg</li><li>c) 0.123 × 10<sup>3</sup> kg</li><li>d) 2 × 10<sup>5</sup> kg</li></ul>",
+      "steps": [
+        "Count significant figures in the mantissa (powers of 10 do not contribute): (a) 1.123 has <strong>4</strong>; (b) 1.2 has <strong>2</strong>; (c) 0.123 has <strong>3</strong> (leading zero is not significant); (d) 2 has <strong>1</strong>.",
+        "Hence option (a) has the highest number of significant figures."
+      ],
+      "finalAnswer": "<p><strong>a) 1.123 × 10<sup>−3</sup> kg</strong> (4 significant figures)</p>",
+      "boardTip": "In scientific notation $N \\times 10^n$, ignore the $10^n$ factor and count significant digits only in $N$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "august", "year": 2018, "number": 22, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q053",
+      "marks": "2",
+      "examTags": ["August 2018"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>State and illustrate the law of multiple proportions.</p>",
+      "steps": [
+        "<strong>Statement:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a small whole-number ratio.",
+        "<strong>Illustration:</strong> Hydrogen and oxygen combine to form water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>): 2 g of hydrogen combines with 16 g of oxygen in H<sub>2</sub>O and with 32 g of oxygen in H<sub>2</sub>O<sub>2</sub>. The oxygen masses (16 g and 32 g) are in the simple whole-number ratio 1 : 2."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions:</strong> Masses of one element combining with a fixed mass of another bear a small whole-number ratio (e.g., 16 g and 32 g of O with 2 g of H in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub> → 1 : 2).</p>",
+      "boardTip": "Give both the formal statement and a clear numerical mass example (H<sub>2</sub>O / H<sub>2</sub>O<sub>2</sub> or CO / CO<sub>2</sub>) for 2 marks.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "august", "year": 2018, "number": 23, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q054",
+      "marks": "3",
+      "examTags": ["August 2018"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the amount of CO<sub>2</sub>(g) produced by the reaction of 32 g of CH<sub>4</sub>(g) and 32 g of O<sub>2</sub>(g).</p>",
+      "steps": [
+        "Write the balanced equation with stoichiometric masses:<br>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)<br>(16 g) &nbsp;&nbsp;&nbsp; (64 g) &nbsp;&nbsp;&nbsp; (44 g) &nbsp;&nbsp;&nbsp; (36 g)",
+        "Identify the limiting reagent: 64 g of O<sub>2</sub> requires 16 g of CH<sub>4</sub>, so 32 g of O<sub>2</sub> requires only 8 g of CH<sub>4</sub>. Since 32 g of CH<sub>4</sub> is present, CH<sub>4</sub> is in excess and <strong>O<sub>2</sub> is the limiting reagent</strong>.",
+        "Calculate CO<sub>2</sub> formed from the limiting reagent: 64 g of O<sub>2</sub> produces 44 g of CO<sub>2</sub>, so 32 g of O<sub>2</sub> produces $\\frac{44 \\times 32}{64} = 22\\text{ g}$ of CO<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>22 g of CO<sub>2</sub></strong></p>",
+      "boardTip": "Equal masses (32 g and 32 g) do not mean equal reactivity—always find which reactant runs out first before calculating product mass.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "august", "year": 2018, "number": 24, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q055",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["c01-t02"],
+      "question": "<p>Round off 0.0525 to a number with two significant figures.</p>",
+      "steps": [
+        "Identify the first two significant digits after the leading zeros: 5 and 2 (0.0525). The digit to be dropped is 5.",
+        "By the rounding rule, if the rightmost digit to be removed is 5, an even preceding digit remains unchanged. Since 2 is even, 0.0525 rounds to 0.052."
+      ],
+      "finalAnswer": "<p><strong>0.052</strong></p>",
+      "boardTip": "Remember the round-to-even rule for a trailing 5: even stays unchanged (0.0525 → 0.052), whereas odd increases by 1 (0.0535 → 0.054).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2019, "number": 25, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q056",
+      "marks": "3",
+      "examTags": ["March 2019"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>A reaction mixture for the production of NH<sub>3</sub> gas contains 250 g of N<sub>2</sub> gas and 50 g of H<sub>2</sub> gas under suitable conditions. Identify the limiting reactant if any and calculate the mass of NH<sub>3</sub> gas produced.</p>",
+      "steps": [
+        "Write the balanced equation with stoichiometric masses: N<sub>2</sub>(g) + 3 H<sub>2</sub>(g) ⟶ 2 NH<sub>3</sub>(g) (28 g N<sub>2</sub> + 6 g H<sub>2</sub> → 34 g NH<sub>3</sub>).",
+        "Identify the limiting reactant: 28 g of N<sub>2</sub> requires 6 g of H<sub>2</sub>, so 250 g of N<sub>2</sub> requires $\\frac{6 \\times 250}{28} = 53.57\\text{ g}$ of H<sub>2</sub>. Only 50 g of H<sub>2</sub> is available, so <strong>H<sub>2</sub> is the limiting reactant</strong>.",
+        "Calculate the mass of NH<sub>3</sub> formed from 50 g of H<sub>2</sub>: mass of N<sub>2</sub> consumed = $\\frac{28 \\times 50}{6} = 233.33\\text{ g}$, so mass of NH<sub>3</sub> produced = 50 + 233.33 = 283.33 g (equivalently $\\frac{34 \\times 50}{6} = 283.33\\text{ g}$)."
+      ],
+      "finalAnswer": "<p>Limiting reactant: <strong>H<sub>2</sub></strong>; Mass of NH<sub>3</sub> produced = <strong>283.33 g</strong></p>",
+      "boardTip": "Once H<sub>2</sub> is identified as limiting, compute NH<sub>3</sub> solely from the 50 g of H<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2019, "number": 26, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q057",
+      "marks": "1",
+      "examTags": ["July 2019"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Which of the following contains the maximum number of molecules?</p><ul><li>a) 1 g N<sub>2</sub></li><li>b) 1 g CO<sub>2</sub></li><li>c) 1 g H<sub>2</sub></li><li>d) 1 g NH<sub>3</sub></li></ul>",
+      "steps": [
+        "For equal masses (1 g each), the number of molecules is proportional to the number of moles ($n = \\frac{1}{M}$), which is inversely proportional to molar mass $M$.",
+        "Compare molar masses: N<sub>2</sub> = 28, CO<sub>2</sub> = 44, H<sub>2</sub> = 2, NH<sub>3</sub> = 17 g mol<sup>−1</sup>. Since H<sub>2</sub> has the smallest molar mass, 1 g of H<sub>2</sub> contains the greatest number of moles (0.5 mol) and molecules."
+      ],
+      "finalAnswer": "<p><strong>c) 1 g H<sub>2</sub></strong></p>",
+      "boardTip": "Equal mass → smallest molar mass gives the largest number of moles and therefore the maximum number of molecules.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "july", "year": 2019, "number": 27, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q058",
+      "marks": "3",
+      "examTags": ["July 2019"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the mass of SO<sub>3</sub>(g) produced, if 500 g SO<sub>2</sub>(g) reacts with 200 g O<sub>2</sub>(g) according to the equation: 2 SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⟶ 2 SO<sub>3</sub>(g). Identify the limiting reagent.</p>",
+      "steps": [
+        "From the balanced equation 2 SO<sub>2</sub>(g) + O<sub>2</sub>(g) ⟶ 2 SO<sub>3</sub>(g), stoichiometric masses are 2(64) = 128 g of SO<sub>2</sub>, 32 g of O<sub>2</sub>, and 2(80) = 160 g of SO<sub>3</sub>.",
+        "Determine the limiting reagent: 128 g of SO<sub>2</sub> requires 32 g of O<sub>2</sub>, so 500 g of SO<sub>2</sub> requires $\\frac{32 \\times 500}{128} = 125\\text{ g}$ of O<sub>2</sub>. Since 200 g of O<sub>2</sub> is supplied (75 g excess), <strong>SO<sub>2</sub> is the limiting reagent</strong>.",
+        "Calculate the mass of SO<sub>3</sub>(g) produced from 500 g of SO<sub>2</sub>: 128 g of SO<sub>2</sub> gives 160 g of SO<sub>3</sub>, so 500 g of SO<sub>2</sub> gives $\\frac{160 \\times 500}{128} = 625\\text{ g}$ of SO<sub>3</sub> (by conservation of mass: 500 g SO<sub>2</sub> + 125 g O<sub>2</sub> = 625 g SO<sub>3</sub>)."
+      ],
+      "finalAnswer": "<p>Limiting reagent: <strong>SO<sub>2</sub></strong>; Mass of SO<sub>3</sub>(g) produced = <strong>625 g</strong></p>",
+      "boardTip": "Always check that you answer both parts of the question—first identify SO<sub>2</sub> as the limiting reagent, then calculate the 625 g of SO<sub>3</sub> formed.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "july", "year": 2019, "number": 28, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q059",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["c01-t01"],
+      "question": "<p>Classify the following matter as homogeneous mixture, heterogeneous mixture, element and compounds: gold, air, muddy water, water.</p>",
+      "steps": [
+        "Pure substances are either elements (single kind of atom: <strong>gold</strong>) or compounds (two or more elements chemically combined in fixed ratio: <strong>water</strong>).",
+        "Mixtures have uniform composition throughout when homogeneous (<strong>air</strong>) and non-uniform composition when heterogeneous (<strong>muddy water</strong>)."
+      ],
+      "finalAnswer": "<p>Element: <strong>gold</strong>; Compound: <strong>water</strong>; Homogeneous mixture: <strong>air</strong>; Heterogeneous mixture: <strong>muddy water</strong></p>",
+      "boardTip": "Remember that air is a uniform mixture of gases (homogeneous), whereas muddy water has suspended particles that settle (heterogeneous).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 29, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q060",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Define limiting reagent of a reaction.</p>",
+      "steps": [
+        "When reactants are mixed in non-stoichiometric amounts, one reactant gets exhausted first and stops further product formation.",
+        "The reactant that is completely consumed in a reaction and limits the amount of product formed is the limiting reagent."
+      ],
+      "finalAnswer": "<p>The <strong>limiting reagent</strong> is the reactant that is completely used up in a chemical reaction and limits the amount of product formed.</p>",
+      "boardTip": "Keep the definition concise: state that the limiting reagent is completely consumed and determines the maximum amount of product formed.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 29, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q061",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Hydrogen and oxygen combine to form H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>. Which law of chemical combination is illustrated here?</p>",
+      "steps": [
+        "Two elements (hydrogen and oxygen) combine in different mass proportions to yield two different compounds, H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>.",
+        "With 2 g of hydrogen fixed, the masses of oxygen (16 g and 32 g) are in a 1 : 2 ratio, illustrating the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "Two different binary compounds of the same two elements always illustrate the law of multiple proportions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 30, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q062",
+      "marks": "2",
+      "examTags": ["March 2020"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>The balanced chemical equation for combustion of CH<sub>4</sub> is CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l). Calculate the amount of water formed by the combustion of 32 g of CH<sub>4</sub>.</p>",
+      "steps": [
+        "From the equation CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(l), 1 mol (16 g) of CH<sub>4</sub> produces 2 mol (2 × 18 = 36 g) of H<sub>2</sub>O.",
+        "Therefore, 32 g of CH<sub>4</sub> (2 mol) produces $\\frac{36 \\times 32}{16} = 72\\text{ g}$ of H<sub>2</sub>O."
+      ],
+      "finalAnswer": "<p><strong>72 g of H<sub>2</sub>O</strong></p>",
+      "boardTip": "Do not forget the coefficient 2 in front of H<sub>2</sub>O(l): 1 mol CH<sub>4</sub> yields 2 mol (36 g) of water, not 18 g.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 30, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q063",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>Who proposed the law of conservation of mass?</p>",
+      "steps": [
+        "The law of conservation of mass states that matter can neither be created nor destroyed in a chemical reaction.",
+        "It was proposed by the French chemist <strong>Antoine Lavoisier</strong>."
+      ],
+      "finalAnswer": "<p><strong>Antoine Lavoisier</strong></p>",
+      "boardTip": "Associate the three early laws with their proposers: conservation of mass → Lavoisier, definite proportions → Proust, multiple proportions → Dalton.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 31, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q064",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>Illustrate the law of conservation of mass by using a chemical reaction.</p>",
+      "steps": [
+        "Consider the combustion of carbon: C(s) + O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g).",
+        "Total mass of reactants = 12 g (C) + 32 g (O<sub>2</sub>) = 44 g, which equals the mass of the product formed, 44 g of CO<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>In C(s) + O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g), 12 g + 32 g = <strong>44 g</strong> of reactants equals <strong>44 g</strong> of CO<sub>2</sub> product.</p>",
+      "boardTip": "Choose a clean single-step reaction like C + O<sub>2</sub> → CO<sub>2</sub> or 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O and show the reactant sum equals the product sum.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 31, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q065",
+      "marks": "3",
+      "examTags": ["December 2020"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>Determine the empirical formula of an oxide of iron which has 69.9% iron (Fe) and 30.1% oxygen (O) by mass. [Hint: Atomic mass of Fe = 55.85].</p>",
+      "steps": [
+        "Divide each element's percentage by its atomic mass (Fe = 55.85, O = 16) and then by the smaller value (1.25):<table class=\"data-table\"><thead><tr><th>Element</th><th>Percentage</th><th>Atomic mass</th><th>Percentage / Atomic mass</th><th>Simple ratio</th><th>Simplest whole-number ratio</th></tr></thead><tbody><tr><td>Fe</td><td>69.9</td><td>55.85</td><td>69.9 / 55.85 = 1.25</td><td>1.25 / 1.25 = 1</td><td>1 × 2 = 2</td></tr><tr><td>O</td><td>30.1</td><td>16</td><td>30.1 / 16 = 1.88</td><td>1.88 / 1.25 = 1.5</td><td>1.5 × 2 = 3</td></tr></tbody></table>",
+        "Multiply the fractional ratio 1 : 1.5 by 2 to obtain the simplest whole-number ratio Fe : O = 2 : 3."
+      ],
+      "finalAnswer": "<p>Empirical formula = <strong>Fe<sub>2</sub>O<sub>3</sub></strong></p>",
+      "boardTip": "When the simple ratio contains 1.5, never round it to 2—multiply all ratios by 2 to get whole numbers (2 : 3).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 32, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q066",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Write Avogadro number.</p>",
+      "steps": [
+        "Avogadro number (<i>N</i><sub>A</sub>) equals the number of atoms in exactly 12 g of <sup>12</sup>C, i.e., the number of particles in 1 mole.",
+        "Its value is 6.022 × 10<sup>23</sup>."
+      ],
+      "finalAnswer": "<p><strong>6.022 × 10<sup>23</sup></strong></p>",
+      "boardTip": "Write 6.022 × 10<sup>23</sup> (three decimal places) as standard in NCERT and Kerala board keys.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2021, "number": 33, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q067",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>How many moles of water molecules are present in 180 g of water? (Molecular mass of water = 18 g).</p>",
+      "steps": [
+        "Use the formula $\\text{Number of moles} = \\frac{\\text{Mass in grams}}{\\text{Molar mass}}$.",
+        "Substitute mass = 180 g and molar mass = 18 g mol<sup>−1</sup>: $\\text{Moles of H}_2\\text{O} = \\frac{180}{18} = 10\\text{ mol}$."
+      ],
+      "finalAnswer": "<p><strong>10 mol</strong></p>",
+      "boardTip": "Write both the general formula and the substituted fraction 180 / 18 = 10 mol for full 2-mark credit.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2021, "number": 33, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q068",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>Define Molarity.</p>",
+      "steps": [
+        "Molarity (<i>M</i>) measures solution concentration in terms of moles of solute and volume of solution.",
+        "It is defined as the number of moles of solute dissolved per litre (1 L or 1 dm<sup>3</sup>) of the solution: $M = \\frac{\\text{Moles of solute}}{\\text{Volume of solution in L}}$."
+      ],
+      "finalAnswer": "<p><strong>Molarity</strong> is the number of moles of solute present per litre of the solution.</p>",
+      "boardTip": "Always specify 'per litre of the <em>solution</em>' (not solvent).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2021, "number": 34, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q069",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>State law of multiple proportions.</p>",
+      "steps": [
+        "The law of multiple proportions was proposed by John Dalton in 1803 for elements forming more than one compound.",
+        "<strong>Statement:</strong> If two elements can combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in the ratio of small whole numbers."
+      ],
+      "finalAnswer": "<p>If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in a <strong>small whole-number ratio</strong>.</p>",
+      "boardTip": "Even when only asked to state the law for 2 marks, adding a one-line example such as CO and CO<sub>2</sub> strengthens your answer.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2021, "number": 34, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q070",
+      "marks": "3",
+      "examTags": ["December 2021"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>State and illustrate law of multiple proportions.</p>",
+      "steps": [
+        "<strong>Statement:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a small whole-number ratio.",
+        "<strong>Illustration:</strong> Hydrogen combines with oxygen to form water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>):<br>H<sub>2</sub> + ½ O<sub>2</sub> → H<sub>2</sub>O (2 g H<sub>2</sub> + 16 g O<sub>2</sub> → 18 g H<sub>2</sub>O)<br>H<sub>2</sub> + O<sub>2</sub> → H<sub>2</sub>O<sub>2</sub> (2 g H<sub>2</sub> + 32 g O<sub>2</sub> → 34 g H<sub>2</sub>O<sub>2</sub>)",
+        "The masses of oxygen (16 g and 32 g) combining with a fixed mass of hydrogen (2 g) are in the simple whole-number ratio 16 : 32 = 1 : 2."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong>: masses of one element combining with a fixed mass of another are in a small whole-number ratio (e.g., 16 g and 32 g O with 2 g H in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub> → 1 : 2).</p>",
+      "boardTip": "For 3 marks, include the formal statement, both reaction equations with reacting masses, and the final simplified ratio.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2021, "number": 35, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q071",
+      "marks": "2",
+      "examTags": ["December 2021"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the mass of CO<sub>2</sub>(g) in gram produced by the reaction between 3 mol of CH<sub>4</sub>(g) and 2 mol of O<sub>2</sub>(g) according to the equation: CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)</p>",
+      "steps": [
+        "From the balanced equation CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g), 2 mol of O<sub>2</sub> reacts with 1 mol of CH<sub>4</sub> to form 1 mol of CO<sub>2</sub>.",
+        "Among the 3 mol of CH<sub>4</sub> taken, only 1 mol undergoes complete combustion because only 2 mol of O<sub>2</sub> is available.",
+        "Hence moles of CO<sub>2</sub> formed = 1 mol, whose mass = 1 × 44 = 44 g."
+      ],
+      "finalAnswer": "<p><strong>44 g of CO<sub>2</sub></strong></p>",
+      "boardTip": "Check the stoichiometric ratio first—2 mol O<sub>2</sub> can burn only 1 mol of CH<sub>4</sub>, leaving 2 mol CH<sub>4</sub> unreacted.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2021, "number": 36, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q072",
+      "marks": "1",
+      "examTags": ["December 2021"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>In the reaction between 3 mol of CH<sub>4</sub>(g) and 2 mol of O<sub>2</sub>(g) according to CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) ⟶ CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g), identify the limiting reagent.</p>",
+      "steps": [
+        "3 mol of CH<sub>4</sub> would require 3 × 2 = 6 mol of O<sub>2</sub> for complete combustion.",
+        "Since only 2 mol of O<sub>2</sub> is available, O<sub>2</sub> is completely consumed first and is the limiting reagent."
+      ],
+      "finalAnswer": "<p><strong>O<sub>2</sub> (dioxygen)</strong></p>",
+      "boardTip": "Always compare available moles against the balanced equation's 1 : 2 ratio rather than comparing raw mole counts (3 vs 2).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2021, "number": 36, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q073",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["c01-t02"],
+      "question": "<p>How many significant figures are present in 0.0025?</p>",
+      "steps": [
+        "Zeros preceding the first non-zero digit (the leading zeros 0.00) are not significant.",
+        "Only the non-zero digits 2 and 5 are significant, giving 2 significant figures."
+      ],
+      "finalAnswer": "<p><strong>2</strong></p>",
+      "boardTip": "Write 0.0025 in scientific notation as 2.5 × 10<sup>−3</sup> to see the 2 significant digits immediately.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2022, "number": 37, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q074",
+      "marks": "2",
+      "examTags": ["March 2022"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>State and illustrate the law of multiple proportions.</p>",
+      "steps": [
+        "<strong>Statement:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a small whole-number ratio.",
+        "<strong>Illustration:</strong> Hydrogen and oxygen combine to form H<sub>2</sub>O (2 g H<sub>2</sub> + 16 g O<sub>2</sub>) and H<sub>2</sub>O<sub>2</sub> (2 g H<sub>2</sub> + 32 g O<sub>2</sub>). Here, the oxygen masses (16 g and 32 g) combining with 2 g of hydrogen bear the simple ratio 16 : 32 = 1 : 2."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions:</strong> Masses of one element combining with a fixed mass of another are in a small whole-number ratio (e.g., 16 g and 32 g O with 2 g H in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub> → 1 : 2).</p>",
+      "boardTip": "For 2 marks, write both the formal statement of the law and a clear numerical illustration such as H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2022, "number": 37, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q075",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>Consider the reaction in which 3 g of hydrogen reacts with 30 g of oxygen to form water under suitable conditions. Find the number of moles of H<sub>2</sub> and O<sub>2</sub> respectively.</p>",
+      "steps": [
+        "Use $\\text{Number of moles} = \\frac{\\text{Mass in grams}}{\\text{Molar mass}}$ with molar masses H<sub>2</sub> = 2 g mol<sup>−1</sup> and O<sub>2</sub> = 32 g mol<sup>−1</sup>.",
+        "Moles of H<sub>2</sub> = $\\frac{3}{2} = 1.5\\text{ mol}$; moles of O<sub>2</sub> = $\\frac{30}{32} = 0.9375\\text{ mol}$."
+      ],
+      "finalAnswer": "<p>Moles of H<sub>2</sub> = <strong>1.5 mol</strong>; Moles of O<sub>2</sub> = <strong>0.9375 mol</strong></p>",
+      "boardTip": "Keep exact decimals (0.9375 mol) so the subsequent limiting-reagent calculation stays exact.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2022, "number": 38, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q076",
+      "marks": "2",
+      "examTags": ["March 2022"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Consider the reaction in which 3 g of hydrogen reacts with 30 g of oxygen to form water under suitable conditions. Identify the limiting reagent and calculate the amount of water produced in the reaction.</p>",
+      "steps": [
+        "From H<sub>2</sub>(g) + ½ O<sub>2</sub>(g) ⟶ H<sub>2</sub>O(g), 2 g of H<sub>2</sub> requires 16 g of O<sub>2</sub> to produce 18 g of H<sub>2</sub>O.",
+        "Therefore, 3 g of H<sub>2</sub> requires $\\frac{16 \\times 3}{2} = 24\\text{ g}$ of O<sub>2</sub>. Since 30 g of O<sub>2</sub> is available (6 g excess), <strong>H<sub>2</sub> is completely consumed and is the limiting reagent</strong>.",
+        "Mass of H<sub>2</sub>O produced = 3 g + 24 g = 27 g (equivalently 1.5 mol × 18 g mol<sup>−1</sup> = 27 g)."
+      ],
+      "finalAnswer": "<p>Limiting reagent: <strong>H<sub>2</sub></strong>; Amount of water produced = <strong>27 g</strong></p>",
+      "boardTip": "Using moles from part (i): 1.5 mol H<sub>2</sub> needs only 0.75 mol O<sub>2</sub> (out of 0.9375 mol), confirming H<sub>2</sub> is limiting and yields 1.5 × 18 = 27 g H<sub>2</sub>O.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2022, "number": 38, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q077",
+      "marks": "3",
+      "examTags": ["October 2022"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>An organic compound on analysis gave the following composition: Carbon = 40%, Hydrogen = 6.66% and Oxygen = 53.34%. Calculate its molecular formula if its molecular mass is 90.</p>",
+      "steps": [
+        "Tabulate percentage divided by atomic mass (C = 12, H = 1, O = 16) and find the simplest whole-number ratio:<table class=\"data-table\"><thead><tr><th>Element</th><th>Percentage</th><th>Atomic mass</th><th>Percentage / Atomic mass</th><th>Simple ratio</th><th>Simplest whole-number ratio</th></tr></thead><tbody><tr><td>C</td><td>40</td><td>12</td><td>40 / 12 = 3.33</td><td>3.33 / 3.33 = 1</td><td>1</td></tr><tr><td>H</td><td>6.66</td><td>1</td><td>6.66 / 1 = 6.66</td><td>6.66 / 3.33 = 2</td><td>2</td></tr><tr><td>O</td><td>53.34</td><td>16</td><td>53.34 / 16 = 3.33</td><td>3.33 / 3.33 = 1</td><td>1</td></tr></tbody></table>",
+        "Empirical formula = CH<sub>2</sub>O; Empirical formula mass (EFM) = 12 + 2(1) + 16 = 30.",
+        "Calculate $n = \\frac{\\text{Molar mass}}{\\text{EFM}} = \\frac{90}{30} = 3$, giving Molecular formula = (CH<sub>2</sub>O) × 3 = C<sub>3</sub>H<sub>6</sub>O<sub>3</sub>."
+      ],
+      "finalAnswer": "<p><strong>C<sub>3</sub>H<sub>6</sub>O<sub>3</sub></strong></p>",
+      "boardTip": "Show the empirical formula table and the calculation of $n = 3$ clearly for all 3 marks.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2022, "number": 39, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q078",
+      "marks": "2",
+      "examTags": ["October 2022"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Hydrogen combines with oxygen to form different compounds namely water and hydrogen peroxide. State the related law of chemical combination.</p>",
+      "steps": [
+        "<strong>Law of multiple proportions:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in a small whole-number ratio.",
+        "<strong>Illustration:</strong> In H<sub>2</sub>O (2 g H<sub>2</sub> + 16 g O<sub>2</sub>) and H<sub>2</sub>O<sub>2</sub> (2 g H<sub>2</sub> + 32 g O<sub>2</sub>), the masses of oxygen (16 g and 32 g) combining with 2 g of hydrogen bear the ratio 1 : 2."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions:</strong> Different masses of one element combining with a fixed mass of another element bear a small whole-number ratio (e.g., 16 : 32 = 1 : 2 in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>).</p>",
+      "boardTip": "Since this carries 2 marks, state the law in full and briefly illustrate the 1 : 2 oxygen mass ratio in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2022, "number": 40, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q079",
+      "marks": "1",
+      "examTags": ["October 2022"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>What is meant by limiting reagent in a chemical reaction?</p>",
+      "steps": [
+        "In reactions where reactants are not mixed in exact stoichiometric proportions, one reactant is consumed completely before the others.",
+        "The reactant that is completely consumed in a chemical reaction and limits the amount of product formed is called the limiting reagent."
+      ],
+      "finalAnswer": "<p>A <strong>limiting reagent</strong> is the reactant that is completely consumed in a reaction and limits the amount of product formed.</p>",
+      "boardTip": "One clear sentence mentioning complete consumption of the reactant earns full 1-mark credit.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2022, "number": 40, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q080",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>The number of moles of CO<sub>2</sub> present in 220 g of CO<sub>2</sub> is ...........</p>",
+      "steps": [
+        "Molar mass of CO<sub>2</sub> = 12 + 2(16) = 44 g mol<sup>−1</sup>.",
+        "Number of moles = $\\frac{\\text{Given mass in grams}}{\\text{Molar mass}} = \\frac{220}{44} = 5\\text{ mol}$."
+      ],
+      "finalAnswer": "<p><strong>5 mol</strong></p>",
+      "boardTip": "Check by multiplying back: 5 × 44 = 220 g.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 41, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q081",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>Define Molarity.</p>",
+      "steps": [
+        "Molarity (<i>M</i>) is the most widely used concentration unit in volumetric chemistry.",
+        "It is defined as the number of moles of solute present per litre of the solution: $\\text{Molarity } (M) = \\frac{\\text{No. of moles of solute}}{\\text{Volume of solution in litre}}$."
+      ],
+      "finalAnswer": "<p><strong>Molarity</strong> is the number of moles of solute present per litre of the solution.</p>",
+      "boardTip": "Writing the formula $M = n / V_{\\text{L}}$ alongside the verbal definition prevents ambiguity.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 42, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q082",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["c01-t03"],
+      "question": "<p>State the law of definite proportions.</p>",
+      "steps": [
+        "Proposed by Joseph Proust, this law governs the elemental mass composition of a pure compound.",
+        "<strong>Statement:</strong> A given compound always contains exactly the same proportion of elements by weight (i.e., the same elements combined in the same fixed proportion by mass), irrespective of its source or method of preparation."
+      ],
+      "finalAnswer": "<p>A given compound always contains <strong>exactly the same proportion of elements by weight</strong>.</p>",
+      "boardTip": "Include the key phrase 'by weight' (or 'by mass').",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 42, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q083",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>Write the relationship between empirical formula and molecular formula.</p>",
+      "steps": [
+        "The molecular formula is a whole-number multiple of the empirical formula.",
+        "$\\text{Molecular formula} = \\text{Empirical formula} \\times n$, where $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}}$."
+      ],
+      "finalAnswer": "<p><strong>Molecular formula = Empirical formula × <i>n</i></strong>, where $n = \\frac{\\text{Molar mass}}{\\text{Empirical formula mass}}$</p>",
+      "boardTip": "Always define what <i>n</i> stands for when writing the relation.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 43, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q084",
+      "marks": "2",
+      "examTags": ["March 2023"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Calculate the amount of Oxygen required for the complete combustion of 48 g of methane.</p>",
+      "steps": [
+        "Write the balanced combustion equation:<br>CH<sub>4</sub>(g) + 2 O<sub>2</sub>(g) → CO<sub>2</sub>(g) + 2 H<sub>2</sub>O(g)<br>(16 g) &nbsp;&nbsp;&nbsp; (64 g) &nbsp;&nbsp;&nbsp; (44 g) &nbsp;&nbsp;&nbsp; (36 g)",
+        "From the stoichiometry, 16 g of CH<sub>4</sub> requires 64 g of O<sub>2</sub>, so 48 g of CH<sub>4</sub> requires $\\frac{64 \\times 48}{16} = 192\\text{ g}$ of O<sub>2</sub>."
+      ],
+      "finalAnswer": "<p><strong>192 g of O<sub>2</sub></strong></p>",
+      "boardTip": "48 g of CH<sub>4</sub> is 3 mol, which requires 3 × 2 = 6 mol of O<sub>2</sub> = 6 × 32 = 192 g.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 43, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q085",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c01-t06"],
+      "question": "<p>The mass of 2 moles of CH<sub>4</sub> is ______ g.</p>",
+      "steps": [
+        "Molar mass of methane (CH<sub>4</sub>) = 12 + 4(1) = 16 g mol<sup>−1</sup>.",
+        "Mass of 2 moles of CH<sub>4</sub> = 2 × 16 = 32 g."
+      ],
+      "finalAnswer": "<p><strong>32 g</strong></p>",
+      "boardTip": "Multiply number of moles by molar mass (2 × 16 = 32 g).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2023, "number": 44, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q086",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>NO and NO<sub>2</sub> are two oxides of nitrogen. Which law of chemical combination is illustrated by these compounds?</p>",
+      "steps": [
+        "Nitrogen and oxygen combine in two different ratios to form two distinct oxides, NO and NO<sub>2</sub>.",
+        "For a fixed mass of nitrogen (14 g), the combining oxygen masses are 16 g and 32 g (ratio 1 : 2), illustrating the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "NO and NO<sub>2</sub> share a common fixed mass of nitrogen (14 g) with oxygen in a 1 : 2 ratio.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2023, "number": 45, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q087",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>NO and NO<sub>2</sub> are two oxides of nitrogen. State the law mentioned above.</p>",
+      "steps": [
+        "The law illustrated by NO and NO<sub>2</sub> is the law of multiple proportions.",
+        "It states that if two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a small whole-number ratio."
+      ],
+      "finalAnswer": "<p>If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in a <strong>small whole-number ratio</strong>.</p>",
+      "boardTip": "State the full law cleanly without omitting 'fixed mass of the other element'.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2023, "number": 45, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q088",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>In a chemical reaction 6 g Hydrogen reacts with 40 g Oxygen to give water. Identify the limiting reagent in this reaction.</p>",
+      "steps": [
+        "From 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O, 4 g of H<sub>2</sub> reacts with 32 g of O<sub>2</sub> to give 36 g of H<sub>2</sub>O.",
+        "Therefore, 40 g of O<sub>2</sub> requires $\\frac{4 \\times 40}{32} = 5\\text{ g}$ of H<sub>2</sub>. Since 6 g of H<sub>2</sub> is supplied (1 g excess), <strong>O<sub>2</sub> (oxygen)</strong> is completely consumed and is the limiting reagent."
+      ],
+      "finalAnswer": "<p><strong>Oxygen (O<sub>2</sub>)</strong></p>",
+      "boardTip": "Equivalently in moles: 3 mol H<sub>2</sub> needs 1.5 mol O<sub>2</sub>, whereas only 40/32 = 1.25 mol O<sub>2</sub> is present.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2023, "number": 46, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q089",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>In a chemical reaction 6 g Hydrogen reacts with 40 g Oxygen to give water. Calculate the amount of H<sub>2</sub>O produced.</p>",
+      "steps": [
+        "Since oxygen (40 g) is the limiting reagent in 2 H<sub>2</sub> + O<sub>2</sub> → 2 H<sub>2</sub>O, all 40 g of O<sub>2</sub> reacts with $\\frac{4 \\times 40}{32} = 5\\text{ g}$ of H<sub>2</sub>.",
+        "Amount of H<sub>2</sub>O formed = 5 g + 40 g = 45 g (equivalently $\\frac{36 \\times 40}{32} = 45\\text{ g}$)."
+      ],
+      "finalAnswer": "<p><strong>45 g</strong></p>",
+      "boardTip": "Do not add 6 g + 40 g = 46 g—only 5 g of the 6 g H<sub>2</sub> reacts; 1 g H<sub>2</sub> remains unreacted.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2023, "number": 46, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q090",
+      "marks": "1",
+      "examTags": ["October 2023"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Define limiting reagent.</p>",
+      "steps": [
+        "In a chemical reaction with non-stoichiometric reactant quantities, the reactant present in the smaller stoichiometric proportion is exhausted first.",
+        "Limiting reagent is the reactant that is completely consumed in a reaction and thus limits the amount of product formed."
+      ],
+      "finalAnswer": "<p><strong>Limiting reagent</strong> is a reagent that is completely consumed in a reaction.</p>",
+      "boardTip": "Add 'and limits the amount of product formed' for completeness.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2023, "number": 46, "part": "iii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q091",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>The number of moles of solute in one litre of the solution is _________.</p><ul><li>(a) Molarity</li><li>(b) Molality</li><li>(c) Normality</li><li>(d) Mole fraction</li></ul>",
+      "steps": [
+        "Molarity is defined as moles of solute per litre of solution; molality is moles of solute per kg of solvent; normality is gram equivalents per litre of solution; mole fraction is a mole ratio.",
+        "Matching the definition gives option (a) Molarity."
+      ],
+      "finalAnswer": "<p><strong>(a) Molarity</strong></p>",
+      "boardTip": "Moles per litre of solution = Molarity (M); moles per kg of solvent = Molality (m).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 47, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q092",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Hydrogen combines with oxygen to form two different compounds, H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>. Which law is obeyed by this combination?</p>",
+      "steps": [
+        "Hydrogen and oxygen form two different compounds with differing oxygen proportions.",
+        "For 2 g of hydrogen, the masses of oxygen are 16 g (in H<sub>2</sub>O) and 32 g (in H<sub>2</sub>O<sub>2</sub>), in a 1 : 2 ratio, obeying the law of multiple proportions."
+      ],
+      "finalAnswer": "<p><strong>Law of multiple proportions</strong></p>",
+      "boardTip": "Same elements forming more than one compound → Law of multiple proportions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 48, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q093",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Hydrogen combines with oxygen to form two different compounds, H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub>. State the law mentioned above.</p>",
+      "steps": [
+        "The law obeyed is the law of multiple proportions.",
+        "It states that if two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in a small whole-number ratio."
+      ],
+      "finalAnswer": "<p>If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element are in a <strong>small whole-number ratio</strong>.</p>",
+      "boardTip": "Keep the statement exact and concise for a 1-mark question.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 48, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q094",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["c01-t01"],
+      "question": "<p>Classify the following as homogeneous mixture, heterogeneous mixture, element and compound:</p><p>(a) Silver &nbsp;&nbsp; (b) Air &nbsp;&nbsp; (c) Muddy water &nbsp;&nbsp; (d) Water</p>",
+      "steps": [
+        "<strong>(a) Silver</strong> consists of only one type of atom → <strong>Element</strong>; <strong>(d) Water</strong> (H<sub>2</sub>O) is a pure substance of two elements in a fixed ratio → <strong>Compound</strong>.",
+        "<strong>(b) Air</strong> has uniform gas composition throughout → <strong>Homogeneous mixture</strong>; <strong>(c) Muddy water</strong> has non-uniform suspended particles → <strong>Heterogeneous mixture</strong>."
+      ],
+      "finalAnswer": "<p>(a) Silver – <strong>Element</strong>; (b) Air – <strong>Homogeneous mixture</strong>; (c) Muddy water – <strong>Heterogeneous mixture</strong>; (d) Water – <strong>Compound</strong></p>",
+      "boardTip": "Distinguish pure substances (elements and compounds) from mixtures (homogeneous and heterogeneous).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 49, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q095",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Define Limiting Reagent of a reaction.</p>",
+      "steps": [
+        "When reactants are not present in stoichiometric ratio, one reactant is exhausted before the others.",
+        "The reactant that is completely used up in a reaction, limiting the amount of product formed, is the limiting reagent."
+      ],
+      "finalAnswer": "<p><strong>Limiting reagent</strong> is the reactant that is completely used up in a reaction.</p>",
+      "boardTip": "This definition has appeared repeatedly in 2012, 2020, 2022, 2023, and 2024 papers.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 49, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q096",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["c01-t08"],
+      "question": "<p>Identify the limiting reagent in the reaction 2A + 4B → 3C + 4D, when 5 moles of A react with 6 moles of B.</p>",
+      "steps": [
+        "From 2A + 4B → 3C + 4D, 2 mol of A requires 4 mol of B (i.e., 1 mol of A requires 2 mol of B).",
+        "Thus 5 mol of A requires 5 × 2 = 10 mol of B. Because only 6 mol of B is present (which reacts with 3 mol of A), B is completely used up first."
+      ],
+      "finalAnswer": "<p><strong>B</strong> is the limiting reagent.</p>",
+      "boardTip": "Divide available moles by stoichiometric coefficients ($5/2 = 2.5$ for A, $6/4 = 1.5$ for B): the smaller quotient identifies the limiting reagent.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 50, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q097",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["c01-t04"],
+      "question": "<p>Define the law of multiple proportions. Explain with one example.</p>",
+      "steps": [
+        "<strong>Definition:</strong> If two elements combine to form more than one compound, the different masses of one element that combine with a fixed mass of the other element bear a small whole-number ratio.",
+        "<strong>Example:</strong> Hydrogen and oxygen form water (H<sub>2</sub>O) and hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>): 2 g of hydrogen combines with 16 g of oxygen in H<sub>2</sub>O and 32 g of oxygen in H<sub>2</sub>O<sub>2</sub>, giving an oxygen mass ratio of 16 : 32 = 1 : 2."
+      ],
+      "finalAnswer": "<p>Different masses of one element combining with a fixed mass of another bear a small whole-number ratio (e.g., 16 g and 32 g of O with 2 g of H in H<sub>2</sub>O and H<sub>2</sub>O<sub>2</sub> → 1 : 2).</p>",
+      "boardTip": "Always include both the statement and the explicit mass ratio (16 : 32 = 1 : 2) when 'Explain with one example' is asked.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 51, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q098",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["c01-t07"],
+      "question": "<p>What is the mass percentage of carbon in Carbon dioxide?</p>",
+      "steps": [
+        "Molar mass of CO<sub>2</sub> = 12 + 2(16) = 44 g mol<sup>−1</sup>, containing 12 g of carbon per mole.",
+        "$\\text{Mass percentage of C} = \\frac{12 \\times 100}{44} = 27.27\\%$."
+      ],
+      "finalAnswer": "<p><strong>27.27%</strong></p>",
+      "boardTip": "Recall $\\frac{12}{44} = \\frac{3}{11} \\approx 0.2727$, so mass percent of carbon in CO<sub>2</sub> is 27.27%.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 52, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "c01-q099",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["c01-t09"],
+      "question": "<p>Which of the following solutions have the same concentration?</p><ul><li>(a) 20 g of NaOH in 200 mL of solution</li><li>(b) 0.5 mol of KCl in 200 mL of solution</li><li>(c) 40 g NaOH in 100 mL of solution</li><li>(d) 20 g of KOH in 200 mL of solution</li></ul>",
+      "steps": [
+        "Compute the molarity ($M = n / V_{\\text{L}}$) for each solution:<br>(a) NaOH ($40\\text{ g mol}^{-1}$): $n = \\frac{20}{40} = 0.5\\text{ mol}$, $V = 0.2\\text{ L} \\implies M = \\frac{0.5}{0.2} = 2.5\\text{ M}$.<br>(b) KCl: $n = 0.5\\text{ mol}$, $V = 0.2\\text{ L} \\implies M = \\frac{0.5}{0.2} = 2.5\\text{ M}$.",
+        "(c) NaOH: $n = \\frac{40}{40} = 1\\text{ mol}$, $V = 0.1\\text{ L} \\implies M = \\frac{1}{0.1} = 10\\text{ M}$.<br>(d) KOH ($56\\text{ g mol}^{-1}$): $n = \\frac{20}{56} = 0.357\\text{ mol}$, $V = 0.2\\text{ L} \\implies M = \\frac{0.357}{0.2} \\approx 1.79\\text{ M}$.",
+        "Solutions (a) and (b) both have molarity 2.5 M."
+      ],
+      "finalAnswer": "<p><strong>(a) and (b)</strong> (both are 2.5 M)</p>",
+      "boardTip": "Check moles first: both (a) 20 g NaOH and (b) 0.5 mol KCl contain 0.5 mol of solute in 200 mL, so their molarities match immediately without further arithmetic.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 52, "part": "ii", "page": 4, "keyStatus": "key"}
+    }
+  ]
+}

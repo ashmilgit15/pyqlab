@@ -1,0 +1,1828 @@
+{
+  "dpi": 175,
+  "pdfCount": 20,
+  "totalPages": 173,
+  "pyqPages": 90,
+  "keyPages": 83,
+  "renderedPngs": 173,
+  "diagramCount": 49,
+  "excludedNoiseCount": 25,
+  "pagesWithDiagramsCount": 40,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Sets",
+      "pyqPages": 9,
+      "keyPages": 11,
+      "diagrams": 4
+    },
+    {
+      "chapter": 2,
+      "title": "Relations and Functions",
+      "pyqPages": 11,
+      "keyPages": 17,
+      "diagrams": 25
+    },
+    {
+      "chapter": 3,
+      "title": "Trigonometry",
+      "pyqPages": 9,
+      "keyPages": 13,
+      "diagrams": 3
+    },
+    {
+      "chapter": 4,
+      "title": "Complex Numbers and Quadratic Equations",
+      "pyqPages": 5,
+      "keyPages": 6,
+      "diagrams": 0
+    },
+    {
+      "chapter": 5,
+      "title": "Linear Inequalities",
+      "pyqPages": 4,
+      "keyPages": 0,
+      "diagrams": 0
+    },
+    {
+      "chapter": 6,
+      "title": "Permutations and Combinations",
+      "pyqPages": 10,
+      "keyPages": 5,
+      "diagrams": 0
+    },
+    {
+      "chapter": 7,
+      "title": "Binomial Theorem",
+      "pyqPages": 4,
+      "keyPages": 0,
+      "diagrams": 0
+    },
+    {
+      "chapter": 8,
+      "title": "Sequences and Series",
+      "pyqPages": 6,
+      "keyPages": 0,
+      "diagrams": 0
+    },
+    {
+      "chapter": 9,
+      "title": "Straight Lines",
+      "pyqPages": 9,
+      "keyPages": 0,
+      "diagrams": 4
+    },
+    {
+      "chapter": 10,
+      "title": "Conic Sections",
+      "pyqPages": 8,
+      "keyPages": 7,
+      "diagrams": 7
+    },
+    {
+      "chapter": 11,
+      "title": "Three Dimensional Geometry",
+      "pyqPages": 5,
+      "keyPages": 7,
+      "diagrams": 2
+    },
+    {
+      "chapter": 12,
+      "title": "Limits and Derivatives",
+      "pyqPages": 10,
+      "keyPages": 17,
+      "diagrams": 4
+    }
+  ],
+  "diagrams": [
+    {
+      "chapter": 1,
+      "chapterTitle": "Sets",
+      "kind": "key",
+      "pdf": "Ch01 Sets - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch01/key_p04.png",
+      "xref": 46,
+      "width": 171,
+      "height": 114,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          103.5,
+          410.29,
+          219.22,
+          487.44
+        ]
+      ],
+      "md5": "f1c68e2a076a",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Sets",
+      "kind": "key",
+      "pdf": "Ch01 Sets - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch01/key_p05.png",
+      "xref": 57,
+      "width": 213,
+      "height": 178,
+      "ext": "png",
+      "bboxes": [
+        [
+          85.61,
+          188.46,
+          255.98,
+          318.38
+        ]
+      ],
+      "md5": "548861d32b8b",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Sets",
+      "kind": "pyq",
+      "pdf": "Ch01 Sets - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch01/pyq_p01.png",
+      "xref": 35,
+      "width": 234,
+      "height": 168,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          77.85,
+          487.1,
+          201.54,
+          575.9
+        ]
+      ],
+      "md5": "b4337837cb4d",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Sets",
+      "kind": "pyq",
+      "pdf": "Ch01 Sets - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch01/pyq_p05.png",
+      "xref": 54,
+      "width": 195,
+      "height": 113,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          84.95,
+          606.53,
+          231.8,
+          691.71
+        ]
+      ],
+      "md5": "37ef3dc755cd",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch02/key_p01.png",
+      "xref": 35,
+      "width": 402,
+      "height": 287,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          466.77,
+          369.6,
+          682.75
+        ]
+      ],
+      "md5": "e4ae5d7a38ae",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/maths/pages/ch02/key_p02.png",
+      "xref": 38,
+      "width": 500,
+      "height": 400,
+      "ext": "png",
+      "bboxes": [
+        [
+          85.5,
+          210.39,
+          362.05,
+          431.78
+        ]
+      ],
+      "md5": "f0e004d430a0",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch02/key_p03.png",
+      "xref": 46,
+      "width": 384,
+      "height": 306,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          67.5,
+          357.35,
+          298.47
+        ]
+      ],
+      "md5": "15211acd7c71",
+      "occurrencesInPdf": 3,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch02/key_p03.png",
+      "xref": 47,
+      "width": 549,
+      "height": 426,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          514.67,
+          371.75,
+          736.66
+        ]
+      ],
+      "md5": "179de4c65734",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch02/key_p04.png",
+      "xref": 52,
+      "width": 312,
+      "height": 226,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          235.23,
+          368.35,
+          478.22
+        ]
+      ],
+      "md5": "29f981f5677d",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch02/key_p05.png",
+      "xref": 46,
+      "width": 384,
+      "height": 306,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          81.0,
+          67.5,
+          386.65,
+          311.06
+        ]
+      ],
+      "md5": "15211acd7c71",
+      "occurrencesInPdf": 3,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/maths/pages/ch02/key_p06.png",
+      "xref": 57,
+      "width": 264,
+      "height": 280,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          67.5,
+          283.9,
+          204.87
+        ]
+      ],
+      "md5": "18342c854b66",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/maths/pages/ch02/key_p08.png",
+      "xref": 62,
+      "width": 399,
+      "height": 351,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          67.5,
+          384.85,
+          331.49
+        ]
+      ],
+      "md5": "4a332940aa73",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/maths/pages/ch02/key_p08.png",
+      "xref": 63,
+      "width": 369,
+      "height": 347,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          470.22,
+          344.4,
+          731.21
+        ]
+      ],
+      "md5": "a431ab7c2095",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/maths/pages/ch02/key_p09.png",
+      "xref": 47,
+      "width": 549,
+      "height": 426,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          453.49,
+          411.2,
+          706.07
+        ]
+      ],
+      "md5": "179de4c65734",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/maths/pages/ch02/key_p11.png",
+      "xref": 70,
+      "width": 449,
+      "height": 319,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          275.33,
+          422.6,
+          514.72
+        ]
+      ],
+      "md5": "4120aa013ce0",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/maths/pages/ch02/key_p12.png",
+      "xref": 73,
+      "width": 231,
+      "height": 187,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          67.5,
+          259.45,
+          207.89
+        ]
+      ],
+      "md5": "5d22fd396e24",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/maths/pages/ch02/key_p12.png",
+      "xref": 74,
+      "width": 434,
+      "height": 303,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          406.26,
+          393.25,
+          634.25
+        ]
+      ],
+      "md5": "96333994624c",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/maths/pages/ch02/key_p13.png",
+      "xref": 77,
+      "width": 479,
+      "height": 339,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          67.5,
+          427.2,
+          321.9
+        ]
+      ],
+      "md5": "de106e71183b",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/maths/pages/ch02/key_p13.png",
+      "xref": 46,
+      "width": 384,
+      "height": 306,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          464.89,
+          373.15,
+          708.45
+        ]
+      ],
+      "md5": "15211acd7c71",
+      "occurrencesInPdf": 3,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/maths/pages/ch02/key_p15.png",
+      "xref": 88,
+      "width": 424,
+      "height": 307,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          244.91,
+          358.26,
+          455.78
+        ]
+      ],
+      "md5": "c8c277fcf28f",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 16,
+      "pageImage": "build/maths/pages/ch02/key_p16.png",
+      "xref": 91,
+      "width": 247,
+      "height": 142,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          146.52,
+          270.95,
+          253.31
+        ]
+      ],
+      "md5": "64551a9648b7",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "key",
+      "pdf": "Ch02 Relations and Functions - Answer Key.pdf",
+      "page": 17,
+      "pageImage": "build/maths/pages/ch02/key_p17.png",
+      "xref": 94,
+      "width": 320,
+      "height": 281,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          69.61,
+          308.05,
+          281.01
+        ]
+      ],
+      "md5": "105b23de3980",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch02/pyq_p03.png",
+      "xref": 55,
+      "width": 258,
+      "height": 187,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          84.6,
+          357.61,
+          278.5,
+          498.01
+        ]
+      ],
+      "md5": "39f30bf7de84",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch02/pyq_p04.png",
+      "xref": 59,
+      "width": 623,
+      "height": 775,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.61,
+          67.61,
+          535.24,
+          649.6
+        ]
+      ],
+      "md5": "153d73a9c7ea",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch02/pyq_p05.png",
+      "xref": 67,
+      "width": 742,
+      "height": 190,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          229.46,
+          455.79,
+          329.01
+        ]
+      ],
+      "md5": "e7bc9c1525ef",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch02/pyq_p05.png",
+      "xref": 68,
+      "width": 323,
+      "height": 174,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          472.9,
+          310.5,
+          603.45
+        ]
+      ],
+      "md5": "3300c1481ea8",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 6,
+      "pageImage": "build/maths/pages/ch02/pyq_p06.png",
+      "xref": 71,
+      "width": 432,
+      "height": 166,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          49.5,
+          300.32,
+          373.97,
+          425.42
+        ]
+      ],
+      "md5": "eb0b5390534e",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 6,
+      "pageImage": "build/maths/pages/ch02/pyq_p06.png",
+      "xref": 72,
+      "width": 266,
+      "height": 156,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          544.64,
+          285.04,
+          661.94
+        ]
+      ],
+      "md5": "d3ba54ec2aa6",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 8,
+      "pageImage": "build/maths/pages/ch02/pyq_p08.png",
+      "xref": 79,
+      "width": 131,
+      "height": 130,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          88.3,
+          113.17,
+          186.6,
+          211.17
+        ]
+      ],
+      "md5": "4f42202ad24e",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Trigonometry",
+      "kind": "key",
+      "pdf": "Ch03 Trigonometry - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/maths/pages/ch03/key_p13.png",
+      "xref": 54,
+      "width": 369,
+      "height": 248,
+      "ext": "png",
+      "bboxes": [
+        [
+          85.5,
+          568.17,
+          362.1,
+          713.97
+        ]
+      ],
+      "md5": "eeffcbe7b283",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Trigonometry",
+      "kind": "pyq",
+      "pdf": "Ch03 Trigonometry - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch03/pyq_p04.png",
+      "xref": 61,
+      "width": 742,
+      "height": 190,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          72.32,
+          465.3,
+          174.31
+        ]
+      ],
+      "md5": "e7bc9c1525ef",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Trigonometry",
+      "kind": "pyq",
+      "pdf": "Ch03 Trigonometry - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch03/pyq_p04.png",
+      "xref": 62,
+      "width": 139,
+      "height": 119,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          85.5,
+          521.34,
+          190.15,
+          611.33
+        ]
+      ],
+      "md5": "c7a451a930ec",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 9,
+      "chapterTitle": "Straight Lines",
+      "kind": "pyq",
+      "pdf": "Ch09 Straight Lines - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch09/pyq_p01.png",
+      "xref": 35,
+      "width": 223,
+      "height": 191,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          390.85,
+          588.49,
+          558.2,
+          732.49
+        ]
+      ],
+      "md5": "28faf0411606",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 9,
+      "chapterTitle": "Straight Lines",
+      "kind": "pyq",
+      "pdf": "Ch09 Straight Lines - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch09/pyq_p03.png",
+      "xref": 50,
+      "width": 295,
+      "height": 264,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          49.5,
+          116.37,
+          271.15,
+          314.42
+        ]
+      ],
+      "md5": "de8f144d91de",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 9,
+      "chapterTitle": "Straight Lines",
+      "kind": "pyq",
+      "pdf": "Ch09 Straight Lines - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch09/pyq_p03.png",
+      "xref": 51,
+      "width": 305,
+      "height": 246,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          63.7,
+          451.75,
+          292.9,
+          620.5
+        ]
+      ],
+      "md5": "0aea739ed378",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 9,
+      "chapterTitle": "Straight Lines",
+      "kind": "pyq",
+      "pdf": "Ch09 Straight Lines - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch09/pyq_p04.png",
+      "xref": 56,
+      "width": 395,
+      "height": 327,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          70.8,
+          372.12,
+          266.6,
+          534.12
+        ]
+      ],
+      "md5": "390f7d0f8710",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "key",
+      "pdf": "Ch10 Conic Sections - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch10/key_p04.png",
+      "xref": 36,
+      "width": 483,
+      "height": 251,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          72.0,
+          363.49,
+          284.4,
+          473.89
+        ]
+      ],
+      "md5": "6ea5d90c3a1b",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "key",
+      "pdf": "Ch10 Conic Sections - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch10/key_p05.png",
+      "xref": 54,
+      "width": 306,
+      "height": 310,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          72.0,
+          160.2,
+          246.65,
+          337.15
+        ]
+      ],
+      "md5": "411673691607",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "pyq",
+      "pdf": "Ch10 Conic Sections - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch10/pyq_p01.png",
+      "xref": 31,
+      "width": 298,
+      "height": 238,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.61,
+          396.76,
+          321.55,
+          586.81
+        ]
+      ],
+      "md5": "7887d21d1512",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "pyq",
+      "pdf": "Ch10 Conic Sections - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch10/pyq_p03.png",
+      "xref": 46,
+      "width": 483,
+      "height": 251,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          49.5,
+          407.08,
+          299.1,
+          536.81
+        ]
+      ],
+      "md5": "ce56e9404011",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "pyq",
+      "pdf": "Ch10 Conic Sections - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch10/pyq_p04.png",
+      "xref": 59,
+      "width": 306,
+      "height": 310,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          49.5,
+          72.32,
+          263.4,
+          289.04
+        ]
+      ],
+      "md5": "add2fbbab48e",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "pyq",
+      "pdf": "Ch10 Conic Sections - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch10/pyq_p05.png",
+      "xref": 70,
+      "width": 315,
+      "height": 170,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          49.5,
+          525.3,
+          285.95,
+          653.53
+        ]
+      ],
+      "md5": "fd81f9fe2377",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 10,
+      "chapterTitle": "Conic Sections",
+      "kind": "pyq",
+      "pdf": "Ch10 Conic Sections - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch10/pyq_p05.png",
+      "xref": 69,
+      "width": 236,
+      "height": 193,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          49.5,
+          223.93,
+          264.1,
+          399.43
+        ]
+      ],
+      "md5": "74bee3cdd03d",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "key",
+      "pdf": "Ch11 Three Dimensional Geometry - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch11/key_p03.png",
+      "xref": 33,
+      "width": 481,
+      "height": 419,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          408.75,
+          429.05,
+          566.25,
+          566.45
+        ]
+      ],
+      "md5": "0b08cd064d7c",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "pyq",
+      "pdf": "Ch11 Three Dimensional Geometry - PYQ.pdf",
+      "page": 2,
+      "pageImage": "build/maths/pages/ch11/pyq_p02.png",
+      "xref": 40,
+      "width": 235,
+      "height": 205,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          63.7,
+          381.77,
+          240.69,
+          536.22
+        ]
+      ],
+      "md5": "686f89d54ed3",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "key",
+      "pdf": "Ch12 Limits and Derivatives - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch12/key_p05.png",
+      "xref": 41,
+      "width": 497,
+      "height": 500,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          362.25,
+          580.66,
+          524.75,
+          744.16
+        ]
+      ],
+      "md5": "7194c3581d56",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "key",
+      "pdf": "Ch12 Limits and Derivatives - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/maths/pages/ch12/key_p08.png",
+      "xref": 61,
+      "width": 680,
+      "height": 260,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          72.0,
+          250.35,
+          293.0,
+          334.8
+        ]
+      ],
+      "md5": "15d56ecb24b9",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch12/pyq_p03.png",
+      "xref": 42,
+      "width": 290,
+      "height": 302,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          176.9,
+          278.5,
+          396.63
+        ]
+      ],
+      "md5": "08e3b34c3509",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch12/pyq_p04.png",
+      "xref": 45,
+      "width": 374,
+      "height": 142,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          67.5,
+          219.94,
+          348.15,
+          327.18
+        ]
+      ],
+      "md5": "13de3ee7af54",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    }
+  ],
+  "excluded": [
+    {
+      "chapter": 1,
+      "chapterTitle": "Sets",
+      "kind": "pyq",
+      "pdf": "Ch01 Sets - PYQ.pdf",
+      "page": 9,
+      "pageImage": "build/maths/pages/ch01/pyq_p09.png",
+      "xref": 63,
+      "width": 201,
+      "height": 251,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          420.0,
+          534.42,
+          570.75,
+          722.67
+        ]
+      ],
+      "md5": "8d5ec46f5c71",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "decorative_quote_card"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Relations and Functions",
+      "kind": "pyq",
+      "pdf": "Ch02 Relations and Functions - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch02/pyq_p03.png",
+      "xref": 53,
+      "width": 2,
+      "height": 2,
+      "ext": "png",
+      "bboxes": [
+        [
+          255.65,
+          188.42,
+          267.89,
+          203.06
+        ]
+      ],
+      "md5": "050ce86694fa",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Trigonometry",
+      "kind": "key",
+      "pdf": "Ch03 Trigonometry - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/maths/pages/ch03/key_p13.png",
+      "xref": 55,
+      "width": 196,
+      "height": 114,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          422.4,
+          651.17,
+          569.85,
+          736.95
+        ]
+      ],
+      "md5": "ffd86395bde2",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "decorative_quote_card"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Trigonometry",
+      "kind": "pyq",
+      "pdf": "Ch03 Trigonometry - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch03/pyq_p01.png",
+      "xref": 21,
+      "width": 354,
+      "height": 58,
+      "ext": "png",
+      "bboxes": [
+        [
+          38.28,
+          130.8,
+          567.93,
+          217.05
+        ]
+      ],
+      "md5": "292a669787ab",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "page1_banner"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Trigonometry",
+      "kind": "pyq",
+      "pdf": "Ch03 Trigonometry - PYQ.pdf",
+      "page": 9,
+      "pageImage": "build/maths/pages/ch03/pyq_p09.png",
+      "xref": 73,
+      "width": 292,
+      "height": 173,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          378.65,
+          573.9,
+          565.85,
+          684.8
+        ]
+      ],
+      "md5": "a921e9f4990c",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "decorative_quote_card"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Complex Numbers and Quadratic Equations",
+      "kind": "pyq",
+      "pdf": "Ch04 Complex Numbers and Quadratic Equations - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch04/pyq_p01.png",
+      "xref": 21,
+      "width": 350,
+      "height": 137,
+      "ext": "png",
+      "bboxes": [
+        [
+          41.52,
+          140.04,
+          565.17,
+          344.73
+        ]
+      ],
+      "md5": "76de9378a0e3",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "page1_banner"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Linear Inequalities",
+      "kind": "pyq",
+      "pdf": "Ch05 Linear Inequalities - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch05/pyq_p01.png",
+      "xref": 21,
+      "width": 353,
+      "height": 103,
+      "ext": "png",
+      "bboxes": [
+        [
+          39.72,
+          126.12,
+          568.77,
+          279.81
+        ]
+      ],
+      "md5": "30253ac6a256",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "page1_banner"
+    },
+    {
+      "chapter": 8,
+      "chapterTitle": "Sequences and Series",
+      "kind": "pyq",
+      "pdf": "Ch08 Sequences and Series - PYQ.pdf",
+      "page": 6,
+      "pageImage": "build/maths/pages/ch08/pyq_p06.png",
+      "xref": 50,
+      "width": 185,
+      "height": 104,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          419.35,
+          653.66,
+          558.45,
+          731.96
+        ]
+      ],
+      "md5": "d99f3fd7ff7e",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "decorative_quote_card"
+    },
+    {
+      "chapter": 9,
+      "chapterTitle": "Straight Lines",
+      "kind": "pyq",
+      "pdf": "Ch09 Straight Lines - PYQ.pdf",
+      "page": 9,
+      "pageImage": "build/maths/pages/ch09/pyq_p09.png",
+      "xref": 72,
+      "width": 257,
+      "height": 196,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          371.0,
+          615.26,
+          563.75,
+          731.46
+        ]
+      ],
+      "md5": "2937bb9ce490",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "decorative_quote_card"
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "pyq",
+      "pdf": "Ch11 Three Dimensional Geometry - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch11/pyq_p01.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -89.2,
+          -0.35,
+          368.15,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "pyq",
+      "pdf": "Ch11 Three Dimensional Geometry - PYQ.pdf",
+      "page": 2,
+      "pageImage": "build/maths/pages/ch11/pyq_p02.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -89.2,
+          -0.35,
+          368.15,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "pyq",
+      "pdf": "Ch11 Three Dimensional Geometry - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch11/pyq_p03.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -89.2,
+          -0.35,
+          368.15,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "pyq",
+      "pdf": "Ch11 Three Dimensional Geometry - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch11/pyq_p04.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -89.2,
+          -0.35,
+          368.15,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 11,
+      "chapterTitle": "Three Dimensional Geometry",
+      "kind": "pyq",
+      "pdf": "Ch11 Three Dimensional Geometry - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch11/pyq_p05.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -89.2,
+          -0.35,
+          368.15,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 1,
+      "pageImage": "build/maths/pages/ch12/pyq_p01.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 2,
+      "pageImage": "build/maths/pages/ch12/pyq_p02.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 3,
+      "pageImage": "build/maths/pages/ch12/pyq_p03.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 4,
+      "pageImage": "build/maths/pages/ch12/pyq_p04.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 5,
+      "pageImage": "build/maths/pages/ch12/pyq_p05.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 6,
+      "pageImage": "build/maths/pages/ch12/pyq_p06.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 7,
+      "pageImage": "build/maths/pages/ch12/pyq_p07.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 8,
+      "pageImage": "build/maths/pages/ch12/pyq_p08.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 9,
+      "pageImage": "build/maths/pages/ch12/pyq_p09.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 10,
+      "pageImage": "build/maths/pages/ch12/pyq_p10.png",
+      "xref": 70,
+      "width": 172,
+      "height": 111,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          442.45,
+          648.07,
+          571.5,
+          731.87
+        ]
+      ],
+      "md5": "b3c4725c4ae2",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1,
+      "excludedReason": "decorative_quote_card"
+    },
+    {
+      "chapter": 12,
+      "chapterTitle": "Limits and Derivatives",
+      "kind": "pyq",
+      "pdf": "Ch12 Limits and Derivatives - PYQ.pdf",
+      "page": 10,
+      "pageImage": "build/maths/pages/ch12/pyq_p10.png",
+      "xref": 6,
+      "width": 860,
+      "height": 1,
+      "ext": "png",
+      "bboxes": [
+        [
+          -93.76,
+          -0.35,
+          363.59,
+          457.0
+        ]
+      ],
+      "md5": "4baeea92f66b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 15,
+      "excludedReason": "tiny_spacer"
+    }
+  ]
+}

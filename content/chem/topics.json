@@ -1,0 +1,463 @@
+[
+  {
+    "id": "c01-t01",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Classification and nature of matter",
+    "scope": "Classifying matter into elements, compounds, homogeneous mixtures, and heterogeneous mixtures."
+  },
+  {
+    "id": "c01-t02",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Significant figures and uncertainty in measurement",
+    "scope": "Counting significant figures, scientific notation, and rounding off numerical values."
+  },
+  {
+    "id": "c01-t03",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Laws of conservation of mass, definite proportions, and gaseous volumes",
+    "scope": "Stating and illustrating the law of conservation of mass (Lavoisier), law of definite proportions (Proust), and Gay-Lussac's law of gaseous volumes."
+  },
+  {
+    "id": "c01-t04",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Law of multiple proportions",
+    "scope": "Identifying, stating, and illustrating the law of multiple proportions using compound pairs (CO/CO2, H2O/H2O2, NO/NO2) and mass-ratio tables."
+  },
+  {
+    "id": "c01-t05",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Atomic mass unit, molar mass, and single-atom mass",
+    "scope": "Defining atomic mass unit (amu) and molar mass, and calculating the mass of a single atom in grams."
+  },
+  {
+    "id": "c01-t06",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Mole concept and Avogadro constant",
+    "scope": "Defining 1 mol and Avogadro number (NA), and converting between mass, moles, and numbers of atoms, molecules, or electrons."
+  },
+  {
+    "id": "c01-t07",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Percentage composition, empirical and molecular formula",
+    "scope": "Calculating mass percentage of elements, determining empirical formula from percentage data, and finding molecular formula from molar mass or vapour density."
+  },
+  {
+    "id": "c01-t08",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Stoichiometry and limiting reagent",
+    "scope": "Defining limiting reagent, identifying the limiting reactant in a mixture, and calculating reactant/product masses or STP volumes from balanced equations."
+  },
+  {
+    "id": "c01-t09",
+    "chapter": 1,
+    "chapterTitle": "Some Basic Concepts of Chemistry",
+    "text": "Concentration of solutions: molarity, molality, and mole fraction",
+    "scope": "Defining molarity, molality, and mole fraction, computing solute mass or molarity, and comparing solution concentrations."
+  },
+
+  {
+    "id": "c02-t01",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Subatomic particles and atomic species representation",
+    "scope": "Properties of cathode rays and canal rays, and writing atomic symbols from proton, neutron, and electron counts."
+  },
+  {
+    "id": "c02-t02",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Rutherford's alpha-scattering experiment and nuclear model",
+    "scope": "Observations, conclusions, postulates, and drawbacks of Rutherford's nuclear model of the atom."
+  },
+  {
+    "id": "c02-t03",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Electromagnetic radiation and photoelectric effect",
+    "scope": "Wavelength and wave-nature failures, observations and laws of the photoelectric effect, threshold frequency, and kinetic energy of photoelectrons."
+  },
+  {
+    "id": "c02-t04",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Bohr's model of the hydrogen atom",
+    "scope": "Postulates, merits, and limitations of Bohr's model, orbit radius calculations (H and Li2+), and contradictions with dual nature and uncertainty."
+  },
+  {
+    "id": "c02-t05",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Hydrogen atomic spectrum and Rydberg formula",
+    "scope": "Spectral series of atomic hydrogen (Lyman, Balmer, Paschen, Brackett, Pfund), EM regions, maximum emission lines, and wave number/wavelength calculations."
+  },
+  {
+    "id": "c02-t06",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Dual behaviour of matter and de Broglie wavelength",
+    "scope": "Stating the dual nature of matter and applying λ = h/(mv) to electrons, macroscopic balls, kinetic energy, and photon mass-wavelength problems."
+  },
+  {
+    "id": "c02-t07",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Heisenberg's uncertainty principle",
+    "scope": "Statement, mathematical inequality Δx·Δp >= h/(4π), microscopic significance, and position/velocity uncertainty calculations."
+  },
+  {
+    "id": "c02-t08",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Atomic orbitals, shapes, nodes, and probability density",
+    "scope": "Boundary surface diagrams of s and p orbitals, radial nodes (n - l - 1) and angular nodes (l), and ψ²(r) vs r probability density graphs for 1s and 2s."
+  },
+  {
+    "id": "c02-t09",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Quantum numbers and orbital notation",
+    "scope": "Significance of n, l, ml, and ms, allowed and disallowed quantum-number sets, subshell notation from n and l, and quantum numbers for valence electrons."
+  },
+  {
+    "id": "c02-t10",
+    "chapter": 2,
+    "chapterTitle": "Structure of Atom",
+    "text": "Orbital filling rules and electronic configuration",
+    "scope": "Aufbau principle, Pauli's exclusion principle, Hund's rule of maximum multiplicity, unpaired electrons, and anomalous configurations of Cr (Z = 24) and Cu (Z = 29)."
+  },
+
+  {
+    "id": "c03-t01",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Mendeleev's and modern periodic laws",
+    "scope": "Mendeleev's periodic law and features, Moseley's modern periodic law, and electronic basis for periodicity within a group."
+  },
+  {
+    "id": "c03-t02",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "IUPAC nomenclature of elements with Z > 100",
+    "scope": "Deriving IUPAC systematic names and symbols from atomic numbers above 100 (e.g., Z = 104, 105, 109, 112, 117) and vice versa."
+  },
+  {
+    "id": "c03-t03",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Electronic configuration and s, p, d, f block classification",
+    "scope": "Identifying period, group, and block from electronic configuration or atomic number, and general configurations and characteristics of transition (d-block) and main-group blocks."
+  },
+  {
+    "id": "c03-t04",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Periodic trends in atomic and ionic radii",
+    "scope": "Covalent radius, atomic radius variation across periods and down groups (including radius-vs-Z graphs), and why cations are smaller and anions larger than parent atoms."
+  },
+  {
+    "id": "c03-t05",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Isoelectronic species and size comparison",
+    "scope": "Defining isoelectronic species, selecting isoelectronic ions/atoms from lists, and ordering isoelectronic ions (N3-, O2-, F-, Na+, Mg2+, Al3+) by ionic radius."
+  },
+  {
+    "id": "c03-t06",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Ionisation enthalpy: trends, successive values, and anomalies",
+    "scope": "Definition of ionisation enthalpy, IE2 > IE1 (including Na vs Mg), period/group trends and graphs, and anomalies such as Be > B and N > O."
+  },
+  {
+    "id": "c03-t07",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Electron gain enthalpy",
+    "scope": "Definition and factors affecting electron gain enthalpy, why Cl has a more negative ΔegH than F, halogen trends, and positive/zero values for noble gases."
+  },
+  {
+    "id": "c03-t08",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Electronegativity and numerical scales",
+    "scope": "Defining electronegativity, naming scales such as Pauling scale, identifying fluorine as the most electronegative element, and comparing electronegativity with electron gain enthalpy."
+  },
+  {
+    "id": "c03-t09",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Valence, oxidation states, and anomalous second-period behaviour",
+    "scope": "Predicting binary compound formulas, oxidation state vs covalency ([AlF6]3- vs [BF4]-), and anomalous properties of second-period elements (e.g., NCl5 vs PCl5)."
+  },
+  {
+    "id": "c03-t10",
+    "chapter": 3,
+    "chapterTitle": "Classification of Elements and Periodicity in Properties",
+    "text": "Acidic, basic, and amphoteric oxides",
+    "scope": "Classifying oxides (Cl2O7, Na2O, Al2O3, CO) as acidic, basic, amphoteric, or neutral, and writing hydrolysis reactions of Na2O and Cl2O7 with water."
+  },
+
+  {
+    "id": "c04-t01",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Octet rule, Lewis structures, and formal charge",
+    "scope": "Kossel-Lewis octet rule, limitations (incomplete and expanded octet), drawing Lewis dot structures (Cl2, NF3, O3), and assigning formal charges."
+  },
+  {
+    "id": "c04-t02",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Ionic bonding and Fajans' rules",
+    "scope": "Factors favouring ionic bond formation and applying Fajans' rules to explain partial covalent character in ionic halides (LiCl, BeCl2, AlCl3)."
+  },
+  {
+    "id": "c04-t03",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Bond parameters and dipole moment",
+    "scope": "Bond angle, bond order vs bond length, definition and significance of dipole moment, and explaining net dipole moments in BeF2, BF3, CO2, H2O, NH3, and NF3."
+  },
+  {
+    "id": "c04-t04",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "VSEPR theory and molecular shapes",
+    "scope": "Postulates of VSEPR theory, lp-lp > lp-bp > bp-bp repulsion order, bond pairs vs lone pairs, and predicting geometries of NH3, H2O, XeF4, AB3E2, AB4E, and AB2E2."
+  },
+  {
+    "id": "c04-t05",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Valence bond theory and orbital overlap",
+    "scope": "VBT explanation of H2 formation, potential energy curve vs internuclear distance, and directional overlap forming sigma and pi bonds."
+  },
+  {
+    "id": "c04-t06",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Hybridisation and geometry of molecules",
+    "scope": "Concept and features of hybridisation, sp (BeCl2, C2H2), sp2 (BF3, C2H4), sp3 (CH4, H2O), sp3d (PCl5 geometry and reactivity), and sp3d2 (SF6)."
+  },
+  {
+    "id": "c04-t07",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Molecular orbital theory: LCAO and bond order",
+    "scope": "Salient features of MOT, linear combination of atomic orbitals (bonding ψA + ψB vs antibonding ψA - ψB), and definition of bond order."
+  },
+  {
+    "id": "c04-t08",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "MO configurations, stability, and magnetic character",
+    "scope": "MO diagrams and configurations of homonuclear/heteronuclear diatomics (Li2, C2, N2, O2, O22-, F2, He2, Ne2, Ne2-, CN-, NO+), bond order, existence, and magnetism."
+  },
+  {
+    "id": "c04-t09",
+    "chapter": 4,
+    "chapterTitle": "Chemical Bonding and Molecular Structure",
+    "text": "Hydrogen bonding and its physical effects",
+    "scope": "Intermolecular and intramolecular hydrogen bonding, explaining H2O (liquid) vs H2S (gas), HF vs HCl, and boiling-point differences between o- and p-nitrophenol."
+  },
+
+  {
+    "id": "c05-t01",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Thermodynamic systems, state functions, and path functions",
+    "scope": "Open, closed, and isolated systems, and distinguishing state functions (U, H, S, G) from path functions (q, w)."
+  },
+  {
+    "id": "c05-t02",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Intensive and extensive properties",
+    "scope": "Defining, distinguishing, and classifying macroscopic properties such as mass, volume, U, H, S, heat capacity, density, pressure, temperature, refractive index, and molar volume."
+  },
+  {
+    "id": "c05-t03",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "First law of thermodynamics and work of expansion",
+    "scope": "First law statement and ΔU = q + w, isothermal/adiabatic/isochoric/free expansion special cases, Cp - Cv = R, and work done in reversible and constant-pressure expansions."
+  },
+  {
+    "id": "c05-t04",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Enthalpy change, ΔH vs ΔU, and enthalpy diagrams",
+    "scope": "Enthalpy diagrams for exothermic and endothermic processes, q_p = ΔH, and converting between ΔH and ΔU using ΔH = ΔU + Δng RT."
+  },
+  {
+    "id": "c05-t05",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Standard enthalpy of formation and reaction",
+    "scope": "Defining standard enthalpy of formation, writing thermochemical equations (e.g., benzene), and calculating ΔrH° from tabulated ΔfH° values."
+  },
+  {
+    "id": "c05-t06",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Hess's law of constant heat summation",
+    "scope": "Stating and illustrating Hess's law, and calculating ΔfH° or ΔrH° by combining thermochemical equations (CH4, diamond, CH3OH, C2H6)."
+  },
+  {
+    "id": "c05-t07",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Lattice enthalpy and Born-Haber cycle",
+    "scope": "Defining lattice enthalpy and constructing the Born-Haber enthalpy cycle for NaCl(s)."
+  },
+  {
+    "id": "c05-t08",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Spontaneity, entropy, and the second law",
+    "scope": "Spontaneous processes, entropy and second law of thermodynamics, why enthalpy decrease alone is insufficient, and predicting ΔS signs in phase/chemical changes."
+  },
+  {
+    "id": "c05-t09",
+    "chapter": 5,
+    "chapterTitle": "Thermodynamics",
+    "text": "Gibbs energy, spontaneity criteria, and equilibrium constant",
+    "scope": "Defining Gibbs energy, applying ΔG = ΔH - TΔS to predict spontaneity and threshold temperatures, and relating ΔG° = -RT ln K to equilibrium constant K."
+  },
+
+  {
+    "id": "c06-t01",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Equilibrium constant expressions and heterogeneous equilibria",
+    "scope": "Homogeneous vs heterogeneous equilibria, writing Kc and Kp expressions (omitting pure solids/liquids), effect of reversing/scaling equations on K, and temperature effect on K."
+  },
+  {
+    "id": "c06-t02",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Relation between Kp and Kc",
+    "scope": "Deriving and applying Kp = Kc(RT)^Δng to relate or convert between Kp and Kc for gaseous equilibria."
+  },
+  {
+    "id": "c06-t03",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Reaction quotient (Qc) and predicting extent/direction",
+    "scope": "Predicting the extent of reaction from the magnitude of K and comparing Qc with Kc to determine the direction of reaction."
+  },
+  {
+    "id": "c06-t04",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Le Chatelier's principle and factors affecting equilibrium",
+    "scope": "Stating Le Chatelier's principle and predicting effects of concentration, pressure, temperature, and inert gas (argon at constant volume) on equilibria such as Haber process."
+  },
+  {
+    "id": "c06-t05",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Arrhenius and Brønsted-Lowry concepts of acids and bases",
+    "scope": "Arrhenius acids and bases, Brønsted-Lowry proton-transfer definition, and identifying conjugate acid-base pairs (H2O, NH3, HCO3-, HSO4-)."
+  },
+  {
+    "id": "c06-t06",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Lewis concept of acids and bases",
+    "scope": "Defining Lewis acids and bases as electron-pair acceptors/donors and classifying species (BF3, AlCl3, H+, NH3, H2O, OH-, F-)."
+  },
+  {
+    "id": "c06-t07",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Ionic product of water, acid strength, and pH scale",
+    "scope": "Defining Kw and the pH scale, ordering acid strength (Ka, HX series), and calculating pH of strong acids/bases (H2SO4, NaOH, soft drinks) and weak acids (using Ka and α)."
+  },
+  {
+    "id": "c06-t08",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Hydrolysis of salts and pH of salt solutions",
+    "scope": "Classifying aqueous salt solutions (NaCl, CH3COONa, NH4Cl, NH4NO3, NaCN, CuSO4, CH3COONH4) as acidic, basic, or neutral via ion hydrolysis, and finding pH from pKa and pKb."
+  },
+  {
+    "id": "c06-t09",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Common ion effect and buffer solutions",
+    "scope": "Illustrating common ion effect (CH3COOH/CH3COONa, NH4OH/NH4Cl), defining acidic/basic buffers and blood pH, and applying the Henderson-Hasselbalch equation."
+  },
+  {
+    "id": "c06-t10",
+    "chapter": 6,
+    "chapterTitle": "Equilibrium",
+    "text": "Solubility equilibria and solubility product (Ksp)",
+    "scope": "Solubility range of sparingly soluble salts, relating molar solubility S and Ksp (AgCl, CaSO4, BaSO4, Mg(OH)2, Al(OH)3), and common-ion effect on solubility vs Ksp."
+  },
+
+  {
+    "id": "c07-t01",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Electronic concept and oxidising/reducing agents",
+    "scope": "Defining oxidation and reduction as electron loss/gain and identifying species oxidised, reduced, oxidant, and reductant in chemical equations."
+  },
+  {
+    "id": "c07-t02",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Competitive electron transfer and galvanic (Daniell) cells",
+    "scope": "Metal displacement reactions (Fe + CuSO4, Cu + AgNO3, Co + NiSO4) and half-cell/overall redox reactions in a Daniell cell."
+  },
+  {
+    "id": "c07-t03",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Oxidation number rules and calculations",
+    "scope": "Oxidation number rules (elements, superoxides, hydrides, OF2), defining oxidation/reduction via oxidation number, and calculating or ordering oxidation states."
+  },
+  {
+    "id": "c07-t04",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Stock notation of inorganic compounds",
+    "scope": "Writing Stock notation (FeO, MnO, MnO2, CuO, HAuCl4) and deriving chemical formulas from Stock names (nickel(II) sulphate, tin(IV) oxide)."
+  },
+  {
+    "id": "c07-t05",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Types of redox reactions and non-redox processes",
+    "scope": "Combination, decomposition, and displacement redox types, justifying whether a reaction is redox (KClO3, H2O + F2, H2S + Cl2), and spotting non-redox reactions such as CaCO3 decomposition."
+  },
+  {
+    "id": "c07-t06",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Disproportionation reactions",
+    "scope": "Defining disproportionation, identifying the element simultaneously oxidised and reduced (P4 + OH-, H2O2 decomposition), and giving examples."
+  },
+  {
+    "id": "c07-t07",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Balancing redox equations by oxidation number method",
+    "scope": "Balancing ionic redox equations in acidic and basic media (Fe2+/Cr2O72-, MnO4-/Br-, Cr2O72-/SO32-, MnO4-/I-) via oxidation number changes."
+  },
+  {
+    "id": "c07-t08",
+    "chapter": 7,
+    "chapterTitle": "Redox Reactions",
+    "text": "Balancing redox equations by half-reaction method",
+    "scope": "Balancing ionic redox equations in acidic and basic media (Fe2+/Cr2O72-, P4/OH-, Cl2O7/H2O2, MnO4-/Fe2+) by splitting into oxidation and reduction half-reactions."
+  }
+]

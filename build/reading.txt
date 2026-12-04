@@ -1,0 +1,1028 @@
+## CH 1
+ch01-t01 | HIGH | marks 1 | years [2019, 2020, 2023, 2025] | State the principle of homogeneity of dimensions.
+ch01-t02 | MEDIUM | marks 3 | years [2018, 2025] | Derive the expression for a physical quantity using the method of dimensional analysis.
+ch01-t03 | MEDIUM | marks 1 | years [2019, 2022] | Find the dimensional formula (and units) of a constant / coefficient in the given relation.
+ch01-t04 | MEDIUM | marks 1–2 | years [2020, 2023] | Units of length: light year, angstrom, fermi, astronomical unit (values and matching).
+ch01-t05 | SINGLE | marks 1 | years [2023] | State the number of significant figures: (i) 0.060607 m^2 (ii) 6.0320 N/m^2
+ch01-t06 | SINGLE | marks 1 | years [2025] | Find out the fundamental quantity: velocity / temperature / force / density
+ch01-t07 | NUMERICAL | marks 2–3 | years [2019, 2020, 2022, 2023] | Check the dimensional correctness of the given equation using the principle of homogeneity.
+ch01-t08 | NUMERICAL | marks 2 | years [2019] | The velocity V of a particle depends on time t as V = At^2 + Bt. Find the dimensions and units of A and B.
+
+### c01q01 (pdf q1) tags=[]
+Q: Define plane angle.
+A: Ans: Plane angle is the ratio of the length of an arc to the radius of the circle in which the arc lies.
+
+### c01q02 (pdf q2) tags=[]
+Q: Write the SI unit and dimensional formula of energy.
+A: Ans: SI unit of energy is joule (J) Dimensional formula of energy is [ML 2T−2]
+
+### c01q03 (pdf q3) tags=[]
+Q: Fill in the blanks.
+A: Ans: Mass – kilogram Time – second Electric current – ampere Thermodynamic temperature – kelvin Amount of substance – mole Luminous intensity -- candela
+
+### c01q04 (pdf q4) tags=['2021 March']
+Q: (a) State the principle of Homogeneity of dimensions. (b) A planet moves around the Sun in nearly circular orbits. Its period depends on radius (r) of the orbit, mass of the Sun (M) and gravitation constant (G). Derive the expression for its time period of the planet using method of dimensions.
+A: Ans: (a) Refer question 11.(a) (b) T α 𝑟𝑎 𝑀𝑏 𝐺𝑐 [T ]α [𝐿𝑎] [𝑀𝑏] [𝑔𝑐] [T ]α [𝐿𝑎] [𝑀𝑏] [M−1L3 T−2 ]𝑐 [T ]α [𝐿𝑎] [𝑀𝑏] [M−𝑐L3𝑐 T−2𝑐 ] [M0L0 T] α [𝐿𝑎+3𝑐] [𝑀𝑏−𝑐] [T−2𝑐 ] Equating the powers of M,L and T on both sides 𝑐= − 1 2 𝑏= − 1 2 𝑎= 3 2 So equation for time period T α 𝑟 3 2 𝑀−1 2 𝐺−1 2 Or T = k √𝑟3 𝐺𝑀 [2021 MARCH]
+
+### c01q05 (pdf q5) tags=[]
+Q: Fill in the blanks in the table below: Quantity SI Unit Symbol of SI unit Time second ----------------- Electric current ----------------- A ----------------- steradian Sr ----------------- mole mol
+A: Ans: Quantity SI Unit Symbol of SI unit Time second s Electric current ampere A Solid angle steradian Sr Amount of substance mole mol
+
+### c01q06 (pdf q6) tags=['2021 Improvement']
+Q: Centripetal force (F) depends on mass (m) of the object, its velocity (v) and radius (R) of the circle. Using the method of dimensions derive an equation for centripetal force.
+A: Ans: F α 𝑚𝑎 𝑣𝑏 𝑅𝑐 [F ]α [𝑚𝑎] [𝑣𝑏] [𝑅𝑐] [F ]α [𝑚𝑎] [𝑣𝑏] [𝑅𝑐] [ML T−2] α [M𝑎 ] [L T−1]]𝑏[𝐿𝑐]] [ML T−2] α [M𝑎 𝐿𝑏+𝑐 T−𝑐]] equating the powers of M,L and T on both sides a = 1 b= 2 c= -1 so centripetal force , F α mv2 𝑅 or, F = k mv2 𝑅 [2021 IMPROVEMENT]
+
+### c01q07 (pdf q7) tags=[]
+Q: The restoring force developed in a spring extended by a length ‘x’ is , F= kx. The dimensional formula of ‘k’ is
+A: Ans: [K] = [MT−2]
+
+### c01q08 (pdf q8) tags=['2022 March']
+Q: Check the dimensional correctness of the relation: v = √G M R Where v is the orbital velocity, G is the gravitational constant and R is the radius of earth.
+A: Ans: According to the principle of homogeneity if the given equation is dimensionally correct [v] = [LT−1] [√G M R ] = √[M−1L3 T−2] [M] [L] = √[L2 T−2] = [LT−1] Which means [LHS] = [LT−1] [RHS] = [LT−1] So the given relation is dimensionally correct [2022 MARCH]
+
+### c01q09 (pdf q9) tags=[]
+Q: Light year is the unit of _______ (a) time (b) distance (c) velocity
+A: Ans: distance
+
+### c01q10 (pdf q10) tags=[]
+Q: 1 A (angstrom) = ________ (i) 1010 m (ii) 10–15 m (iii) 1015 m (iv) 10–10 m
+A: Ans: (iv) 10–10 m
+
+### c01q11 (pdf q11) tags=['2023 March']
+Q: (a) What do you mean by principle of homogeneity of dimensions ? (b) Using this principle, check whether the following equation is dimensionally correct : 1 2 mv2 = mgh (c) State the number of significant figures in the following : (i) 0.060607 m2 (ii) 6.0320 N m–2
+A: Ans: (a) According to the principle of homogeneity only quantities of the same dimensions can be added, subtracted, or equated (b) by principle of homogeneity Above equation is dimensionally correct if [ 1 2 mv2] = [mgh] [ 1 2 mv2] = [ML 2T−2] [mgh] = [ML 2T−2] So this equation is dimensionally correct (c) i) 5 ii) 5 [2023 MARCH]
+
+### c01q12 (pdf q12) tags=[]
+Q: Which of the following is a fundamental quantity ? (a) Volume (b) Mass (c) Density (d) Pressure
+A: Ans: Mass
+
+### c01q13 (pdf q13) tags=['2023 Improvement']
+Q: (a) Using the principle of homogeneity of dimensions check whether the equation 1 2 mv2 = mgh is dimensionally correct. (b) There is a famous relation in physics which relates moving mass ‘m’ with rest mass ‘m0’ and velocity ‘v’. A boy recalls the relation almost correctly as m = m0 (1 −v2) 1 2 but forget to put the velocity of light ‘c’ in the equation. Where is the correct position of ‘c’ in the above equation ?
+A: Ans: a) Refer Question 11.(b) b) m = m0 (1 −v2 𝑐2) 1 2 [2023 IMPROVEMENT]
+
+### c01q14 (pdf q14) tags=[]
+Q: The dimensional formula of gravitational constant a) [MLT-2] b) [ML2T-2] c) [M-1L3 T-2] d) [M-1L2 T-2]
+A: Ans: [M-1L3 T-2]
+
+### c01q15 (pdf q15) tags=[]
+Q: Write two uses of dimensional analysis
+A: Ans: 1. To check the correctness of a physical equation 2.To derive the relation between physical quantities
+
+### c01q16 (pdf q16) tags=['2024 March']
+Q: State number of significant figures in (i) 6.320 J ( ii) 2370 g cm-3
+A: Ans: i) 4 ii) 3 [2024 MARCH]
+
+### c01q17 (pdf q17) tags=[]
+Q: Find out the fundamental quantity from among the physical quantities given below: a) Velocity b) Temperature c) Force d) Density
+A: Ans:b) Temperature
+
+### c01q18 (pdf q18) tags=['2025 March']
+Q: (a) State the principle of homogeneity of dimensions. (b) Consider a simple pendulum, having a bob attached to a string that oscillates under the action of the force of gravity. Suppose that the period of oscillation of the simple pendulum depends on its length (l), mass of the bob (m) and acceleration due to gravity (g). Derive the expression for its time period using method of dimensions.
+A: Ans: T α 𝑚𝑎 𝑙𝑏 𝑔𝑐 [T ]α [𝑚𝑎] [𝑙𝑏] [𝑔𝑐] [T ]α [𝑀𝑎] [𝐿𝑏] [ L 𝑐T−2𝑐] [M0L0 T] α [M𝑎 𝐿𝑏+𝑐 T−2𝑐]] Comparing the powers of M,L and T on both sides a = 0 b= 1 2 c= − 1 2 so time period of simple pendulum, T α 𝑙 1 2 𝑔−1 2 or, T = k √ 𝑙 𝑔 [2025 MARCH]
+
+
+## CH 2
+ch02-t01 | HIGH | marks 1–2 | years [2019, 2020, 2022, 2025] | Position-time graph: slope gives velocity; compare velocities / draw the velocity-time graph.
+ch02-t02 | HIGH | marks 1–2 | years [2019, 2020, 2022, 2023] | Show that the area under the velocity-time graph gives displacement; derive x = v₀t + ½at² using the graph.
+ch02-t03 | SINGLE | marks 1 | years [2020] | Define uniform motion.
+ch02-t04 | SINGLE | marks 1 | years [2023] | Give an example for a body possessing zero velocity which is accelerating.
+ch02-t05 | SINGLE | marks 1 | years [2025] | Draw the position-time graph of a freely falling particle.
+ch02-t06 | SINGLE | marks 1 | years [2025] | Draw the velocity-time graph of a freely falling particle.
+ch02-t07 | SINGLE | marks 1 | years [2025] | Draw the acceleration-time graph of a freely falling particle.
+ch02-t08 | NUMERICAL | marks 2 | years [2018, 2025] | A vehicle moving with a given speed is brought to rest (uniform retardation): find the distance / retardation.
+ch02-t09 | NUMERICAL | marks 2 | years [2022, 2023] | A ball is thrown vertically upwards: find the time to reach maximum height / time in air.
+ch02-t10 | NUMERICAL | marks 1 | years [2018] | Train A moves north at 15 m/s, train B south at 25 m/s on parallel tracks. What is the velocity of B with respect to A?
+ch02-t11 | NUMERICAL | marks 1 | years [2018] | What is the velocity of ground with respect to B?
+ch02-t12 | NUMERICAL | marks 1 | years [2018] | Velocity of a monkey running on the roof of train A against its motion (5 m/s w.r.t. train A) as seen from the ground?
+ch02-t13 | NUMERICAL | marks 1 | years [2019] | Find the ratio of velocities of A and B.
+
+### c02q01 (pdf q1) tags=['September 2021']
+Q: A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the highest point of its motion? SEPTEMBER 2021
+A: Ans: Velocity =0 Acceleration =-g
+
+### c02q02 (pdf q2) tags=['September 2021']
+Q: An astronaut in a space shuttle moves along a straight line .The data given below shows the measured velocities starting from t=2s. Draw velocity –time graph from t=2s to t=16s (use of graph is not required) SEPTEMBER 2021
+A: Ans:
+
+### c02q03 (pdf q3) tags=['September 2021']
+Q: Velocity –time graph of an object with uniform acceleration is given below. Using this graph derive the relation x=𝑣0 𝑡+ 1 2 𝑎𝑡2 and 𝑣2 = 𝑣02 +2ax SEPTEMBER 2021
+A: Ans: (a) Displacement =area of v-t graph = Area of triangle ABC+Area of rectangle OACD = 1 2 (𝑣−𝑣0)𝑡 +𝑣𝑜𝑡 = 1 2 𝑎𝑡2+𝑣0𝑡 = x Displacement = Area of trapezium OABCD = 1 2 × 𝑠𝑢𝑚 𝑜𝑓 𝑝𝑎𝑟𝑎𝑙𝑙𝑒𝑙 𝑠𝑖𝑑𝑒𝑠 × ℎ𝑒𝑖𝑔ℎ𝑡 x = 1 2 × (𝑂𝐴+ 𝐵𝐷) × 𝑂𝐷 = 1 2 × (𝑣0 + 𝑣) × 𝑡 = 1 2 × (𝑣0 + 𝑣) × (𝑣−𝑣0) 𝑎 2ax = 𝑣2 −𝑣02 𝑣2 = 𝑣02 +2ax
+
+### c02q04 (pdf q4) tags=['January 2022']
+Q: State whether the following statements are true or false: (i)The magnitude of displacement may or may not be equal to the path length traversed by an object. (ii)During motion magnitude of displacement may be zero but the corresponding path length is not zero JANUARY 2022
+A: Ans : (i) true (ii)true
+
+### c02q05 (pdf q5) tags=['January 2022']
+Q: (a) Define average velocity (b)Draw position-time graph of an object moving with constant positive velocity JANUARY 2022
+A: Ans: (a) Average velocity = 𝑑𝑖𝑠𝑝𝑙𝑎𝑐𝑒𝑚𝑒𝑛𝑡 𝑡𝑖𝑚𝑒 𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙 = ∆𝑥 ∆𝑡 (b)
+
+### c02q06 (pdf q6) tags=['January 2022', 'March 2023', 'September 2023', 'March 2024']
+Q: An object is moving with uniform acceleration ‘a’. (a)Write the equation connecting the velocity of object with time. (b)Using suitable velocity –time graph ,derive the equation x=𝑣0 𝑡+ 1 2 𝑎𝑡2. January 2022,March 2023,September 2023,March 2024
+A: Ans : (a) 𝑣𝑡= 𝑣0 + 𝑎𝑡 (b) Displacement =area under v-t graph = area of triangle + area of rectangle = 1 2 (𝑣𝑡−𝑣0)𝑡 +𝑣0𝑡 = 1 2 𝑎𝑡2 + 𝑣0𝑡 = x
+
+### c02q07 (pdf q7) tags=['March 2022']
+Q: The position-time graph of an object is given below. Draw the velocity –time graph and find the total displacement. MARCH 2022
+A: Ans : Displacement = area under v-t graph =(3× 2) + (2 × −3) =0
+
+### c02q08 (pdf q8) tags=[]
+Q: A particle is moving along X-axis with uniform positive acceleration. (a) Obtain an expression for displacement by drawing velocity –time graph. (b) A ball is thrown vertically upwards with a velocity of 20m/s from the top of a tower of height 25m from ground. How long does it remains in air?(g=10m/𝑠2)
+A: Ans: (a) Displacement =area under v-t graph = area of triangle + area of rectangle = 1 2 (𝑣𝑡−𝑣0)𝑡 +𝑣0𝑡 = 1 2 𝑎𝑡2 + 𝑣0𝑡 = x (b)Time taken to reach maximum height from the top of the tower v=u+at 0=20-10t t = 2s Maximum height reached above the ower 𝑣2 −𝑢2 = 2𝑎𝑠 0-400 = -2× 10 × 𝑠 s= 20m Total height from the ground =45m Time taken to fall from maximum height S=ut+ 1 2 𝑎𝑡2 -45= 0× 𝑡+ 1 2 × −10 × 𝑡2 t=3s total time the ball remains in air =5s
+
+### c02q09 (pdf q9) tags=['October 2022']
+Q: Distinguish between average velocity and instantaneous velocity OCTOBER 2022
+A: Ans : average velocity = 𝑑𝑖𝑠𝑝𝑙𝑎𝑐𝑒𝑚𝑒𝑛𝑡 𝑡𝑖𝑚𝑒 𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙 = ∆𝑥 ∆𝑡 Instantaneous velocity ,v = lim ∆𝑡→0 ∆𝑥 ∆𝑡= 𝑑𝑥 𝑑𝑡
+
+### c02q10 (pdf q10) tags=['October 2022']
+Q: For uniformly accelerated body, prove that (a) x=𝑣0𝑡+ 1 2 𝑎𝑡2 (b) 𝑣2 = 𝑣02 + 2𝑎𝑥 OCTOBER 2022
+A: Ans: (a) x=( 𝑣+𝑣0 2 ) 𝑡 = ( 𝑣0+𝑎𝑡+𝑣0 2 ) 𝑡 x=𝑣0𝑡+ 1 2 𝑎𝑡2 (b) ax=( 𝑣−𝑣0 𝑎) ( 𝑣+𝑣0 2 ) 𝑡 𝑣2 = 𝑣02 + 2𝑎𝑥
+
+### c02q11 (pdf q11) tags=['March 2023']
+Q: A ball is thrown vertically upwards with an initial velocity u.Calculate the time taken to reach maximum height. MARCH 2023
+A: Ans: v=u+at v=0, a= -g t = 𝑣−𝑢 𝑎 = 𝑢 𝑔
+
+### c02q12 (pdf q12) tags=['March 2023']
+Q: Give an example for a body processing zero velocity which is accelerating
+A: Ans: A body at maximum height MARCH 2023
+
+### c02q13 (pdf q13) tags=['September 2023']
+Q: Area under velocity –time graph gives……….. SEPTEMBER 2023
+A: Ans:Displacement
+
+### c02q14 (pdf q14) tags=[]
+Q: Derive the relation v=u+at
+A: Ans : a = 𝑣−𝑢 𝑡 at=v-u v=u+at
+
+### c02q15 (pdf q15) tags=[]
+Q: What is the significance of velocity-time graph of uniformly accelerated motion MARCH2024
+A: Ans: area under velocity time graph=displacement Slope of velocity –time graph= acceleration
+
+### c02q16 (pdf q16) tags=['March 2025']
+Q: A graph of position-time graph of an object is given. Choose the correct answer related to this graph (a)Velocity of object increases (b)Object is stationary (c)Object has constant velocity MARCH 2025
+A: Ans: (c) Object has constant velocity
+
+### c02q17 (pdf q17) tags=['March 2025']
+Q: A car moving along a straight highway with speed of 126 kmℎ𝑟−1 is brought to a stop within a distance of 200m.What is the retardation of the car (Assumed uniform) MARCH 2025
+A: Ans: 𝑣2 −𝑢2 = 2𝑎𝑠 a= 𝑣2−𝑢2 2𝑠 = 0−352 2×200 126 kmℎ𝑟−1 = 35𝑚𝑠−1 = - 3.06m𝑠−2
+
+### c02q18 (pdf q18) tags=['March 2025']
+Q: State true or false Magnitude of displacement is either less or equal to the pathlength of an object between two points MARCH 2025
+A: Ans: True
+
+### c02q19 (pdf q19) tags=['March 2025']
+Q: Draw the following graphs related to freely falling particle (a) Position -time graph (b) Velocity –time graph (c) Acceleration –time graph MARCH 2025
+A: Ans:
+
+
+## CH 3
+ch03-t01 | HIGH | marks 1–3 | years [2019, 2020, 2022, 2023, 2025] | Projectile motion: shape of path; derive maximum height, time of flight and horizontal range; angle for maximum range.
+ch03-t02 | MEDIUM | marks 3 | years [2018, 2020, 2022] | Derive the expression for centripetal acceleration in uniform circular motion.
+ch03-t03 | MEDIUM | marks 1–2 | years [2018, 2022] | Vectors: angle between two vectors / magnitude of the resultant (parallelogram law).
+ch03-t04 | MEDIUM | marks 1–2 | years [2023, 2025] | What is a null (zero) vector? Give its properties.
+ch03-t05 | SINGLE | marks 1 | years [2025] | True or false: The magnitude of displacement is either less or equal to the path length of an object between two points.
+ch03-t06 | NUMERICAL | marks 2 | years [2022, 2023, 2025] | Projectile motion: shape of path; derive maximum height, time of flight and horizontal range; angle for maximum range.
+ch03-t07 | NUMERICAL | marks 1–2 | years [2018] | An insect trapped in a circular groove of radius 12 cm completes 7 revolutions in 100 s. What is the linear speed of the motion?
+
+### c03q01 (pdf q1) tags=['March 2021']
+Q: Momentum is a _______ quantity. (vector/scalar) (1) (MARCH 2021)
+A: Ans: Vector
+
+### c03q02 (pdf q2) tags=['March 2021']
+Q: Two vectors A and B are given below. (2) Redraw the figure and show the vector sum using parallelogram method. (MARCH 2021)
+A: Ans: From figure , R⃗⃗ = 𝑂𝐴⃗⃗⃗⃗⃗ + 𝑂𝐵⃗⃗⃗⃗⃗ 𝐶𝑜𝑠𝜃= 𝐴𝐷 𝐴𝐶= 𝐴𝐷 𝐵 𝑜𝑟𝐴𝐷= 𝐵 𝑐𝑜𝑠𝜃 Sinθ = CD AC = CD B 𝑜𝑟 𝐶𝐷= 𝐵 𝑆𝑖𝑛𝜃 Applying Pythegorus theorem, Magnitude of resultant | 𝑅| = √𝑂𝐷2 + 𝐶𝐷2 = √(𝑂𝐴+ 𝐴𝐷)2 + 𝐷𝐶2 = √(𝐴+ 𝐵𝐶𝑜𝑠𝜃)2 + (𝐵𝑠𝑖𝑛𝜃2) = √𝐴2 + 𝐵2 cos2 𝜃+ 2𝐴𝐵𝑐𝑜𝑠𝜃+ 𝐵2 sin2𝜃 = √𝐴2 + 𝐵2 + 2𝐴𝐵 𝑐𝑜𝑠𝜃 Direction, ie the angle between horizontal and resultant 𝑡𝑎𝑛𝛼= 𝐶𝐷 𝑂𝐷= 𝐵𝑠𝑖𝑛𝜃 𝐴+ 𝐵 𝑐𝑜𝑠𝜃 𝛼= tan−1 ( 𝐵𝑠𝑖𝑛𝜃 𝐴+ 𝐵 𝑐𝑜𝑠𝜃)
+
+### c03q03 (pdf q3) tags=['March 2021']
+Q: What are the conditions for equality of two vectors ? (1) (MARCH 2021)\
+A: Ans: Both magnitude and direction must be same
+
+### c03q04 (pdf q4) tags=['March 2022']
+Q: |𝐴 + 𝐵⃗ | = |𝐴 −𝐵⃗ |, then the angle between 𝐴 𝑎𝑛𝑑 𝐵⃗ ? (1) (MARCH 2022)
+A: Ans: 900
+
+### c03q05 (pdf q5) tags=[]
+Q: A javeline is projected at an angle of 300 with an initial velocity of 5 𝑚𝑠−1 from the ground. What are its velocity and acceleration at highest point ? (2)
+A: Ans:Vertical velocity will be zero. There it will have only horizontal velocity Horizontal Velocity ,𝑣ℎ= 𝑢cos 𝜃= 5 × cos 300 = 5 × √3 2 = 4.33𝑚𝑠−1
+
+### c03q06 (pdf q6) tags=[]
+Q: A projectile is projected with a velocity v0 making an angle 𝜃 with the horizontal. Find the expression for (i) maximum height (ii) time of flight (IMP 2022)
+A: Ans: (i) Vertical velocity when object reaches max height=0 Initial Vertical velocity =𝑢 𝑠𝑖𝑛𝜃 Vertical acceleration=−𝑔 We have velocity- position relation, 𝑣2 = 𝑢2 + 2𝑎𝑠 Or, 0 = (𝑢𝑠𝑖𝑛𝜃)2 −2𝑔𝐻 Or , 𝐻= 𝑢2 sin2𝜃 2𝑔 (ii) Displacement when the projectile re-touches the ground 𝑠= 0 Initial vertical velocity 𝑣= 𝑢𝑠𝑖𝑛𝜃 Acceleration 𝑎= −𝑔 We have P-T relation 𝑠= 𝑢𝑡+ 1 2 𝑎𝑡2 𝑂𝑟, 0 = 𝑢 𝑠𝑖𝑛𝜃. 𝑡 −1 2 𝑔𝑡2 𝑜𝑟 𝑇= 2𝑢𝑠𝑖𝑛𝜃 𝑔
+
+### c03q07 (pdf q7) tags=[]
+Q: (a What is meant by uniform circular motion ? (2) (b) Derive the expression for centripetal acceleration (3)
+A: Ans: (a) .If a body travelling in a circular path travels equal distances in equal intervals of time then it is said to be executing uniform circular motion. Or, the radius vector sweeps equal angle in equal interval of time. (b) From figure, |Δ𝑣| 𝑣 = |Δ𝑟| 𝑟 |Δ𝑉| = |Δ𝑟| 𝑟 . 𝑣 Dividing Bothe sides by Δt |Δ𝑣| Δ𝑡= |Δ𝑟| Δ𝑡 𝑟 𝑣 or, a = v r . 𝑣= 𝑣2 𝑟
+
+### c03q08 (pdf q8) tags=[]
+Q: Obtain an expression for centripetal acceleration of a body in uniform circular motion.( 3)
+A: Ans: Ref Q 7
+
+### c03q09 (pdf q9) tags=['March 2023']
+Q: What is a null (zero) vector ? Give any two properties. (2) (MARCH 2023)
+A: Ans: Any vector with an arbitrary direction and zero magnitude . Whne it is added to a vector , nothing happens to that vector. Its magnitude is always zero.
+
+### c03q10 (pdf q10) tags=['March 2023']
+Q: A boy throws a cricket ball with velocity u at an angle 𝜃 with the horizontal. (a) What is the trajectory of the ball ? (1) (b) Deduce an expression for maximum height reached by the ball. (2) (c) If the boy can throw the ball to a maximum height ‘h’, what is the maximum horizontal distance to which he can throw ? (2) (MARCH 2023)
+A: Ans: a). A Parabola b).Refer 1.i c. maximum height he can throw ℎ= 𝑢2 2𝑔 𝜃= 900 𝑜𝑟, 𝑣2 = 2𝑔ℎ Maximum Range 𝑅= 𝑣2𝑠𝑖𝑛2𝜃 𝑔 = (𝑣2) 𝑔= 2𝑔ℎ 𝑔= 2ℎ
+
+### c03q11 (pdf q11) tags=[]
+Q: The parallelogram law is used to find the resultant of two vectors. Find the magnitude of resultant of two vectors in terms of their magnitudes and angle between them. (3) (IMP 2023)
+A: Ans: Refer 1
+
+### c03q12 (pdf q12) tags=[]
+Q: When a body is projected into air with certain initial velocity making an angle ‘Q’ with the horizontal, it will travel in a parabolic path : (a) What is the horizontal and vertical component of velocity at the highest point ? (1) (b) Derive expressions for Time of flight and Maximum height. (4) (IMP 2023)
+A: Ans:𝒂. 𝒗𝒉= 𝒖 𝒄𝒐𝒔𝜽, 𝒗𝒗= 𝒐 b. Refer 6
+
+### c03q13 (pdf q13) tags=['March 2024']
+Q: State and explain parallelogram law of vector addition. (3) (MARCH 2024)
+A: Ans: a).If two forces acting simultaneously on a particle are represented in magnitude and direction by two adjacent sides of a parallelogram, their resultant is represented in magnitude and direction by the diagonal of the parallelogram passing through the common point. b. R=√𝐴2 + 𝐵2 + 2𝐴𝐵 𝑐𝑜𝑠𝜃
+
+### c03q14 (pdf q14) tags=['March 2024']
+Q: Figure shows the path of a projectile motion of a body. (MARCH 2024) (a) Derive the expression for maximum height attained by the body. (2) (b) A ball is thrown at a speed of 28 𝑚𝑠−1 in a direction 30º from the horizontal range. Calculate its horizontal range. (2) (c) At what angle of projection is the horizontal range maximum ? (2)
+A: Ans: a). Refer 6 b). = 𝑣2𝑠𝑖𝑛2𝜃 𝑔 = 282 × ( sin (2×30) 𝑔 ) = 28 × 28 × √3 2 × 1 9.8 = 69.28 𝑚
+
+### c03q15 (pdf q15) tags=['March 2025']
+Q: It was Galileo who stated the independency of vertical and horizontal components of projectile motion. (MARCH 2025) a. Write down the horizontal and vertical components of projectile motion. (1) b. Derive an expression for maximum height reached by a projectile (2) c. A cricket ball is thrown at a speed of 28𝑚𝑠−1 in a direction 300above the horizontal. Calculate the maximum height. (2)
+A: Ans: a). 𝒗𝒉= 𝒖 𝒄𝒐𝒔𝜽, 𝒗𝒗= 𝒖 𝒔𝒊𝒏𝜽 b). Refer 6 c). Maximum Height 𝐻= 𝑢2 sin2𝜃 2𝑔 = 282 × sin2 30 × 1 2×9.8 = 10 𝑚
+
+
+## CH 4
+ch04-t01 | HIGH | marks 1–3 | years [2018, 2020, 2022, 2023, 2025] | Vehicle on a circular (level / banked) road: draw the forces and derive the maximum safe speed.
+ch04-t02 | MEDIUM | marks 1–2 | years [2018, 2020, 2023] | Inertia: why passengers fall forward when a bus stops suddenly; mass as the measure of inertia (Newton's first law).
+ch04-t03 | MEDIUM | marks 1–2 | years [2020, 2025] | State Newton's second law of motion and derive F = ma.
+ch04-t04 | MEDIUM | marks ½–2 | years [2022, 2023] | Conservation of linear momentum: recoil of a gun when a bullet is fired.
+ch04-t05 | SINGLE | marks 1 | years [2018] | What is the net force acting on a book at rest on the table?
+ch04-t06 | SINGLE | marks 1 | years [2019] | What is the SI unit of impulse?
+ch04-t07 | SINGLE | marks 1 | years [2019] | Write the relation between static friction and normal reaction.
+ch04-t08 | SINGLE | marks 2 | years [2019] | State the laws of limiting friction.
+ch04-t09 | SINGLE | marks 1 | years [2022] | A child of 30 kg stands in a lift. What happens to the apparent weight if the lift moves up with uniform acceleration?
+ch04-t10 | SINGLE | marks 1 | years [2022] | Write an expression for the apparent weight of the child.
+ch04-t11 | NUMERICAL | marks 2 | years [2019] | Two billiard balls each of mass 0.05 kg moving in opposite directions with speed 6 m/s collide and rebound with the same speed. What is the impulse imparted to each ball due to the other?
+ch04-t12 | NUMERICAL | marks 2 | years [2019] | Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction is 0.15.
+ch04-t13 | NUMERICAL | marks 1 | years [2020] | A circular road of radius 300 m is banked at 15 deg. Coefficient of friction 0.2. What is the optimum speed of the car? (g = 9.8)
+ch04-t14 | NUMERICAL | marks 1½ | years [2022] | A bullet of mass 15 g fired with velocity 100 m/s from a gun of mass 2 kg. Find the recoil speed of the gun.
+ch04-t15 | NUMERICAL | marks 2 | years [2022] | Find the apparent weight if the lift moves down with constant acceleration 5 m/s^2.
+
+### c04q01 (pdf q1) tags=['2025 March']
+Q: (a)State Newton’s second law of motion. (b)Derive the equation of force using the above law. (1+2) 2025 MARCH
+A: Ans: (a)Newton’s second law states that the rate of change of momentum of a body is directly proportional to the applied force and the change takes place in the direction of force. (b) 𝐹 ∝ 𝑑𝑃⃗ 𝑑𝑡 𝐹 ∝ 𝑑(𝑚𝑣)⃗⃗⃗⃗ 𝑑𝑡 𝐹 ∝𝑚 𝑑𝑣⃗ 𝑑𝑡 but 𝑎 = 𝑑𝑣⃗ 𝑑𝑡 𝐹 𝛼 𝑚𝑎 𝐹 = 𝑘𝑚𝑎 if k=1, then 𝐹 = 𝑚𝑎
+
+### c04q02 (pdf q2) tags=['2025 March']
+Q: A car is moving in a circular level road with uniform speed. 2025 MARCH (a)Draw a diagram showing all forces acting on it. (b)Obtain the equation for maximum velocity of the car. (c)Comment on any method to increase the maximum safe velocity of car. (1.5+2.5+1)
+A: Ans: a) b) The force of friction provides the necessary centripetal force . 𝑓𝑠= 𝑚𝑣2 𝑅 𝜇𝑠𝑁= 𝑚𝑣2 𝑅 𝜇𝑠𝑚𝑔= 𝑚𝑣2 𝑅 𝑣2 = 𝜇𝑠𝑅𝑔 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 c) Any one method i)Banking of roads ii) Increase the radius of the circular path iii) Increase the co efficient of friction
+
+### c04q03 (pdf q3) tags=['2024 March']
+Q: State Newton’s 2nd law of motion and show F=ma. 2024 MARCH
+A: Ans : Refer Q 1.
+
+### c04q04 (pdf q4) tags=['2024 March']
+Q: (a)State and prove the law of conservation of linear momentum. 2024 MARCH (b)What is friction? Mention its different types. (c)At equilibrium the net force acting on a body is --------- (2+2+1)
+A: Ans: a) If there is no external force acting on a system of particles ,then their total momentum will remain constant. By Newton’s second law, 𝐹𝑒𝑥𝑡= 𝑑𝑃 𝑑𝑡 If 𝐹𝑒𝑥𝑡= 0 dP=0 ⸫ P = constant b)Friction is the force that opposes relative motion between two surfaces in contact. Types of friction -1) static friction 2) kinetic friction c) zero
+
+### c04q05 (pdf q5) tags=['2024 March']
+Q: The optimum speed of a car on a banked road to avoid wear and tear on its tyre is given by (a) √Rg tanθ (b)√Rg Cot θ (c) √Rg Sin θ (d) √Rg Cos θ (1) 2024 MARCH
+A: Ans: a) √Rg tanθ
+
+### c04q06 (pdf q6) tags=[]
+Q: A batsman hits back a ball straight into the direction of the bowler without changing its initial speed of 12 m/s. If the mass of the ball is 0.15kg, determine the impulse imparted to the ball. (2)
+A: Ans: Impulse = change in momentum I = m(v – u) I = 0.15 x 12 – (0.15 x -12) = 3.6 Ns
+
+### c04q07 (pdf q7) tags=[]
+Q: Static friction opposes impending motion : (a)Write the mathematical equation connecting the limiting value of static friction with normal reaction. (b)Derive expression for maximum safe speed on a level road. (c)A cyclist speeding at 18 km/h on a level road takes a sharp circular turn of radius 3 m without reducing the speed.The coefficient of static friction between the tyre and the road is 0.1.Will the cyclist slip while taking the turn.Why ?(1+2+2) SEP 2023
+A: Ans: a. Fs = μsN b. Refer Q 2 c. 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 𝑣𝑚𝑎𝑥= √0.1𝑥3 𝑥 9.8 = √2.94 = 1.71m/s Vcycle= 18 km/hr. = 5 m/s > 1.71 The cyclists will slip while turning
+
+### c04q08 (pdf q8) tags=['March 2023']
+Q: ---------- is the measure of inertia MARCH 2023
+A: Ans: Mass
+
+### c04q09 (pdf q9) tags=['March 2023']
+Q: While firing a bullet the gun recoils. (a)Which conservation law helps you to explain this phenomenon ? (b)”In the firing process, the speed of the gun is very low compared to the speed of bullet”. Substantiate the above statement mathematically.(3) MARCH 2023
+A: Ans : (a)Law of conservation of momentum. (b)Total momentum before firing = Total momentum after firing 0 = MV + mv 𝑉= −𝑚𝑣 𝑀 M = mass of gun, m= mass of bullet V= velocity of gun. v = velocity of bullet 𝑉 𝛼 1 𝑀 M is very large . hence V is small
+
+### c04q10 (pdf q10) tags=['March 2023']
+Q: (a)Sketch the schematic diagram of a vehicle on a banked road and mark various forces acting on it. (b)Obtain an expression for maximum safe speed for a vehicle in the banked road.(without considering friction) (2 + 2) MARCH 2023
+A: Ans: a) b) 𝑚𝑔= 𝑁 𝐶𝑜𝑠𝜃 −−−−(1) 𝑚𝑣2 𝑅 = 𝑁 sin 𝜃 ---------(2) (2) / (1) 𝑚𝑣2 𝑅 𝑚𝑔 = 𝑁sin𝜃 𝑁cos 𝜃 𝑉2 𝑅𝑔= tan 𝜃 𝑉= √𝑅𝑔tan 𝜃
+
+### c04q11 (pdf q11) tags=[]
+Q: State and prove Newton’s second law of motion .(3) OCT 2022
+A: Ans: Refer Q1
+
+### c04q12 (pdf q12) tags=[]
+Q: Derive the expression for maximum speed of a car on a banked road considering friction.(3) OCT 2022
+A: Ans : The vehicle is under the action of the following forces i) Its weight mg acting vertically downward ii) ii) the normal reaction N of the ground on the car acting aong the normal to the banked road. iii) the frictional force fs between the tyres and the road. The car does not have any vertical motion , therefore 𝑚𝑔+ 𝑓𝑠sin𝜃= 𝑁cos 𝜃 𝑚𝑔= 𝑁cos𝜃−𝑓𝑠sin 𝜃 𝑚𝑔= 𝑁cos𝜃−𝜇𝑠𝑁sin𝜃−−−−(1) The forces Nsin 𝜃 and 𝑓𝑠cos 𝜃 together provide the necessary centripetal force 𝑚𝑣2 𝑅 = Nsin𝜃+ 𝑓𝑠cos 𝜃 𝑚𝑣2 𝑅 = Nsin𝜃+ 𝜇𝑠N cos𝜃 ------(2) (2) (1) 𝑚𝑣2 𝑅 𝑚𝑔= Nsin 𝜃+ 𝜇𝑠N cos𝜃 𝑁cos 𝜃−𝜇𝑠𝑁sin𝜃 𝑉3 𝑅𝑔= sin𝜃+ 𝜇𝑠 cos 𝜃 cos 𝜃−𝜇𝑠sin𝜃 𝑉2 𝑅𝑔= tan 𝜃+ 𝜇𝑠 1 −𝜇𝑠tan 𝜃 𝑉2 = 𝑅𝑔(𝑡𝑎𝑛𝜃+𝜇𝑠) 1−𝜇𝑠tan𝜃 V = √ 𝑅𝑔(𝑡𝑎𝑛𝜃+𝜇𝑠) 1−𝜇𝑠tan 𝜃
+
+### c04q13 (pdf q13) tags=[]
+Q: The limiting value of static friction is JAN 2022 (i) proportional to area of contact (ii) inversely proportional to area of contact (iii) proportional to square of area of contact (iv) independent of area of contact ,(1)
+A: Ans (iv) Independent of area of contact
+
+### c04q14 (pdf q14) tags=[]
+Q: State Newton’s second law of motion and derive the equation F = ma.(3) JAN 2022
+A: Ans –Refer Q1
+
+### c04q15 (pdf q15) tags=[]
+Q: The various forces acting on a car (P) on a banked road are shown in the figure. JAN 2022 (a) Name the forces labelled N and f. (b) The sum of the forces ----------- and ------------ provides the necessary centripetal force for the car.(3)
+A: Ans a) N – Normal Reaction. f –force of friction b) N Sinθ and f Cosθ
+
+### c04q16 (pdf q16) tags=[]
+Q: (a)State Newton’s third law of motion. (b) Two billiard balls each of mass 0.05 kg moving in opposite directions with speed 6 m/s collide and rebound with the same speed.What is the impulse imparted to each ball due to the other ?(4) JAN 2022
+A: Ans: a) Newton’s third law states that ,To every action there is an equal and opposite reaction. b) Impulse = change in momentum = mv - mu = m(v-u ) = 0.05 [ 6 – ( -6)] = 0.6 Ns
+
+### c04q17 (pdf q17) tags=[]
+Q: A car of mass m is taking a circular turn of radius R on a horizontal road.The coefficient of static friction between the tyres and the road is μ (a)Derive an expression for the maximum possible safe speed of the car. (b)Let μ= 0.1 and R = 20m.If the car moves at a speed of 5 m/s, will the car slip while taking the turn ? JAN 2022
+A: Ans: a) Refer Q2 b) 𝑉𝑚𝑎𝑥= √𝜇𝑅𝑔 𝑉𝑚𝑎𝑥= √0,1𝑥 20 𝑥 9.8 = 4.42m/s Since velocity of car = 5m/s > 𝑉𝑚𝑎𝑥 car will slip
+
+### c04q18 (pdf q18) tags=[]
+Q: A light and a heavy body have equal momentum.Which one has greater kinetic energy ?(1)
+A: Ans : lighter body JAN 2022
+
+### c04q19 (pdf q19) tags=[]
+Q: A person firing a bullet from a gun experiences a backward jerk : (a)Write the principle behind this. (b) A bullet of mass 15 g fired with a velocity of 100 m/s from a gun of mass 2 kg.Find the recoil speed of gun (2) JUN 2022
+A: Ans: (a) Law of conservation of linear momentum Or Newton’s third law (b) Recoil speed, |V| = 𝑚𝑣 𝑀= 0.05 𝑥100 2 = = 0.75𝑚 𝑠
+
+### c04q20 (pdf q20) tags=['June 2022']
+Q: A child of mass 30 kg is standing inside a lift. (a)What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration ? (b)Write an expression for the apparent weight of the child. (c)Find the apparent weight of the child, if the lift is moving down with constant acceleration of 5 m/s2. ( 1 + 1 + 2 )
+A: Ans : JUNE 2022 a) apparent weight increases b) Apparent weight = mg +ma c) when the lift goes down with constant acceleration, Apparent weight = mg-ma = m (g-a) = 30 ( 9.8-5) = 144 N
+
+### c04q21 (pdf q21) tags=['June 2022']
+Q: Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. (a)Draw the schematic diagram of a vehicle on a banked road and mark the various force acting on it. JUNE 2022 (b)Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force( 2 + 3)
+A: Ans: Refer Q12
+
+### c04q22 (pdf q22) tags=[]
+Q: Momentum is a -------------- quantity. (vector/scalar) SEPT 2021
+A: Ans: vector
+
+### c04q23 (pdf q23) tags=[]
+Q: 23.State Newton’s second law of motion and write the equation of force.(3) SEPT 2021
+A: Ans: Ref Q1
+
+### c04q24 (pdf q24) tags=[]
+Q: 24.State the laws of static friction.(3) SEPT 2021
+A: Ans: i).The limiting static friction is independent of the area of the surfaces in contact. ii).The limiting static friction fs is directly proportional to Normal reaction N. Fs = μsN
+
+### c04q25 (pdf q25) tags=[]
+Q: Various forces acting on a car in circular motion through a banked road is shown. (a)Write the name of forces A and B. (b)A cyclist travelling on a level road takes a sharp circular turn of radius 3 m without reducing the speed. The co-efficient of static friction between the tyres and the roads is 0.1.Calculate the maximum permissible speed to avoid slipping. ( 2 + 3 = 5 ) SEP 2021
+A: Ans : (a) A . normal reaction (N) B – centripetal force or N sinθ + f Cosθ b) 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 = √0.1 𝑥 3𝑥9.8 = √2.94 = 1.715 m/s
+
+
+## CH 5
+ch05-t01 | HIGH | marks 1–2 | years [2018, 2019, 2020, 2022, 2023] | Kinetic energy and linear momentum: which body has greater momentum / kinetic energy when the other is equal.
+ch05-t02 | MEDIUM | marks 3 | years [2020, 2022, 2025] | Show that the total mechanical energy of a freely falling body is conserved.
+ch05-t03 | MEDIUM | marks ½–1 | years [2018, 2023, 2025] | Conservative forces: spring force, work in a closed path, change in potential energy.
+ch05-t04 | MEDIUM | marks ½–3 | years [2018, 2019, 2025] | Collisions: difference between elastic and inelastic collisions; relative velocity in an elastic collision.
+ch05-t05 | MEDIUM | marks 1–2 | years [2022, 2023] | Draw the variation of kinetic energy and potential energy (freely falling body / spring).
+ch05-t06 | SINGLE | marks ½ | years [2018] | Work done by a body against friction always results in a loss of its ...... (kinetic/potential energy)
+ch05-t07 | SINGLE | marks 3 | years [2023] | State and prove work-energy theorem.
+ch05-t08 | NUMERICAL | marks 2 | years [2018] | If the mass of truck is 100 times greater than that of the car, find the ratio of velocity of the truck to that of the car.
+
+### c05q01 (pdf q1) tags=['March 2024']
+Q: (a) Illustrate the conservation of mechanical energy for a ball of mass m dropped from a height h (b) State true or false:- The workdone by any force in a closed path is zero (3+1)
+A: Ans: Consider a body of mass ‘m’ at a height h from the ground. Total energy at the point A The potential energy of A, PE = mgh Kinetic energy, KE = = ½ mv² (since the body is at rest, v = 0) ∴ Total mechanical energy = PE + KE = mgh + 0 = mgh Total energy at the point B The body travels a distance x when it reaches B. The velocity at B can be found using the formula. v2 = u2 + 2as v2 = 0 + 2gx ∴ KE at B = 1/2 mv² = ½ m2gx = mgx P.E. at B = mg(h – x) Total mechanical energy = PE + KE = mg(h – x) + mgx = mgh Total energy at C Velocity at C can be found using the formula v2 = u2 + 2as v2 = 0 + 2gh ∴ KE at C = ½ mv² = ½ m 2gh = mgh P.E. at C = 0 Total energy = PE + KE = 0 + mgh = mgh Total energy remains constant. (b) .False (MARCH 2024)
+
+### c05q02 (pdf q2) tags=[]
+Q: Define power.Write its unit and dimension (2)
+A: Ans: Power of a body is defined as the rate of doing work by the body. Unit: J/S= Watt (W) Dimension:M L² T ˉ³
+
+### c05q03 (pdf q3) tags=['March 2023']
+Q: (a).State work- energy theorem (b).What is collision? Explain different types (2+2)
+A: Ans: (a) According to this principle, the workdone by a force is equal to change in the kinetic energy of the body. (b) Collision between twobodies is defined as the process of mutual interaction of bodies for a very short interval of time due to which energy and momentum of the interacting bodies get changed. i) Elastic collision: Collision in which both momentum and kinetic energy of the system are conserved is called perfectly elastic collision. ii) Inelastic collision: Collision in which momentum of the system is conserved but kinetic energy of the system is not conserved is called inelastic collision. MARCH 2023
+
+### c05q04 (pdf q4) tags=[]
+Q: (a) Choose the correct option: The spring force is a conservative/non-conservative force. (1) (b) Draw the variation of potential and kinetic energies of a spring with its displacement from the equilibrium position. (1)
+A: Ans: (a) Conservative (b)
+
+### c05q05 (pdf q5) tags=[]
+Q: (a) A car and a lorry have equal kinetic energy, which one will have greater momentum? Explain. (1) (b) State and prove work-energy theorem. (3)
+A: Ans: (a) KElorry = KEcar P = √2 m×KE−−−−−−−− KE=constant ∴ P ∝ √m The mass of the lorry is large compared to the mass of the car. Hence the momentum of the lorry is greater than that of the car. (b) The change in kinetic energy of a particle is equal to the work done on it by the net force. Proof: We know v2 = u2 + 2as v2 – u2 = 2as Multipling both sides by m/2 1/2 mv² -1/2 mu²=mas 1/2 mv² -1/2 mu²=Fs 1/2 mv² -1/2 mu²=W Final kinetic energy - Initial kinetic energy= Workdone. Change in K E = Workdone. SEPTEMBER2023
+
+### c05q06 (pdf q6) tags=[]
+Q: State work- energy theorem for conservative force (2)
+A: Ans:According to this principle, the workdone by a force is equal to change in the kinetic energy of the body.
+
+### c05q07 (pdf q7) tags=[]
+Q: (a).What is a conservative force (b) Show that the total mechanical energy of a system is conserved if the force doing work on it are conservative (1+3)
+A: Ans: (a) A force is said to be conservative, if the workdone by that force is independent of the path followed, but depend only on initial and final points.. (b) Ref . Q 1 JUNE2022
+
+### c05q08 (pdf q8) tags=[]
+Q: A light body and a heavy body have eaqual momentum, which one has greater kinetic energy (1)
+A: Ans: Light body
+
+### c05q09 (pdf q9) tags=[]
+Q: Draw variation of kinetic energy and potential energy of a freely falling body with height (2)
+A: Ans:
+
+### c05q10 (pdf q10) tags=['September 2021']
+Q: Show that total mechanical energy ofa freely falling body is constant. (3)
+A: Ans: Refer Q 1 SEPTEMBER 2021
+
+### c05q11 (pdf q11) tags=[]
+Q: Write whether the work done in the following cases is positive,negative or zero (a).The work done by the frictional force during the motionof an object (b). The work done by the gravitational force during the motion of an object on a horizontal surface ( 2)
+A: Ans: (a) Negative (b) Zero
+
+### c05q12 (pdf q12) tags=[]
+Q: Write the SI Unit and dimensional formula of energy (2)
+A: Ans: Jule or Kgm2s-2 or Kwh or Nm [E] =ML2T-2
+
+### c05q13 (pdf q13) tags=[]
+Q: What is the difference between elastic and inelastic collisions
+A: Ans: i) Elastic collision: Collision in which both momentum and kinetic energy of the system are conserved is called perfectly elastic collision. ii) Inelastic collision: Collision in which momentum of the system is conserved but kinetic energy of the system is not conserved is called inelastic collision.
+
+### c05q14 (pdf q14) tags=[]
+Q: Prove that mechanical energy for a ball of mass m dropped from a height h is cnserved. Consider a body of mass ‘m’ at a height h from the ground.
+A: Ans: Ref Q 1
+
+
+## CH 6
+ch06-t01 | HIGH | marks 1–2 | years [2019, 2020, 2022, 2023] | Moment of inertia: concept, factors affecting it, rod / ring / disc, radius of gyration.
+ch06-t02 | HIGH | marks 1–2 | years [2018, 2020, 2022, 2023] | Law of conservation of angular momentum: statement and applications (swivel chair, ballet dancer, shrinking earth).
+ch06-t03 | MEDIUM | marks 2 | years [2020, 2022, 2023] | Derive the relation between torque and angular momentum (τ = dL/dt).
+ch06-t04 | MEDIUM | marks 1–2 | years [2019, 2020, 2025] | Angular velocity: same for all particles of a rigid body in rotation; relation v = rω; scalar or vector.
+ch06-t05 | MEDIUM | marks 1 | years [2019, 2025] | Rotational kinetic energy of a solid cylinder (mass 20 kg, 100 rad/s, radius 0.25 m).
+ch06-t06 | SINGLE | marks ½ | years [2018] | The rate of change of total momentum of a many-particle system is proportional to the ...... on the system (external force / sum of internal forces)
+ch06-t07 | SINGLE | marks 1 | years [2023] | The point at which the whole mass of the body is supposed to be concentrated is called ________.
+ch06-t08 | NUMERICAL | marks 2 | years [2019, 2022] | Moment of inertia: concept, factors affecting it, rod / ring / disc, radius of gyration.
+ch06-t09 | NUMERICAL | marks 2–3 | years [2019, 2025] | Rotational kinetic energy of a solid cylinder (mass 20 kg, 100 rad/s, radius 0.25 m).
+ch06-t10 | NUMERICAL | marks 2 | years [2022] | Calculate the duration of a day when Earth shrinks to 1/8th of its initial volume.
+
+### c06q01 (pdf q1) tags=['Model 2026']
+Q: a) Define moment of inertia [MODEL 2026] b) State any two factors on which the moment of inertia of a rigid body depends
+A: Ans: a) ) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)i) mass of the body ii)position and orientation of body [MODEL 2026]
+
+### c06q02 (pdf q2) tags=[]
+Q: a) The rotational analogue of mass in linear motion is ….. b) Derive the relation between torque and angular momentum
+A: Ans: a) Moment of inertia b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏
+
+### c06q03 (pdf q3) tags=['Model 2025']
+Q: a) Define moment of inertia [MODEL 2025] b) what are the factors on which the moment of inertia of a rigid body depends
+A: Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b) i) mass of the body ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis
+
+### c06q04 (pdf q4) tags=['March 2025', 'Model 2025']
+Q: a)State the law of conservation of angular Momentum [MODEL 2025] b) The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 [MARCH 2025]
+
+### c06q05 (pdf q5) tags=['March 2025']
+Q: a) In rotation of a rigid body about a fixed axis ,every particle of the body has same……(linear velocity/angular velocity) b) The quantity angular velocity is ……..(scalar/vector)
+A: Ans: a) Angular velocity b) vector [MARCH 2025]
+
+### c06q06 (pdf q6) tags=[]
+Q: a) Write the expression for kinetic energy of a rotating body b) A solid cylinder of mass 20kg rotates about its axis with angular speed of 100 rad/s. The radius of the cylinder is 0.25m.What is the kinetic energy associated with the rotation of cylinder?
+A: Ans: a) Rotational KE= 1 2 Iω2 b) I= 1 2 MR2 = 1 2 x 20x (0.25)2 = 0.625 kgm2 Rotational KE= 1 2 Iω2 = 1 2 x 0.625x(100)2 = 3125J
+
+### c06q07 (pdf q7) tags=['Model 2024']
+Q: a) Define moment of inertia of a body [MODEL 2024] b) Which physical quantity is represented by the product of moment of inertia and angular velocity?
+A: Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)Angular momentum [MODEL 2024]
+
+### c06q08 (pdf q8) tags=['March 2024']
+Q: a) The rotational analogue of mass in linear motion is… b) The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+A: Ans: a) moment of inertia b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 9,a)state and explain [MARCH 2024] (i) Torque (ii) Angular momentum b) Write the relation between torque and angular momentum Ans: a) (i) When an external force acting on a body has a tendency to rotate the body about an axis ,then the force is said to exert a torque.it is measured as the product of magnitude of force and perpendicular distance between the line of action of the force and axis of rotation ie torque 𝜏 = 𝑟 x 𝐹 (ii) the moment of linear momentum of a particle about an axis is called angular momentum. it is measured as the product of magnitude of linear momentum and perpendicular distance of the particle from the axis of rotation ie angular momentum 𝑙 = 𝑟 x 𝑝 b) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏
+
+### c06q10 (pdf q10) tags=['March 2024']
+Q: The moment of inertia of a disc about an axis passing through The centre and perpendicular toits plane is… [MARCH 2024]
+A: Ans: I= 1 2 MR2
+
+### c06q11 (pdf q11) tags=['Model 2023']
+Q: a) What is moment of force? [MODEL 2023] b) Under what conditions, the torque due to an applied force is zero ?
+A: Ana: a) torque or rotating effect of force b) i) when force is applied on origin or axis of rotation ii) when angle between position vector and force is zero or 1800 [MODEL 2023]
+
+### c06q12 (pdf q12) tags=[]
+Q: a) State law of conservation of angular momentum b) What is the torque of the force 𝐹 = (2𝑖̂- 5𝑗̂ +4𝑘̂ ) acting at the point 𝑟 = (3𝑖̂-+3𝑗̂ +3𝑘̂) about the origin
+A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) 𝜏 = 𝑟 x 𝐹 = 𝑖̂ 𝑗̂ 𝑘̂ 3 3 3 2 -5 4 = 𝑖̂ (12- -15) - 𝑗̂(12-6) + 𝑘̂ (-15-6) = 27𝑖̂- 6𝑗̂ -21𝑘̂
+
+### c06q13 (pdf q13) tags=['March 2023']
+Q: The point at which the whole mass of the body is supposed to be concentrated is called……….
+A: Ans: centre of mass [MARCH 2023]
+
+### c06q14 (pdf q14) tags=['March 2023']
+Q: What are the factors affecting moment of inertia of an object
+A: Ans: i) mass of the body [MARCH 2023] ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis
+
+### c06q15 (pdf q15) tags=['Model 2022']
+Q: a) State law of conservation of angular momentum b) Based on law of conservation of angular momentum ,how does the speed of a ballet dancer vary when i) Outstretching her arms and legs ii) Folding her arms and legs
+A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b)L= I𝜔 i) on out stretching radius r increases therefor I increases, 𝜔 decreases ii) On folding radius r decreases therefor I decreases, 𝜔 increases [Model 2022]
+
+### c06q16 (pdf q16) tags=['June 2022', 'Model 2022']
+Q: The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+A: Ans: ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 [MODEL 2022] 17 i) What are analogues of mass and force in rotational motion ii) Derive an expression for kinetic energy of a rotating body Ans: i) moment of inertia and torque ii) KE of a particle = 1 2mv2 but v= r𝜔 KE = 1 2mr2𝜔2 KE of whole body = ∑1 2 m𝑟2𝜔2= 1 2 𝜔2 ∑𝑚𝑟2 but ∑𝑚𝑟2 =I KE== 1 2I𝜔2 [JUNE 2022] 18 The angular speed of a rotating body changes from 1 to 2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases. Ans: I1𝜔1 = I2𝜔2 but I= MK2 M𝐾1 2 𝜔1 = M𝑘2 2𝜔2 𝐾1 𝐾2 =√ 𝜔2 𝜔1 [JUNE 2022] 19.a) 𝜏 is the torque and L is the angular momentum of rotating rigid body show that 𝑑𝐿⃗ 𝑑𝑡 = 𝜏 b) Calculate the duration of a day when earth shrinks to 1 8 𝑡ℎ of its initial volume Ans: a) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 b) I1𝜔1 = I2𝜔2 V2 = 1 8 V1 ∴ R2 = 𝑅1 2 For sphere I= 2 5 MR2 and 𝜔 = 2𝜋 𝑇 2 5 M𝑅1 2 × 1 𝑇1 = 2 5 M𝑅2 2 × 1 𝑇2 𝑅12 𝑇1 = 𝑅22 𝑇2 𝑅12 𝑇1 = (𝑅1 2 )2 𝑇2 T2 = 𝑇1 4 = 24 4 6hrs
+
+
+## CH 7
+ch07-t01 | HIGH | marks 1–3 | years [2020, 2022, 2023, 2025] | Escape speed: define, derive the expression, value for earth / moon.
+ch07-t02 | MEDIUM | marks 1–2 | years [2019, 2020, 2023] | Kepler's laws of planetary motion.
+ch07-t03 | MEDIUM | marks 1 | years [2023, 2025] | The moon has no atmosphere. Why?
+ch07-t04 | MEDIUM | marks 2 | years [2019, 2022] | Derive the variation of acceleration due to gravity with height / depth.
+ch07-t05 | MEDIUM | marks 3 | years [2018, 2022] | Earth satellite: derive orbital velocity, time period and total energy.
+ch07-t06 | SINGLE | marks 1 | years [2022] | What is the weight of a body at the centre of Earth?
+ch07-t07 | SINGLE | marks 1 | years [2025] | Acceleration due to gravity is independent of _____. (mass of earth / mass of body)
+ch07-t08 | SINGLE | marks 1 | years [2025] | Define gravitational potential energy.
+ch07-t09 | SINGLE | marks 3 | years [2025] | Derive the equation for gravitational potential energy of a particle on earth surface.
+ch07-t10 | SINGLE | marks 1 | years [2025] | Is gravitational potential energy positive or negative? Comment on it.
+ch07-t11 | NUMERICAL | marks 1 | years [2018] | Three objects of mass 40 kg each are placed in a straight line 50 cm apart. What is the net gravitational force at the centre object due to the other two?
+ch07-t12 | NUMERICAL | marks 2 | years [2019] | A saturn year is 29.5 times the earth year. How far is the saturn from the sun if the earth is 1.5x10^9 km away from the sun?
+
+### c07q01 (pdf q1) tags=['September 2021']
+Q: Identify the fundamental force in nature from the following; SEPTEMBER 2021 (i)Gravitational force (ii) Elastic force (iii) Restoring force (iv) Frictional force
+A: Ans : Gravitational force
+
+### c07q02 (pdf q2) tags=['September 2021']
+Q: Name the branch of Science which deals with the study of stars. SEPTEMBER 2021
+A: Ans :Astrophysics
+
+### c07q03 (pdf q3) tags=['September 2021', 'Improvement 2022', 'Improvement 2023']
+Q: State Newton’s universal law of gravitation SEPTEMBER 2021
+A: Ans ::Any two material bodies in the universe experiences a force of attraction which is directly proportional to the product of their masses and inversely proportional to the square of the distance between them. F = 𝐺𝑚1𝑚2 𝑟2 Derive the expression for acceleration due to gravity at any point above the surface of earth. September 2021, IMPT 2022,IMPT 2023
+
+### c07q05 (pdf q5) tags=['September 2021', 'March 2023', 'March 2024']
+Q: Derive an expression for escape velocity of an object from the surface of earth. SEPTEMBER 2021 Or Derive an expression for the escape velocity of an object from the surface of earth MARCH 2023 Or What do you mean by escape speed? MARCH 2024, 2025,IMPT2022 Derive the expression for escape speed of a body from the surface of earth MARCH 2024,IMPT2022
+A: Ans: Escape velocity (𝑣𝑒 ) is the minimum speed needed for an object to escape a planet’s gravitational pull At the surface KE = 1 2 𝑚𝑣𝑒2 and PE = - 𝐺𝑀𝑚 𝑅 At infinity both KE and PE are zero, According to the conservation of energy, 1 2 𝑚𝑣𝑒2 + -− 𝐺𝑀𝑚 𝑅 = 0 Solving, 𝑣𝑒 = √2𝐺𝑀 𝑅 = √2𝑅𝑔 The value of escape velocity from the surface of earth is 11.2 km/s
+
+### c07q06 (pdf q6) tags=['September 2021', 'March 2022']
+Q: (a) Write unit and dimensional formula of gravitational constant. September 2021 Unit N𝑚2𝑘𝑔2 Dimension 𝑀−1𝐿3𝑇−2 (b) Derive an expression for acceleration due to gravity at a depth below the surface of earth OR The value of acceleration due to gravity decreases with depth. ,MARCH 2022,IMPT2022 (i) Derive an expression for acceleration due to gravity at a depth ‘d’ below the surface of earth (ii) What is the weight of a body at the centre of Earth?
+A: Ans: On the surface of earth, g = 𝐺𝑀 𝑅2 = G 4 3 𝜋𝑅3 𝑅2 𝜌 At a depth ‘d’ from the surface of earth , g’ =G 4 3 𝜋(𝑅−𝑑)3 𝑅2 𝜌 𝑔′ 𝑔 = (𝑅−𝑑) 𝑅 g’ = g (𝑅−𝑑) 𝑅 g’ = g(1 - 𝑑 𝑅) Ans: (ii) g’ = g(1 - 𝑑 𝑅) At the centre of earth d = R g’ = 0 ∴ mg = 0 , the weight of the body at the centre of earth equal to zero
+
+### c07q07 (pdf q7) tags=['March 2022']
+Q: Write the value of escape velocity of an object from the surface of moon MARCH 2022
+A: Ans: 2.3 km/s
+
+### c07q08 (pdf q8) tags=['March 2022']
+Q: Check the dimensional correctness of the relation: v = √𝐺𝑀 𝑅 MARCH 2022 where v is orbital velocity ,G is gravitational constant and R is radius of Earth.
+A: Ans : [v] = L𝑇−1 [√𝐺𝑀 𝑅 ] = √𝑀−1𝐿3𝑇−2𝑀 𝐿 = L𝑇−1 [LHS] = [RHS] The given equation is dimensionally correct.
+
+### c07q09 (pdf q9) tags=['March 2022']
+Q: Assuming satellite orbits around a planet to be circular, MARCH 2022 (i) Obtain expressions for orbital velocity and time period of a satellite around earth. (ii) Write one use each for geostationary and polar satellites.
+A: Ans: (i) 𝑚𝑣02 (𝑟+ℎ) = 𝐺𝑀𝑚 (𝑅+ℎ)2 Orbital velocity , 𝑣𝑜= √ 𝐺𝑀 (𝑅+ℎ) Time period ,T = 2𝜋(𝑅+ℎ) 𝑣𝑜 = 2𝜋(𝑅+ℎ) √𝐺𝑀 (𝑅+ℎ) = 2𝜋(𝑅+ℎ) 3 2 √𝐺𝑀 (iii) Uses of geostationary satellites 1.Telecommunications and Broadcasting 2. Meteorology and Environmental monitoring 3.Defence , Intelligence Navigation Uses of polar satellites 1. Weather forecasting and Meteorology 2. Earth Observation and Remote Sensing 3. Environmental monitoring 4. Military Surveilliance 5. Scientific Research 6. Telecommunication
+
+### c07q10 (pdf q10) tags=['March 2023']
+Q: (a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. If 𝑡1 𝑎𝑛𝑑 𝑡2 be the time taken by the planet to go from 𝑃1 𝑡𝑜 𝑃2 𝑎𝑛𝑑 𝑓𝑟𝑜𝑚 𝑃3 𝑡𝑜 𝑃4 respectively .The two shaded parts have equal area, then March 2023 (i) 𝑡1 < 𝑡2 (ii) 𝑡1=𝑡2 (iii) 𝑡1 > 𝑡2 (iv) 𝑡2 = −𝑡1
+A: Ans: 𝑡1 = 𝑡2 (iii) State the law which explains the above case. Ans: Kepler’s second law. Or Law of area. Line joining the planet to the sun sweeps out equal areas in equal interval of time. .or Areal velocity is constant, 𝑑𝐴 𝑑𝑡 = constant
+
+### c07q11 (pdf q11) tags=['March 2023', 'March 2025']
+Q: Escape velocity from the surface of earth for a body of mass m is 11 km/s. MARCH 2023 (a) If the body is projected at an angle of 450 with the vertical ,the escape velocity will be (i) 11 √2 ⁄ km/s (ii) 22√2 km/s (iii) 22 km/s (iv) 11 km/s
+A: Ans : 11 km/s 12 The moon has no atmosphere . Why? MARCH 2023, MARCH 2025 Ans : Moon has no atmosphere .The escape speed of gases on the surface of moon is much less than the root mean square velocity of gases due to low gravity. Due to this, all the gases escape from the surface of moon.
+
+### c07q13 (pdf q13) tags=['March 2024']
+Q: State Kepler’s laws of motion. March 2024
+A: Ans: Kepler’s first law or law of orbit Orbit of a a planet is ellipse with sun at one of the foci Kepler’s second law. Or Law of area. Line joining the planet to the sun sweeps out equal areas in equal interval of time. .or Areal velocity is constant, 𝑑𝐴 𝑑𝑡 = constant Kepler’s third law or law of period. Square of time period of revolution of a a planet is directly proportional to cube of semi major axis 𝑇2 ∝𝑎3
+
+### c07q14 (pdf q14) tags=['March 2025']
+Q: Acceleration due to gravity is independent of ___ (mass of earth / mass of body) MARCH 2025
+A: Ans: mass of body
+
+### c07q15 (pdf q15) tags=['March 2025']
+Q: Potential energy is an energy relative to conservative force. MARCH 2025 ,IMPT2023 (a) Define gravitational Potential energy. (b) Derive the equation for gravitational potential energy of a particle on earth surface and hence derive gravitational potential (c) Is gravitational Potential energy positive or negative? Comment on it.
+A: Ans: (a) The gravitational potential energy of a a body at a point is defined as the amount of work done in bringing the body from infinity to that point against the gravitational force. (b) dW = Fdx = 𝐺𝑀𝑚 𝑥2 dx Work done in bringing the body from infinity to on earth surface. W = ∫𝑑𝑊 𝑅 ∞ = ∫ 𝐺𝑀𝑚 𝑥2 𝑅 ∞ dx = - 𝐺𝑀𝑚 𝑅 This work done is stored inside the body as its gravitational potential energy(U) U = - 𝐺𝑀𝑚 𝑅 Gravitational potential is the work done to bring unit mass from infinity to the point. Gravitational potential =- 𝐺𝑀 𝑅 (c ) Gravitational potential energy is negative. It shows that it is a bound system
+
+### c07q16 (pdf q16) tags=['Improvement 2022']
+Q: At what height above the earth’s surface, the value of g is same as that in a mine 80km deep. IMPT 2022
+A: Ans: 𝑔ℎ=𝑔𝑑 G(1- 2ℎ 𝑅) = g (1- 𝑑 𝑅 ) 2h = d h = 𝑑 2 = 80 2 = 40km
+
+### c07q17 (pdf q17) tags=['Improvement 2023']
+Q: At what height the value of g will be half of that on the surface of earth. IMPT 2023
+A: Ans; g’ = g (1- 2ℎ 𝑅 ) 𝑔 2 = g (1- 2ℎ 𝑅 ) ∴ h= 𝑅 4
+
+### c07q18 (pdf q18) tags=[]
+Q: Acceleration due to gravity depends on mass and radius of the planet. IMPT2022 (a) Write an equation for Acceleration due to gravity in terms of mass and at radius of the planet (b) A body weighs 63 N on the surface of earth. What is the gravitational force on it due to the earth at a height equal to half the radius of the earth.
+A: Ans : (a) g = 𝐺𝑀 𝑅2 (b) At a height equal to half the radius of the earth , h = 𝑅 2 g’ = 𝐺𝑀 (𝑅+ℎ)2 substituting for h we get g’= 4 9 g mg’= m 4 9 g = 4 9 mg = 4 9 × 63 = 28 N
+
+
+## CH 8
+ch08-t01 | MEDIUM | marks 1–2 | years [2019, 2022, 2025] | Stress-strain curve: draw it and mark the points / compare two materials.
+ch08-t02 | MEDIUM | marks 1 | years [2019, 2020, 2023] | State Hooke's law.
+ch08-t03 | MEDIUM | marks 1 | years [2018, 2019, 2020] | Young's modulus: stress, strain and elongation of a wire under load.
+ch08-t04 | SINGLE | marks 1 | years [2023] | Which type of elasticity is involved in stretching a wire?
+ch08-t05 | SINGLE | marks 1 | years [2023] | Steel is more elastic than rubber. Why?
+ch08-t06 | SINGLE | marks 1 | years [2025] | True or false: 'The stretching of a coil is determined by its shear modulus.'
+ch08-t07 | NUMERICAL | marks 2 | years [2018, 2020] | Young's modulus: stress, strain and elongation of a wire under load.
+ch08-t08 | NUMERICAL | marks 1 | years [2023] | If the bulk modulus of water is 2x10^9 N/m^2, find its compressibility.
+
+### c08q01 (pdf q1) tags=[]
+Q: State true or false : ‘The stretching of a coil determined by it’s shear modulus’ (1)
+A: Ans: True
+
+### c08q02 (pdf q2) tags=['March 2024']
+Q: (a)Draw typical stress-strain graph. (b)Mark the following points on graph : (i)proportional limit (ii)fracture point (1+2)
+A: Ans: MARCH 2024
+
+### c08q03 (pdf q3) tags=['March 2023']
+Q: Explain Young’s modulus, write its unit. (3)
+A: Ans: Ratio of longitudinal stress to longitudinal strain is called Young’s modulus. Y = 𝐿𝑜𝑛𝑔𝑖𝑡𝑢𝑑𝑛𝑎𝑙 𝑆𝑡𝑟𝑒𝑠𝑠 𝐿𝑜𝑛𝑔𝑖𝑡𝑢𝑑𝑛𝑎𝑙 𝑆𝑡𝑟𝑎𝑖𝑛 = 𝐹/𝐴 ∆𝐿/𝐿 = 𝐹𝐿 𝐴∆𝐿 = 𝑚𝑔𝐿 𝜋𝑟2∆𝐿 Unit : 𝑁 𝑚2 or Pascal MARCH 2023
+
+### c08q04 (pdf q4) tags=[]
+Q: True or False : Elastomers do not obey Hooke’s law. (1)
+A: Ans: True
+
+### c08q05 (pdf q5) tags=['June 2022']
+Q: (a)Which type of elasticity is involved in stretching a wire ? (b)Steel is more elastic than rubber.Why? (c)If the bulk modulus of water is 2 x 109 Nm-2, find its compressibility. (1 + 1 + 1)
+A: Ans: (a) Young’s modulus or any explanation about elasticity (b) For a given stress strain is less for steel (c)Compressibility = 1 𝐵𝑢𝑙𝑘 𝑀𝑜𝑑𝑢𝑙𝑢𝑠 = 1 2×109= .5 × 10−9 JUNE 2022
+
+### c08q06 (pdf q6) tags=[]
+Q: Stress-strain curve of steel wire is shown below. From the plot, identify the following : (2) JAN 2022
+A: 
+
+### c08q07 (pdf q7) tags=[]
+Q: Define the terms : (i) tensile stress and (ii) longitudinal strain. (2)
+A: ANS: (i) Tensile stress is the ratio of force to area (ii)Definition of longitudinal strain
+
+### c08q08 (pdf q8) tags=[]
+Q: Draw a typical stress – strain curve for a metal and mark the proportional limit. (2)
+A: Ans: Draw the curve and mark the proportional limit SAY 2023
+
+### c08q09 (pdf q9) tags=[]
+Q: Reciprocal of Bulk modulus is --------- (1)
+A: Ans: Compressibility
+
+### c08q10 (pdf q10) tags=[]
+Q: Stress-strain graph for two materials is shown below : (a)State the law which relates stress with strain (b)Which of the materials has greater Young’s Modulus, A or B ? (1+1)
+A: Ans: (a)Within elastic limit, stress is directly proportional to strain. (b) A SAY 2022
+
+### c08q11 (pdf q11) tags=[]
+Q: State Hookes Law (1)
+A: Ans:Hookes law states that stress is directly proportional to strain within elastic limit
+
+### c08q12 (pdf q12) tags=[]
+Q: Two wires of diameter .25 cm one made of steel and the other made of brass are loaded as shown in the figure.The unloaded length of steel wire is 1.5 m and that of brass wire is 1 m .Compute the elongations of steel and brass wire (3)
+A: Ans: SAY 2021 A typical stress-strain curve for a metal is given below.
+
+### c08q13 (pdf q13) tags=[]
+Q: What is denoted by the points A and B. (2)
+A: Ans: A – Proportional limit B – Yield point
+
+
+## CH 9
+ch09-t01 | HIGH | marks 1–4 | years [2018, 2019, 2022, 2023] | Bernoulli's principle: state and prove; speed of efflux; Torricelli's law.
+ch09-t02 | HIGH | marks 1–2½ | years [2019, 2020, 2022, 2023] | Viscosity and terminal velocity: definition, expression, numerical, raindrops.
+ch09-t03 | MEDIUM | marks 1–3 | years [2018, 2022, 2023] | Surface tension: excess pressure inside a drop, spherical drops, effect of temperature.
+ch09-t04 | MEDIUM | marks 1–3 | years [2020, 2022, 2025] | State Pascal's law; hydraulic lift and mechanical advantage.
+ch09-t05 | MEDIUM | marks 1–3 | years [2020, 2023] | Derive an expression for the rise of a liquid in a capillary tube.
+ch09-t06 | SINGLE | marks 2 | years [2019] | What is the difference between streamline flow and turbulent flow?
+ch09-t07 | SINGLE | marks 1 | years [2023] | Due to capillary action water rises inside a glass tube. The angle of contact is (Acute / Obtuse / 90 deg / Zero)
+ch09-t08 | SINGLE | marks 1 | years [2025] | Three vessels A, B, C of different shapes with liquid up to the same height. This phenomenon is an illustration of _____.
+ch09-t09 | SINGLE | marks 1 | years [2025] | Excess pressure at depth below the surface of a liquid open to the atmosphere is called _____.
+ch09-t10 | NUMERICAL | marks 2 | years [2019] | Terminal velocity of a copper ball of radius 2 mm falling through a tank of oil at 20 C is 6.5 cm/s. Compute the viscosity of the oil. Density of oil 1.5x10^3, copper 8.9x10^3 kg/m^3.
+ch09-t11 | NUMERICAL | marks 2 | years [2020] | A car of mass 1350 kg is placed in a hydraulic lift. Small piston radius 5 cm, large piston radius 15 cm. Calculate the force on the small piston to lift the car (g = 9.8).
+ch09-t12 | NUMERICAL | marks 2 | years [2025] | Calculate the pressure on a swimmer 10 m below the surface of a lake.
+
+### c09q01 (pdf q1) tags=['March 2025']
+Q: Three vessels A,B and C contain different amounts of liquid are shown in figure. All up to the same height. This phenomenon is an illustration of _________________ (MARCH 2025)
+A: Ans: Hydraustatic paradox
+
+### c09q02 (pdf q2) tags=['March 2025']
+Q: (a) The pressure at depth below the surface of a liquid open to atmosphere is greater than atmospheric pressure. Excess pressure at depth is called ________________ (b)Calculate the pressure on a swimmer 10m below the surface of a lake. (MARCH 2025)
+A: Ans: a) Gauge pressure b) P = Pa + hρg P = (1.013 × 105) + (10 × 103 × 9.8) P = 1.993 × 105Pa
+
+### c09q03 (pdf q3) tags=['March 2025', 'March 2021']
+Q: Hydraulic lift and Hydraulic brakes are applications of a famous law. (a)Name and state the law. (b) Draw the schematic diagram illustrating the principle behind the hydraulic lift and obtain the equation for mechanical advantage. (MARCH 2025) , (MARCH 2021)
+A: Ans: a) Pascal’s law Statement: For a continuous incompressible fluid in equilibrium, the pressure applied at any point is equally transmitted in all directions and in the same amount. b) Pressure on first piston = Pressure on second piston piston 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎 Mechanical advantage 𝐴 𝑎= 𝐹2 𝐹1
+
+### c09q04 (pdf q4) tags=['March 2024']
+Q: The excess pressure inside a soap bubble in air is a) 0 b) 𝑆 𝑅 c) 2𝑆 𝑅 d) 4𝑆 𝑅 ( MARCH 2024)
+A: Ans: 4𝑆 𝑅
+
+### c09q05 (pdf q5) tags=['March 2024']
+Q: Explain the working of hydraulic lift. ( MARCH 2024)
+A: Ans: The pressure on smaller piston = 𝐹1 𝐴1 This pressure is transmitted equally to larger cylinder with a larger piston of larger area A2 producing large upward force F2. The pressure on larger piston = 𝐹2 𝐴2 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎 Thus the applied force has been increased by a factor of 𝐴 𝑎 which is called mechanical advantage of a device.
+
+### c09q06 (pdf q6) tags=['March 2024']
+Q: (a) What is strreamline flow? (b) State Bernoulli’s principle. (c) What is viscous force and explain coefficient of viscosity ( MARCH 2024)
+A: Ans: (a) The flow of fluid is said to be steady, if at any given point, the velocity of each passing fluid particle remains constant in time. (b) Bernoulli’s principle states that, as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume and potential energy per unit volume, remains constant through out its flow. (c) The internal frictional force acts when there is a relative motion between the layers of liquid and this opposing force is called viscous force. F = 6πrηv Coeffiicient of viscosity defined as the ratio of shearing stress to strain rate. η = 𝐹𝑙 𝑣𝐴
+
+### c09q07 (pdf q7) tags=['March 2023']
+Q: (a) A drop of liquid under no external force is always spherical in shape. Why? (b) When a painting brush dipped in water, its hairs cling together. Why? (MARCH 2023)
+A: Ans: (a)Due to surface tension, liquid appers spherical in shape because out of different shapes with constant volume, spherical shape has least surface area. (b) Due to the presence of the free liquid surface and surface tension comes in to play.
+
+### c09q08 (pdf q8) tags=['March 2023']
+Q: (a)When a water flowing in a broader pipe enters in to a narrow pipe, its pressure decreases. Do you agree with this statement? Explain? (b) Define coefficient of viscosity. (MARCH 2023)
+A: Ans: (a)Yes. When a water flowing in a broader pipe enters in to a narrow pipe, its velocity increases and pressure decreases. According to Bernoulli’s principle, when velocity of flow increases, pressure decreases. (b) Coeffiicient of viscosity for a fluid is defined as the ratio of shearing stress to strain rate. η = 𝐹𝑙 𝑣𝐴
+
+### c09q09 (pdf q9) tags=['March 2023']
+Q: Due to capillary action, water will rise inside ta glass tube. a) The angle of contact in this case is __________________ (i) Acute (ii) Obtuse (iii) 900 (iv) Zero b)Obtain an expression for rise of the liquid in the tube. c) Water rises to different heights in glass tubes of different radii. Give reason. (MARCH 2023)
+A: Ans: (a) (i) Acute (For pure water and glass(with out grease), angle of contact is zero) (b) Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent. (c) capillary ascent h α 1 𝑟 As radius of capillary tube increases, capillary rise decreases.
+
+### c09q10 (pdf q10) tags=['Improvement 2023']
+Q: The excess pressure inside a liquid drop is_______________ (IMROVEMENT 2023)
+A: Ans: 2𝑆 𝑅
+
+### c09q11 (pdf q11) tags=['Improvement 2023']
+Q: State Bernoulli’s principle. (IMROVEMENT 2023)
+A: Ans: Bernoulli’s principle states that, as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume and potential energy per unit volume, remains constant through out its flow.
+
+### c09q12 (pdf q12) tags=['Improvement 2023']
+Q: When a narrow tube is dipped in water, water rises in the tube to a height ‘h’. (a) Name the phenomenon. (b) Arrive at an expression for capillary rise ‘h’ in the tube. (c) Will the water overflow, if the tube is cut at level ‘A’? Justify your answer ( IMROVEMENT 2023)
+A: Ans:(a) Capillary rise/ Capillarity (b) Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent. c) Water will not overflow. The radius of the liquid surface increases (flattens) to balance the pressure, and the liquid remains at the top of the cut edge. The product of radius of the liquid meniscus and the height of the liquid remains a constant.
+
+### c09q13 (pdf q13) tags=['March 2022']
+Q: When temperature of a liquid increases, its surface tension_______________ (increases, decreases, remains the same) ( MARCH 2022)
+A: Ans: decreases
+
+### c09q14 (pdf q14) tags=['March 2022']
+Q: a) State Pascal’s Law. b) The schematic diagram of a hydraulic lift is shown in figure. Using pascal’s law, find the value of F2 in terms of A1 and A2.(A1 and A2 are area of pistons) ( MARCH 2022)
+A: Ans: (a) For a continuous incompressible fluid in equilibrium, the pressure applied at any point is equally transmitted in all directions and in the same amount. (b)The pressure on smaller piston P = 𝐹1 𝐴1 The pressure on larger piston P = 𝐹2 𝐴2 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎
+
+### c09q15 (pdf q15) tags=['March 2022']
+Q: A solid sphere of radius r and density ρ is falling through a viscous medium of density σ and coefficient of viscosity η. (a) What are the different forces acting on the body. (b) Derive an expression for terminal velocity? ( MARCH 2022)
+A: Ans: (a) i) gravitational force mg = Vρg acting downwards ii) Buoyant force(upthrust) mg = Vσg acting upwards iii) Viscous force F = 6πrηV acting upwards (b) gravitational force = Buoyant force +Viscous force F mg = Vσg + 6πrηVt Vρg = Vσg + 6πrηVt Vt = 𝑉𝜌𝑔−𝑉𝜎𝑔 6𝜋𝑟𝜂 = (4 3)𝜋𝑟3(𝜌−𝜎)𝑔 6𝜋𝑟𝜂 Vt = 2 9𝜂𝑟2(𝜌−𝜎)𝑔 This is the equation for terminal velocity.
+
+### c09q16 (pdf q16) tags=['March 2021', 'March 2022', 'Improvement 2022']
+Q: The flow of an ideal fluid in a pipe of varying area of cross section is shown below. (a) State and prove Bernoulli’s principle. (IMPROVEMENT 2022), (MARCH 2021) (b) Write any characteristics of a fluid that obey Bernoulli’s principle. ( MARCH 2022)
+A: Ans: (a) Statement: Bernoulli’s principle states that, as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume and potential energy per unit volume, remains constant through out its flow. 𝑃+ 1 2 𝜌𝑣2 + 𝜌𝑔ℎ= constant Proof: Consider the flow of an ideal fluid in a pipe of varying cross section from region 1 to region 2, as shown in figure. The fluid in two regions is displaced a length of V1 Δt and V2 Δt in time Δt. Work done on the fluid at left end BC = P1 ΔV Work done on the fluid at end DE = - P2 ΔV The total work done on the fluid is W = W1 + W2 = P1 ΔV - P2 ΔV A part of this work goes into change in kinetic energy of fluid and a part goes in to change in gravitational potential energy. W1 + W2 = ΔK.E + ΔP.E 𝑃1𝛥𝑉−𝑃2𝛥𝑉= ( 1 2 𝑚𝑣2 2 − 1 2 𝑚𝑣1 2) + (𝑚𝑔ℎ2 −𝑚𝑔ℎ1) Divide each term by ΔV, 𝑃1 −𝑃2 = ( 1 2 𝜌𝑣2 2 − 1 2 𝜌𝑣1 2) + (𝜌𝑔ℎ2 −𝜌𝑔ℎ1) (m = ρ ΔV) 𝑃1 −𝑃2 = 1 2 𝜌𝑣2 2 − 1 2 𝜌𝑣1 2 + 𝜌𝑔ℎ2 −𝜌𝑔ℎ1 𝑃1 + 1 2 𝜌𝑣1 2 + 𝜌𝑔ℎ1 = 𝑃2 + 1 2 𝜌𝑣2 2 + 𝜌𝑔ℎ2 𝑃+ 1 2 𝜌𝑣2 + 𝜌𝑔ℎ= constant . This is Bernoulli’s principle. (b) (i)Non – viscous fluid. (ii) Incompressible fluid. (iii) Steady flow/ Streamline flow
+
+### c09q17 (pdf q17) tags=['Improvement 2022']
+Q: Principle of Hydraulic lift is ____________ (IMPROVEMENT 2022)
+A: Ans: Pascal’s law
+
+### c09q18 (pdf q18) tags=['Improvement 2022']
+Q: Define angle of contact?
+A: Ans: Angle of contact (θ) is the angle between tangent to the liquid surface at the point of contact and solid surface inside the liquid. (IMPROVEMENT 2022)
+
+### c09q19 (pdf q19) tags=['Improvement 2022']
+Q: Derive the expression for capillary height. (IMPROVEMENT 2022)
+A: Ans: Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent.
+
+
+## CH 10
+ch10-t01 | MEDIUM | marks 1 | years [2019, 2022, 2025] | Newton's law of cooling: statement, graph, limitation; cooling-time problems.
+ch10-t02 | MEDIUM | marks 1–2 | years [2020, 2022, 2023] | Modes of heat transfer: sea breeze, blackened vessels, fastest mode.
+ch10-t03 | MEDIUM | marks 1 | years [2019, 2025] | Name the substance with the highest specific heat capacity.
+ch10-t04 | SINGLE | marks 1 | years [2018] | Write the equation for coefficient of linear expansion.
+ch10-t05 | SINGLE | marks 2 | years [2018] | Show that the coefficient of volume expansion is thrice its coefficient of linear expansion.
+ch10-t06 | SINGLE | marks 1 | years [2018] | The absolute zero is ......... (-273.15 C, -273.15 K, -273.15 F, 0 C)
+ch10-t07 | SINGLE | marks 1 | years [2023] | The change of state from liquid to solid is called _________.
+ch10-t08 | NUMERICAL | marks 2–3 | years [2019, 2022] | Newton's law of cooling: statement, graph, limitation; cooling-time problems.
+
+### c10q01 (pdf q1) tags=[]
+Q: Name the substance which has the highest specific heat capacity.(1)
+A: Ans:water
+
+### c10q02 (pdf q2) tags=['2024 March']
+Q: a) State Newton's law of cooling. b) Draw the graph showing the cooling of hot water with time. c)Specify the drawback of Newton's law of cooling. (1+1+1)
+A: Ans: a)The rate of loss of heat of a body is directly proportional to the temperature difference between the body and its surroundings. b) c)Temperature difference should be small 2024 March
+
+### c10q03 (pdf q3) tags=[]
+Q: Explain anomalous behaviour of water related to thermal expansion.(2)
+A: Ans: Most substances expand when heated and contract when cooled. However, water behaves differently between 0°C and 4°C. When water is heated from 0°C to 4°C, it contracts instead of expanding, and When cooled from 4°C to 0°C, it expands instead of contracting. Thus water has maximum density at 4°C.
+
+### c10q04 (pdf q4) tags=['2023 March']
+Q: State Newton's law of cooling.(2)
+A: Ans: The rate of loss of heat of a body is directly proportional to the temperature difference between the body and its surroundings. 2023 MARCH
+
+### c10q05 (pdf q5) tags=[]
+Q: The change of state from liquid to solid is called ……(1)
+A: Ans: Fusion or Freezing or Solidification
+
+### c10q06 (pdf q6) tags=[]
+Q: The modes of heat transfer is shown below.Identify A and B.(2)
+A: Ans: A- conduction B-convection 2022
+
+### c10q07 (pdf q7) tags=[]
+Q: a) Among the various modes of heat transfer which one is fastest. b) A pan filled with hot water cools from 94°C to 86°C in 2 minutes, when the room temperature is at 20°C. How long will it take to cool from 71°C to 69°C (1+2)
+A: Ans: a)Radiation b) The average temperature of 94 °C and 86 °C is 90 °C, which is 70 °C above the room temperature. Under these conditions the pan cools 8 °C in 2 minutes. 𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝑡𝑒𝑚𝑝𝑒𝑟𝑎𝑡𝑢𝑟𝑒 𝑇𝑖𝑚𝑒 = 𝐾∆𝑇 8°𝐶 2 𝑚𝑖𝑛 = K (70°C) ……..(1) The average of 69 °C and 71 °C is 70 °C, which is 50 °C above room temperature. K is the same for this situation as for the original. 2 °𝐶 𝑇𝑖𝑚𝑒 = K (50°C) ……..(2) (1) (2) => 8°𝐶/2 𝑚𝑖𝑛 2 °𝐶/𝑡𝑖𝑚𝑒 = 𝐾 (70°𝐶) 𝐾 (50°𝐶) Time = 0.7 min = 42 s 2021
+
+### c10q08 (pdf q8) tags=[]
+Q: a) What is the difference between latent heat of fusion and latent heat of vaporization? b) Why burns from steam are usually more serious than those from boiling water.(3+1)
+A: Ans: a)Latent heat of fusion- It is the heat required to convert one kilogram of a solid into liquid at its melting point without change in temperature. Latent heat of vaporization- It is the heat required to convert one kilogram of a liquid into vapour at its boiling point without change in temperature. b) The heat content of water vapour is more than that of the same amount of boiling water. 2023 IMP
+
+### c10q09 (pdf q9) tags=[]
+Q: At what temperature does water have maximum density and minimum volume?(1)
+A: Ans: 4°C
+
+### c10q10 (pdf q10) tags=[]
+Q: Heat is transferred from one place to another due to temperature difference. a) What is convection? b) How does sea breeze occur, explain?(1+2)
+A: Ans: a)It is the mode of transfer of heat in liquids and gases by the actual movement of their particles from one place to another. b)During day time land heats up faster than the sea. The air above the land becomes hot and rises. Cooler air from the sea moves towards the land. This movement of cool air from the sea to the land is called sea breeze. 2022 IMP
+
+### c10q11 (pdf q11) tags=[]
+Q: What is sublimation(1)
+A: Ans: Sublimation is the process of transition of solid state to vapour state without passing through the liquid state.
+
+### c10q12 (pdf q12) tags=[]
+Q: Why do metal utensils have wooden handles (2)
+A: Ans: Metal utensils have wooden handles because wood has very low thermal conductivity. So heat does not easily pass through the wooden handle, and we can hold the utensil without burning our hands. 2021 IMP
+
+### c10q13 (pdf q13) tags=[]
+Q: A transition of matter from any one state to another is called a change of state. a) The temperature at which the solid and the liquid states of a substance are in thermal equilibrium is called its ….. b)“The value of latent heat of a substance depends on its pressure.” State whether the statement is true or false. c) 0.3 kg of ice melts completely by absorbing 105J of heat. Calculate heat of fusion of ice.(1+1+2)
+A: Ans: a)Melting point b)True c)m= 0.3Kg Q = 105J Q = mL L= Q/m = 105𝐽 𝑂.3 𝐾𝑔 = 3.33×𝟏𝟎𝟓J/Kg
+
+
+## CH 11
+ch11-t01 | HIGH | marks 1–2 | years [2018, 2019, 2020, 2025] | Carnot cycle: name the four processes / draw the P-V diagram.
+ch11-t02 | MEDIUM | marks 1 | years [2018, 2020, 2022] | Efficiency of a Carnot / heat engine: expression and problems.
+ch11-t03 | MEDIUM | marks 1–3 | years [2020, 2022, 2023] | Derive an expression for the work done in an isothermal process.
+ch11-t04 | MEDIUM | marks 1–2 | years [2018, 2022] | Refrigerator / heat engine: block diagram and coefficient of performance.
+ch11-t05 | SINGLE | marks 2 | years [2019] | Derive the relation Cp - Cv = R where Cp and Cv are molar specific heat capacities at constant pressure and volume.
+ch11-t06 | SINGLE | marks 1 | years [2019] | Can a Carnot engine work if its sink and source are interchanged? Explain.
+ch11-t07 | SINGLE | marks 1 | years [2020] | What is the work done in an isochoric process?
+ch11-t08 | SINGLE | marks 1 | years [2023] | State First law of thermodynamics.
+ch11-t09 | SINGLE | marks 2 | years [2025] | Match: isothermal - temperature constant; adiabatic - no heat transfer; isochoric - volume constant; isobaric - pressure constant. (1/2 each)
+ch11-t10 | NUMERICAL | marks 1–2 | years [2018, 2022] | Efficiency of a Carnot / heat engine: expression and problems.
+
+### c11q01 (pdf q1) tags=[]
+Q: Match the columns A & B (2)
+A: Ans: A B 1 Isothermal process Temperature constant 2 Adiabatic process No heat transfer 3 Isochoric process Volume constant 4 Isobaric process Pressure constant
+
+### c11q02 (pdf q2) tags=['2024 March']
+Q: Sadi Carnot, the scientist arrived at a cycle of processes to be adopted to achieve the maximum efficiency of a heat engine. (a) Name the processes in the Carnot cycle. (b) Draw P-V diagram of Carnot cycle for a heat engine with an ideal gas as the work (2+1)
+A: Ans:(a) Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression (b) 2024 MARCH EXAM
+
+### c11q03 (pdf q3) tags=[]
+Q: ”The heat given to a system is used to increase the internal energy and doing external work”. This is (a) Zeroth law in thermodynamics (b) First law in thermodynamics A B 1 Isothermal process Volume constant 2 Adiabatic process Temperature constant 3 Isochoric process No heat transfer 4 Isobaric process Pressure constant (c) Second law in thermodynamics (d) Newton’s third in motion (1)
+A: Ans: First law in thermodynamics
+
+### c11q04 (pdf q4) tags=['2023 March']
+Q: (a) What are isothermal and adiabatic processes ? (b) Derive the expression for work done in an isothermal process (2+2)
+A: Ans: (a) A process in which the temperature of the system is kept fixed throughout is called an isothermal process (PV = a constant). A process in which there is no transfer of heat between the system and surroundings is called an isothermal process (ΔQ = 0 or P𝑉ɣ = a constant) (b) 𝑊= ∫ 𝑉2 𝑉1 𝑃𝑑𝑉 Substitute 𝑃= 𝜇𝑅𝑇 𝑉 Hence 𝑊= ∫ 𝑉2 𝑉1 𝜇𝑅𝑇 𝑉𝑑𝑉= 𝜇𝑅𝑇∫ 𝑉2 𝑉1 1 𝑉𝑑𝑉= 𝜇𝑅𝑇[𝑙𝑛 𝑉]𝑉1 𝑉2 = 𝜇𝑅𝑇 𝑙𝑛 [ 𝑉2 𝑉1] 2023 MARCH EXAM
+
+### c11q05 (pdf q5) tags=['2023 Improvement']
+Q: (a) State first law of thermodynamics. (b) One mole of an ideal gas expands from volume 𝑉1 to 𝑉2 at a constant temperature T. Derive an expression for the work done. (1+2)
+A: Ans: (a) The heat absorbed by the gas is equal to the sum of change in internal energy and the work on the environment (ΔQ = ΔU+ΔW). (b) Refer Question-4(b). 2023 IMPROVEMENT EXAM
+
+### c11q06 (pdf q6) tags=[]
+Q: Thermodynamic variable whose value is equal for two systems in thermal equilibrium is called (1)
+A: Ans: Temperature
+
+### c11q07 (pdf q7) tags=['2022 June']
+Q: Thermodynamic state variables are of two kinds, extensive and intensive : (a)Which of the following is extensive ? (i) Pressure (ii) Temperature (iii) Density (iv) Mass (b) Explain Carnot cycle. (c) What is the difference between isothermal and adiabatic processes? (1+2+1)
+A: Ans: (a) Mass (b) Carnot cycle consist of four operations- Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression Or Draw figure of question No-2(b) (c) Refer Question-4(a). 2022 JUNE EXAM
+
+### c11q08 (pdf q8) tags=['2022 Improvement']
+Q: Write the equation of an isothermal process. (1+3+1) (b) Obtain an expression for work done in an isothermal process. (c) A carnot engine operates between the temperature 398 K and 293 K. Find its efficiency.
+A: Ans: (a) PV = a constant or PV = μRT (b) Refer Question-4(b). (c) 𝜂= 1 − 𝑇2 𝑇1 = 1 − 293 398 = 0.264 𝑜𝑟 26.4% 2022 IMPROVEMENT EXAM
+
+### c11q09 (pdf q9) tags=['2021 September']
+Q: Carnot engine is an ideal heat engine. Explain Carnot cycle. (4)
+A: Ans: Carnot cycle consist of four operations- Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression Draw figure of Question-4(b) with above four operations 2021 SEPTEMBER EXAM
+
+### c11q10 (pdf q10) tags=[]
+Q: What is the difference between isobaric process and isochoric process? (1+1)
+A: Ans: Isobaric process - Pressure is constant during a thermodynamic process or W = P∆V ≠ 0 Isochoric process - Volume is constant during a thermodynamic process or W = P∆V = 0
+
+### c11q11 (pdf q11) tags=['2021 Improvement']
+Q: State first law of thermodynamics. (2)
+A: Ans:Refer Question-5(a). 2021 IMPROVEMENT EXAM
+
+### c11q12 (pdf q12) tags=[]
+Q: Derive an equation for the work done in an isothermal process. (2)
+A: Ans: Refer Question-4(b).
+
+### c11q13 (pdf q13) tags=[]
+Q: Draw the schematic diagram of a heat engine. (2)
+A: Ans:
+
+
+## CH 12
+ch12-t01 | MEDIUM | marks 1–2 | years [2018, 2023, 2025] | State the law of equipartition of energy.
+ch12-t02 | MEDIUM | marks 1 | years [2022, 2023, 2025] | Average kinetic energy of a gas molecule and absolute temperature: expression and explanation.
+ch12-t03 | SINGLE | marks 2 | years [2019] | What do you mean by mean free path? Give an equation for mean free path.
+ch12-t04 | SINGLE | marks 3 | years [2020] | Derive an expression for the pressure exerted by an ideal gas based on kinetic theory.
+ch12-t05 | SINGLE | marks 1 | years [2023] | A box contains equal numbers of hydrogen and oxygen molecules. If there is a fine hole on top, which gas will leak rapidly? Why?
+ch12-t06 | NUMERICAL | marks 3 | years [2022] | P = (1/3) n m v^2 (mean square speed). Find the average kinetic energy of a molecule.
+
+### c12q01 (pdf q1) tags=[]
+Q: Write perfect gas equation.
+A: Ans: 𝑃𝑉= 𝑛𝑅𝑇
+
+### c12q02 (pdf q2) tags=['2021 March']
+Q: Using kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is proportional to the absolute temperature of the gas.
+A: Ans: Consider 1 mole of a gas having P,V,T and M as its pressure , volume , temperature and molecular mass respectively. According to kinetic theory of an ideal gas of gas PV = 1 3 𝑀 𝑣2̅̅̅̅ By the ideal gas equation, 𝑃𝑉= 𝑁𝐾𝐵𝑇 So, 1 3 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 Or, 2 3 1 2 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 𝑁𝐾𝐵𝑇 𝐾𝐸̅̅̅̅ = 3 2 NKBT So, 𝐾𝐸̅̅̅̅𝛼 T Thus the average kinetic energy of a molecule is proportional to the absolute temperature of the gas. [2021 MARCH]
+
+### c12q03 (pdf q3) tags=[]
+Q: Equation for the pressure of an ideal gas based on kinetic theory of gas.
+A: Ans: PV = 1 3 𝑀 𝑣2̅̅̅̅
+
+### c12q04 (pdf q4) tags=['2021 Improvement']
+Q: Using kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is proportional to the absolute temperature of the gas.
+A: Ans: refer question 2 [2021 IMPROVEMENT]
+
+### c12q05 (pdf q5) tags=['2022 March']
+Q: The pressure exerted by a gas is given by the equation P = 1 3 nm V2̅̅̅̅ N is the number density of molecules, m is mass of each molecule and V2̅̅̅̅ is the mean of squared speed. Find the average kinetic energy of a molecule.
+A: Ans: According to kinetic theory of an ideal gas of gas PV = 1 3 𝑀 𝑣2̅̅̅̅ By the ideal gas equation, 𝑃𝑉= 𝑁𝐾𝐵𝑇 So, 1 3 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 Or, 2 3 1 2 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 𝑁𝐾𝐵𝑇 𝐾𝐸̅̅̅̅ = 3 2 NKBT [2022 MARCH]
+
+### c12q06 (pdf q6) tags=['2022 Improvement']
+Q: State law of equipartition of energy.
+A: Ans: The law States that “In any dynamical system in thermal equilibrium, the total energy is equally distributed in all possible energy mode, with each mode having an average energy equal to 1 2 KBT”. [2022 Improvement]
+
+### c12q07 (pdf q7) tags=[]
+Q: Kinetic energy of a gas molecule is directly proportional to the ________ of the gas.
+A: Ans: Absolute temperature
+
+### c12q08 (pdf q8) tags=['2023 March']
+Q: a) State the law of equipartition of energy. (b) A box contains an equal number of molecules of hydrogen and oxygen. If there is a fine hole on top of the box, which gas will leak rapidly ?Why ? (c) When gas is heated, its temperature increases. Explain it on the basis of kinetic theory of gases.
+A: Ans: (a) refer question 6 b) average kinetic energy of a molecule is , 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 KBT so, 𝑣2̅̅̅̅ = 3 𝐾𝐵𝑇 𝑀 𝑣𝑟𝑚𝑠 𝛼1 √𝑀 As molecular mass of hydrogen < molecular mass of oxygen Hydrogen will leak rapidly. c) According to the kinetic theory of gases, the temperature of a gas depends on the average kinetic energy of its molecules. When a gas is heated, its molecules gain kinetic energy and move faster. Therefore, the increase in molecular motion results in an increase in temperature. [2023 MARCH]
+
+### c12q09 (pdf q9) tags=['2023 Improvement']
+Q: Write short notes on : (a) Law of Equipartition of energy (b) Mean free path
+A: Ans: (a) refer question 6 b) Mean free path is the average distance travelled by a gas molecules between two successive collision. [2023 Improvement]
+
+### c12q10 (pdf q10) tags=[]
+Q: According to kinetic theory of gas “the collision between gas molecules are elastic” the statement is true/false
+A: Ans: True
+
+### c12q11 (pdf q11) tags=['2024 March']
+Q: Write the cv and cp values of one mole of diatomic gas
+A: Ans: CV = 5 2 𝑅 CP = 7 2 𝑅 [2024 MARCH]
+
+### c12q12 (pdf q12) tags=[]
+Q: write the expression between average kinetic energy of molecule and absolute temperature of the gas
+A: Ans: 𝐾𝐸̅̅̅̅ = 3 2 NKBT
+
+### c12q13 (pdf q13) tags=['2025 March']
+Q: State law of equipartition of energy.
+A: Ans: refer question 6 [2025 MARCH]
+
+
+## CH 13
+ch13-t01 | HIGH | marks 1–3 | years [2018, 2020, 2022, 2023] | Simple pendulum: derive the expression for time period; show the motion is SHM; seconds pendulum.
+ch13-t02 | HIGH | marks 1–4 | years [2018, 2019, 2022, 2025] | Simple harmonic motion: velocity, acceleration, energy, numerical.
+ch13-t03 | MEDIUM | marks 2–3 | years [2019, 2020] | Spring-mass system: derive the time period / show that the motion is SHM.
+ch13-t04 | NUMERICAL | marks 2 | years [2019, 2022] | Simple harmonic motion: velocity, acceleration, energy, numerical.
+ch13-t05 | NUMERICAL | marks 2 | years [2022] | What is seconds pendulum? Find the length of seconds pendulum.
+
+### c13q01 (pdf q1) tags=['March 2025']
+Q: Expression for displacement of particle in Simple Harmonic Motion is x(t) = A cos(ωt + ϕ). Derive the equation for particle’s velocity and it’s acceleration. (2+2) MARCH 2025
+A: Ans:Velocity 𝑣= 𝑑𝑥 𝑑𝑡 = 𝑑 𝑑𝑡(A cos(ωt + ϕ)) = −𝜔𝐴 sin (𝜔𝑡+ ϕ) Acceleration 𝑎= 𝑑𝑣 𝑑𝑡 = 𝑑 𝑑𝑡(−𝜔𝐴sin(𝜔𝑡+ ϕ)) = −𝜔2A cos(ωt + ϕ) = −𝜔2𝑥(𝑡)
+
+### c13q02 (pdf q2) tags=['March 2024']
+Q: The condition for simple harmonic motion is --------------------------- (1) MARCH 2024
+A: Ans:acceleration is proportional to displacement and it is directed towards the mean position 𝑎∝−𝑥 or 𝐹∝−𝑥
+
+### c13q03 (pdf q3) tags=['March 2024']
+Q: Write the expression for kinetic energy and potential energy of a body executing SHM and draw their variations in graph. (3) MARCH 2024
+A: Ans: Kinetic energy 𝐾= 1 2 𝑘𝐴2𝑠𝑖𝑛2(𝜔𝑡+ ϕ) or 𝐾= 1 2 𝑘(𝐴2 −𝑥2) Potential energy 𝑈= 1 2 𝑘𝐴2𝑐𝑜𝑠2(𝜔𝑡+ ϕ) or 𝑈= 1 2 𝑘𝑥2
+
+### c13q04 (pdf q4) tags=['March 2023']
+Q: (a) Derive an expression for time period of oscillation of a Simple Pendulum. (2) (b) Can a pendulum clock show correct time inside a spaceship ? Why ? (1) MARCH 2023
+A: Ans:a) 𝜏 = −L (mg sinθ ) --------------(1) Also τ = I α -----------------(2) From eqn (1) and (2) 𝐼𝛼= −𝐿𝑚𝑔 𝑠𝑖𝑛𝜃 𝛼= − 𝑚𝑔𝐿 𝐼 𝜃 ---------------(3) (since θ is very small, sinθ≈θ) Acceleration of SHM , 𝑎= −𝜔2𝑥 -------------------(4) Comparing eqns (3) and (4) 𝜔2 = 𝑚𝑔𝐿 𝐼 But 𝐼= 𝑚𝐿2 Therefore 𝜔2 = 𝑚𝑔𝐿 𝑚𝐿2 Or 𝜔= √ 𝑔 𝐿 2𝜋𝜈= √ 𝑔 𝐿 𝜈= 1 2𝜋√ 𝑔 𝐿 Or period of simple pendulum 𝑇= 2𝜋√ 𝐿 𝑔 (b) No, a pendulum clock cannot show the correct time inside a spaceship because it depends on gravity. In a satellite the body is in stateof weightlessness and g=0. So the pendulum does not work.
+
+### c13q05 (pdf q5) tags=['Improvement 2023']
+Q: (a) Define Simple Harmonic Motion(SHM) (1) (b) For a SHM time period is T=2s, if the displacement from the mean position is 10cm, calculate the instantaneous acceleration. (2) IMPROVEMENT 2023
+A: Ans: (a)A motion is said to be simple harmonic if the acceleration is proportional to displacement from mean position and it is directed towards the mean position. 𝑎∝−𝑥 (b) 𝜔= 2𝜋 𝑇= 2×3.14 2 = 3.14 𝑎= −𝜔2𝑥 = −3.142 × 10 × 10−2 = -0.986m/s2
+
+### c13q06 (pdf q6) tags=['Hse 2022']
+Q: The displacement of a particle executing SHM is, 𝑦 = 𝐴 𝑠𝑖𝑛 𝜔𝑡 𝐴 → 𝑎𝑚𝑝𝑙𝑖𝑡𝑢𝑑𝑒 𝜔→ 𝑎𝑛𝑔𝑢𝑙𝑎𝑟 𝑓𝑟𝑒𝑞𝑢𝑒𝑛𝑐𝑦 (a) Draw the variation of velocity of the particle with time. (1) (b) A 2 kg body performs SHM of amplitude 20 cm and the restoring force acting at that position is 50 N. Find the acceleration and kinetic energy of the particle when the displacement is 10 cm. (2)
+A: Ans:a) HSE 2022 (b) Given A= 20cm, mass m=2Kg, F=50N, x=10cm 𝑘= 𝐹 𝐴= 50 20×10−2 = 2.5 × 102𝑁/𝑚 𝜔= √𝑘 𝑚= √2.5×102 2 = 11.2 𝑟𝑎𝑑/𝑠 𝑎= −𝜔2𝑥= −11.22 × 10 × 10−2 = 12.5 𝑚 𝑠2 𝐾𝐸= 1 2 𝑚𝜔2(𝐴2 −𝑥2) = 1 2 × 2 × 11.22 × [(20 × 10−2)2 −(10 × 10−2)2] = 3.76𝐽
+
+### c13q07 (pdf q7) tags=['Hse 2022']
+Q: (a) Show that the oscillations produced in a simple pendulum are simple harmonic. (2) (b) Write an expression for time period of oscillation. (1) (c) What is seconds pendulum ? Find the length of seconds pendulum. (2) HSE 2022
+A: Ans: (a) 𝐹= −𝑚𝑔𝑠𝑖𝑛𝜃 𝑚𝑎= −𝑚𝑔 𝑠𝑖𝑛𝜃 𝑎= −𝑔𝜃= − 𝑔 𝑙𝑥 So 𝑎∝−𝑥. So the oscillations are simple harmonic. (b) 𝑇= 2𝜋√ 𝐿 𝑔 (c) it is a pendulum whose time period is 2 seconds. Its length is 1m.
+
+### c13q08 (pdf q8) tags=['Improvement 2022']
+Q: (a) Derive the expression for period of oscillation of a simple pendulum. (4) (b) What is the length of second pendulum ? (1) Improvement 2022
+A: Ans: (a) Refer answer 4(a) (b) Refer answer 7(c)
+
+### c13q09 (pdf q9) tags=['Hse 2021']
+Q: Derive an expression for period of a simple pendulum (4) HSE 2021
+A: Ans: Refer answer 4(a)
+
+### c13q10 (pdf q10) tags=['Improvement 2021']
+Q: (a) The displacement – time relation of a simple harmonic motion is shown below. Draw a graph showing the corresponding velocity – time relation. (2) (b) What is the length of a simple pendulum, which ticks seconds if value of acceleration due to gravity at the place is 9.8 ms–2 ? (2) IMPROVEMENT 2021
+A: Ans: (a) (b) T=2s 𝑇2 = 4𝜋2 𝑙 𝑔 𝑙= 𝑔𝑇2 4𝜋2 = 9.8×4 4×3.142 = 1𝑚
+
+
+## CH 14
+ch14-t01 | MEDIUM | marks 1 | years [2018, 2020, 2025] | Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.
+ch14-t02 | MEDIUM | marks 1–3 | years [2019, 2022, 2023] | Stationary waves: nodes, harmonics in strings and closed pipes, resonance column.
+ch14-t03 | SINGLE | marks 1 | years [2023] | Most fundamental property of wave is (Temperature / Pressure / Frequency / Wavelength)
+ch14-t04 | NUMERICAL | marks 1–2 | years [2018, 2025] | Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.
+ch14-t05 | NUMERICAL | marks 2 | years [2020] | A wire 0.72 m long has a mass of 5x10^-3 kg. If under tension of 60 N, what is the speed of transverse waves on the wire?
+
+### c14q01 (pdf q1) tags=['2024 March']
+Q: A transverse harmonic wave on a string is described by y(x,t) = 3.0sin(36t+0.018x+π/4) Where a and y are in cm and t in s. (a)Is this travelling wave or a stationary wave? (b)If it is travelling, what is it’s speed ? (c) what is it’s frequency ? (d) what is the initial phase at the origin ? (1+1+1+1)
+A: Ans: (a) Travelling wave (b) General equations, y = A sin (𝜔t + kx + ɸ ) Comparing with Y(x,t) = 3 sin (36t + 0.018x + 𝜋 4 ) Speed of the wawe = 𝜔 𝐾 = 36 0.018 =2000cm/s=20m/s (c) 𝜔 = 2πf =36 Frequency, f = 𝜔 2𝜋= 36 2𝜋 =5.73Hz (d) ɸ = 𝜋 4 2024 MARCH
+
+### c14q02 (pdf q2) tags=[]
+Q: What are beats ? 1
+A: Ans..The waxing and waning of intensity of sound due to the interference of two sound waves of close frequencies
+
+### c14q03 (pdf q3) tags=['2023 March']
+Q: Explain the speed of longitudinal wave and write the value of speed of sound at 00C After Laplace correction.
+A: Ans. 3 Speed of longitudinal wave is , V=√ 𝐸 𝜌 = √ 𝑌 𝜌 = √ 𝐵 𝜌 =√ 𝑟𝑃 𝜌 V = 331m𝑠−1 or 331.3m 𝑠−1 2023 MARCH
+
+### c14q04 (pdf q4) tags=['2023 March']
+Q: Most fundamental property of wave is (a) Temperature (b) Pressure (c ) Frequency (d) Wavelength 1
+A: Ans : Frequency 2023 MARCH
+
+### c14q05 (pdf q5) tags=[]
+Q: (a) A string is stretched between two fixed supports and a note of sound is heard when it is plucked at its middle point. (i) How standing waves are produced ? 1 (ii) Derive an expression for the frequency of sound produced by the first two modes of vibration. 2 (b) Where will a man hear a louder sound in the case of stationary wave (node or anti node) ?
+A: Ans : 1 (a) (i) Superposition of incident and its own reflected wave in the string produces standingwave (ii) First mode L = 𝜆 2 For First mode L = 𝜆 2 𝜆 = 2L 𝑣1= 𝑉 𝜆 = 𝑉 2𝐿 Second mode L = 2 𝜆 2 For Second mode L = 2 𝜆 2 𝜆= 2𝐿 2 𝑣2= 𝑉 𝜆 = 𝑉 2𝐿 2 = 2𝑉 2𝐿 = 2𝑣1 (b) Antinode 2023 (IMP)
+
+### c14q06 (pdf q6) tags=['2022 Improvement']
+Q: (a) A transverse harmonic wave is described by Y=3.0 Sin(0.018x+36t), where x and y are in cm. The amplitude of tis wave is…………………………………………………. 1 (b)The figure below Shows the fundamental mode or first harmonic in a stretched string when a standing wave is formed in the string Draw the figure that shows the second harmonic in the string. If L is the length of string and v is the speed of the wave in the string, what are the equations of first and second harmonic frequencies ?
+A: Ans : 3 (a) Amplitude = 3cm 1 L = 2 𝜆 2 For first harmonics, frequency 𝑣1 = 𝑉 2𝐿 (b )For second harmonics frequency 𝑣2 = 2 𝑣1 = 2( 𝑉 2𝐿) = 𝑉 𝐿 2022 IMPROVEMENT
+
+### c14q07 (pdf q7) tags=[]
+Q: Write the equation for a speed of a transverse wave on a stretched string.
+A: Ans : V = √ 𝑇 𝜇 T – Tension on string. 𝞵 - Leniar mass density 2
+
+### c14q08 (pdf q8) tags=['2022 June']
+Q: Find equations of the first, second and third harmonics of standing waves formed in an open pipe and show that 𝑣1 : 𝑣2 : 𝑣3 = 1 : 2 : 3. L = 𝜆 2 𝜆 = 2L 𝑣 = 𝑉 𝜆 = 𝑉 2𝐿 = 𝑣1, (fundamental frequency) L = 2𝜆 2 , 𝜆= 2𝐿 2 𝑣2 = 𝑉 𝜆 = 𝑉 2𝐿 2 = 2𝑉 2𝐿 = 2𝑣1 L = 3( 𝜆 2) , 𝜆= 2𝐿 3 𝑣3 = 𝑉 𝜆 = 𝑉 2𝐿 3 = 3( 𝑉 2𝐿) = 3 𝑣1 𝑣1: 𝑣2: 𝑣3=1:2:3 2022 JUNE
+A: 
+
+### c14q09 (pdf q9) tags=[]
+Q: In the case of stationary waves, the displacement of a particle at positions of node is ________.
+A: Ans : Zero
+
+### c14q10 (pdf q10) tags=['2021 September']
+Q: (a) Draw the pattern of waveforms of the first two harmonics in a closed pipe. (b) Show that in a closed pipe, the frequencies of first two harmonics are in the ratio 1 : 3.
+A: Ans : (a) ( b) L = 𝜆 4 𝜆 = 4L L =3( 𝜆 4 ) , 𝜆= 3𝐿 3 𝑣 = 𝑉 𝜆 = 𝑉 4𝐿 = 𝑣1 𝑣2 = 𝑉 𝜆 = 𝑉 4𝐿 3 =3( 𝑉 4𝐿 )= 3 𝑣1 , fundamental frequency Ratio 𝑣1 : 𝑣2 =1:3 2021 SEPTEMBER
+
+### c14q11 (pdf q11) tags=[]
+Q: A wave travelling along a string is described by, y(x, t) = 0.005 sin (80.0 x – 3.0 t), in which the numerical constants are in SI units. Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave.
+A: Ans : Given y(x, t )=0.005 sin (80 x-3.0t ) We have Std eqn, y( x, t)= A sin( kx-𝜔 t) Comparing two equations, (a ) Amplitude, A=0.005m (b ) K=80, wavelength 𝜆= 2𝜋 𝐾 = 2𝜋 80 =0.0785m (c ) 𝜔 =3 , Period T = 2𝜋 𝑤 = 2𝜋 3 =2.09 sec Frequency f == 1 𝑇 = 3 2𝜋 = 1 2.09 =0.478Hz CREDITS: 1.SITARA V , Calicut Girls Hss 2.AFSAL KP,,Chakkalakkal Hss , Madavoor 3.SABIRA M, GHSS Beypore 4.ARCHANA N , Thiruvangoor Hss , Koyilandy 5.SHAMEEHA.K, GHSS Kottapuram 6.SEEMA PUTHUSSERI.,MM Hss Parappil 7.BINDU M, GHSS Kayanna 8.DR. SUJITH P, GHSS Vazhakkad 9.SABITHA EJDT Islam HSS , Kozhikode 10.SHINI C,GHSS Kakkodi. 11.DAYANA KURIAKOSE ,GHSS Narikkuni
+
+### c14q12 (pdf q12) tags=[]
+Q: SREESHAIJU, GVHSS Koyilandi 13 SUMITH P, S K Pottekkat Memorial Govt. Vocational & Higher Secondary School .
+A: 
+

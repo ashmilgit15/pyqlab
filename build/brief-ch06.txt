@@ -1,0 +1,85 @@
+﻿=== CH 6: 10 topics, 15 raw questions ===
+
+-- TOPICS --
+ch06-t01 | HIGH   | marks 1–2   | years [2019, 2020, 2022, 2023]
+    Moment of inertia: concept, factors affecting it, rod / ring / disc, radius of gyration.
+ch06-t02 | HIGH   | marks 1–2   | years [2018, 2020, 2022, 2023]
+    Law of conservation of angular momentum: statement and applications (swivel chair, ballet dancer, shrinking earth).
+ch06-t03 | MEDIUM | marks 2     | years [2020, 2022, 2023]
+    Derive the relation between torque and angular momentum (τ = dL/dt).
+ch06-t04 | MEDIUM | marks 1–2   | years [2019, 2020, 2025]
+    Angular velocity: same for all particles of a rigid body in rotation; relation v = rω; scalar or vector.
+ch06-t05 | MEDIUM | marks 1     | years [2019, 2025]
+    Rotational kinetic energy of a solid cylinder (mass 20 kg, 100 rad/s, radius 0.25 m).
+ch06-t06 | SINGLE | marks ½     | years [2018]
+    The rate of change of total momentum of a many-particle system is proportional to the ...... on the system (external force / sum of internal forces)
+ch06-t07 | SINGLE | marks 1     | years [2023]
+    The point at which the whole mass of the body is supposed to be concentrated is called ________.
+ch06-t08 | NUMERICAL | marks 2     | years [2019, 2022]
+    Moment of inertia: concept, factors affecting it, rod / ring / disc, radius of gyration.
+ch06-t09 | NUMERICAL | marks 2–3   | years [2019, 2025]
+    Rotational kinetic energy of a solid cylinder (mass 20 kg, 100 rad/s, radius 0.25 m).
+ch06-t10 | NUMERICAL | marks 2     | years [2022]
+    Calculate the duration of a day when Earth shrinks to 1/8th of its initial volume.
+
+-- RAW QUESTIONS --
+#1 [Model 2026] page 22
+  Q: a) Define moment of inertia [MODEL 2026] b) State any two factors on which the moment of inertia of a rigid body depends
+  A: Ans: a) ) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)i) mass of the body ii)position and orientation of body [MODEL 2026]
+
+#2 [] page 22
+  Q: a) The rotational analogue of mass in linear motion is ….. b) Derive the relation between torque and angular momentum
+  A: Ans: a) Moment of inertia b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏
+
+#3 [Model 2025] page 22
+  Q: a) Define moment of inertia [MODEL 2025] b) what are the factors on which the moment of inertia of a rigid body depends
+  A: Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b) i) mass of the body ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis
+
+#4 [March 2025, Model 2025] page 22
+  Q: a)State the law of conservation of angular Momentum [MODEL 2025] b) The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+  A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 [MARCH 2025]
+
+#5 [March 2025] page 23
+  Q: a) In rotation of a rigid body about a fixed axis ,every particle of the body has same……(linear velocity/angular velocity) b) The quantity angular velocity is ……..(scalar/vector)
+  A: Ans: a) Angular velocity b) vector [MARCH 2025]
+
+#6 [] page 23
+  Q: a) Write the expression for kinetic energy of a rotating body b) A solid cylinder of mass 20kg rotates about its axis with angular speed of 100 rad/s. The radius of the cylinder is 0.25m.What is the kinetic energy associated with the rotation of cylinder?
+  A: Ans: a) Rotational KE= 1 2 Iω2 b) I= 1 2 MR2 = 1 2 x 20x (0.25)2 = 0.625 kgm2 Rotational KE= 1 2 Iω2 = 1 2 x 0.625x(100)2 = 3125J
+
+#7 [Model 2024] page 23
+  Q: a) Define moment of inertia of a body [MODEL 2024] b) Which physical quantity is represented by the product of moment of inertia and angular velocity?
+  A: Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)Angular momentum [MODEL 2024]
+
+#8 [March 2024] page 23
+  Q: a) The rotational analogue of mass in linear motion is… b) The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+  A: Ans: a) moment of inertia b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 9,a)state and explain [MARCH 2024] (i) Torque (ii) Angular momentum b) Write the relation between torque and angular momentum Ans: a) (i) When an external force acting on a body has a tendency to rotate the body about an axis ,then the force is said to exert a torque.it is measured as the product of magnitude of force and perpendicular distance between the line of action of the force and axis of rotation ie torque 𝜏 = 𝑟 x 𝐹 (ii) the moment of linear momentum of a particle about an axis is called angular momentum. it is measured as the product of magnitude of linear momentum and perpendicular distance of the particle from the axis of rotation ie angular momentum 𝑙 = 𝑟 x 𝑝 b) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏
+
+#10 [March 2024] page 24
+  Q: The moment of inertia of a disc about an axis passing through The centre and perpendicular toits plane is… [MARCH 2024]
+  A: Ans: I= 1 2 MR2
+
+#11 [Model 2023] page 24
+  Q: a) What is moment of force? [MODEL 2023] b) Under what conditions, the torque due to an applied force is zero ?
+  A: Ana: a) torque or rotating effect of force b) i) when force is applied on origin or axis of rotation ii) when angle between position vector and force is zero or 1800 [MODEL 2023]
+
+#12 [] page 25
+  Q: a) State law of conservation of angular momentum b) What is the torque of the force 𝐹 = (2𝑖̂- 5𝑗̂ +4𝑘̂ ) acting at the point 𝑟 = (3𝑖̂-+3𝑗̂ +3𝑘̂) about the origin
+  A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) 𝜏 = 𝑟 x 𝐹 = 𝑖̂ 𝑗̂ 𝑘̂ 3 3 3 2 -5 4 = 𝑖̂ (12- -15) - 𝑗̂(12-6) + 𝑘̂ (-15-6) = 27𝑖̂- 6𝑗̂ -21𝑘̂
+
+#13 [March 2023] page 25
+  Q: The point at which the whole mass of the body is supposed to be concentrated is called……….
+  A: Ans: centre of mass [MARCH 2023]
+
+#14 [March 2023] page 25
+  Q: What are the factors affecting moment of inertia of an object
+  A: Ans: i) mass of the body [MARCH 2023] ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis
+
+#15 [Model 2022] page 25
+  Q: a) State law of conservation of angular momentum b) Based on law of conservation of angular momentum ,how does the speed of a ballet dancer vary when i) Outstretching her arms and legs ii) Folding her arms and legs
+  A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b)L= I𝜔 i) on out stretching radius r increases therefor I increases, 𝜔 decreases ii) On folding radius r decreases therefor I decreases, 𝜔 increases [Model 2022]
+
+#16 [June 2022, Model 2022] page 25
+  Q: The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+  A: Ans: ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 [MODEL 2022] 17 i) What are analogues of mass and force in rotational motion ii) Derive an expression for kinetic energy of a rotating body Ans: i) moment of inertia and torque ii) KE of a particle = 1 2mv2 but v= r𝜔 KE = 1 2mr2𝜔2 KE of whole body = ∑1 2 m𝑟2𝜔2= 1 2 𝜔2 ∑𝑚𝑟2 but ∑𝑚𝑟2 =I KE== 1 2I𝜔2 [JUNE 2022] 18 The angular speed of a rotating body changes from 1 to 2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases. Ans: I1𝜔1 = I2𝜔2 but I= MK2 M𝐾1 2 𝜔1 = M𝑘2 2𝜔2 𝐾1 𝐾2 =√ 𝜔2 𝜔1 [JUNE 2022] 19.a) 𝜏 is the torque and L is the angular momentum of rotating rigid body show that 𝑑𝐿⃗ 𝑑𝑡 = 𝜏 b) Calculate the duration of a day when earth shrinks to 1 8 𝑡ℎ of its initial volume Ans: a) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 b) I1𝜔1 = I2𝜔2 V2 = 1 8 V1 ∴ R2 = 𝑅1 2 For sphere I= 2 5 MR2 and 𝜔 = 2𝜋 𝑇 2 5 M𝑅1 2 × 1 𝑇1 = 2 5 M𝑅2 2 × 1 𝑇2 𝑅12 𝑇1 = 𝑅22 𝑇2 𝑅12 𝑇1 = (𝑅1 2 )2 𝑇2 T2 = 𝑇1 4 = 24 4 6hrs
+

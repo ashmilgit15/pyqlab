@@ -1,0 +1,2813 @@
+{
+  "unit": 8,
+  "title": "Mechanical Properties of Solids",
+  "counts": {
+    "aneesh": 27,
+    "aneeshPhysicalWorld": 0,
+    "saju": 16,
+    "sajuUnmatchedInAneesh": 0,
+    "kamilPyq": 12,
+    "kamilExtra": 6,
+    "aptKozhikode": 13,
+    "hspta": 51,
+    "aptNumerical": 9,
+    "march2021_2024": 6
+  },
+  "pageRanges": {
+    "aneesh": [
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+    ],
+    "saju": [
+      25,
+      26,
+      27
+    ],
+    "kamilPdf": "14_kamil_ch08.pdf",
+    "kamilPyqStartPage": 5,
+    "aptKozhikode": [
+      33,
+      34
+    ],
+    "hspta": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121
+    ],
+    "aptNumerical": [
+      34,
+      35
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u08-ch09-q1",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 54,
+      "pageEnd": 54,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "For small deformations the stress and strain are proportional to each other. This is the statement of ________. (Pascal's law, Newton's law, Hooke's law, Stoke's law)",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q2",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 54,
+      "pageEnd": 54,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A steel wire has a radius of 10 mm and a length of 1 m. A 100 kN force stretches it along its length. Calculate the stress and elongation on the wire. Young's modulus of steel is 2 x 1011 Nm-2.",
+      "solutionHint": {
+        "id": "aptnum-u08-q07-08",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q3",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 54,
+      "pageEnd": 54,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "greater than that of steel.",
+          "page": 54
+        },
+        {
+          "label": "b",
+          "text": "less than that of steel.",
+          "page": 54
+        },
+        {
+          "label": "c",
+          "text": "equal to that of steel.",
+          "page": 54
+        }
+      ],
+      "text": "The Young's modulus of rubber is (a) greater than that of steel. (b) less than that of steel. (c) equal to that of steel.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q4",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 54,
+      "pageEnd": 54,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Beam of different cross-sectional shapes are shown in figure. Why the beam B is using in the construction of bridges ?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q5",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 54,
+      "pageEnd": 55,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the law which relates stress with strain.",
+          "page": 54
+        },
+        {
+          "label": "b",
+          "text": "Which of the two materials has the greater Young's modulus?",
+          "page": 55
+        },
+        {
+          "label": "c",
+          "text": "Which of the two materials is more ductile.",
+          "page": 55
+        }
+      ],
+      "text": "The stress-strain graph of two materials A and B are shown below. (a) State the law which relates stress with strain. (b) Which of the two materials has the greater Young's modulus? (c) Which of the two materials is more ductile.",
+      "solutionHint": {
+        "id": "apt-u08-q10",
+        "score": 0.811
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q6",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "2+1"
+      ],
+      "pageStart": 55,
+      "pageEnd": 55,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Figure shows the strain tress curve for a material. What is the young's modulus of the material?",
+          "page": 55
+        },
+        {
+          "label": "b",
+          "text": "Young's modulus of Aluminum is 70 x 10 9 Nm -2 and that of copper is 120 x 10 9 Nm -2. Same strain is to be produced on an aluminium wire and a copper wire of equal cross section. Which wire requires more force?",
+          "page": 55
+        }
+      ],
+      "text": "a) Figure shows the strain tress curve for a material. What is the young's modulus of the material? b) Young's modulus of Aluminum is 70 x 10 9 Nm -2 and that of copper is 120 x 10 9 Nm -2. Same strain is to be produced on an aluminium wire and a copper wire of equal cross section. Which wire requires more force?",
+      "solutionHint": {
+        "id": "aptnum-u08-q03-04",
+        "score": 0.636
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q7",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 55,
+      "pageEnd": 55,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The stress required to double the length of a wire of Young's modulus Y is .................. a. Y/2 b. 2Y c. Y d. 4Y",
+      "solutionHint": {
+        "id": "aptnum-u08-q05-06",
+        "score": 0.5
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q8",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 55,
+      "pageEnd": 55,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A steel wire of length 1.5 m and diameter 25 cm is loaded with a force of 98 N. The increase in the length of the wire is 1.5 × 104 m. Calculate the tensile stress and the fractional change in length of the wire.",
+      "solutionHint": {
+        "id": "hspta-u08-032",
+        "score": 0.998
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q9",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 55,
+      "pageEnd": 55,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the name of the point B labelled in the graph.",
+          "page": 55
+        },
+        {
+          "label": "b",
+          "text": "For materials like copper, the points D and E are ................... (close/far apart).",
+          "page": 55
+        }
+      ],
+      "text": "A typical stress-strain graph of a metallic wire is shown below. a. Write the name of the point B labelled in the graph. b. For materials like copper, the points D and E are ................... (close/far apart).",
+      "solutionHint": {
+        "id": "apt-u08-q06",
+        "score": 0.511
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q10",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 55,
+      "pageEnd": 56,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The stress-strain curve of two bodies A and B are given in the figure. Which of the materials has greater Young's modulus? Which of the two materials is preferable to be used as a rope in a crane? Substantiate your answers.",
+      "solutionHint": {
+        "id": "hspta-u08-033",
+        "score": 0.868
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q11",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 56,
+      "pageEnd": 56,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A metal cube of side 10 cm is subjected to a shear stress 10 4 N/m 2. Calculate the rigidity modulus, if the top of the cube is displaced by 0.05 cm with respect to its bottom.",
+      "solutionHint": {
+        "id": "hspta-u08-047",
+        "score": 0.89
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q12",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 56,
+      "pageEnd": 56,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The ratio of shear stress to shear strain is ...............",
+          "page": 56
+        },
+        {
+          "label": "i",
+          "text": "Poisson's ratio",
+          "page": 56
+        },
+        {
+          "label": "ii",
+          "text": "Young's modulus",
+          "page": 56
+        },
+        {
+          "label": "iii",
+          "text": "Bulk modulus",
+          "page": 56
+        },
+        {
+          "label": "iv",
+          "text": "Rigidity modulus",
+          "page": 56
+        },
+        {
+          "label": "b",
+          "text": "State Hooke's law.",
+          "page": 56
+        }
+      ],
+      "text": "a) The ratio of shear stress to shear strain is ............... (i) Poisson's ratio (ii) Young's modulus (iii) Bulk modulus (iv) Rigidity modulus b) State Hooke's law.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q13",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 56,
+      "pageEnd": 56,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which material is more ductile?",
+          "page": 56
+        },
+        {
+          "label": "b",
+          "text": "When a spring balances are continuously used for long time, they show wrong reading. Explain why.",
+          "page": 56
+        }
+      ],
+      "text": "The stress-strain graph for wires of two materials A and B are given below. a) Which material is more ductile? b) When a spring balances are continuously used for long time, they show wrong reading. Explain why.",
+      "solutionHint": {
+        "id": "hspta-u08-021",
+        "score": 0.631
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q14",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "2",
+        "1"
+      ],
+      "pageStart": 56,
+      "pageEnd": 56,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What do you mean by Young's modulus? Write a mathematical expression for it.",
+          "page": 56
+        },
+        {
+          "label": "b",
+          "text": "Select the material from the table, which shows more elasticity.",
+          "page": 56
+        }
+      ],
+      "text": "Young's moduli of three materials are given in the below table. a) What do you mean by Young's modulus? Write a mathematical expression for it. b) Select the material from the table, which shows more elasticity.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q15",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 56,
+      "pageEnd": 56,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the stress-strain graph of a rubber band.",
+          "page": 56
+        },
+        {
+          "label": "b",
+          "text": "Rope of cranes is made of a number of thin wires braided together. Why?",
+          "page": 56
+        }
+      ],
+      "text": "A rubber band can be pulled to several items its original length. a) Draw the stress-strain graph of a rubber band. b) Rope of cranes is made of a number of thin wires braided together. Why?",
+      "solutionHint": {
+        "id": "hspta-u08-034",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q16",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 56,
+      "pageEnd": 57,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What you mean by the centre of mass of a rigid body?",
+          "page": 56
+        },
+        {
+          "label": "b",
+          "text": "A rigid beam of length L, breadth b and depth d is supported near its ends as shown in the figure. A load W is suspended at its centre of mass. Write the expression for the amount of sagging.",
+          "page": 57
+        }
+      ],
+      "text": "A rigid is a body with a perfectly unchanging shape under the influence of an external force. a) What you mean by the centre of mass of a rigid body? b) A rigid beam of length L, breadth b and depth d is supported near its ends as shown in the figure. A load W is suspended at its centre of mass. Write the expression for the amount of sagging.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q17",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 57,
+      "pageEnd": 57,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the law relating stress and strain.",
+          "page": 57
+        },
+        {
+          "label": "b",
+          "text": "Calculate the stress developed in a metal wire when it is strained by 30%. Given young's modulus of material is 200 GPa.",
+          "page": 57
+        },
+        {
+          "label": "c",
+          "text": "Which is more elastic, steel or rubber? Why?",
+          "page": 57
+        }
+      ],
+      "text": "When a force is applied to a spring, it gets extended by an amount Δx as shown. (a) Name the law relating stress and strain. (b) Calculate the stress developed in a metal wire when it is strained by 30%. Given young's modulus of material is 200 GPa. (c) Which is more elastic, steel or rubber? Why?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q18",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 57,
+      "pageEnd": 57,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the letter that corresponds to: (2 x 1⁄2 =1)",
+          "page": 57
+        },
+        {
+          "label": "i",
+          "text": "Elastic limit",
+          "page": 57
+        },
+        {
+          "label": "ii",
+          "text": "Fracture point",
+          "page": 57
+        },
+        {
+          "label": "b",
+          "text": "The wire has an unstretched length of 2.40 m and an area of cross section of 3.90 x 10 - 7 m 2 . Determine the Young's modulus Y of the material.",
+          "page": 57
+        }
+      ],
+      "text": "The graph below shows how the force applied to a metal wire is related to the extent ion of the wire. a) Write the letter that corresponds to: (2 x 1⁄2 =1) i) Elastic limit ii) Fracture point b) The wire has an unstretched length of 2.40 m and an area of cross section of 3.90 x 10 - 7 m 2 . Determine the Young's modulus Y of the material.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q19",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 58,
+      "pageEnd": 58,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the law which relates stress with strain.",
+          "page": 58
+        },
+        {
+          "label": "b",
+          "text": "Which materials is more ductile (A or B)?",
+          "page": 58
+        },
+        {
+          "label": "c",
+          "text": "Which material is preferred for making springs (A or B)? Why?",
+          "page": 58
+        }
+      ],
+      "text": "Stress - Strain graph of two materials is show below: a) State the law which relates stress with strain. b) Which materials is more ductile (A or B)? c) Which material is preferred for making springs (A or B)? Why?",
+      "solutionHint": {
+        "id": "apt-u08-q10",
+        "score": 0.731
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q20",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 58,
+      "pageEnd": 58,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the necessary condition for the above law to be valid?",
+          "page": 58
+        },
+        {
+          "label": "b",
+          "text": "Explain with the help of a graph, the relation between stress and strain for a given solid material under increasing tensile stress.",
+          "page": 58
+        }
+      ],
+      "text": "Hooke's law states that stress α strain. a) What is the necessary condition for the above law to be valid? b) Explain with the help of a graph, the relation between stress and strain for a given solid material under increasing tensile stress.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q21",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 58,
+      "pageEnd": 58,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Represent the variation of extension with load on a graph",
+          "page": 58
+        },
+        {
+          "label": "b",
+          "text": "Discuss the behaviour of wire at various stages.",
+          "page": 58
+        },
+        {
+          "label": "c",
+          "text": "State Hooke's law. For which part of the above graph is this applicable.",
+          "page": 58
+        },
+        {
+          "label": "d",
+          "text": "Which is more elastic; steel or rubber? Why?",
+          "page": 58
+        }
+      ],
+      "text": "When a wire is stretched with a very large force it breaks. a) Represent the variation of extension with load on a graph b) Discuss the behaviour of wire at various stages. c) State Hooke's law. For which part of the above graph is this applicable. d) Which is more elastic; steel or rubber? Why?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q22",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 58,
+      "pageEnd": 58,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name and the state law that relates to the restring force developed in the wire and its deformation.",
+          "page": 58
+        },
+        {
+          "label": "b",
+          "text": "Draw the stress - strain graph of a loading wire. Mark the following points:",
+          "page": 58
+        },
+        {
+          "label": "i",
+          "text": "Elastic limit",
+          "page": 58
+        },
+        {
+          "label": "ii",
+          "text": "Fracture point",
+          "page": 58
+        },
+        {
+          "label": "iii",
+          "text": "Plastic region",
+          "page": 58
+        },
+        {
+          "label": "iv",
+          "text": "Elastic region",
+          "page": 58
+        },
+        {
+          "label": "c",
+          "text": "If the young's modulli of iron and glass are 190 x 10 9 Nm -2 and 65 x 10 9 Nm -2 respectively. Which is more elastic? Justify your answer.",
+          "page": 58
+        }
+      ],
+      "text": "When a mass is suspended on a metallic wire, the length of the wire increases slightly. a) Name and the state law that relates to the restring force developed in the wire and its deformation. b) Draw the stress - strain graph of a loading wire. Mark the following points: i. Elastic limit ii. Fracture point iii. Plastic region iv. Elastic region c) If the young's modulli of iron and glass are 190 x 10 9 Nm -2 and 65 x 10 9 Nm -2 respectively. Which is more elastic? Justify your answer.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q23",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 58,
+      "pageEnd": 59,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why Steel is more elastic than Rubber?",
+          "page": 58
+        },
+        {
+          "label": "b",
+          "text": "The figure given below shows the stress-strain curve for a given material. What are the Young's modulus and approximate yield strength for this material?",
+          "page": 59
+        }
+      ],
+      "text": "Elasticity is the property of a body by which it regains its original state on the removal of the deforming force. a) Why Steel is more elastic than Rubber? b) The figure given below shows the stress-strain curve for a given material. What are the Young's modulus and approximate yield strength for this material?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q24",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 59,
+      "pageEnd": 59,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "When the pressure on a sphere is increased by 80 atmospheres, its volume decreases by 0.01%. Find the bulk modulus of elasticity of the material of the sphere.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q25",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 59,
+      "pageEnd": 59,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Elasticity is an internal property of matter. Fluids possess volume elasticity. Which is more elastic, air or water? Why?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u08-ch09-q26",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 59,
+      "pageEnd": 59,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Young's modulus for a perfectly rigid body is ---------",
+          "page": 59
+        },
+        {
+          "label": "b",
+          "text": "One end of a rope of a length 4.5 m and diameter 6 mm is fixed to the branch of a tree. A monkey weighing 100N jumps to catch the free end and stays there. Find the elongation of the rope. (Young's modulus = 4.8 x 1011 N/m 2 ).",
+          "page": 59
+        }
+      ],
+      "text": "Modulus of elasticity of a material is the ratio of stress and strain. a) Young's modulus for a perfectly rigid body is --------- b) One end of a rope of a length 4.5 m and diameter 6 mm is fixed to the branch of a tree. A monkey weighing 100N jumps to catch the free end and stays there. Find the elongation of the rope. (Young's modulus = 4.8 x 1011 N/m 2 ).",
+      "solutionHint": {
+        "id": "aptnum-u08-q01-02",
+        "score": 0.58
+      }
+    },
+    {
+      "id": "aneesh-u08-ch09-q27",
+      "source": "aneesh",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 59,
+      "pageEnd": 59,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which is more elastic A, B or C? Justify your answer.",
+          "page": 59
+        },
+        {
+          "label": "b",
+          "text": "If the bulk modulus of water is 2 x 10 9 Nm -2 , find its compressibility.",
+          "page": 59
+        },
+        {
+          "label": "c",
+          "text": "Why are girders for supporting roofs formed in the shape of I?",
+          "page": 59
+        }
+      ],
+      "text": "Elasticity is the property of matter that is characterized by atomic packing. For an elastic solid, stress applied is directly proportional to the strain produced in it. The stress versus strain graph for three materials A, B and C is shown below. a) Which is more elastic A, B or C? Justify your answer. b) If the bulk modulus of water is 2 x 10 9 Nm -2 , find its compressibility. c) Why are girders for supporting roofs formed in the shape of I?",
+      "solutionHint": null
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u08-ch09-q1",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The ratio of shear stress to shear strain is ...............",
+          "page": 25
+        },
+        {
+          "label": "i",
+          "text": "Poisson's ratio",
+          "page": 25
+        },
+        {
+          "label": "ii",
+          "text": "Young's modulus",
+          "page": 25
+        },
+        {
+          "label": "iii",
+          "text": "Bulk modulus",
+          "page": 25
+        },
+        {
+          "label": "iv",
+          "text": "Rigidity modulus",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "State Hooke's law.",
+          "page": 25
+        }
+      ],
+      "text": "a) The ratio of shear stress to shear strain is ............... (i) Poisson's ratio (ii) Young's modulus (iii) Bulk modulus (iv) Rigidity modulus b) State Hooke's law.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q12",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q2",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "2"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which material is more ductile?",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "When a spring balances are continuously used for long time they show wrong reading. Explain why.",
+          "page": 25
+        }
+      ],
+      "text": "The stress-strain graph for wires of two materials A and B are given below. a) Which material is more ductile? b) When a spring balances are continuously used for long time they show wrong reading. Explain why.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q13",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q3",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "2",
+        "1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What do you mean by Young's modulus? Write a mathematical expression for it.",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Select the material from the table which shows more elasticity.",
+          "page": 25
+        }
+      ],
+      "text": "Young's moduli of three materials are given in the below table. a) What do you mean by Young's modulus? Write a mathematical expression for it. b) Select the material from the table which shows more elasticity.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q14",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q4",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the stress-strain graph of a rubber band.",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Rope of cranes is made of a number of thin wires braided together. Why?",
+          "page": 25
+        }
+      ],
+      "text": "A rubber band can be pulled to several items its original length. a) Draw the stress-strain graph of a rubber band. b) Rope of cranes is made of a number of thin wires braided together. Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q15",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q5",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What you mean by the centre of mass of a rigid body?",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "A rigid beam of length L, breadth b and depth d is supported near its ends as shown in the figure. A load W is suspended at its centre of mass. Write the expression for the amount of sagging.",
+          "page": 25
+        }
+      ],
+      "text": "A rigid is a body with a perfectly unchanging shape under the influence of an external force. a) What you mean by the centre of mass of a rigid body? b) A rigid beam of length L, breadth b and depth d is supported near its ends as shown in the figure. A load W is suspended at its centre of mass. Write the expression for the amount of sagging.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q16",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q6",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the law relating stress and strain.",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Calculate the stress developed in a metal wire when it is strained by 30%. Given young's modulus of material is 200 GPa.",
+          "page": 25
+        },
+        {
+          "label": "c",
+          "text": "Which is more elastic, steel or rubber? Why? Substance Young's Modulus(N/m2) X 70 x 109 Y 120 x 109 Z 200 x 109",
+          "page": 25
+        }
+      ],
+      "text": "When a force is applied to a spring, it gets extended by an amount x Δ as shown. (a) Name the law relating stress and strain. (b) Calculate the stress developed in a metal wire when it is strained by 30%. Given young's modulus of material is 200 GPa. (c) Which is more elastic, steel or rubber? Why? Substance Young's Modulus(N/m2) X 70 x 109 Y 120 x 109 Z 200 x 109",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q17",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q7",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the letter that corresponds to:",
+          "page": 26
+        },
+        {
+          "label": "i",
+          "text": "Elastic limit",
+          "page": 26
+        },
+        {
+          "label": "ii",
+          "text": "Fracture point (2 x ½ =1)",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "The wire has an unstretched length of 2.40 m and an area of cross section of 3.90 ×10 - 7 m2. Determine the Young's modulus Y of the material.",
+          "page": 26
+        }
+      ],
+      "text": "The graph below shows how the force applied to a metal wire is related to the extent ion of the wire. a) Write the letter that corresponds to: i) Elastic limit ii) Fracture point (2 x ½ =1) b) The wire has an unstretched length of 2.40 m and an area of cross section of 3.90 ×10 - 7 m2. Determine the Young's modulus Y of the material.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q18",
+        "score": 0.98
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q8",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the law which relates stress with strain.",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Which materials is more ductile (A or B)?",
+          "page": 26
+        },
+        {
+          "label": "c",
+          "text": "Which material is preferred for making springs (A or B)? Why?",
+          "page": 26
+        }
+      ],
+      "text": "Stress - Strain graph of two materials is show below: a) State the law which relates stress with strain. b) Which materials is more ductile (A or B)? c) Which material is preferred for making springs (A or B)? Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q19",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q9",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the necessary condition for the above law to be valid?",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Explain with the help of a graph, the relation between stress and strain for a given solid material under increasing tensile stress.",
+          "page": 26
+        }
+      ],
+      "text": "Hooke's law states that stressα strain. a) What is the necessary condition for the above law to be valid? b) Explain with the help of a graph, the relation between stress and strain for a given solid material under increasing tensile stress.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q20",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q10",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Represent the variation of extension with load on a graph",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Discuss the behaviour of wire at various stages.",
+          "page": 26
+        },
+        {
+          "label": "c",
+          "text": "State Hooke's law. For which part of the above graph is this applicable.",
+          "page": 26
+        },
+        {
+          "label": "d",
+          "text": "Which is more elastic; steel or rubber? Why?",
+          "page": 26
+        }
+      ],
+      "text": "When a wire is stretched with a very large force it breaks. a) Represent the variation of extension with load on a graph b) Discuss the behaviour of wire at various stages. c) State Hooke's law. For which part of the above graph is this applicable. d) Which is more elastic; steel or rubber? Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q21",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q11",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name and the state law that relates to the restring force developed in the wire and its deformation.",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Draw the stress - strain graph of a loading wire. Mark the following points: i. Elastic limit ii. Fracture point",
+          "page": 26
+        },
+        {
+          "label": "iii",
+          "text": "Plastic region iv. Elastic region",
+          "page": 26
+        },
+        {
+          "label": "c",
+          "text": "If the young's moduli of iron and glass are 190 × 109 Nm-2 and 65 ×109 Nm-2 respectively. Which is more elastic? Justify your answer.",
+          "page": 26
+        }
+      ],
+      "text": "When a mass is suspended on a metallic wire, the length of the wire increases slightly. a) Name and the state law that relates to the restring force developed in the wire and its deformation. b) Draw the stress - strain graph of a loading wire. Mark the following points: i. Elastic limit ii. Fracture point iii. Plastic region iv. Elastic region c) If the young's moduli of iron and glass are 190 × 109 Nm-2 and 65 ×109 Nm-2 respectively. Which is more elastic? Justify your answer.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q22",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q12",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why Steel is more elastic than Rubber?",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "The figure given below shows the stress-strain curve for a given material. What are the Young's modulus and approximate yield strength for this material?",
+          "page": 26
+        }
+      ],
+      "text": "Elasticity is the property of a body by which it regains its original state on the removal of the deforming force. a) Why Steel is more elastic than Rubber? b) The figure given below shows the stress-strain curve for a given material. What are the Young's modulus and approximate yield strength for this material?",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q13",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 27,
+      "pageEnd": 27,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "When the pressure on a sphere is increased by 80 atmospheres, its volume decreases by 0.01%. Find the bulk modulus of elasticity of the material of the sphere.",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q24",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q14",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 27,
+      "pageEnd": 27,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Elasticity is an internal property of matter. Fluids possess volume elasticity. Which is more elastic, air or water? Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q15",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 27,
+      "pageEnd": 27,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Young's modulus for a perfectly rigid body is ---------",
+          "page": 27
+        },
+        {
+          "label": "b",
+          "text": "One end of a rope of a length 4.5 m and diameter 6 mm is fixed to the branch of a tree. A monkey weighing 100 N jumps to catch the free end and stays there. Find the elongation of the rope. (Young's modulus = 4.8× 1011 N/ m2).",
+          "page": 27
+        }
+      ],
+      "text": "Modulus of elasticity of a material is the ratio of stress and strain. a) Young's modulus for a perfectly rigid body is --------- b) One end of a rope of a length 4.5 m and diameter 6 mm is fixed to the branch of a tree. A monkey weighing 100 N jumps to catch the free end and stays there. Find the elongation of the rope. (Young's modulus = 4.8× 1011 N/ m2).",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q26",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u08-ch09-q16",
+      "source": "saju",
+      "unit": 8,
+      "pre2023Chapter": 9,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 27,
+      "pageEnd": 27,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which is more elastic A, B or C? Justify your answer.",
+          "page": 27
+        },
+        {
+          "label": "b",
+          "text": "If the bulk modulus of water is 2 x 109 Nm-2, find its compressibility.",
+          "page": 27
+        },
+        {
+          "label": "c",
+          "text": "Why are girders for supporting roofs formed in the shape of I?",
+          "page": 27
+        }
+      ],
+      "text": "Elasticity is the property of matter that is characterized by atomic packing. For an elastic solid, stress applied is directly proportional to the strain produced in it. The stress versus strain graph for three materials A, B and C is shown below. a) Which is more elastic A, B or C? Justify your answer. b) If the bulk modulus of water is 2 x 109 Nm-2, find its compressibility. c) Why are girders for supporting roofs formed in the shape of I?",
+      "aneeshMatch": {
+        "id": "aneesh-u08-ch09-q27",
+        "score": 1.0
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "14_kamil_ch08.pdf",
+    "pyqStartPage": 5,
+    "pyq": [
+      {
+        "id": "kamil-u08-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "The Young's modulus of rubber is (a) greater than that of steel (b) less than that of steel (c) equal to that of steel",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u08-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Beam of different cross-sectional shapes are shown in figure. Why the beam B is using in the construction of bridges ?",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u08-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 3,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "For small deformations the stress and strain are proportional to each other. This is the statement of (Pascal's law, Newton's law, Hook's law, stoke's law) 4",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u08-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "A steel wire has a radius of 10 mm and a length 1 m . A 100 kN stretches it along its length. Calculate the stress and the elongation of the wire . Young's modulus of steel is 2 x 10 11 Nm-2",
+        "solutionHint": {
+          "id": "aptnum-u08-q07-08",
+          "score": 0.957
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 5,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "State Hooke's Law.",
+        "solutionHint": {
+          "id": "hspta-u08-037",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 6,
+        "examTags": [],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "A typical stress-strain curve for a metal is given below. What is denoted by the points A and B ? [IMP 2021 MAR 2022 IMP 2022]",
+        "solutionHint": {
+          "id": "apt-u08-q08",
+          "score": 0.583
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 7,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "1",
+          "1",
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "(a) Which type of elasticity is involved in stretching a wire ? (b) Steel is more elastic than rubber. Why ? (c) If the bulk modulus of water is 2x10 9 N m -2 find its compressibility.",
+        "solutionHint": {
+          "id": "apt-u08-q05",
+          "score": 0.988
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 8,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Explain Young's modulus, write its unit",
+        "solutionHint": {
+          "id": "apt-u08-q03",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 9,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "State true or false : 'The stretching of a coil determined by it's shear modulus.'",
+        "solutionHint": {
+          "id": "apt-u08-q01",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 10,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "(a) Draw typical stress-strain graph. (b) Mark the following points on graph : (i) proportional limit (ii) fracture point",
+        "solutionHint": {
+          "id": "apt-u08-q02",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 11,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Steel is more elastic than rubber. (True/False)",
+        "solutionHint": {
+          "id": "hspta-u08-048",
+          "score": 0.617
+        }
+      },
+      {
+        "id": "kamil-u08-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 8,
+        "number": 12,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "2+1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "(a)What is modulus of elasticity. Give its SI unit and dimensions. (b)What is an elastomer? Give an example.",
+        "solutionHint": null
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u08-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 8,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 5,
+        "pageEnd": 6,
+        "text": "A wire of length L, area of cross section A is hanging from a fixed support. The length of the wire changes to L 1 when mass M is suspended from its free end. The expression for Young's modulus is [ NEET 2020] (A) Mg(L1-L) AL (B) MgL A L1 (C) MgL A(L1-L) (D) Mg L1 AL Soln) [ Ans: (C)]"
+      },
+      {
+        "id": "kamil-u08-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 8,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "A metal cube of side 10 cm is subjected to a shearing stress of 10 6N /m 2 . Calculate the modulus of rigidity if the top of the cube is displaced by 0.05 cm with respect to its bottom. Soln) [ 2x 10 8 N/m 2 ]"
+      },
+      {
+        "id": "kamil-u08-extra-q03-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 8,
+        "number": 3,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Young's modulus of Aluminium is 70 x10 9 N /m 2 and that of copper is 120 x10 9 N /m 2 .Same strain is to be produced on an aluminium wire and a copper wire of equal cross section. Which wire requires more force. Justify your answer. [Ans: Y Cu>Y Al so FCu>FAl ]"
+      },
+      {
+        "id": "kamil-u08-extra-q04-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 8,
+        "number": 4,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "When the pressure on a sphere is increased by 80 atmospheres, its volume decreases by 0.01%. Find the bulk modulus of elasticity of the material of the sphere. Soln) [Ans: 8.11x10 9N/m 2 ]"
+      },
+      {
+        "id": "kamil-u08-extra-q05-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 8,
+        "number": 5,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "A wire stretches by a certain amount Δ L under a load. If the load and radius both are increased to four times , find the stretch caused in the wire. Ans) [Ans: Δ L'= Δ L 4 ]"
+      },
+      {
+        "id": "kamil-u08-extra-q06-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 8,
+        "number": 6,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Fill in the blanks A B C Young's modulus Unit ........................ Dimension ........................ Stress Unit ........................ Dimension ........................ Strain Unit ........................ Dimension ........................"
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u08-q01",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 1,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "qText": ".State true or false : 'The stretching of a coil determined by it's shear modulus'",
+      "ansText": "Ans: True"
+    },
+    {
+      "id": "apt-u08-q02",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 2,
+      "examTags": [],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "qText": ".(a)Draw typical stress-strain graph. (b)Mark the following points on graph : (i)proportional limit (ii)fracture point",
+      "ansText": "Ans: MARCH 2024"
+    },
+    {
+      "id": "apt-u08-q03",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 3,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "qText": "Explain Young's modulus, write its unit.",
+      "ansText": "Ans: Ratio of longitudinal stress to longitudinal strain is called Young's modulus. Y = Longitudnal Stress Longitudnal Strain = F/A ΔL/L = FL AΔL = mgL πr2ΔL Unit : N m2 or Pascal MARCH 2023"
+    },
+    {
+      "id": "apt-u08-q04",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 4,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "qText": "True or False : Elastomers do not obey Hooke's law.",
+      "ansText": "Ans: True"
+    },
+    {
+      "id": "apt-u08-q05",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "qText": ".(a)Which type of elasticity is involved in stretching a wire ? (b)Steel is more elastic than rubber.Why? (c)If the bulk modulus of water is 2 x 109 Nm-2, find its compressibility.",
+      "ansText": "Ans: (a) Young's modulus or any explanation about elasticity (b) For a given stress strain is less for steel (c)Compressibility = 1 Bulk Modulus = 1 2×109= .5 × 10-9 JUNE 2022"
+    },
+    {
+      "id": "apt-u08-q06",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "qText": ".Stress-strain curve of steel wire is shown below. From the plot, identify the following : JAN 2022",
+      "ansText": ""
+    },
+    {
+      "id": "apt-u08-q07",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 33,
+      "pageEnd": 34,
+      "qText": "Define the terms : (i) tensile stress and (ii) longitudinal strain.",
+      "ansText": "ANS: (i) Tensile stress is the ratio of force to area (ii)Definition of longitudinal strain"
+    },
+    {
+      "id": "apt-u08-q08",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "qText": "Draw a typical stress - strain curve for a metal and mark the proportional limit.",
+      "ansText": "Ans: Draw the curve and mark the proportional limit SAY 2023"
+    },
+    {
+      "id": "apt-u08-q09",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 9,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "qText": "Reciprocal of Bulk modulus is ---------",
+      "ansText": "Ans: Compressibility"
+    },
+    {
+      "id": "apt-u08-q10",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 10,
+      "examTags": [],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "qText": "Stress-strain graph for two materials is shown below : (a)State the law which relates stress with strain (b)Which of the materials has greater Young's Modulus, A or B ?",
+      "ansText": "Ans: (a)Within elastic limit, stress is directly proportional to strain. (b) A SAY 2022"
+    },
+    {
+      "id": "apt-u08-q11",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 11,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "qText": "State Hookes Law",
+      "ansText": "Ans:Hookes law states that stress is directly proportional to strain within elastic limit"
+    },
+    {
+      "id": "apt-u08-q12",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 12,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "qText": "Two wires of diameter .25 cm one made of steel and the other made of brass are loaded as shown in the figure.The unloaded length of steel wire is 1.5 m and that of brass wire is 1 m .Compute the elongations of steel and brass wire",
+      "ansText": "Ans: SAY 2021 A typical stress-strain curve for a metal is given below."
+    },
+    {
+      "id": "apt-u08-q13",
+      "source": "apt_kozhikode",
+      "unit": 8,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "qText": "What is denoted by the points A and B.",
+      "ansText": "Ans: A - Proportional limit B - Yield point"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u08-001",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Name the law relating stress and strain.",
+      "ansText": "Ans: Hooke's law."
+    },
+    {
+      "id": "hspta-u08-002",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "\"Strain has no unit and dimension\" -True/false.",
+      "ansText": "Ans: True."
+    },
+    {
+      "id": "hspta-u08-003",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 3,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Stress has the same dimension as that of -------------",
+      "ansText": "Ans: Pressure."
+    },
+    {
+      "id": "hspta-u08-004",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Modulus of elasticity for a rigid body is -------------",
+      "ansText": "Ans: Infinity."
+    },
+    {
+      "id": "hspta-u08-005",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "For ductile materials , ultimate stress point and fracture points are -----------(very close/far apart)",
+      "ansText": "Ans: Far apart."
+    },
+    {
+      "id": "hspta-u08-006",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "For brittle materials , ultimate stress point and fracutre points are ------------(very close/ far apart)",
+      "ansText": "Ans: Very close."
+    },
+    {
+      "id": "hspta-u08-007",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Slope of stress strain graph will give.............",
+      "ansText": "Ans. Modulus of elasticity."
+    },
+    {
+      "id": "hspta-u08-008",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Unit of stress is.......",
+      "ansText": "Ans: N/m2."
+    },
+    {
+      "id": "hspta-u08-009",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The maximum value of elasticity is called............",
+      "ansText": "Ans. Elastic limit."
+    },
+    {
+      "id": "hspta-u08-010",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Glass is a............ Material. (Brittle/Ductile)",
+      "ansText": "Ans. Brittle."
+    },
+    {
+      "id": "hspta-u08-011",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "Aorta is a .............. Material",
+      "ansText": "Ans. Elastomer"
+    },
+    {
+      "id": "hspta-u08-012",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The property by virtue of which a body regains it's original shape on removal of he deforming force is called........",
+      "ansText": "Ans: Elasticity"
+    },
+    {
+      "id": "hspta-u08-013",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The ratio of Tensile stress to Longitudinal strain is called.......",
+      "ansText": "Ans: Young's modulus"
+    },
+    {
+      "id": "hspta-u08-014",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The ratio of shearing stress to shearing strain is called.......",
+      "ansText": "Ans: Shear modulus"
+    },
+    {
+      "id": "hspta-u08-015",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The ratio of hydraulic stress to the corresponding volume strain is called...........",
+      "ansText": "Ans: Bulk modulus"
+    },
+    {
+      "id": "hspta-u08-016",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 16,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The ratio of lateral strain to longitudinal strain is called.........",
+      "ansText": "Ans: Poisson's ratio"
+    },
+    {
+      "id": "hspta-u08-017",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The reciprocal of bulk modulus is called.......",
+      "ansText": "Ans: Compressibility"
+    },
+    {
+      "id": "hspta-u08-018",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 114,
+      "qText": "The value of Young's modulus for a perfectly elastic body is.....",
+      "ansText": "Ans: infinity"
+    },
+    {
+      "id": "hspta-u08-019",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 115,
+      "qText": "The value of Young's modulus for a perfectly plastic body is.....",
+      "ansText": "Ans: Zero"
+    },
+    {
+      "id": "hspta-u08-020",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "Rope of cranes is made of a number of thin wires braided together. Why?",
+      "ansText": "Ans: If we use a number of thin wires braided together instead of a thick one, flexibility can be increased. OR Stress= Force/area When we braid the thin wires together, area of cross section increases. Then the stress reduces. So we can save it from breaking."
+    },
+    {
+      "id": "hspta-u08-021",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "When a spring balances are continuously used for long time, they show wrong reading. Explain Why?",
+      "ansText": "Ans: This is due to elastic fatigue."
+    },
+    {
+      "id": "hspta-u08-022",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "Why are girders for supporting roofs or bridges formed in the shape of I?",
+      "ansText": "Ans: This is because this section provides a large load bearing surface and enough depth to prevent bending. This shape reduces the weight of the beam without sacrificing the strength and hence reduces the cost."
+    },
+    {
+      "id": "hspta-u08-023",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "A cable is replaced by another one of the same length and material but of twice the diameter. Find the maximum load that the new wire can support without exceeding the elastic limit, as compared to the load that the original wire could support.",
+      "ansText": "Ans: Four times as that of original wire. Here area of cross-section of the new cable is four times the original cable. Ultimate tensile stress is same for both wires. Stress = Force / Area."
+    },
+    {
+      "id": "hspta-u08-024",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "Distinguish between elasticity and plasticity.",
+      "ansText": "Ans: The property of a body, by virtue of which it tends to regain its original size and shape when the applied deforming force is removed, is known as elasticity. The inability of a body to regain its original size and shape when the applied deforming force is removed, is known as plasticity."
+    },
+    {
+      "id": "hspta-u08-025",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "What is meant by elastic fatigue?",
+      "ansText": "Ans: The elastic fatigue may be defined as the loss of strength of the material caused due to repeated alternating strains to which the material is subjected."
+    },
+    {
+      "id": "hspta-u08-026",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "A heavy wire is suspended from a roof but no weight is attached to its lower end. Is it under stress? Justify your answer.",
+      "ansText": "Ans: A heavy wire (even when no weight is attached to it) is under stress, when it is suspended from a roof. It is because , the weight of the heavy wire acts as the deforming force."
+    },
+    {
+      "id": "hspta-u08-027",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "What is the limitation of Hooke's law?",
+      "ansText": "Ans: Its holds good , when a wire is loaded within its elastic limit."
+    },
+    {
+      "id": "hspta-u08-028",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "What is an elastomer? Give examples.",
+      "ansText": "Ans: Materials for which stress-strain graph is not a straight line within elastic limit. Do not obey Hooke's law. The elastic region is very large. No plastic region. Examples: Rubber, the elastic tissue of aorta."
+    },
+    {
+      "id": "hspta-u08-029",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 115,
+      "qText": "What is a deforming force?",
+      "ansText": "Ans: A force that produces a change in shape or size of a body is called the deforming force"
+    },
+    {
+      "id": "hspta-u08-030",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 116,
+      "qText": "Why are bridges declared unsafe after long use?",
+      "ansText": "Ans: A bridge undergoes continuous a large number of alternating strains everyday, which results in the loss of its elastic strength which may lead to the collapse of the bridge."
+    },
+    {
+      "id": "hspta-u08-031",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 116,
+      "qText": "Why do spring balance show wrong readings after they have been used for a long time?",
+      "ansText": "Ans: When a spring balance has been used for a long time, the spring in the balance gets fatigued and there is a loss of the strength of the spring. So spring balance show wrong readings after they have been used for a long time. 14 The Stress-Strain graph of two materials A and B are shown below. (a)State the law which relates stress with strain. (b)Which of the two materials is more ductile? Ans:(a) It states that \"within the elastic limit stress is directly proportional to strain\". (b) material A."
+    },
+    {
+      "id": "hspta-u08-032",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 116,
+      "qText": "A steel wire of length 1.5 m and diameter 25 cm is loaded with a force of 98 N. The increase in the length of the wire is 1.5 × 10-4 m. Calculate the tensile stress and the fractional change in length of the wire.",
+      "ansText": "Ans: Tensile stress = F A = F πr 2 Thus Tensile stress = 98 3.14 x(12.5 x10 -2) 2=1.99 x10 7 Nm -2 Fractional change in length = Δ L L =1.5 x10 -4 1.5 =10 -4 16 A typical stress-strain graph of a metallic wire is shown below. (a) Write the name of the point B labelled in the graph. (b) For materials like copper, the points D and E are ................... (close/far apart). Ans: (a) Elastic limit (b) Far apart."
+    },
+    {
+      "id": "hspta-u08-033",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 116,
+      "qText": "The stress-strain curve of two bodies A and B are given in the figure. Which of the two materials is preferable to be used as a rope in a crane? Substantiate your answers.",
+      "ansText": "Ans: Material A is preferred. Ultimate stress for 'A' is greater than that of 'B'."
+    },
+    {
+      "id": "hspta-u08-034",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 116,
+      "qText": "A rubber band can be pulled to several items its original length. a) Draw the stress-strain graph of a rubber band. b) Rope of cranes is made of a number of thin wires braided together. Why?",
+      "ansText": "Ans: (a) (b) To reduce stress. 19 The graph below shows how the force applied to a metal wire is related to the extent ion of the wire. Write the letter that corresponds to: i) Elastic limit ii) Fracture point Ans: (i) B (ii) E"
+    },
+    {
+      "id": "hspta-u08-035",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 117,
+      "qText": "Which is more elastic A, B or C? Justify your answer.",
+      "ansText": "Ans:'A'. Small strain for large stress."
+    },
+    {
+      "id": "hspta-u08-036",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 21,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Which is more elastic, steel or rubber? Why?",
+      "ansText": "Ans: Steel. For a given stress , strain is small for steel."
+    },
+    {
+      "id": "hspta-u08-037",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 22,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "State Hooke's law.",
+      "ansText": "Ans: It states that \"With in the elastic limit stress is directly proportional to strain\". i.e. Stress α Strain."
+    },
+    {
+      "id": "hspta-u08-038",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 23,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Define stress?",
+      "ansText": "Ans. Deforming force per unit area is called stress."
+    },
+    {
+      "id": "hspta-u08-039",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 24,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Define strain?",
+      "ansText": "Ans. It is the ratio of change in dimension to the original dimension."
+    },
+    {
+      "id": "hspta-u08-040",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 25,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Name the stresses produced when a spring is elongated?",
+      "ansText": "Ans. Linear stress and shearing stress."
+    },
+    {
+      "id": "hspta-u08-041",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 26,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Define linear strain and volume strain?",
+      "ansText": "Ans. Linear strain is the ratio of change in length to original length. Volume strain is the ratio of change in volume to original volume."
+    },
+    {
+      "id": "hspta-u08-042",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 27,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "State the Units and dimensions of Stress.",
+      "ansText": "Ans: Units of stress: Nm-2 or Pascal Dimensions of stress: ML [ - 1 T - 2]"
+    },
+    {
+      "id": "hspta-u08-043",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 28,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Give example of nearly perfectly elastic and plastic bodies.",
+      "ansText": "Ans: Nearly perfectly elastic body: Quartz fibre. Nearly perfectly elastic body: Clay, wax."
+    },
+    {
+      "id": "hspta-u08-044",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 29,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "A copper wire of 1 mm diameter is stretched by applying a force of 10 N. Find the stress in the wire?",
+      "ansText": "Ans: Stress=Force/Area Stress= F πr 2= 10 3.14×(.5×10 -3) 2=1.273×10 7N m -2"
+    },
+    {
+      "id": "hspta-u08-045",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 30,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "The longitudinal strain for a wire is 0.03 and Poisson's ratio is 0.5. Then it's lateral strain is........",
+      "ansText": "Ans: Poisson's ratio= lateral strain / longitudinal strain. Lateral strain= Poisson's ratio × longitudinal strain= 0.03 × 0.5= 0.015"
+    },
+    {
+      "id": "hspta-u08-046",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 31,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Solids are least compressible but gases are most compressible. Why?",
+      "ansText": "Ans: The molecules in solids are strongly coupled with neighbouring ones. But molecules in gases are very poorly coupled to their neighbours."
+    },
+    {
+      "id": "hspta-u08-047",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 32,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "A metal cube of side 10cm is subjected to shear stress of 104 N/m2. Calculate the rigidity modulus if the top of the cube is displaced by 0.05 cm.",
+      "ansText": "Ans: Shear stress= 104 N/m2 Shear strain= 0.05/10= 0.005 Shear(rigidity) modulus= Shear stress/ shear strain= 104 N/m2 / 0.005= 0.2 × 107 N/m2"
+    },
+    {
+      "id": "hspta-u08-048",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 33,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "Which is more elastic, steel or rubber?",
+      "ansText": "Ans: Steel is more elastic. This is because when large deforming force is applied to steel and rubber, steel retains its original dimensions better than rubber."
+    },
+    {
+      "id": "hspta-u08-049",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 34,
+      "scoreSection": "Two",
+      "page": 118,
+      "qText": "A spring is loaded and suspended freely. What is the elastic modulus involved?",
+      "ansText": "Ans: Rigidity modulus as the shape is changing."
+    },
+    {
+      "id": "hspta-u08-050",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 35,
+      "scoreSection": "Two",
+      "page": 119,
+      "qText": "A rod is clamped at one end and loaded at the other end. If the loaded end is pushed and released, the mass oscillates. Which modulus of elasticity is involved?",
+      "ansText": "Ans: Young's modulus. 1 Hooke's law states that stress α strain. a) What is the necessary condition for the above law to be valid? b) Explain with the help of a graph, the relation between stress and strain for a given solid material under increasing tensile stress. Ans: (a)The law is valid only for small deformation and it is obeyed only with in the elastic limit. (b) 2 The stress-strain graph for wires of two materials A and B are given below. a) Which material is more ductile? b) When a spring balances are continuously used for long time, they show wrong reading. Explain why. Ans:(a) Material 'A' (b) Due to elastic fatigue the spring temporarily losses its elasticity and the balance shows wrong reading. 3 Ultimate stress of rock is 3×108N/m2. Find the maximum height possible for a mountain? Given density of rock is 3×103 kg/m3. Ans: Stress = pressure Stress= hρg 3×108=h×3×103×10 h=10000m h=10km 4 Show that elastic average energy density = 1 2×Stress×Strain Ans. Stress=Force/area Strain=Δl l 1 2×Stress×Strain = 1 2× Force Area ×Δl l = 1 2× Energy Volume = Energy Density 2 =Average energy density 5 A spherical ball contracts by volume 0.01%, when subjected to a normal uniform pressure of 107 Pa. Calculate the bulk modulus of the material of the ball. Ans: Bulk modulus= P ΔV V = 107/ (0.01/100)= 1011 Pa 6 A load 2 kg produces an extension of 1.5mm in a wire of length 4.5m. The radius of the wire is 0.3mm. Calculate the Young's modulus of the material of the wire. Ans: Y= FL A× ΔL A= πr2= π(3×10-4)2 L= 4.5m F= 2×9.8 N ΔL= 1.5× 10-3 m Y= FL A× ΔL = 2 × 9.8×4.5 / π(3×10-4)2 × 1.5× 10-3 = 2.08×1011 Pa 7 The diameter of a brass road is 2 mm. Brass has a Young's modulus 8.8×1010 Pa. Calculate the stress and strain when it is extended by 0.2% of its length. Ans: Strain= 0.2/100= 0.002 Stress= Strain × Young's modulus = 0.002 × 8.8X1010= 1.76 × 108 Pa"
+    },
+    {
+      "id": "hspta-u08-051",
+      "source": "hspta_malappuram",
+      "unit": 8,
+      "number": 1,
+      "scoreSection": "Five",
+      "page": 120,
+      "qText": "a)State and explain Hooke's law. b)A wire is fixed at one end is subjected to increasing load at the other end. Draw a curve between Stress and Strain and with the help of the curve, explain the terms a)proportional limit b)yield point c) permanent set d)fracture point c)How does this curve may be used to distinguish between ductile and brittle substances?",
+      "ansText": "Ans: a)Hooke's law states that within the elastic limit stress is directly proportional to strain. Stress α Strain Stress = K x Strain Where K is known as modulus of elasticity. If a material obey Hooke's law, the graph connecting stress and strain will be a straight line. b) c) If the points D and E are very close to each other the material is brittle and if they are far apart, the material is ductile."
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u08-q14-01",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 14,
+      "page": 34,
+      "qText": "The mean orbital radius of the Earth around the sun is 1.5 x 108 km. the period of revolution of the earth is 365 days' = 6.7x 1011 Nm2kg-2. Estimate the mas of the sun.",
+      "ansText": "Solution: GMSme / r2 = merω2 = mer(2 π /T)2 Ms = 4 π 2r3/GT2 = 4 π 2(1.5x 1011) / 6.7x 10-11(365x2x60x60)2 = 2x1030 kg. 8.MECHANICAL PROPERTIES OF SOLIDS"
+    },
+    {
+      "id": "aptnum-u08-q01-02",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 1,
+      "page": 34,
+      "qText": "One end of a rope of 4.5 m and diameter 6mm is fixed to the branch of a tree .A monkey weighing 100N jumps to catch the free end and stays there. Find the elongation of the rope (Young's Modulus =4.8x1011N/m2)",
+      "ansText": "Solution: Y=FL/Adl dl=F L/YA dl-(100x4.5)/4.8x1011x 3.14 x (3 x10-3)2"
+    },
+    {
+      "id": "aptnum-u08-q02-03",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 2,
+      "page": 34,
+      "qText": "To what depth below the surface of sea should a rubber ball be taken so as to decrease its volume by 0.1 % ( density of sea water =1000kg/m3, Bulk modulus of rubber =9X108 N/m2 , g=10m/s2)",
+      "ansText": "Solution: Fractional Change in volume dv/v=0.1 %=0.001 B=dp/ dv/V dp=9 x 105 = hrg h=90 m"
+    },
+    {
+      "id": "aptnum-u08-q03-04",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 3,
+      "page": 34,
+      "qText": "Young's modulus of Aluminium is 70 x 109 Nm2 and that of copper is 120 x 109 Nm2.Same strain is to be produced on an aluminium wire and a copper wire of equal cross section .Which wire requires more force ?",
+      "ansText": "Solution: a) Y=Stress / Strain = 150 x 106 / 0.002 =7.5 x 1010 Nm-2 b) Y= Stress / strain = (F/A )/ Strain For the same strain and area of cross -section , Y directly proportional to F .So copper wire requires more force. AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u08-q04-05",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 4,
+      "page": 35,
+      "qText": "A structural steel road has a radius of 10 mm and a length of 1.0 m .A 100KN force stretches it along its length Calculate i) Stress ii) Elongation and iii) Strain (Young's modulus of steel is 2.0 x 1011 N/m2)",
+      "ansText": "Solution: Area = 3.14 r2 Stress = F/A = 100000/3.14x10-4 =3.18x108 Pa Strain = Stress /Y= 1.59x10-3 Elongation = Strain x Length = 1.59x10-3 x 1.0 =1.59 mm"
+    },
+    {
+      "id": "aptnum-u08-q05-06",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 5,
+      "page": 35,
+      "qText": "The young's modulus of the material of a wire is Y .If the radius of the wire is doubled ,the young's modulus of the new wire will be ,,,,,,,,,,,,, a ) Y b ) 2Y c) Y/2 d ) Y/4",
+      "ansText": "Solution: Y stress = Y Δl/l= Yxl/l"
+    },
+    {
+      "id": "aptnum-u08-q06-07",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 6,
+      "page": 35,
+      "qText": "Two wire A and B of the same material have their lengths in the ratio 1:2 and diameters in the ratio 2:1 .if they are stretched by the same force ,the ratio of their elongations is ...................",
+      "ansText": "Solution: dl1 = (F x 1) / ( Y x ( 3.14 x 22) ) ,dl2 = (F x 2) / ( Y x ( 3.14 x 12) dl1 dl2 = 1/8"
+    },
+    {
+      "id": "aptnum-u08-q07-08",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 7,
+      "page": 35,
+      "qText": "A steel wire has a radius of 10 mm and a length of 1 m. A 100 KN force stretches it along its length. Calculate the stress and elongation on the wire. Young's modulus of steel is 2 x 1011 Nm-2.",
+      "ansText": "Solution: F/A=Y(Δl/l) Δl = 1.59 mm"
+    },
+    {
+      "id": "aptnum-u08-q08-09",
+      "source": "apt_numerical",
+      "unit": 8,
+      "number": 8,
+      "page": 35,
+      "qText": "With in proportional limit , the stress versus strain graphs for wire of two materials A and B are given .Then their Youngs Modulus YA and YB is related as .........",
+      "ansText": "Solution: Slope of the graph gives the young's modulus YA/YB =tan 60/tan 30 = 3 YA = 3Y B AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q13",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 13,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 8,
+      "classifyNote": "hits=[\"hooke's law\"]",
+      "text": "State Hooke's Law.",
+      "kamilMatch": {
+        "id": "kamil-u08-pyq-q05-05",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u08-q11",
+        "score": 0.97
+      }
+    },
+    {
+      "id": "march2021-q14",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 14,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 8,
+      "classifyNote": "hits=['stress-strain']",
+      "text": "A typical stress-strain curve for a metal is given below. What is denoted by the points A and B ?",
+      "kamilMatch": {
+        "id": "kamil-u08-pyq-q06-06",
+        "score": 0.874
+      },
+      "aptMatch": {
+        "id": "apt-u08-q08",
+        "score": 0.64
+      }
+    },
+    {
+      "id": "march2022-q12",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 12,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 8,
+      "classifyNote": "hits=['stress-strain']",
+      "text": "Stress-Strain curve of steel wire is shown below. From the plot, identify the following : (a) A (b) B (c) E (d) OO'",
+      "kamilMatch": {
+        "id": "kamil-u08-pyq-q06-06",
+        "score": 0.52
+      },
+      "aptMatch": {
+        "id": "apt-u08-q06",
+        "score": 0.898
+      }
+    },
+    {
+      "id": "march2023-q03",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 3,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 8,
+      "classifyNote": "hits=[\"hooke's law\", 'elastomer']",
+      "text": "True or False : Elastomers do not obey Hooke's law.",
+      "kamilMatch": {
+        "id": "kamil-u08-pyq-q05-05",
+        "score": 0.462
+      },
+      "aptMatch": {
+        "id": "apt-u08-q04",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2023-q17",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 17,
+      "sectionMarks": "3",
+      "partMarks": [
+        "1",
+        "1",
+        "1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 8,
+      "unitGuess": 8,
+      "classifyNote": "hits=['bulk modulus', 'compressibility', 'steel is more elastic']",
+      "text": "(a) Which type of elasticity is involved in stretching a wire ? (b) Steel is more elastic than rubber. Why ? (c) If the bulk modulus of water is 2 × 109 N m-2, find its compressibility. 8",
+      "kamilMatch": {
+        "id": "kamil-u08-pyq-q07-07",
+        "score": 0.985
+      },
+      "aptMatch": {
+        "id": "apt-u08-q05",
+        "score": 0.985
+      }
+    },
+    {
+      "id": "march2024-q18",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 18,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 8,
+      "classifyNote": "hits=[\"young's modulus\"]",
+      "text": "Explain Young's modulus, write its unit.",
+      "kamilMatch": {
+        "id": "kamil-u08-pyq-q08-08",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u08-q03",
+        "score": 1.0
+      }
+    }
+  ]
+}

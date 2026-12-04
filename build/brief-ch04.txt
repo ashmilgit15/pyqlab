@@ -1,0 +1,135 @@
+﻿=== CH 4: 15 topics, 25 raw questions ===
+
+-- TOPICS --
+ch04-t01 | HIGH   | marks 1–3   | years [2018, 2020, 2022, 2023, 2025]
+    Vehicle on a circular (level / banked) road: draw the forces and derive the maximum safe speed.
+ch04-t02 | MEDIUM | marks 1–2   | years [2018, 2020, 2023]
+    Inertia: why passengers fall forward when a bus stops suddenly; mass as the measure of inertia (Newton's first law).
+ch04-t03 | MEDIUM | marks 1–2   | years [2020, 2025]
+    State Newton's second law of motion and derive F = ma.
+ch04-t04 | MEDIUM | marks ½–2   | years [2022, 2023]
+    Conservation of linear momentum: recoil of a gun when a bullet is fired.
+ch04-t05 | SINGLE | marks 1     | years [2018]
+    What is the net force acting on a book at rest on the table?
+ch04-t06 | SINGLE | marks 1     | years [2019]
+    What is the SI unit of impulse?
+ch04-t07 | SINGLE | marks 1     | years [2019]
+    Write the relation between static friction and normal reaction.
+ch04-t08 | SINGLE | marks 2     | years [2019]
+    State the laws of limiting friction.
+ch04-t09 | SINGLE | marks 1     | years [2022]
+    A child of 30 kg stands in a lift. What happens to the apparent weight if the lift moves up with uniform acceleration?
+ch04-t10 | SINGLE | marks 1     | years [2022]
+    Write an expression for the apparent weight of the child.
+ch04-t11 | NUMERICAL | marks 2     | years [2019]
+    Two billiard balls each of mass 0.05 kg moving in opposite directions with speed 6 m/s collide and rebound with the same speed. What is the impulse imparted to each ball due to the other?
+ch04-t12 | NUMERICAL | marks 2     | years [2019]
+    Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction is 0.15.
+ch04-t13 | NUMERICAL | marks 1     | years [2020]
+    A circular road of radius 300 m is banked at 15 deg. Coefficient of friction 0.2. What is the optimum speed of the car? (g = 9.8)
+ch04-t14 | NUMERICAL | marks 1½    | years [2022]
+    A bullet of mass 15 g fired with velocity 100 m/s from a gun of mass 2 kg. Find the recoil speed of the gun.
+ch04-t15 | NUMERICAL | marks 2     | years [2022]
+    Find the apparent weight if the lift moves down with constant acceleration 5 m/s^2.
+
+-- RAW QUESTIONS --
+#1 [2025 March] page 14
+  Q: (a)State Newton’s second law of motion. (b)Derive the equation of force using the above law. (1+2) 2025 MARCH
+  A: Ans: (a)Newton’s second law states that the rate of change of momentum of a body is directly proportional to the applied force and the change takes place in the direction of force. (b) 𝐹 ∝ 𝑑𝑃⃗ 𝑑𝑡 𝐹 ∝ 𝑑(𝑚𝑣)⃗⃗⃗⃗ 𝑑𝑡 𝐹 ∝𝑚 𝑑𝑣⃗ 𝑑𝑡 but 𝑎 = 𝑑𝑣⃗ 𝑑𝑡 𝐹 𝛼 𝑚𝑎 𝐹 = 𝑘𝑚𝑎 if k=1, then 𝐹 = 𝑚𝑎
+
+#2 [2025 March] page 14
+  Q: A car is moving in a circular level road with uniform speed. 2025 MARCH (a)Draw a diagram showing all forces acting on it. (b)Obtain the equation for maximum velocity of the car. (c)Comment on any method to increase the maximum safe velocity of car. (1.5+2.5+1)
+  A: Ans: a) b) The force of friction provides the necessary centripetal force . 𝑓𝑠= 𝑚𝑣2 𝑅 𝜇𝑠𝑁= 𝑚𝑣2 𝑅 𝜇𝑠𝑚𝑔= 𝑚𝑣2 𝑅 𝑣2 = 𝜇𝑠𝑅𝑔 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 c) Any one method i)Banking of roads ii) Increase the radius of the circular path iii) Increase the co efficient of friction
+
+#3 [2024 March] page 14
+  Q: State Newton’s 2nd law of motion and show F=ma. 2024 MARCH
+  A: Ans : Refer Q 1.
+
+#4 [2024 March] page 14
+  Q: (a)State and prove the law of conservation of linear momentum. 2024 MARCH (b)What is friction? Mention its different types. (c)At equilibrium the net force acting on a body is --------- (2+2+1)
+  A: Ans: a) If there is no external force acting on a system of particles ,then their total momentum will remain constant. By Newton’s second law, 𝐹𝑒𝑥𝑡= 𝑑𝑃 𝑑𝑡 If 𝐹𝑒𝑥𝑡= 0 dP=0 ⸫ P = constant b)Friction is the force that opposes relative motion between two surfaces in contact. Types of friction -1) static friction 2) kinetic friction c) zero
+
+#5 [2024 March] page 15
+  Q: The optimum speed of a car on a banked road to avoid wear and tear on its tyre is given by (a) √Rg tanθ (b)√Rg Cot θ (c) √Rg Sin θ (d) √Rg Cos θ (1) 2024 MARCH
+  A: Ans: a) √Rg tanθ
+
+#6 [] page 15
+  Q: A batsman hits back a ball straight into the direction of the bowler without changing its initial speed of 12 m/s. If the mass of the ball is 0.15kg, determine the impulse imparted to the ball. (2)
+  A: Ans: Impulse = change in momentum I = m(v – u) I = 0.15 x 12 – (0.15 x -12) = 3.6 Ns
+
+#7 [] page 15
+  Q: Static friction opposes impending motion : (a)Write the mathematical equation connecting the limiting value of static friction with normal reaction. (b)Derive expression for maximum safe speed on a level road. (c)A cyclist speeding at 18 km/h on a level road takes a sharp circular turn of radius 3 m without reducing the speed.The coefficient of static friction between the tyre and the road is 0.1.Will the cyclist slip while taking the turn.Why ?(1+2+2) SEP 2023
+  A: Ans: a. Fs = μsN b. Refer Q 2 c. 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 𝑣𝑚𝑎𝑥= √0.1𝑥3 𝑥 9.8 = √2.94 = 1.71m/s Vcycle= 18 km/hr. = 5 m/s > 1.71 The cyclists will slip while turning
+
+#8 [March 2023] page 15
+  Q: ---------- is the measure of inertia MARCH 2023
+  A: Ans: Mass
+
+#9 [March 2023] page 15
+  Q: While firing a bullet the gun recoils. (a)Which conservation law helps you to explain this phenomenon ? (b)”In the firing process, the speed of the gun is very low compared to the speed of bullet”. Substantiate the above statement mathematically.(3) MARCH 2023
+  A: Ans : (a)Law of conservation of momentum. (b)Total momentum before firing = Total momentum after firing 0 = MV + mv 𝑉= −𝑚𝑣 𝑀 M = mass of gun, m= mass of bullet V= velocity of gun. v = velocity of bullet 𝑉 𝛼 1 𝑀 M is very large . hence V is small
+
+#10 [March 2023] page 15
+  Q: (a)Sketch the schematic diagram of a vehicle on a banked road and mark various forces acting on it. (b)Obtain an expression for maximum safe speed for a vehicle in the banked road.(without considering friction) (2 + 2) MARCH 2023
+  A: Ans: a) b) 𝑚𝑔= 𝑁 𝐶𝑜𝑠𝜃 −−−−(1) 𝑚𝑣2 𝑅 = 𝑁 sin 𝜃 ---------(2) (2) / (1) 𝑚𝑣2 𝑅 𝑚𝑔 = 𝑁sin𝜃 𝑁cos 𝜃 𝑉2 𝑅𝑔= tan 𝜃 𝑉= √𝑅𝑔tan 𝜃
+
+#11 [] page 16
+  Q: State and prove Newton’s second law of motion .(3) OCT 2022
+  A: Ans: Refer Q1
+
+#12 [] page 16
+  Q: Derive the expression for maximum speed of a car on a banked road considering friction.(3) OCT 2022
+  A: Ans : The vehicle is under the action of the following forces i) Its weight mg acting vertically downward ii) ii) the normal reaction N of the ground on the car acting aong the normal to the banked road. iii) the frictional force fs between the tyres and the road. The car does not have any vertical motion , therefore 𝑚𝑔+ 𝑓𝑠sin𝜃= 𝑁cos 𝜃 𝑚𝑔= 𝑁cos𝜃−𝑓𝑠sin 𝜃 𝑚𝑔= 𝑁cos𝜃−𝜇𝑠𝑁sin𝜃−−−−(1) The forces Nsin 𝜃 and 𝑓𝑠cos 𝜃 together provide the necessary centripetal force 𝑚𝑣2 𝑅 = Nsin𝜃+ 𝑓𝑠cos 𝜃 𝑚𝑣2 𝑅 = Nsin𝜃+ 𝜇𝑠N cos𝜃 ------(2) (2) (1) 𝑚𝑣2 𝑅 𝑚𝑔= Nsin 𝜃+ 𝜇𝑠N cos𝜃 𝑁cos 𝜃−𝜇𝑠𝑁sin𝜃 𝑉3 𝑅𝑔= sin𝜃+ 𝜇𝑠 cos 𝜃 cos 𝜃−𝜇𝑠sin𝜃 𝑉2 𝑅𝑔= tan 𝜃+ 𝜇𝑠 1 −𝜇𝑠tan 𝜃 𝑉2 = 𝑅𝑔(𝑡𝑎𝑛𝜃+𝜇𝑠) 1−𝜇𝑠tan𝜃 V = √ 𝑅𝑔(𝑡𝑎𝑛𝜃+𝜇𝑠) 1−𝜇𝑠tan 𝜃
+
+#13 [] page 17
+  Q: The limiting value of static friction is JAN 2022 (i) proportional to area of contact (ii) inversely proportional to area of contact (iii) proportional to square of area of contact (iv) independent of area of contact ,(1)
+  A: Ans (iv) Independent of area of contact
+
+#14 [] page 17
+  Q: State Newton’s second law of motion and derive the equation F = ma.(3) JAN 2022
+  A: Ans –Refer Q1
+
+#15 [] page 17
+  Q: The various forces acting on a car (P) on a banked road are shown in the figure. JAN 2022 (a) Name the forces labelled N and f. (b) The sum of the forces ----------- and ------------ provides the necessary centripetal force for the car.(3)
+  A: Ans a) N – Normal Reaction. f –force of friction b) N Sinθ and f Cosθ
+
+#16 [] page 17
+  Q: (a)State Newton’s third law of motion. (b) Two billiard balls each of mass 0.05 kg moving in opposite directions with speed 6 m/s collide and rebound with the same speed.What is the impulse imparted to each ball due to the other ?(4) JAN 2022
+  A: Ans: a) Newton’s third law states that ,To every action there is an equal and opposite reaction. b) Impulse = change in momentum = mv - mu = m(v-u ) = 0.05 [ 6 – ( -6)] = 0.6 Ns
+
+#17 [] page 17
+  Q: A car of mass m is taking a circular turn of radius R on a horizontal road.The coefficient of static friction between the tyres and the road is μ (a)Derive an expression for the maximum possible safe speed of the car. (b)Let μ= 0.1 and R = 20m.If the car moves at a speed of 5 m/s, will the car slip while taking the turn ? JAN 2022
+  A: Ans: a) Refer Q2 b) 𝑉𝑚𝑎𝑥= √𝜇𝑅𝑔 𝑉𝑚𝑎𝑥= √0,1𝑥 20 𝑥 9.8 = 4.42m/s Since velocity of car = 5m/s > 𝑉𝑚𝑎𝑥 car will slip
+
+#18 [] page 17
+  Q: A light and a heavy body have equal momentum.Which one has greater kinetic energy ?(1)
+  A: Ans : lighter body JAN 2022
+
+#19 [] page 17
+  Q: A person firing a bullet from a gun experiences a backward jerk : (a)Write the principle behind this. (b) A bullet of mass 15 g fired with a velocity of 100 m/s from a gun of mass 2 kg.Find the recoil speed of gun (2) JUN 2022
+  A: Ans: (a) Law of conservation of linear momentum Or Newton’s third law (b) Recoil speed, |V| = 𝑚𝑣 𝑀= 0.05 𝑥100 2 = = 0.75𝑚 𝑠
+
+#20 [June 2022] page 18
+  Q: A child of mass 30 kg is standing inside a lift. (a)What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration ? (b)Write an expression for the apparent weight of the child. (c)Find the apparent weight of the child, if the lift is moving down with constant acceleration of 5 m/s2. ( 1 + 1 + 2 )
+  A: Ans : JUNE 2022 a) apparent weight increases b) Apparent weight = mg +ma c) when the lift goes down with constant acceleration, Apparent weight = mg-ma = m (g-a) = 30 ( 9.8-5) = 144 N
+
+#21 [June 2022] page 18
+  Q: Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. (a)Draw the schematic diagram of a vehicle on a banked road and mark the various force acting on it. JUNE 2022 (b)Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force( 2 + 3)
+  A: Ans: Refer Q12
+
+#22 [] page 18
+  Q: Momentum is a -------------- quantity. (vector/scalar) SEPT 2021
+  A: Ans: vector
+
+#23 [] page 18
+  Q: 23.State Newton’s second law of motion and write the equation of force.(3) SEPT 2021
+  A: Ans: Ref Q1
+
+#24 [] page 18
+  Q: 24.State the laws of static friction.(3) SEPT 2021
+  A: Ans: i).The limiting static friction is independent of the area of the surfaces in contact. ii).The limiting static friction fs is directly proportional to Normal reaction N. Fs = μsN
+
+#25 [] page 18
+  Q: Various forces acting on a car in circular motion through a banked road is shown. (a)Write the name of forces A and B. (b)A cyclist travelling on a level road takes a sharp circular turn of radius 3 m without reducing the speed. The co-efficient of static friction between the tyres and the roads is 0.1.Calculate the maximum permissible speed to avoid slipping. ( 2 + 3 = 5 ) SEP 2021
+  A: Ans : (a) A . normal reaction (N) B – centripetal force or N sinθ + f Cosθ b) 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 = √0.1 𝑥 3𝑥9.8 = √2.94 = 1.715 m/s
+

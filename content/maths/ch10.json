@@ -1,0 +1,1489 @@
+{
+  "number": 10,
+  "title": "Conic Sections",
+  "blurb": "Circles, parabolas, ellipses, and hyperbolas — standard equations, foci, vertices, eccentricity, latus rectum, and geometric applications across 89 board questions from 2008 to 2026.",
+  "questions": [
+    {
+      "id": "m10-q001",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m10-t04"],
+      "question": "<p>Find the coordinates of the focus of the parabola whose vertex is at $(0, 0)$ and passing through the point $(8, 4)$ symmetric with respect to $x$-axis.</p>",
+      "steps": [
+        "Since the vertex is at $(0, 0)$, the parabola is symmetric about the $x$-axis, and it passes through $(8, 4)$ in the first quadrant ($x > 0$), its equation has the standard form $y^2 = 4ax$.",
+        "Substitute $(8, 4)$ into $y^2 = 4ax$: $4^2 = 4a(8) \\implies 16 = 32a \\implies a = \\frac{16}{32} = \\frac{1}{2}$.",
+        "Hence the focus is $(a, 0) = \\left(\\frac{1}{2}, 0\\right)$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{1}{2}, 0\\right)$</p>",
+      "boardTip": "Check the sign of the coordinate along the axis of symmetry: $(8, 4)$ has $x > 0$, so use $y^2 = 4ax$ (rightward) rather than $y^2 = -4ax$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2026, "number": 1, "part": "a", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q002",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Write the equation of a circle with centre at the origin and making intercept $4$ on $y$-axis.</p>",
+      "steps": [
+        "A circle centred at the origin $(0, 0)$ with radius $r$ has equation $x^2 + y^2 = r^2$.",
+        "Since it makes an intercept of $4$ on the $y$-axis, the point $(0, 4)$ lies on the circle, giving $0^2 + 4^2 = r^2 \\implies r^2 = 16$ (so $r = 4$).",
+        "Substituting $r^2 = 16$ gives $x^2 + y^2 = 16$."
+      ],
+      "finalAnswer": "<p>$x^2 + y^2 = 16$</p>",
+      "boardTip": "An intercept $c$ on the $y$-axis means the curve passes through $(0, c)$, so substitute $x = 0, y = 4$ into $x^2 + y^2 = r^2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2026, "number": 1, "part": "b", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q003",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$. Find the following: Foci and vertices</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$ with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a > b$), we get $a^2 = 36 \\implies a = 6$ and $b^2 = 16 \\implies b = 4$. The major axis lies along the $x$-axis.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{36 - 16} = \\sqrt{20} = 2\\sqrt{5}$.",
+        "Therefore, foci are $(\\pm c, 0) = (\\pm 2\\sqrt{5}, 0)$ and vertices are $(\\pm a, 0) = (\\pm 6, 0)$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 2\\sqrt{5}, 0)$; Vertices: $(\\pm 6, 0)$</p>",
+      "boardTip": "Always check which denominator is larger: $36 > 16$ under $x^2$ means the major axis is the $x$-axis, so foci and vertices take $(\\pm c, 0)$ and $(\\pm a, 0)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2026, "number": 2, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q004",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$. Find the following: Length of the major and minor axis.</p>",
+      "steps": [
+        "From $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$, we have $a = 6$ and $b = 4$.",
+        "Length of the major axis $= 2a = 2(6) = 12$ and length of the minor axis $= 2b = 2(4) = 8$."
+      ],
+      "finalAnswer": "<p>Major axis $= 12$, Minor axis $= 8$</p>",
+      "boardTip": "Do not stop at $a$ and $b$ — axes lengths are $2a$ and $2b$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2026, "number": 2, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q005",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$. Find the following: Length of the latus rectum.</p>",
+      "steps": [
+        "Using $a = 6$ and $b^2 = 16$, apply the formula for the latus rectum of an ellipse: $\\frac{2b^2}{a}$.",
+        "Substitute values: $\\frac{2(16)}{6} = \\frac{32}{6} = \\frac{16}{3}$."
+      ],
+      "finalAnswer": "<p>$\\frac{16}{3}$</p>",
+      "boardTip": "Reduce $\\frac{32}{6}$ carefully to $\\frac{16}{3}$ — avoid arithmetic slips when dividing numerator and denominator by $2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2026, "number": 2, "part": "iii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q006",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$. Find the following: Eccentricity</p>",
+      "steps": [
+        "Here $a = 6$ and $c = \\sqrt{a^2 - b^2} = \\sqrt{36 - 16} = \\sqrt{20} = 2\\sqrt{5}$.",
+        "Eccentricity is $e = \\frac{c}{a} = \\frac{2\\sqrt{5}}{6} = \\frac{\\sqrt{5}}{3}$."
+      ],
+      "finalAnswer": "<p>$e = \\frac{\\sqrt{5}}{3}$</p>",
+      "boardTip": "For every ellipse, verify that $0 < e < 1$ (here $\\frac{\\sqrt{5}}{3} \\approx 0.745 < 1$).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2026, "number": 2, "part": "iv", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q007",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Consider the given circle. Write the centre of the circle.</p>",
+      "steps": [
+        "From the figure, the circle lies in the first quadrant and touches the $x$-axis at $(2, 0)$ and the $y$-axis at $(0, 2)$.",
+        "Since a tangent is perpendicular to the radius at the point of contact, the centre lies on $x = 2$ and $y = 2$, so the centre is $(2, 2)$."
+      ],
+      "finalAnswer": "<p>$(2, 2)$</p>",
+      "boardTip": "When a circle in the first quadrant touches both axes, its centre is $(r, r)$ where $r$ is the distance from the origin to either point of tangency.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2025-q03-circle.png",
+          "placement": "question",
+          "alt": "Circle in the first quadrant touching the x-axis at (2, 0) and the y-axis at (0, 2).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2025, "number": 3, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q008",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Consider the given circle. Find the equation of the circle.</p>",
+      "steps": [
+        "From part (i), the centre is $(h, k) = (2, 2)$ and the radius is the distance from $(2, 2)$ to $(2, 0)$, so $r = 2$.",
+        "Substitute into $(x - h)^2 + (y - k)^2 = r^2$: $(x - 2)^2 + (y - 2)^2 = 2^2 = 4$.",
+        "Expanding gives $x^2 - 4x + 4 + y^2 - 4y + 4 = 4 \\implies x^2 + y^2 - 4x - 4y + 4 = 0$."
+      ],
+      "finalAnswer": "<p>$(x - 2)^2 + (y - 2)^2 = 4$ (or $x^2 + y^2 - 4x - 4y + 4 = 0$)</p>",
+      "boardTip": "Both standard centre-radius form and expanded general form earn full marks; check $(2, 0)$ and $(0, 2)$ satisfy your final equation.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2025-q03-circle.png",
+          "placement": "question",
+          "alt": "Circle in the first quadrant touching the x-axis at (2, 0) and the y-axis at (0, 2).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2025, "number": 3, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q009",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse has its foci at $(\\pm 5, 0)$ and length of major axis $26$. Find the length of the minor axis.</p>",
+      "steps": [
+        "Foci $(\\pm 5, 0)$ lie on the $x$-axis with $c = 5$, and length of major axis $2a = 26 \\implies a = 13$.",
+        "Using $b^2 = a^2 - c^2$: $b^2 = 13^2 - 5^2 = 169 - 25 = 144 \\implies b = 12$.",
+        "Therefore, length of the minor axis $= 2b = 2(12) = 24$."
+      ],
+      "finalAnswer": "<p>$24$</p>",
+      "boardTip": "Remember $5, 12, 13$ is a standard Pythagorean triple, and multiply $b$ by $2$ for the length of the minor axis.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2025, "number": 4, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q010",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse has its foci at $(\\pm 5, 0)$ and length of major axis $26$. Find the length of the latus rectum and eccentricity of the ellipse.</p>",
+      "steps": [
+        "Using $a = 13$, $b = 12$, and $c = 5$ from part (i):",
+        "Length of the latus rectum $= \\frac{2b^2}{a} = \\frac{2(12^2)}{13} = \\frac{288}{13}$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{5}{13}$."
+      ],
+      "finalAnswer": "<p>Length of latus rectum $= \\frac{288}{13}$, Eccentricity $e = \\frac{5}{13}$</p>",
+      "boardTip": "Write the formulas $\\text{LR} = \\frac{2b^2}{a}$ and $e = \\frac{c}{a}$ explicitly before substituting values.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2025, "number": 4, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q011",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse has its foci at $(\\pm 5, 0)$ and length of major axis $26$. Also write the equation of the ellipse.</p>",
+      "steps": [
+        "Since the foci $(\\pm 5, 0)$ lie on the $x$-axis, the major axis is along the $x$-axis and the equation is $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$.",
+        "Substituting $a = 13$ and $b = 12$ gives $\\frac{x^2}{169} + \\frac{y^2}{144} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{169} + \\frac{y^2}{144} = 1$</p>",
+      "boardTip": "Verify that the larger denominator $a^2 = 169$ sits under $x^2$ because the foci lie on the $x$-axis.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2025, "number": 4, "part": "iii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q012",
+      "marks": "3",
+      "examTags": ["March 2024"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Find the coordinates of focus, equation of directrix and length of latus rectum of the parabola $x^2 = 12y$.</p>",
+      "steps": [
+        "Compare $x^2 = 12y$ with the upward parabola $x^2 = 4ay$: $4a = 12 \\implies a = 3$.",
+        "Coordinates of focus $= (0, a) = (0, 3)$.",
+        "Equation of directrix: $y = -a \\implies y = -3$ (or $y + 3 = 0$).",
+        "Length of latus rectum $= 4a = 4(3) = 12$."
+      ],
+      "finalAnswer": "<p>Focus: $(0, 3)$; Directrix: $y = -3$ (or $y + 3 = 0$); Latus rectum $= 12$</p>",
+      "boardTip": "When $x^2$ appears with positive coefficient on $y$, the parabola opens upwards along $+y$, so focus is $(0, a)$ and directrix is $y = -a$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2024, "number": 5, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q013",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse has its foci on $(\\pm 4, 0)$ and vertices at $(\\pm 5, 0)$. Find the length of the minor axis.</p>",
+      "steps": [
+        "Here $c = 4$ and $a = 5$.",
+        "Using $c^2 = a^2 - b^2$: $b^2 = a^2 - c^2 = 5^2 - 4^2 = 25 - 16 = 9 \\implies b = 3$.",
+        "Length of the minor axis $= 2b = 2(3) = 6$."
+      ],
+      "finalAnswer": "<p>$6$</p>",
+      "boardTip": "Vertices give $a$, foci give $c$; use $b^2 = a^2 - c^2$ (not $a^2 + c^2$) for an ellipse.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2024, "number": 6, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q014",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse has its foci on $(\\pm 4, 0)$ and vertices at $(\\pm 5, 0)$. Find the length of the latus rectum and eccentricity of the ellipse.</p>",
+      "steps": [
+        "Using $a = 5$, $b = 3$, and $c = 4$ from part (i):",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(3^2)}{5} = \\frac{18}{5}$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$."
+      ],
+      "finalAnswer": "<p>Length of latus rectum $= \\frac{18}{5}$, Eccentricity $e = \\frac{4}{5}$</p>",
+      "boardTip": "Keep exact fractions $\\frac{18}{5}$ and $\\frac{4}{5}$ unless decimals are specifically requested.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2024, "number": 6, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q015",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse has its foci on $(\\pm 4, 0)$ and vertices at $(\\pm 5, 0)$. Also write the equation of the ellipse.</p>",
+      "steps": [
+        "Since foci and vertices lie on the $x$-axis, the standard equation is $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$.",
+        "Substituting $a = 5$ and $b = 3$ gives $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{25} + \\frac{y^2}{9} = 1$</p>",
+      "boardTip": "Check that $(\\pm 5, 0)$ satisfies $\\frac{(\\pm 5)^2}{25} + 0 = 1$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2024, "number": 6, "part": "iii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q016",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Consider a circle centered at $(3, 0)$ and touches $y$-axis at origin. Find the radius of the circle.</p>",
+      "steps": [
+        "Since the circle touches the $y$-axis at the origin $(0, 0)$, the origin lies on the circle and the segment from the centre $(3, 0)$ to $(0, 0)$ is a radius.",
+        "Therefore, radius $r = |3 - 0| = 3$."
+      ],
+      "finalAnswer": "<p>$r = 3$</p>",
+      "boardTip": "When a circle with centre $(h, 0)$ touches the $y$-axis at the origin, its radius is simply $|h|$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2023, "number": 7, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q017",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Consider a circle centered at $(3, 0)$ and touches $y$-axis at origin. Find the equation of the circle.</p>",
+      "steps": [
+        "With centre $(h, k) = (3, 0)$ and radius $r = 3$, the equation is $(x - 3)^2 + (y - 0)^2 = 3^2$.",
+        "Expanding gives $x^2 - 6x + 9 + y^2 = 9 \\implies x^2 + y^2 - 6x = 0$."
+      ],
+      "finalAnswer": "<p>$x^2 + y^2 - 6x = 0$</p>",
+      "boardTip": "Notice the constant term $c = 0$ whenever a circle passes through the origin $(0, 0)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2023, "number": 7, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q018",
+      "marks": "4",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Find the co-ordinates of foci and vertices, eccentricity and length of latus rectum of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ with $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, we get $a = 4$ and $b = 3$ with transverse axis along the $x$-axis.",
+        "Compute $c = \\sqrt{a^2 + b^2} = \\sqrt{4^2 + 3^2} = \\sqrt{25} = 5$.",
+        "Foci are $(\\pm c, 0) = (\\pm 5, 0)$ and vertices are $(\\pm a, 0) = (\\pm 4, 0)$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{5}{4}$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(3^2)}{4} = \\frac{9}{2}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 5, 0)$; Vertices: $(\\pm 4, 0)$; $e = \\frac{5}{4}$; Latus rectum $= \\frac{9}{2}$</p>",
+      "boardTip": "For a hyperbola, $c^2 = a^2 + b^2$ and always check $e > 1$ (here $e = \\frac{5}{4} > 1$).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2023, "number": 8, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q019",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Find the centre and radius of the circle $x^2 + y^2 + 8x + 10y - 8 = 0$.</p>",
+      "steps": [
+        "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$: $2g = 8 \\implies g = 4$, $2f = 10 \\implies f = 5$, and $c = -8$.",
+        "Centre $= (-g, -f) = (-4, -5)$.",
+        "Radius $r = \\sqrt{g^2 + f^2 - c} = \\sqrt{4^2 + 5^2 - (-8)} = \\sqrt{16 + 25 + 8} = \\sqrt{49} = 7$."
+      ],
+      "finalAnswer": "<p>Centre: $(-4, -5)$, Radius: $7$</p>",
+      "boardTip": "Watch the double negative $-c = -(-8) = +8$ inside $\\sqrt{g^2 + f^2 - c}$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2023, "number": 9, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q020",
+      "marks": "4",
+      "examTags": ["March 2023"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Find the co-ordinates of foci, vertices, eccentricity and length of latus rectum of the hyperbola $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$.</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{9} - \\frac{y^2}{16} = 1$ with $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, we have $a = 3$ and $b = 4$ (transverse axis is the $x$-axis because $x^2$ has the positive sign).",
+        "Compute $c = \\sqrt{a^2 + b^2} = \\sqrt{3^2 + 4^2} = 5$.",
+        "Foci are $(\\pm c, 0) = (\\pm 5, 0)$ and vertices are $(\\pm a, 0) = (\\pm 3, 0)$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{5}{3}$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(4^2)}{3} = \\frac{32}{3}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 5, 0)$; Vertices: $(\\pm 3, 0)$; $e = \\frac{5}{3}$; Latus rectum $= \\frac{32}{3}$</p>",
+      "boardTip": "Unlike an ellipse, in a hyperbola $a^2$ is the denominator of the positive term, NOT the larger denominator ($a = 3 < b = 4$ here).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2023, "number": 10, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q021",
+      "marks": "3",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Find the equation of a circle with centre $(2, 2)$ and which passes through the points $(4, 5)$.</p>",
+      "steps": [
+        "The radius $r$ is the distance from the centre $(2, 2)$ to the point $(4, 5)$: $r = \\sqrt{(4 - 2)^2 + (5 - 2)^2} = \\sqrt{4 + 9} = \\sqrt{13}$.",
+        "Using $(x - h)^2 + (y - k)^2 = r^2$ with $(h, k) = (2, 2)$ and $r^2 = 13$ gives $(x - 2)^2 + (y - 2)^2 = 13$ (or $x^2 + y^2 - 4x - 4y - 5 = 0$)."
+      ],
+      "finalAnswer": "<p>$(x - 2)^2 + (y - 2)^2 = 13$</p>",
+      "boardTip": "There is no need to take a decimal approximation for $\\sqrt{13}$ because the circle formula uses $r^2 = 13$ directly.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2022, "number": 11, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q022",
+      "marks": "4",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the foci, vertices, length of the major axis and latus rectum of the ellipse: $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, we get $a = 5$ and $b = 3$ (major axis along the $x$-axis).",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{5^2 - 3^2} = \\sqrt{16} = 4$.",
+        "Foci are $(\\pm c, 0) = (\\pm 4, 0)$ and vertices are $(\\pm a, 0) = (\\pm 5, 0)$.",
+        "Length of major axis $= 2a = 2(5) = 10$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(3^2)}{5} = \\frac{18}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Vertices: $(\\pm 5, 0)$; Major axis $= 10$; Latus rectum $= \\frac{18}{5}$</p>",
+      "boardTip": "Read the required list carefully — this question asks for length of the major axis ($2a = 10$), not eccentricity.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2022, "number": 12, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q023",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Focus of the parabola $y^2 = 8x$ is ……….</p><ul><li>a) $(4, 0)$</li><li>b) $(0, 2)$</li><li>c) $(0, -4)$</li><li>d) $(2, 0)$</li></ul>",
+      "steps": [
+        "Compare $y^2 = 8x$ with the standard rightward parabola $y^2 = 4ax$: $4a = 8 \\implies a = 2$.",
+        "The focus is $(a, 0) = (2, 0)$, which is option d)."
+      ],
+      "finalAnswer": "<p>d) $(2, 0)$</p>",
+      "boardTip": "Divide the coefficient of $x$ by $4$, not $2$: $4a = 8 \\implies a = 2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2022, "number": 13, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q024",
+      "marks": "2",
+      "examTags": ["March 2022"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Find the centre and radius of the circle $x^2 + y^2 + 6x - 4y - 3 = 0$.</p>",
+      "steps": [
+        "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$: $2g = 6 \\implies g = 3$, $2f = -4 \\implies f = -2$, and $c = -3$.",
+        "Centre $= (-g, -f) = (-3, 2)$.",
+        "Radius $r = \\sqrt{g^2 + f^2 - c} = \\sqrt{3^2 + (-2)^2 - (-3)} = \\sqrt{9 + 4 + 3} = \\sqrt{16} = 4$."
+      ],
+      "finalAnswer": "<p>Centre: $(-3, 2)$, Radius: $4$</p>",
+      "boardTip": "Halve the coefficients of $x$ and $y$ and flip their signs to read off the centre $(-g, -f)$ quickly.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2022, "number": 14, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q025",
+      "marks": "4",
+      "examTags": ["March 2022"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the foci, vertices, length of the major axis and the length of latus rectum of the ellipse: $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$.</p>",
+      "steps": [
+        "From $\\frac{x^2}{36} + \\frac{y^2}{16} = 1$, we have $a = 6$, $b = 4$, and $c = \\sqrt{6^2 - 4^2} = \\sqrt{36 - 16} = \\sqrt{20} = 2\\sqrt{5}$.",
+        "Foci are $(\\pm 2\\sqrt{5}, 0)$ and vertices are $(\\pm 6, 0)$.",
+        "Length of the major axis $= 2a = 2(6) = 12$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(4^2)}{6} = \\frac{32}{6} = \\frac{16}{3}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 2\\sqrt{5}, 0)$; Vertices: $(\\pm 6, 0)$; Major axis $= 12$; Latus rectum $= \\frac{16}{3}$</p>",
+      "boardTip": "Simplify $\\sqrt{20} = 2\\sqrt{5}$ and $\\frac{32}{6} = \\frac{16}{3}$ accurately.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2022, "number": 15, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q026",
+      "marks": "3",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Find the coordinates of focus, axis and length of latus rectum of the parabola $y^2 = 8x$.</p>",
+      "steps": [
+        "Comparing $y^2 = 8x$ with $y^2 = 4ax$, we get $4a = 8 \\implies a = 2$.",
+        "Coordinates of focus $= (a, 0) = (2, 0)$.",
+        "Since $y$ is squared and $x$ is linear, the axis of symmetry is the $x$-axis ($y = 0$).",
+        "Length of latus rectum $= 4a = 8$."
+      ],
+      "finalAnswer": "<p>Focus: $(2, 0)$; Axis: $x$-axis; Latus rectum $= 8$</p>",
+      "boardTip": "Notice the question asks for the axis (not the directrix) along with focus and latus rectum.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2021, "number": 16, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q027",
+      "marks": "4",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the foci, vertices, length of the major axis and latus rectum of the ellipse: $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, we get $a = 5$ and $b = 3$ (major axis along the $x$-axis).",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = \\sqrt{16} = 4$.",
+        "Foci are $(\\pm 4, 0)$, vertices are $(\\pm 5, 0)$, length of major axis $= 2a = 10$, and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(9)}{5} = \\frac{18}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Vertices: $(\\pm 5, 0)$; Major axis $= 10$; Latus rectum $= \\frac{18}{5}$</p>",
+      "boardTip": "The $3$–$4$–$5$ ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ is one of the most frequently repeated 4-mark problems — verify all four items asked.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2021, "number": 17, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q028",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Consider the equation $y^2 = 12x$. Find the coordinates of focus.</p>",
+      "steps": [
+        "Compare $y^2 = 12x$ with $y^2 = 4ax$: $4a = 12 \\implies a = 3$.",
+        "Since the parabola opens rightwards, its focus is $(a, 0) = (3, 0)$."
+      ],
+      "finalAnswer": "<p>$(3, 0)$</p>",
+      "boardTip": "$y^2 = 4ax$ has focus $(a, 0)$ on the $x$-axis, whereas $x^2 = 4ay$ has focus $(0, a)$ on the $y$-axis.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2021, "number": 18, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q029",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Consider the equation $y^2 = 12x$. Find equation of the directrix.</p>",
+      "steps": [
+        "From $y^2 = 12x = 4(3)x$, we have $a = 3$.",
+        "The directrix of $y^2 = 4ax$ is $x = -a$, so $x = -3$ (or $x + 3 = 0$)."
+      ],
+      "finalAnswer": "<p>$x = -3$ (or $x + 3 = 0$)</p>",
+      "boardTip": "The directrix is always on the opposite side of the vertex from the focus: focus $(3, 0) \\iff$ directrix $x = -3$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2021, "number": 18, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q030",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Consider the equation $y^2 = 12x$. Find length of latus rectum.</p>",
+      "steps": [
+        "From $y^2 = 12x = 4(3)x$, $a = 3$.",
+        "Length of latus rectum $= 4a = 4(3) = 12$."
+      ],
+      "finalAnswer": "<p>$12$</p>",
+      "boardTip": "For any standard parabola $y^2 = \\pm 4ax$ or $x^2 = \\pm 4ay$, the length of the latus rectum is simply $|4a|$, the coefficient of the linear term.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2021, "number": 18, "part": "c", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q031",
+      "marks": "3",
+      "examTags": ["March 2021"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>Consider an ellipse whose vertices are $(\\pm 5, 0)$ and foci $(\\pm 4, 0)$. Write the equation of the ellipse.</p>",
+      "steps": [
+        "Since vertices $(\\pm 5, 0)$ and foci $(\\pm 4, 0)$ lie on the $x$-axis, $a = 5$ and $c = 4$.",
+        "Compute $b^2 = a^2 - c^2 = 5^2 - 4^2 = 25 - 16 = 9 \\implies b = 3$.",
+        "Hence the equation of the ellipse is $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{25} + \\frac{y^2}{9} = 1$</p>",
+      "boardTip": "Show the $b^2 = a^2 - c^2$ calculation explicitly for full 3-mark credit.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2021, "number": 19, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q032",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>Consider an ellipse whose vertices are $(\\pm 5, 0)$ and foci $(\\pm 4, 0)$. Find the eccentricity of the ellipse.</p>",
+      "steps": [
+        "Here $c = 4$ and $a = 5$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$."
+      ],
+      "finalAnswer": "<p>$e = \\frac{4}{5}$</p>",
+      "boardTip": "Eccentricity $e = \\frac{c}{a}$ is always less than $1$ for an ellipse.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2021, "number": 19, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q033",
+      "marks": "1",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m10-t09"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, given in the figure. $A$ and $B$ are foci of ellipse and $BC$ is perpendicular to $AB$. Find the coordinates of foci.</p>",
+      "steps": [
+        "From $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, we have $a = 5$ and $b = 3$ with major axis along the $x$-axis.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = 4$, so the foci are $A(-4, 0)$ and $B(4, 0)$."
+      ],
+      "finalAnswer": "<p>$(\\pm 4, 0)$, i.e., $A(-4, 0)$ and $B(4, 0)$</p>",
+      "boardTip": "Match the labels in the figure: $A$ is on the negative $x$-axis at $(-4, 0)$ and $B$ is on the positive $x$-axis at $(4, 0)$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-imp2020-q20-ellipse.png",
+          "placement": "question",
+          "alt": "Horizontal ellipse centred at the origin with foci A and B on the x-axis and right-angled triangle ABC where BC is perpendicular to AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2020, "number": 20, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q034",
+      "marks": "3",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m10-t09"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, given in the figure. $A$ and $B$ are foci of ellipse and $BC$ is perpendicular to $AB$. Find the length of the sides of triangle $ABC$.</p>",
+      "steps": [
+        "From part (a), $A = (-4, 0)$ and $B = (4, 0)$, so the distance between the foci is $AB = 2c = 8$.",
+        "Since $BC \\perp AB$ and $C$ lies on the ellipse in the first quadrant directly above $B(4, 0)$, $C$ has $x = 4$. Substituting $x = 4$ into $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ gives $\\frac{16}{25} + \\frac{y^2}{9} = 1 \\implies \\frac{y^2}{9} = \\frac{9}{25} \\implies y = \\frac{9}{5}$. Thus $C = \\left(4, \\frac{9}{5}\\right)$ and $BC = \\frac{9}{5}$ (the semi-latus rectum $\\frac{b^2}{a}$).",
+        "By the Pythagorean theorem in right $\\Delta ABC$, $AC = \\sqrt{AB^2 + BC^2} = \\sqrt{8^2 + \\left(\\frac{9}{5}\\right)^2} = \\sqrt{64 + \\frac{81}{25}} = \\sqrt{\\frac{1681}{25}} = \\frac{41}{5}$."
+      ],
+      "finalAnswer": "<p>$AB = 8$, $BC = \\frac{9}{5}$ (or $1.8$), $AC = \\frac{41}{5}$ (or $8.2$)</p>",
+      "boardTip": "Check using the focal property of an ellipse: $AC + BC = \\frac{41}{5} + \\frac{9}{5} = 10 = 2a$. Never use the parabola latus-rectum coordinates $(a, 2a)$ on an ellipse.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-imp2020-q20-ellipse.png",
+          "placement": "question",
+          "alt": "Horizontal ellipse centred at the origin with foci A and B on the x-axis and right-angled triangle ABC where BC is perpendicular to AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2020, "number": 20, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q035",
+      "marks": "2",
+      "examTags": ["March 2020"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Let $A(1, 2)$ be a fixed point and ‘$P$’ be a variable point in the same plane. $P$ moves in the plane in such a way that its distance from $A$ is always a constant. Suppose ‘$P$’ is at the point $(3, 5)$, find the equation of the path traced by ‘$P$’.</p>",
+      "steps": [
+        "The locus of a point $P$ moving at a constant distance from a fixed point $A(1, 2)$ is a circle with centre $(1, 2)$.",
+        "Since $(3, 5)$ lies on the path, radius $r = \\sqrt{(3 - 1)^2 + (5 - 2)^2} = \\sqrt{2^2 + 3^2} = \\sqrt{4 + 9} = \\sqrt{13}$.",
+        "Equation of the circle: $(x - 1)^2 + (y - 2)^2 = (\\sqrt{13})^2 \\implies (x - 1)^2 + (y - 2)^2 = 13$."
+      ],
+      "finalAnswer": "<p>$(x - 1)^2 + (y - 2)^2 = 13$</p>",
+      "boardTip": "Identify the geometric definition first: constant distance from a fixed point always defines a circle.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2020, "number": 21, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q036",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>Consider the ellipse shown in the figure. Find the equation of the ellipse.</p>",
+      "steps": [
+        "From the figure, the $y$-intercepts are $C(0, -3)$ and $D(0, 3)$, and the $x$-intercepts are $A(-2, 0)$ and $B(2, 0)$.",
+        "Since $3 > 2$, the major axis is along the $y$-axis with $a = 3$ and $b = 2$.",
+        "Therefore, the equation is $\\frac{x^2}{b^2} + \\frac{y^2}{a^2} = 1 \\implies \\frac{x^2}{4} + \\frac{y^2}{9} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{4} + \\frac{y^2}{9} = 1$</p>",
+      "boardTip": "Read the intercepts carefully: here the ellipse is vertical, so $a^2 = 9$ goes under $y^2$ and $b^2 = 4$ goes under $x^2$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2020-q22-ellipse.png",
+          "placement": "question",
+          "alt": "Vertical ellipse centred at the origin with x-intercepts A(-2, 0), B(2, 0) and vertices C(0, -3), D(0, 3).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2020, "number": 22, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q037",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Consider the ellipse shown in the figure. Find the coordinates of foci.</p>",
+      "steps": [
+        "From part (a), $a = 3$, $b = 2$, and the major axis lies along the $y$-axis.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{3^2 - 2^2} = \\sqrt{5}$, so the foci are $(0, \\pm \\sqrt{5})$."
+      ],
+      "finalAnswer": "<p>$(0, \\pm \\sqrt{5})$</p>",
+      "boardTip": "Because the major axis is the $y$-axis, write the foci as $(0, \\pm c)$, not $(\\pm c, 0)$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2020-q22-ellipse.png",
+          "placement": "question",
+          "alt": "Vertical ellipse centred at the origin with x-intercepts A(-2, 0), B(2, 0) and vertices C(0, -3), D(0, 3).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2020, "number": 22, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q038",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m10-t09"],
+      "question": "<p>Let $S$ and $S'$ be foci of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$. Let $P$ be a point on the ellipse, then $PS + PS' = \\dots\\dots\\dots$</p>",
+      "steps": [
+        "From $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$, we have $a^2 = 25 \\implies a = 5$.",
+        "By the focal property of an ellipse, the sum of focal distances of any point $P$ on it equals the length of the major axis: $PS + PS' = 2a = 2(5) = 10$."
+      ],
+      "finalAnswer": "<p>$10$</p>",
+      "boardTip": "For every point $P$ on an ellipse, $PS + PS' = 2a$ is constant and equals the major axis length.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2019, "number": 23, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q039",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Let $S$ and $S'$ be foci of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$. Find the coordinates of $S$ and $S'$.</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$ with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, we have $a = 5$ and $b = 4$.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{5^2 - 4^2} = \\sqrt{25 - 16} = \\sqrt{9} = 3$.",
+        "Hence the foci are $S(3, 0)$ and $S'(-3, 0)$."
+      ],
+      "finalAnswer": "<p>$S(3, 0)$ and $S'(-3, 0)$ (i.e., $(\\pm 3, 0)$)</p>",
+      "boardTip": "Read the second denominator carefully: here $b^2 = 16$ ($b = 4$), NOT $9$ ($b = 3$) — do not confuse this with $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2019, "number": 23, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q040",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Let $S$ and $S'$ be foci of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$. Find the length of the latus rectum.</p>",
+      "steps": [
+        "From $\\frac{x^2}{25} + \\frac{y^2}{16} = 1$, we have $a = 5$ and $b^2 = 16$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(16)}{5} = \\frac{32}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{32}{5}$</p>",
+      "boardTip": "Use $b^2 = 16$ directly from the equation to get $\\frac{2 \\times 16}{5} = \\frac{32}{5}$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2019, "number": 23, "part": "iii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q041",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Consider the circle $C: x^2 + y^2 - 4x + 6y - 12 = 0$. Find the centre and radius of the circle $C$.</p>",
+      "steps": [
+        "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$: $g = -2$, $f = 3$, and $c = -12$.",
+        "Centre $= (-g, -f) = (2, -3)$.",
+        "Radius $r = \\sqrt{g^2 + f^2 - c} = \\sqrt{(-2)^2 + 3^2 - (-12)} = \\sqrt{4 + 9 + 12} = \\sqrt{25} = 5$."
+      ],
+      "finalAnswer": "<p>Centre: $(2, -3)$, Radius: $5$</p>",
+      "boardTip": "Note that $-g = -(-2) = 2$ and $-f = -3$, so the centre is $(2, -3)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2019, "number": 24, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q042",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Consider the circle $C: x^2 + y^2 - 4x + 6y - 12 = 0$. Find the equation of another circle which is concentric with the circle $C$ and double the radius of $C$.</p>",
+      "steps": [
+        "Concentric circles share the same centre, so from part (a), the new circle has centre $(2, -3)$ and radius $2r = 2(5) = 10$.",
+        "Substitute into $(x - h)^2 + (y - k)^2 = R^2$: $(x - 2)^2 + (y - (-3))^2 = 10^2$, giving $(x - 2)^2 + (y + 3)^2 = 100$."
+      ],
+      "finalAnswer": "<p>$(x - 2)^2 + (y + 3)^2 = 100$</p>",
+      "boardTip": "Concentric means identical centre $(2, -3)$, so only the radius doubles from $5$ to $10$ (and $r^2$ quadruples from $25$ to $100$).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2019, "number": 24, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q043",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m10-t04"],
+      "question": "<p>Parabola $y^2 = ax$, which passes through the point $(1, 2)$, its focus is ………..</p>",
+      "steps": [
+        "Substitute $(1, 2)$ into $y^2 = ax$: $2^2 = a(1) \\implies a = 4$, so the parabola is $y^2 = 4x$.",
+        "Comparing $y^2 = 4x$ with the standard form $y^2 = 4px$, we have $4p = 4 \\implies p = 1$, so the focus is $(p, 0) = (1, 0)$."
+      ],
+      "finalAnswer": "<p>$(1, 0)$</p>",
+      "boardTip": "Beware of notation clash: here the question writes $y^2 = ax$ (not $y^2 = 4ax$), so after finding $a = 4$ you must still divide $4$ by $4$ to get focal distance $1$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2019, "number": 24, "part": "c", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q044",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>If an ellipse passing through $(3, 1)$ having foci $(\\pm 4, 0)$, find the length of the major axis.</p>",
+      "steps": [
+        "Since foci $(\\pm 4, 0)$ lie on the $x$-axis, the equation is $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ with $c = 4$, so $a^2 = b^2 + c^2 = b^2 + 16$.",
+        "Since $(3, 1)$ lies on the ellipse: $\\frac{9}{b^2 + 16} + \\frac{1}{b^2} = 1 \\implies 9b^2 + b^2 + 16 = b^4 + 16b^2 \\implies b^4 + 6b^2 - 16 = 0$.",
+        "Factoring gives $(b^2 + 8)(b^2 - 2) = 0$. Since $b^2 > 0$, we get $b^2 = 2$ and $a^2 = 16 + 2 = 18 \\implies a = 3\\sqrt{2}$.",
+        "Hence the length of the major axis is $2a = 2(3\\sqrt{2}) = 6\\sqrt{2}$."
+      ],
+      "finalAnswer": "<p>$6\\sqrt{2}$</p>",
+      "boardTip": "Discard $b^2 = -8$ explicitly since $b^2$ must be positive for an ellipse.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2019, "number": 25, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q045",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>If an ellipse passing through $(3, 1)$ having foci $(\\pm 4, 0)$, find the standard equation of the ellipse.</p>",
+      "steps": [
+        "From part (a), $a^2 = 18$ and $b^2 = 2$, with major axis along the $x$-axis.",
+        "Substituting into $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ gives $\\frac{x^2}{18} + \\frac{y^2}{2} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{18} + \\frac{y^2}{2} = 1$</p>",
+      "boardTip": "Verify by plugging $(3, 1)$ back in: $\\frac{9}{18} + \\frac{1}{2} = \\frac{1}{2} + \\frac{1}{2} = 1$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2019, "number": 25, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q046",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>If an ellipse passing through $(3, 1)$ having foci $(\\pm 4, 0)$, find the eccentricity and length of the latus rectum.</p>",
+      "steps": [
+        "Using $a = 3\\sqrt{2}$, $b^2 = 2$, and $c = 4$:",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{4}{3\\sqrt{2}} = \\frac{2\\sqrt{2}}{3}$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(2)}{3\\sqrt{2}} = \\frac{4}{3\\sqrt{2}} = \\frac{2\\sqrt{2}}{3}$."
+      ],
+      "finalAnswer": "<p>$e = \\frac{2\\sqrt{2}}{3}$ (or $\\frac{4}{3\\sqrt{2}}$), Latus rectum $= \\frac{2\\sqrt{2}}{3}$ (or $\\frac{4}{3\\sqrt{2}}$)</p>",
+      "boardTip": "Rationalising $\\frac{4}{3\\sqrt{2}} = \\frac{2\\sqrt{2}}{3}$ makes both answers cleaner and easy to check.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2019, "number": 25, "part": "c", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q047",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>Foci of the ellipse in the given figure are $(\\pm \\sqrt{12}, 0)$ and vertices are $(\\pm 4, 0)$. Find the equation of the ellipse.</p>",
+      "steps": [
+        "Here $c = \\sqrt{12}$ and $a = 4$, with major axis along the $x$-axis.",
+        "Compute $b^2 = a^2 - c^2 = 4^2 - (\\sqrt{12})^2 = 16 - 12 = 4$.",
+        "Hence the equation of the ellipse is $\\frac{x^2}{16} + \\frac{y^2}{4} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{16} + \\frac{y^2}{4} = 1$</p>",
+      "boardTip": "Note that $b^2 = 4 \\implies b = 2$, so the lower co-vertex $C$ in the figure is $(0, -2)$ — needed for part (c).",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-imp2018-q26-ellipse-circle.png",
+          "placement": "question",
+          "alt": "Ellipse centred at the origin with major-axis vertices A and B and a smaller inscribed circle passing through A, B, and lower co-vertex C.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2018, "number": 26, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q048",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Write the equation of a circle with centre $(0, k)$ and radius $r$.</p>",
+      "steps": [
+        "Using the standard centre-radius form $(x - h)^2 + (y - g)^2 = r^2$ with centre $(0, k)$:",
+        "Substitute $h = 0$ and vertical coordinate $k$ to get $x^2 + (y - k)^2 = r^2$."
+      ],
+      "finalAnswer": "<p>$x^2 + (y - k)^2 = r^2$</p>",
+      "boardTip": "Since the centre $(0, k)$ lies on the $y$-axis, the $x$-term simplifies to $x^2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2018, "number": 26, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q049",
+      "marks": "3",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>The circle in the figure passes through the points $A$, $B$ and $C$ on ellipse. Find the equation of a circle.</p>",
+      "steps": [
+        "From part (a), the vertices on the $x$-axis are $A(-4, 0)$ and $B(4, 0)$, and the lower co-vertex is $C(0, -2)$.",
+        "From part (b), the circle with centre $(0, k)$ and radius $r$ has equation $x^2 + (y - k)^2 = r^2$. Passing through $C(0, -2)$ with $k > 0$ gives $r = k - (-2) = k + 2$, so $k = r - 2$.",
+        "Passing through $B(4, 0)$ gives $4^2 + (0 - k)^2 = r^2 \\implies k^2 + 16 = r^2$.",
+        "Substitute $k = r - 2$: $(r - 2)^2 + 16 = r^2 \\implies r^2 - 4r + 4 + 16 = r^2 \\implies 4r = 20 \\implies r = 5$, and $k = 5 - 2 = 3$.",
+        "Hence the circle equation is $x^2 + (y - 3)^2 = 5^2$, i.e., $x^2 + (y - 3)^2 = 25$."
+      ],
+      "finalAnswer": "<p>$x^2 + (y - 3)^2 = 25$</p>",
+      "boardTip": "Verify all three points on $x^2 + (y - 3)^2 = 25$: $(\\pm 4, 0)$ gives $16 + 9 = 25$ and $(0, -2)$ gives $0 + 25 = 25$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-imp2018-q26-ellipse-circle.png",
+          "placement": "question",
+          "alt": "Ellipse centred at the origin with major-axis vertices A and B and a smaller inscribed circle passing through A, B, and lower co-vertex C.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2018, "number": 26, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m10-q050",
+      "marks": "4",
+      "examTags": ["March 2018"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Find the equation of the circle passing through the points $(4, 1)$ and $(6, 5)$ and whose centre is on the line $4x + y = 16$.</p>",
+      "steps": [
+        "Let the centre of the circle be $(h, k)$ and radius be $r$. Since $(h, k)$ lies on $4x + y = 16$, we have $4h + k = 16 \\implies k = 16 - 4h$.",
+        "Since the circle passes through $(4, 1)$ and $(6, 5)$, $(h - 4)^2 + (k - 1)^2 = (h - 6)^2 + (k - 5)^2$.",
+        "Expanding and cancelling $h^2 + k^2$: $-8h + 16 - 2k + 1 = -12h + 36 - 10k + 25 \\implies 4h + 8k = 44 \\implies h + 2k = 11$.",
+        "Substitute $k = 16 - 4h$: $h + 2(16 - 4h) = 11 \\implies -7h = -21 \\implies h = 3$, and $k = 16 - 12 = 4$.",
+        "Radius squared is $r^2 = (3 - 4)^2 + (4 - 1)^2 = 1 + 9 = 10$, so the equation is $(x - 3)^2 + (y - 4)^2 = 10$ (or $x^2 + y^2 - 6x - 8y + 15 = 0$)."
+      ],
+      "finalAnswer": "<p>$(x - 3)^2 + (y - 4)^2 = 10$ (or $x^2 + y^2 - 6x - 8y + 15 = 0$)</p>",
+      "boardTip": "Check $(h, k) = (3, 4)$ against all three conditions: $4(3) + 4 = 16$, $(4 - 3)^2 + (1 - 4)^2 = 10$, and $(6 - 3)^2 + (5 - 4)^2 = 10$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2018, "number": 27, "part": "", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q051",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>The figure shows an ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ and a line $L$. Find the eccentricity and focus of the ellipse.</p>",
+      "steps": [
+        "From $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, we have $a = 5$ and $b = 3$, with major axis along the $x$-axis.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = 4$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$, and the foci are $(\\pm 4, 0)$."
+      ],
+      "finalAnswer": "<p>Eccentricity $e = \\frac{4}{5}$; Foci: $(\\pm 4, 0)$</p>",
+      "boardTip": "Give both foci $(\\pm 4, 0)$ clearly so you are ready for part (c).",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2018-q28-ellipse-line.png",
+          "placement": "question",
+          "alt": "Horizontal ellipse x^2/25 + y^2/9 = 1 with line L passing through its positive x-vertex and positive y-co-vertex.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2018, "number": 28, "part": "a", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q052",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m10-t09"],
+      "question": "<p>The figure shows an ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ and a line $L$. Find the equation of the line $L$.</p>",
+      "steps": [
+        "From the figure, line $L$ passes through the positive $x$-vertex $(5, 0)$ and the positive $y$-co-vertex $(0, 3)$ of the ellipse.",
+        "Using the intercept form $\\frac{x}{p} + \\frac{y}{q} = 1$ with $x$-intercept $5$ and $y$-intercept $3$: $\\frac{x}{5} + \\frac{y}{3} = 1$.",
+        "Multiplying through by $15$ gives $3x + 5y = 15$ (or $3x + 5y - 15 = 0$)."
+      ],
+      "finalAnswer": "<p>$3x + 5y = 15$ (or $3x + 5y - 15 = 0$)</p>",
+      "boardTip": "Intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$ is the fastest way to write the line joining $(a, 0)$ and $(0, b)$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2018-q28-ellipse-line.png",
+          "placement": "question",
+          "alt": "Horizontal ellipse x^2/25 + y^2/9 = 1 with line L passing through its positive x-vertex and positive y-co-vertex.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2018, "number": 28, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q053",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m10-t09"],
+      "question": "<p>The figure shows an ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$ and a line $L$. Find the equation of the line parallel to line $L$ and passing through any one of the foci.</p>",
+      "steps": [
+        "Any line parallel to $L: 3x + 5y = 15$ has the form $3x + 5y = k$.",
+        "Choosing the focus $(4, 0)$ from part (a) and substituting into $3x + 5y = k$: $3(4) + 5(0) = k \\implies k = 12$, giving $3x + 5y = 12$.",
+        "(If the other focus $(-4, 0)$ is used, $k = -12$, giving $3x + 5y = -12$.)"
+      ],
+      "finalAnswer": "<p>$3x + 5y = 12$ (or $3x + 5y = -12$ using $(-4, 0)$)</p>",
+      "boardTip": "Two parallel lines share the same $x$- and $y$-coefficients ($3x + 5y$); only the constant term changes.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch10-march2018-q28-ellipse-line.png",
+          "placement": "question",
+          "alt": "Horizontal ellipse x^2/25 + y^2/9 = 1 with line L passing through its positive x-vertex and positive y-co-vertex.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 10, "kind": "march", "year": 2018, "number": 28, "part": "c", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q054",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>The length of latus rectum of the parabola $y^2 = -8x$.</p><ul><li>i) $-8$</li><li>ii) $8$</li><li>iii) $-4$</li><li>iv) $4$</li></ul>",
+      "steps": [
+        "Compare $y^2 = -8x$ with $y^2 = -4ax$: $4a = 8 \\implies a = 2$.",
+        "Length of the latus rectum is always positive and equals $4a = 8$, which is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $8$</p>",
+      "boardTip": "A length is never negative — discard $-8$ and $-4$ immediately.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2017, "number": 29, "part": "a", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q055",
+      "marks": "3",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the coordinates of foci, the vertices, the length of major axis, minor axis, the eccentricity and the latus rectum of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "Comparing with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, we have $a = 5$, $b = 3$, and $c = \\sqrt{5^2 - 3^2} = 4$ (major axis along $x$-axis).",
+        "Foci are $(\\pm 4, 0)$ and vertices are $(\\pm 5, 0)$.",
+        "Length of major axis $= 2a = 10$, length of minor axis $= 2b = 6$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$, and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(9)}{5} = \\frac{18}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Vertices: $(\\pm 5, 0)$; Major axis $= 10$; Minor axis $= 6$; $e = \\frac{4}{5}$; Latus rectum $= \\frac{18}{5}$</p>",
+      "boardTip": "This question asks for all six properties — tick off each one against the question stem before moving on.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2017, "number": 29, "part": "b", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q056",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m10-t04"],
+      "question": "<p>Find the equation of the parabola with focus $(6, 0)$ and equation of the directrix is $x = -6$.</p>",
+      "steps": [
+        "Since the focus $(6, 0)$ lies on the positive $x$-axis and the directrix is $x = -6$, the vertex is at $(0, 0)$ and the parabola opens rightwards ($y^2 = 4ax$) with $a = 6$.",
+        "Substituting $a = 6$ gives $y^2 = 4(6)x = 24x$."
+      ],
+      "finalAnswer": "<p>$y^2 = 24x$</p>",
+      "boardTip": "Focus $(a, 0)$ with directrix $x = -a$ always corresponds to $y^2 = 4ax$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2017, "number": 30, "part": "a", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q057",
+      "marks": "3",
+      "examTags": ["March 2017"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Find the coordinates of the foci, the vertices, the length of transverse and conjugate axis and eccentricity of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "Comparing $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$ with $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$, we get $a = 4$, $b = 3$, and $c = \\sqrt{a^2 + b^2} = \\sqrt{16 + 9} = 5$.",
+        "Foci are $(\\pm 5, 0)$ and vertices are $(\\pm 4, 0)$.",
+        "Length of transverse axis $= 2a = 8$, length of conjugate axis $= 2b = 6$, and eccentricity $e = \\frac{c}{a} = \\frac{5}{4}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 5, 0)$; Vertices: $(\\pm 4, 0)$; Transverse axis $= 8$; Conjugate axis $= 6$; $e = \\frac{5}{4}$</p>",
+      "boardTip": "For a hyperbola, the axis along the foci is called the transverse axis ($2a$) and the perpendicular axis is the conjugate axis ($2b$).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2017, "number": 30, "part": "b", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q058",
+      "marks": "4",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Find the foci, vertices, the eccentricity and the length of the latus rectum of the hyperbola $16x^2 - 9y^2 = 144$.</p>",
+      "steps": [
+        "Divide both sides by $144$ to put in standard form: $\\frac{16x^2}{144} - \\frac{9y^2}{144} = 1 \\implies \\frac{x^2}{9} - \\frac{y^2}{16} = 1$.",
+        "Thus $a = 3$, $b = 4$, and $c = \\sqrt{a^2 + b^2} = \\sqrt{9 + 16} = 5$ (transverse axis along the $x$-axis).",
+        "Foci are $(\\pm 5, 0)$ and vertices are $(\\pm 3, 0)$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{5}{3}$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(16)}{3} = \\frac{32}{3}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 5, 0)$; Vertices: $(\\pm 3, 0)$; $e = \\frac{5}{3}$; Latus rectum $= \\frac{32}{3}$</p>",
+      "boardTip": "Always convert $Ax^2 - By^2 = C$ to standard form with $1$ on the right-hand side before reading $a^2$ and $b^2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2016, "number": 31, "part": "", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q059",
+      "marks": "4",
+      "examTags": ["March 2016"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the foci, vertices, length of the major axis and eccentricity of the ellipse: $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "From $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, we have $a = 5$ and $b = 3$ (major axis along the $x$-axis).",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = 4$.",
+        "Foci are $(\\pm 4, 0)$, vertices are $(\\pm 5, 0)$, length of major axis $= 2a = 10$, and eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Vertices: $(\\pm 5, 0)$; Major axis $= 10$; $e = \\frac{4}{5}$</p>",
+      "boardTip": "State $a = 5, b = 3, c = 4$ clearly at the start so every derived property follows cleanly.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2016, "number": 32, "part": "", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q060",
+      "marks": "4",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the coordinates of the foci, vertices, eccentricity and the length of the latus rectum of the ellipse $100x^2 + 25y^2 = 2500$.</p>",
+      "steps": [
+        "Divide both sides by $2500$: $\\frac{x^2}{25} + \\frac{y^2}{100} = 1$.",
+        "Since $100 > 25$ sits under $y^2$, this is a vertical ellipse with major axis along the $y$-axis: $a = 10$ and $b = 5$.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{100 - 25} = \\sqrt{75} = 5\\sqrt{3}$.",
+        "Foci are $(0, \\pm 5\\sqrt{3})$, vertices are $(0, \\pm 10)$, eccentricity $e = \\frac{c}{a} = \\frac{5\\sqrt{3}}{10} = \\frac{\\sqrt{3}}{2}$, and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(25)}{10} = 5$."
+      ],
+      "finalAnswer": "<p>Foci: $(0, \\pm 5\\sqrt{3})$; Vertices: $(0, \\pm 10)$; $e = \\frac{\\sqrt{3}}{2}$; Latus rectum $= 5$</p>",
+      "boardTip": "Because the larger denominator $100$ is under $y^2$, both foci and vertices lie on the $y$-axis: $(0, \\pm c)$ and $(0, \\pm a)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2015, "number": 33, "part": "", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q061",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Directrix of the parabola $x^2 = -4ay$ is ………..</p><ul><li>i) $x + a = 0$</li><li>ii) $x - a = 0$</li><li>iii) $y - a = 0$</li><li>iv) $y + a = 0$</li></ul>",
+      "steps": [
+        "The parabola $x^2 = -4ay$ ($a > 0$) opens downwards with vertex $(0, 0)$ and focus $(0, -a)$.",
+        "Its directrix is the horizontal line $y = a$, i.e., $y - a = 0$, which is option iii)."
+      ],
+      "finalAnswer": "<p>iii) $y - a = 0$</p>",
+      "boardTip": "Focus is at $y = -a$, so the directrix is $y = +a$, which rearranges to $y - a = 0$ (watch the sign!).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2015, "number": 34, "part": "a", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q062",
+      "marks": "3",
+      "examTags": ["March 2015"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>Find the equation of the ellipse whose length of the major axis is $20$ and foci are $(0, \\pm 5)$.</p>",
+      "steps": [
+        "Since the foci $(0, \\pm 5)$ lie on the $y$-axis, the major axis is along the $y$-axis with $c = 5$.",
+        "Length of major axis $2a = 20 \\implies a = 10$.",
+        "Compute $b^2 = a^2 - c^2 = 10^2 - 5^2 = 100 - 25 = 75$.",
+        "Hence the equation is $\\frac{x^2}{b^2} + \\frac{y^2}{a^2} = 1 \\implies \\frac{x^2}{75} + \\frac{y^2}{100} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{75} + \\frac{y^2}{100} = 1$</p>",
+      "boardTip": "Foci $(0, \\pm 5)$ tells you the major axis is vertical, so $a^2 = 100$ must go under $y^2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2015, "number": 34, "part": "b", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q063",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Which one of the following equations represents a parabola, which is symmetrical about the positive $y$-axis?</p><ul><li>i) $y^2 = 8x$</li><li>ii) $y^2 = -8x$</li><li>iii) $x^2 + 4y = 0$</li><li>iv) $x^2 - 4y = 0$</li></ul>",
+      "steps": [
+        "A parabola symmetric about the positive $y$-axis opens upwards and has the standard equation $x^2 = 4ay$ ($a > 0$).",
+        "Option iv) $x^2 - 4y = 0$ rewrites as $x^2 = 4y$, which has $y \\ge 0$ and is symmetric about the positive $y$-axis."
+      ],
+      "finalAnswer": "<p>iv) $x^2 - 4y = 0$</p>",
+      "boardTip": "Do not confuse $x^2 + 4y = 0 \\implies x^2 = -4y$ (opens downwards) with $x^2 - 4y = 0 \\implies x^2 = 4y$ (opens upwards).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2014, "number": 35, "part": "a", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q064",
+      "marks": "3",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>Find the equation of the ellipse whose vertices are $(\\pm 13, 0)$ and foci are $(\\pm 5, 0)$.</p>",
+      "steps": [
+        "Since vertices $(\\pm 13, 0)$ and foci $(\\pm 5, 0)$ lie on the $x$-axis, we have $a = 13$ and $c = 5$.",
+        "Compute $b^2 = a^2 - c^2 = 13^2 - 5^2 = 169 - 25 = 144$.",
+        "Hence the equation of the ellipse is $\\frac{x^2}{169} + \\frac{y^2}{144} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{169} + \\frac{y^2}{144} = 1$</p>",
+      "boardTip": "Spot the $5$–$12$–$13$ triple immediately: $a = 13, c = 5 \\implies b = 12$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2014, "number": 35, "part": "b", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q065",
+      "marks": "4",
+      "examTags": ["March 2014"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Consider the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$. Find the coordinates of the foci, the length of major axis, the length of the minor axis, latus rectum and eccentricity.</p>",
+      "steps": [
+        "Comparing with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, we have $a = 5$, $b = 3$, and $c = \\sqrt{25 - 9} = 4$.",
+        "Foci are $(\\pm 4, 0)$, major axis $= 2a = 10$, minor axis $= 2b = 6$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{18}{5}$ and eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Major axis $= 10$; Minor axis $= 6$; Latus rectum $= \\frac{18}{5}$; $e = \\frac{4}{5}$</p>",
+      "boardTip": "Notice vertices are not asked here, while both major and minor axis lengths are asked — answer every requested item clearly.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2014, "number": 36, "part": "", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q066",
+      "marks": "2",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Find the centre and radius of the circle $x^2 + y^2 - 8x + 10y - 12 = 0$.</p>",
+      "steps": [
+        "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$: $g = -4$, $f = 5$, and $c = -12$.",
+        "Centre $= (-g, -f) = (4, -5)$.",
+        "Radius $r = \\sqrt{g^2 + f^2 - c} = \\sqrt{(-4)^2 + 5^2 - (-12)} = \\sqrt{16 + 25 + 12} = \\sqrt{53}$."
+      ],
+      "finalAnswer": "<p>Centre: $(4, -5)$, Radius: $\\sqrt{53}$</p>",
+      "boardTip": "Leave the radius in exact surd form $\\sqrt{53}$ ($53$ is prime).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2013, "number": 37, "part": "a", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q067",
+      "marks": "2",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Determine eccentricity and length of latus rectum of the hyperbola $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "From $\\frac{x^2}{16} - \\frac{y^2}{9} = 1$, we have $a = 4$, $b = 3$, and $c = \\sqrt{a^2 + b^2} = \\sqrt{16 + 9} = 5$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{5}{4}$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(9)}{4} = \\frac{9}{2}$."
+      ],
+      "finalAnswer": "<p>$e = \\frac{5}{4}$, Latus rectum $= \\frac{9}{2}$</p>",
+      "boardTip": "Double-check $e = \\frac{c}{a} = \\frac{5}{4} > 1$ for a hyperbola.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2013, "number": 37, "part": "b", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q068",
+      "marks": "4",
+      "examTags": ["March 2013"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the coordinates of the foci, the length of the major axis, minor axis, latus rectum and eccentricity of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "Comparing with $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$, we get $a = 5$, $b = 3$, and $c = \\sqrt{25 - 9} = 4$.",
+        "Foci are $(\\pm 4, 0)$, major axis $= 2a = 10$, minor axis $= 2b = 6$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{18}{5}$ and eccentricity $e = \\frac{c}{a} = \\frac{4}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Major axis $= 10$; Minor axis $= 6$; Latus rectum $= \\frac{18}{5}$; $e = \\frac{4}{5}$</p>",
+      "boardTip": "Write out all five results in a clean summary list at the end.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2013, "number": 38, "part": "", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q069",
+      "marks": "4",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m10-t08"],
+      "question": "<p>Find the equation of the hyperbola where foci are $(0, \\pm 8)$ and the length of the latus rectum is $24$.</p>",
+      "steps": [
+        "Since the foci $(0, \\pm 8)$ lie on the $y$-axis, the transverse axis is along the $y$-axis, so the equation is $\\frac{y^2}{a^2} - \\frac{x^2}{b^2} = 1$ with $c = 8$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = 24 \\implies b^2 = 12a$.",
+        "Using $c^2 = a^2 + b^2$: $64 = a^2 + 12a \\implies a^2 + 12a - 64 = 0 \\implies (a + 16)(a - 4) = 0$.",
+        "Since $a > 0$, we get $a = 4$, and therefore $b^2 = 12(4) = 48$.",
+        "Hence the equation of the hyperbola is $\\frac{y^2}{16} - \\frac{x^2}{48} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{y^2}{16} - \\frac{x^2}{48} = 1$</p>",
+      "boardTip": "Because the foci are $(0, \\pm 8)$ on the $y$-axis, $y^2$ takes the positive sign and $x^2$ takes the negative sign.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2012, "number": 39, "part": "", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q070",
+      "marks": "3",
+      "examTags": ["March 2012"],
+      "topicIds": ["m10-t08"],
+      "question": "<p>A hyperbola whose transverse axis is $x$-axis, center $(0, 0)$ and the foci $(\\pm \\sqrt{10}, 0)$ passes through the point $(3, 2)$. Find the equation of the hyperbola.</p>",
+      "steps": [
+        "Since the transverse axis is the $x$-axis, the equation is $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$ with $c = \\sqrt{10}$, so $a^2 + b^2 = 10 \\implies b^2 = 10 - a^2$.",
+        "Since $(3, 2)$ lies on the hyperbola: $\\frac{9}{a^2} - \\frac{4}{b^2} = 1 \\implies \\frac{9}{a^2} - \\frac{4}{10 - a^2} = 1$.",
+        "Clear denominators: $9(10 - a^2) - 4a^2 = a^2(10 - a^2) \\implies 90 - 13a^2 = 10a^2 - a^4 \\implies a^4 - 23a^2 + 90 = 0$.",
+        "Factoring gives $(a^2 - 5)(a^2 - 18) = 0$. Since $a^2 < c^2 = 10$ for a hyperbola, $a^2 = 5$ and $b^2 = 10 - 5 = 5$.",
+        "Therefore, the equation is $\\frac{x^2}{5} - \\frac{y^2}{5} = 1$ (or $x^2 - y^2 = 5$)."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2}{5} - \\frac{y^2}{5} = 1$ (or $x^2 - y^2 = 5$)</p>",
+      "boardTip": "For a hyperbola, $c^2 = a^2 + b^2$ forces $a^2 < c^2$; that is why $a^2 = 18 > 10$ is rejected (it would make $b^2 = -8$).",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2012, "number": 40, "part": "a", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q071",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>A hyperbola whose transverse axis is $x$-axis, center $(0, 0)$ and the foci $(\\pm \\sqrt{10}, 0)$ passes through the point $(3, 2)$. Find its eccentricity.</p>",
+      "steps": [
+        "From part (a), $a^2 = 5 \\implies a = \\sqrt{5}$, and $c = \\sqrt{10}$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{\\sqrt{10}}{\\sqrt{5}} = \\sqrt{2}$."
+      ],
+      "finalAnswer": "<p>$e = \\sqrt{2}$</p>",
+      "boardTip": "Notice $a = b = \\sqrt{5}$ gives a rectangular hyperbola, whose eccentricity is always $\\sqrt{2}$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2012, "number": 40, "part": "b", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q072",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Find the equation of the circle with centre $(2, 2)$ and passing through the point $(2, 5)$.</p>",
+      "steps": [
+        "Radius $r = \\sqrt{(2 - 2)^2 + (5 - 2)^2} = \\sqrt{0 + 9} = 3$.",
+        "With centre $(2, 2)$ and $r = 3$, the equation is $(x - 2)^2 + (y - 2)^2 = 9$ (or $x^2 + y^2 - 4x - 4y - 1 = 0$)."
+      ],
+      "finalAnswer": "<p>$(x - 2)^2 + (y - 2)^2 = 9$ (or $x^2 + y^2 - 4x - 4y - 1 = 0$)</p>",
+      "boardTip": "Since both $(2, 2)$ and $(2, 5)$ share $x = 2$, the radius is immediately $|5 - 2| = 3$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2011, "number": 41, "part": "i", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q073",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m10-t03"],
+      "question": "<p>Find the eccentricity and the length of latus rectum of the parabola $x^2 + 16y = 0$.</p>",
+      "steps": [
+        "For any parabola, by definition the eccentricity is $e = 1$.",
+        "Rewrite $x^2 + 16y = 0$ as $x^2 = -16y$ and compare with $x^2 = -4ay$: $4a = 16$, so the length of the latus rectum is $16$."
+      ],
+      "finalAnswer": "<p>Eccentricity $e = 1$, Length of latus rectum $= 16$</p>",
+      "boardTip": "Do not get tripped up when eccentricity is asked for a parabola — every parabola has $e = 1$!",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2011, "number": 41, "part": "ii", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q074",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Find the equation of the circle with center $(2, 2)$ and passing through the point $(4, 5)$.</p>",
+      "steps": [
+        "The radius is $r = \\sqrt{(4 - 2)^2 + (5 - 2)^2} = \\sqrt{4 + 9} = \\sqrt{13}$.",
+        "Using centre $(2, 2)$ and $r^2 = 13$, the equation is $(x - 2)^2 + (y - 2)^2 = 13$ (or $x^2 + y^2 - 4x - 4y - 5 = 0$)."
+      ],
+      "finalAnswer": "<p>$(x - 2)^2 + (y - 2)^2 = 13$</p>",
+      "boardTip": "Remember to square $r = \\sqrt{13}$ to get $13$ on the right-hand side.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2011, "number": 42, "part": "i", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q075",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the eccentricity and the length of latus rectum of the ellipse $4x^2 + 9y^2 = 36$.</p>",
+      "steps": [
+        "Divide both sides by $36$: $\\frac{x^2}{9} + \\frac{y^2}{4} = 1$, so $a = 3$ and $b = 2$.",
+        "Compute $c = \\sqrt{a^2 - b^2} = \\sqrt{9 - 4} = \\sqrt{5}$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{\\sqrt{5}}{3}$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(4)}{3} = \\frac{8}{3}$."
+      ],
+      "finalAnswer": "<p>$e = \\frac{\\sqrt{5}}{3}$, Length of latus rectum $= \\frac{8}{3}$</p>",
+      "boardTip": "Divide by $36$ first so the right-hand side is $1$; never read $4$ and $9$ directly as $a^2$ and $b^2$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2011, "number": 42, "part": "ii", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q076",
+      "marks": "2",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Consider the conic $9y^2 - 4x^2 = 36$. Find the foci.</p>",
+      "steps": [
+        "Divide by $36$: $\\frac{y^2}{4} - \\frac{x^2}{9} = 1$. Since $y^2$ has the positive sign, this is a vertical hyperbola with $a = 2$ and $b = 3$.",
+        "Compute $c = \\sqrt{a^2 + b^2} = \\sqrt{4 + 9} = \\sqrt{13}$.",
+        "Since the transverse axis is the $y$-axis, the foci are $(0, \\pm \\sqrt{13})$."
+      ],
+      "finalAnswer": "<p>$(0, \\pm \\sqrt{13})$</p>",
+      "boardTip": "Watch the order of terms: $9y^2 - 4x^2 = 36$ has $y^2$ positive, so the foci lie on the $y$-axis at $(0, \\pm c)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2010, "number": 43, "part": "a", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q077",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Consider the conic $9y^2 - 4x^2 = 36$. Find eccentricity.</p>",
+      "steps": [
+        "From part (a), $a = 2$ and $c = \\sqrt{13}$.",
+        "Eccentricity $e = \\frac{c}{a} = \\frac{\\sqrt{13}}{2}$."
+      ],
+      "finalAnswer": "<p>$e = \\frac{\\sqrt{13}}{2}$</p>",
+      "boardTip": "Remember $a^2$ is the denominator under the positive term ($4$ under $y^2$), so $a = 2$, not $3$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2010, "number": 43, "part": "b", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q078",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m10-t07"],
+      "question": "<p>Consider the conic $9y^2 - 4x^2 = 36$. Find length of latus rectum.</p>",
+      "steps": [
+        "From $\\frac{y^2}{4} - \\frac{x^2}{9} = 1$, we have $a = 2$ and $b^2 = 9$.",
+        "Length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(9)}{2} = 9$."
+      ],
+      "finalAnswer": "<p>$9$</p>",
+      "boardTip": "Keep $a$ as the semi-transverse axis ($a = 2$) and $b$ as the semi-conjugate axis ($b = 3$) in $\\frac{2b^2}{a}$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2010, "number": 43, "part": "c", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q079",
+      "marks": "2",
+      "examTags": ["March 2010"],
+      "topicIds": ["m10-t06"],
+      "question": "<p>An ellipse whose major axis as $x$-axis and the centre $(0, 0)$ passes through $(4, 3)$ and $(-1, 4)$. Find the equation of the ellipse.</p>",
+      "steps": [
+        "Since the major axis is the $x$-axis and centre is $(0, 0)$, let the equation be $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$. Let $u = \\frac{1}{a^2}$ and $v = \\frac{1}{b^2}$.",
+        "Substituting $(4, 3)$ and $(-1, 4)$ gives $16u + 9v = 1$ and $u + 16v = 1$.",
+        "From the second equation, $u = 1 - 16v$. Substitute into the first: $16(1 - 16v) + 9v = 1 \\implies 16 - 247v = 1 \\implies v = \\frac{15}{247}$.",
+        "Then $u = 1 - \\frac{240}{247} = \\frac{7}{247}$, so $a^2 = \\frac{247}{7}$ and $b^2 = \\frac{247}{15}$ (note $a^2 > b^2$).",
+        "Hence the equation is $\\frac{7x^2}{247} + \\frac{15y^2}{247} = 1$, i.e., $7x^2 + 15y^2 = 247$."
+      ],
+      "finalAnswer": "<p>$\\frac{7x^2}{247} + \\frac{15y^2}{247} = 1$ (or $7x^2 + 15y^2 = 247$)</p>",
+      "boardTip": "Substitute $u = \\frac{1}{a^2}$ and $v = \\frac{1}{b^2}$ to turn the system into two simple linear equations.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2010, "number": 44, "part": "i", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q080",
+      "marks": "2",
+      "examTags": ["March 2010"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>An ellipse whose major axis as $x$-axis and the centre $(0, 0)$ passes through $(4, 3)$ and $(-1, 4)$. Find its eccentricity.</p>",
+      "steps": [
+        "From part (i), $a^2 = \\frac{247}{7}$ and $b^2 = \\frac{247}{15}$.",
+        "Using $e = \\sqrt{1 - \\frac{b^2}{a^2}}$, the factor $247$ cancels: $e = \\sqrt{1 - \\frac{7}{15}} = \\sqrt{\\frac{8}{15}} = \\frac{2\\sqrt{2}}{\\sqrt{15}} = \\frac{2\\sqrt{30}}{15}$."
+      ],
+      "finalAnswer": "<p>$e = \\sqrt{\\frac{8}{15}}$ (or $\\frac{2\\sqrt{30}}{15}$)</p>",
+      "boardTip": "Use $e = \\sqrt{1 - \\frac{b^2}{a^2}}$ directly so the common factor $247$ cancels immediately.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2010, "number": 44, "part": "ii", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q081",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Consider the circle $x^2 + y^2 + 8x + 10y - 8 = 0$. Find the centre $C$ and radius ‘$r$’.</p>",
+      "steps": [
+        "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$: $g = 4$, $f = 5$, and $c = -8$.",
+        "Centre $C = (-g, -f) = (-4, -5)$ and radius $r = \\sqrt{4^2 + 5^2 - (-8)} = \\sqrt{16 + 25 + 8} = \\sqrt{49} = 7$."
+      ],
+      "finalAnswer": "<p>Centre $C(-4, -5)$, Radius $r = 7$</p>",
+      "boardTip": "Keep $C(-4, -5)$ ready because part (ii) reuses this exact centre.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2009, "number": 45, "part": "i", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q082",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Consider the circle $x^2 + y^2 + 8x + 10y - 8 = 0$. Find the equation of the circle with centre at $C$ and passing through the point $(1, 2)$.</p>",
+      "steps": [
+        "From part (i), the centre is $C(-4, -5)$. The new radius $R$ is the distance from $C(-4, -5)$ to $(1, 2)$: $R^2 = (1 - (-4))^2 + (2 - (-5))^2 = 5^2 + 7^2 = 25 + 49 = 74$.",
+        "Hence the equation is $(x + 4)^2 + (y + 5)^2 = 74$ (or $x^2 + y^2 + 8x + 10y - 33 = 0$)."
+      ],
+      "finalAnswer": "<p>$(x + 4)^2 + (y + 5)^2 = 74$ (or $x^2 + y^2 + 8x + 10y - 33 = 0$)</p>",
+      "boardTip": "Do not reuse $r = 7$ from part (i) — recompute the new radius using the distance from $C$ to $(1, 2)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2009, "number": 45, "part": "ii", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q083",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m10-t04"],
+      "question": "<p>Find the equation of the parabola with vertex at $(0, 0)$ and focus at $(0, 2)$.</p>",
+      "steps": [
+        "Since the vertex is $(0, 0)$ and the focus $(0, 2)$ lies on the positive $y$-axis, the parabola opens upwards with $a = 2$.",
+        "Substituting $a = 2$ into $x^2 = 4ay$ gives $x^2 = 4(2)y = 8y$."
+      ],
+      "finalAnswer": "<p>$x^2 = 8y$</p>",
+      "boardTip": "Focus on the $y$-axis means $x^2 = \\pm 4ay$; positive $y$-coordinate $+2$ means $+4ay$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2009, "number": 46, "part": "i", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q084",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m10-t05"],
+      "question": "<p>Find the co-ordinates of the foci and the latus rectum of the ellipse $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$.</p>",
+      "steps": [
+        "From $\\frac{x^2}{25} + \\frac{y^2}{9} = 1$, we have $a = 5$, $b = 3$, and $c = \\sqrt{a^2 - b^2} = \\sqrt{25 - 9} = 4$.",
+        "Foci are $(\\pm 4, 0)$ and length of latus rectum $= \\frac{2b^2}{a} = \\frac{2(9)}{5} = \\frac{18}{5}$."
+      ],
+      "finalAnswer": "<p>Foci: $(\\pm 4, 0)$; Latus rectum $= \\frac{18}{5}$</p>",
+      "boardTip": "Quick check: $a^2 = 25, b^2 = 9 \\implies c = 4$ and $\\text{LR} = \\frac{18}{5}$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "improvement", "year": 2009, "number": 46, "part": "ii", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q085",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>Find the center and radius of the circle $2x^2 + 2y^2 - x = 0$.</p>",
+      "steps": [
+        "Divide both sides by $2$ so the coefficients of $x^2$ and $y^2$ are $1$: $x^2 + y^2 - \\frac{1}{2}x = 0$.",
+        "Comparing with $x^2 + y^2 + 2gx + 2fy + c = 0$: $2g = -\\frac{1}{2} \\implies g = -\\frac{1}{4}$, $f = 0$, and $c = 0$.",
+        "Centre $= (-g, -f) = \\left(\\frac{1}{4}, 0\\right)$ and radius $r = \\sqrt{\\left(-\\frac{1}{4}\\right)^2 + 0 - 0} = \\frac{1}{4}$."
+      ],
+      "finalAnswer": "<p>Centre: $\\left(\\frac{1}{4}, 0\\right)$, Radius: $\\frac{1}{4}$</p>",
+      "boardTip": "Always divide by the common coefficient of $x^2$ and $y^2$ (here $2$) BEFORE reading off $2g$ and $2f$!",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2009, "number": 47, "part": "a", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q086",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m10-t04"],
+      "question": "<p>Find the equation of the parabola with focus $(6, 0)$ and directrix $x = -6$.</p>",
+      "steps": [
+        "With focus $(6, 0)$ and directrix $x = -6$, the vertex is at $(0, 0)$ and the parabola opens rightwards ($y^2 = 4ax$) with $a = 6$.",
+        "Substituting $a = 6$ gives $y^2 = 4(6)x = 24x$."
+      ],
+      "finalAnswer": "<p>$y^2 = 24x$</p>",
+      "boardTip": "Check focus $(6, 0)$ and directrix $x = -6$ are equidistant from the origin $(0, 0)$, confirming the standard vertex-at-origin form.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2009, "number": 47, "part": "b", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q087",
+      "marks": "1",
+      "examTags": ["March 2008"],
+      "topicIds": ["m10-t01"],
+      "question": "<p>The circle whose equation is $x^2 + (y - 1)^2 = 2$ has the centre ……..</p>",
+      "steps": [
+        "Compare $x^2 + (y - 1)^2 = 2$ with $(x - h)^2 + (y - k)^2 = r^2$.",
+        "We read $h = 0$ and $k = 1$, so the centre is $(0, 1)$."
+      ],
+      "finalAnswer": "<p>$(0, 1)$</p>",
+      "boardTip": "Be careful not to swap coordinates — $(y - 1)^2$ shifts $y$, so the centre is $(0, 1)$, not $(1, 0)$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2008, "number": 48, "part": "i", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q088",
+      "marks": "2",
+      "examTags": ["March 2008"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>Find the equation of the tangent of the circle $x^2 + y^2 = 13$ at the point $(2, 3)$.</p>",
+      "steps": [
+        "The circle $x^2 + y^2 = 13$ has centre $O(0, 0)$, and $(2, 3)$ lies on it since $2^2 + 3^2 = 13$.",
+        "The slope of the radius $OP$ joining $(0, 0)$ and $(2, 3)$ is $m_{\\text{rad}} = \\frac{3 - 0}{2 - 0} = \\frac{3}{2}$.",
+        "Since the tangent is perpendicular to the radius at the point of contact, its slope is $m = -\\frac{2}{3}$.",
+        "Using point-slope form at $(2, 3)$: $y - 3 = -\\frac{2}{3}(x - 2) \\implies 3y - 9 = -2x + 4 \\implies 2x + 3y = 13$ (or $2x + 3y - 13 = 0$)."
+      ],
+      "finalAnswer": "<p>$2x + 3y = 13$ (or $2x + 3y - 13 = 0$)</p>",
+      "boardTip": "Quick check: the tangent to $x^2 + y^2 = r^2$ at $(x_1, y_1)$ is always $xx_1 + yy_1 = r^2$, which directly gives $2x + 3y = 13$.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2008, "number": 48, "part": "ii", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m10-q089",
+      "marks": "1",
+      "examTags": ["March 2008"],
+      "topicIds": ["m10-t02"],
+      "question": "<p>State whether the following is True or False: The line $x + y = 0$ intersects the circle $x^2 + y^2 = 1$ in two points.</p>",
+      "steps": [
+        "Substitute $y = -x$ into $x^2 + y^2 = 1$: $x^2 + (-x)^2 = 1 \\implies 2x^2 = 1 \\implies x = \\pm \\frac{1}{\\sqrt{2}}$.",
+        "This gives two distinct intersection points $\\left(\\frac{1}{\\sqrt{2}}, -\\frac{1}{\\sqrt{2}}\\right)$ and $\\left(-\\frac{1}{\\sqrt{2}}, \\frac{1}{\\sqrt{2}}\\right)$ (equivalently, $x + y = 0$ passes through the centre $(0, 0)$, so it is a diameter). Hence the statement is True."
+      ],
+      "finalAnswer": "<p>True</p>",
+      "boardTip": "Any line passing through the centre of a circle cuts the circle at the two endpoints of a diameter.",
+      "figures": [],
+      "source": {"chapter": 10, "kind": "march", "year": 2008, "number": 49, "part": "", "page": 8, "keyStatus": "authored"}
+    }
+  ]
+}

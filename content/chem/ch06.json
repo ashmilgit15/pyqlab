@@ -1,0 +1,3656 @@
+{
+  "number": 6,
+  "title": "Equilibrium",
+  "blurb": "Equilibrium constants Kc and Kp, reaction quotient, Le Chatelier's principle, Arrhenius, Brønsted–Lowry and Lewis acids and bases, pH scale, salt hydrolysis, common ion effect, buffer solutions, and solubility product (Ksp) — 134 board sub-parts from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "c06-q001",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>For the equilibrium PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g), what happens to <i>K</i><sub>p</sub> if more chlorine is added to the system in equilibrium?</p>",
+      "steps": [
+        "By Le Chatelier's principle, adding Cl<sub>2</sub>(g) shifts the equilibrium in the backward direction to consume the added chlorine.",
+        "However, the equilibrium constant $K_p$ depends only on temperature, not on changes in concentration or partial pressure at constant temperature. Therefore, $K_p$ remains unchanged."
+      ],
+      "finalAnswer": "<p><i>K</i><sub>p</sub> remains unchanged (constant at constant temperature), even though the equilibrium shifts in the backward direction.</p>",
+      "boardTip": "Do not confuse a shift in equilibrium position with a change in the equilibrium constant: only temperature changes $K_p$ or $K_c$ (note: the published answer key mistakenly states that $K_p$ decreases).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q002",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>For the equilibrium PCl<sub>5</sub>(g) ⇌ PCl<sub>3</sub>(g) + Cl<sub>2</sub>(g), give the relation between <i>K</i><sub>p</sub> and <i>K</i><sub>c</sub>.</p>",
+      "steps": [
+        "Use the general relation $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)}$.",
+        "Here $\\Delta n_g = (1 + 1) - 1 = 1$, so $K_p = K_c RT$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c RT$</p>",
+      "boardTip": "Always count only gaseous moles on each side: 1 mol PCl<sub>3</sub>(g) + 1 mol Cl<sub>2</sub>(g) − 1 mol PCl<sub>5</sub>(g) = 1.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q003",
+      "marks": "1",
+      "examTags": [
+        "June 2008"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>For the equilibrium CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g), write down the expression for <i>K</i><sub>p</sub>.</p>",
+      "steps": [
+        "This is a heterogeneous equilibrium involving pure solids CaCO<sub>3</sub>(s) and CaO(s) along with gaseous CO<sub>2</sub>(g).",
+        "Because the active masses (or partial pressures) of pure solids are constant and taken as $1$, only the gaseous component CO<sub>2</sub> appears in $K_p$."
+      ],
+      "finalAnswer": "<p>$K_p = p_{\\text{CO}_2}$</p>",
+      "boardTip": "Omit pure solids and pure liquids from both $K_p$ and $K_c$ expressions.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "june",
+        "year": 2008,
+        "number": 2,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q004",
+      "marks": "1",
+      "examTags": [
+        "June 2008"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>For the reaction CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g), what is the relation between <i>K</i><sub>p</sub> and <i>K</i><sub>c</sub>?</p>",
+      "steps": [
+        "Apply $K_p = K_c(RT)^{\\Delta n_g}$, counting only gaseous species.",
+        "Here $n_{\\text{products}(g)} = 1$ (for CO<sub>2</sub>) and $n_{\\text{reactants}(g)} = 0$ (CaCO<sub>3</sub> is solid), so $\\Delta n_g = 1 - 0 = 1$ and $K_p = K_c RT$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c RT$</p>",
+      "boardTip": "Never include CaCO<sub>3</sub>(s) or CaO(s) when calculating $\\Delta n_g$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "june",
+        "year": 2008,
+        "number": 2,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>The aqueous solutions of the ionic compounds NaCl, CH<sub>3</sub>COONa and NH<sub>4</sub>Cl show different pH. Identify the acidic, basic and neutral solutions among these.</p>",
+      "steps": [
+        "Inspect the parent acid and base of each salt: NH<sub>4</sub>Cl comes from strong acid HCl and weak base NH<sub>4</sub>OH; CH<sub>3</sub>COONa comes from weak acid CH<sub>3</sub>COOH and strong base NaOH; NaCl comes from strong acid HCl and strong base NaOH.",
+        "Therefore, NH<sub>4</sub>Cl gives an acidic solution, CH<sub>3</sub>COONa gives a basic solution, and NaCl gives a neutral solution."
+      ],
+      "finalAnswer": "<p>Acidic: NH<sub>4</sub>Cl; Basic: CH<sub>3</sub>COONa; Neutral: NaCl.</p>",
+      "boardTip": "The stronger parent electrolyte decides the nature of the aqueous salt solution.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 3,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q006",
+      "marks": "3",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>Justify why aqueous solutions of NaCl, CH<sub>3</sub>COONa and NH<sub>4</sub>Cl have neutral, basic and acidic pH respectively.</p>",
+      "steps": [
+        "NH<sub>4</sub>Cl is a salt of a strong acid (HCl) and a weak base (NH<sub>4</sub>OH). Cationic hydrolysis occurs: NH<sub>4</sub><sup>+</sup>(aq) + H<sub>2</sub>O(l) ⇌ NH<sub>4</sub>OH(aq) + H<sup>+</sup>(aq), producing excess H<sup>+</sup> ions, so the solution is acidic ($pH < 7$).",
+        "CH<sub>3</sub>COONa is a salt of a weak acid (CH<sub>3</sub>COOH) and a strong base (NaOH). Anionic hydrolysis occurs: CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sub>2</sub>O(l) ⇌ CH<sub>3</sub>COOH(aq) + OH<sup>−</sup>(aq), producing excess OH<sup>−</sup> ions, so the solution is basic ($pH > 7$).",
+        "NaCl is a salt of a strong acid (HCl) and a strong base (NaOH). Neither Na<sup>+</sup> nor Cl<sup>−</sup> undergoes hydrolysis with water, so $[\\text{H}^+] = [\\text{OH}^-]$ and the solution is neutral ($pH = 7$)."
+      ],
+      "finalAnswer": "<p>NH<sub>4</sub>Cl undergoes cationic hydrolysis (acidic), CH<sub>3</sub>COONa undergoes anionic hydrolysis (basic), and NaCl does not hydrolyse (neutral).</p>",
+      "boardTip": "Writing the hydrolysis equation or stating which ion hydrolyses earns full 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 3,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q007",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>When some sodium acetate is added to a solution of acetic acid, the concentration of unionized acetic acid increases. What is the phenomenon involved? Substantiate.</p>",
+      "steps": [
+        "The phenomenon involved is the <strong>common ion effect</strong>.",
+        "Acetic acid dissociates partially as CH<sub>3</sub>COOH(aq) ⇌ CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sup>+</sup>(aq), while sodium acetate dissociates completely as CH<sub>3</sub>COONa(aq) → CH<sub>3</sub>COO<sup>−</sup>(aq) + Na<sup>+</sup>(aq).",
+        "Adding CH<sub>3</sub>COONa increases the concentration of the common acetate ion (CH<sub>3</sub>COO<sup>−</sup>). By Le Chatelier's principle, the acetic acid equilibrium shifts to the left, suppressing ionisation and increasing the concentration of unionized CH<sub>3</sub>COOH."
+      ],
+      "finalAnswer": "<p><strong>Common ion effect</strong>: adding CH<sub>3</sub>COONa supplies the common CH<sub>3</sub>COO<sup>−</sup> ion, shifting the CH<sub>3</sub>COOH dissociation equilibrium backward and increasing unionized acetic acid.</p>",
+      "boardTip": "Always name the common ion (CH<sub>3</sub>COO<sup>−</sup>) and cite Le Chatelier's principle.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 4,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q008",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>Consider the equilibrium, AgCl(s) ⇌ Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq). The solubility of AgCl is 1.06 × 10<sup>−5</sup> mol L<sup>−1</sup> at 298 K. Find out its <i>K</i><sub>sp</sub> at this temperature.</p>",
+      "steps": [
+        "For the 1:1 electrolyte AgCl(s) ⇌ Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq), if molar solubility is $S$, then $[\\text{Ag}^+] = S$ and $[\\text{Cl}^-] = S$.",
+        "Thus $K_{sp} = [\\text{Ag}^+][\\text{Cl}^-] = S^2$.",
+        "Substitute $S = 1.06 \\times 10^{-5}\\text{ mol L}^{-1}$: $K_{sp} = (1.06 \\times 10^{-5})^2 = 1.1236 \\times 10^{-10} \\approx 1.124 \\times 10^{-10}$."
+      ],
+      "finalAnswer": "<p>$K_{sp} = 1.124 \\times 10^{-10}$ (or $1.12 \\times 10^{-10}\\text{ mol}^2\\text{ L}^{-2}$)</p>",
+      "boardTip": "For an AB-type salt ($1:1$), remember $K_{sp} = S^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 4,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q009",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>What happens to the value of solubility and solubility product when HCl is passed through AgCl solution?</p>",
+      "steps": [
+        "Passing HCl introduces additional Cl<sup>−</sup> ions into the equilibrium AgCl(s) ⇌ Ag<sup>+</sup>(aq) + Cl<sup>−</sup>(aq).",
+        "By the common ion effect, the equilibrium shifts backward, so the <strong>solubility of AgCl decreases</strong> (AgCl precipitates).",
+        "The <strong>solubility product (<i>K</i><sub>sp</sub>) remains unchanged</strong> because $K_{sp}$ depends only on temperature."
+      ],
+      "finalAnswer": "<p>The solubility of AgCl decreases (AgCl precipitates due to the common ion Cl<sup>−</sup>), while <i>K</i><sub>sp</sub> remains constant at constant temperature.</p>",
+      "boardTip": "Be sure to address both quantities asked: solubility decreases, whereas $K_{sp}$ depends only on temperature and stays constant.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 4,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q010",
+      "marks": "1½",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Lowry-Bronsted concept of acid and bases is based on the exchange of H<sup>+</sup> during a reaction. Illustrate with an example of the conjugate acid – base pair.</p>",
+      "steps": [
+        "According to the Brønsted–Lowry concept, an acid is a proton (H<sup>+</sup>) donor and a base is a proton acceptor. An acid–base pair differing by a single proton (H<sup>+</sup>) is a conjugate acid–base pair.",
+        "Example: NH<sub>3</sub>(aq) + HCl(aq) → NH<sub>4</sub><sup>+</sup>(aq) + Cl<sup>−</sup>(aq). Here NH<sub>3</sub> accepts H<sup>+</sup> to form its conjugate acid NH<sub>4</sub><sup>+</sup>, and HCl donates H<sup>+</sup> to form its conjugate base Cl<sup>−</sup>."
+      ],
+      "finalAnswer": "<p>In NH<sub>3</sub> + HCl → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>, (NH<sub>4</sub><sup>+</sup>, NH<sub>3</sub>) and (HCl, Cl<sup>−</sup>) are conjugate acid–base pairs.</p>",
+      "boardTip": "Label both pairs clearly by pointing out the species that gains/loses one H<sup>+</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2010,
+        "number": 5,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q011",
+      "marks": "1½",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Explain the Lewis concept of acids and bases.</p>",
+      "steps": [
+        "According to the Lewis concept, a <strong>Lewis acid</strong> is a species (molecule, atom, or ion) that accepts an electron pair.",
+        "A <strong>Lewis base</strong> is a species that donates an electron pair to form a coordinate covalent bond. Example: BF<sub>3</sub> (Lewis acid) + :NH<sub>3</sub> (Lewis base) → F<sub>3</sub>B←NH<sub>3</sub>."
+      ],
+      "finalAnswer": "<p>A Lewis acid is an electron-pair acceptor and a Lewis base is an electron-pair donor.</p>",
+      "boardTip": "Do not confuse Brønsted–Lowry (proton donor/acceptor) with Lewis (electron-pair acceptor/donor).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2010,
+        "number": 5,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q012",
+      "marks": "2",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>According to Lewis theory, classify the following into acids and bases: H<sub>2</sub>O, NH<sub>3</sub>, AlCl<sub>3</sub>, OH<sup>−</sup>.</p>",
+      "steps": [
+        "AlCl<sub>3</sub> has an incomplete octet around Al (only 6 valence electrons), so it can accept an electron pair and acts as a <strong>Lewis acid</strong>.",
+        "H<sub>2</sub>O, NH<sub>3</sub>, and OH<sup>−</sup> each possess lone pairs of electrons available for donation, so they act as <strong>Lewis bases</strong>."
+      ],
+      "finalAnswer": "<p>Lewis acid: AlCl<sub>3</sub>. Lewis bases: H<sub>2</sub>O, NH<sub>3</sub>, OH<sup>−</sup>.</p>",
+      "boardTip": "Electron-deficient molecules like AlCl<sub>3</sub> and BF<sub>3</sub> are classic Lewis acids; lone-pair species and anions are Lewis bases.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2010,
+        "number": 5,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q013",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Common ion effect is a phenomenon based on Le-Chatelier's principle. Illustrate the common ion effect with an example.</p>",
+      "steps": [
+        "The common ion effect is the suppression of dissociation of a weak electrolyte upon adding a strong electrolyte that shares a common ion.",
+        "Consider the weak acid equilibrium CH<sub>3</sub>COOH(aq) ⇌ CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sup>+</sup>(aq). When the strong electrolyte CH<sub>3</sub>COONa is added, it dissociates completely to increase [CH<sub>3</sub>COO<sup>−</sup>].",
+        "By Le Chatelier's principle, the equilibrium shifts to the left, suppressing the ionisation of CH<sub>3</sub>COOH."
+      ],
+      "finalAnswer": "<p>Adding CH<sub>3</sub>COONa (strong electrolyte) to CH<sub>3</sub>COOH (weak electrolyte) increases [CH<sub>3</sub>COO<sup>−</sup>], shifting CH<sub>3</sub>COOH ⇌ CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup> backward and suppressing its dissociation.</p>",
+      "boardTip": "Mention both electrolytes (weak + strong) and identify the common ion explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 6,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q014",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>If the concentration of hydrogen ion in a soft drink is 3 × 10<sup>−3</sup> M, calculate its pH.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 3 \\times 10^{-3}\\text{ M}$.",
+        "Use $pH = -\\log[\\text{H}^+] = -\\log(3 \\times 10^{-3}) = 3 - \\log 3$.",
+        "Since $\\log 3 \\approx 0.4771$, $pH = 3 - 0.4771 = 2.5229 \\approx 2.523$."
+      ],
+      "finalAnswer": "<p>$pH = 2.523$</p>",
+      "boardTip": "Memorise $\\log 2 \\approx 0.3010$ and $\\log 3 \\approx 0.4771$ for quick pH calculations without a calculator.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 6,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q015",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Identify the Lewis acids from the following: OH<sup>−</sup>, BCl<sub>3</sub>, NH<sub>3</sub>, H<sup>+</sup>.</p>",
+      "steps": [
+        "BCl<sub>3</sub> has an incomplete octet (6 electrons on B) and can accept an electron pair; H<sup>+</sup> has a vacant 1s orbital and accepts an electron pair.",
+        "OH<sup>−</sup> and NH<sub>3</sub> have lone pairs to donate, so they are Lewis bases."
+      ],
+      "finalAnswer": "<p>BCl<sub>3</sub> and H<sup>+</sup></p>",
+      "boardTip": "Cations like H<sup>+</sup> and electron-deficient halides like BCl<sub>3</sub> are Lewis acids.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 6,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q016",
+      "marks": "1",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>State Le-Chatelier's principle.</p>",
+      "steps": [
+        "Le Chatelier's principle describes how a system at dynamic equilibrium responds to an external stress (change in concentration, pressure, or temperature).",
+        "Statement: Whenever a system at equilibrium is subjected to a change in concentration, pressure, or temperature, the equilibrium shifts in a direction that tends to counteract or annul the effect of that change."
+      ],
+      "finalAnswer": "<p>If a system at equilibrium is subjected to a change in concentration, pressure, or temperature, it shifts in the direction that tends to undo or reduce the effect of the change.</p>",
+      "boardTip": "Include all three variables—concentration, pressure, and temperature—in your 1-mark statement.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2011,
+        "number": 7,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q017",
+      "marks": "3",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Predict the conditions to be applied to maximize the production of ammonia in the following reaction:</p><p class=\"rxn\">N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g); &nbsp; ΔH = −92.38 kJ mol<sup>−1</sup></p>",
+      "steps": [
+        "<strong>Concentration:</strong> Increasing [N<sub>2</sub>] or [H<sub>2</sub>], or continuously removing NH<sub>3</sub> formed, shifts the equilibrium forward.",
+        "<strong>Temperature:</strong> Because $\\Delta H = -92.38\\text{ kJ mol}^{-1} < 0$, the forward reaction is exothermic, so <strong>low temperature</strong> (optimally ~700 K in practice for sufficient rate) favours ammonia formation.",
+        "<strong>Pressure:</strong> Gaseous moles decrease from $1 + 3 = 4$ to $2$ in the forward reaction, so <strong>high pressure</strong> (~200 atm) favours the forward reaction. A catalyst (iron with promoters) increases the rate of attaining equilibrium."
+      ],
+      "finalAnswer": "<p>High concentration of N<sub>2</sub> and H<sub>2</sub> (or removal of NH<sub>3</sub>), low temperature, and high pressure (with an iron catalyst to speed up attainment of equilibrium).</p>",
+      "boardTip": "Cover concentration, temperature, and pressure separately for full 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2011,
+        "number": 7,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q018",
+      "marks": "1",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Comment on the effect of increasing pressure in the reaction, 2SO<sub>3</sub>(g) ⇌ 2SO<sub>2</sub>(g) + O<sub>2</sub>(g).</p>",
+      "steps": [
+        "Count gaseous moles: reactants have $2$ moles (2SO<sub>3</sub>) and products have $2 + 1 = 3$ moles (2SO<sub>2</sub> + O<sub>2</sub>).",
+        "Increasing pressure shifts the equilibrium towards fewer gaseous moles, i.e., in the <strong>backward direction</strong> (conversely, low pressure favours the forward reaction)."
+      ],
+      "finalAnswer": "<p>Increasing pressure shifts the equilibrium in the backward direction (towards 2SO<sub>3</sub>(g)), because the number of gaseous moles decreases from products (3) to reactants (2).</p>",
+      "boardTip": "Watch the direction asked: the prompt asks about <em>increasing</em> pressure, so state clearly that it favours the backward reaction.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2011,
+        "number": 7,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q019",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Le-Chatelier's principle helps to explain the effect of change in conditions on equilibrium. Discuss the effect of pressure in the following equilibrium on the basis of Le-Chatelier's principle:</p><p class=\"rxn\">CO(g) + 3H<sub>2</sub>(g) ⇌ CH<sub>4</sub>(g) + H<sub>2</sub>O(g)</p>",
+      "steps": [
+        "Compare gaseous moles on both sides: reactants $= 1 + 3 = 4$ moles; products $= 1 + 1 = 2$ moles.",
+        "The forward reaction proceeds with a decrease in the number of gaseous moles ($4 \\to 2$). Therefore, by Le Chatelier's principle, <strong>increasing pressure favours the forward reaction</strong> (increasing the yield of CH<sub>4</sub> and H<sub>2</sub>O), while decreasing pressure favours the backward reaction."
+      ],
+      "finalAnswer": "<p>Increasing pressure shifts the equilibrium in the forward direction (4 gaseous moles → 2 gaseous moles); decreasing pressure favours the backward direction.</p>",
+      "boardTip": "Count $1 + 3 = 4$ on the left and $1 + 1 = 2$ on the right (note H<sub>2</sub>O is gaseous here).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 8,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q020",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Select the Lewis acid from the following: (NH<sub>3</sub>, OH<sup>−</sup>, BCl<sub>3</sub>, Cl<sup>−</sup>).</p>",
+      "steps": [
+        "NH<sub>3</sub>, OH<sup>−</sup>, and Cl<sup>−</sup> all have lone pairs of electrons to donate and are Lewis bases.",
+        "BCl<sub>3</sub> has an incomplete octet around boron (6 valence electrons) and acts as an electron-pair acceptor (Lewis acid)."
+      ],
+      "finalAnswer": "<p>BCl<sub>3</sub></p>",
+      "boardTip": "Among neutral halides like BCl<sub>3</sub>, BF<sub>3</sub>, and AlCl<sub>3</sub>, the electron-deficient central atom makes them Lewis acids.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 9,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q021",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>What is conjugate acid – base pairs? Illustrate using a suitable example.</p>",
+      "steps": [
+        "An acid–base pair that differs from each other only by a single proton (H<sup>+</sup>) is called a conjugate acid–base pair.",
+        "Example: NH<sub>3</sub>(aq) + HCl(aq) → NH<sub>4</sub><sup>+</sup>(aq) + Cl<sup>−</sup>(aq). Here NH<sub>4</sub><sup>+</sup> is the conjugate acid of the base NH<sub>3</sub>, and Cl<sup>−</sup> is the conjugate base of the acid HCl."
+      ],
+      "finalAnswer": "<p>A pair of an acid and a base differing by a single proton (H<sup>+</sup>); e.g., in NH<sub>3</sub> + HCl → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>, (NH<sub>4</sub><sup>+</sup>, NH<sub>3</sub>) and (HCl, Cl<sup>−</sup>) are conjugate acid–base pairs.</p>",
+      "boardTip": "Write the definition plus one balanced proton-transfer equation identifying both pairs.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 9,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q022",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>Out of the following, which can produce an acidic solution in water? (CH<sub>3</sub>COONa, NH<sub>4</sub>Cl, CH<sub>3</sub>COONH<sub>4</sub>, NaCl)</p>",
+      "steps": [
+        "CH<sub>3</sub>COONa is a salt of weak acid + strong base (basic); NaCl is strong acid + strong base (neutral); CH<sub>3</sub>COONH<sub>4</sub> is weak acid + weak base with $K_a \\approx K_b$ (nearly neutral, $pH \\approx 7.005$).",
+        "NH<sub>4</sub>Cl is a salt of strong acid (HCl) and weak base (NH<sub>4</sub>OH), so NH<sub>4</sub><sup>+</sup> hydrolyses to produce H<sup>+</sup> ions, giving an acidic solution."
+      ],
+      "finalAnswer": "<p>NH<sub>4</sub>Cl</p>",
+      "boardTip": "Strong acid + weak base salt → acidic solution ($pH < 7$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 10,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q023",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Explain the phenomenon of common ion effect with a suitable example.</p>",
+      "steps": [
+        "The common ion effect is the suppression of dissociation of a weak electrolyte by adding a strong electrolyte that provides a common ion.",
+        "Example: In an aqueous solution of acetic acid, CH<sub>3</sub>COOH(aq) ⇌ CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sup>+</sup>(aq), adding sodium acetate (CH<sub>3</sub>COONa) increases the concentration of CH<sub>3</sub>COO<sup>−</sup> ions.",
+        "According to Le Chatelier's principle, the equilibrium shifts to the left, suppressing the dissociation of CH<sub>3</sub>COOH."
+      ],
+      "finalAnswer": "<p>Suppression of ionisation of a weak electrolyte by adding a strong electrolyte containing a common ion; e.g., adding CH<sub>3</sub>COONa suppresses the dissociation of CH<sub>3</sub>COOH.</p>",
+      "boardTip": "Another standard NCERT example is adding NH<sub>4</sub>Cl to NH<sub>4</sub>OH.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 10,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q024",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>During a class room discussion one of your friends argues that equilibrium constant is not altered with change in temperature. What is your view towards this argument? Justify.</p>",
+      "steps": [
+        "The friend's argument is <strong>wrong</strong> (incorrect).",
+        "The equilibrium constant ($K_c$ or $K_p$) is constant only at a given temperature and changes with temperature according to the sign of $\\Delta H$: for endothermic reactions ($\\Delta H > 0$), $K$ increases with temperature; for exothermic reactions ($\\Delta H < 0$), $K$ decreases with temperature."
+      ],
+      "finalAnswer": "<p>The argument is incorrect: the equilibrium constant depends on temperature—it increases with temperature for endothermic reactions and decreases for exothermic reactions.</p>",
+      "boardTip": "Distinguish temperature (which alters $K$) from concentration, pressure, and catalysts (which do not alter $K$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2012,
+        "number": 11,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q025",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Dissociation of CaCO<sub>3</sub> in a closed vessel is given as CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g). Write an expression for <i>K</i><sub>c</sub>.</p>",
+      "steps": [
+        "Write the general expression $\\frac{[\\text{CaO}][\\text{CO}_2]}{[\\text{CaCO}_3]}$.",
+        "Since the molar concentrations of pure solids CaO(s) and CaCO<sub>3</sub>(s) are constant and taken as $1$, $K_c = [\\text{CO}_2]$."
+      ],
+      "finalAnswer": "<p>$K_c = [\\text{CO}_2]$</p>",
+      "boardTip": "Always drop pure solids from the final $K_c$ expression.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2012,
+        "number": 11,
+        "part": "bi",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q026",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>For CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g), explain the effect of increase in pressure on the above reaction. Name the principle behind this.</p>",
+      "steps": [
+        "In the forward reaction, $0$ moles of gas produce $1$ mole of gaseous CO<sub>2</sub>, so the number of gaseous moles increases.",
+        "By <strong>Le Chatelier's principle</strong>, increasing the pressure shifts the equilibrium towards fewer gaseous moles, i.e., in the <strong>backward direction</strong> (favouring formation of CaCO<sub>3</sub>; conversely, low pressure favours forward dissociation)."
+      ],
+      "finalAnswer": "<p>Increasing pressure shifts the equilibrium in the backward direction (suppressing dissociation of CaCO<sub>3</sub>). The principle behind this is <strong>Le Chatelier's principle</strong>.</p>",
+      "boardTip": "Don't forget to name Le Chatelier's principle explicitly—it carries part of the 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2012,
+        "number": 11,
+        "part": "bii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q027",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Equilibrium is possible only in a closed system at a given temperature. Write the expression for equilibrium constant, <i>K</i><sub>c</sub> for the reaction:</p><p class=\"rxn\">4NH<sub>3</sub>(g) + 5O<sub>2</sub>(g) ⇌ 4NO(g) + 6H<sub>2</sub>O(l)</p>",
+      "steps": [
+        "Check the physical states of all species: NH<sub>3</sub>(g), O<sub>2</sub>(g), and NO(g) are gases, whereas H<sub>2</sub>O(l) is a pure liquid.",
+        "In a heterogeneous equilibrium, the concentration of a pure liquid is constant (taken as $1$) and is omitted from $K_c$. Hence $K_c = \\frac{[\\text{NO}]^4}{[\\text{NH}_3]^4[\\text{O}_2]^5}$."
+      ],
+      "finalAnswer": "<p>$K_c = \\frac{[\\text{NO}]^4}{[\\text{NH}_3]^4[\\text{O}_2]^5}$</p>",
+      "boardTip": "Pay close attention to the state symbol: here water is printed as H<sub>2</sub>O(l), so $[\\text{H}_2\\text{O}]$ is omitted (the published answer key mistakenly retains $[\\text{H}_2\\text{O}]^6$, which would only apply to H<sub>2</sub>O(g)).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 12,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q028",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>What happens to the value of the equilibrium constant (<i>K</i><sub>c</sub>) when the reaction 4NH<sub>3</sub>(g) + 5O<sub>2</sub>(g) ⇌ 4NO(g) + 6H<sub>2</sub>O(l) is reversed?</p>",
+      "steps": [
+        "Reversing a chemical equilibrium swaps reactants and products in the equilibrium constant expression.",
+        "Therefore, the new equilibrium constant for the reverse reaction becomes the reciprocal of the forward constant: $K_c' = \\frac{1}{K_c}$."
+      ],
+      "finalAnswer": "<p>The equilibrium constant becomes its reciprocal, $K_c' = \\frac{1}{K_c}$.</p>",
+      "boardTip": "Reversing an equation inverts $K$; multiplying an equation by $n$ raises $K$ to the power $n$ ($K^n$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 12,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q029",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Weak acids are partially ionized in aqueous solutions. The ionization constants of some acids are given below:</p><table class=\"data-table\"><thead><tr><th>Acid</th><th>Ionisation constant (K<sub>a</sub>)</th></tr></thead><tbody><tr><td>Formic acid (HCOOH)</td><td>1.8 × 10<sup>−4</sup></td></tr><tr><td>Hypochlorous acid (HOCl)</td><td>3.0 × 10<sup>−8</sup></td></tr><tr><td>Nitrous acid (HNO<sub>2</sub>)</td><td>4.5 × 10<sup>−4</sup></td></tr><tr><td>Hydrocyanic acid (HCN)</td><td>4.9 × 10<sup>−10</sup></td></tr></tbody></table><p>Arrange the above acids in the increasing order of their acid strength.</p>",
+      "steps": [
+        "For weak acids at the same concentration, a larger ionisation constant $K_a$ corresponds to greater acid strength.",
+        "Order the given $K_a$ values from smallest to largest: $4.9 \\times 10^{-10} < 3.0 \\times 10^{-8} < 1.8 \\times 10^{-4} < 4.5 \\times 10^{-4}$.",
+        "Hence the increasing order of acid strength is HCN &lt; HOCl &lt; HCOOH &lt; HNO<sub>2</sub>."
+      ],
+      "finalAnswer": "<p>HCN &lt; HOCl &lt; HCOOH &lt; HNO<sub>2</sub></p>",
+      "boardTip": "Compare both the power of 10 and the prefactor: $4.5 \\times 10^{-4} > 1.8 \\times 10^{-4}$, so HNO<sub>2</sub> is stronger than HCOOH (the published answer key mistakenly reverses these last two).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 13,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q030",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Calculate the pH of a 0.01 M acetic acid solution with the degree of ionization 0.045.</p>",
+      "steps": [
+        "Given concentration $c = 0.01\\text{ M}$ and degree of ionisation $\\alpha = 0.045$.",
+        "For a weak monoprotic acid CH<sub>3</sub>COOH, $[\\text{H}_3\\text{O}^+] = c\\alpha = 0.01 \\times 0.045 = 4.5 \\times 10^{-4}\\text{ M}$.",
+        "Calculate $pH = -\\log[\\text{H}_3\\text{O}^+] = -\\log(4.5 \\times 10^{-4}) = 4 - \\log 4.5 = 4 - 0.6532 = 3.3468$."
+      ],
+      "finalAnswer": "<p>$pH = 3.3468$ (or $3.35$)</p>",
+      "boardTip": "When $\\alpha$ is given directly, use $[\\text{H}^+] = c\\alpha$ rather than needing $K_a$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 13,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q031",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>Salts can be classified into different categories on the basis of their solubility. Identify the solubility range of sparingly soluble salts from the following: (Between 0.01 M and 0.1 M, less than 0.01 M, greater than 0.1 M).</p>",
+      "steps": [
+        "According to NCERT classification: soluble salts have solubility $> 0.1\\text{ M}$; slightly soluble salts have solubility between $0.01\\text{ M}$ and $0.1\\text{ M}$.",
+        "Sparingly soluble salts have solubility <strong>less than 0.01 M</strong>."
+      ],
+      "finalAnswer": "<p>Less than 0.01 M</p>",
+      "boardTip": "Remember the three NCERT brackets: $> 0.1\\text{ M}$ (soluble), $0.01\\text{–}0.1\\text{ M}$ (slightly soluble), $< 0.01\\text{ M}$ (sparingly soluble).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 14,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q032",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>Calculate the solubility (S) of CaSO<sub>4</sub> at 298 K, if its solubility product constant (<i>K</i><sub>sp</sub>) at this temperature is 9 × 10<sup>−6</sup>.</p>",
+      "steps": [
+        "CaSO<sub>4</sub> dissociates as CaSO<sub>4</sub>(s) ⇌ Ca<sup>2+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq).",
+        "If molar solubility is $S$, then $[\\text{Ca}^{2+}] = S$ and $[\\text{SO}_4^{2-}] = S$, so $K_{sp} = S^2$.",
+        "Therefore $S = \\sqrt{K_{sp}} = \\sqrt{9 \\times 10^{-6}} = 3 \\times 10^{-3}\\text{ M}$."
+      ],
+      "finalAnswer": "<p>$S = 3 \\times 10^{-3}\\text{ M}$ (or $3 \\times 10^{-3}\\text{ mol L}^{-1}$)</p>",
+      "boardTip": "Even though Ca<sup>2+</sup> and SO<sub>4</sub><sup>2−</sup> are divalent, it is still a $1:1$ salt, so $K_{sp} = S^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 14,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q033",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>What is conjugate acid – base pair? Illustrate with an example.</p>",
+      "steps": [
+        "An acid–base pair that differs by a single proton (H<sup>+</sup>) is called a conjugate acid–base pair.",
+        "Example: NH<sub>3</sub> + HCl → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>, where NH<sub>4</sub><sup>+</sup> is the conjugate acid of NH<sub>3</sub> and Cl<sup>−</sup> is the conjugate base of HCl."
+      ],
+      "finalAnswer": "<p>A pair of an acid and a base differing by one proton (H<sup>+</sup>); e.g., (NH<sub>4</sub><sup>+</sup>, NH<sub>3</sub>) and (HCl, Cl<sup>−</sup>) in NH<sub>3</sub> + HCl → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>.</p>",
+      "boardTip": "State the single-proton difference clearly and mark at least one conjugate pair.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2013,
+        "number": 15,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q034",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Define the pH scale. The pH of a soft drink is 2.42. Give the nature of the solution.</p>",
+      "steps": [
+        "pH is defined as the negative base-10 logarithm of the molar hydrogen ion (or hydronium ion) concentration: $pH = -\\log[\\text{H}^+] = -\\log[\\text{H}_3\\text{O}^+]$.",
+        "At 298 K, solutions with $pH < 7$ are acidic, $pH = 7$ are neutral, and $pH > 7$ are basic. Since $pH = 2.42 < 7$, the soft drink is <strong>acidic</strong>."
+      ],
+      "finalAnswer": "<p>pH is the negative logarithm of molar H<sup>+</sup> ion concentration ($pH = -\\log[\\text{H}^+]$). Since $pH = 2.42 < 7$, the soft drink is acidic.</p>",
+      "boardTip": "Give both the mathematical definition and the conclusion (acidic) for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2013,
+        "number": 15,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q035",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>An aqueous solution of CuSO<sub>4</sub> is acidic while that of Na<sub>2</sub>SO<sub>4</sub> is neutral. Explain.</p>",
+      "steps": [
+        "CuSO<sub>4</sub> is a salt of a strong acid (H<sub>2</sub>SO<sub>4</sub>) and a weak base (Cu(OH)<sub>2</sub>). In water, Cu<sup>2+</sup> ions undergo cationic hydrolysis to release H<sup>+</sup> ions, making the solution acidic ($pH < 7$).",
+        "Na<sub>2</sub>SO<sub>4</sub> is a salt of a strong acid (H<sub>2</sub>SO<sub>4</sub>) and a strong base (NaOH). Neither Na<sup>+</sup> nor SO<sub>4</sub><sup>2−</sup> hydrolyses, so the solution remains neutral ($pH = 7$)."
+      ],
+      "finalAnswer": "<p>CuSO<sub>4</sub> is a salt of strong acid (H<sub>2</sub>SO<sub>4</sub>) and weak base (Cu(OH)<sub>2</sub>), so it is acidic; Na<sub>2</sub>SO<sub>4</sub> is a salt of strong acid (H<sub>2</sub>SO<sub>4</sub>) and strong base (NaOH), so it is neutral.</p>",
+      "boardTip": "Name the parent acid and base for both salts.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2013,
+        "number": 15,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q036",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Write an equation for equilibrium constant in terms of concentration (<i>K</i><sub>c</sub>) for the equilibrium reaction given below:</p><p class=\"rxn\">Ag<sub>2</sub>O(s) + 2HNO<sub>3</sub>(aq) ⇌ 2AgNO<sub>3</sub>(aq) + H<sub>2</sub>O(l)</p>",
+      "steps": [
+        "Identify the phases: Ag<sub>2</sub>O(s) is a pure solid and H<sub>2</sub>O(l) is a pure liquid, whereas HNO<sub>3</sub>(aq) and AgNO<sub>3</sub>(aq) are aqueous solutes.",
+        "Because the concentrations of pure solids and pure liquids are constant (taken as $1$) in heterogeneous equilibria, they are omitted from $K_c$, giving $K_c = \\frac{[\\text{AgNO}_3]^2}{[\\text{HNO}_3]^2}$."
+      ],
+      "finalAnswer": "<p>$K_c = \\frac{[\\text{AgNO}_3]^2}{[\\text{HNO}_3]^2}$</p>",
+      "boardTip": "Pure solid Ag<sub>2</sub>O(s) and pure liquid H<sub>2</sub>O(l) are omitted from $K_c$ (note: the published answer key mistakenly retains both $[\\text{H}_2\\text{O}]$ and $[\\text{Ag}_2\\text{O}]$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 16,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q037",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What are buffer solutions? Give an example for a buffer solution.</p>",
+      "steps": [
+        "A buffer solution is a solution that resists changes in pH upon dilution or upon addition of small amounts of a strong acid or a strong alkali.",
+        "Example (acidic buffer): an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa), which maintains a pH around $4.75$."
+      ],
+      "finalAnswer": "<p>Solutions that resist change in pH on dilution or on addition of small amounts of acid or alkali; e.g., a mixture of CH<sub>3</sub>COOH and CH<sub>3</sub>COONa.</p>",
+      "boardTip": "Mention both resistance to dilution and small acid/base additions.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 16,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q038",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>The concentration of H<sup>+</sup> ion in a sample of soft drink is 3.8 × 10<sup>−3</sup> M. Determine its pH.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 3.8 \\times 10^{-3}\\text{ M}$.",
+        "$pH = -\\log[\\text{H}^+] = -\\log(3.8 \\times 10^{-3}) = 3 - \\log 3.8$.",
+        "Since $\\log 3.8 \\approx 0.5798$, $pH = 3 - 0.5798 = 2.4202 \\approx 2.42$."
+      ],
+      "finalAnswer": "<p>$pH = 2.42$</p>",
+      "boardTip": "Split $\\log(3.8 \\times 10^{-3}) = \\log 3.8 - 3$ before applying the minus sign.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 16,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q039",
+      "marks": "1",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>State Le-Chatelier's principle.</p>",
+      "steps": [
+        "Le Chatelier's principle predicts the direction of shift of a disturbed equilibrium.",
+        "Statement: If a system at equilibrium is subjected to a change in concentration, pressure, or temperature, the system readjusts so as to counteract or annul the effect of that change."
+      ],
+      "finalAnswer": "<p>Whenever there is a change in concentration, pressure, or temperature of a system at equilibrium, the system readjusts in such a way as to cancel the effect of that change.</p>",
+      "boardTip": "Keep the statement concise and include concentration, pressure, and temperature.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "august",
+        "year": 2014,
+        "number": 17,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q040",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>For the equilibrium N<sub>2</sub>(g) + O<sub>2</sub>(g) ⇌ 2NO(g), what is the effect of pressure on the above equilibrium?</p>",
+      "steps": [
+        "Count the moles of gaseous species on each side: reactants $= 1 + 1 = 2$ moles; products $= 2$ moles.",
+        "Since $\\Delta n_g = 2 - 2 = 0$ (no change in the total number of gaseous moles), pressure has <strong>no effect</strong> on this equilibrium."
+      ],
+      "finalAnswer": "<p>Pressure has no effect on this equilibrium, because the number of moles of gaseous reactants ($2$) equals the number of moles of gaseous products ($2$).</p>",
+      "boardTip": "Always check $\\Delta n_g$ first—whenever $\\Delta n_g = 0$, pressure changes do not shift the equilibrium.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "august",
+        "year": 2014,
+        "number": 17,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q041",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>The species HCO<sub>3</sub><sup>−</sup> and HSO<sub>4</sub><sup>−</sup> can act both as Bronsted acids and bases. Write the corresponding conjugate acid and conjugate base of the above species.</p>",
+      "steps": [
+        "To obtain the conjugate acid, add one H<sup>+</sup>: HCO<sub>3</sub><sup>−</sup> + H<sup>+</sup> → H<sub>2</sub>CO<sub>3</sub>, and HSO<sub>4</sub><sup>−</sup> + H<sup>+</sup> → H<sub>2</sub>SO<sub>4</sub>.",
+        "To obtain the conjugate base, remove one H<sup>+</sup>: HCO<sub>3</sub><sup>−</sup> − H<sup>+</sup> → CO<sub>3</sub><sup>2−</sup>, and HSO<sub>4</sub><sup>−</sup> − H<sup>+</sup> → SO<sub>4</sub><sup>2−</sup>."
+      ],
+      "finalAnswer": "<p>For HCO<sub>3</sub><sup>−</sup>: conjugate acid = H<sub>2</sub>CO<sub>3</sub>, conjugate base = CO<sub>3</sub><sup>2−</sup>. For HSO<sub>4</sub><sup>−</sup>: conjugate acid = H<sub>2</sub>SO<sub>4</sub>, conjugate base = SO<sub>4</sub><sup>2−</sup>.</p>",
+      "boardTip": "Check charge balance each time: adding H<sup>+</sup> increases charge by $+1$; removing H<sup>+</sup> decreases charge by $1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "august",
+        "year": 2014,
+        "number": 17,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q042",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Give the Arrhenius concept about acids and bases.</p>",
+      "steps": [
+        "According to the Arrhenius concept, an <strong>acid</strong> is a substance that dissociates in water to give hydrogen ions (H<sup>+</sup>(aq)) or hydronium ions (H<sub>3</sub>O<sup>+</sup>(aq)).",
+        "A <strong>base</strong> is a substance that dissociates in water to give hydroxyl ions (OH<sup>−</sup>(aq))."
+      ],
+      "finalAnswer": "<p>Arrhenius acids produce H<sup>+</sup> (or H<sub>3</sub>O<sup>+</sup>) ions in aqueous solution, whereas Arrhenius bases produce OH<sup>−</sup> ions in aqueous solution.</p>",
+      "boardTip": "Always specify 'in aqueous solution' when stating the Arrhenius definition.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "ai",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q043",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Give one example each for Arrhenius acid and base.</p>",
+      "steps": [
+        "An Arrhenius acid releases H<sup>+</sup> in water: HCl(aq) → H<sup>+</sup>(aq) + Cl<sup>−</sup>(aq).",
+        "An Arrhenius base releases OH<sup>−</sup> in water: NaOH(aq) → Na<sup>+</sup>(aq) + OH<sup>−</sup>(aq)."
+      ],
+      "finalAnswer": "<p>Arrhenius acid: HCl (or HNO<sub>3</sub>, CH<sub>3</sub>COOH); Arrhenius base: NaOH (or KOH).</p>",
+      "boardTip": "State both the Arrhenius acid (releases H<sup>+</sup>) and Arrhenius base (releases OH<sup>−</sup>) examples clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "aii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q044",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Write the expression for equilibrium constant <i>K</i><sub>p</sub> for the following equilibrium:</p><p class=\"rxn\">2NOCl(g) ⇌ 2NO(g) + Cl<sub>2</sub>(g)</p>",
+      "steps": [
+        "All species are gases, so each appears raised to its stoichiometric coefficient.",
+        "Products go in the numerator and reactants in the denominator: $K_p = \\frac{p_{\\text{NO}}^2 \\cdot p_{\\text{Cl}_2}}{p_{\\text{NOCl}}^2}$."
+      ],
+      "finalAnswer": "<p>$K_p = \\frac{p_{\\text{NO}}^2 \\, p_{\\text{Cl}_2}}{p_{\\text{NOCl}}^2}$</p>",
+      "boardTip": "Use partial pressures $p_i$ (not square brackets) for $K_p$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "bi",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q045",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Find the value of <i>K</i><sub>c</sub> for the equilibrium 2NOCl(g) ⇌ 2NO(g) + Cl<sub>2</sub>(g) if the value of <i>K</i><sub>p</sub> is 1.8 × 10<sup>−2</sup> atm at 600 K (R = 0.0821 L atm K<sup>−1</sup> mol<sup>−1</sup>).</p>",
+      "steps": [
+        "Find $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)} = (2 + 1) - 2 = 1$.",
+        "Using $K_p = K_c(RT)^{\\Delta n_g}$ with $K_p = 1.8 \\times 10^{-2}$, $R = 0.0821\\text{ L atm K}^{-1}\\text{ mol}^{-1}$, and $T = 600\\text{ K}$: $1.8 \\times 10^{-2} = K_c(0.0821 \\times 600)^1 = 49.26\\,K_c$.",
+        "Solve for $K_c$: $K_c = \\frac{1.8 \\times 10^{-2}}{49.26} = 3.654 \\times 10^{-4} \\approx 3.65 \\times 10^{-4}$."
+      ],
+      "finalAnswer": "<p>$K_c = 3.65 \\times 10^{-4}$ (in $\\text{mol L}^{-1}$)</p>",
+      "boardTip": "Match $R$ to the pressure unit: since $K_p$ is in atm, $R = 0.0821\\text{ L atm K}^{-1}\\text{ mol}^{-1}$ is appropriate.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "bii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q046",
+      "marks": "1",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "c06-t03"
+      ],
+      "question": "<p>Equilibrium constant helps in predicting the direction in which a given reaction will proceed at any stage. In which one of the following conditions does a chemical reaction proceed in the forward direction?</p><ul><li>i) $Q_c \\lt K_c$</li><li>ii) $Q_c \\gt K_c$</li><li>iii) $Q_c = \\frac{1}{K_c}$</li><li>iv) $Q_c = -K_c$</li></ul>",
+      "steps": [
+        "If $Q_c < K_c$, the ratio of products to reactants is smaller than at equilibrium.",
+        "Therefore, the reaction proceeds in the forward direction to produce more products until $Q_c = K_c$."
+      ],
+      "finalAnswer": "<p>i) $Q_c \\lt K_c$</p>",
+      "boardTip": "Remember: $Q_c < K_c$ → forward; $Q_c > K_c$ → reverse; $Q_c = K_c$ → at equilibrium.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2015,
+        "number": 19,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q047",
+      "marks": "1",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "c06-t03"
+      ],
+      "question": "<p>Write whether the following statement is true or false: \"High value of equilibrium constant suggests high concentration of the reactants in the equilibrium mixture\".</p>",
+      "steps": [
+        "Since $K_c = \\frac{[\\text{Products}]}{[\\text{Reactants}]}$, a large value of $K_c$ means the numerator ([Products]) is much larger than the denominator ([Reactants]) at equilibrium.",
+        "Thus a high value of equilibrium constant indicates a high concentration of <strong>products</strong>, not reactants. So the statement is false."
+      ],
+      "finalAnswer": "<p>False. A high value of equilibrium constant indicates a high concentration of products at equilibrium.</p>",
+      "boardTip": "For 1-mark True/False items, state 'False' first and add a 1-line justification.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2015,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q048",
+      "marks": "3",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>State the Le-Chatelier's principle. Applying this principle, explain the effect of pressure in the following equilibrium:</p><p class=\"rxn\">CO(g) + 3H<sub>2</sub>(g) → CH<sub>4</sub>(g) + H<sub>2</sub>O(g)</p>",
+      "steps": [
+        "<strong>Le Chatelier's principle:</strong> Whenever a system at equilibrium is subjected to a change in concentration, pressure, or temperature, the system shifts in a direction that tends to counteract the effect of that change.",
+        "In the equilibrium CO(g) + 3H<sub>2</sub>(g) ⇌ CH<sub>4</sub>(g) + H<sub>2</sub>O(g), the number of gaseous moles decreases from $1 + 3 = 4$ (reactants) to $1 + 1 = 2$ (products) in the forward direction.",
+        "Therefore, <strong>high pressure favours the forward reaction</strong> (increasing CH<sub>4</sub> and H<sub>2</sub>O yield), while low pressure favours the backward reaction."
+      ],
+      "finalAnswer": "<p>Le Chatelier's principle: a system at equilibrium shifts to oppose any imposed change in concentration, pressure, or temperature. Here gaseous moles decrease ($4 \\to 2$), so high pressure favours the forward reaction.</p>",
+      "boardTip": "Notice the question paper prints → instead of ⇌, though it explicitly refers to an equilibrium.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2015,
+        "number": 19,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q049",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Write the expression for equilibrium constant <i>K</i><sub>c</sub> for the following equilibrium:</p><p class=\"rxn\">CuSO<sub>4</sub>·5H<sub>2</sub>O(s) ⇌ CuSO<sub>4</sub>·3H<sub>2</sub>O(s) + 2H<sub>2</sub>O(g)</p>",
+      "steps": [
+        "In this heterogeneous equilibrium, CuSO<sub>4</sub>·5H<sub>2</sub>O(s) and CuSO<sub>4</sub>·3H<sub>2</sub>O(s) are pure solids, while H<sub>2</sub>O(g) is a gas.",
+        "Taking the concentrations of pure solids as $1$, they are omitted from $K_c$, leaving only the gaseous water vapour term: $K_c = [\\text{H}_2\\text{O}]^2$."
+      ],
+      "finalAnswer": "<p>$K_c = [\\text{H}_2\\text{O}]^2$</p>",
+      "boardTip": "Omit both hydrated copper(II) sulfate solids from $K_c$ (note: the published answer key mistakenly includes both solids in the fraction).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q050",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>The solubility product of Al(OH)<sub>3</sub> is 1 × 10<sup>−36</sup>. Calculate the solubility of Al(OH)<sub>3</sub>.</p>",
+      "steps": [
+        "Let the molar solubility of Al(OH)<sub>3</sub> be $S$. Dissociation gives Al(OH)<sub>3</sub>(s) ⇌ Al<sup>3+</sup>(aq) + 3OH<sup>−</sup>(aq), so at equilibrium $[\\text{Al}^{3+}] = S$ and $[\\text{OH}^-] = 3S$.",
+        "Thus $K_{sp} = [\\text{Al}^{3+}][\\text{OH}^-]^3 = S(3S)^3 = 27S^4$.",
+        "Substitute $K_{sp} = 1 \\times 10^{-36}$: $S^4 = \\frac{1 \\times 10^{-36}}{27} = 3.7037 \\times 10^{-38}$, so $S = \\sqrt[4]{3.7037 \\times 10^{-38}} = 4.387 \\times 10^{-10}\\text{ M} \\approx 4.39 \\times 10^{-10}\\text{ M}$ (or $0.439 \\times 10^{-9}\\text{ M}$)."
+      ],
+      "finalAnswer": "<p>$S = 4.39 \\times 10^{-10}\\text{ M}$ (written as $0.439 \\times 10^{-9}\\text{ M}$)</p>",
+      "boardTip": "Do not forget to cube $3S$ in $(3S)^3 = 27S^3$, giving $K_{sp} = 27S^4$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q051",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Explain the concept of Lewis acid and Lewis bases with suitable examples.</p>",
+      "steps": [
+        "According to the Lewis concept, a <strong>Lewis acid</strong> is a substance (atom, ion, or molecule) that accepts an electron pair.",
+        "A <strong>Lewis base</strong> is a substance that donates an electron pair to form a coordinate bond.",
+        "Examples: BF<sub>3</sub>, AlCl<sub>3</sub>, H<sup>+</sup> are Lewis acids; NH<sub>3</sub>, H<sub>2</sub>O, OH<sup>−</sup> are Lewis bases (e.g., BF<sub>3</sub> + :NH<sub>3</sub> → F<sub>3</sub>B←NH<sub>3</sub>)."
+      ],
+      "finalAnswer": "<p>Lewis acids are electron-pair acceptors (e.g., BF<sub>3</sub>, AlCl<sub>3</sub>, H<sup>+</sup>) and Lewis bases are electron-pair donors (e.g., NH<sub>3</sub>, H<sub>2</sub>O, OH<sup>−</sup>).</p>",
+      "boardTip": "For a 3-mark answer, define both terms, give 2–3 examples of each, and show one adduct formation equation.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 21,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q052",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Write the Henderson – Hasselbalch equation for an acidic buffer. Calculate the pH of an acidic buffer containing 0.1 M CH<sub>3</sub>COOH and 0.5 M CH<sub>3</sub>COONa. [<i>K</i><sub>a</sub> for CH<sub>3</sub>COOH is 1.8 × 10<sup>−6</sup>].</p>",
+      "steps": [
+        "For an acidic buffer, the Henderson–Hasselbalch equation is $pH = pK_a + \\log\\frac{[\\text{salt}]}{[\\text{acid}]}$.",
+        "Using the given $K_a = 1.8 \\times 10^{-6}$, compute $pK_a = -\\log(1.8 \\times 10^{-6}) = 6 - \\log 1.8 = 5.7447$.",
+        "Substitute $[\\text{salt}] = 0.5\\text{ M}$ and $[\\text{acid}] = 0.1\\text{ M}$: $pH = 5.7447 + \\log\\left(\\frac{0.5}{0.1}\\right) = 5.7447 + \\log 5 = 5.7447 + 0.6990 = 6.4437 \\approx 6.444$."
+      ],
+      "finalAnswer": "<p>$pH = pK_a + \\log\\frac{[\\text{salt}]}{[\\text{acid}]}$; $pH = 6.444$</p>",
+      "boardTip": "Use the printed value $K_a = 1.8 \\times 10^{-6}$ as given in the question (standard $K_a$ of acetic acid is $1.8 \\times 10^{-5}$, which would give $pH = 5.444$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 21,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q053",
+      "marks": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>The solubility product of salt is related to its solubility. Give the relation between solubility product and solubility of BaSO<sub>4</sub>.</p>",
+      "steps": [
+        "BaSO<sub>4</sub> dissociates in water as BaSO<sub>4</sub>(s) ⇌ Ba<sup>2+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq).",
+        "If $S$ is the molar solubility, $[\\text{Ba}^{2+}] = S$ and $[\\text{SO}_4^{2-}] = S$, so $K_{sp} = S^2$."
+      ],
+      "finalAnswer": "<p>$K_{sp} = S^2$</p>",
+      "boardTip": "Both ions have 1:1 stoichiometry, giving $K_{sp} = S^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2016,
+        "number": 22,
+        "part": "ai",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q054",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>The solubility product of BaSO<sub>4</sub> is 1.2 × 10<sup>−10</sup> at 298 K. Calculate the solubility of BaSO<sub>4</sub> at 298 K.</p>",
+      "steps": [
+        "From $K_{sp} = S^2$ for BaSO<sub>4</sub>, we have $S = \\sqrt{K_{sp}}$.",
+        "Substitute $K_{sp} = 1.2 \\times 10^{-10}$: $S = \\sqrt{1.2 \\times 10^{-10}} = 1.0954 \\times 10^{-5}\\text{ M} \\approx 1.10 \\times 10^{-5}\\text{ M}$ (or $1.095 \\times 10^{-5}\\text{ M}$)."
+      ],
+      "finalAnswer": "<p>$S = 1.095 \\times 10^{-5}\\text{ M}$ (approx. $1.10 \\times 10^{-5}\\text{ M}$)</p>",
+      "boardTip": "For a 1:1 electrolyte like BaSO<sub>4</sub>, $S = \\sqrt{K_{sp}}$; watch rounding at the third significant digit ($\\sqrt{1.2} \\approx 1.0954 \\approx 1.10$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2016,
+        "number": 22,
+        "part": "aii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q055",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Differentiate between homogeneous and heterogeneous equilibria.</p>",
+      "steps": [
+        "In a <strong>homogeneous equilibrium</strong>, all reactants and products are in the same phase (physical state), e.g., N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g).",
+        "In a <strong>heterogeneous equilibrium</strong>, reactants and products exist in more than one phase, e.g., CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g)."
+      ],
+      "finalAnswer": "<p>Homogeneous: all species in the same phase (e.g., N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g)). Heterogeneous: species in different phases (e.g., CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g)).</p>",
+      "boardTip": "Include state symbols (s), (l), (g), (aq) in your examples—that is what shows the phases.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2016,
+        "number": 22,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q056",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>Classify the following solutions into acidic, basic and neutral: NaCl, NH<sub>4</sub>NO<sub>3</sub>, NaCN, NaNO<sub>2</sub>.</p>",
+      "steps": [
+        "NaCl (strong acid HCl + strong base NaOH) → <strong>Neutral</strong>.",
+        "NH<sub>4</sub>NO<sub>3</sub> (strong acid HNO<sub>3</sub> + weak base NH<sub>4</sub>OH) → <strong>Acidic</strong>.",
+        "NaCN (weak acid HCN + strong base NaOH) and NaNO<sub>2</sub> (weak acid HNO<sub>2</sub> + strong base NaOH) → <strong>Basic</strong>."
+      ],
+      "finalAnswer": "<p>Neutral: NaCl; Acidic: NH<sub>4</sub>NO<sub>3</sub>; Basic: NaCN, NaNO<sub>2</sub>.</p>",
+      "boardTip": "Check every salt by pairing its cation with OH<sup>−</sup> and its anion with H<sup>+</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q057",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>pH of blood remains constant in spite of the variety of foods and spices we eat. Give a reason.</p>",
+      "steps": [
+        "Human blood contains an effective natural buffer system that neutralises small amounts of added H<sup>+</sup> or OH<sup>−</sup>.",
+        "Specifically, blood is buffered at $pH \\approx 7.4$ mainly by the carbonic acid–bicarbonate (H<sub>2</sub>CO<sub>3</sub> / HCO<sub>3</sub><sup>−</sup>) buffer system."
+      ],
+      "finalAnswer": "<p>Because of the presence of the carbonate–bicarbonate (H<sub>2</sub>CO<sub>3</sub> / HCO<sub>3</sub><sup>−</sup>) buffer system in blood.</p>",
+      "boardTip": "Name the carbonate–bicarbonate buffer system specifically.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q058",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c06-t10"
+      ],
+      "question": "<p>The solubility of Mg(OH)<sub>2</sub> at 298 K is 1.5 × 10<sup>−4</sup> M. Calculate the solubility product.</p>",
+      "steps": [
+        "Mg(OH)<sub>2</sub> dissociates as Mg(OH)<sub>2</sub>(s) ⇌ Mg<sup>2+</sup>(aq) + 2OH<sup>−</sup>(aq). If solubility is $S$, $[\\text{Mg}^{2+}] = S$ and $[\\text{OH}^-] = 2S$.",
+        "Thus $K_{sp} = [\\text{Mg}^{2+}][\\text{OH}^-]^2 = S(2S)^2 = 4S^3$.",
+        "Substitute $S = 1.5 \\times 10^{-4}\\text{ M}$: $K_{sp} = 4 \\times (1.5 \\times 10^{-4})^3 = 4 \\times 3.375 \\times 10^{-12} = 1.35 \\times 10^{-11}$."
+      ],
+      "finalAnswer": "<p>$K_{sp} = 1.35 \\times 10^{-11}$</p>",
+      "boardTip": "For an AB<sub>2</sub> salt like Mg(OH)<sub>2</sub>, remember $K_{sp} = 4S^3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q059",
+      "marks": "1",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Classify the following into Lewis acid and Lewis base:</p><ul><li>i) H<sub>2</sub>O</li><li>ii) NH<sub>3</sub></li><li>iii) AlCl<sub>3</sub></li><li>iv) H<sup>+</sup></li></ul>",
+      "steps": [
+        "H<sub>2</sub>O and NH<sub>3</sub> have lone pairs of electrons to donate, so both are <strong>Lewis bases</strong>.",
+        "AlCl<sub>3</sub> (incomplete octet) and H<sup>+</sup> (vacant 1s orbital) accept electron pairs, so both are <strong>Lewis acids</strong>."
+      ],
+      "finalAnswer": "<p>i) H<sub>2</sub>O: Lewis base; ii) NH<sub>3</sub>: Lewis base; iii) AlCl<sub>3</sub>: Lewis acid; iv) H<sup>+</sup>: Lewis acid.</p>",
+      "boardTip": "Answer clearly against each Roman numeral i–iv.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2017,
+        "number": 24,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q060",
+      "marks": "2",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Explain the term common ion effect with suitable example.</p>",
+      "steps": [
+        "The common ion effect is the suppression of dissociation of a weak electrolyte when a strong electrolyte having a common ion is added to its solution.",
+        "Example: Dissociation of weak acetic acid, CH<sub>3</sub>COOH(aq) ⇌ CH<sub>3</sub>COO<sup>−</sup>(aq) + H<sup>+</sup>(aq), is suppressed upon adding sodium acetate (CH<sub>3</sub>COONa), which supplies excess CH<sub>3</sub>COO<sup>−</sup> ions and shifts the equilibrium to the left."
+      ],
+      "finalAnswer": "<p>Suppression of dissociation of a weak electrolyte by adding a strong electrolyte with a common ion; e.g., adding CH<sub>3</sub>COONa to CH<sub>3</sub>COOH suppresses CH<sub>3</sub>COOH ionisation.</p>",
+      "boardTip": "State the definition and explain the shift using Le Chatelier's principle.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2017,
+        "number": 24,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q061",
+      "marks": "2",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>The concentration of H<sup>+</sup> ion in a soft drink is 2 × 10<sup>−13</sup> M. Calculate its pH. Identify whether the solution is acidic or basic.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 2 \\times 10^{-13}\\text{ M}$.",
+        "$pH = -\\log[\\text{H}^+] = -\\log(2 \\times 10^{-13}) = 13 - \\log 2 = 13 - 0.3010 = 12.699$.",
+        "Since $pH = 12.699 > 7$, the solution is <strong>basic</strong>."
+      ],
+      "finalAnswer": "<p>$pH = 12.699$; the solution is basic.</p>",
+      "boardTip": "Even though the prompt calls it a 'soft drink', follow the given $[\\text{H}^+] = 2 \\times 10^{-13}\\text{ M}$ directly—since $pH > 7$, it is basic.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2017,
+        "number": 24,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q062",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Explain the effects of temperature and pressure on the following equilibrium:</p><p class=\"rxn\">2NO<sub>2</sub>(g) ⇌ N<sub>2</sub>O<sub>4</sub>(g); &nbsp; ΔH = −57.2 kJ mol<sup>−1</sup></p>",
+      "steps": [
+        "<strong>Effect of temperature:</strong> Since $\\Delta H = -57.2\\text{ kJ mol}^{-1} < 0$, the forward reaction is exothermic. Hence <strong>low temperature</strong> favours the forward reaction (N<sub>2</sub>O<sub>4</sub> formation), while high temperature favours the backward reaction.",
+        "<strong>Effect of pressure:</strong> In the forward reaction, gaseous moles decrease from $2$ (NO<sub>2</sub>) to $1$ (N<sub>2</sub>O<sub>4</sub>). Hence <strong>high pressure</strong> favours the forward reaction, while low pressure favours the backward reaction."
+      ],
+      "finalAnswer": "<p>Low temperature favours the forward exothermic reaction (high temperature shifts it backward); high pressure favours the forward reaction as gaseous moles decrease from 2 to 1.</p>",
+      "boardTip": "State the effect of both increasing and decreasing each factor clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 25,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Define buffer solutions and write one example for an acidic buffer.</p>",
+      "steps": [
+        "A buffer solution is a solution that resists change in pH upon dilution or addition of small quantities of an acid or a base.",
+        "An acidic buffer is prepared from a weak acid and its salt with a strong base; for example, an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa)."
+      ],
+      "finalAnswer": "<p>A solution that resists changes in pH on dilution or small additions of acid/alkali. Example of acidic buffer: CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.</p>",
+      "boardTip": "Make sure your example is specifically an <em>acidic</em> buffer (weak acid + its salt with a strong base).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 26,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q064",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c06-t03"
+      ],
+      "question": "<p>The value of equilibrium constant is useful to predict the extent of reaction and the direction of the reaction at a given stage. Explain.</p>",
+      "steps": [
+        "<strong>Predicting the extent of a reaction:</strong> If $K_c > 10^3$, products predominate and the reaction proceeds nearly to completion. If $K_c < 10^{-3}$, reactants predominate and the reaction proceeds rarely. If $10^{-3} \\le K_c \\le 10^3$, appreciable concentrations of both reactants and products are present.",
+        "<strong>Predicting the direction of a reaction:</strong> Compare the reaction quotient $Q_c$ with $K_c$: if $Q_c < K_c$, the reaction proceeds forward; if $Q_c > K_c$, it proceeds in reverse; if $Q_c = K_c$, the system is at equilibrium."
+      ],
+      "finalAnswer": "<p>Extent: $K_c > 10^3$ (nearly complete), $K_c < 10^{-3}$ (hardly proceeds), $10^{-3} \\le K_c \\le 10^3$ (comparable reactants and products). Direction: $Q_c < K_c$ (forward), $Q_c > K_c$ (reverse), $Q_c = K_c$ (equilibrium).</p>",
+      "boardTip": "Both $10^3 / 10^{-3}$ thresholds and all three $Q_c$ vs $K_c$ cases are expected for 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 27,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q065",
+      "marks": "2",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Give the relation between <i>K</i><sub>p</sub> and <i>K</i><sub>c</sub>, for the reaction given below:</p><p class=\"rxn\">2NOCl(g) ⇌ 2NO(g) + Cl<sub>2</sub>(g)</p>",
+      "steps": [
+        "Use the relation $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)}$.",
+        "Here $\\Delta n_g = (2 + 1) - 2 = 1$, so $K_p = K_c(RT)^1 = K_c RT$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c RT$</p>",
+      "boardTip": "Show the $\\Delta n_g = 3 - 2 = 1$ step explicitly for full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "august",
+        "year": 2018,
+        "number": 28,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q066",
+      "marks": "2",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>H<sub>2</sub>O and HSO<sub>4</sub><sup>−</sup> can act both as Bronsted acids and bases. For each case give the corresponding conjugate acid and conjugate base.</p>",
+      "steps": [
+        "For H<sub>2</sub>O: adding H<sup>+</sup> gives the conjugate acid <strong>H<sub>3</sub>O<sup>+</sup></strong>; removing H<sup>+</sup> gives the conjugate base <strong>OH<sup>−</sup></strong>.",
+        "For HSO<sub>4</sub><sup>−</sup>: adding H<sup>+</sup> gives the conjugate acid <strong>H<sub>2</sub>SO<sub>4</sub></strong>; removing H<sup>+</sup> gives the conjugate base <strong>SO<sub>4</sub><sup>2−</sup></strong>."
+      ],
+      "finalAnswer": "<p>H<sub>2</sub>O: conjugate acid = H<sub>3</sub>O<sup>+</sup>, conjugate base = OH<sup>−</sup>. HSO<sub>4</sub><sup>−</sup>: conjugate acid = H<sub>2</sub>SO<sub>4</sub>, conjugate base = SO<sub>4</sub><sup>2−</sup>.</p>",
+      "boardTip": "Amphiprotic species can both accept and donate one H<sup>+</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "august",
+        "year": 2018,
+        "number": 29,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q067",
+      "marks": "3",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>The ionization constant of nitrous acid is 4.5 × 10<sup>−4</sup>. Calculate the pH of 0.04 M solution of nitrous acid in water. (Hint: HNO<sub>2</sub> + H<sub>2</sub>O ⇌ H<sub>3</sub>O<sup>+</sup> + NO<sub>2</sub><sup>−</sup>; <i>K</i><sub>a</sub> = <i>Cα</i><sup>2</sup>)</p>",
+      "steps": [
+        "Given $K_a = 4.5 \\times 10^{-4}$ and $C = 0.04\\text{ M}$. Using the hint $K_a = C\\alpha^2$, we obtain $\\alpha = \\sqrt{\\frac{K_a}{C}} = \\sqrt{\\frac{4.5 \\times 10^{-4}}{0.04}} = \\sqrt{0.01125} \\approx 0.1061$.",
+        "Calculate $[\\text{H}_3\\text{O}^+] = C\\alpha = 0.04 \\times 0.1061 = 0.004243\\text{ M}$ (using $\\alpha = 0.106$ gives $0.00424\\text{ M}$).",
+        "Compute $pH = -\\log[\\text{H}_3\\text{O}^+] = -\\log(4.24 \\times 10^{-3}) = 2.373$ (or $2.37$)."
+      ],
+      "finalAnswer": "<p>$pH = 2.37$ (approx. $2.373$ via $K_a = C\\alpha^2$)</p>",
+      "boardTip": "Always follow the printed hint ($K_a = C\\alpha^2$) in board exams; note that solving the full quadratic $C\\alpha^2/(1-\\alpha) = K_a$ without approximation gives $\\alpha = 0.1006$ and $pH = 2.40$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "august",
+        "year": 2018,
+        "number": 30,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q068",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Calculate the pH of 1 × 10<sup>−2</sup> molar aqueous solution of H<sub>2</sub>SO<sub>4</sub>.</p>",
+      "steps": [
+        "H<sub>2</sub>SO<sub>4</sub> is a strong diprotic acid: assuming complete dissociation, H<sub>2</sub>SO<sub>4</sub>(aq) → 2H<sup>+</sup>(aq) + SO<sub>4</sub><sup>2−</sup>(aq).",
+        "Thus $[\\text{H}^+] = 2 \\times 1 \\times 10^{-2}\\text{ M} = 2 \\times 10^{-2}\\text{ M}$.",
+        "Calculate $pH = -\\log[\\text{H}^+] = -\\log(2 \\times 10^{-2}) = 2 - \\log 2 = 2 - 0.3010 = 1.699$."
+      ],
+      "finalAnswer": "<p>$pH = 1.699$ (printed as $1.6989$ in key)</p>",
+      "boardTip": "Remember to multiply the molarity of H<sub>2</sub>SO<sub>4</sub> by $2$ to get $[\\text{H}^+]$ under the standard +1 complete-dissociation convention.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 31,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q069",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Examine the chemical equilibrium, 4NH<sub>3</sub>(g) + 5O<sub>2</sub>(g) ⇌ 4NO(g) + 6H<sub>2</sub>O(l). Write the expression for equilibrium constant (<i>K</i><sub>c</sub>) for the above equilibrium. What happens to <i>K</i><sub>c</sub>, if the balanced equation is multiplied throughout by a factor of 2?</p>",
+      "steps": [
+        "Since H<sub>2</sub>O(l) is a pure liquid, its concentration is constant and omitted from $K_c$: $K_c = \\frac{[\\text{NO}]^4}{[\\text{NH}_3]^4[\\text{O}_2]^5}$.",
+        "When a balanced equation is multiplied throughout by a factor of $2$, all stoichiometric exponents double, so the new equilibrium constant is $K_c' = K_c^2$."
+      ],
+      "finalAnswer": "<p>$K_c = \\frac{[\\text{NO}]^4}{[\\text{NH}_3]^4[\\text{O}_2]^5}$; when the equation is multiplied by 2, the new equilibrium constant becomes $K_c' = K_c^2$.</p>",
+      "boardTip": "Omit pure liquid H<sub>2</sub>O(l) from $K_c$ (note: the published answer key mistakenly keeps $[\\text{H}_2\\text{O}]^6$). Multiplying an equation by $n$ gives $K' = K^n$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 32,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q070",
+      "marks": "3",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>Explain the hydrolysis of different types of salts with the help of examples and comment on the pH of the resulting solutions in each case.</p>",
+      "steps": [
+        "<strong>1. Salt of strong base and weak acid (e.g., CH<sub>3</sub>COONa):</strong> Only the anion hydrolyses (CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O ⇌ CH<sub>3</sub>COOH + OH<sup>−</sup>), producing excess OH<sup>−</sup>. The solution is <strong>basic</strong> ($pH > 7$).",
+        "<strong>2. Salt of weak base and strong acid (e.g., NH<sub>4</sub>Cl):</strong> Only the cation hydrolyses (NH<sub>4</sub><sup>+</sup> + H<sub>2</sub>O ⇌ NH<sub>4</sub>OH + H<sup>+</sup>), producing excess H<sup>+</sup>. The solution is <strong>acidic</strong> ($pH < 7$).",
+        "<strong>3. Salt of weak base and weak acid (e.g., CH<sub>3</sub>COONH<sub>4</sub>):</strong> Both cation and anion hydrolyse. The pH is given by $pH = 7 + \\frac{1}{2}(pK_a - pK_b)$, so the solution may be neutral ($pK_a = pK_b$), acidic ($pK_a < pK_b$), or basic ($pK_a > pK_b$). (Salts of strong acid + strong base such as NaCl do not hydrolyse and are neutral, $pH = 7$.)"
+      ],
+      "finalAnswer": "<p>Strong base + weak acid (e.g., CH<sub>3</sub>COONa) → basic ($pH > 7$); weak base + strong acid (e.g., NH<sub>4</sub>Cl) → acidic ($pH < 7$); weak base + weak acid (e.g., CH<sub>3</sub>COONH<sub>4</sub>) → $pH = 7 + \\frac{1}{2}(pK_a - pK_b)$ (neutral, acidic, or basic depending on $pK_a$ vs $pK_b$).</p>",
+      "boardTip": "Give one named example and the $pH$ conclusion for each of the three hydrolysing salt classes.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 33,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q071",
+      "marks": "2",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>If the concentration of hydrogen ion in a soft drink is 3 × 10<sup>−3</sup> M, calculate its pH.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 3 \\times 10^{-3}\\text{ M}$.",
+        "$pH = -\\log[\\text{H}^+] = -\\log(3 \\times 10^{-3}) = 3 - \\log 3 = 3 - 0.4771 = 2.523$."
+      ],
+      "finalAnswer": "<p>$pH = 2.523$</p>",
+      "boardTip": "Keep 3 decimal places ($2.523$) to match standard board marking schemes.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2019,
+        "number": 34,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q072",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>An aqueous solution of NaCl is neutral, while that of CuCl<sub>2</sub> is acidic. Why?</p>",
+      "steps": [
+        "NaCl is a salt of strong acid (HCl) and strong base (NaOH), so its ions do not hydrolyse and the solution is neutral ($pH = 7$).",
+        "CuCl<sub>2</sub> is a salt of strong acid (HCl) and weak base (Cu(OH)<sub>2</sub>), so Cu<sup>2+</sup> hydrolyses to release H<sup>+</sup> ions, making the solution acidic ($pH < 7$)."
+      ],
+      "finalAnswer": "<p>NaCl is formed from a strong acid (HCl) and strong base (NaOH) (no hydrolysis → neutral), whereas CuCl<sub>2</sub> is formed from a strong acid (HCl) and weak base (Cu(OH)<sub>2</sub>) (cationic hydrolysis → acidic).</p>",
+      "boardTip": "Always identify both the parent acid and parent base of each salt.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2019,
+        "number": 34,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q073",
+      "marks": "2",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>For the equilibrium, 2NOCl(g) ⇌ 2NO(g) + Cl<sub>2</sub>(g), the value of equilibrium constant <i>K</i><sub>p</sub> is 1.8 × 10<sup>−2</sup> at 500 K. Calculate <i>K</i><sub>c</sub> for this reaction at the same temperature.</p>",
+      "steps": [
+        "Here $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)} = (2 + 1) - 2 = 1$, and $T = 500\\text{ K}$.",
+        "Using $K_p = K_c(RT)^{\\Delta n_g}$ with the standard NCERT bar-unit gas constant $R = 0.083\\text{ L bar K}^{-1}\\text{ mol}^{-1}$: $1.8 \\times 10^{-2} = K_c(0.083 \\times 500)^1 = 41.5\\,K_c$.",
+        "Therefore, $K_c = \\frac{1.8 \\times 10^{-2}}{41.5} = 4.337 \\times 10^{-4} \\approx 4.34 \\times 10^{-4}$."
+      ],
+      "finalAnswer": "<p>$K_c = 4.34 \\times 10^{-4}$ (with $R = 0.083\\text{ L bar K}^{-1}\\text{ mol}^{-1}$; if $R = 0.0821\\text{ L atm K}^{-1}\\text{ mol}^{-1}$, $K_c = 4.38 \\times 10^{-4}$)</p>",
+      "boardTip": "This is an NCERT textbook exercise with $K_p$ in bar, so $R = 0.083\\text{ L bar K}^{-1}\\text{ mol}^{-1}$ is standard (check rounding: $4.337 \\times 10^{-4} \\approx 4.34 \\times 10^{-4}$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2019,
+        "number": 35,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q074",
+      "marks": "2",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Give the Lewis concept of acids and bases with suitable example.</p>",
+      "steps": [
+        "According to the Lewis concept, an <strong>acid</strong> is a species that accepts an electron pair, and a <strong>base</strong> is a species that donates an electron pair.",
+        "Examples: Lewis acids include BF<sub>3</sub> and AlCl<sub>3</sub>; Lewis bases include NH<sub>3</sub> and H<sub>2</sub>O."
+      ],
+      "finalAnswer": "<p>Lewis acids are electron-pair acceptors (e.g., BF<sub>3</sub>, AlCl<sub>3</sub>) and Lewis bases are electron-pair donors (e.g., NH<sub>3</sub>, H<sub>2</sub>O).</p>",
+      "boardTip": "Give both the definitions and at least one example of each for full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "july",
+        "year": 2019,
+        "number": 36,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q075",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>The species that can form both conjugate acid and conjugate base among the following is:</p><ul><li>(a) H<sub>2</sub>O</li><li>(b) BF<sub>3</sub></li><li>(c) HCl</li><li>(d) CO<sub>2</sub></li></ul>",
+      "steps": [
+        "An amphiprotic species can both accept a proton (forming a conjugate acid) and donate a proton (forming a conjugate base).",
+        "H<sub>2</sub>O accepts H<sup>+</sup> to form H<sub>3</sub>O<sup>+</sup> and donates H<sup>+</sup> to form OH<sup>−</sup>; BF<sub>3</sub> and CO<sub>2</sub> have no ionisable H<sup>+</sup>, while HCl acts only as a strong acid here."
+      ],
+      "finalAnswer": "<p>(a) H<sub>2</sub>O</p>",
+      "boardTip": "Look for a species that can both gain and lose one H<sup>+</sup> ion.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 37,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q076",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Derive the relation between equilibrium constants <i>K</i><sub>c</sub> and <i>K</i><sub>p</sub> for a general reaction:</p><p class=\"rxn\">aA + bB ⇌ cC + dD at equilibrium.</p>",
+      "steps": [
+        "For the gaseous equilibrium aA + bB ⇌ cC + dD, $K_c = \\frac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b}$ and $K_p = \\frac{p_{\\text{C}}^c \\, p_{\\text{D}}^d}{p_{\\text{A}}^a \\, p_{\\text{B}}^b}$.",
+        "From the ideal gas equation $PV = nRT$, partial pressure $p_i = \\frac{n_i}{V}RT = C_i RT$, so $p_{\\text{A}} = C_{\\text{A}}RT$, $p_{\\text{B}} = C_{\\text{B}}RT$, $p_{\\text{C}} = C_{\\text{C}}RT$, and $p_{\\text{D}} = C_{\\text{D}}RT$.",
+        "Substituting into $K_p$: $K_p = \\frac{(C_{\\text{C}}RT)^c(C_{\\text{D}}RT)^d}{(C_{\\text{A}}RT)^a(C_{\\text{B}}RT)^b} = \\frac{C_{\\text{C}}^c C_{\\text{D}}^d}{C_{\\text{A}}^a C_{\\text{B}}^b}(RT)^{(c+d)-(a+b)} = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = (c + d) - (a + b)$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = (c + d) - (a + b)$ (moles of gaseous products minus moles of gaseous reactants).</p>",
+      "boardTip": "Clearly show the substitution $p = CRT$ from the ideal gas law and define $\\Delta n_g$ at the end.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 38,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>Predict the nature of solution produced by the hydrolysis of sodium acetate.</p>",
+      "steps": [
+        "Sodium acetate (CH<sub>3</sub>COONa) is a salt of a weak acid (CH<sub>3</sub>COOH) and a strong base (NaOH).",
+        "The acetate ion hydrolyses in water (CH<sub>3</sub>COO<sup>−</sup> + H<sub>2</sub>O ⇌ CH<sub>3</sub>COOH + OH<sup>−</sup>), producing excess OH<sup>−</sup> ions and making the solution <strong>basic</strong>."
+      ],
+      "finalAnswer": "<p>Basic</p>",
+      "boardTip": "Salt of weak acid + strong base → basic aqueous solution.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 39,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q078",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Calculate the pH of a solution having H<sup>+</sup> ion concentration 3.8 × 10<sup>−3</sup> M.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 3.8 \\times 10^{-3}\\text{ M}$.",
+        "$pH = -\\log[\\text{H}^+] = -\\log(3.8 \\times 10^{-3}) = 3 - \\log 3.8 = 3 - 0.5798 = 2.4202 \\approx 2.42$."
+      ],
+      "finalAnswer": "<p>$pH = 2.42$</p>",
+      "boardTip": "Write the formula $pH = -\\log[\\text{H}^+]$ before substituting.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 39,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Explain the effect of pressure in the following equilibrium using Le Chatelier principle:</p><p class=\"rxn\">CO(g) + 3H<sub>2</sub>(g) ⇌ CH<sub>4</sub>(g) + H<sub>2</sub>O(g)</p>",
+      "steps": [
+        "Count gaseous moles: reactants $= 1 + 3 = 4$ moles; products $= 1 + 1 = 2$ moles.",
+        "Since the forward reaction decreases the number of gaseous moles ($4 \\to 2$), <strong>high pressure favours the forward reaction</strong> (and low pressure favours the backward reaction)."
+      ],
+      "finalAnswer": "<p>Increasing pressure shifts the equilibrium in the forward direction because the number of moles of gaseous species decreases from 4 to 2.</p>",
+      "boardTip": "Always state the mole count on both sides to justify the shift.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 39,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q080",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>An example of Lewis acid among the following is:</p><ul><li>(A) HCl</li><li>(B) NH<sub>3</sub></li><li>(C) H<sub>2</sub>SO<sub>4</sub></li><li>(D) BF<sub>3</sub></li></ul>",
+      "steps": [
+        "In BF<sub>3</sub>, boron has only 6 valence electrons (an incomplete octet) and can accept an electron pair.",
+        "NH<sub>3</sub> is a Lewis base (electron-pair donor), while HCl and H<sub>2</sub>SO<sub>4</sub> are Brønsted–Lowry proton donors."
+      ],
+      "finalAnswer": "<p>(D) BF<sub>3</sub></p>",
+      "boardTip": "BF<sub>3</sub> and AlCl<sub>3</sub> are the most frequently tested neutral Lewis acids.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 40,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q081",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Write the expression for the equilibrium constant of the general reaction: aA + bB ⇌ cC + dD.</p>",
+      "steps": [
+        "In terms of molar concentrations, $K_c = \\frac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b}$.",
+        "If all species are gases, it may equivalently be written in terms of partial pressures as $K_p = \\frac{p_{\\text{C}}^c \\, p_{\\text{D}}^d}{p_{\\text{A}}^a \\, p_{\\text{B}}^b}$."
+      ],
+      "finalAnswer": "<p>$K_c = \\frac{[\\text{C}]^c[\\text{D}]^d}{[\\text{A}]^a[\\text{B}]^b}$ (or $K_p = \\frac{p_{\\text{C}}^c \\, p_{\\text{D}}^d}{p_{\\text{A}}^a \\, p_{\\text{B}}^b}$ for gases)</p>",
+      "boardTip": "Products go in the numerator, reactants in the denominator, each raised to its stoichiometric coefficient.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 41,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q082",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Give the relation between <i>K</i><sub>p</sub> and <i>K</i><sub>c</sub> of a reaction in equilibrium.</p>",
+      "steps": [
+        "From the ideal gas law $p_i = C_i RT$, partial pressures and molar concentrations are linked by $RT$ raised to the change in gaseous moles.",
+        "Thus $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)}$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c(RT)^{\\Delta n_g}$</p>",
+      "boardTip": "Mention what $\\Delta n$ (or $\\Delta n_g$) stands for if space permits.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 41,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q083",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>What is ionic product of water?</p>",
+      "steps": [
+        "Water undergoes slight self-ionisation: 2H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + OH<sup>−</sup>(aq).",
+        "The ionic product of water ($K_w$) is the product of the molar concentrations of hydrogen (hydronium) ions and hydroxyl ions in pure water or any aqueous solution at a given temperature: $K_w = [\\text{H}^+][\\text{OH}^-] = 1.0 \\times 10^{-14}\\text{ M}^2$ at 298 K."
+      ],
+      "finalAnswer": "<p>The product of the molar concentrations of hydrogen (hydronium) ions and hydroxyl ions in water or any aqueous solution: $K_w = [\\text{H}^+][\\text{OH}^-]$.</p>",
+      "boardTip": "Including $K_w = [\\text{H}_3\\text{O}^+][\\text{OH}^-] = 10^{-14}$ at 298 K makes a 1-mark definition complete.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q084",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Arrange the following in the increasing order of their acidic strength: HBr, HI, HF, HCl.</p>",
+      "steps": [
+        "Down Group 17 (F → Cl → Br → I), the atomic size of the halogen increases and the H–X bond dissociation enthalpy decreases.",
+        "Easier cleavage of the H–X bond gives stronger acidity in water, so acid strength increases from HF to HI."
+      ],
+      "finalAnswer": "<p>HF &lt; HCl &lt; HBr &lt; HI</p>",
+      "boardTip": "Down the group, H–X bond strength dominates over electronegativity, so HI is the strongest hydrohalic acid and HF the weakest.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q085",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>The dissociation of NH<sub>4</sub>OH is suppressed by the addition of NH<sub>4</sub>Cl. Name the principle applied here.</p>",
+      "steps": [
+        "NH<sub>4</sub>OH is a weak base (NH<sub>4</sub>OH ⇌ NH<sub>4</sub><sup>+</sup> + OH<sup>−</sup>), and NH<sub>4</sub>Cl is a strong electrolyte supplying the common NH<sub>4</sub><sup>+</sup> ion.",
+        "Suppression of dissociation of a weak electrolyte by a strong electrolyte sharing a common ion is the <strong>common ion effect</strong> (an application of Le Chatelier's principle)."
+      ],
+      "finalAnswer": "<p>Common ion effect</p>",
+      "boardTip": "If asked to <em>name</em> the principle, 'Common ion effect' is the exact expected term.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "ci",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q086",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Give an example for acidic buffer.</p>",
+      "steps": [
+        "An acidic buffer consists of a weak acid and its conjugate base (salt with a strong base).",
+        "Example: an equimolar aqueous mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa), which buffers around $pH \\approx 4.75$."
+      ],
+      "finalAnswer": "<p>A mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa).</p>",
+      "boardTip": "Keep CH<sub>3</sub>COOH + CH<sub>3</sub>COONa as your go-to acidic buffer and NH<sub>4</sub>OH + NH<sub>4</sub>Cl as your go-to basic buffer.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "cii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q087",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>Write expression for equilibrium constant (<i>K</i><sub>c</sub>) for the following reactions:</p><ul><li>(a) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g)</li><li>(b) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)</li></ul>",
+      "steps": [
+        "For (a) N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), all species are gaseous, so $K_c = \\frac{[\\text{NH}_3]^2}{[\\text{N}_2][\\text{H}_2]^3}$.",
+        "For (b) H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g), all species are gaseous, so $K_c = \\frac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]}$."
+      ],
+      "finalAnswer": "<p>(a) $K_c = \\frac{[\\text{NH}_3]^2}{[\\text{N}_2][\\text{H}_2]^3}$; &nbsp; (b) $K_c = \\frac{[\\text{HI}]^2}{[\\text{H}_2][\\text{I}_2]}$</p>",
+      "boardTip": "Check every stoichiometric coefficient carefully—especially the cube on $[\\text{H}_2]^3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 43,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q088",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What are buffer solutions? Give an example for buffer solution.</p>",
+      "steps": [
+        "Buffer solutions are solutions that resist changes in pH upon dilution or upon addition of small amounts of acid or alkali.",
+        "Example: an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa) forms an acidic buffer around $pH = 4.75$."
+      ],
+      "finalAnswer": "<p>Solutions that resist change in pH on dilution or addition of small amounts of acid or alkali; e.g., CH<sub>3</sub>COOH + CH<sub>3</sub>COONa (acidic buffer).</p>",
+      "boardTip": "Mention both dilution and small additions of acid/base in the definition.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 44,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q089",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Predict the effect of change of pressure in the following equilibrium:</p><p class=\"rxn\">H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g)</p>",
+      "steps": [
+        "Count gaseous moles on both sides: reactants $= 1 + 1 = 2$ moles; products $= 2$ moles.",
+        "Because $\\Delta n_g = 2 - 2 = 0$, changing the pressure has <strong>no effect</strong> on this equilibrium."
+      ],
+      "finalAnswer": "<p>Pressure has no effect, because the number of gaseous moles is equal on both sides ($2 = 2$).</p>",
+      "boardTip": "Show the mole count ($1 + 1 = 2$ vs $2$) to earn both marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 45,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q090",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Name and state the law used to predict effect of change in pressure in an equilibrium.</p>",
+      "steps": [
+        "The law is <strong>Le Chatelier's principle</strong>.",
+        "Statement: Whenever a system at equilibrium is subjected to a change in concentration, pressure, or temperature, the system readjusts in such a way as to counteract or cancel the effect of that change."
+      ],
+      "finalAnswer": "<p><strong>Le Chatelier's principle</strong>: whenever there is a change in concentration, pressure, or temperature of a system at equilibrium, the system readjusts to cancel the effect of that change.</p>",
+      "boardTip": "Both naming the principle and stating it clearly are required for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 45,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q091",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Write Arrhenius concept of Acids and Bases.</p>",
+      "steps": [
+        "According to the Arrhenius concept, an <strong>acid</strong> is a substance that dissociates in aqueous solution to yield hydrogen ions (H<sup>+</sup>) or hydronium ions (H<sub>3</sub>O<sup>+</sup>), e.g., HCl.",
+        "A <strong>base</strong> is a substance that dissociates in aqueous solution to yield hydroxyl ions (OH<sup>−</sup>), e.g., NaOH."
+      ],
+      "finalAnswer": "<p>Arrhenius acids give H<sup>+</sup> (or H<sub>3</sub>O<sup>+</sup>) ions in aqueous solution; Arrhenius bases give OH<sup>−</sup> ions in aqueous solution.</p>",
+      "boardTip": "Give one example each (such as HCl and NaOH) to make a 2-mark answer thorough.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 46,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q092",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Write conjugate acid and conjugate base of the following: (a) H<sub>2</sub>O &nbsp; (b) NH<sub>3</sub>.</p>",
+      "steps": [
+        "For (a) H<sub>2</sub>O: adding H<sup>+</sup> gives the conjugate acid <strong>H<sub>3</sub>O<sup>+</sup></strong>; removing H<sup>+</sup> gives the conjugate base <strong>OH<sup>−</sup></strong>.",
+        "For (b) NH<sub>3</sub>: adding H<sup>+</sup> gives the conjugate acid <strong>NH<sub>4</sub><sup>+</sup></strong>; removing H<sup>+</sup> gives the conjugate base <strong>NH<sub>2</sub><sup>−</sup></strong>."
+      ],
+      "finalAnswer": "<p>(a) H<sub>2</sub>O: conjugate acid = H<sub>3</sub>O<sup>+</sup>, conjugate base = OH<sup>−</sup>; &nbsp; (b) NH<sub>3</sub>: conjugate acid = NH<sub>4</sub><sup>+</sup>, conjugate base = NH<sub>2</sub><sup>−</sup>.</p>",
+      "boardTip": "Removing one H<sup>+</sup> from H<sub>2</sub>O yields OH<sup>−</sup> (note: the published answer key contains a typo writing O<sup>−</sup> instead of OH<sup>−</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 46,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q093",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What are Buffer Solutions? Give an example.</p>",
+      "steps": [
+        "Buffer solutions are solutions that resist changes in pH upon dilution or addition of small amounts of acid or alkali.",
+        "Example: an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa) acts as an acidic buffer around $pH = 4.75$."
+      ],
+      "finalAnswer": "<p>Solutions that resist change in pH on dilution or small additions of acid/alkali; e.g., CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.</p>",
+      "boardTip": "Any valid acidic or basic buffer example (such as NH<sub>4</sub>OH + NH<sub>4</sub>Cl) works here.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 47,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q094",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>What is a conjugate acid-base pair?</p>",
+      "steps": [
+        "In a Brønsted–Lowry acid–base reaction, proton transfer converts an acid into a base and a base into an acid.",
+        "An acid–base pair that differs by a single proton (H<sup>+</sup>) is called a conjugate acid–base pair (e.g., HCl / Cl<sup>−</sup> or NH<sub>4</sub><sup>+</sup> / NH<sub>3</sub>)."
+      ],
+      "finalAnswer": "<p>An acid–base pair differing by a single proton (H<sup>+</sup>).</p>",
+      "boardTip": "Adding a brief example like (H<sub>3</sub>O<sup>+</sup>, H<sub>2</sub>O) strengthens the 1-mark definition.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 48,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q095",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Write the conjugate acid of the base H<sub>2</sub>O.</p>",
+      "steps": [
+        "A conjugate acid is formed when a base accepts one proton (H<sup>+</sup>).",
+        "H<sub>2</sub>O + H<sup>+</sup> → H<sub>3</sub>O<sup>+</sup>."
+      ],
+      "finalAnswer": "<p>H<sub>3</sub>O<sup>+</sup></p>",
+      "boardTip": "Do not confuse conjugate acid (add H<sup>+</sup> → H<sub>3</sub>O<sup>+</sup>) with conjugate base (remove H<sup>+</sup> → OH<sup>−</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 48,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q096",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>State Le Chatelier's principle.</p>",
+      "steps": [
+        "Le Chatelier's principle predicts how an equilibrium responds when external conditions change.",
+        "Whenever a system at equilibrium experiences a change in concentration, pressure, or temperature, it shifts in the direction that tends to counteract or reduce the effect of that change."
+      ],
+      "finalAnswer": "<p>Whenever there is a change in concentration, pressure, or temperature of a system at equilibrium, the system readjusts to cancel the effect of that change.</p>",
+      "boardTip": "Keep concentration, pressure, and temperature all in the statement.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 49,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q097",
+      "marks": "3",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>What are the effects of the following changes in the equilibrium process?</p><p class=\"rxn\">N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g); &nbsp; ΔH = −92.38 kJ/mol</p><ul><li>(A) Increasing the pressure</li><li>(B) Increasing the temperature</li><li>(C) Removal of NH<sub>3</sub> from the reaction vessel</li></ul>",
+      "steps": [
+        "<strong>(A) Increasing the pressure:</strong> Gaseous moles decrease from $1 + 3 = 4$ (reactants) to $2$ (products) in the forward reaction. By Le Chatelier's principle, increasing pressure shifts the equilibrium in the <strong>forward direction</strong> (producing more NH<sub>3</sub>).",
+        "<strong>(B) Increasing the temperature:</strong> Because $\\Delta H = -92.38\\text{ kJ/mol} < 0$, the forward reaction is exothermic and the reverse reaction is endothermic. Increasing temperature favours the endothermic direction, shifting the equilibrium in the <strong>backward direction</strong>.",
+        "<strong>(C) Removal of NH<sub>3</sub>:</strong> Lowering the product concentration shifts the equilibrium in the <strong>forward direction</strong> to replenish NH<sub>3</sub>."
+      ],
+      "finalAnswer": "<p>(A) Equilibrium shifts forward (4 → 2 gaseous moles); (B) Equilibrium shifts backward (endothermic direction); (C) Equilibrium shifts forward (to replace removed NH<sub>3</sub>).</p>",
+      "boardTip": "Check the gaseous mole count in (A): $4$ on the left vs $2$ on the right, so higher pressure shifts the reaction forward (note: the published answer key mistakenly writes 'backward' for part (A)).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 49,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q098",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Define the term pH.</p>",
+      "steps": [
+        "pH measures the acidity or basicity of an aqueous solution on a logarithmic scale.",
+        "It is defined as the negative base-10 logarithm of the molar hydrogen (or hydronium) ion concentration: $pH = -\\log[\\text{H}^+] = -\\log[\\text{H}_3\\text{O}^+]$."
+      ],
+      "finalAnswer": "<p>pH is defined as the negative logarithm of molar hydrogen (or hydronium) ion concentration: $pH = -\\log[\\text{H}^+]$.</p>",
+      "boardTip": "Specify <em>molar</em> concentration (mol L<sup>−1</sup>) in the definition.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 50,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q099",
+      "marks": "3",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>The concentration of H<sup>+</sup> ion in a soft drink is 3 × 10<sup>−12</sup> M. Calculate its pH. Identify whether the solution is acidic or basic.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 3 \\times 10^{-12}\\text{ M}$.",
+        "Compute $pH = -\\log[\\text{H}^+] = -\\log(3 \\times 10^{-12}) = 12 - \\log 3 = 12 - 0.4771 = 11.5229$.",
+        "Since $pH = 11.5229 > 7$, the solution is <strong>basic</strong>."
+      ],
+      "finalAnswer": "<p>$pH = 11.5229$; the solution is basic.</p>",
+      "boardTip": "Always answer the second part ('acidic or basic') explicitly for full 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2021,
+        "number": 50,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q100",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c06-t03"
+      ],
+      "question": "<p>For a chemical reaction, the reaction quotient (<i>Q</i><sub>c</sub>) is greater than the equilibrium constant (<i>K</i><sub>c</sub>). Predict the direction of reaction.</p>",
+      "steps": [
+        "When $Q_c > K_c$, the concentration ratio of products to reactants exceeds its equilibrium value.",
+        "To lower $Q_c$ back to $K_c$, the reaction proceeds in the <strong>backward (reverse) direction</strong>."
+      ],
+      "finalAnswer": "<p>The reaction proceeds in the backward (reverse) direction.</p>",
+      "boardTip": "Compare $Q_c$ against $K_c$: $Q_c > K_c$ → reverse; $Q_c < K_c$ → forward.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 51,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q101",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Predict the effect of change in pressure and temperature in the following reaction at equilibrium:</p><p class=\"rxn\">N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g); &nbsp; ΔH = −92.38 kJ/mol</p>",
+      "steps": [
+        "<strong>Effect of pressure:</strong> The forward reaction decreases the number of gaseous moles ($1 + 3 = 4 \\to 2$). Hence <strong>high pressure favours the forward reaction</strong> (and low pressure favours the backward reaction).",
+        "<strong>Effect of temperature:</strong> Since $\\Delta H = -92.38\\text{ kJ/mol} < 0$, the forward reaction is exothermic. Hence <strong>low temperature favours the forward reaction</strong> (and high temperature favours the backward reaction)."
+      ],
+      "finalAnswer": "<p>High pressure and low temperature favour the forward reaction (formation of NH<sub>3</sub>); low pressure and high temperature favour the backward reaction.</p>",
+      "boardTip": "Give both pressure and temperature conclusions clearly for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 51,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q102",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Which of the following is a Lewis acid?</p><ul><li>(A) HO<sup>−</sup></li><li>(B) F<sup>−</sup></li><li>(C) NH<sub>3</sub></li><li>(D) BCl<sub>3</sub></li></ul>",
+      "steps": [
+        "HO<sup>−</sup>, F<sup>−</sup>, and NH<sub>3</sub> all possess lone electron pairs to donate, so they are Lewis bases.",
+        "BCl<sub>3</sub> is electron-deficient (6 electrons around B) and accepts an electron pair, so it is a Lewis acid."
+      ],
+      "finalAnswer": "<p>(D) BCl<sub>3</sub></p>",
+      "boardTip": "Anions and neutral amines are Lewis bases; electron-deficient group-13 halides are Lewis acids.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 52,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q103",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What are buffer solutions? Give example.</p>",
+      "steps": [
+        "Buffer solutions are solutions that resist change in pH on dilution or on addition of small amounts of acid or alkali.",
+        "Example: an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa) forms an acidic buffer ($pH \\approx 4.75$)."
+      ],
+      "finalAnswer": "<p>Solutions that resist change in pH on dilution or small additions of acid or alkali; e.g., CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.</p>",
+      "boardTip": "State the definition cleanly and include one specific buffer pair.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 52,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q104",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>Which of the following is a salt of weak acid and strong base?</p><ul><li>(A) CH<sub>3</sub>COONa</li><li>(B) NH<sub>4</sub>Cl</li><li>(C) CH<sub>3</sub>COONH<sub>4</sub></li><li>(D) (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub></li></ul>",
+      "steps": [
+        "Identify parent acids and bases: NH<sub>4</sub>Cl and (NH<sub>4</sub>)<sub>2</sub>SO<sub>4</sub> come from weak base + strong acid; CH<sub>3</sub>COONH<sub>4</sub> comes from weak acid + weak base.",
+        "CH<sub>3</sub>COONa is formed from the weak acid CH<sub>3</sub>COOH and the strong base NaOH."
+      ],
+      "finalAnswer": "<p>(A) CH<sub>3</sub>COONa</p>",
+      "boardTip": "Split the salt into cation (from base) and anion (from acid) to identify strong vs weak parents.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 52,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q105",
+      "marks": "1",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Write the relation between equilibrium constants <i>K</i><sub>c</sub> and <i>K</i><sub>p</sub> in the reaction:</p><p class=\"rxn\">CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g)</p>",
+      "steps": [
+        "Apply $K_p = K_c(RT)^{\\Delta n_g}$, counting only gaseous species.",
+        "Here $\\Delta n_g = 1 - 0 = 1$, so $K_p = K_c RT$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c RT$</p>",
+      "boardTip": "Solids CaCO<sub>3</sub>(s) and CaO(s) contribute $0$ to $\\Delta n_g$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2022,
+        "number": 53,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q106",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Define Buffer solution. Write any one example for basic buffer.</p>",
+      "steps": [
+        "A buffer solution is a solution that resists changes in pH upon dilution or addition of small amounts of an acid or alkali.",
+        "A basic buffer consists of a weak base and its salt with a strong acid; for example, an equimolar mixture of ammonium hydroxide (NH<sub>4</sub>OH) and ammonium chloride (NH<sub>4</sub>Cl), which buffers around $pH = 9.25$."
+      ],
+      "finalAnswer": "<p>A solution that resists change in pH on dilution or small additions of acid/alkali. Example of basic buffer: NH<sub>4</sub>OH + NH<sub>4</sub>Cl.</p>",
+      "boardTip": "Check whether the question asks for an <em>acidic</em> or <em>basic</em> buffer—here it specifically asks for a basic buffer.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2022,
+        "number": 53,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q107",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Explain the term common ion effect with suitable example.</p>",
+      "steps": [
+        "The common ion effect is the suppression of dissociation of a weak electrolyte upon adding a strong electrolyte that contains a common ion.",
+        "Example: Adding sodium acetate (CH<sub>3</sub>COONa) to acetic acid (CH<sub>3</sub>COOH ⇌ CH<sub>3</sub>COO<sup>−</sup> + H<sup>+</sup>) increases [CH<sub>3</sub>COO<sup>−</sup>] and, by Le Chatelier's principle, shifts the equilibrium backward to suppress CH<sub>3</sub>COOH dissociation."
+      ],
+      "finalAnswer": "<p>Suppression of dissociation of a weak electrolyte by adding a strong electrolyte with a common ion; e.g., adding CH<sub>3</sub>COONa suppresses the ionisation of CH<sub>3</sub>COOH.</p>",
+      "boardTip": "Identify which is the weak electrolyte and which is the strong electrolyte providing the common ion.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2022,
+        "number": 54,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q108",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>The concentration of the hydrogen ion in a soft drink is 3 × 10<sup>−3</sup> M. Calculate its pH.</p>",
+      "steps": [
+        "Given $[\\text{H}^+] = 3 \\times 10^{-3}\\text{ M}$.",
+        "$pH = -\\log[\\text{H}^+] = -\\log(3 \\times 10^{-3}) = 3 - \\log 3 = 3 - 0.4771 = 2.523$."
+      ],
+      "finalAnswer": "<p>$pH = 2.523$</p>",
+      "boardTip": "Write the formula and intermediate step $3 - \\log 3$ clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2022,
+        "number": 54,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q109",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Write the Bronsted – Lowry concept of acids and bases.</p>",
+      "steps": [
+        "Brønsted–Lowry theory classifies acids and bases by proton (H<sup>+</sup>) transfer.",
+        "An <strong>acid</strong> is a proton (H<sup>+</sup>) donor, and a <strong>base</strong> is a proton (H<sup>+</sup>) acceptor."
+      ],
+      "finalAnswer": "<p>According to the Brønsted–Lowry concept, acids are proton (H<sup>+</sup>) donors and bases are proton (H<sup>+</sup>) acceptors.</p>",
+      "boardTip": "Unlike Arrhenius theory, Brønsted–Lowry applies even in non-aqueous solvents.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 55,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q110",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Define pH.</p>",
+      "steps": [
+        "pH is a logarithmic measure of hydrogen ion activity/concentration in aqueous solution.",
+        "It is defined as the negative base-10 logarithm of the molar concentration of H<sup>+</sup> (or H<sub>3</sub>O<sup>+</sup>) ions: $pH = -\\log[\\text{H}^+]$."
+      ],
+      "finalAnswer": "<p>pH is the negative logarithm of the molar hydrogen ion (or hydronium ion) concentration: $pH = -\\log[\\text{H}^+]$.</p>",
+      "boardTip": "Write both words and the equation $pH = -\\log[\\text{H}_3\\text{O}^+]$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 55,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q111",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What is buffer solution?</p>",
+      "steps": [
+        "A buffer solution maintains a nearly constant pH despite external disturbances.",
+        "Specifically, it is a solution that resists change in pH on dilution or on addition of small amounts of an acid or an alkali."
+      ],
+      "finalAnswer": "<p>A solution that resists changes in pH upon dilution or addition of small amounts of acid or alkali.</p>",
+      "boardTip": "Keep both conditions: dilution and small additions of acid or alkali.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 56,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q112",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Write any one example for acidic and basic buffer.</p>",
+      "steps": [
+        "<strong>Acidic buffer:</strong> weak acid + its salt with a strong base, e.g., CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.",
+        "<strong>Basic buffer:</strong> weak base + its salt with a strong acid, e.g., NH<sub>4</sub>OH + NH<sub>4</sub>Cl."
+      ],
+      "finalAnswer": "<p>Acidic buffer: CH<sub>3</sub>COOH + CH<sub>3</sub>COONa; Basic buffer: NH<sub>4</sub>OH + NH<sub>4</sub>Cl.</p>",
+      "boardTip": "One example of each type gets the full 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 56,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q113",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What is common ion effect?</p>",
+      "steps": [
+        "When a strong electrolyte sharing an ion with a weak electrolyte is added, the extra common ion shifts the dissociation equilibrium backward.",
+        "Hence the common ion effect is the suppression of dissociation of a weak electrolyte by the addition of a strong electrolyte containing a common ion."
+      ],
+      "finalAnswer": "<p>The suppression of dissociation of a weak electrolyte by adding a strong electrolyte having a common ion.</p>",
+      "boardTip": "For 1 mark, state the exact definition concisely.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 56,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q114",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>What is homogeneous equilibria? Give an example for it.</p>",
+      "steps": [
+        "A homogeneous equilibrium is a chemical equilibrium in which all reactants and products exist in the same phase (physical state).",
+        "Example: N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) (all species in the gaseous phase)."
+      ],
+      "finalAnswer": "<p>An equilibrium process in which all reactants and products are in the same phase; e.g., N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g).</p>",
+      "boardTip": "Always include phase labels (g) or (aq) in the example.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 57,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q115",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Write the relationship between <i>K</i><sub>P</sub> and <i>K</i><sub>C</sub> for the reaction H<sub>2</sub>(g) + I<sub>2</sub>(g) ⇌ 2HI(g).</p>",
+      "steps": [
+        "Use $K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)}$.",
+        "Here $\\Delta n_g = 2 - (1 + 1) = 0$, so $K_p = K_c(RT)^0 = K_c$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c$</p>",
+      "boardTip": "Show $\\Delta n_g = 2 - 2 = 0$ explicitly so both marks are secured.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 57,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q116",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Write the conjugate acid and conjugate base of the following: (i) NH<sub>3</sub> &nbsp; (ii) HSO<sub>4</sub><sup>−</sup>.</p>",
+      "steps": [
+        "For (i) NH<sub>3</sub>: adding H<sup>+</sup> gives conjugate acid <strong>NH<sub>4</sub><sup>+</sup></strong>; removing H<sup>+</sup> gives conjugate base <strong>NH<sub>2</sub><sup>−</sup></strong>.",
+        "For (ii) HSO<sub>4</sub><sup>−</sup>: adding H<sup>+</sup> gives conjugate acid <strong>H<sub>2</sub>SO<sub>4</sub></strong>; removing H<sup>+</sup> gives conjugate base <strong>SO<sub>4</sub><sup>2−</sup></strong>."
+      ],
+      "finalAnswer": "<p>(i) NH<sub>3</sub>: conjugate acid = NH<sub>4</sub><sup>+</sup>, conjugate base = NH<sub>2</sub><sup>−</sup>; &nbsp; (ii) HSO<sub>4</sub><sup>−</sup>: conjugate acid = H<sub>2</sub>SO<sub>4</sub>, conjugate base = SO<sub>4</sub><sup>2−</sup>.</p>",
+      "boardTip": "Double-check signs on charges: $+1$ when gaining H<sup>+</sup>, $-1$ when losing H<sup>+</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2023,
+        "number": 58,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q117",
+      "marks": "3",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c06-t03"
+      ],
+      "question": "<p>Explain how the value of equilibrium constant is useful in predicting the extent of a reaction.</p>",
+      "steps": [
+        "If $K_c > 10^3$, products predominate strongly over reactants and the reaction proceeds nearly to completion (e.g., H<sub>2</sub> + Cl<sub>2</sub> ⇌ 2HCl).",
+        "If $K_c < 10^{-3}$, reactants predominate and the reaction proceeds rarely (hardly occurs).",
+        "If $10^{-3} \\le K_c \\le 10^3$, appreciable concentrations of both reactants and products are present at equilibrium."
+      ],
+      "finalAnswer": "<p>$K_c > 10^3$: reaction proceeds nearly to completion; $K_c < 10^{-3}$: reaction proceeds rarely; $10^{-3} \\le K_c \\le 10^3$: appreciable amounts of both reactants and products exist.</p>",
+      "boardTip": "State all three ranges ($> 10^3$, $< 10^{-3}$, and $10^{-3}$ to $10^3$) for full 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2023,
+        "number": 59,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q118",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Define ionic product of water.</p>",
+      "steps": [
+        "In water or any aqueous solution, water self-ionises as H<sub>2</sub>O(l) + H<sub>2</sub>O(l) ⇌ H<sub>3</sub>O<sup>+</sup>(aq) + OH<sup>−</sup>(aq).",
+        "The ionic product of water ($K_w$) is the product of the molar concentrations of H<sup>+</sup> (or H<sub>3</sub>O<sup>+</sup>) ions and OH<sup>−</sup> ions at a given temperature: $K_w = [\\text{H}^+][\\text{OH}^-]$."
+      ],
+      "finalAnswer": "<p>The product of the molar concentrations of H<sup>+</sup> (or H<sub>3</sub>O<sup>+</sup>) and OH<sup>−</sup> ions in water or any aqueous solution: $K_w = [\\text{H}^+][\\text{OH}^-]$.</p>",
+      "boardTip": "At 298 K, $K_w = 1.0 \\times 10^{-14}\\text{ M}^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2023,
+        "number": 60,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q119",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Give an application of common ion effect.</p>",
+      "steps": [
+        "Adding a strong electrolyte with a common ion lowers the solubility of a sparingly soluble salt or precipitates a soluble salt from saturated solution.",
+        "Example: Purification of common salt (NaCl) by passing HCl gas through a saturated NaCl solution (salting out pure NaCl), or salting out soap using NaCl."
+      ],
+      "finalAnswer": "<p>Purification of NaCl (passing HCl gas through a saturated NaCl solution precipitates pure NaCl).</p>",
+      "boardTip": "Other valid NCERT applications include qualitative analysis (Group II/III sulfide/hydroxide precipitation) and salting out of soap.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2023,
+        "number": 60,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q120",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Calculate the pH of a 0.1 M solution of NaOH.</p>",
+      "steps": [
+        "NaOH is a strong monoacidic base that dissociates completely: NaOH(aq) → Na<sup>+</sup>(aq) + OH<sup>−</sup>(aq), so $[\\text{OH}^-] = 0.1\\text{ M} = 10^{-1}\\text{ M}$.",
+        "Calculate $pOH = -\\log[\\text{OH}^-] = -\\log(0.1) = 1$.",
+        "Use $pH + pOH = 14$ at 298 K: $pH = 14 - 1 = 13$."
+      ],
+      "finalAnswer": "<p>$pH = 13$</p>",
+      "boardTip": "Do not accidentally compute $-\\log(0.1) = 1$ and stop—remember NaOH is a base, so $1$ is $pOH$, and $pH = 14 - pOH = 13$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "october",
+        "year": 2023,
+        "number": 60,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q121",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t06"
+      ],
+      "question": "<p>Which among the following is a Lewis acid?</p><ul><li>(a) CH<sub>4</sub></li><li>(b) BF<sub>3</sub></li><li>(c) PCl<sub>5</sub></li><li>(d) NH<sub>3</sub></li></ul>",
+      "steps": [
+        "BF<sub>3</sub> has only 6 electrons in the valence shell of boron (an incomplete octet) and can accept a pair of electrons.",
+        "CH<sub>4</sub> is saturated with no vacant low-energy orbital, NH<sub>3</sub> is a Lewis base (lone-pair donor), and PCl<sub>5</sub> already has an expanded octet (10 electrons on P)."
+      ],
+      "finalAnswer": "<p>(b) BF<sub>3</sub></p>",
+      "boardTip": "Among neutral covalent molecules here, BF<sub>3</sub> is the electron-deficient Lewis acid.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 61,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q122",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>Le-chatelier principle helps to maximise the conversion of reactants to products. State Le-chatelier's principle.</p>",
+      "steps": [
+        "Le Chatelier's principle describes how an equilibrium system responds to external perturbations.",
+        "Statement: Whenever a system at equilibrium is subjected to a change in concentration, pressure, or temperature, the equilibrium shifts in the direction that tends to counteract or reduce the effect of that change."
+      ],
+      "finalAnswer": "<p>Whenever a system at equilibrium is subjected to a change in concentration, pressure, or temperature, it shifts in a direction that tends to undo or cancel the effect of that change.</p>",
+      "boardTip": "Include all three factors (concentration, pressure, temperature) in the 1-mark statement.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 62,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q123",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>Explain common ion effect.</p>",
+      "steps": [
+        "The common ion effect is the suppression of dissociation of a weak electrolyte upon adding a strong electrolyte that furnishes a common ion.",
+        "For example, adding sodium acetate (CH<sub>3</sub>COONa) to acetic acid (CH<sub>3</sub>COOH) increases [CH<sub>3</sub>COO<sup>−</sup>] and shifts the dissociation equilibrium backward."
+      ],
+      "finalAnswer": "<p>The suppression of dissociation of a weak electrolyte by adding a strong electrolyte containing a common ion (e.g., adding CH<sub>3</sub>COONa to CH<sub>3</sub>COOH).</p>",
+      "boardTip": "Even for 1 mark, naming one quick pair (CH<sub>3</sub>COOH + CH<sub>3</sub>COONa) makes the explanation rock-solid.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 62,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q124",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t07"
+      ],
+      "question": "<p>Define pH scale.</p>",
+      "steps": [
+        "The pH scale expresses hydronium ion concentration logarithmically from $0$ to $14$ (at 298 K).",
+        "pH is defined as the negative base-10 logarithm of the molar hydrogen ion (or hydronium ion) concentration: $pH = -\\log[\\text{H}^+] = -\\log[\\text{H}_3\\text{O}^+]$."
+      ],
+      "finalAnswer": "<p>pH is defined as the negative logarithm of molar hydrogen (or hydronium) ion concentration: $pH = -\\log[\\text{H}^+]$.</p>",
+      "boardTip": "Write the defining equation alongside the verbal definition.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 63,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q125",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t08"
+      ],
+      "question": "<p>The p<i>K</i><sub>a</sub> of acetic acid and p<i>K</i><sub>b</sub> of ammonium hydroxide are 4.76 and 4.75 respectively. Calculate the pH of ammonium acetate solution.</p>",
+      "steps": [
+        "Ammonium acetate (CH<sub>3</sub>COONH<sub>4</sub>) is a salt of a weak acid (CH<sub>3</sub>COOH) and a weak base (NH<sub>4</sub>OH).",
+        "For such a salt, $pH = 7 + \\frac{1}{2}(pK_a - pK_b)$.",
+        "Substitute $pK_a = 4.76$ and $pK_b = 4.75$: $pH = 7 + \\frac{1}{2}(4.76 - 4.75) = 7 + 0.005 = 7.005$."
+      ],
+      "finalAnswer": "<p>$pH = 7.005$</p>",
+      "boardTip": "Watch the sign in the formula: it is $+\\frac{1}{2}(pK_a - pK_b)$, not minus.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 63,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q126",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What are Buffer Solutions? Give an example for Buffer solution.</p>",
+      "steps": [
+        "Buffer solutions are solutions that resist change in pH upon dilution or upon addition of small amounts of acid or alkali.",
+        "Example: an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa) forms an acidic buffer around $pH = 4.75$."
+      ],
+      "finalAnswer": "<p>Solutions that resist change in pH on dilution or small additions of acid or alkali; e.g., CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.</p>",
+      "boardTip": "State both parts—definition and example—clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 64,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q127",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>Explain Bronsted-Lowry concept of acids and bases.</p>",
+      "steps": [
+        "The Brønsted–Lowry concept defines acidity and basicity in terms of proton (H<sup>+</sup>) transfer.",
+        "Acids are proton (H<sup>+</sup>) donors and bases are proton (H<sup>+</sup>) acceptors."
+      ],
+      "finalAnswer": "<p>According to the Brønsted–Lowry concept, acids are proton donors and bases are proton acceptors.</p>",
+      "boardTip": "You can optionally cite HCl + NH<sub>3</sub> → NH<sub>4</sub><sup>+</sup> + Cl<sup>−</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 64,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q128",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c06-t02"
+      ],
+      "question": "<p>Write the relation between <i>K</i><sub>p</sub> and <i>K</i><sub>c</sub>?</p>",
+      "steps": [
+        "For a reversible gaseous reaction, $K_p$ and $K_c$ are related through the temperature $T$ and the change in gaseous moles $\\Delta n_g$.",
+        "$K_p = K_c(RT)^{\\Delta n_g}$, where $\\Delta n_g = n_{\\text{products}(g)} - n_{\\text{reactants}(g)}$."
+      ],
+      "finalAnswer": "<p>$K_p = K_c(RT)^{\\Delta n_g}$</p>",
+      "boardTip": "Make sure $RT$ is in parentheses so the exponent $\\Delta n_g$ applies to both $R$ and $T$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 64,
+        "part": "iii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q129",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c06-t05"
+      ],
+      "question": "<p>The conjugate base of H<sub>2</sub>O is ……………</p>",
+      "steps": [
+        "The conjugate base of an acid is formed when the acid donates one proton (H<sup>+</sup>).",
+        "Removing H<sup>+</sup> from H<sub>2</sub>O leaves the hydroxide ion OH<sup>−</sup>."
+      ],
+      "finalAnswer": "<p>OH<sup>−</sup></p>",
+      "boardTip": "Subtract one H and decrease charge by 1: H<sub>2</sub>O − H<sup>+</sup> = OH<sup>−</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 65,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q130",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c06-t09"
+      ],
+      "question": "<p>What are buffer solutions? Give an example.</p>",
+      "steps": [
+        "Buffer solutions are solutions that resist change in pH on dilution or on addition of small amounts of an acid or alkali.",
+        "Example: an equimolar mixture of acetic acid (CH<sub>3</sub>COOH) and sodium acetate (CH<sub>3</sub>COONa) acts as an acidic buffer around $pH = 4.75$."
+      ],
+      "finalAnswer": "<p>Solutions that resist change in pH on dilution or small additions of acid or alkali; e.g., CH<sub>3</sub>COOH + CH<sub>3</sub>COONa.</p>",
+      "boardTip": "One of the highest-frequency 2-mark questions in Equilibrium—keep the definition and example sharp.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 66,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q131",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>On the basis of Le Chatelier principle, explain how temperature and pressure can be adjusted to increase the yield of ammonia in the following reaction:</p><p class=\"rxn\">N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g), &nbsp; ΔH = −92.38 kJ mol<sup>−1</sup></p>",
+      "steps": [
+        "<strong>Temperature:</strong> Because $\\Delta H = -92.38\\text{ kJ mol}^{-1} < 0$, the forward reaction is exothermic. Hence <strong>low temperature</strong> favours the forward reaction and increases NH<sub>3</sub> yield.",
+        "<strong>Pressure:</strong> The forward reaction decreases the number of gaseous moles ($1 + 3 = 4 \\to 2$). Hence <strong>high pressure</strong> favours the forward reaction and increases NH<sub>3</sub> yield."
+      ],
+      "finalAnswer": "<p>Low temperature (forward reaction is exothermic) and high pressure (gaseous moles decrease from 4 to 2) increase the yield of ammonia.</p>",
+      "boardTip": "Address both temperature and pressure with their reasons ($\\Delta H < 0$ and $4 \\to 2$ gaseous moles).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 67,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q132",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c06-t04"
+      ],
+      "question": "<p>What will be the effect of addition of argon to the reaction mixture N<sub>2</sub>(g) + 3H<sub>2</sub>(g) ⇌ 2NH<sub>3</sub>(g) at constant volume?</p>",
+      "steps": [
+        "At constant volume, adding an inert gas like argon increases the total pressure, but the partial pressures (and molar concentrations) of N<sub>2</sub>, H<sub>2</sub>, and NH<sub>3</sub> remain unchanged.",
+        "Since the reaction quotient $Q$ is unaffected, the equilibrium position does <strong>not</strong> shift."
+      ],
+      "finalAnswer": "<p>Addition of argon at constant volume has no effect on the equilibrium.</p>",
+      "boardTip": "Note the condition 'at constant volume': an inert gas has no effect at constant volume, because partial pressures of reacting gases do not change.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 67,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q133",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c06-t01"
+      ],
+      "question": "<p>What is meant by heterogeneous equilibrium? Give an example.</p>",
+      "steps": [
+        "A heterogeneous equilibrium is a chemical equilibrium in which the reactants and products are present in more than one phase (physical state).",
+        "Example: CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g), or H<sub>2</sub>O(s) ⇌ H<sub>2</sub>O(l)."
+      ],
+      "finalAnswer": "<p>An equilibrium process in which reactants and products are in different phases; e.g., CaCO<sub>3</sub>(s) ⇌ CaO(s) + CO<sub>2</sub>(g).</p>",
+      "boardTip": "Include phase symbols (s), (l), (g) in your example.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 68,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c06-q134",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c06-t03"
+      ],
+      "question": "<p>The value of <i>K</i><sub>c</sub> for the reaction 2A ⇌ B + C is 2 × 10<sup>−3</sup>. At a given time, the composition of the reaction mixture is [A] = [B] = [C] = 3 × 10<sup>−4</sup> M. Calculate reaction quotient (<i>Q</i><sub>c</sub>) and predict in which direction will the reaction proceed?</p>",
+      "steps": [
+        "Write the reaction quotient for 2A ⇌ B + C: $Q_c = \\frac{[\\text{B}][\\text{C}]}{[\\text{A}]^2}$.",
+        "Substitute $[\\text{A}] = [\\text{B}] = [\\text{C}] = 3 \\times 10^{-4}\\text{ M}$: $Q_c = \\frac{(3 \\times 10^{-4})(3 \\times 10^{-4})}{(3 \\times 10^{-4})^2} = 1$.",
+        "Compare with $K_c = 2 \\times 10^{-3}$: since $Q_c (1) > K_c (2 \\times 10^{-3})$, the reaction proceeds in the <strong>reverse (backward) direction</strong>."
+      ],
+      "finalAnswer": "<p>$Q_c = 1$; since $Q_c \\gt K_c$, the reaction will proceed in the reverse direction.</p>",
+      "boardTip": "Do not forget to square $[\\text{A}]$ in the denominator of $Q_c$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 68,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

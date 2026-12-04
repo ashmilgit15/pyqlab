@@ -1,0 +1,1237 @@
+CHAPTER 01 Sets — Q=48 parts=134 (active=127, deleted=7), keyParts=124, matched=110, unmatchedPyq=17
+  m01-pyq-march2026-q01a p 1 [March 2026] (1m) [ACTIVE] [KEY:m01-key-march2026-q01a (0.729)] If A and B are two sets such that A-B= {1, 2}, B-A= {4, 5} and A∩B= {7, 8}, then the set B is …
+  m01-pyq-march2026-q01b p 1 [March 2026] (2m) [ACTIVE] [KEY:m01-key-march2026-q01b (0.825)] L= {a, b, c, d}, M= {c, d, e, f} and N= {a, c} are three sets. Verify that L-(M∪N) = (L-M) ∩(L-
+  m01-pyq-march2026-q02a p 1 [March 2026] (1m) [ACTIVE] [KEY:m01-key-march2026-q02a (0.696)] Write B in roster form
+  m01-pyq-march2026-q02b p 1 [March 2026] (1m) [ACTIVE] [KEY:m01-key-march2026-q02b (0.772)] Find A′ ∩B′.
+  m01-pyq-march2026-q02c p 1 [March 2026] (2m) [ACTIVE] [KEY:m01-key-march2026-q02c (0.802)] Verify that (A∪B)′ = A′ ∩B′
+  m01-pyq-march2025-q03i p 1 [March 2025] (1m) [ACTIVE] [KEY:m01-key-march2025-q03i (0.738)] The shaded region in the given Venn diagram is a) A′ b) B-A c) A-B d) B′
+  m01-pyq-march2025-q03ii p 1 [March 2025] (2m) [ACTIVE] [KEY:m01-key-march2025-q03ii (0.79)] If A= {-1, 0, 1}, write all subjects of the set A.
+  m01-pyq-march2025-q04i p 1 [March 2025] (1m) [ACTIVE] [KEY:m01-key-march2025-q04i (0.65)] A∪A′ = …………
+  m01-pyq-march2025-q04ii p 1 [March 2025] (3m) [ACTIVE] [KEY:m01-key-march2025-q04ii (0.835)] If U = {1,2,3,4,5,6}, A={2,3,4} and B = {3,4,6}, then prove that (A∪B)′ = A′ ∩B′.
+  m01-pyq-march2024-q05i p 1 [March 2024] (1m) [ACTIVE] [KEY:m01-key-march2024-q05i (0.72)] A∩A′ = ………… [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-march2024-q05ii p 2 [March 2024] (3m) [ACTIVE] [KEY:m01-key-march2024-q05ii (0.825)] If U= {1,2,3,4,5,6}, A= {2,3,4}, B= {2,3,4,6}, then prove that (A∩B)′ = A′ ∪B′
+  m01-pyq-improvement2023-q06i p 2 [Improvement 2023] (1m) [ACTIVE] [KEY:m01-key-improvement2023-q06i (0.72)] A∩A′ = …………… a) U b) A c) φ d) A′
+  m01-pyq-improvement2023-q06ii p 2 [Improvement 2023] (2m) [ACTIVE] [KEY:m01-key-improvement2023-q06ii (0.773)] If A= {x: x is a factor of 6}, B= {x: x is an even integer, 2 ≤x< 9}, then find A∩B.
+  m01-pyq-improvement2023-q07a p 2 [Improvement 2023] (1m) [ACTIVE] [KEY:m01-key-improvement2023-q07a (0.975)] Find A′and B′
+  m01-pyq-improvement2023-q07b p 2 [Improvement 2023] (3m) [ACTIVE] [KEY:m01-key-improvement2023-q07b (0.903)] Verify that (A∪B)′ = A′ ∩B′
+  m01-pyq-march2023-q08i p 2 [March 2023] (1m) [ACTIVE] [KEY:m01-key-march2023-q08i (0.72)] If A and B are two sets such that A⊂B, then A∪B= ………..
+  m01-pyq-march2023-q08ii p 2 [March 2023] (1m) [ACTIVE] [KEY:m01-key-march2023-q08ii (0.703)] Write the set {x: x is a positive integer and x2 < 40} in the roster form
+  m01-pyq-march2023-q08iii p 2 [March 2023] (1m) [ACTIVE] [KEY:m01-key-march2023-q08iii (0.837)] Write all subset of {2}.
+  m01-pyq-march2023-q09a p 2 [March 2023] (1m) [ACTIVE] [KEY:m01-key-march2023-q09i (0.9)] Find A′ and B′
+  m01-pyq-march2023-q09b p 2 [March 2023] (2m) [ACTIVE] [KEY:m01-key-march2023-q09ii (0.9)] Verify (A∪B)′ = A′ ∩B′
+  m01-pyq-october2022-q10a p 2 [October 2022] (1m) [ACTIVE] [KEY:m01-key-october2022-q10a (0.704)] Write A in roster form
+  m01-pyq-october2022-q10b p 2 [October 2022] (?m) [PLACEHOLDER] [KEY:m01-key-october2022-q10b (0.771)] Chapter 2 question
+  m01-pyq-october2022-q10c p 2 [October 2022] (?m) [PLACEHOLDER] [KEY:m01-key-october2022-q11b (0.588)] Chapter 2 question
+  m01-pyq-october2022-q11a p 2 [October 2022] (1m) [ACTIVE] [KEY:m01-key-october2022-q11a (0.854)] Find A′ and B′
+  m01-pyq-october2022-q11b p 2 [October 2022] (3m) [ACTIVE] [NO-KEY] Verify (A∪B)′ = A′ ∩B′
+  m01-pyq-june2022-q12i p 2 [June 2022] (1m) [ACTIVE] [NO-KEY] If A is any set, then A∩A′ =…….. a) A b) φ c) A′ d) U [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-june2022-q12ii p 3 [June 2022] (1m) [ACTIVE] [KEY:m01-key-june2022-q12ii (0.673)] A= {x: x, is a natural number < 3} i) Write A in roster form. ii) Write all the subsets of A
+  m01-pyq-june2022-q13i p 3 [June 2022] (1m) [ACTIVE] [KEY:m01-key-june2022-q13i (0.716)] Which one of the following is equal to {x: x∈R, -4 < x≤5}? a) (-4,5] b) (-4,5) c) [-4, -5] d) [
+  m01-pyq-june2022-q13ii p 3 [June 2022] (3m) [ACTIVE] [KEY:m01-key-june2022-q13ii (0.847)] U= {1, 2, 3, 4, 5, 6, 7}, A= {2, 3, 4, 6}, B= {3, 4, 5}, then verify that (A∪B)′ = A′ ∩B′.
+  m01-pyq-january2022-q14a p 3 [January 2022] (1m) [ACTIVE] [KEY:m01-key-january2022-q14a (0.676)] Represent the set A in roster form.
+  m01-pyq-january2022-q14b p 3 [January 2022] (2m) [ACTIVE] [KEY:m01-key-january2022-q14b (0.68)] Write all subsets of A.
+  m01-pyq-january2022-q15a p 3 [January 2022] (1m) [ACTIVE] [KEY:m01-key-january2022-q15a (0.975)] Find A′ and B′
+  m01-pyq-january2022-q15b p 3 [January 2022] (2m) [ACTIVE] [KEY:m01-key-january2022-q15b (0.95)] Find (A∪B)′
+  m01-pyq-january2022-q15c p 3 [January 2022] (1m) [ACTIVE] [KEY:m01-key-january2022-q15c (0.918)] Verify (A∪B)′ = A′ ∩B′
+  m01-pyq-september2021-q16i p 3 [September 2021] (1m) [ACTIVE] [KEY:m01-key-september2021-q16i (0.75)] Write A in roster form.
+  m01-pyq-september2021-q16ii p 3 [September 2021] (1m) [ACTIVE] [KEY:m01-key-september2021-q16ii (0.758)] Find A ∩ B.
+  m01-pyq-september2021-q16iii p 3 [September 2021] (1m) [ACTIVE] [KEY:m01-key-september2021-q16iii (0.718)] Find A - B.
+  m01-pyq-september2021-q17i p 3 [September 2021] (1m) [ACTIVE] [KEY:m01-key-september2021-q17i (0.876)] No. of subsets of A is ……………. a) 3 b) 6 c) 8
+  m01-pyq-september2021-q17d p 3 [September 2021] (?m) [ACTIVE] [KEY:m01-key-september2021-q17ii (0.738)] 9
+  m01-pyq-september2021-q17ii p 3 [September 2021] (2m) [ACTIVE] [NO-KEY] Write all subsets of A having 2 elements.
+  m01-pyq-september2021-q17iii p 3 [September 2021] (1m) [ACTIVE] [KEY:m01-key-september2021-q17iii (0.724)] If the given set A is a subset of the universal set U={1,2,3,4,5,6}, then write A′.
+  m01-pyq-december2020-q18i p 3 [December 2020] (?m) [ACTIVE] [KEY:m01-key-december2020-q18i (0.875)] If U= {1,2,3,4,5,6,7,8,9}, A= {1,2,3,4} and B= {3,4,5,6,7}
+  m01-pyq-december2020-q18a p 3 [December 2020] (1m) [ACTIVE] [KEY:m01-key-december2020-q19iii (0.571)] Find A∪B
+  m01-pyq-december2020-q18b p 3 [December 2020] (2m) [ACTIVE] [KEY:m01-key-december2020-q18b (0.79)] (A∪B)′
+  m01-pyq-december2020-q18ii p 3 [December 2020] (1m) [ACTIVE] [KEY:m01-key-december2020-q19ii (0.45)] If P and Q are two sets such that n(P) =12, n(Q-P) = 7, then which among the following is [XII 
+  m01-pyq-december2020-q19i p 4 [December 2020] (1m) [ACTIVE] [KEY:m01-key-december2020-q19i (0.742)] If P = {1,2}, write all subsets of P.
+  m01-pyq-december2020-q19ii p 4 [December 2020] (1m) [ACTIVE] [NO-KEY] If M⊂N, then draw the Venn diagram of N-M.
+  m01-pyq-december2020-q19iii p 4 [December 2020] (1m) [ACTIVE] [NO-KEY] If A= {x: x∈R, -2 ≤x≤5} and B= {x: x∈R, 2 < x≤6}, then which among the following is A∩B? A) [2,
+  m01-pyq-march2020-q20i p 4 [March 2020] (1m) [ACTIVE] [KEY:m01-key-march2020-q20i (0.689)] If A={x: x is a natural number, x< 5 and x> 7}, then n(A) is a) 1 b) 0 c) 2 d) 3
+  m01-pyq-march2020-q20ii p 4 [March 2020] (1m) [ACTIVE] [KEY:m01-key-march2020-q20ii (0.775)] The set builder form of (6,12) is a) {x: x∈R, 6 < x≤12} b) {x: x∈R, 6 < x< 12} c) {x: x∈R, 6 ≤x
+  m01-pyq-march2020-q20iii p 4 [March 2020] (1m) [ACTIVE] [KEY:m01-key-march2020-q20iii (0.697)] If A and B are two sets such that A⊂B, then A∪B is a) A b) Null set c) B d) {φ}
+  m01-pyq-improvement2019-q21a p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m01-key-improvement2019-q21a (0.715)] If the number of proper subsets of a set is 63, then the number of elements of the set is ………..
+  m01-pyq-improvement2019-q21b p 4 [Improvement 2019] (?m) [ACTIVE] [KEY:m01-key-improvement2019-q21b (0.711)] If A= {x: xis a letter in the word "MATHEMATICS"} and B= {y: y is a letter in the word "STATIST
+  m01-pyq-improvement2019-q21i p 4 [Improvement 2019] (?m) [ACTIVE] [KEY:m01-key-improvement2019-q21i (0.825)] A-B
+  m01-pyq-improvement2019-q21ii p 4 [Improvement 2019] (2m) [ACTIVE] [KEY:m01-key-improvement2019-q21ii (0.781)] A∩B
+  m01-pyq-improvement2019-q22i p 4 [Improvement 2019] (?m) [ACTIVE] [KEY:m01-key-improvement2019-q22i (1.0)] (A∪B)′
+  m01-pyq-improvement2019-q22ii p 4 [Improvement 2019] (2m) [ACTIVE] [KEY:m01-key-improvement2019-q22ii (1.0)] A′ ∪B′
+  m01-pyq-march2019-q23a p 4 [March 2019] (1m) [ACTIVE] [KEY:m01-key-march2019-q23a (0.747)] Write C= A∩B
+  m01-pyq-march2019-q23b p 4 [March 2019] (1m) [ACTIVE] [KEY:m01-key-march2019-q23b (0.7)] Find the number of subsets of C which has 3 elements. [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-march2019-q23c p 5 [March 2019] (1m) [ACTIVE] [KEY:m01-key-march2019-q23c (0.75)] What is the probability of getting a subset of 3 elements from the power set of C?
+  m01-pyq-improvement2018-q24a p 5 [Improvement 2018] (?m) [ACTIVE] [KEY:m01-key-improvement2018-q24a (0.865)] If A= {2,3,4,5} and B= {4,5,6,7}, then write:
+  m01-pyq-improvement2018-q24i p 5 [Improvement 2018] (?m) [ACTIVE] [KEY:m01-key-improvement2018-q24ii (0.72)] A∪B
+  m01-pyq-improvement2018-q24ii p 5 [Improvement 2018] (2m) [ACTIVE] [KEY:m01-key-improvement2018-q24b (0.65)] ii) A∩B
+  m01-pyq-improvement2018-q24b p 5 [Improvement 2018] (1m) [ACTIVE] [KEY:m01-key-improvement2018-q25b (0.641)] Which one of the following is equal to {x: x∈R, 2 < x≤4}? i) {2,3,4} ii) {3,4} iii) [2,4] iv) (
+  m01-pyq-improvement2018-q25a p 5 [Improvement 2018] (1m) [ACTIVE] [KEY:m01-key-improvement2018-q25a (0.707)] Write A in Roster form.
+  m01-pyq-improvement2018-q25b p 5 [Improvement 2018] (1m) [ACTIVE] [KEY:m01-key-improvement2018-q26b (0.579)] If B = {5,6}, then write A× B.
+  m01-pyq-improvement2018-q25c p 5 [Improvement 2018] (1m) [ACTIVE] [KEY:m01-key-improvement2018-q25c (0.809)] Write the number of possible relations from A to B.
+  m01-pyq-improvement2018-q26a p 5 [Improvement 2018] (3m) [ACTIVE] [KEY:m01-key-improvement2018-q26a (0.883)] If U = {1,2,3,4,5,6,7,8,9}; A = {2,4,6,8} and B = {2,3,5,7}, Verify (A∪B)′ = A′ ∩B′
+  m01-pyq-improvement2018-q26b p 5 [Improvement 2018] (1m) [ACTIVE] [NO-KEY] If A and B are two disjoint sets with n(A) = 4 and n(B) = 2, then n(A -B) = ……
+  m01-pyq-march2018-q27a p 5 [March 2018] (1m) [DELETED] [NO-KEY] Deleted
+  m01-pyq-march2018-q27b p 5 [March 2018] (2m) [ACTIVE] [KEY:m01-key-march2018-q27b (0.731)] If the number of subsets with two elements of a set P is 10, then find the total number of elem
+  m01-pyq-march2018-q27c p 5 [March 2018] (1m) [DELETED] [NO-KEY] Deleted
+  m01-pyq-march2018-q28a p 5 [March 2018] (1m) [ACTIVE] [KEY:m01-key-march2018-q28a (0.762)] Write sets A, B in Roster form.
+  m01-pyq-march2018-q28b p 5 [March 2018] (2m) [ACTIVE] [KEY:m01-key-march2018-q28b (0.838)] Verify (A∪B)′ = A′ ∩B′
+  m01-pyq-march2018-q28c p 5 [March 2018] (1m) [ACTIVE] [KEY:m01-key-march2018-q28c (0.734)] Find n(A∩B)′ [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-improvement2017-q29a p 6 [Improvement 2017] (1m) [ACTIVE] [KEY:m01-key-improvement2017-q29a (0.917)] Find the number of elements of A.
+  m01-pyq-improvement2017-q29b p 6 [Improvement 2017] (2m) [ACTIVE] [KEY:m01-key-improvement2017-q29b (0.961)] Verify A∩(B∪C) = (A∩B) ∪(A∩C)
+  m01-pyq-improvement2017-q29c p 6 [Improvement 2017] (2m) [DELETED] [NO-KEY] If X and Y are two sets such that n(X) = 17, n(Y) = 23 and n(X∪Y) = 38 then find n(X∩Y). - Dele
+  m01-pyq-march2017-q30a p 6 [March 2017] (?m) [ACTIVE] [KEY:m01-key-march2017-q30a (0.701)] If U is the universal set and A is any set then U∩A=. . . . . . . . ..
+  m01-pyq-march2017-q30i p 6 [March 2017] (?m) [ACTIVE] [NO-KEY] U
+  m01-pyq-march2017-q30ii p 6 [March 2017] (?m) [ACTIVE] [NO-KEY] A
+  m01-pyq-march2017-q30iii p 6 [March 2017] (?m) [ACTIVE] [NO-KEY] φ
+  m01-pyq-march2017-q30iv p 6 [March 2017] (1m) [ACTIVE] [NO-KEY] A′
+  m01-pyq-march2017-q30b p 6 [March 2017] (2m) [ACTIVE] [KEY:m01-key-march2017-q30b (0.864)] Consider the set U= {a, b, c, d, e, f, g}, A= {b, c, d, e}and B= {a, c, g}. Find A′and B′and th
+  m01-pyq-improvement2016-q31a p 6 [Improvement 2016] (1m) [ACTIVE] [KEY:m01-key-improvement2016-q31a (0.813)] Write A′and B′
+  m01-pyq-improvement2016-q31b p 6 [Improvement 2016] (2m) [ACTIVE] [KEY:m01-key-improvement2016-q31b (0.809)] For the above sets A and B, prove that (A∪B)′ = A′ ∩B′
+  m01-pyq-improvement2016-q31c p 6 [Improvement 2016] (2m) [ACTIVE] [KEY:m01-key-improvement2016-q31c (0.845)] Check whether(A∩B)′ = A′ ∪B′.
+  m01-pyq-march2016-q32a p 6 [March 2016] (1m) [ACTIVE] [KEY:m01-key-march2016-q32a (0.689)] If A is a subset of the set B, then A∩B= ………….
+  m01-pyq-march2016-q32b p 6 [March 2016] (2m) [ACTIVE] [KEY:m01-key-march2016-q32b (0.72)] Represent the above set A∩B by Venn diagram.
+  m01-pyq-improvement2015-q33i p 6 [Improvement 2015] (1m) [ACTIVE] [KEY:m01-key-improvement2015-q33i (0.698)] Represent A in roster form.
+  m01-pyq-improvement2015-q33ii p 6 [Improvement 2015] (2m) [ACTIVE] [NO-KEY] Write the power set of A. f
+  m01-pyq-march2015-q34a p 6 [March 2015] (1m) [ACTIVE] [KEY:m01-key-march2015-q34a (0.707)] Write A, B in roster form.
+  m01-pyq-march2015-q34b p 6 [March 2015] (2m) [ACTIVE] [KEY:m01-key-march2015-q34b (0.742)] Find (A-B) ∪(B-A)
+  m01-pyq-march2015-q34c p 6 [March 2015] (2m) [ACTIVE] [KEY:m01-key-march2015-q34c (0.732)] Verify that (A∪B)′ = A′ ∩B′ [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-improvement2014-q35a p 7 [Improvement 2014] (?m) [ACTIVE] [KEY:m01-key-improvement2014-q35a (0.696)] If two sets A and B are disjoint, which one among the following is true?
+  m01-pyq-improvement2014-q35i p 7 [Improvement 2014] (?m) [ACTIVE] [NO-KEY] A∪B= A
+  m01-pyq-improvement2014-q35ii p 7 [Improvement 2014] (?m) [ACTIVE] [NO-KEY] A∪B= B
+  m01-pyq-improvement2014-q35iii p 7 [Improvement 2014] (?m) [ACTIVE] [NO-KEY] A∩B= B
+  m01-pyq-improvement2014-q35iv p 7 [Improvement 2014] (1m) [ACTIVE] [NO-KEY] A∩B= φ
+  m01-pyq-improvement2014-q35b p 7 [Improvement 2014] (1m) [ACTIVE] [KEY:m01-key-improvement2014-q35b (0.79)] Find the solution set of the equation x2 + x-2 = 0 in roster form.
+  m01-pyq-march2014-q36a p 7 [March 2014] (1m) [ACTIVE] [KEY:m01-key-march2014-q36b (0.767)] Find A∩B
+  m01-pyq-march2014-q36b p 7 [March 2014] (3m) [ACTIVE] [NO-KEY] Find A-B, B-A and hence show that (A∩B) ∪(A-B) ∪(B-A) = A∪B
+  m01-pyq-march2014-q36c p 7 [March 2014] (1m) [ACTIVE] [NO-KEY] Write the power set of A∩B.
+  m01-pyq-improvement2013-q37a p 7 [Improvement 2013] (1m) [ACTIVE] [KEY:m01-key-improvement2013-q37a (0.721)] A∪B is ……………
+  m01-pyq-improvement2013-q37b p 7 [Improvement 2013] (2m) [ACTIVE] [KEY:m01-key-improvement2013-q37b (0.697)] Draw the Venn diagram of B-A
+  m01-pyq-march2013-q38a p 7 [March 2013] (1m) [ACTIVE] [KEY:m01-key-march2013-q38a (0.837)] Find A∪B
+  m01-pyq-march2013-q38b p 7 [March 2013] (2m) [ACTIVE] [KEY:m01-key-march2013-q38b (0.833)] Find A′, B′ and hence show that (A∪B)′ = A′ ∩B′.
+  m01-pyq-march2013-q38c p 7 [March 2013] (1m) [DELETED] [NO-KEY] The power set P(A∪B) has ……… elements. - Deleted
+  m01-pyq-improvement2012-q39i p 7 [Improvement 2012] (1m) [DELETED] [NO-KEY] How many elements has P(A), ifA= {1,2,3}? Deleted
+  m01-pyq-improvement2012-q39ii p 7 [Improvement 2012] (3m) [ACTIVE] [KEY:m01-key-improvement2012-q39ii (0.845)] U= {1,2,3,4,5,6,7}; A= {1,4,6,7}; and B= {1,2,3}. FindA′, B′, A′ ∩B′, A∪B. Hence show that (A∪B
+  m01-pyq-improvement2012-q39iii p 7 [Improvement 2012] (1m) [ACTIVE] [KEY:m01-key-improvement2012-q39iii (0.709)] If A and B are two sets such that A⊂B, then what is A∩B?
+  m01-pyq-march2012-q40a p 7 [March 2012] (1m) [ACTIVE] [KEY:m01-key-march2012-q40a (0.774)] Write A in the roster form.
+  m01-pyq-march2012-q40b p 7 [March 2012] (2m) [DELETED] [NO-KEY] Find the power set of A∪B. Deleted
+  m01-pyq-march2012-q40c p 7 [March 2012] (2m) [ACTIVE] [KEY:m01-key-march2012-q40c (0.783)] Verify that (A-B) ∪(A∩B) = A [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-improvement2011-q41a p 8 [Improvement 2011] (2m) [ACTIVE] [KEY:m01-key-improvement2011-q41a (0.731)] Write A and B in the roster form.
+  m01-pyq-improvement2011-q41b p 8 [Improvement 2011] (2m) [ACTIVE] [KEY:m01-key-improvement2011-q41b (0.736)] Verify (A∪B)′ = A′ ∩B′.
+  m01-pyq-improvement2011-q41c p 8 [Improvement 2011] (1m) [DELETED] [NO-KEY] Write the power set of A∩B. Deleted
+  m01-pyq-march2011-q42a p 8 [March 2011] (2m) [ACTIVE] [KEY:m01-key-march2011-q42a (0.703)] Write A and B in the roster form.
+  m01-pyq-march2011-q42b p 8 [March 2011] (2m) [ACTIVE] [KEY:m01-key-march2011-q42b (0.742)] Find A∪B and B-A.
+  m01-pyq-march2011-q42c p 8 [March 2011] (1m) [ACTIVE] [KEY:m01-key-march2011-q42c (0.725)] Verify that (A∪B) -A= B-A.
+  m01-pyq-improvement2010-q43 p 8 [Improvement 2010] (1m) [ACTIVE] [KEY:m01-key-improvement2010-q43 (0.762)] Which among the following is a finite set? a) {x: xis an integer less than 1} b) {x: xis an int
+  m01-pyq-improvement2010-q44a p 8 [Improvement 2010] (1m) [ACTIVE] [KEY:m01-key-improvement2010-q44a (0.714)] A∩B.
+  m01-pyq-improvement2010-q44b p 8 [Improvement 2010] (1m) [ACTIVE] [KEY:m01-key-improvement2010-q44b (0.746)] B∩C
+  m01-pyq-improvement2010-q44c p 8 [Improvement 2010] (2m) [ACTIVE] [KEY:m01-key-improvement2010-q44c (0.838)] n[(A∩B)′ ∪(B∩C)′]
+  m01-pyq-march2010-q45a p 8 [March 2010] (3m) [ACTIVE] [KEY:m01-key-march2010-q45a (0.762)] Write A, B, C in the roster form. [XII MATHEMATICS QUESTION BANK]
+  m01-pyq-march2010-q45b p 9 [March 2010] (2m) [ACTIVE] [KEY:m01-key-march2010-q45b (0.766)] Verify that (A∪B) ∪C= A∪(B∪C)
+  m01-pyq-improvement2009-q46a p 9 [Improvement 2009] (1m) [ACTIVE] [KEY:m01-key-improvement2009-q46a (0.82)] Write A and B in roster form
+  m01-pyq-improvement2009-q46b p 9 [Improvement 2009] (1m) [ACTIVE] [KEY:m01-key-improvement2009-q46b (0.777)] Find A∪B and A∩B
+  m01-pyq-improvement2009-q46c p 9 [Improvement 2009] (2m) [ACTIVE] [KEY:m01-key-improvement2009-q46c (0.764)] Find A-B, B-A and verify that (A-B) ∪(B-A) = (A∪B) -(A∩B)
+  m01-pyq-march2009-q47a p 9 [March 2009] (1m) [ACTIVE] [KEY:m01-key-march2009-q47a (0.825)] Find A′ and B′
+  m01-pyq-march2009-q47b p 9 [March 2009] (1m) [ACTIVE] [KEY:m01-key-march2009-q47b (0.883)] Also find (A∪B)′
+  m01-pyq-march2009-q47c p 9 [March 2009] (2m) [ACTIVE] [KEY:m01-key-march2009-q47c (0.837)] Verify(A∪B)′ = A′ ∩B′
+  m01-pyq-march2008-q48i p 9 [March 2008] (2m) [ACTIVE] [KEY:m01-key-march2008-q48i (0.812)] If X= {a, b, c, d}andY= {f, b, d, g}, then find X-Y and X∩Y.
+  m01-pyq-march2008-q48ii p 9 [March 2008] (2m) [ACTIVE] [KEY:m01-key-march2008-q48ii (0.748)] State whether the following is True or False: If A⊂B then A∪B= B.
+CHAPTER 02 Relations and Functions — Q=52 parts=136 (active=136, deleted=0), keyParts=124, matched=118, unmatchedPyq=18
+  m02-pyq-march2026-q01a p 1 [March 2026] (?m) [ACTIVE] [KEY:m02-key-march2026-q01a (0.71)] Define a relation R on the set N of natural numbers by R= {(x, y): y= x+ 5, x is a natural numb
+  m02-pyq-march2026-q01i p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Write R in roster form
+  m02-pyq-march2026-q01ii p 1 [March 2026] (1m) [ACTIVE] [KEY:m02-key-march2026-q01ii (0.832)] Write the domain and range.
+  m02-pyq-march2026-q01b p 1 [March 2026] (2m) [ACTIVE] [KEY:m02-key-march2026-q01b (0.863)] If g(x) = { x2, 0 ≤x≤2 3x, 2 ≤x≤10 , then show that g is not a function in R.
+  m02-pyq-march2025-q02i p 1 [March 2025] (1m) [ACTIVE] [KEY:m02-key-march2025-q02i (0.767)] If (x-1, y+ 2) = (2,1), then the value of x and y are ………
+  m02-pyq-march2025-q02ii p 1 [March 2025] (2m) [ACTIVE] [KEY:m02-key-march2025-q02ii (0.86)] If A= {0, 1}, write A× A× A.
+  m02-pyq-march2025-q03i p 1 [March 2025] (2m) [ACTIVE] [KEY:m02-key-march2025-q03i (1.0)] Draw the graph of the function, f: R→R defined by f(x) = |x-2|.
+  m02-pyq-march2025-q03ii p 1 [March 2025] (2m) [ACTIVE] [KEY:m02-key-march2025-q03ii (0.818)] Find the domain and range of f(x) = x-3 x-4.
+  m02-pyq-march2024-q04i p 1 [March 2024] (?m) [ACTIVE] [KEY:m02-key-march2024-q04i (0.735)] If A= {1,2,3} and B= {1,4}, then the number of subsets of A× B is
+  m02-pyq-march2024-q04a p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] 52
+  m02-pyq-march2024-q04b p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] 62
+  m02-pyq-march2024-q04c p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] 25
+  m02-pyq-march2024-q04d p 1 [March 2024] (1m) [ACTIVE] [NO-KEY] 26
+  m02-pyq-march2024-q04ii p 1 [March 2024] (2m) [ACTIVE] [KEY:m02-key-march2024-q04ii (0.809)] If ( x 3 + 1, y - 2 3) = (- 2 3 . 2 3), then find the values of x and y.
+  m02-pyq-march2024-q05i p 1 [March 2024] (2m) [ACTIVE] [KEY:m02-key-march2024-q05i (0.65)] Draw the graph of the function f: R-{0} →R defined by f(x) = 1 x
+  m02-pyq-march2024-q05ii p 1 [March 2024] (2m) [ACTIVE] [KEY:m02-key-march2024-q05ii (0.8)] Find the domain and range of the function f(x) = √9 -x2
+  m02-pyq-improvement2023-q06i p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m02-key-improvement2023-q06i (0.728)] If ( x 2 + 1, y - 1 3) = ( 5 2 . 8 3), then find the values of x and y. a) x= 2, y= 2 b) x= 3, 
+  m02-pyq-improvement2023-q06ii p 1 [Improvement 2023] (2m) [ACTIVE] [KEY:m02-key-improvement2023-q06ii (0.825)] If A= {-1,1}, find A× A× A.
+  m02-pyq-improvement2023-q07i p 1 [Improvement 2023] (3m) [ACTIVE] [KEY:m02-key-improvement2023-q07i (0.65)] Draw the graph of f(x)
+  m02-pyq-improvement2023-q07ii p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m02-key-improvement2023-q07ii (0.704)] Write the range of f(x)
+  m02-pyq-march2023-q08i p 2 [March 2023] (1m) [ACTIVE] [KEY:m02-key-march2023-q08i (0.79)] If (x + 1, y - 4) = (3, 7), then find the values of x and y.
+  m02-pyq-march2023-q08ii p 2 [March 2023] (2m) [ACTIVE] [KEY:m02-key-march2023-q08ii (0.749)] The Cartesian product A× A has 9 elements among which 2 elements are (-a, 0), and (0, a). Write
+  m02-pyq-march2023-q09i p 2 [March 2023] (1m) [ACTIVE] [KEY:m02-key-march2023-q09i (0.79)] Let f : R → R, g : R → R defined by f(x) = x + 1, g(x) = 2x - 3. Find (f+ g) (x) and (f⸳g) (x).
+  m02-pyq-march2023-q09ii p 2 [March 2023] (3m) [ACTIVE] [KEY:m02-key-march2023-q09ii (0.737)] The function h : R → R defined by h(x) = | x |. Draw the graph of h(x). Also write its domain a
+  m02-pyq-october2022-q10a p 2 [October 2022] (1m) [ACTIVE] [KEY:m02-key-october2022-q10a (0.767)] Write A× B.
+  m02-pyq-october2022-q10b p 2 [October 2022] (1m) [ACTIVE] [KEY:m02-key-october2022-q10b (0.704)] Write the number of possible relations from A to B.
+  m02-pyq-october2022-q11a p 2 [October 2022] (2m) [ACTIVE] [NO-KEY] Draw the graph of the function.
+  m02-pyq-october2022-q11b p 2 [October 2022] (2m) [ACTIVE] [KEY:m02-key-october2022-q11b (0.787)] Write the domain and range of the function f.
+  m02-pyq-june2022-q12 p 2 [June 2022] (1m) [ACTIVE] [KEY:m02-key-june2022-q13i (0.553)] Which one of the following equal to {x: x∈R, -4 < x≤5}? a) (-4,5] b) (-4,5) c) [-4,5] d) [-4,5)
+  m02-pyq-june2022-q13i p 2 [June 2022] (2m) [ACTIVE] [NO-KEY] Let A = {1, 2, 3, 4, 5, 6, 7, 8}. A relation R from A to A is defined by R = {(x, y) ∶2x - y= 0
+  m02-pyq-june2022-q13ii p 2 [June 2022] (2m) [ACTIVE] [KEY:m02-key-june2022-q13ii (0.746)] Draw the graph of the function f: R→R defined by f(x) = |x| + 1.
+  m02-pyq-january2022-q14a p 2 [January 2022] (2m) [ACTIVE] [KEY:m02-key-january2022-q14a (0.895)] If G = {7, 8} and H = {5, 2, 4}. Find G × H and H × G.
+  m02-pyq-january2022-q14b p 2 [January 2022] (2m) [ACTIVE] [KEY:m02-key-january2022-q14b (0.809)] If (x + 1, y - 2) = (3, 1). Find the value of x and y.
+  m02-pyq-january2022-q15a p 2 [January 2022] (2m) [ACTIVE] [KEY:m02-key-january2022-q15a (0.743)] Let R be a relation defined by R = {(1, 3), (1, 5), (2, 5)}. State whether R is a function or n
+  m02-pyq-january2022-q15b p 2 [January 2022] (2m) [ACTIVE] [KEY:m02-key-january2022-q15b (0.736)] Draw the graph of the function, f : R→R defined by f(x) = | x |.
+  m02-pyq-january2022-q15c p 3 [January 2022] (2m) [ACTIVE] [KEY:m02-key-january2022-q15c (0.772)] Let R be a relation on A = {1, 2, 3, 4, 5, 6} defined by R = {(x, y) : y = x + 1}. Express R in
+  m02-pyq-september2021-q16i p 3 [September 2021] (2m) [ACTIVE] [KEY:m02-key-september2021-q16i (0.809)] If (x + 1, y - 2) = (3, 1), find the values of x and y.
+  m02-pyq-september2021-q16ii p 3 [September 2021] (2m) [ACTIVE] [KEY:m02-key-september2021-q16ii (0.883)] Let A = {1, 2, 3} and B = {3, 4}. Find A × B.
+  m02-pyq-september2021-q17i p 3 [September 2021] (3m) [ACTIVE] [KEY:m02-key-september2021-q17i (0.736)] Draw the graph of the function f : R R defined by f(x) = | x |.
+  m02-pyq-september2021-q18ii p 3 [September 2021] (?m) [ACTIVE] [KEY:m02-key-september2021-q18ii (1.0)] Let A = {1, 2, 3, 4, 5, 6} and R is a relation defined from A to A by R = {(x, y) : y = x + 1}
+  m02-pyq-september2021-q18a p 3 [September 2021] (2m) [ACTIVE] [KEY:m02-key-september2021-q18a (0.65)] Depict this relation using an arrow diagram.
+  m02-pyq-september2021-q18b p 3 [September 2021] (1m) [ACTIVE] [KEY:m02-key-september2021-q18b (0.801)] Write the domain of R.
+  m02-pyq-december2020-q19i p 3 [December 2020] (1m) [ACTIVE] [KEY:m02-key-december2020-q19i (0.869)] If A= {a, b, c}, B= {x, y}, then write A× B.
+  m02-pyq-december2020-q19ii p 3 [December 2020] (?m) [ACTIVE] [KEY:m02-key-december2020-q19ii (0.721)] Graph of the function f: R→R is given below:
+  m02-pyq-december2020-q19a p 3 [December 2020] (1m) [ACTIVE] [KEY:m02-key-december2020-q19b (0.63)] Write the value of f
+  m02-pyq-december2020-q19b p 3 [December 2020] (1m) [ACTIVE] [NO-KEY] Write the range of f(x)
+  m02-pyq-december2020-q19c p 3 [December 2020] (1m) [ACTIVE] [KEY:m02-key-december2020-q19c (0.731)] Identify the function and choose the correct answer. (a) f(x) = |x+ 1| (b) f(x) = |x-1| (c) f(x
+  m02-pyq-december2020-q19d p 3 [December 2020] (4m) [ACTIVE] [NO-KEY] f(x) = |x| -1
+  m02-pyq-march2020-q20a p 3 [March 2020] (?m) [ACTIVE] [KEY:m02-key-march2020-q20a (0.683)] Match the following:
+  m02-pyq-improvement2019-q21a p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m02-key-improvement2019-q21a (0.66)] If ff is a signum function, then Consider a real valued function f(100) =………
+  m02-pyq-improvement2019-q21b p 4 [Improvement 2019] (2m) [ACTIVE] [KEY:m02-key-improvement2019-q21b (0.746)] Let f ={(1,1), (2,3), (0,-1),(-1,-3)} be a function from Z to Z defined by f(x) = ax+ b, for so
+  m02-pyq-improvement2019-q21c p 5 [Improvement 2019] (2m) [ACTIVE] [KEY:m02-key-improvement2019-q21c (0.816)] Let g(x) = 2 -3x, x∈R, x> 0 and h(x) = x2 -3x+ 2, x∈R be two functions. Find: i) the range of g
+  m02-pyq-improvement2019-q21ii p 5 [Improvement 2019] (1m) [ACTIVE] [KEY:m02-key-improvement2019-q21ii (0.75)] domain of g(x) h(x).
+  m02-pyq-march2019-q22a p 5 [March 2019] (1m) [ACTIVE] [KEY:m02-key-march2019-q22a (0.732)] Identify the function f(x)=…….. i. f(x) = sinx ii) f(x) = cosx iii) f(x) = tanx iv) f(x) = cose
+  m02-pyq-march2019-q22b p 5 [March 2019] (2m) [ACTIVE] [KEY:m02-key-march2019-q22b (0.728)] Using the function f(x) find: lim x→π 2 f(x)-f(π 2) x-π 2
+  m02-pyq-march2019-q23a p 5 [March 2019] (2m) [ACTIVE] [KEY:m02-key-march2019-q23a (0.757)] Write the domain and range of f(x).
+  m02-pyq-march2019-q23b p 5 [March 2019] (1m) [ACTIVE] [KEY:m02-key-march2019-q23b (0.743)] Find f(0)and f(-0.01).
+  m02-pyq-march2019-q23c p 5 [March 2019] (1m) [ACTIVE] [KEY:m02-key-march2019-q23c (0.732)] Check the existence of lim x→0f(x). [Chapter 13]
+  m02-pyq-improvement2018-q24a p 6 [Improvement 2018] (2m) [ACTIVE] [KEY:m02-key-improvement2018-q24a (0.798)] Find the domain of f(x)
+  m02-pyq-improvement2018-q24b p 6 [Improvement 2018] (1m) [ACTIVE] [KEY:m02-key-improvement2018-q24b (0.786)] Evaluate: lim x→3f(x) [Chapter 13]
+  m02-pyq-improvement2018-q25a p 6 [Improvement 2018] (2m) [ACTIVE] [KEY:m02-key-improvement2018-q25a (0.781)] If ( x+3 2 , y-1 3 ) = (4,2), find the value of x and y.
+  m02-pyq-improvement2018-q25b p 6 [Improvement 2018] (2m) [ACTIVE] [KEY:m02-key-improvement2018-q25b (0.65)] Consider the function f(x) = |x| -3, draw the graph of f(x).
+  m02-pyq-improvement2018-q25c p 6 [Improvement 2018] (2m) [ACTIVE] [KEY:m02-key-improvement2018-q25c (0.875)] Write the domain and range of f(x).
+  m02-pyq-march2018-q26a p 6 [March 2018] (1m) [ACTIVE] [KEY:m02-key-march2018-q26a (0.687)] Which graph does not represent a function?
+  m02-pyq-march2018-q26b p 6 [March 2018] (1m) [ACTIVE] [KEY:m02-key-march2018-q26b (0.683)] Identify the function f(x) = 1 x from the above graph.
+  m02-pyq-march2018-q26c p 6 [March 2018] (2m) [ACTIVE] [KEY:m02-key-march2018-q26c (0.65)] Draw the graph of the function f(x) = (x-1)2
+  m02-pyq-march2018-q27a p 6 [March 2018] (2m) [ACTIVE] [KEY:m02-key-march2018-q27a (0.726)] Write the domain and range of f(x).
+  m02-pyq-march2018-q27b p 6 [March 2018] (2m) [ACTIVE] [KEY:m02-key-march2018-q27b (0.686)] Define the functionf(x).
+  m02-pyq-improvement2017-q28a p 7 [Improvement 2017] (1m) [ACTIVE] [KEY:m02-key-improvement2017-q28a (0.699)] A= {2,3}, B= {1,3,5} then the number of relations from A to B is …… i) 2 ii) 32 iii) 64 iv) 62
+  m02-pyq-improvement2017-q28b p 7 [Improvement 2017] (3m) [ACTIVE] [KEY:m02-key-improvement2017-q28b (0.765)] R is a relation defined on the set A= {1,2,3, . . . . . . ,14} by R= {(x, y): 3x-y= 0, xy∈A}. W
+  m02-pyq-improvement2017-q28c p 7 [Improvement 2017] (2m) [ACTIVE] [KEY:m02-key-improvement2017-q28c (0.796)] Letf(x) = x2 and g(x) = 2x+ 1be two real functions. Find (f. g)(x)and (f+ g)(x).
+  m02-pyq-march2017-q29a p 7 [March 2017] (?m) [ACTIVE] [KEY:m02-key-march2017-q29a (0.72)] The domain of the function f(x) = 1 x-1 is ………..
+  m02-pyq-march2017-q29i p 7 [March 2017] (?m) [ACTIVE] [NO-KEY] {1}
+  m02-pyq-march2017-q29ii p 7 [March 2017] (?m) [ACTIVE] [KEY:m02-key-march2017-q29ii (0.678)] R
+  m02-pyq-march2017-q29iii p 7 [March 2017] (?m) [ACTIVE] [KEY:m02-key-march2017-q29b (0.58)] R-{1}
+  m02-pyq-march2017-q29iv p 7 [March 2017] (1m) [ACTIVE] [NO-KEY] R-{0}
+  m02-pyq-march2017-q29b p 7 [March 2017] (2m) [ACTIVE] [NO-KEY] A relation R on the set of natural numbers is defined by R= {(x, y): y= x; xis a natural number
+  m02-pyq-march2017-q29c p 7 [March 2017] (2m) [ACTIVE] [KEY:m02-key-march2017-q29c (0.65)] Draw the graph of the function f(x) = |x|, x∈R
+  m02-pyq-improvement2016-q30a p 7 [Improvement 2016] (1m) [ACTIVE] [KEY:m02-key-improvement2016-q30a (0.696)] If P= {m, n}, Q= {n, m}; State whether the following is TRUE or FALSE. P× Q= {(m, n), (n, m)}.
+  m02-pyq-improvement2016-q30b p 7 [Improvement 2016] (2m) [ACTIVE] [KEY:m02-key-improvement2016-q30b (0.732)] Write the relation R= {(x, x3): x is a prime number< 10}, in roster form.
+  m02-pyq-improvement2016-q30c p 7 [Improvement 2016] (3m) [ACTIVE] [KEY:m02-key-improvement2016-q30c (0.771)] Let A= {1,2,3,4},B= {1,5,9,11,15,16} and f= {(1,5), (2,9), (3,1), (4,5), (2,1)}. State with the
+  m02-pyq-march2016-q31a p 7 [March 2016] (1m) [ACTIVE] [KEY:m02-key-march2016-q31a (0.809)] If (x+ 1, y-2) = (3,1), write the values of x and y.
+  m02-pyq-march2016-q31b p 7 [March 2016] (2m) [ACTIVE] [KEY:m02-key-march2016-q31b (0.801)] LetA= {1,2,3,4,5} and B= {4,6,9} be two sets. Define a relation R from A to B by R= {(x, y) : x
+  m02-pyq-march2016-q31c p 7 [March 2016] (2m) [ACTIVE] [NO-KEY] Define the modulus function. What is its domain? Draw a rough sketch.
+  m02-pyq-improvement2015-q32a p 7 [Improvement 2015] (3m) [ACTIVE] [KEY:m02-key-improvement2015-q32a (0.857)] Match the following: i) 1) Modulus function: f: R→Rbyf(x) = |x|
+  m02-pyq-improvement2015-q32ii p 8 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 2) Signum function: f: R→R by f(x) = { |x| x; x≠0 0; x= 0
+  m02-pyq-improvement2015-q32iii p 8 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 1 -1 1 -1 3) Identity function: f: R→Rbyf(x) = x 4) Greatest integer function: f: R→ Rbyf(x) = 
+  m02-pyq-improvement2015-q32b p 8 [Improvement 2015] (3m) [ACTIVE] [KEY:m02-key-improvement2015-q32b (0.679)] A= {1,2,3, . . . ,14}. R is a relation from A to A defined by R= {(x, y)/3x-y= 0; x, y∈A}. Writ
+  m02-pyq-march2015-q33a p 8 [March 2015] (2m) [ACTIVE] [KEY:m02-key-march2015-q33a (0.723)] Find the domain and range of function f(x) = x2+3x+5 x2-5x+4
+  m02-pyq-march2015-q33b p 8 [March 2015] (1m) [ACTIVE] [KEY:m02-key-march2015-q33b (0.65)] Sketch the graph of the function f(x) = |x+ 1|
+  m02-pyq-march2015-q33c p 8 [March 2015] (3m) [ACTIVE] [KEY:m02-key-march2015-q33c (0.767)] Consider A= {1,2,3,5} and B= {4,6,9}. Define a relation R: A→B by R= {(x, y): x-y is odd, x∈A, 
+  m02-pyq-improvement2014-q34a p 9 [Improvement 2014] (1m) [ACTIVE] [KEY:m02-key-improvement2014-q34a (0.761)] Express R in roster form.
+  m02-pyq-improvement2014-q34b p 9 [Improvement 2014] (1m) [ACTIVE] [KEY:m02-key-improvement2014-q34b (0.65)] Represent the relation R using an arrow diagram.
+  m02-pyq-improvement2014-q34c p 9 [Improvement 2014] (1m) [ACTIVE] [KEY:m02-key-improvement2014-q34c (0.767)] Write the domain and range of R
+  m02-pyq-improvement2014-q35a p 9 [Improvement 2014] (1m) [ACTIVE] [KEY:m02-key-improvement2014-q35a (0.7)] Let A= {1,2,3,4}, B= {1,5,9,11,15,16} and f= {(1,5), (2,9), (3,1), (4,5), (2,11)}. Is f a funct
+  m02-pyq-improvement2014-q35b p 9 [Improvement 2014] (2m) [ACTIVE] [KEY:m02-key-improvement2014-q35b (0.726)] Draw the graph of the function, y= |x|
+  m02-pyq-march2014-q36a p 9 [March 2014] (1m) [ACTIVE] [KEY:m02-key-march2014-q36a (0.86)] Let P= {1,2} Find P× P× P.
+  m02-pyq-march2014-q36b p 9 [March 2014] (?m) [ACTIVE] [KEY:m02-key-march2014-q36b (0.703)] Let A= {1,2,3, . . .13,14}. R is a relation on A defined by R= {(x, y): 3x-y= 0; x, y∈A}
+  m02-pyq-march2014-q36i p 9 [March 2014] (1m) [ACTIVE] [NO-KEY] Write R in roster form
+  m02-pyq-march2014-q36ii p 9 [March 2014] (1m) [ACTIVE] [KEY:m02-key-march2014-q37b (0.539)] Find the domain and range of R
+  m02-pyq-march2014-q37a p 9 [March 2014] (3m) [ACTIVE] [KEY:m02-key-march2014-q37a (0.65)] Draw the graph of the function f(x) = { 1, ifx> 0 0, ifx= 0 -1, ifx< 0 .
+  m02-pyq-march2014-q37b p 9 [March 2014] (1m) [ACTIVE] [NO-KEY] Write the range of the above function.
+  m02-pyq-improvement2013-q38a p 9 [Improvement 2013] (2m) [ACTIVE] [KEY:m02-key-improvement2013-q38a (0.758)] Find the domain and range of f.
+  m02-pyq-improvement2013-q38b p 9 [Improvement 2013] (2m) [ACTIVE] [KEY:m02-key-improvement2013-q38b (0.65)] Draw the graph of f.
+  m02-pyq-march2013-q39a p 9 [March 2013] (1m) [ACTIVE] [KEY:m02-key-march2013-q39a (0.895)] Let A= {7,8}andB= {5,4,2}, FindA× B
+  m02-pyq-march2013-q39b p 9 [March 2013] (2m) [ACTIVE] [KEY:m02-key-march2013-q39b (0.816)] Determine the domain and range of the relation R defined by R= {(x, y): y= x+ 1, x∈{0,1,2,3,4,5
+  m02-pyq-march2013-q40 p 9 [March 2013] (3m) [ACTIVE] [KEY:m02-key-march2013-q40 (0.65)] Draw the graph of the function f(x) = |x| + 1, x∈R
+  m02-pyq-improvement2012-q41i p10 [Improvement 2012] (1m) [ACTIVE] [KEY:m02-key-improvement2012-q41i (0.873)] If ( 2x 5 + 1, y- 3 4) = ( 1 5 , 1 4) find x and y.
+  m02-pyq-improvement2012-q41ii p10 [Improvement 2012] (1m) [ACTIVE] [KEY:m02-key-improvement2012-q41ii (0.805)] Iff= {(2,5), (3,1), (5,2), (8,5), (10,2), (11,5)} is a function, write its range.
+  m02-pyq-march2012-q42a p10 [March 2012] (1m) [ACTIVE] [KEY:m02-key-march2012-q42a (0.738)] Write R in the roster form.
+  m02-pyq-march2012-q42b p10 [March 2012] (1m) [ACTIVE] [KEY:m02-key-march2012-q42b (0.7)] Find the range of R
+  m02-pyq-march2012-q43a p10 [March 2012] (1m) [ACTIVE] [KEY:m02-key-march2012-q43a (0.744)] Find the domain and range of the function.
+  m02-pyq-march2012-q43b p10 [March 2012] (2m) [ACTIVE] [KEY:m02-key-march2012-q43b (0.773)] Prove that f(x). f(-x) + f(0) = 0
+  m02-pyq-improvement2011-q44a p10 [Improvement 2011] (1m) [ACTIVE] [KEY:m02-key-improvement2011-q44a (0.759)] Write the universal relation from A to B.
+  m02-pyq-improvement2011-q44b p10 [Improvement 2011] (1m) [ACTIVE] [KEY:m02-key-improvement2011-q44b (0.827)] What is the number of non-empty relations from A to B?
+  m02-pyq-improvement2011-q45a p10 [Improvement 2011] (2m) [ACTIVE] [KEY:m02-key-improvement2011-q45b (0.772)] Find the range of the function f(x) = [2x], - 1 3 ≤x≤ 8 3
+  m02-pyq-improvement2011-q45b p10 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] Draw the graph of the function: f(x) = {1 + x, -1 ≤x≤0 1 -x, 0 < x≤1
+  m02-pyq-march2011-q46a p10 [March 2011] (1m) [ACTIVE] [KEY:m02-key-march2011-q46a (0.741)] Write R in the roster form.
+  m02-pyq-march2011-q46b p10 [March 2011] (1m) [ACTIVE] [KEY:m02-key-march2011-q46b (0.756)] Find the domain and range of R.
+  m02-pyq-march2011-q47a p10 [March 2011] (2m) [ACTIVE] [KEY:m02-key-march2011-q47a (0.797)] Find the value of x if f(x) = 1
+  m02-pyq-march2011-q47b p10 [March 2011] (1m) [ACTIVE] [KEY:m02-key-march2011-q47b (0.784)] Find the domain of f.
+  m02-pyq-improvement2010-q48a p10 [Improvement 2010] (2m) [ACTIVE] [KEY:m02-key-improvement2010-q48a (0.694)] Find P.
+  m02-pyq-improvement2010-q48b p11 [Improvement 2010] (2m) [ACTIVE] [KEY:m02-key-improvement2010-q48b (0.701)] Depict the relation using an arrow diagram.
+  m02-pyq-improvement2010-q48c p11 [Improvement 2010] (1m) [ACTIVE] [KEY:m02-key-improvement2010-q48c (0.711)] Write down the domain and range of R.
+  m02-pyq-improvement2010-q48d p11 [Improvement 2010] (1m) [ACTIVE] [KEY:m02-key-improvement2010-q48d (0.718)] How many relations are possible from P to P?
+  m02-pyq-march2010-q49a p11 [March 2010] (1m) [ACTIVE] [KEY:m02-key-march2010-q49a (0.779)] Domain of f
+  m02-pyq-march2010-q49b p11 [March 2010] (1m) [ACTIVE] [KEY:m02-key-march2010-q49b (0.841)] Domain of g
+  m02-pyq-march2010-q49c p11 [March 2010] (1m) [ACTIVE] [KEY:m02-key-march2010-q49c (0.895)] (f+ g)(x)
+  m02-pyq-march2010-q49d p11 [March 2010] (1m) [ACTIVE] [KEY:m02-key-march2010-q49d (0.841)] (fg)(x)
+  m02-pyq-improvement2009-q50a p11 [Improvement 2009] (1m) [ACTIVE] [KEY:m02-key-improvement2009-q50a (0.704)] Write R in tabular form.
+  m02-pyq-improvement2009-q50b p11 [Improvement 2009] (1m) [ACTIVE] [KEY:m02-key-improvement2009-q50b (0.731)] Find the domain and range of R.
+  m02-pyq-improvement2009-q51a p11 [Improvement 2009] (1m) [ACTIVE] [KEY:m02-key-improvement2009-q51a (0.796)] Find its range.
+  m02-pyq-improvement2009-q51b p11 [Improvement 2009] (2m) [ACTIVE] [KEY:m02-key-improvement2009-q51b (0.65)] Draw its graph in the given domain.
+  m02-pyq-march2009-q52a p11 [March 2009] (1m) [ACTIVE] [KEY:m02-key-march2009-q52a (0.67)] Let A= {1,2}, B= {3,4}. Choose the number of relations from A to B from the bracket: (4,16,32,6
+  m02-pyq-march2009-q52b p11 [March 2009] (2m) [ACTIVE] [KEY:m02-key-march2009-q52b (0.744)] Determine the domain and range of the relation R, where R={(x, x3): xis a prime number less tha
+  m02-pyq-march2009-q52c p11 [March 2009] (2m) [ACTIVE] [KEY:m02-key-march2009-q52c (0.738)] From the below graph, write the name and equation of the function. 1 -1 1 -1
+CHAPTER 03 Trigonometry — Q=55 parts=142 (active=122, deleted=20), keyParts=114, matched=93, unmatchedPyq=29
+  m03-pyq-march2026-q01 p 1 [March 2026] (3m) [ACTIVE] [KEY:m03-key-march2026-q01 (0.732)] Show that cos20 + cos100 + cos140 = 0
+  m03-pyq-march2026-q02a p 1 [March 2026] (1m) [ACTIVE] [KEY:m03-key-march2026-q02a (0.697)] If sinA+ cosA= 1, then the value of sin2A= ………… A) -1 B) 2 C) 0 D) 1
+  m03-pyq-march2026-q02b p 1 [March 2026] (2m) [ACTIVE] [KEY:m03-key-march2026-q02b (0.731)] Arc of a circle of radius 80cm subtends an angle 100 at the centre. Find the arc length.
+  m03-pyq-march2026-q02c p 1 [March 2026] (3m) [ACTIVE] [KEY:m03-key-march2026-q02c (0.773)] Show that sin240cos60-sin60sin660 sin210cos390-cos510sin690 = 1
+  m03-pyq-march2025-q03a p 1 [March 2025] (2m) [ACTIVE] [KEY:m03-key-march2025-q03a (0.788)] Show that sin2 π 6 + cos2 π 3 -tan2 π 4 = - 1 2
+  m03-pyq-march2025-q03b p 1 [March 2025] (2m) [ACTIVE] [KEY:m03-key-march2025-q03b (0.843)] Prove that cos7x+cos5x sin7x-sin5x= cotx
+  m03-pyq-march2024-q04 p 1 [March 2024] (1m) [ACTIVE] [KEY:m03-key-march2024-q04 (0.883)] cos(x + y) + cos(x -y) =…….
+  m03-pyq-march2024-q05 p 1 [March 2024] (2m) [ACTIVE] [KEY:m03-key-march2024-q05 (0.809)] Prove that cos ( 3π 4 + 3) + cos ( 3π 4 -x) = -√2 cos x.
+  m03-pyq-march2024-q06i p 1 [March 2024] (1m) [ACTIVE] [KEY:m03-key-march2024-q06i (0.7)] 1-tan2 15 1+tan2 15 = ……. a) 1 √3
+  m03-pyq-march2024-q06b p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] √3 2
+  m03-pyq-march2024-q06c p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] 2
+  m03-pyq-march2024-q06d p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] √3
+  m03-pyq-march2024-q06ii p 1 [March 2024] (2m) [ACTIVE] [KEY:m03-key-march2024-q06ii (0.881)] Prove that sin3x-sinx cos2 x-sin2 x= 2sinx
+  m03-pyq-march2024-q06iii p 1 [March 2024] (3m) [ACTIVE] [KEY:m03-key-march2024-q06iii (0.759)] If tanθ= 1 2 and tanφ= 1 3, then show that θ+ φ= π 4
+  m03-pyq-improvement2023-q07i p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m03-key-improvement2023-q07i (0.85)] Prove that sinx-siny cosx+cosy= tan ( x-y 2 )
+  m03-pyq-improvement2023-q07ii p 2 [Improvement 2023] (2m) [ACTIVE] [KEY:m03-key-improvement2023-q07ii (0.699)] Find the value of cos750
+  m03-pyq-improvement2023-q07iii p 2 [Improvement 2023] (2m) [ACTIVE] [KEY:m03-key-improvement2023-q07iii (0.73)] The minute hand of a watch is 1.5cm long. How far does its tip moves in 40 minutes? (Use π= 3.1
+  m03-pyq-march2023-q08i p 2 [March 2023] (1m) [ACTIVE] [KEY:m03-key-march2023-q08i (0.767)] 250 = ……….
+  m03-pyq-march2023-q08ii p 2 [March 2023] (2m) [ACTIVE] [KEY:m03-key-march2023-q08ii (0.699)] Find the value of sin150
+  m03-pyq-march2023-q08iii p 2 [March 2023] (3m) [ACTIVE] [KEY:m03-key-march2023-q08iii (0.792)] Prove that sin3x+sinx cos3x+cosx= tan2x
+  m03-pyq-october2022-q09 p 2 [October 2022] (3m) [ACTIVE] [KEY:m03-key-october2022-q09 (0.751)] If cosx= - 3 5 , x lies in the third quadrant, find the values of sinx, tanx and secx.
+  m03-pyq-october2022-q10 p 2 [October 2022] (3m) [ACTIVE] [KEY:m03-key-october2022-q10 (0.792)] Prove that sin5x+sin3x cos5x+cos3x= tan4x
+  m03-pyq-march2022-q11a p 2 [March 2022] (1m) [ACTIVE] [KEY:m03-key-march2022-q11a (0.762)] 250 = ………. radian.
+  m03-pyq-march2022-q11b p 2 [March 2022] (2m) [ACTIVE] [KEY:m03-key-march2022-q11b (0.75)] If tanx= 5 12 , x lies in 3rd quadrant, then find the value of sinx and cosx.
+  m03-pyq-march2022-q12 p 2 [March 2022] (3m) [ACTIVE] [KEY:m03-key-march2022-q12 (0.808)] Prove that cos9x-cos5x sin17x-sin3x= - sin2x cos10x
+  m03-pyq-improvement2021-q13a p 2 [Improvement 2021] (1m) [ACTIVE] [KEY:m03-key-improvement2021-q13a (0.738)] Convert 2π 3 radians into degree measure.
+  m03-pyq-improvement2021-q13b p 2 [Improvement 2021] (3m) [ACTIVE] [KEY:m03-key-improvement2021-q13b (0.751)] If sin x= 3 5 , x lies in the second quadrant, then find the values of the trigonometric functi
+  m03-pyq-improvement2021-q14a p 2 [Improvement 2021] (2m) [ACTIVE] [KEY:m03-key-improvement2021-q14a (0.807)] cos(x+ y) + cos(x-y) = 2cosxcosy
+  m03-pyq-improvement2021-q14b p 2 [Improvement 2021] (1m) [ACTIVE] [KEY:m03-key-improvement2021-q14b (0.839)] cos ( π 4 + x) + cos ( π 4 -x) = √2cosx
+  m03-pyq-improvement2021-q14c p 2 [Improvement 2021] (3m) [ACTIVE] [KEY:m03-key-improvement2021-q14c (0.865)] sin2 π 6 + cos2 π 3 -tan2 π 4 = - 1 2
+  m03-pyq-march2021-q15i p 2 [March 2021] (2m) [ACTIVE] [KEY:m03-key-march2021-q15i (0.841)] If cosx= - 1 2, x lies in 3rd quadrant, find the values of sinx and tanx.
+  m03-pyq-march2021-q15ii p 3 [March 2021] (2m) [ACTIVE] [KEY:m03-key-march2021-q15ii (0.854)] Prove that tan2 π 6 + cos2 π 3 = 1 2
+  m03-pyq-march2021-q16i p 3 [March 2021] (3m) [ACTIVE] [KEY:m03-key-march2021-q16i (0.705)] Evaluate: sin750
+  m03-pyq-march2021-q16ii p 3 [March 2021] (3m) [ACTIVE] [KEY:m03-key-march2021-q16ii (0.804)] Prove that sin5x+sin3x cos5x+cos3x= tan4x
+  m03-pyq-december2020-q17i p 3 [December 2020] (1m) [ACTIVE] [KEY:m03-key-december2020-q17i (0.813)] Which among the following is the value of sin2 π 6 + tan2 π 4 + cos2 π 6 ? A) 0 B) 2 C) 1 2 D) 
+  m03-pyq-december2020-q17ii p 3 [December 2020] (2m) [ACTIVE] [KEY:m03-key-december2020-q17ii (0.85)] Prove that sinx-siny cosx+cosy= tan x-y 2
+  m03-pyq-december2020-q18i p 3 [December 2020] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-december2020-q18ii p 3 [December 2020] (2m) [ACTIVE] [KEY:m03-key-december2020-q18ii (0.691)] Find the value of cos15
+  m03-pyq-december2020-q18iii p 3 [December 2020] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2020-q19a p 3 [March 2020] (2m) [ACTIVE] [KEY:m03-key-march2020-q19a (0.749)] If tanx= - 5 12 , x lies in second quadrant. Find all trigonometric functions.
+  m03-pyq-march2020-q19b p 3 [March 2020] (2m) [ACTIVE] [KEY:m03-key-march2020-q19b (0.834)] Without using triangle, find the value of sinx+cosx sinx-cosx, if tanx= 3 4.
+  m03-pyq-march2020-q19c p 3 [March 2020] (2m) [ACTIVE] [KEY:m03-key-march2020-q19c (0.842)] Prove that sin5x+sin3x cos5x+cos3x= tan4x
+  m03-pyq-improvement2019-q20a p 3 [Improvement 2019] (?m) [ACTIVE] [KEY:m03-key-improvement2019-q20a (0.708)] If the measurements of angles of a triangle are in the ratio 4:2:3, then express the angles
+  m03-pyq-improvement2019-q20i p 3 [Improvement 2019] (2m) [ACTIVE] [NO-KEY] in degree measure in radian measure.
+  m03-pyq-improvement2019-q20b p 3 [Improvement 2019] (1m) [ACTIVE] [KEY:m03-key-improvement2019-q20b (0.86)] tan(2019π-x)= ………..
+  m03-pyq-improvement2019-q21a p 3 [Improvement 2019] (2m) [ACTIVE] [KEY:m03-key-improvement2019-q21a (0.826)] Prove that sin2 8 x-sin2 4 x= sin1 2xsin4 x
+  m03-pyq-improvement2019-q21b p 3 [Improvement 2019] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-improvement2019-q21c p 3 [Improvement 2019] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2019-q22i p 4 [March 2019] (?m) [ACTIVE] [KEY:m03-key-march2019-q22i (0.755)] f(x) = sinx
+  m03-pyq-march2019-q22ii p 4 [March 2019] (?m) [ACTIVE] [NO-KEY] f(x) = cosx
+  m03-pyq-march2019-q22iii p 4 [March 2019] (?m) [ACTIVE] [NO-KEY] f(x) = tanx
+  m03-pyq-march2019-q22iv p 4 [March 2019] (?m) [ACTIVE] [NO-KEY] f(x) = cosecx
+  m03-pyq-march2019-q23a p 4 [March 2019] (2m) [ACTIVE] [KEY:m03-key-march2019-q23a (0.856)] Find sin7 5∘
+  m03-pyq-march2019-q23b p 4 [March 2019] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-improvement2018-q24a p 4 [Improvement 2018] (2m) [ACTIVE] [KEY:m03-key-improvement2018-q24a (0.84)] Prove that cos9x-cos5x sin17x-sin3x= - sin2x cos10x
+  m03-pyq-improvement2018-q24b p 4 [Improvement 2018] (1m) [ACTIVE] [KEY:m03-key-improvement2018-q24b (0.848)] Evaluate: lim x→0 cos9x-cos5x sin17x-sin3x [Chapter 3 and 13 combined question]
+  m03-pyq-improvement2018-q25a p 4 [Improvement 2018] (2m) [ACTIVE] [KEY:m03-key-improvement2018-q25a (0.928)] Find the value of sin7 50.
+  m03-pyq-improvement2018-q25b p 4 [Improvement 2018] (2m) [ACTIVE] [KEY:m03-key-improvement2018-q25b (0.746)] In the figure, ∠AOB= 300 and radius of the circle is 2 units. Find the length of chord AB.
+  m03-pyq-improvement2018-q25c p 4 [Improvement 2018] (2m) [ACTIVE] [KEY:m03-key-improvement2018-q25c (0.725)] Find the length of chord AB.
+  m03-pyq-march2018-q26a p 4 [March 2018] (1m) [ACTIVE] [KEY:m03-key-march2018-q26c (0.705)] The maximum value of the function f(x) = sinxis …………. i) 1 ii) √3 2
+  m03-pyq-march2018-q26iii p 4 [March 2018] (?m) [ACTIVE] [KEY:m03-key-march2018-q26a (0.533)] 1 2
+  m03-pyq-march2018-q26iv p 4 [March 2018] (?m) [ACTIVE] [NO-KEY] 2
+  m03-pyq-march2018-q26b p 5 [March 2018] (1m) [ACTIVE] [KEY:m03-key-march2018-q26b (0.86)] Prove that (sinx+ cosx)2 = 1 + sin2 x
+  m03-pyq-march2018-q26c p 5 [March 2018] (1m) [ACTIVE] [NO-KEY] Find the maximum value of sinx+ cosx.
+  m03-pyq-improvement2017-q27a p 5 [Improvement 2017] (1m) [ACTIVE] [KEY:m03-key-improvement2017-q27a (0.779)] sin7 650 =. . . . . . . . ..
+  m03-pyq-improvement2017-q27b p 5 [Improvement 2017] (2m) [ACTIVE] [KEY:m03-key-improvement2017-q27b (0.864)] Prove that: Cos7x+Cos5x Sin7x-Sin5x= Cotx
+  m03-pyq-improvement2017-q27c p 5 [Improvement 2017] (2m) [DELETED] [NO-KEY] Prove that Cos4x= 1 -8Sin2xCos2x OR a) Sin(π-x) =. . . . . . . . . . . .. b) Prove that Sin5x+S
+  m03-pyq-march2017-q28a p 5 [March 2017] (?m) [ACTIVE] [KEY:m03-key-march2017-q28a (0.786)] Sin4050 =. . . . . . . . . . . . . ..
+  m03-pyq-march2017-q28i p 5 [March 2017] (?m) [ACTIVE] [KEY:m03-key-march2017-q28ii (1.0)] 1 2
+  m03-pyq-march2017-q28ii p 5 [March 2017] (?m) [ACTIVE] [NO-KEY] 1 √2
+  m03-pyq-march2017-q28iii p 5 [March 2017] (?m) [ACTIVE] [NO-KEY] √3 2
+  m03-pyq-march2017-q28iv p 5 [March 2017] (1m) [ACTIVE] [NO-KEY] 1
+  m03-pyq-march2017-q28b p 5 [March 2017] (2m) [ACTIVE] [KEY:m03-key-march2017-q28b (0.794)] If Sinx= 3 5 , x lies in the second quadrant. Find the values Cosx, Secx, Tanx and Cotx
+  m03-pyq-march2017-q28c p 5 [March 2017] (2m) [DELETED] [NO-KEY] Deleted. OR a) 7π 6 radian =……… degree i) 210 ii) 300 iii) 240 iv) 120 b) Find the value of Tan
+  m03-pyq-improvement2016-q29a p 5 [Improvement 2016] (?m) [ACTIVE] [KEY:m03-key-improvement2016-q29a (0.736)] 40020′ =. . . . . . . . ..radians
+  m03-pyq-improvement2016-q29i p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 112π 540
+  m03-pyq-improvement2016-q29ii p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 211π 540
+  m03-pyq-improvement2016-q29iii p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 122π 540
+  m03-pyq-improvement2016-q29iv p 5 [Improvement 2016] (1m) [ACTIVE] [NO-KEY] 121π 540
+  m03-pyq-improvement2016-q29b p 5 [Improvement 2016] (2m) [ACTIVE] [KEY:m03-key-improvement2016-q29b (0.831)] Prove that: 3sin( π 6) sec( π 3) -4sin( 5π 6 ) cot( π 4) = 1
+  m03-pyq-improvement2016-q29c p 5 [Improvement 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2016-q30a p 6 [March 2016] (?m) [ACTIVE] [KEY:m03-key-march2016-q30a (0.755)] The degree measure of 7π 6 radians is ……..
+  m03-pyq-march2016-q30i p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] 120∘
+  m03-pyq-march2016-q30ii p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] 102∘
+  m03-pyq-march2016-q30iii p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] 201∘
+  m03-pyq-march2016-q30iv p 6 [March 2016] (1m) [ACTIVE] [NO-KEY] 210∘
+  m03-pyq-march2016-q30b p 6 [March 2016] (2m) [ACTIVE] [KEY:m03-key-march2016-q30b (0.731)] Prove that cos7x+cos5x sin7x-sin5x= cotx
+  m03-pyq-march2016-q30c p 6 [March 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-improvement2015-q31a p 6 [Improvement 2015] (?m) [ACTIVE] [KEY:m03-key-improvement2015-q31a (0.695)] Which of the following is equal to 5200?
+  m03-pyq-improvement2015-q31i p 6 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 26π 9
+  m03-pyq-improvement2015-q31ii p 6 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 9π
+  m03-pyq-improvement2015-q31iii p 6 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 26π
+  m03-pyq-improvement2015-q31iv p 6 [Improvement 2015] (1m) [ACTIVE] [NO-KEY] 9π 26
+  m03-pyq-improvement2015-q31b p 6 [Improvement 2015] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-improvement2015-q31c p 6 [Improvement 2015] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2015-q32a p 6 [March 2015] (?m) [ACTIVE] [KEY:m03-key-march2015-q32a (0.674)] Which one of the following values of sinx is incorrect?
+  m03-pyq-march2015-q32i p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 0
+  m03-pyq-march2015-q32ii p 6 [March 2015] (?m) [ACTIVE] [KEY:m03-key-march2015-q32b (0.533)] 1 2
+  m03-pyq-march2015-q32iii p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 3
+  m03-pyq-march2015-q32iv p 6 [March 2015] (1m) [ACTIVE] [NO-KEY] 1
+  m03-pyq-march2015-q32b p 6 [March 2015] (2m) [ACTIVE] [NO-KEY] Prove that cos( π 4 + x) + cos( π 4 -x) = √2 cosx
+  m03-pyq-march2015-q32c p 6 [March 2015] (1m) [DELETED] [NO-KEY] Deleted. OR a) sin2 250 =……….. i) 1 √2 ii) √3 2 iii) - 1 √2 iv) 1 2 b) Deleted. c) Deleted.
+  m03-pyq-improvement2014-q33a p 6 [Improvement 2014] (1m) [ACTIVE] [KEY:m03-key-improvement2014-q33a (0.79)] 2π 3 radians = …………degree.
+  m03-pyq-improvement2014-q33b p 6 [Improvement 2014] (1m) [ACTIVE] [KEY:m03-key-improvement2014-q33b (0.912)] cos(2π-x) = ……….
+  m03-pyq-improvement2014-q33c p 6 [Improvement 2014] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2014-q34a p 6 [March 2014] (1m) [ACTIVE] [KEY:m03-key-march2014-q34a (0.957)] The value of sin(π-x) =………
+  m03-pyq-march2014-q34b p 7 [March 2014] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2014-q34c p 7 [March 2014] (3m) [ACTIVE] [KEY:m03-key-march2014-q34c (0.786)] Prove that cos4x+cos3x+cos2x sin4x+sin3x+sin2x= cot3 x
+  m03-pyq-improvement2013-q35a p 7 [Improvement 2013] (2m) [ACTIVE] [KEY:m03-key-improvement2013-q35a (0.79)] tan1 50 = 2 -√3
+  m03-pyq-improvement2013-q35b p 7 [Improvement 2013] (1m) [ACTIVE] [KEY:m03-key-improvement2013-q35b (0.924)] tan1 50 + cot1 50 = 4
+  m03-pyq-improvement2013-q36 p 7 [Improvement 2013] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2013-q37 p 7 [March 2013] (3m) [ACTIVE] [KEY:m03-key-march2013-q37 (0.855)] Prove that sin5x+sin3x cos5x+cos3x= tan4 x
+  m03-pyq-march2013-q38 p 7 [March 2013] (2m) [ACTIVE] [KEY:m03-key-march2013-q38 (0.86)] Prove that tan(π 4+x) tan(π 4-x) = ( 1+tanx 1-tanx) 2
+  m03-pyq-improvement2012-q39 p 7 [Improvement 2012] (3m) [ACTIVE] [KEY:m03-key-improvement2012-q39 (0.79)] Show that tanxtan2 xtan3 x= tan3 x-tan2 x-tanx
+  m03-pyq-improvement2012-q40 p 7 [Improvement 2012] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2012-q41a p 7 [March 2012] (1m) [ACTIVE] [KEY:m03-key-march2012-q41a (0.781)] Evaluate tan( 13π 6 )
+  m03-pyq-march2012-q41b p 7 [March 2012] (2m) [ACTIVE] [KEY:m03-key-march2012-q41b (0.953)] If tanx= 1 2 andxis in the third quadrant, find sinx and cosx.
+  m03-pyq-march2012-q42 p 7 [March 2012] (3m) [ACTIVE] [KEY:m03-key-march2012-q42 (0.838)] Prove that cos3x+cos7x-cos2x sin7x-sin3x-sin2x= cot2x
+  m03-pyq-improvement2011-q43a p 7 [Improvement 2011] (1m) [ACTIVE] [KEY:m03-key-improvement2011-q43a (0.987)] Choose the possible values of cosecx from the bracket. [ -3 5 , 3 5 , 5 3 , -5 3 ]
+  m03-pyq-improvement2011-q43b p 7 [Improvement 2011] (2m) [ACTIVE] [KEY:m03-key-improvement2011-q43b (0.954)] Evaluate tanxand secx for the x in part (a).
+  m03-pyq-improvement2011-q44 p 7 [Improvement 2011] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-march2011-q45i p 8 [March 2011] (1m) [ACTIVE] [KEY:m03-key-march2011-q45i (0.778)] Find the value of sin( 31π 3 )
+  m03-pyq-march2011-q45ii p 8 [March 2011] (?m) [DELETED] [NO-KEY] Deleted
+  m03-pyq-march2011-q45iii p 8 [March 2011] (3m) [ACTIVE] [KEY:m03-key-march2011-q45iii (0.78)] Show that (cosx+ cosy)2 + (sinx+ siny)2 = 4cos2 ( x-y 2 )
+  m03-pyq-improvement2010-q46a p 8 [Improvement 2010] (1m) [ACTIVE] [KEY:m03-key-improvement2010-q46a (0.853)] Expand cos(x+ y)and hence prove cos2 x= 1 -2 sin2 x.
+  m03-pyq-improvement2010-q46b p 8 [Improvement 2010] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-improvement2010-q47 p 8 [Improvement 2010] (3m) [ACTIVE] [KEY:m03-key-improvement2010-q47 (0.732)] Show that cos8A.cos5A-cos12A.cos9A Sin8A.cos5A+cos12A.sin9A= tan4 A
+  m03-pyq-march2010-q48i p 8 [March 2010] (1m) [ACTIVE] [KEY:m03-key-march2010-q48i (0.775)] Find the degree measure corresponding to 11 14 radians (Useπ= 22 7 )
+  m03-pyq-march2010-q48ii p 8 [March 2010] (2m) [ACTIVE] [KEY:m03-key-march2010-q48ii (0.779)] If Cosx= - 1 2 , xlies in the third quadrant, find sinxand tanx
+  m03-pyq-march2010-q49 p 8 [March 2010] (3m) [ACTIVE] [KEY:m03-key-march2010-q49 (0.847)] Prove that sin5x+sin3x cos5x+cos3x= tan4x
+  m03-pyq-improvement2009-q50i p 8 [Improvement 2009] (1m) [ACTIVE] [KEY:m03-key-improvement2009-q50i (0.804)] Convert 31 3 π radian in to degree measure.
+  m03-pyq-improvement2009-q50ii p 8 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] Find the value of sin 31π 3
+  m03-pyq-improvement2009-q50iii p 8 [Improvement 2009] (?m) [DELETED] [NO-KEY] Deleted.
+  m03-pyq-improvement2009-q51 p 8 [Improvement 2009] (4m) [ACTIVE] [KEY:m03-key-improvement2009-q51 (0.767)] Prove that sin5x-2 sin3x+sinx cos5x-cosx = tanx
+  m03-pyq-march2009-q52a p 8 [March 2009] (1m) [ACTIVE] [KEY:m03-key-march2009-q52a (0.718)] Convert 20040′ into radian measure.
+  m03-pyq-march2009-q52b p 8 [March 2009] (1m) [ACTIVE] [KEY:m03-key-march2009-q52b (0.74)] If sinx= 12 13and x is an acute angle, find the value of cos2 x.
+  m03-pyq-march2009-q52c p 8 [March 2009] (2m) [ACTIVE] [KEY:m03-key-march2009-q52c (0.878)] Show that: sin(400 + x)cos(100 + x) -cos(400 + x) sin(100 + x) = 1 2
+  m03-pyq-march2009-q53 p 8 [March 2009] (4m) [ACTIVE] [KEY:m03-key-march2009-q53 (0.961)] If x+ y= π 4, then prove that (1 + tanx)(1 + tany) = 2 and hence deduce tan π 8.
+  m03-pyq-march2008-q54i p 8 [March 2008] (2m) [ACTIVE] [KEY:m03-key-march2008-q54i (0.865)] Prove that sinx 1+cosx= tan x 2
+  m03-pyq-march2008-q54ii p 9 [March 2008] (2m) [ACTIVE] [KEY:m03-key-march2008-q54ii (0.936)] Find the domain and range of f(x) = Cos2x.
+  m03-pyq-march2008-q55i p 9 [March 2008] (2m) [ACTIVE] [KEY:m03-key-march2008-q55i (0.753)] Calculate cos750andcos150using the values of cos45and cos30
+  m03-pyq-march2008-q55ii p 9 [March 2008] (3m) [ACTIVE] [KEY:m03-key-march2008-q55ii (0.825)] Draw the graph of f(x) = sin2x
+CHAPTER 04 Complex Numbers and Quadratic Equations — Q=27 parts=67 (active=44, deleted=23), keyParts=56, matched=34, unmatchedPyq=10
+  m04-pyq-march2026-q01a p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] If z= -1 + i√2 is a complex number in the second quadrant, then the quadrant in which 1 z lies 
+  m04-pyq-march2026-q01b p 1 [March 2026] (?m) [ACTIVE] [NO-KEY] If z= 1+i 1-i then
+  m04-pyq-march2026-q01i p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] find |z|
+  m04-pyq-march2026-q01ii p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Mark the complex number in the Argand plane.
+  m04-pyq-march2025-q02 p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Find the multiplicative inverse of the complex number z= 3 -i4.
+  m04-pyq-march2025-q03 p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Express the complex number 1+i 1-i in x+ iy form.
+  m04-pyq-march2024-q04 p 1 [March 2024] (2m) [ACTIVE] [KEY:m04-key-march2024-q01 (0.634)] Express (1 -i)6 in x+ iy form.
+  m04-pyq-march2024-q05 p 1 [March 2024] (2m) [ACTIVE] [KEY:m04-key-march2024-q02 (0.817)] Find the coordinates that represent the complex number 1-i 1+i in the argand plane.
+  m04-pyq-improvement2023-q06 p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m04-key-improvement2023-q03i (0.825)] The value of i+ i2 + i3 = ………
+  m04-pyq-improvement2023-q07 p 2 [Improvement 2023] (3m) [ACTIVE] [KEY:m04-key-improvement2023-q04ii (0.733)] If z1 = 2 + i and z2 = 1 + i, then express Z1.Z2 Z2 in a + ib form.
+  m04-pyq-march2023-q08i p 2 [March 2023] (1m) [ACTIVE] [KEY:m04-key-march2023-q05i (0.588)] i-35 = ……..
+  m04-pyq-march2023-q08ii p 2 [March 2023] (3m) [ACTIVE] [KEY:m04-key-march2023-q05ii (0.831)] Find the multiplicative inverse and conjugate of 1+i 1-i
+  m04-pyq-improvement2022-q09a p 2 [Improvement 2022] (2m) [ACTIVE] [KEY:m04-key-improvement2022-q06a (0.882)] Find the multiplicative invers of z.
+  m04-pyq-improvement2022-q09b p 2 [Improvement 2022] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-improvement2022-q09c p 2 [Improvement 2022] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-improvement2022-q10a p 2 [Improvement 2022] (1m) [ACTIVE] [KEY:m04-key-improvement2022-q07a (0.883)] Value of i4is ……...
+  m04-pyq-improvement2022-q10b p 2 [Improvement 2022] (2m) [ACTIVE] [KEY:m04-key-improvement2022-q07b (0.856)] Express the complex number i39 in the form a+ ib form.
+  m04-pyq-improvement2022-q10c p 2 [Improvement 2022] (1m) [ACTIVE] [KEY:m04-key-improvement2022-q07c (0.921)] Write the conjugate number 3 + 4i
+  m04-pyq-improvement2022-q11a p 2 [Improvement 2022] (2m) [ACTIVE] [KEY:m04-key-improvement2022-q08a (0.931)] Express the multiplicative inverse of the complex number (1 + i) in (a+ ib) form.
+  m04-pyq-improvement2022-q11b p 2 [Improvement 2022] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2021-q12i p 2 [March 2021] (1m) [ACTIVE] [KEY:m04-key-march2021-q09a (0.891)] Which of the following is the value of i9? a) -i b) i c) -1 d) 1
+  m04-pyq-march2021-q12ii p 2 [March 2021] (2m) [ACTIVE] [KEY:m04-key-march2021-q09b (0.788)] Express the complex number 3(7 + i7) + i(7 + i7) in a+ ib form.
+  m04-pyq-improvement2020-q13 p 2 [Improvement 2020] (2m) [ACTIVE] [KEY:m04-key-improvement2020-q10a (0.755)] Write the complex number z= 1+i 1-i in a+ ib form how that (a2 + b2)(c2 + d2)(e2 + f2) = A2 + B
+  m04-pyq-improvement2019-q14a p 3 [Improvement 2019] (2m) [ACTIVE] [KEY:m04-key-improvement2019-q11a (0.752)] If (a+ ib)(c+ id)(e+ if) = A+ iB, show that (a2 + b2)(c2 + d2)(e2 + f2) = A2 + B2.
+  m04-pyq-improvement2019-q14b p 3 [Improvement 2019] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2019-q15a p 3 [March 2019] (2m) [ACTIVE] [NO-KEY] Express z in a+ ib form
+  m04-pyq-march2019-q15b p 3 [March 2019] (1m) [ACTIVE] [NO-KEY] Find z̅.
+  m04-pyq-march2019-q15c p 3 [March 2019] (1m) [ACTIVE] [NO-KEY] Verify that (z̅)2 = 2z.
+  m04-pyq-march2018-q16a p 3 [March 2018] (1m) [ACTIVE] [NO-KEY] The multiplicative inverse of the complex number 3 + 4i=. . . ..
+  m04-pyq-march2018-q16b p 3 [March 2018] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2018-q16c p 3 [March 2018] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2017-q17a p 3 [March 2017] (?m) [ACTIVE] [KEY:m04-key-march2017-q12a (0.764)] i18 =……….
+  m04-pyq-march2017-q17i p 3 [March 2017] (?m) [ACTIVE] [KEY:m04-key-march2017-q12i (1.0)] 1
+  m04-pyq-march2017-q17ii p 3 [March 2017] (?m) [ACTIVE] [KEY:m04-key-march2017-q12ii (1.0)] 0
+  m04-pyq-march2017-q17iii p 3 [March 2017] (?m) [ACTIVE] [KEY:m04-key-march2017-q12iii (1.0)] -1
+  m04-pyq-march2017-q17iv p 3 [March 2017] (1m) [ACTIVE] [KEY:m04-key-march2017-q12iv (0.542)] i
+  m04-pyq-march2017-q17b p 3 [March 2017] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2017-q17c p 3 [March 2017] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-improvement2016-q18a p 3 [Improvement 2016] (1m) [ACTIVE] [KEY:m04-key-improvement2016-q13a (0.915)] Write the real and imaginary parts of the complex number -3 + √-7.
+  m04-pyq-improvement2016-q18b p 3 [Improvement 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-improvement2016-q18c p 3 [Improvement 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2016-q19a p 4 [March 2016] (?m) [ACTIVE] [KEY:m04-key-march2016-q14a (1.0)] Which one of the following is the real part and imaginary parts of the complex number: ( 1+i 1-
+  m04-pyq-march2016-q19i p 4 [March 2016] (?m) [ACTIVE] [KEY:m04-key-march2016-q14i (1.0)] 0 and 1
+  m04-pyq-march2016-q19ii p 4 [March 2016] (?m) [ACTIVE] [KEY:m04-key-march2016-q14ii (1.0)] 0 and 2
+  m04-pyq-march2016-q19iii p 4 [March 2016] (?m) [ACTIVE] [KEY:m04-key-march2016-q14iii (1.0)] 3 and 2
+  m04-pyq-march2016-q19iv p 4 [March 2016] (1m) [ACTIVE] [KEY:m04-key-march2016-q14iv (0.568)] 0 and 4
+  m04-pyq-march2016-q19b p 4 [March 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2016-q19c p 4 [March 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-improvement2015-q20a p 4 [Improvement 2015] (1m) [ACTIVE] [KEY:m04-key-improvement2015-q15a (0.743)] What is i-35?
+  m04-pyq-improvement2015-q20b p 4 [Improvement 2015] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-improvement2015-q20c p 4 [Improvement 2015] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-september2013-q21a p 4 [September 2013] (2m) [ACTIVE] [KEY:m04-key-september2013-q16a (0.833)] Express 1+i 1-i in the form a+ib.
+  m04-pyq-september2013-q21b p 4 [September 2013] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-september2012-q22i p 4 [September 2012] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-september2012-q22ii p 4 [September 2012] (3m) [ACTIVE] [KEY:m04-key-september2012-q17ii (0.725)] Express 2+i 2-i in the form a+ ib.
+  m04-pyq-march2012-q23a p 5 [March 2012] (2m) [ACTIVE] [KEY:m04-key-march2012-q20a (0.758)] Express Z in the form a+ ib.
+  m04-pyq-march2012-q23b p 5 [March 2012] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2011-q24a p 5 [March 2011] (2m) [ACTIVE] [KEY:m04-key-march2011-q22a (0.771)] Express Z in the form a+ ib.
+  m04-pyq-march2011-q24b p 5 [March 2011] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2010-q25i p 5 [March 2010] (2m) [ACTIVE] [KEY:m04-key-march2010-q23i (0.791)] Express the complex number z= 5+i 2+3i in the forma+ ib
+  m04-pyq-march2010-q25ii p 5 [March 2010] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-august2009-q26i p 5 [August 2009] (2m) [ACTIVE] [KEY:m04-key-august2009-q24i (0.725)] Express the complex number 3-√-16 1-√-9 in the form a+ ib.
+  m04-pyq-august2009-q26ii p 5 [August 2009] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-august2009-q26iii p 5 [August 2009] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2009-q27a p 5 [March 2009] (2m) [ACTIVE] [KEY:m04-key-march2009-q25a (0.7)] Express the complex number 2-i (1-i)(1+2i) in the forma+ ib.
+  m04-pyq-march2009-q27b p 5 [March 2009] (?m) [DELETED] [NO-KEY] Deleted.
+  m04-pyq-march2009-q27c p 5 [March 2009] (?m) [DELETED] [NO-KEY] Deleted.
+CHAPTER 05 Linear Inequalities — Q=32 parts=45 (active=42, deleted=3), keyParts=0, matched=0, unmatchedPyq=42
+  m05-pyq-march2026-q01a p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] Solve the inequality x 3 > x 2 + 1; x∈R, the real numbers
+  m05-pyq-march2026-q01b p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Hence, find the greatest integer value, [x] obtained in part (a).
+  m05-pyq-march2025-q02i p 1 [March 2025] (3m) [ACTIVE] [NO-KEY] Solve the inequality 2x-1 3 ≤ 3x-2 4
+  m05-pyq-march2025-q02ii p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Represent the solution in real line.
+  m05-pyq-march2024-q03i p 1 [March 2024] (2m) [ACTIVE] [NO-KEY] Solve the inequality x + x 2 + x 3 ≤10 + x 6
+  m05-pyq-march2024-q04ii p 1 [March 2024] (1m) [ACTIVE] [NO-KEY] Mark the solution in a number line.
+  m05-pyq-improvement2023-q05i p 1 [Improvement 2023] (?m) [ACTIVE] [NO-KEY] The solution of 5x -3 < 3x + 1, x ∈R A) (2, +∞) B) (-2, +∞) C) (-∞, -2) D) (-∞, 2)
+  m05-pyq-improvement2023-q05ii p 1 [Improvement 2023] (2m) [ACTIVE] [NO-KEY] Solve 3(x-2) 5 ≥ 5(2-x) 3
+  m05-pyq-march2023-q06 p 1 [March 2023] (3m) [ACTIVE] [NO-KEY] Solve: 3(1 -x) < 2(x + 4). Also represent the solutions on number line.
+  m05-pyq-improvement2022-q07a p 2 [Improvement 2022] (2m) [ACTIVE] [NO-KEY] Solve 4x+ 3 < 6x+ 7
+  m05-pyq-improvement2022-q07b p 2 [Improvement 2022] (?m) [DELETED] [NO-KEY] Deleted.
+  m05-pyq-march2022-q08i p 2 [March 2022] (2m) [ACTIVE] [NO-KEY] Solve the inequality 3(x-2) 5 ≤ 5(2-x) 3
+  m05-pyq-march2022-q08ii p 2 [March 2022] (?m) [DELETED] [NO-KEY] Deleted.
+  m05-pyq-march2021-q09i p 2 [March 2021] (1m) [ACTIVE] [NO-KEY] Represent the inequality x> -3 on a number line.
+  m05-pyq-march2021-q09ii p 2 [March 2021] (2m) [ACTIVE] [NO-KEY] Solve the inequality 2(2x+ 3) -10 < 6(x-2)
+  m05-pyq-improvement2020-q10i p 2 [Improvement 2020] (1m) [ACTIVE] [NO-KEY] Which of the following is the solution of the inequality 4x+ 3 < 5x+ 7? a. (-∞, -4] b. (-∞, 4) 
+  m05-pyq-improvement2020-q10ii p 2 [Improvement 2020] (?m) [DELETED] [NO-KEY] Deleted.
+  m05-pyq-improvement2019-q11 p 2 [Improvement 2019] (3m) [ACTIVE] [NO-KEY] To receive A grade in a course, one must obtain an average of 90 marks or more in five examinat
+  m05-pyq-march2019-q12a p 2 [March 2019] (2m) [ACTIVE] [NO-KEY] Solve 3(x-2) 5 ≤ 5(2-x) 3
+  m05-pyq-improvement2018-q13 p 2 [Improvement 2018] (3m) [ACTIVE] [NO-KEY] Solve the inequality: x 2 ≥ 5x-2 3 - 7x-3 5
+  m05-pyq-march2018-q14a p 3 [March 2018] (3m) [ACTIVE] [NO-KEY] Solve the inequality: 2x-1 3 ≥ 3x-2 4 - 2-x 5
+  m05-pyq-march2018-q14b p 3 [March 2018] (1m) [ACTIVE] [NO-KEY] Represent the solution on a number line.
+  m05-pyq-improvement2017-q15a p 3 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] Solve 4x+ 3 < 5x+ 7
+  m05-pyq-improvement2017-q15b p 3 [Improvement 2017] (4m) [ACTIVE] [NO-KEY] Solve graphically the system of inequations: x+ 2y≤8; 2x+ y≤8; x≥0; y≥0
+  m05-pyq-march2017-q16 p 3 [March 2017] (2m) [ACTIVE] [NO-KEY] Solve the inequality: x 3 > x 2 + 1.
+  m05-pyq-improvement2016-q17a p 3 [Improvement 2016] (1m) [ACTIVE] [NO-KEY] Which among the following inequality represents the interval [2, ∞) i) x-3 ≥5, x∈R ii) 3x-3 ≥5,
+  m05-pyq-march2016-q18a p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] Which among the following is the interval corresponding to the inequality -2 < x≤3?
+  m05-pyq-march2016-q18i p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] [-2,3]
+  m05-pyq-march2016-q18ii p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] [-2, 3)
+  m05-pyq-march2016-q18iii p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] (-2, 3]
+  m05-pyq-march2016-q18iv p 3 [March 2016] (1m) [ACTIVE] [NO-KEY] (-2,3)
+  m05-pyq-improvement2015-q19 p 3 [Improvement 2015] (2m) [ACTIVE] [NO-KEY] Solve 7x+ 3 < 5x+ 9 and represent the solution on the number line.
+  m05-pyq-march2015-q20 p 3 [March 2015] (1m) [ACTIVE] [NO-KEY] The interval representing the solution of the inequality 3x-1 ≥5, x∈R is ………
+  m05-pyq-improvement2014-q21 p 3 [Improvement 2014] (1m) [ACTIVE] [NO-KEY] Represent the inequality x> -3 on a number line.
+  m05-pyq-march2014-q22 p 4 [March 2014] (2m) [ACTIVE] [NO-KEY] Solve 7x+ 3 < 5x+ 9 and represent the solution on the number line
+  m05-pyq-improvement2013-q23 p 4 [Improvement 2013] (2m) [ACTIVE] [NO-KEY] Raju obtained 70 and 60 marks in first two examinations. Find the minimum marks he should get i
+  m05-pyq-march2013-q24 p 4 [March 2013] (2m) [ACTIVE] [NO-KEY] Solve: 4x+ 3 < 3x+ 7. Represent the solution on the real line.
+  m05-pyq-improvement2012-q25 p 4 [Improvement 2012] (2m) [ACTIVE] [NO-KEY] Solve 4x-5y< 7, when x is a real number.
+  m05-pyq-march2012-q26 p 4 [March 2012] (2m) [ACTIVE] [NO-KEY] Solve the inequality 3(2 -x) ≥2(1 -x)
+  m05-pyq-improvement2011-q27 p 4 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] Solve the inequality: 1 ≤ 2x+3 5 ≤4
+  m05-pyq-march2011-q28 p 4 [March 2011] (2m) [ACTIVE] [NO-KEY] Solve the inequality: 2(2x+ 3) -10 < 6(x-2)
+  m05-pyq-improvement2010-q29 p 4 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] Arathi took 3 examinations in a year. The marks obtained by her in the second and third examina
+  m05-pyq-march2010-q30 p 4 [March 2010] (2m) [ACTIVE] [NO-KEY] Solve the inequality: 3(x-1) ≤2(x-3)
+  m05-pyq-improvement2009-q31 p 4 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] Solve the inequality: 3x-4 2 ≥ x+1 4 -1.
+  m05-pyq-march2009-q32 p 4 [March 2009] (2m) [ACTIVE] [NO-KEY] Solve the inequality: 2(2x+ 3) -10 < 6(x-2)when x is a real number.
+CHAPTER 06 Permutations and Combinations — Q=40 parts=124 (active=124, deleted=0), keyParts=45, matched=44, unmatchedPyq=80
+  m06-pyq-march2025-q01 p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Find the number of arrangements of the letters of the word 'MATHEMATICS'. How many of these sta
+  m06-pyq-march2025-q02i p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] nCr =……….. a) n! r!
+  m06-pyq-march2025-q02b p 1 [March 2025] (?m) [ACTIVE] [NO-KEY] n! r!(n-r)!
+  m06-pyq-march2025-q02c p 1 [March 2025] (?m) [ACTIVE] [NO-KEY] n! (n-r)!
+  m06-pyq-march2025-q02d p 1 [March 2025] (?m) [ACTIVE] [NO-KEY] (n-r)! r!
+  m06-pyq-march2025-q02ii p 1 [March 2025] (3m) [ACTIVE] [NO-KEY] In how many ways can one select a cricket team of eleven from 17 players in which only 5 player
+  m06-pyq-march2024-q03i p 1 [March 2024] (1m) [ACTIVE] [KEY:m06-key-march2024-q02i (0.694)] nCr = ………. A) n(n-1)! r! B) n! r!(n-r)! C) n! r!(n-r)! D) n! r!
+  m06-pyq-march2024-q03ii p 1 [March 2024] (2m) [ACTIVE] [KEY:m06-key-march2024-q01ii (0.916)] In how many ways a committee consisting of 3 men and 2 women, can be chosen from 7 men and 5 wo
+  m06-pyq-march2024-q04i p 1 [March 2024] (2m) [ACTIVE] [KEY:m06-key-march2024-q01i (0.59)] If npr = 840 and nCr = 35,then find the value of r.
+  m06-pyq-march2024-q04ii p 1 [March 2024] (2m) [ACTIVE] [KEY:m06-key-march2024-q02ii (0.903)] Find the number of permutations of the letters of the word ATTITTUDE.
+  m06-pyq-improvement2023-q05i p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m06-key-improvement2023-q03i (0.686)] nPr = …… A) (n-r)! n! B) n! (n-r)! C) n! r!(n-r)! D) n! r!
+  m06-pyq-improvement2023-q05ii p 1 [Improvement 2023] (2m) [ACTIVE] [KEY:m06-key-improvement2023-q03ii (0.878)] Find 'n' if (n-1)P3: nP4 = 1: 9 `
+  m06-pyq-improvement2023-q06 p 1 [Improvement 2023] (4m) [ACTIVE] [KEY:m06-key-improvement2023-q04 (0.934)] A bag contains 6 red balls and 8 green balls. Determine the number of ways in which 4 red balls
+  m06-pyq-march2023-q07 p 1 [March 2023] (3m) [ACTIVE] [KEY:m06-key-march2023-q05 (0.845)] Find the number of arrangements of the letters of the word `INSTITUTE'. How many of them begin 
+  m06-pyq-march2023-q08i p 2 [March 2023] (1m) [ACTIVE] [KEY:m06-key-march2023-q06i (0.956)] In how many ways it can be done?
+  m06-pyq-march2023-q08ii p 2 [March 2023] (3m) [ACTIVE] [KEY:m06-key-march2023-q06ii (0.889)] In how many ways these 4 cards contain 2 red and 2 black?
+  m06-pyq-improvement2022-q09a p 2 [Improvement 2022] (1m) [ACTIVE] [KEY:m06-key-improvement2022-q07a (0.836)] If nC9 = nC8, find nC17
+  m06-pyq-improvement2022-q09b p 2 [Improvement 2022] (3m) [ACTIVE] [KEY:m06-key-improvement2022-q07b (0.929)] Find the number of arrangements of the letters of the word INDEPENDENCE, taken all at a time, w
+  m06-pyq-june2022-q10i p 2 [June 2022] (1m) [ACTIVE] [KEY:m06-key-june2022-q08i (0.848)] If nC9 = nC8, then n =……….
+  m06-pyq-june2022-q10ii p 2 [June 2022] (1m) [ACTIVE] [KEY:m06-key-june2022-q08ii (0.656)] nPr = ………..
+  m06-pyq-june2022-q10iii p 2 [June 2022] (2m) [ACTIVE] [KEY:m06-key-june2022-q08iii (0.896)] Find the number of permutations using all the letters of the word "MATHEMATICS".
+  m06-pyq-january2022-q11a p 2 [January 2022] (2m) [ACTIVE] [KEY:m06-key-january2022-q09a (0.931)] How many 3-digit numbers can be formed from the digits 1, 2, 3, 4, 5, assuming that repetition 
+  m06-pyq-january2022-q11b p 2 [January 2022] (2m) [ACTIVE] [KEY:m06-key-january2022-q09b (0.928)] A bag contains 5 black and 6 red balls. Determine the number of ways in which 2 black and 3 red
+  m06-pyq-january2022-q12a p 2 [January 2022] (2m) [ACTIVE] [KEY:m06-key-january2022-q10a (0.806)] Find n, if n-1P3 : nP4 =1: 9
+  m06-pyq-january2022-q12b p 2 [January 2022] (2m) [ACTIVE] [KEY:m06-key-january2022-q10b (0.878)] If 1 8! + 1 9! = x 10! , find x.
+  m06-pyq-september2021-q13i p 2 [September 2021] (?m) [ACTIVE] [KEY:m06-key-september2021-q11i (1.0)] If nC8 = nC2 then n is …………
+  m06-pyq-september2021-q13a p 2 [September 2021] (?m) [ACTIVE] [KEY:m06-key-september2021-q11a (1.0)] 6
+  m06-pyq-september2021-q13b p 2 [September 2021] (?m) [ACTIVE] [KEY:m06-key-september2021-q11b (1.0)] 16
+  m06-pyq-september2021-q13c p 2 [September 2021] (?m) [ACTIVE] [KEY:m06-key-september2021-q11c (1.0)] 1
+  m06-pyq-september2021-q13d p 2 [September 2021] (1m) [ACTIVE] [KEY:m06-key-september2021-q11d (0.579)] 10
+  m06-pyq-september2021-q13ii p 2 [September 2021] (3m) [ACTIVE] [KEY:m06-key-september2021-q11ii (0.881)] How many chords can be drawn through 21 points on a circle?
+  m06-pyq-september2021-q14i p 2 [September 2021] (2m) [ACTIVE] [KEY:m06-key-september2021-q12i (0.93)] How many 3-digit numbers can be formed using the digits 1, 2, 3, 4 and 5 assuming that the repe
+  m06-pyq-september2021-q14ii p 2 [September 2021] (2m) [ACTIVE] [KEY:m06-key-september2021-q12ii (0.889)] Find the number of permutations using all the letters of the word ALLAHABAD.
+  m06-pyq-december2020-q15a p 2 [December 2020] (1m) [ACTIVE] [KEY:m06-key-december2020-q13a (0.837)] Find the number of arrangements of the letters of the word 'INDEPENDENCE'.
+  m06-pyq-december2020-q15b p 2 [December 2020] (2m) [ACTIVE] [KEY:m06-key-december2020-q13b (0.737)] If nC8 = nC2, find nC3.
+  m06-pyq-december2020-q15c p 3 [December 2020] (1m) [ACTIVE] [KEY:m06-key-december2020-q13c (0.91)] How many triangles can be drawn by joining 10 points on a circle?
+  m06-pyq-march2020-q16a p 3 [March 2020] (2m) [ACTIVE] [KEY:m06-key-march2020-q14a (0.872)] Find the number of different 8 letter arrangement that can be made from the letters of the word
+  m06-pyq-march2020-q16b p 3 [March 2020] (1m) [ACTIVE] [KEY:m06-key-march2020-q14b (0.777)] Find the number of ways of choosing 4 cards from a pack of 52 playing cards. How many of these 
+  m06-pyq-march2020-q16ii p 3 [March 2020] (1m) [ACTIVE] [KEY:m06-key-march2020-q14c (0.548)] Four cards belong to different suits?
+  m06-pyq-march2020-q16iii p 3 [March 2020] (1m) [ACTIVE] [NO-KEY] Two cards red cards and two are black cards?
+  m06-pyq-improvement2019-q17 p 3 [Improvement 2019] (1m) [ACTIVE] [KEY:m06-key-improvement2019-q15a (0.934)] A set of parallel lines are intersected with another set of 3 parallel lines, then the number o
+  m06-pyq-improvement2019-q18a p 3 [Improvement 2019] (2m) [ACTIVE] [KEY:m06-key-improvement2019-q16a (0.876)] How many words with or without meaning each of 2 vowels and 4 consonants can be formed from the
+  m06-pyq-improvement2019-q18b p 3 [Improvement 2019] (2m) [ACTIVE] [KEY:m06-key-improvement2019-q16b (0.861)] Find the value of n, if (n-1)P3 : nP4 = 1:9 .
+  m06-pyq-march2019-q19a p 3 [March 2019] (2m) [ACTIVE] [KEY:m06-key-march2019-q17a (0.875)] How many different ways can the letters of the word be arranged?
+  m06-pyq-march2019-q19b p 3 [March 2019] (2m) [ACTIVE] [KEY:m06-key-march2019-q17b (0.841)] How many of these words have all vowels together?
+  m06-pyq-improvement2018-q20a p 3 [Improvement 2018] (1m) [ACTIVE] [KEY:m06-key-improvement2018-q18a (0.94)] Find the number of words with or without meaning, which can be made by using all the letters of
+  m06-pyq-improvement2018-q20b p 3 [Improvement 2018] (3m) [ACTIVE] [KEY:m06-key-improvement2018-q18b (0.785)] If the words are written as in a dictionary, what will be the 26th word?
+  m06-pyq-improvement2018-q20c p 3 [Improvement 2018] (2m) [ACTIVE] [KEY:m06-key-improvement2018-q18c (0.883)] A group consists of 4 girls and 7 boys. In how many ways, can a team of 5 members can be select
+  m06-pyq-march2018-q21a p 3 [March 2018] (2m) [ACTIVE] [KEY:m06-key-march2018-q19a (0.617)] Find n if; 12 × n-1P3 = 5 × n+1P3
+  m06-pyq-march2018-q21b p 4 [March 2018] (1m) [ACTIVE] [KEY:m06-key-march2018-q19b (0.749)] If n Pr= 840; nCr= 35, Find r.
+  m06-pyq-march2018-q21c p 4 [March 2018] (3m) [ACTIVE] [KEY:m06-key-march2018-q19c (0.925)] English alphabet has 5 vowels and 21 consonants. How many 4 letter words with two different vow
+  m06-pyq-improvement2017-q22a p 4 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] How many three-digit numbers can be formed by using the digits 1,2,3,4,5,6?
+  m06-pyq-improvement2017-q22b p 4 [Improvement 2017] (2m) [ACTIVE] [NO-KEY] Find the number of arrangements of the letters of the word INDEPENDENCE.
+  m06-pyq-improvement2017-q22c p 4 [Improvement 2017] (3m) [ACTIVE] [NO-KEY] In how many of these arrangements, do the vowels never occur together? OR a) nC2 = nC5 , then n
+  m06-pyq-march2017-q23a p 4 [March 2017] (?m) [ACTIVE] [NO-KEY] If 1 6! + 1 7! = x 8!, then x is ……………
+  m06-pyq-march2017-q23i p 4 [March 2017] (?m) [ACTIVE] [NO-KEY] 32
+  m06-pyq-march2017-q23ii p 4 [March 2017] (?m) [ACTIVE] [NO-KEY] 16
+  m06-pyq-march2017-q23iii p 4 [March 2017] (?m) [ACTIVE] [NO-KEY] 64
+  m06-pyq-march2017-q23iv p 4 [March 2017] (1m) [ACTIVE] [NO-KEY] 8
+  m06-pyq-march2017-q23b p 4 [March 2017] (2m) [ACTIVE] [NO-KEY] Given 5 flags of different colours, how many different signals can be generated if each single 
+  m06-pyq-march2017-q23c p 4 [March 2017] (3m) [ACTIVE] [NO-KEY] Find rif; 5Pr= 2. 6 Pr-1 OR a) If nC9 =nC8, then n=. . . . . . . . . . . . .. i) 9 ii) 8 iii) 1
+  m06-pyq-improvement2016-q22a p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] How many four-digit numbers can be formed using the digits 9,8,7,6,5,4, if no digits are repeat
+  m06-pyq-improvement2016-q22i p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 630
+  m06-pyq-improvement2016-q22ii p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 603
+  m06-pyq-improvement2016-q22iii p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 306
+  m06-pyq-improvement2016-q22iv p 5 [Improvement 2016] (1m) [ACTIVE] [NO-KEY] 360
+  m06-pyq-improvement2016-q22b p 5 [Improvement 2016] (2m) [ACTIVE] [NO-KEY] In how many ways a committee of 3 persons can be formed from a group of 2 mean and 3 women?
+  m06-pyq-improvement2016-q22c p 5 [Improvement 2016] (3m) [ACTIVE] [NO-KEY] Find the value ofn, if 2nC3 = 11 × nC3 OR a) 569C569 =. . . . . . . . . . .. b) If 2nC3: nC3 = 
+  m06-pyq-march2016-q23a p 5 [March 2016] (1m) [ACTIVE] [NO-KEY] Write the value of 7C5.
+  m06-pyq-march2016-q23b p 5 [March 2016] (2m) [ACTIVE] [NO-KEY] Find the value of n if 3.nP4 = 5 . (n-1)P4.
+  m06-pyq-march2016-q23c p 5 [March 2016] (3m) [ACTIVE] [NO-KEY] What is the number of ways of choosing four cards from a pack of 52 cards, provided all four ca
+  m06-pyq-improvement2015-q24a p 5 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] n P7 =. . . . . . . . . ..
+  m06-pyq-improvement2015-q24i p 5 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 7
+  m06-pyq-improvement2015-q24ii p 5 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 7!
+  m06-pyq-improvement2015-q24iii p 5 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 1
+  m06-pyq-improvement2015-q24iv p 5 [Improvement 2015] (1m) [ACTIVE] [NO-KEY] 77
+  m06-pyq-improvement2015-q24b p 5 [Improvement 2015] (2m) [ACTIVE] [NO-KEY] Find the number of words that can be formed from the letters of the word 'MALAYALAM'. How many 
+  m06-pyq-improvement2015-q24c p 5 [Improvement 2015] (3m) [ACTIVE] [NO-KEY] If 2nC3 = 11 nC3, find 'n'. OR a) nCr+nCr-1 =. . . . . . . . . .. i) nCr+1 ii) n+1Cr iii) n-1Cr
+  m06-pyq-march2015-q25a p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 0! 1!=…………..
+  m06-pyq-march2015-q25i p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 0
+  m06-pyq-march2015-q25ii p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 1
+  m06-pyq-march2015-q25iii p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 2
+  m06-pyq-march2015-q25iv p 6 [March 2015] (1m) [ACTIVE] [NO-KEY] 3
+  m06-pyq-march2015-q25b p 6 [March 2015] (2m) [ACTIVE] [NO-KEY] Find r, if 5 × 4Pr= 6 × 5Pr-1
+  m06-pyq-march2015-q25c p 6 [March 2015] (3m) [ACTIVE] [NO-KEY] Find the number of 8-letters arrangements that can be made from the letters of the word DAUGHTE
+  m06-pyq-improvement2014-q26a p 6 [Improvement 2014] (2m) [ACTIVE] [NO-KEY] Find the number of permutations of the letters of the world 'ALLAHABAD'.
+  m06-pyq-improvement2014-q26b p 6 [Improvement 2014] (3m) [ACTIVE] [NO-KEY] Find r, if 5Pr= 26Pr-1 OR a) If nC9 =nC8 find 'n' and nC17. b) How many chords can be drawn thr
+  m06-pyq-march2014-q27a p 6 [March 2014] (?m) [ACTIVE] [NO-KEY] In how many ways can the letters of the word, PERMUTATIONS be arranged if:
+  m06-pyq-march2014-q27i p 6 [March 2014] (2m) [ACTIVE] [NO-KEY] the words start with P and end with S?
+  m06-pyq-march2014-q27ii p 6 [March 2014] (2m) [ACTIVE] [NO-KEY] there are always 4 letters between P and S?
+  m06-pyq-march2014-q27b p 7 [March 2014] (2m) [ACTIVE] [NO-KEY] In how many ways can 5 girls and 3 boys be seated in a row so that no two boys are together.
+  m06-pyq-march2014-q27c p 7 [March 2014] (3m) [ACTIVE] [NO-KEY] How many chords can be drawn through 21 points? OR a) What is the minimum numbers of ways of ch
+  m06-pyq-improvement2013-q28a p 7 [Improvement 2013] (1m) [ACTIVE] [NO-KEY] The number of 3-digit numbers can be formed from the digits 1,2,3,4,5 assuming that repetition 
+  m06-pyq-improvement2013-q28b p 7 [Improvement 2013] (2m) [ACTIVE] [NO-KEY] If 1 6! + 1 7! = x 8! , findx.
+  m06-pyq-improvement2013-q28c p 7 [Improvement 2013] (3m) [ACTIVE] [NO-KEY] How many words, with or without meaning, can be formed using all the letters of the word 'FRIDA
+  m06-pyq-march2013-q29a p 7 [March 2013] (1m) [ACTIVE] [NO-KEY] Find the value of n such that 3nP4 = 5n-1P4, n> 4
+  m06-pyq-march2013-q29b p 7 [March 2013] (2m) [ACTIVE] [NO-KEY] In how many ways can 5 students be seated on a bench?
+  m06-pyq-march2013-q29c p 7 [March 2013] (?m) [ACTIVE] [NO-KEY] Find the number of different 8-letter arrangements that can be made from the letters of the wor
+  m06-pyq-march2013-q29i p 7 [March 2013] (1m) [ACTIVE] [NO-KEY] All vowels occur together.
+  m06-pyq-march2013-q29ii p 8 [March 2013] (3m) [ACTIVE] [NO-KEY] All vowels do not occur together. OR a) Determine if 2nC3 = 11.nC3 b) In how many ways can cric
+  m06-pyq-improvement2012-q30i p 8 [Improvement 2012] (2m) [ACTIVE] [NO-KEY] Find the value of nifnp5 = 42np3, n> 4.
+  m06-pyq-improvement2012-q30ii p 8 [Improvement 2012] (4m) [ACTIVE] [NO-KEY] How many words, with or without meaning, can be formed using all the letters of the word CHEMIS
+  m06-pyq-march2012-q31a p 8 [March 2012] (3m) [ACTIVE] [NO-KEY] Solve for the natural number n; 12 × P (n-1) 3
+  m06-pyq-march2012-q31b p 8 [March 2012] (1m) [ACTIVE] [NO-KEY] in how many ways can 7 athletes be chosen out of 12?
+  m06-pyq-march2012-q31c p 8 [March 2012] (2m) [ACTIVE] [NO-KEY] The English alphabet has 5 vowels and 21 consonants. How many words with two different vowels a
+  m06-pyq-improvement2011-q32a p 8 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] If the letters of the word EQUATION are arranged, find the number of arrangements in which no t
+  m06-pyq-improvement2011-q32b p 8 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] How many values of 'r' will satisfy 22Cr+2 = 22C2r-1?
+  m06-pyq-improvement2011-q32c p 9 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] In how many ways can a committee of 3 men and 2 women be formed form the group of 5 men and 4 w
+  m06-pyq-march2011-q33i p 9 [March 2011] (2m) [ACTIVE] [NO-KEY] Simplify P n4 P n-1 3.
+  m06-pyq-march2011-q33ii p 9 [March 2011] (2m) [ACTIVE] [NO-KEY] In how many different ways can the letters of the word HEXAGON be permuted?
+  m06-pyq-march2011-q33iii p 9 [March 2011] (2m) [ACTIVE] [NO-KEY] In how many ways can a term of 3 boys and 3 girls be selected from 5 boys and 4 girls? OR i) If
+  m06-pyq-improvement2010-q34a p 9 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] If 4Pr= 6 ×5 Pr-1find 'r'.
+  m06-pyq-improvement2010-q34b p 9 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] How many 3 digit numbers can be formed with the digit 0,1,2,3 and 4?
+  m06-pyq-improvement2010-q34c p 9 [Improvement 2010] (3m) [ACTIVE] [NO-KEY] In a Panchayath there are 10 Panchayath members. Ladies contested only in the 50% reserved cons
+  m06-pyq-march2010-q35i p10 [March 2010] (3m) [ACTIVE] [NO-KEY] Find the value of n such that P n 5 = 42 P n 3forn> 4
+  m06-pyq-march2010-q35ii p10 [March 2010] (?m) [ACTIVE] [NO-KEY] A committee of 3 persons is to be constituted from a group of 2 men and 3 women.
+  m06-pyq-march2010-q35a p10 [March 2010] (1m) [ACTIVE] [NO-KEY] In how many ways can this be done?
+  m06-pyq-march2010-q35b p10 [March 2010] (1m) [ACTIVE] [NO-KEY] How many of these committees would consist of 1 man and 2 women? OR i) If nC2:2nC1 = 3: 2, find
+  m06-pyq-improvement2009-q36i p10 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] Find 'r' if 5Pr=6 Pr-1. OR How many 4 digit numbers are there with distinct digits?
+  m06-pyq-improvement2009-q36ii p10 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] In how many ways can a team of 3 boys and 3 girls be selected from 5 boys and 4 girls? OR If 2n
+  m06-pyq-march2009-q37a p10 [March 2009] (2m) [ACTIVE] [NO-KEY] Find n if P n-1 3: P n 4 = 1: 9 OR Find r, if P 5 r= P 6 r-1
+  m06-pyq-march2009-q37b p10 [March 2009] (2m) [ACTIVE] [NO-KEY] A bag contains 5 black and 6 red balls. Determine the number of ways in which 2 black and 3 red
+  m06-pyq-february2008-q38i p10 [February 2008] (1m) [ACTIVE] [NO-KEY] 10C4+10C5 =. . . . . . . . ..
+  m06-pyq-february2008-q38ii p10 [February 2008] (3m) [ACTIVE] [NO-KEY] How many words can be made from the letters? in the word MONDAY without repetitions if 4 letter
+CHAPTER 07 Binomial Theorem — Q=28 parts=70 (active=66, deleted=4), keyParts=0, matched=0, unmatchedPyq=66
+  m07-pyq-march2026-q01 p 1 [March 2026] (4m) [ACTIVE] [NO-KEY] If (1 + px)n= 1 + 24x+ 26x2 + ⋯, where p is a constant, then find p and n. A) 49 B) 50 C) 51 D)
+  m07-pyq-march2025-q02i p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Number of terms in the expansion of (a+ b)n is a) n b) 2n c) 2n d) n+ 1
+  m07-pyq-march2025-q02ii p 1 [March 2025] (?m) [ACTIVE] [NO-KEY] Expand using Binomial theorem ( x 3 - 1
+  m07-pyq-march2025-q02x p 1 [March 2025] (3m) [ACTIVE] [NO-KEY] 5 .
+  m07-pyq-march2024-q03i p 1 [March 2024] (1m) [ACTIVE] [NO-KEY] Sum of all coefficients in the Binominal expansion of (1 + x)n is ………..
+  m07-pyq-march2024-q03ii p 1 [March 2024] (?m) [ACTIVE] [NO-KEY] Using Binomial theorem expand ( x 3 + 3
+  m07-pyq-march2024-q03x p 1 [March 2024] (2m) [ACTIVE] [NO-KEY] 4
+  m07-pyq-improvement2023-q04i p 1 [Improvement 2023] (2m) [ACTIVE] [NO-KEY] Expand (1 + x)4
+  m07-pyq-improvement2023-q04ii p 1 [Improvement 2023] (2m) [ACTIVE] [NO-KEY] Hence find (101)4
+  m07-pyq-march2023-q05i p 1 [March 2023] (1m) [ACTIVE] [NO-KEY] Number of terms in the expansion of (x - 1 4) 4
+  m07-pyq-march2023-q05ii p 1 [March 2023] (3m) [ACTIVE] [NO-KEY] write the expansion of (x - 1 4) 4
+  m07-pyq-improvement2022-q06a p 1 [Improvement 2022] (?m) [ACTIVE] [NO-KEY] Number of terms in the expansion of (x2 + 1
+  m07-pyq-improvement2022-q06x p 1 [Improvement 2022] (1m) [ACTIVE] [NO-KEY] 6 is ………
+  m07-pyq-improvement2022-q06b p 1 [Improvement 2022] (?m) [DELETED] [NO-KEY] Deleted
+  m07-pyq-march2022-q07a p 1 [March 2022] (?m) [ACTIVE] [NO-KEY] Consider the expansion of (x+ 9y)10. Find its
+  m07-pyq-march2022-q07i p 1 [March 2022] (1m) [ACTIVE] [NO-KEY] number of terms
+  m07-pyq-march2022-q07ii p 1 [March 2022] (?m) [DELETED] [NO-KEY] Deleted
+  m07-pyq-march2022-q07iii p 1 [March 2022] (?m) [DELETED] [NO-KEY] Deleted
+  m07-pyq-improvement2022-q08a p 2 [Improvement 2022] (2m) [ACTIVE] [NO-KEY] Find (a+ b)4 -(a-b)4.
+  m07-pyq-improvement2022-q08b p 2 [Improvement 2022] (1m) [ACTIVE] [NO-KEY] Hence evaluate: (√3 + √2) 4 -(√3 -√2) 4.
+  m07-pyq-march2021-q09 p 2 [March 2021] (3m) [ACTIVE] [NO-KEY] Using binomial theorem, expand (2x+ 3)5
+  m07-pyq-improvement2020-q10a p 2 [Improvement 2020] (?m) [ACTIVE] [NO-KEY] 2n
+  m07-pyq-improvement2020-q10b p 2 [Improvement 2020] (?m) [ACTIVE] [NO-KEY] 0
+  m07-pyq-improvement2020-q10c p 2 [Improvement 2020] (?m) [ACTIVE] [NO-KEY] 2n-1
+  m07-pyq-improvement2020-q10d p 2 [Improvement 2020] (1m) [ACTIVE] [NO-KEY] 2
+  m07-pyq-march2020-q11x p 2 [March 2020] (2m) [ACTIVE] [NO-KEY] 6
+  m07-pyq-improvement2019-q12a p 2 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] Number of terms in the expansion of (x2 -2x+ 1)20 = ………..
+  m07-pyq-improvement2019-q12b p 2 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] Let (1 + x)n= nC0 x + nC1 x2 + nC2 x3 + …. + nCn xn, the value of nC0 + nC1 + nC2 + …. + nCn =…
+  m07-pyq-march2019-q13a p 2 [March 2019] (2m) [ACTIVE] [NO-KEY] Find (a+ b)4 -(a-b)4.
+  m07-pyq-march2019-q13b p 2 [March 2019] (2m) [ACTIVE] [NO-KEY] Hence evaluate: (√3 + √2) 4 -(√3 -√2) 4.
+  m07-pyq-improvement2018-q14 p 2 [Improvement 2018] (3m) [ACTIVE] [NO-KEY] Show that 9n+1 -8n-9 is divisible by 64.
+  m07-pyq-march2018-q15x p 2 [March 2018] (2m) [ACTIVE] [NO-KEY] 4
+  m07-pyq-improvement2017-q16a p 2 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] The number of terms in the expansion of (x+ a)9 =. . . . . . .. i) 9 ii) 10 iii) 8 iv) 5
+  m07-pyq-improvement2017-q16b p 3 [Improvement 2017] (2m) [ACTIVE] [NO-KEY] Find (a+ b)4 -(a-b)4
+  m07-pyq-improvement2017-q16c p 3 [Improvement 2017] (2m) [ACTIVE] [NO-KEY] Hence evaluate
+  m07-pyq-march2017-q17x p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] 10
+  m07-pyq-march2017-q17a p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] The number of terms in the expansion is …….
+  m07-pyq-march2017-q17i p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] 10
+  m07-pyq-march2017-q17ii p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] 9
+  m07-pyq-march2017-q17iii p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] 11
+  m07-pyq-march2017-q17iv p 3 [March 2017] (1m) [ACTIVE] [NO-KEY] 12
+  m07-pyq-march2017-q17b p 3 [March 2017] (?m) [DELETED] [NO-KEY] Deleted
+  m07-pyq-improvement2016-q18a p 3 [Improvement 2016] (2m) [ACTIVE] [NO-KEY] Write the expansion of (a+ b)4
+  m07-pyq-improvement2016-q18b p 3 [Improvement 2016] (2m) [ACTIVE] [NO-KEY] Evaluate: (√5 + √6) 4 + (√5 -√6) 4
+  m07-pyq-march2016-q19i p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] 27√2
+  m07-pyq-march2016-q19ii p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] 27√3
+  m07-pyq-march2016-q19iii p 3 [March 2016] (?m) [ACTIVE] [NO-KEY] 72√2
+  m07-pyq-march2016-q19iv p 3 [March 2016] (1m) [ACTIVE] [NO-KEY] 27√3
+  m07-pyq-improvement2015-q20x p 3 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 20 is ……..
+  m07-pyq-improvement2015-q20i p 3 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 19
+  m07-pyq-improvement2015-q20ii p 3 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 20
+  m07-pyq-improvement2015-q20iii p 3 [Improvement 2015] (?m) [ACTIVE] [NO-KEY] 21
+  m07-pyq-improvement2015-q20iv p 3 [Improvement 2015] (1m) [ACTIVE] [NO-KEY] 22
+  m07-pyq-march2015-q21x p 3 [March 2015] (?m) [ACTIVE] [NO-KEY] 2n is …………...
+  m07-pyq-march2015-q21i p 3 [March 2015] (?m) [ACTIVE] [NO-KEY] n+ 1
+  m07-pyq-march2015-q21ii p 3 [March 2015] (?m) [ACTIVE] [NO-KEY] n
+  m07-pyq-march2015-q21iii p 3 [March 2015] (?m) [ACTIVE] [NO-KEY] 2n+ 1
+  m07-pyq-march2015-q21iv p 3 [March 2015] (1m) [ACTIVE] [NO-KEY] 2n+ 2
+  m07-pyq-improvement2014-q22 p 3 [Improvement 2014] (1m) [ACTIVE] [NO-KEY] Write the expansion of (a+ b)n, where nis any positive integer.
+  m07-pyq-march2014-q23 p 3 [March 2014] (1m) [ACTIVE] [NO-KEY] Write the number of terms in the expansion of (a-b)2n
+  m07-pyq-improvement2013-q24 p 3 [Improvement 2013] (1m) [ACTIVE] [NO-KEY] The number of terms in the expansion of ( x 3 + 9y) 10 is …………… ( ) ( ) 4 4 2 3 2 3 - - +
+  m07-pyq-march2013-q25x p 4 [March 2013] (1m) [ACTIVE] [NO-KEY] 14
+  m07-pyq-improvement2012-q26 p 4 [Improvement 2012] (4m) [ACTIVE] [NO-KEY] Find (x+ y)4 -(x-y)4. Hence evaluate: (√5 + √6) 4 -(√5 -√6) 4
+  m07-pyq-march2011-q27a p 4 [March 2011] (?m) [ACTIVE] [NO-KEY] 2n
+  m07-pyq-march2011-q27b p 4 [March 2011] (?m) [ACTIVE] [NO-KEY] n+1
+  m07-pyq-march2011-q27c p 4 [March 2011] (?m) [ACTIVE] [NO-KEY] 2n+1
+  m07-pyq-march2011-q27d p 4 [March 2011] (1m) [ACTIVE] [NO-KEY] 2n-1
+  m07-pyq-march2008-q28a p 4 [March 2008] (1m) [ACTIVE] [NO-KEY] Using binomial theorem, find the expansion of (1 + x)a
+  m07-pyq-march2008-q28b p 4 [March 2008] (?m) [ACTIVE] [NO-KEY] Obtain the expansion for (x2 + 2
+  m07-pyq-march2008-q28x p 4 [March 2008] (2m) [ACTIVE] [NO-KEY] 4 , where x≠0.
+CHAPTER 08 Sequences and Series — Q=32 parts=85 (active=59, deleted=26), keyParts=0, matched=0, unmatchedPyq=59
+  m08-pyq-march2026-q01i p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] 3rd and 6th term of a geometric progression are 1 and 1 27 respectively. Find the 8th term.
+  m08-pyq-march2026-q01ii p 1 [March 2026] (4m) [ACTIVE] [NO-KEY] How many terms of the sequence 1, 1 2 , 1 4 , 1 8 , … are needed to give the sum 1023 512 ?
+  m08-pyq-march2025-q02i p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] How many terms of the G.P. 3, 32, 33, … are needed to give the sum 120?
+  m08-pyq-march2025-q02ii p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] The 5th, 8th and 11th terms of a G.P. are p, q and r respectively. Show that p2 = qs.
+  m08-pyq-march2025-q02iii p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Find the sum to infinite terms of the G.P. 1, 1 2 , 1 4 , 1 8 , …
+  m08-pyq-march2024-q03i p 1 [March 2024] (2m) [ACTIVE] [NO-KEY] Which term of the G.P. 2, 8, 32, …. is 32768?
+  m08-pyq-march2024-q03ii p 1 [March 2024] (4m) [ACTIVE] [NO-KEY] The sum of first three terms of a G.P is 14 and sum of next three terms is 112. Find the common
+  m08-pyq-improvement2023-q04i p 1 [Improvement 2023] (1m) [ACTIVE] [NO-KEY] The common ratio of the G.P. 4, 8 3 , 16 9 … is A) 3/2 B) 4/3 C) 2/3 D) 3/4
+  m08-pyq-improvement2023-q04ii p 1 [Improvement 2023] (3m) [ACTIVE] [NO-KEY] The sum of some terms of a G.P is 315, whose first term and the common ratio are 5 and 2 respec
+  m08-pyq-march2023-q05 p 1 [March 2023] (4m) [ACTIVE] [NO-KEY] Insert 3 numbers between 1 and 256 so that the resulting sequence is a G.P
+  m08-pyq-improvement2022-q06i p 1 [Improvement 2022] (1m) [ACTIVE] [NO-KEY] The common ration of the G.P. 4, 8 3 , 16 9 , … is A) 3 2 B) 4 3 C) 2 3 D) 3 4
+  m08-pyq-improvement2022-q06ii p 1 [Improvement 2022] (3m) [ACTIVE] [NO-KEY] The sum of some terms of a GP is 315, whose first term and the common ratio are 5 and 2 respect
+  m08-pyq-march2022-q07i p 2 [March 2022] (2m) [ACTIVE] [NO-KEY] For what value of x, the numbers 4 3 , x, 3 4 are in Geometric progression?
+  m08-pyq-march2022-q07ii p 2 [March 2022] (2m) [ACTIVE] [NO-KEY] Find the nth term of the Geometric Progression: √3, 3, 3√3, …
+  m08-pyq-march2022-q08 p 2 [March 2022] (4m) [ACTIVE] [NO-KEY] Find the sum of the sequence: 8, 88, 888, … to n terms.
+  m08-pyq-improvement2021-q09a p 2 [Improvement 2021] (2m) [ACTIVE] [NO-KEY] Find the 10thand nth terms of the Geometric progression 5, 25, 125, …
+  m08-pyq-improvement2021-q09b p 2 [Improvement 2021] (4m) [ACTIVE] [NO-KEY] Find the sum of the sequence 7, 77, 777, … to n terms.
+  m08-pyq-march2021-q10 p 2 [March 2021] (?m) [DELETED] [NO-KEY] Deleted.
+  m08-pyq-march2021-q11i p 2 [March 2021] (2m) [ACTIVE] [NO-KEY] Find the 12th term of the geometric progression 5, 25, 125, .....
+  m08-pyq-march2021-q11ii p 2 [March 2021] (4m) [ACTIVE] [NO-KEY] Find the sum to n terms of the sequence 8, 88, 888, .....
+  m08-pyq-improvement2020-q12a p 2 [Improvement 2020] (1m) [ACTIVE] [NO-KEY] If the common ratio of a Geometric Progression is -1, then which of the following will be sum o
+  m08-pyq-improvement2020-q12b p 2 [Improvement 2020] (2m) [ACTIVE] [NO-KEY] Insert 4 numbers between 2 and 486 so that the resulting sequence is a Geometric Progression.
+  m08-pyq-improvement2019-q13 p 2 [Improvement 2019] (3m) [ACTIVE] [NO-KEY] The sum of the first three terms of a geometric progression is 6 and sum of the next three term
+  m08-pyq-march2019-q14 p 2 [March 2019] (3m) [ACTIVE] [NO-KEY] The sum of first three terms of a Geometric progression is 13 12 and their product is -1. Find 
+  m08-pyq-march2019-q15 p 3 [March 2019] (?m) [DELETED] [NO-KEY] DELETED
+  m08-pyq-improvement2018-q16a p 3 [Improvement 2018] (3m) [ACTIVE] [NO-KEY] How many terms of the GP, 3,3/2,3/4, … are needed to give the sum 3069 512 ?
+  m08-pyq-improvement2018-q16b p 3 [Improvement 2018] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2018-q16c p 3 [Improvement 2018] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2018-q17a p 3 [March 2018] (3m) [ACTIVE] [NO-KEY] Find the sum to n terms of the sequence 4+ 44 + 444 + …
+  m08-pyq-march2018-q17b p 3 [March 2018] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2018-q17c p 3 [March 2018] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2017-q18a p 3 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] The common ratio of the G.P. 5 2 , 5 4 , 5 8 , . .. is …………….
+  m08-pyq-improvement2017-q18b p 3 [Improvement 2017] (4m) [ACTIVE] [NO-KEY] Find the sum of n terms of the series 8 + 88 + 888 + …..
+  m08-pyq-march2017-q19a p 3 [March 2017] (?m) [DELETED] [NO-KEY] Deleted.
+  m08-pyq-march2017-q19b p 3 [March 2017] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2017-q19c p 3 [March 2017] (3m) [ACTIVE] [NO-KEY] Find the sum of n terms of the sequence 8, 88, 888, ... OR a) The 6th term of the G.P. 1 2 , 1 
+  m08-pyq-march2017-q19ii p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] 1 64
+  m08-pyq-march2017-q19iii p 3 [March 2017] (?m) [ACTIVE] [NO-KEY] 1 16
+  m08-pyq-march2017-q19iv p 3 [March 2017] (3m) [DELETED] [NO-KEY] 1 128 b) The sum of the first three terms of a G.P is 13 12 and their product is -1. Find the c
+  m08-pyq-improvement2016-q20a p 3 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] Which among the following represents the sequence whose nth term is n n+1 ?
+  m08-pyq-improvement2016-q20i p 3 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 1, 2, 3, 4, 5, 6
+  m08-pyq-improvement2016-q20ii p 3 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 2, 3, 4, 5, 6
+  m08-pyq-improvement2016-q20iii p 3 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 2, 3 2 , 4 3 , 5 4 , 6 5
+  m08-pyq-improvement2016-q20iv p 3 [Improvement 2016] (1m) [ACTIVE] [NO-KEY] 1 2 , 2 3 , 3 4 , 4 5 , 5 6
+  m08-pyq-improvement2016-q20b p 3 [Improvement 2016] (2m) [ACTIVE] [NO-KEY] Using progression, find the sum of first five terms of the series 1 + 2 3 + 4 9 +. ..
+  m08-pyq-improvement2016-q20c p 3 [Improvement 2016] (3m) [ACTIVE] [NO-KEY] Calculate: 0.6 + 0.66 + 0.666+. . . n terms.
+  m08-pyq-march2016-q21a p 4 [March 2016] (?m) [ACTIVE] [NO-KEY] Thenthterm of the G.P.5,25,125,… is…..
+  m08-pyq-march2016-q21i p 4 [March 2016] (?m) [ACTIVE] [NO-KEY] n5
+  m08-pyq-march2016-q21ii p 4 [March 2016] (?m) [ACTIVE] [NO-KEY] 5n
+  m08-pyq-march2016-q21iii p 4 [March 2016] (?m) [ACTIVE] [NO-KEY] (2n)5
+  m08-pyq-march2016-q21iv p 4 [March 2016] (1m) [ACTIVE] [NO-KEY] 52n
+  m08-pyq-march2016-q21b p 4 [March 2016] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2016-q21c p 4 [March 2016] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2015-q22a p 4 [Improvement 2015] (1m) [ACTIVE] [NO-KEY] Geometric mean of 16 and 4 is …….. i) 20 ii) 4 iii) 10 iv) 8
+  m08-pyq-improvement2015-q22b p 4 [Improvement 2015] (2m) [ACTIVE] [NO-KEY] Find the sum to n terms: 5 + 55 + 555 + ⋯
+  m08-pyq-improvement2015-q22c p 4 [Improvement 2015] (2m) [ACTIVE] [NO-KEY] Deleted OR a) Deleted b) Deleted c) The nth term of a G.P. 5, -5 2 , 5 4 , -5 8 , … is 5 1024. 
+  m08-pyq-march2015-q23a p 4 [March 2015] (1m) [ACTIVE] [NO-KEY] The 3rd term of the sequence whose nth term is ( 3 2) n+1 is ……. i) 9 4
+  m08-pyq-march2015-q23ii p 4 [March 2015] (?m) [ACTIVE] [NO-KEY] 3 2 iii 18 3
+  m08-pyq-march2015-q23iv p 4 [March 2015] (?m) [ACTIVE] [NO-KEY] 81 16
+  m08-pyq-march2015-q23b p 4 [March 2015] (2m) [ACTIVE] [NO-KEY] Interest three numbers between 1 and 256 so that the resulting sequence is a G.P.
+  m08-pyq-march2015-q23c p 4 [March 2015] (?m) [DELETED] [NO-KEY] Deleted OR a) Deleted b) Deleted c) Deleted.
+  m08-pyq-improvement2014-q24a p 4 [Improvement 2014] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2014-q24b p 4 [Improvement 2014] (3m) [ACTIVE] [NO-KEY] Deleted OR a) Deleted b) Find the sum to n-terms of the sequence: 7, 77, 777, 7777, ...
+  m08-pyq-march2014-q25a p 5 [March 2014] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2014-q25b p 5 [March 2014] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2013-q26a p 5 [Improvement 2013] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2013-q26b p 5 [Improvement 2013] (3m) [ACTIVE] [NO-KEY] The sum of first 3 terms of a Geometric progression is 39 10 and their product is 1. Find the t
+  m08-pyq-march2013-q27a p 5 [March 2013] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2013-q27b p 5 [March 2013] (2m) [ACTIVE] [NO-KEY] Find 7 + 77 + 777 + 7777 + ⋯ to n terms.
+  m08-pyq-march2013-q27c p 5 [March 2013] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2012-q28a p 5 [March 2012] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2012-q28b p 5 [March 2012] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2012-q28c p 5 [March 2012] (3m) [ACTIVE] [NO-KEY] Find the sum of first 10 terms of a G.P, whose 3rd term is 12 and 8th term is 384.
+  m08-pyq-march2011-q29a p 5 [March 2011] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2011-q29b p 5 [March 2011] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2011-q29c p 5 [March 2011] (3m) [ACTIVE] [NO-KEY] The sum of first three terms of a G.P. is 39 10 and their product is 1. Find the common ratio a
+  m08-pyq-improvement2010-q30a p 5 [Improvement 2010] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2010-q30b p 5 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] If 3rd, 8th and 13th terms of a G.P. are x, y, z respectively, prove that x, y, z are in G.P.
+  m08-pyq-improvement2010-q30c p 5 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] Prove that x, y, z in the above satisfies the equation y10 (xz)5 = 1
+  m08-pyq-improvement2009-q31a p 6 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] If the nth term of a sequence is n(n2+5) 4 , then find its first two terms.
+  m08-pyq-improvement2009-q31b p 6 [Improvement 2009] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-improvement2009-q31c p 6 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] Find the 10th term of a G.P., whose 3rd term is 24 and 6th term is 192.
+  m08-pyq-march2009-q32a p 6 [March 2009] (1m) [ACTIVE] [NO-KEY] Find the value of x in which the number -2 7 , x, -7 2 are in G.P.
+  m08-pyq-march2009-q32b p 6 [March 2009] (?m) [DELETED] [NO-KEY] Deleted
+  m08-pyq-march2009-q32c p 6 [March 2009] (?m) [DELETED] [NO-KEY] Deleted
+CHAPTER 09 Straight Lines — Q=49 parts=137 (active=135, deleted=2), keyParts=0, matched=0, unmatchedPyq=135
+  m09-pyq-march2026-q01i p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] The distance between the lines 3x+ 4y= 7 and 3x+ 4y= 2 is k. Find the value of k.
+  m09-pyq-march2026-q01ii p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] Find the equation of a line through the points (0, 2) making an angle 2π 3 with positive direct
+  m09-pyq-march2026-q02 p 1 [March 2026] (4m) [ACTIVE] [NO-KEY] Find the equation of the perpendicular bisector of the line segment joining the points A(2,3) a
+  m09-pyq-march2025-q03i p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] The equation of x-axis is a) x = k b) x = 0 c) y = k d) y = 0
+  m09-pyq-march2025-q03ii p 1 [March 2025] (3m) [ACTIVE] [NO-KEY] Find the equation of the line through (2, 3) and perpendicular to the line through (2, 5) and (
+  m09-pyq-march2025-q03iii p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Find the distance of the point (2, -1) from the line 4x - 3y - 1 = 0.
+  m09-pyq-march2024-q04i p 1 [March 2024] (2m) [ACTIVE] [NO-KEY] Find the equation of the line passing through A and parallel to the given line L1.
+  m09-pyq-march2024-q04ii p 1 [March 2024] (1m) [ACTIVE] [NO-KEY] Find the distance from the origin to the given line L1.
+  m09-pyq-march2024-q05i p 1 [March 2024] (2m) [ACTIVE] [NO-KEY] Find the equation of the line representing the side PQ.
+  m09-pyq-march2024-q05ii p 1 [March 2024] (2m) [ACTIVE] [NO-KEY] Find the equation of the line through R and perpendicular to the side PQ.
+  m09-pyq-improvement2023-q06i p 1 [Improvement 2023] (1m) [ACTIVE] [NO-KEY] Find the slope of line joining the points A and B.
+  m09-pyq-improvement2023-q06ii p 1 [Improvement 2023] (2m) [ACTIVE] [NO-KEY] Write the equation of line passing through A and B. ii) Find the equation of line through P and
+  m09-pyq-march2023-q07i p 2 [March 2023] (2m) [ACTIVE] [NO-KEY] Find the equation of a line passing through the point (-4,3) with slope 1 2.
+  m09-pyq-march2023-q07ii p 2 [March 2023] (2m) [ACTIVE] [NO-KEY] Write the equation of the line passing through the points (1. -1) and (3,5)
+  m09-pyq-march2023-q07iii p 2 [March 2023] (2m) [ACTIVE] [NO-KEY] Find the angle between the lines obtained in (i) and (ii).
+  m09-pyq-improvement2022-q08a p 2 [Improvement 2022] (1m) [ACTIVE] [NO-KEY] Write the slope of the line
+  m09-pyq-improvement2022-q08b p 2 [Improvement 2022] (2m) [ACTIVE] [NO-KEY] Write equation of the straight line
+  m09-pyq-improvement2022-q09a p 2 [Improvement 2022] (2m) [ACTIVE] [NO-KEY] Find the x - intercept and slope of the above line
+  m09-pyq-improvement2022-q09b p 2 [Improvement 2022] (2m) [ACTIVE] [NO-KEY] Find the distance of the point (1, 3) from the above line.
+  m09-pyq-march2022-q10 p 2 [March 2022] (3m) [ACTIVE] [NO-KEY] Find the angle between the lines y-√3x-5 = 0 and √3y-x+ 6 = 0
+  m09-pyq-march2022-q11i p 2 [March 2022] (1m) [ACTIVE] [NO-KEY] Find the slope of the line x-7y+ 5 = 0
+  m09-pyq-march2022-q11ii p 2 [March 2022] (3m) [ACTIVE] [NO-KEY] Find the equation of the line perpendicular to the above line having x intercept 3.
+  m09-pyq-improvement2021-q12a p 2 [Improvement 2021] (2m) [ACTIVE] [NO-KEY] Find x and y intercept of the line 3x-4y+ 10 = 0
+  m09-pyq-improvement2021-q12b p 2 [Improvement 2021] (1m) [ACTIVE] [NO-KEY] Express the above line in intercept form.
+  m09-pyq-improvement2021-q13a p 2 [Improvement 2021] (2m) [ACTIVE] [NO-KEY] Find the value of x for which the points (x, -1), (2,1) and (4,5) are collinear.
+  m09-pyq-improvement2021-q13b p 2 [Improvement 2021] (2m) [ACTIVE] [NO-KEY] Find the equation of the line passing through the point (-2,3) with slope -4.
+  m09-pyq-march2021-q14a p 2 [March 2021] (2m) [ACTIVE] [NO-KEY] Slope.
+  m09-pyq-march2021-q14b p 2 [March 2021] (1m) [ACTIVE] [NO-KEY] y-intercept.
+  m09-pyq-march2021-q15 p 2 [March 2021] (3m) [ACTIVE] [NO-KEY] Find the equation of the line perpendicular to the line x-7y+ 5 = 0 and passing through (2, -3)
+  m09-pyq-improvement2020-q16i p 3 [Improvement 2020] (2m) [ACTIVE] [NO-KEY] Find the equation of the tangent line to the circle passing through the point P.
+  m09-pyq-improvement2020-q16ii p 3 [Improvement 2020] (2m) [ACTIVE] [NO-KEY] Find the x intercept and y intercept made by the line.
+  m09-pyq-improvement2020-q16iii p 3 [Improvement 2020] (2m) [ACTIVE] [NO-KEY] Find the equation of the other tangent to the circle parallel to the first one.
+  m09-pyq-march2020-q17a p 3 [March 2020] (2m) [ACTIVE] [NO-KEY] Find equation of a line passing through the midpoint of AB and perpendicular to AB.
+  m09-pyq-march2020-q17b p 3 [March 2020] (2m) [ACTIVE] [NO-KEY] Find a point C on X axis which is equidistant from A and B.
+  m09-pyq-march2020-q17c p 3 [March 2020] (2m) [ACTIVE] [NO-KEY] Find area of ΔABC.
+  m09-pyq-improvement2019-q18a p 3 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] The slope of the line through the Points (2,5) and (-3,6) is ……….
+  m09-pyq-improvement2019-q18b p 4 [Improvement 2019] (2m) [ACTIVE] [NO-KEY] Find the equation of the line passing through the point (-3,5) and perpendicular to the line th
+  m09-pyq-improvement2019-q18c p 4 [Improvement 2019] (?m) [ACTIVE] [NO-KEY] If A,B,C are in arithmetic progression, then the straight line Ax+ By+ C= 0 always passes throu
+  m09-pyq-improvement2019-q18i p 4 [Improvement 2019] (?m) [ACTIVE] [NO-KEY] (1,-2)
+  m09-pyq-improvement2019-q18ii p 4 [Improvement 2019] (?m) [ACTIVE] [NO-KEY] (2,-1)
+  m09-pyq-improvement2019-q18iii p 4 [Improvement 2019] (?m) [ACTIVE] [NO-KEY] (0,0)
+  m09-pyq-improvement2019-q18iv p 4 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] (1,2)
+  m09-pyq-improvement2019-q19a p 4 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] Find the slope of the line
+  m09-pyq-improvement2019-q19b p 4 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] Slope of a line which is perpendicular to the above line is ……….
+  m09-pyq-improvement2019-q19c p 4 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] Find the equation of the line passing through (-1,3) are perpendicular to the above line.
+  m09-pyq-improvement2019-q20 p 4 [Improvement 2019] (1m) [ACTIVE] [NO-KEY] Find the co-ordinates of the foot of the perpendicular from the point (-1,3) to this line.
+  m09-pyq-march2019-q21a p 4 [March 2019] (2m) [ACTIVE] [NO-KEY] Write the equation of the line L.
+  m09-pyq-march2019-q21b p 4 [March 2019] (2m) [ACTIVE] [NO-KEY] Write the coordinates of the points A and B
+  m09-pyq-march2019-q21c p 4 [March 2019] (2m) [ACTIVE] [NO-KEY] Find the equation of the tangent line to the circle at A.
+  m09-pyq-march2019-q22a p 4 [March 2019] (2m) [ACTIVE] [NO-KEY] Find the angle between L1 and L2
+  m09-pyq-march2019-q22b p 4 [March 2019] (?m) [DELETED] [NO-KEY] Deleted
+  m09-pyq-march2019-q22c p 4 [March 2019] (?m) [DELETED] [NO-KEY] Deleted
+  m09-pyq-improvement2018-q23a p 5 [Improvement 2018] (3m) [ACTIVE] [NO-KEY] Find the equation of the perpendicular bisector of the line joining the points (0,0)and(-3,4).
+  m09-pyq-improvement2018-q23b p 5 [Improvement 2018] (1m) [ACTIVE] [NO-KEY] Find the coordinates of the point on the line y= 3x+ 2 that is equidistant from (0,0)and(-3,4)
+  m09-pyq-improvement2018-q24a p 5 [Improvement 2018] (3m) [ACTIVE] [NO-KEY] Reduce the equation x-y= 4into normal form.
+  m09-pyq-improvement2018-q24b p 5 [Improvement 2018] (1m) [ACTIVE] [NO-KEY] Write the distance of this line from origin.
+  m09-pyq-improvement2017-q25a p 5 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] Slope of the line 2x+ 3y-6 = 0is ……… i) -2 3
+  m09-pyq-improvement2017-q25ii p 5 [Improvement 2017] (?m) [ACTIVE] [NO-KEY] -3 2
+  m09-pyq-improvement2017-q25iii p 5 [Improvement 2017] (?m) [ACTIVE] [NO-KEY] 2
+  m09-pyq-improvement2017-q25iv p 5 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] 3
+  m09-pyq-improvement2017-q25b p 5 [Improvement 2017] (3m) [ACTIVE] [NO-KEY] Find the equation of the line perpendicular to 2x+ 3y-6 = 0 and passing through (-1,1).
+  m09-pyq-improvement2017-q25c p 5 [Improvement 2017] (3m) [ACTIVE] [NO-KEY] Find the foot of the perpendicular from (-1,1) to the line 2x+ 3y-6 = 0. Or a) Slope of a line 
+  m09-pyq-march2017-q26a p 5 [March 2017] (?m) [ACTIVE] [NO-KEY] The slope of the line passing through the points (3,-2) and (7,-2) is ………..
+  m09-pyq-march2017-q26i p 5 [March 2017] (?m) [ACTIVE] [NO-KEY] -1
+  m09-pyq-march2017-q26ii p 5 [March 2017] (?m) [ACTIVE] [NO-KEY] 2
+  m09-pyq-march2017-q26iii p 5 [March 2017] (?m) [ACTIVE] [NO-KEY] 0
+  m09-pyq-march2017-q26iv p 5 [March 2017] (1m) [ACTIVE] [NO-KEY] 1
+  m09-pyq-march2017-q26b p 5 [March 2017] (2m) [ACTIVE] [NO-KEY] Reduce the equation 6x+ 3y-5 = 0 into slope-intercept from and hence find its slope and y- inte
+  m09-pyq-march2017-q26c p 5 [March 2017] (2m) [ACTIVE] [NO-KEY] Find a point on the x- axis which is equidistant from the points (7,6) and (3,4).
+  m09-pyq-improvement2016-q27a p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] Which is the slope of the line perpendicular to the line with slope - 3 2?
+  m09-pyq-improvement2016-q27i p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] -3 2
+  m09-pyq-improvement2016-q27ii p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] -2 3
+  m09-pyq-improvement2016-q27iii p 5 [Improvement 2016] (?m) [ACTIVE] [NO-KEY] 3 2
+  m09-pyq-improvement2016-q27iv p 5 [Improvement 2016] (1m) [ACTIVE] [NO-KEY] 2 3
+  m09-pyq-improvement2016-q27b p 5 [Improvement 2016] (2m) [ACTIVE] [NO-KEY] Find the equation of the line intersecting the x-axis at a distance of 3 units to the left of o
+  m09-pyq-improvement2016-q27c p 5 [Improvement 2016] (3m) [ACTIVE] [NO-KEY] Assume that straight lines work as the plane mirror for a point, find the image of the point (1
+  m09-pyq-march2016-q28a p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] Which one of the following pair of straight lines are parallel?
+  m09-pyq-march2016-q28i p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] x-2y-4 = 0; 2x-3y-4 = 0
+  m09-pyq-march2016-q28ii p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] x-2y-4 = 0; x-2y-5 = 0
+  m09-pyq-march2016-q28iii p 6 [March 2016] (?m) [ACTIVE] [NO-KEY] 2x-3y-8 = 0; 3x-3y-8 = 0
+  m09-pyq-march2016-q28iv p 6 [March 2016] (1m) [ACTIVE] [NO-KEY] 2x-3y-8 = 0; 3x-2y-8 = 0
+  m09-pyq-march2016-q28b p 6 [March 2016] (2m) [ACTIVE] [NO-KEY] Equation of a straight line is 3x-4y+ 10 = 0. Convert it into the intercept form and write the 
+  m09-pyq-march2016-q28c p 6 [March 2016] (3m) [ACTIVE] [NO-KEY] Find the equation of the line perpendicular to the line x-7y+ 5 = 0 and having x-intercept 3.
+  m09-pyq-september2015-q29a p 6 [September 2015] (?m) [ACTIVE] [NO-KEY] Slope of a line'L1′making an angle 1350 with the positive direction of the x- axis is ………
+  m09-pyq-september2015-q29i p 6 [September 2015] (?m) [ACTIVE] [NO-KEY] 1
+  m09-pyq-september2015-q29ii p 6 [September 2015] (?m) [ACTIVE] [NO-KEY] -1
+  m09-pyq-september2015-q29iii p 6 [September 2015] (?m) [ACTIVE] [NO-KEY] √3
+  m09-pyq-september2015-q29iv p 6 [September 2015] (1m) [ACTIVE] [NO-KEY] -√3
+  m09-pyq-september2015-q29b p 6 [September 2015] (2m) [ACTIVE] [NO-KEY] Find the equation of the line 'L2′ perpendicular to 'L1′ and passing through the point (-2,3)
+  m09-pyq-september2015-q29c p 6 [September 2015] (3m) [ACTIVE] [NO-KEY] Deleted OR a) Slope of the line L:2x + 3y + 5 = 0is ……….. i) - 2 3 ii) 2 3 iii) - 3 2 iv) 3 2 b
+  m09-pyq-march2015-q30a p 6 [March 2015] (2m) [ACTIVE] [NO-KEY] Find the equation of the line passing through e points (3,-2) and (-1,4).
+  m09-pyq-march2015-q30b p 6 [March 2015] (2m) [ACTIVE] [NO-KEY] Reduce the equation √3x+ y-8 = 0 into normal form.
+  m09-pyq-march2015-q30c p 6 [March 2015] (2m) [ACTIVE] [NO-KEY] If the angle between two lines isπ/4and slope of one of the lines is 1 2, find the slope of the
+  m09-pyq-improvement2014-q31a p 7 [Improvement 2014] (2m) [ACTIVE] [NO-KEY] Find the equation of the line passing through the two points (1,-1) and (3,5).
+  m09-pyq-improvement2014-q31b p 7 [Improvement 2014] (4m) [ACTIVE] [NO-KEY] Find the angle between the lines y-√3x-5 = 0 and √3y-x+ 6 = 0
+  m09-pyq-march2014-q32a p 7 [March 2014] (1m) [ACTIVE] [NO-KEY] Find the slope of the line passing through the point(3,-2) and (-1,4).
+  m09-pyq-march2014-q32b p 7 [March 2014] (2m) [ACTIVE] [NO-KEY] Find the distance of the point (3,-5) from the line 3x-4y-26=0.
+  m09-pyq-march2014-q32c p 7 [March 2014] (?m) [ACTIVE] [NO-KEY] Consider the equation of the line 3x-4y+ 10 = 0. Find its:
+  m09-pyq-march2014-q32i p 7 [March 2014] (1m) [ACTIVE] [NO-KEY] slope.
+  m09-pyq-march2014-q32ii p 7 [March 2014] (2m) [ACTIVE] [NO-KEY] x and y intercepts.
+  m09-pyq-improvement2013-q33a p 7 [Improvement 2013] (1m) [ACTIVE] [NO-KEY] Write the coordinates of the midpoint of PQ.
+  m09-pyq-improvement2013-q33b p 7 [Improvement 2013] (2m) [ACTIVE] [NO-KEY] Find the equation of the line passing through the midpoint of PQ and parallel to the line 3x-4y
+  m09-pyq-improvement2013-q34a p 7 [Improvement 2013] (1m) [ACTIVE] [NO-KEY] The slope of the line is ……………..
+  m09-pyq-improvement2013-q34b p 7 [Improvement 2013] (2m) [ACTIVE] [NO-KEY] Find the image of the point (3,8) with respect to the given line.
+  m09-pyq-march2013-q35a p 7 [March 2013] (1m) [ACTIVE] [NO-KEY] Find the slope of the line joining the points (2,2) and (5,3).
+  m09-pyq-march2013-q35b p 7 [March 2013] (2m) [ACTIVE] [NO-KEY] Find the equation of the line joining the points (2,2) and (5,3).
+  m09-pyq-march2013-q36a p 7 [March 2013] (1m) [ACTIVE] [NO-KEY] If two lines are perpendicular, then the product of their slopes is ……….
+  m09-pyq-march2013-q36b p 7 [March 2013] (2m) [ACTIVE] [NO-KEY] Find the equation of a line perpendicular to the line x-2x+ 3 = 0 and passing through the point
+  m09-pyq-improvement2012-q37a p 7 [Improvement 2012] (1m) [ACTIVE] [NO-KEY] Write the co-ordinates of the midpoint of AC.
+  m09-pyq-improvement2012-q37b p 8 [Improvement 2012] (2m) [ACTIVE] [NO-KEY] Find the equation of the median through the vertex B.
+  m09-pyq-march2012-q38a p 8 [March 2012] (1m) [ACTIVE] [NO-KEY] Find the slope of BC.
+  m09-pyq-march2012-q38b p 8 [March 2012] (2m) [ACTIVE] [NO-KEY] Find the equation of the altitude of ΔABC passing through A.
+  m09-pyq-march2011-q39a p 8 [March 2011] (1m) [ACTIVE] [NO-KEY] What is the slope of a line which is perpendicular to the given line?
+  m09-pyq-march2011-q39b p 8 [March 2011] (2m) [ACTIVE] [NO-KEY] If the perpendicular line passes through (2,3), form its equation.
+  m09-pyq-march2011-q39c p 8 [March 2011] (3m) [ACTIVE] [NO-KEY] Find the foot of the perpendicular drawn from (2,3) to the given line.
+  m09-pyq-improvement2010-q40a p 8 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] Find the slope of the line x a+ x b= 1.
+  m09-pyq-improvement2010-q40b p 8 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] If the lines joining the points (0,0), (1,1) and (2,2), (4, y) are perpendicular, find y.
+  m09-pyq-improvement2010-q41a p 8 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] Write the equation of y-axis.
+  m09-pyq-improvement2010-q41b p 8 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] Find the distance between the lines 8x+ 15y-5 = 0 and 8x+ 15y+ 12 = 0
+  m09-pyq-march2010-q42i p 8 [March 2010] (1m) [ACTIVE] [NO-KEY] Find the slope of the line joining (-2,6) and (4,8).
+  m09-pyq-march2010-q42ii p 8 [March 2010] (2m) [ACTIVE] [NO-KEY] Find the value of x if the above line is perpendicular to the line joining (8,12) and (x, 24).
+  m09-pyq-march2010-q43i p 8 [March 2010] (1m) [ACTIVE] [NO-KEY] Reduce the equation 3x+4y-12=0 into intercept form.
+  m09-pyq-march2010-q43ii p 8 [March 2010] (1m) [ACTIVE] [NO-KEY] Find the distance of the above line from its origin.
+  m09-pyq-march2010-q43iii p 8 [March 2010] (1m) [ACTIVE] [NO-KEY] Find the distance of the above line from the line 6x+ 8y-18 = 0.
+  m09-pyq-improvement2009-q44i p 8 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] Find the slope of the line through the points A and B.
+  m09-pyq-improvement2009-q44ii p 8 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] Find the equation of the line passing through the points A and B.
+  m09-pyq-improvement2009-q44iii p 8 [Improvement 2009] (3m) [ACTIVE] [NO-KEY] Find the image of the point (1,2) in the line through A and B.
+  m09-pyq-march2009-q45a p 9 [March 2009] (1m) [ACTIVE] [NO-KEY] Find the angle between the x-axis and the line joining (2,-1)and (4,-3).
+  m09-pyq-march2009-q45b p 9 [March 2009] (1m) [ACTIVE] [NO-KEY] Convert the equation of the line 2x-3y+ 6 = 0into intercept form.
+  m09-pyq-march2009-q46a p 9 [March 2009] (1m) [ACTIVE] [NO-KEY] Find the distance between the pair of lines 4x-3y-9 = 0and 8x-6y-21 = 0.
+  m09-pyq-march2009-q46b p 9 [March 2009] (2m) [ACTIVE] [NO-KEY] Find the distance of the point (3,-3) from the line 3x-4y-26 = 0.
+  m09-pyq-improvement2008-q47i p 9 [Improvement 2008] (1m) [ACTIVE] [NO-KEY] Find AB, BC and AC.
+  m09-pyq-improvement2008-q47ii p 9 [Improvement 2008] (1m) [ACTIVE] [NO-KEY] Show that ΔABCis a right-angled triangle.
+  m09-pyq-improvement2008-q48i p 9 [Improvement 2008] (1m) [ACTIVE] [NO-KEY] The point of concurrence of the medians of a triangle is called………
+  m09-pyq-improvement2008-q48ii p 9 [Improvement 2008] (2m) [ACTIVE] [NO-KEY] Show that the points (-1,-1), (2,3) and (8,11) are collinear.
+  m09-pyq-improvement2008-q49i p 9 [Improvement 2008] (1m) [ACTIVE] [NO-KEY] Find the slope of the straight line passing through A and B.
+  m09-pyq-improvement2008-q49ii p 9 [Improvement 2008] (2m) [ACTIVE] [NO-KEY] Prove that the straight-line AB is perpendicular to y+ 3x= 2.
+CHAPTER 10 Conic Sections — Q=49 parts=95 (active=95, deleted=0), keyParts=37, matched=37, unmatchedPyq=58
+  m10-pyq-march2026-q01a p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Find the coordinates of the focus of the parabola whose vertex is at (0, 0) and passing through
+  m10-pyq-march2026-q01b p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] Write the equation of a circle with centre at the origin and making intercept 4 on y axis.
+  m10-pyq-march2026-q02i p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Foci and vertices
+  m10-pyq-march2026-q02ii p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Length of the major and minor axis.
+  m10-pyq-march2026-q02iii p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Length of the latus rectum.
+  m10-pyq-march2026-q02iv p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Eccentricity
+  m10-pyq-march2025-q03i p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Write the centre of the circle.
+  m10-pyq-march2025-q03ii p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Find the equation of the circle.
+  m10-pyq-march2025-q04i p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Find the length of the minor axis.
+  m10-pyq-march2025-q04ii p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Find the length of the latus rectum and eccentricity of the ellipse.
+  m10-pyq-march2025-q04iii p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Also write the equation of the ellipse.
+  m10-pyq-march2024-q05 p 2 [March 2024] (3m) [ACTIVE] [KEY:m10-key-march2024-q01 (0.817)] Find the coordinates of focus, equation of directrix and length of latus rectum of the parabola
+  m10-pyq-march2024-q06i p 2 [March 2024] (1m) [ACTIVE] [KEY:m10-key-march2024-q02i (0.829)] Find the length of the minor axis.
+  m10-pyq-march2024-q06ii p 2 [March 2024] (2m) [ACTIVE] [KEY:m10-key-march2024-q02ii (0.898)] Find the length of the latus rectum and eccentricity of the ellipse.
+  m10-pyq-march2024-q06iii p 2 [March 2024] (1m) [ACTIVE] [KEY:m10-key-march2024-q02iii (0.874)] Also write the equation of the ellipse.
+  m10-pyq-improvement2023-q07i p 2 [Improvement 2023] (1m) [ACTIVE] [KEY:m10-key-improvement2023-q03i (0.969)] Find the radius of the circle.
+  m10-pyq-improvement2023-q07ii p 2 [Improvement 2023] (2m) [ACTIVE] [KEY:m10-key-improvement2023-q03ii (0.883)] Find the equation of the circle.
+  m10-pyq-improvement2023-q08 p 2 [Improvement 2023] (4m) [ACTIVE] [KEY:m10-key-improvement2023-q04 (0.796)] Find the co-ordinates of foci and vertices, eccentricity and length of latus rectum of the hype
+  m10-pyq-march2023-q09 p 2 [March 2023] (3m) [ACTIVE] [KEY:m10-key-march2023-q05 (0.806)] Find the centre and radius of the circle x2 + y2 + 8x + 10y -8 = 0.
+  m10-pyq-march2023-q10 p 2 [March 2023] (4m) [ACTIVE] [KEY:m10-key-march2023-q06 (0.788)] Find the co-ordinates of foci, vertices, eccentricity and length of latus rectum of the hyperbo
+  m10-pyq-improvement2022-q11 p 2 [Improvement 2022] (3m) [ACTIVE] [KEY:m10-key-improvement2022-q07 (0.852)] Find the equation of a circle with centre (2,2) and which passes through the points (4,5).
+  m10-pyq-improvement2022-q12 p 2 [Improvement 2022] (4m) [ACTIVE] [KEY:m10-key-improvement2022-q08 (0.793)] Find the foci, vertices , length of the major axis and latus rectum of the ellipse: x2 25 + y2 
+  m10-pyq-march2022-q13 p 2 [March 2022] (1m) [ACTIVE] [KEY:m10-key-march2022-q09 (1.0)] Focus of the parabola y2 = 8x is ………. a) (4,0) b) (0,2) c) (0, -4) d) (2,0)
+  m10-pyq-march2022-q14 p 2 [March 2022] (2m) [ACTIVE] [KEY:m10-key-march2022-q10 (0.81)] Find the centre and radius of the circle x2 + y2 + 6x-4y-3 = 0.
+  m10-pyq-march2022-q15 p 2 [March 2022] (4m) [ACTIVE] [KEY:m10-key-march2022-q11 (0.771)] Find the foci, vertices, length of the major axis and the length of latus rectum of the ellipse
+  m10-pyq-improvement2021-q16 p 3 [Improvement 2021] (3m) [ACTIVE] [KEY:m10-key-improvement2021-q12 (0.861)] Find the coordinates of focus, axis and length of latus rectum of the parabola y2 = 8x.
+  m10-pyq-improvement2021-q17 p 3 [Improvement 2021] (4m) [ACTIVE] [KEY:m10-key-improvement2021-q13 (0.941)] Find the foci, vertices , length of the major axis and latus rectum of the ellipse: x2 25 + y2 
+  m10-pyq-march2021-q18a p 3 [March 2021] (1m) [ACTIVE] [KEY:m10-key-march2021-q14a (0.909)] The coordinates of focus
+  m10-pyq-march2021-q18b p 3 [March 2021] (1m) [ACTIVE] [KEY:m10-key-march2021-q14b (0.946)] Equation of the directrix
+  m10-pyq-march2021-q18c p 3 [March 2021] (1m) [ACTIVE] [KEY:m10-key-march2021-q14c (0.955)] Length of latus rectum
+  m10-pyq-march2021-q19i p 3 [March 2021] (3m) [ACTIVE] [KEY:m10-key-march2021-q15 (0.687)] Write the equation of the ellipse.
+  m10-pyq-march2021-q19ii p 3 [March 2021] (1m) [ACTIVE] [NO-KEY] Find the eccentricity of the ellipse.
+  m10-pyq-improvement2020-q20a p 3 [Improvement 2020] (1m) [ACTIVE] [KEY:m10-key-improvement2020-q16a (0.933)] Find the coordinates of foci.
+  m10-pyq-improvement2020-q20b p 3 [Improvement 2020] (3m) [ACTIVE] [KEY:m10-key-improvement2020-q16b (0.858)] Find the length of the sides of triangle ABC.
+  m10-pyq-march2020-q21 p 3 [March 2020] (2m) [ACTIVE] [KEY:m10-key-march2020-q17 (0.958)] Let A(1,2) be a fixed point and 'P' be a variable point in the same plane. P moves in the plane
+  m10-pyq-march2020-q22a p 4 [March 2020] (1m) [ACTIVE] [KEY:m10-key-march2020-q18a (0.801)] Find the equation of the ellipse.
+  m10-pyq-march2020-q22b p 4 [March 2020] (1m) [ACTIVE] [KEY:m10-key-march2020-q18b (0.896)] Find the coordinates of foci.
+  m10-pyq-improvement2019-q23i p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m10-key-improvement2019-q19i (0.955)] .......... PS PS′ + =
+  m10-pyq-improvement2019-q23ii p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m10-key-improvement2019-q19ii (0.919)] Find the coordinates of S and S′.
+  m10-pyq-improvement2019-q23iii p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m10-key-improvement2019-q19iii (0.937)] Find the length of the latus rectum.
+  m10-pyq-improvement2019-q24a p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m10-key-improvement2019-q20a (0.858)] Find the centre and radius of the circle C
+  m10-pyq-improvement2019-q24b p 4 [Improvement 2019] (2m) [ACTIVE] [KEY:m10-key-improvement2019-q20b (0.882)] Find the equation of another circle which is concentric with the circle C and double the radius
+  m10-pyq-improvement2019-q24c p 4 [Improvement 2019] (1m) [ACTIVE] [KEY:m10-key-improvement2019-q20c (0.952)] Parabola 2 , y ax = which passes through the point (1,2), its focus is …………
+  m10-pyq-march2019-q25a p 4 [March 2019] (2m) [ACTIVE] [KEY:m10-key-march2019-q21b (0.821)] the length of the major axis.
+  m10-pyq-march2019-q25b p 4 [March 2019] (2m) [ACTIVE] [KEY:m10-key-march2019-q21c (0.753)] the standard equation of the ellipse.
+  m10-pyq-march2019-q25c p 4 [March 2019] (2m) [ACTIVE] [KEY:m10-key-march2019-q21a (0.54)] the eccentricity and length of the latus rectum.
+  m10-pyq-improvement2018-q26a p 5 [Improvement 2018] (2m) [ACTIVE] [KEY:m10-key-improvement2018-q22a (0.892)] Find the equation of the ellipse.
+  m10-pyq-improvement2018-q26b p 5 [Improvement 2018] (1m) [ACTIVE] [KEY:m10-key-improvement2018-q22b (0.976)] Write the equation of a circle with centre ( ) 0,k and radius r
+  m10-pyq-improvement2018-q26c p 5 [Improvement 2018] (1m) [ACTIVE] [KEY:m10-key-improvement2018-q22c (0.899)] The circle in the figure passes through the points A, B and C on ellipse. Find the equation of 
+  m10-pyq-march2018-q27 p 5 [March 2018] (4m) [ACTIVE] [NO-KEY] Find the equation of the circle passing through the points(4,1) and (6,5) and whose centre is o
+  m10-pyq-march2018-q28a p 5 [March 2018] (2m) [ACTIVE] [NO-KEY] Find the eccentricity and focus of the ellipse.
+  m10-pyq-march2018-q28b p 5 [March 2018] (2m) [ACTIVE] [NO-KEY] Find the equation of the line L.
+  m10-pyq-march2018-q28c p 5 [March 2018] (2m) [ACTIVE] [NO-KEY] Find the equation of the line parallel to line L and passing through any one of the foci.
+  m10-pyq-improvement2017-q29a p 6 [Improvement 2017] (1m) [ACTIVE] [NO-KEY] The length of latus rectum of the parabola 2 8 y x = - . i) -8 ii) 8 iii) -4 iv) 4
+  m10-pyq-improvement2017-q29b p 6 [Improvement 2017] (3m) [ACTIVE] [NO-KEY] Find the coordinates of foci, the vertices, the length of major axis, minor axis, the eccentric
+  m10-pyq-march2017-q30a p 6 [March 2017] (2m) [ACTIVE] [NO-KEY] Find the equation of the parabola with focus (6,0) and equation of the directrix is x= -6.
+  m10-pyq-march2017-q30b p 6 [March 2017] (3m) [ACTIVE] [NO-KEY] Find the coordinates of the foci, the vertices, the length of transverse and conjugate axis and
+  m10-pyq-improvement2016-q31 p 6 [Improvement 2016] (4m) [ACTIVE] [NO-KEY] Find the foci, vertices, the eccentricity and the length of the latus rectum of the hyperbola 1
+  m10-pyq-march2016-q32 p 6 [March 2016] (4m) [ACTIVE] [NO-KEY] Find the foci, vertices, length of the major axis and eccentricity of the ellipse: x2 25 + y2 9
+  m10-pyq-improvement2015-q33 p 6 [Improvement 2015] (4m) [ACTIVE] [NO-KEY] Find the coordinates of the foci, vertices, eccentricity and the length of the latus rectum of 
+  m10-pyq-march2015-q34a p 6 [March 2015] (1m) [ACTIVE] [NO-KEY] Directrix of the parabola x2 = -4ay is ………… i) 0 x a + =
+  m10-pyq-march2015-q34ii p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 0 x a - =
+  m10-pyq-march2015-q34iii p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 0 y a - =
+  m10-pyq-march2015-q34iv p 6 [March 2015] (?m) [ACTIVE] [NO-KEY] 0 y a + =
+  m10-pyq-march2015-q34b p 6 [March 2015] (3m) [ACTIVE] [NO-KEY] Find the equation of the ellipse whose length of the major axis is 20 and foci are ( ) 0, 5 ±
+  m10-pyq-improvement2014-q35a p 6 [Improvement 2014] (1m) [ACTIVE] [NO-KEY] Which one of the following equations represents a parabola, which is symmetrical about the posi
+  m10-pyq-improvement2014-q35ii p 7 [Improvement 2014] (?m) [ACTIVE] [NO-KEY] x y 8 2 - =
+  m10-pyq-improvement2014-q35iii p 7 [Improvement 2014] (?m) [ACTIVE] [NO-KEY] 0 4 2 = + y x
+  m10-pyq-improvement2014-q35iv p 7 [Improvement 2014] (?m) [ACTIVE] [NO-KEY] 0 4 2 = - y x
+  m10-pyq-improvement2014-q35b p 7 [Improvement 2014] (3m) [ACTIVE] [NO-KEY] Find the equation of the ellipse whose vertices are ( ) 13,0 ± and foci are ( ) 5,0 ± .
+  m10-pyq-march2014-q36 p 7 [March 2014] (4m) [ACTIVE] [NO-KEY] Consider the ellipse 2 2 1 25 9 x y + = . Find the coordinates of the foci, the length of major
+  m10-pyq-improvement2013-q37a p 7 [Improvement 2013] (2m) [ACTIVE] [NO-KEY] Find the centre and radius of the circle 2 2 8 10 12 0 x y x y + - + - = .
+  m10-pyq-improvement2013-q37b p 7 [Improvement 2013] (2m) [ACTIVE] [NO-KEY] Determine eccentricity and length of latus rectum of the hyperbola 2 2 1 16 9 x y - = .
+  m10-pyq-march2013-q38 p 7 [March 2013] (4m) [ACTIVE] [NO-KEY] Find the coordinates of the foci, the length of the major axis, minor axis, latus rectum and ec
+  m10-pyq-improvement2012-q39 p 7 [Improvement 2012] (4m) [ACTIVE] [NO-KEY] Find the equation of the hyperbola where foci are ( ) 0, 8 ± and the length of the latus rectum
+  m10-pyq-march2012-q40a p 7 [March 2012] (3m) [ACTIVE] [NO-KEY] Find the equation of the hyperbola.
+  m10-pyq-march2012-q40b p 7 [March 2012] (1m) [ACTIVE] [NO-KEY] Find its eccentricity.
+  m10-pyq-improvement2011-q41i p 7 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] Find the equation of the circle with centre (2,2) and passing through the point (2,5).
+  m10-pyq-improvement2011-q41ii p 7 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] Find the eccentricity and the length of latus rectum of the parabola 2 16 0 x y + = .
+  m10-pyq-march2011-q42i p 7 [March 2011] (2m) [ACTIVE] [NO-KEY] Find the equation of the circle with center (2,2) and passing through the point (4,5).
+  m10-pyq-march2011-q42ii p 8 [March 2011] (2m) [ACTIVE] [NO-KEY] Find the eccentricity and the length of latus rectum of the ellipse 2 2 4 9 36 x y + = .
+  m10-pyq-improvement2010-q43a p 8 [Improvement 2010] (2m) [ACTIVE] [NO-KEY] The foci
+  m10-pyq-improvement2010-q43b p 8 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] Eccentricity
+  m10-pyq-improvement2010-q43c p 8 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] Length of latus rectum.
+  m10-pyq-march2010-q44i p 8 [March 2010] (2m) [ACTIVE] [NO-KEY] Find the equation of the ellipse.
+  m10-pyq-march2010-q44ii p 8 [March 2010] (2m) [ACTIVE] [NO-KEY] Find its eccentricity.
+  m10-pyq-improvement2009-q45i p 8 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] Find the centre C and radius 'r'.
+  m10-pyq-improvement2009-q45ii p 8 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] Find the equation of the circle with centre at C and passing through the point (1,2).
+  m10-pyq-improvement2009-q46i p 8 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] Find the equation of the parabola with vertex at (0,0) and focus at (0,2).
+  m10-pyq-improvement2009-q46ii p 8 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] Find the co-ordinates of the foci and the latus rectum of the ellipse 2 2 1. 25 9 x y + =
+  m10-pyq-march2009-q47a p 8 [March 2009] (2m) [ACTIVE] [NO-KEY] Find the center and radius of the circle 2 2 2 2 0 x y x + - =
+  m10-pyq-march2009-q47b p 8 [March 2009] (2m) [ACTIVE] [NO-KEY] Find the equation of the parabola with focus (6,0) and directrix x= -6
+  m10-pyq-march2008-q48i p 8 [March 2008] (1m) [ACTIVE] [NO-KEY] The circle whose equation is ( ) 2 2 1 2 x y + - = has the centre …….
+  m10-pyq-march2008-q48ii p 8 [March 2008] (2m) [ACTIVE] [NO-KEY] Find the equation of the tangent of the circle 2 13 x y2 + = at the point (2,3).
+  m10-pyq-march2008-q49 p 8 [March 2008] (1m) [ACTIVE] [NO-KEY] State whether the following is True or False: The line 0 x y + = intersects the circle 2 2 1 x 
+CHAPTER 11 Three Dimensional Geometry — Q=27 parts=66 (active=56, deleted=10), keyParts=64, matched=38, unmatchedPyq=18
+  m11-pyq-march2026-q01 p 1 [March 2026] (3m) [ACTIVE] [NO-KEY] Find a point on y axis which is equidistant from the points (3, 1, 2) and (5, 5, 2).
+  m11-pyq-march2025-q02 p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] Name the octant in which the point (4, -5, 6) belongs.
+  m11-pyq-march2025-q03 p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Find the distance between the points A(2, 3, 5) and B(4, 3, 1).
+  m11-pyq-march2024-q04i p 1 [March 2024] (1m) [ACTIVE] [KEY:m11-key-march2024-q01 (0.783)] Give an example of any one point which lie in second octant.
+  m11-pyq-march2024-q04ii p 1 [March 2024] (3m) [ACTIVE] [KEY:m11-key-march2024-q02 (0.661)] Show that the points A(0.7,10), B(-1,6,6) and C(-4,9,6) are the vertices of a right-angled tria
+  m11-pyq-improvement2023-q05i p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m11-key-september2023-q04 (0.842)] The point (-2,1,3) belongs to ------- octant. A) XOYZ B) XOY′Z C) XOYZ′ D) X′OYZ
+  m11-pyq-improvement2023-q05ii p 1 [Improvement 2023] (2m) [ACTIVE] [KEY:m11-key-september2023-q03 (0.625)] Show that the point P(-2,3, -1) is equidistant from A(1,2,3) and B(3,2, -1).
+  m11-pyq-march2023-q06i p 1 [March 2023] (1m) [ACTIVE] [KEY:m11-key-march2023-q05 (0.803)] The point (0,5,7) lies in a) XY Plane b) YZ plane c) XZ Plane d) x axis
+  m11-pyq-march2023-q06ii p 1 [March 2023] (2m) [ACTIVE] [KEY:m11-key-march2023-q06 (0.64)] Find the distance between (2, -3, -1) and (-2,4,3).
+  m11-pyq-improvement2022-q07a p 1 [Improvement 2022] (?m) [ACTIVE] [KEY:m11-key-improvement2022-q07i (0.957)] Which of the following points lie on YZ plane?
+  m11-pyq-improvement2022-q07i p 1 [Improvement 2022] (?m) [ACTIVE] [NO-KEY] (1,2,0)
+  m11-pyq-improvement2022-q07ii p 1 [Improvement 2022] (?m) [ACTIVE] [KEY:m11-key-improvement2022-q07ii (0.714)] (1,2, -1)
+  m11-pyq-improvement2022-q07iii p 1 [Improvement 2022] (?m) [ACTIVE] [KEY:m11-key-improvement2022-q07iii (0.738)] (3,0,2)
+  m11-pyq-improvement2022-q07iv p 1 [Improvement 2022] (1m) [ACTIVE] [KEY:m11-key-improvement2022-q07iv (0.716)] (0,1,2)
+  m11-pyq-improvement2022-q07b p 1 [Improvement 2022] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-improvement2021-q08a p 2 [Improvement 2021] (2m) [ACTIVE] [KEY:m11-key-improvement2021-q10 (0.687)] Find the distance between the points (1, -2,3) and (4,1,2)
+  m11-pyq-improvement2021-q08b p 2 [Improvement 2021] (1m) [ACTIVE] [KEY:m11-key-improvement2021-q11i (0.897)] Which of the following is a point on XY plane? i) (1,2,0) ii) (2, -3,1) iii) (0,3,1) iv) (4,0,1
+  m11-pyq-march2021-q09a p 2 [March 2021] (1m) [ACTIVE] [KEY:m11-key-march2021-q12a (0.971)] The point (0,2,3) lies in a) XY plane b) YZ plane c) XZ plane d) None of these
+  m11-pyq-march2021-q09b p 2 [March 2021] (2m) [ACTIVE] [KEY:m11-key-march2021-q12b (0.835)] Find the distance between the points P(-3,7,2) and Q(2,4, -1).
+  m11-pyq-march2020-q10a p 2 [March 2020] (1m) [ACTIVE] [KEY:m11-key-march2020-q15a (0.752)] Find the distance PQ.
+  m11-pyq-march2020-q10b p 2 [March 2020] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-improvement2019-q11a p 2 [Improvement 2019] (2m) [ACTIVE] [KEY:m11-key-improvement2019-q16a (0.822)] Origin is the centroid of ∆PQR with vertices P (2a, 2, 6), Q (- 4,3b, - l0) and R(8, 14, 2c); f
+  m11-pyq-improvement2019-q11b p 2 [Improvement 2019] (1m) [ACTIVE] [KEY:m11-key-improvement2019-q16b (0.674)] Find the length of the side PQ of ∆PQR.
+  m11-pyq-improvement2019-q11c p 2 [Improvement 2019] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-march2019-q12a p 3 [March 2019] (3m) [ACTIVE] [KEY:m11-key-march2019-q17a (0.908)] Show that it is a right triangle.
+  m11-pyq-march2019-q12b p 3 [March 2019] (1m) [ACTIVE] [KEY:m11-key-march2019-q17b (0.78)] Find the coordinates of the centre of the circle passing through the points A, B and C.
+  m11-pyq-march2018-q13a p 3 [March 2018] (1m) [ACTIVE] [KEY:m11-key-march2018-q19a (0.959)] Find the distance of the point A from XY- plane.
+  m11-pyq-march2018-q13b p 3 [March 2018] (1m) [ACTIVE] [KEY:m11-key-march2018-q19b (0.796)] Find the distance of the point A from x-axis.
+  m11-pyq-march2018-q13c p 3 [March 2018] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-march2017-q14a p 3 [March 2017] (?m) [ACTIVE] [KEY:m11-key-march2017-q14a (1.0)] The distance between the point (1, -2, 3) and (4, 1, 2) is ……
+  m11-pyq-march2017-q14i p 3 [March 2017] (?m) [ACTIVE] [KEY:m11-key-march2017-q14i (1.0)] 12
+  m11-pyq-march2017-q14ii p 3 [March 2017] (?m) [ACTIVE] [KEY:m11-key-march2017-q14ii (1.0)] 19
+  m11-pyq-march2017-q14iii p 3 [March 2017] (?m) [ACTIVE] [KEY:m11-key-march2017-q14iii (1.0)] 11
+  m11-pyq-march2017-q14iv p 3 [March 2017] (1m) [ACTIVE] [KEY:m11-key-march2017-q14iv (0.685)] 15
+  m11-pyq-march2017-q14b p 3 [March 2017] (2m) [ACTIVE] [KEY:m11-key-march2017-q14b (0.902)] The centroid of a triangle ABC is at the point (1,2,3). If the coordinates of A and B are (3, -
+  m11-pyq-improvement2016-q15a p 3 [Improvement 2016] (?m) [ACTIVE] [KEY:m11-key-improvement2016-q15a (0.98)] State whether the following is TRUE or FALSE. "The point (4, -2, -5) lies in the eighth octant.
+  m11-pyq-improvement2016-q15b p 3 [Improvement 2016] (3m) [ACTIVE] [KEY:m11-key-improvement2016-q15b (0.854)] Find the equation of the set of points such that its distance from the points A(3,4, -5) and B 
+  m11-pyq-march2016-q16a p 3 [March 2016] (?m) [ACTIVE] [KEY:m11-key-march2016-q16a (1.0)] Which one of the following points lies in the sixth octant?
+  m11-pyq-march2016-q16i p 3 [March 2016] (?m) [ACTIVE] [KEY:m11-key-march2016-q16i (1.0)] (-4, 2, -5)
+  m11-pyq-march2016-q16ii p 3 [March 2016] (?m) [ACTIVE] [KEY:m11-key-march2016-q16ii (1.0)] (-4, -2, -5)
+  m11-pyq-march2016-q16iii p 3 [March 2016] (?m) [ACTIVE] [KEY:m11-key-march2016-q16iii (1.0)] (4,-2, -5)
+  m11-pyq-march2016-q16iv p 3 [March 2016] (1m) [ACTIVE] [KEY:m11-key-march2016-q16iv (0.86)] (4,2,5)
+  m11-pyq-march2016-q16b p 4 [March 2016] (?m) [DELETED] [NO-KEY] Deleted.
+  m11-pyq-improvement2015-q17a p 4 [Improvement 2015] (1m) [ACTIVE] [KEY:m11-key-improvement2015-q17a (0.979)] Which of the following is lies in the sixth octant? i) (-3,-1,-2) ii) (-3,1,-2) iii) (3,-1,2) i
+  m11-pyq-improvement2015-q17b p 4 [Improvement 2015] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-march2015-q18a p 4 [March 2015] (1m) [ACTIVE] [KEY:m11-key-march2015-q18a (0.857)] A point in the XZ plane is ……… i) (1,1,1) ii) (2,0,3) iii) (2,3,0) iv) (-1,2,3)
+  m11-pyq-march2015-q18b p 4 [March 2015] (2m) [ACTIVE] [KEY:m11-key-march2015-q18b (0.927)] Show that the points ( ) ( ) 1,2,3 , 1, 2, 1 , A B -- - ( ) 2,3,2 C and ( ) 4,7,6 D are the ver
+  m11-pyq-march2014-q19a p 4 [March 2014] (1m) [ACTIVE] [KEY:m11-key-march2014-q19a (0.907)] Find the distance between the points (2,3,5) and (4,3,1).
+  m11-pyq-march2014-q19b p 4 [March 2014] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-improvement2013-q20a p 4 [Improvement 2013] (1m) [ACTIVE] [NO-KEY] If P is a point in YZ-plane, then its x coordinate is …………
+  m11-pyq-improvement2013-q20b p 4 [Improvement 2013] (3m) [ACTIVE] [NO-KEY] Find the ratio in which the YZ-plane divides the line segment formed by joining the points (-2,
+  m11-pyq-march2013-q21a p 4 [March 2013] (1m) [ACTIVE] [NO-KEY] Find the distance between the points (2,-1,3) and (-2,1,3).
+  m11-pyq-march2013-q21b p 4 [March 2013] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-improvement2012-q22a p 4 [Improvement 2012] (1m) [ACTIVE] [NO-KEY] Find AB
+  m11-pyq-improvement2012-q22b p 4 [Improvement 2012] (3m) [ACTIVE] [NO-KEY] Prove that the points A, B and C are collinear.
+  m11-pyq-march2012-q23a p 5 [March 2012] (3m) [ACTIVE] [NO-KEY] If ( 5 3 , 22 3 , -22 3 ) is the centroid of PQR Δ with vertices P (a, 7, -10), Q (1, 2b, -6) ,
+  m11-pyq-march2012-q23b p 5 [March 2012] (1m) [ACTIVE] [NO-KEY] Prove that PQR Δ is isosceles.
+  m11-pyq-improvement2011-q24a p 5 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] Determine a point on the x axis which is equidistant from the points (-2,3,5) and (1,2,3).
+  m11-pyq-improvement2011-q24b p 5 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] If the centroid of the triangle with vertices (a, 2,5), (1, b, 0) and (-3, -1, c) is (1,2,3), t
+  m11-pyq-march2011-q25a p 5 [March 2011] (?m) [ACTIVE] [NO-KEY] Using the distance formula. Show that the points A,B and C are collinear.
+  m11-pyq-march2011-q25b p 5 [March 2011] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-september2010-q26a p 5 [September 2010] (?m) [DELETED] [NO-KEY] Deleted
+  m11-pyq-september2010-q26b p 5 [September 2010] (?m) [ACTIVE] [NO-KEY] Find the locus of the set of points P such that the distance from A(2,3,4) is equal to twice th
+  m11-pyq-march2010-q27i p 5 [March 2010] (?m) [ACTIVE] [NO-KEY] Find the sides AB, BC, AC
+  m11-pyq-march2010-q27ii p 5 [March 2010] (?m) [ACTIVE] [NO-KEY] Prove that the triangle is right angled.
+  m11-pyq-march2010-q27iii p 5 [March 2010] (?m) [ACTIVE] [NO-KEY] Find the centroid of the triangle.
+CHAPTER 12 Limits and Derivatives — Q=56 parts=124 (active=124, deleted=0), keyParts=87, matched=77, unmatchedPyq=47
+  m12-pyq-march2026-q01a p 1 [March 2026] (1m) [ACTIVE] [NO-KEY] Write the value of lim x→π (x- 22 7 ) = ……….
+  m12-pyq-march2026-q01b p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→0 ( x2-2x 2 sinx)
+  m12-pyq-march2026-q02a p 1 [March 2026] (?m) [ACTIVE] [NO-KEY] Find the derivative of the following:
+  m12-pyq-march2026-q02i p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] sin2 x
+  m12-pyq-march2026-q02ii p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] 2x+3 x-3
+  m12-pyq-march2026-q02b p 1 [March 2026] (2m) [ACTIVE] [NO-KEY] Find the derivate of f(x) = x using first principle.
+  m12-pyq-march2025-q03i p 1 [March 2025] (1m) [ACTIVE] [NO-KEY] lim x→0 sinx x =……….
+  m12-pyq-march2025-q03ii p 1 [March 2025] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→0 sinax+bx ax
+  m12-pyq-march2025-q04 p 1 [March 2025] (3m) [ACTIVE] [NO-KEY] If y= x-1 x+2, then find dy dx.
+  m12-pyq-march2024-q05i p 1 [March 2024] (1m) [ACTIVE] [KEY:m12-key-march2024-q01i (0.875)] lim n→a xn-an x-a =……….
+  m12-pyq-march2024-q05ii p 1 [March 2024] (2m) [ACTIVE] [KEY:m12-key-march2024-q01ii (0.849)] lim n→2 xn-2n x-2 = 32, then find the value of n.
+  m12-pyq-march2024-q06i p 1 [March 2024] (3m) [ACTIVE] [KEY:m12-key-march2024-q02i (0.817)] Using first principle find the derivative of f(x) = 1 x
+  m12-pyq-march2024-q06ii p 1 [March 2024] (3m) [ACTIVE] [KEY:m12-key-march2024-q02ii (0.662)] Find d dx ( x2+1 x2-1).
+  m12-pyq-improvement2023-q07 p 1 [Improvement 2023] (3m) [ACTIVE] [KEY:m12-key-improvement2023-q03 (0.725)] Using first principle, find the derivative of y = x2.
+  m12-pyq-improvement2023-q08i p 1 [Improvement 2023] (1m) [ACTIVE] [KEY:m12-key-improvement2023-q04i (0.89)] lim x→3(x + 1) = ………
+  m12-pyq-improvement2023-q08ii p 1 [Improvement 2023] (2m) [ACTIVE] [KEY:m12-key-improvement2023-q04ii (0.75)] Evaluate, lim x→3 x2-4x+3 x-3
+  m12-pyq-improvement2023-q08iii p 1 [Improvement 2023] (3m) [ACTIVE] [KEY:m12-key-improvement2023-q04iii (0.597)] Find d dx ( 1-sin x 1+sin x)
+  m12-pyq-march2023-q09 p 2 [March 2023] (3m) [ACTIVE] [KEY:m12-key-march2023-q05 (0.838)] If f: R ⟶R defined by f(x) = { 2x + 3 if x ≤0 3(x + 1)if x > 0 . Evaluate lim x→0 f(x).
+  m12-pyq-march2023-q10i p 2 [March 2023] (4m) [ACTIVE] [KEY:m12-key-march2023-q06i (0.675)] Find the derivative of tan x using 1st principles.
+  m12-pyq-march2023-q10ii p 2 [March 2023] (2m) [ACTIVE] [KEY:m12-key-march2023-q06ii (0.817)] If y= xsinx , find dy dx
+  m12-pyq-improvement2022-q11 p 2 [Improvement 2022] (3m) [ACTIVE] [KEY:m12-key-improvement2022-q07 (0.884)] Find lim x→0 f(x), where f(x) = { 2x+ 3, x≤0 3(x+ 1), x> 0
+  m12-pyq-improvement2022-q12a p 2 [Improvement 2022] (3m) [ACTIVE] [KEY:m12-key-improvement2022-q08a (0.869)] Find the derivative of y= x2 from first principle.
+  m12-pyq-improvement2022-q12b p 2 [Improvement 2022] (3m) [ACTIVE] [KEY:m12-key-improvement2022-q08b (0.788)] If y= cosx 1+sinx, find dy dx
+  m12-pyq-march2022-q13a p 2 [March 2022] (1m) [ACTIVE] [KEY:m12-key-march2022-q09a (0.936)] lim x→2(x2 -4)
+  m12-pyq-march2022-q13b p 2 [March 2022] (1m) [ACTIVE] [KEY:m12-key-march2022-q09b (0.863)] lim x→2 ( x2-4 x-2 )
+  m12-pyq-march2022-q13c p 2 [March 2022] (1m) [ACTIVE] [KEY:m12-key-march2022-q09c (0.85)] lim x→0 sin4x x
+  m12-pyq-march2022-q14i p 2 [March 2022] (3m) [ACTIVE] [KEY:m12-key-march2022-q10i (0.682)] Find the derivative of cosx using first principle.
+  m12-pyq-march2022-q14ii p 2 [March 2022] (3m) [ACTIVE] [KEY:m12-key-march2022-q10ii (0.677)] Find the derivative of x2 3x-1
+  m12-pyq-improvement2021-q15a p 2 [Improvement 2021] (1m) [ACTIVE] [KEY:m12-key-improvement2021-q11a (0.843)] Find lim x→2(x2 -2)
+  m12-pyq-improvement2021-q15b p 2 [Improvement 2021] (2m) [ACTIVE] [KEY:m12-key-improvement2021-q11b (0.794)] Evaluate: lim x→1 ( x2-1 x-1 )
+  m12-pyq-improvement2021-q16a p 2 [Improvement 2021] (3m) [ACTIVE] [KEY:m12-key-improvement2021-q12b (0.88)] x2 x+1
+  m12-pyq-improvement2021-q16b p 2 [Improvement 2021] (1m) [ACTIVE] [KEY:m12-key-improvement2021-q12a (0.705)] x2 + 2
+  m12-pyq-march2021-q17 p 2 [March 2021] (3m) [ACTIVE] [KEY:m12-key-march2021-q13 (0.884)] Find lim x→0 f(x), where f(x) = { 2x+ 3, x≤0 3(x+ 1), x> 0
+  m12-pyq-march2021-q18i p 3 [March 2021] (2m) [ACTIVE] [KEY:m12-key-march2021-q14i (0.767)] x(x2 + 2x+ 1)
+  m12-pyq-march2021-q18ii p 3 [March 2021] (2m) [ACTIVE] [KEY:m12-key-march2021-q14ii (0.725)] x+1 x
+  m12-pyq-improvement2020-q19i p 3 [Improvement 2020] (2m) [ACTIVE] [KEY:m12-key-improvement2020-q15ii (0.627)] Find lim x→1-f(x) and lim x→1+ f(x).
+  m12-pyq-improvement2020-q19ii p 3 [Improvement 2020] (1m) [ACTIVE] [NO-KEY] Does the limit Find lim x→1-f(x) exist? Give reason to your answer.
+  m12-pyq-improvement2020-q20 p 3 [Improvement 2020] (3m) [ACTIVE] [KEY:m12-key-improvement2020-q16 (0.741)] Find the derivative of x2 + 2 using first principle.
+  m12-pyq-march2020-q21 p 3 [March 2020] (3m) [ACTIVE] [KEY:m12-key-march2020-q17 (0.89)] Find the derivative of cosx from first principle.
+  m12-pyq-march2020-q22i p 3 [March 2020] (1m) [ACTIVE] [KEY:m12-key-march2020-q18i (1.0)] Derivative of f(x) = 1 + x+ x2 + ⋯+ x50 at x= 1 is a) 50 b) 1250 c) 1275
+  m12-pyq-march2020-q22c p 3 [March 2020] (?m) [ACTIVE] [NO-KEY] 101 2
+  m12-pyq-march2020-q22ii p 3 [March 2020] (2m) [ACTIVE] [KEY:m12-key-march2020-q18ii (0.709)] lim x→0 f(x) if it exists, where f(x) = { |x| x, x≠0 0, x= 0
+  m12-pyq-improvement2019-q23a p 3 [Improvement 2019] (1m) [ACTIVE] [KEY:m12-key-improvement2019-q19a (0.804)] If lim x→2 [ xn-2n x-2 ] = 80, then n = ………
+  m12-pyq-improvement2019-q23b p 3 [Improvement 2019] (1m) [ACTIVE] [KEY:m12-key-improvement2019-q19b (0.89)] The value of d dx[sin2 x+ cos2 x] =……….
+  m12-pyq-improvement2019-q24a p 4 [Improvement 2019] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→0 ( e3x-1 x )
+  m12-pyq-improvement2019-q24b p 4 [Improvement 2019] (2m) [ACTIVE] [KEY:m12-key-improvement2019-q20b (0.624)] Find the derivative of sinx-cosx sinx+cosx
+  m12-pyq-improvement2019-q24c p 4 [Improvement 2019] (2m) [ACTIVE] [KEY:m12-key-improvement2019-q20c (0.847)] Find the derivative of f(x) = 2x with respect to x from first principle.
+  m12-pyq-march2019-q25a p 4 [March 2019] (1m) [ACTIVE] [KEY:m12-key-march2019-q22a (0.871)] Identify the function f(x) i) f(x) = sinx ii) f(x) = cosx iii) f(x) = tanx iv) f(x) = cosecx
+  m12-pyq-march2019-q25b p 4 [March 2019] (2m) [ACTIVE] [KEY:m12-key-march2019-q21 (0.745)] Using function f(x), find: lim x→2 f(x)-f(π 2) x-π 2
+  m12-pyq-march2019-q26a p 4 [March 2019] (3m) [ACTIVE] [KEY:m12-key-march2019-q23a (0.893)] Find the derivative of y= x2using the first principle.
+  m12-pyq-march2019-q26b p 4 [March 2019] (3m) [ACTIVE] [KEY:m12-key-march2019-q23b (0.662)] Find dy dxify= x 1+Tanx
+  m12-pyq-improvement2018-q27a p 4 [Improvement 2018] (2m) [ACTIVE] [KEY:m12-key-improvement2018-q24a (0.847)] Find the domain of f(x)
+  m12-pyq-improvement2018-q27b p 4 [Improvement 2018] (1m) [ACTIVE] [KEY:m12-key-improvement2018-q24b (0.897)] Evaluate Lim x→3f(x)
+  m12-pyq-improvement2018-q28a p 4 [Improvement 2018] (1m) [ACTIVE] [KEY:m12-key-improvement2018-q25a (0.845)] Find the derivative of f(x) = xsinx with respect to x.
+  m12-pyq-improvement2018-q28b p 4 [Improvement 2018] (3m) [ACTIVE] [KEY:m12-key-improvement2018-q25b (0.835)] Find the derivative of the function y= √x with respect to x by using first principles.
+  m12-pyq-march2018-q29a p 5 [March 2018] (1m) [ACTIVE] [KEY:m12-key-march2018-q26a (0.78)] lim x→2[x] =. . . . . . . . .. i) 2 ii) 3 iii) 0 iv) does not exist
+  m12-pyq-march2018-q29b p 5 [March 2018] (3m) [ACTIVE] [KEY:m12-key-march2018-q26b (0.817)] Evaluate: Lim x→2 x3-4x2+4x x2-4
+  m12-pyq-march2018-q30a p 5 [March 2018] (3m) [ACTIVE] [KEY:m12-key-march2018-q27a (0.668)] Find the derivative of y= sinxfrom the first principle.
+  m12-pyq-march2018-q30b p 5 [March 2018] (3m) [ACTIVE] [KEY:m12-key-march2018-q27b (0.743)] Find dy dx, if y= x5-cosx sinx
+  m12-pyq-improvement2017-q31a p 5 [Improvement 2017] (1m) [ACTIVE] [KEY:m12-key-improvement2017-q28a (0.794)] Find lim x→2(x2 -2)
+  m12-pyq-improvement2017-q31b p 5 [Improvement 2017] (3m) [ACTIVE] [KEY:m12-key-improvement2017-q28b (0.88)] Find the derivative of 1 x from the first principles.
+  m12-pyq-improvement2017-q31c p 5 [Improvement 2017] (1m) [ACTIVE] [KEY:m12-key-improvement2017-q28c (0.732)] Find the derivative of xsinx OR a) Find lim x→0 (x+1)5-1 x b) Find the derivative of f(x) = cos
+  m12-pyq-march2017-q32a p 5 [March 2017] (?m) [ACTIVE] [KEY:m12-key-march2017-q29a (0.764)] Lt x→0 esinx-1 x =. . . . . ..
+  m12-pyq-march2017-q32i p 5 [March 2017] (?m) [ACTIVE] [KEY:m12-key-march2017-q29i (1.0)] 0
+  m12-pyq-march2017-q32ii p 5 [March 2017] (?m) [ACTIVE] [KEY:m12-key-march2017-q29ii (1.0)] 1
+  m12-pyq-march2017-q32iii p 5 [March 2017] (?m) [ACTIVE] [KEY:m12-key-march2017-q29iii (1.0)] 2
+  m12-pyq-march2017-q32iv p 5 [March 2017] (1m) [ACTIVE] [NO-KEY] 3
+  m12-pyq-march2017-q32b p 5 [March 2017] (2m) [ACTIVE] [KEY:m12-key-march2017-q29b (0.817)] Find Lt x→0 √1+x-1 x
+  m12-pyq-march2017-q32c p 5 [March 2017] (3m) [ACTIVE] [KEY:m12-key-march2017-q29c (0.899)] Find the derivative of f(x) = sinx by using the first principle.
+  m12-pyq-improvement2016-q33a p 5 [Improvement 2016] (1m) [ACTIVE] [KEY:m12-key-improvement2016-q30a (0.792)] d dx(tanx) =. . . . . . . . ..
+  m12-pyq-improvement2016-q33b p 5 [Improvement 2016] (2m) [ACTIVE] [NO-KEY] Compute: lim x→0 e3x-1 x .
+  m12-pyq-improvement2016-q33c p 5 [Improvement 2016] (3m) [ACTIVE] [KEY:m12-key-improvement2016-q30c (0.746)] Using the first principle, find the derivative of cosx OR a) d dx(9 + sinx) =. . . . . . . . . 
+  m12-pyq-march2016-q34a p 6 [March 2016] (1m) [ACTIVE] [KEY:m12-key-march2016-q31a (0.89)] d dx( xn n) =. . . . . . . . . . . . . . . . ..
+  m12-pyq-march2016-q34b p 6 [March 2016] (2m) [ACTIVE] [KEY:m12-key-march2016-q31b (0.743)] Differentiate y= sinx x+1 with respect to x
+  m12-pyq-march2016-q34c p 6 [March 2016] (3m) [ACTIVE] [KEY:m12-key-march2016-q31c (0.682)] Using first principles, find the derivative of cosx. OR a) d dx(-sinx) =. . . . . . . . . . . .
+  m12-pyq-improvement2015-q35a p 6 [Improvement 2015] (?m) [ACTIVE] [KEY:m12-key-improvement2015-q33a (1.0)] lim x→0 tanx x =. . . . . . . . . . . . . . . . ..
+  m12-pyq-improvement2015-q35i p 6 [Improvement 2015] (?m) [ACTIVE] [KEY:m12-key-improvement2015-q33i (1.0)] 1
+  m12-pyq-improvement2015-q35ii p 6 [Improvement 2015] (?m) [ACTIVE] [KEY:m12-key-improvement2015-q33ii (1.0)] -1
+  m12-pyq-improvement2015-q35iii p 6 [Improvement 2015] (?m) [ACTIVE] [KEY:m12-key-improvement2015-q33iii (1.0)] 0
+  m12-pyq-improvement2015-q35iv p 6 [Improvement 2015] (1m) [ACTIVE] [KEY:m12-key-improvement2015-q33iv (0.588)] 2
+  m12-pyq-improvement2015-q35b p 6 [Improvement 2015] (2m) [ACTIVE] [KEY:m12-key-improvement2015-q33b (0.704)] Find Lt x→0 sin4x sin2x
+  m12-pyq-improvement2015-q35c p 6 [Improvement 2015] (3m) [ACTIVE] [KEY:m12-key-improvement2015-q33c (0.798)] Find the derivative of cosx using first principle. OR a) Derivative of x2 -2at x= 10 is …….. i)
+  m12-pyq-march2015-q36a p 7 [March 2015] (3m) [ACTIVE] [KEY:m12-key-march2015-q34a (0.893)] Match the following: i) Lt x→0 e2x-1 x 1) 1
+  m12-pyq-march2015-q36ii p 7 [March 2015] (?m) [ACTIVE] [KEY:m12-key-march2015-q34ii (0.85)] Lt x→0cos5x 2) 0
+  m12-pyq-march2015-q36iii p 7 [March 2015] (?m) [ACTIVE] [KEY:m12-key-march2015-q34iii (0.881)] Lt x→0 sin8x x 3) 2 4) 8
+  m12-pyq-march2015-q36b p 7 [March 2015] (3m) [ACTIVE] [KEY:m12-key-march2015-q34b (0.676)] Find the derivative of tanx using the first principle. OR a) Match the following: i) Lt x→2 x4-
+  m12-pyq-improvement2014-q37a p 7 [Improvement 2014] (3m) [ACTIVE] [KEY:m12-key-improvement2014-q35a (0.75)] Evaluate Lt x→0 sinax bx.
+  m12-pyq-improvement2014-q37b p 7 [Improvement 2014] (3m) [ACTIVE] [KEY:m12-key-improvement2014-q35b (0.725)] Using first principles, find the derivative of cosx OR Find the derivative of cosx 2x+3 w.r.t. 
+  m12-pyq-march2014-q38 p 7 [March 2014] (3m) [ACTIVE] [KEY:m12-key-march2014-q36 (0.665)] Find the derivative of sinx, using first principle. OR Find the derivative of x5-cosx sinx , us
+  m12-pyq-march2014-q39a p 7 [March 2014] (1m) [ACTIVE] [KEY:m12-key-march2014-q37a (0.863)] The value of lim x→0 sin5x 5x is ………
+  m12-pyq-march2014-q39b p 8 [March 2014] (2m) [ACTIVE] [KEY:m12-key-march2014-q37b (0.746)] Evaluate lim x→0 sinax sinbx, ab≠0
+  m12-pyq-improvement2013-q40 p 8 [Improvement 2013] (3m) [ACTIVE] [NO-KEY] If f(x) = { a+ bx ; x< 1 4 ; x= 1 b-ax ; x> 1 and lim x→1 f(x) = 1, then find the values of a a
+  m12-pyq-improvement2013-q41 p 8 [Improvement 2013] (3m) [ACTIVE] [NO-KEY] Find the derivative of y= cosecx, using first principle. OR Find the derivative of x+1 x-1, usi
+  m12-pyq-march2013-q42a p 8 [March 2013] (1m) [ACTIVE] [NO-KEY] The value of lim x→1 xn-an x-a is. . . . . ..
+  m12-pyq-march2013-q42b p 8 [March 2013] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→1 ( x15-1 x10-1) .
+  m12-pyq-march2013-q43 p 8 [March 2013] (3m) [ACTIVE] [NO-KEY] Find the derivative of y= sinx, using first principle. OR Find the derivative of x+cosx x-1 w.r
+  m12-pyq-improvement2012-q44 p 8 [Improvement 2012] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→0 (x+5)2-25 x
+  m12-pyq-improvement2012-q45i p 8 [Improvement 2012] (2m) [ACTIVE] [NO-KEY] f(x) = 2x+3 x-1
+  m12-pyq-improvement2012-q45ii p 8 [Improvement 2012] (4m) [ACTIVE] [NO-KEY] f(x) = cos(x-5) OR Compute the derivative of secx with respect to x from first principle.
+  m12-pyq-march2012-q46a p 8 [March 2012] (1m) [ACTIVE] [NO-KEY] Evaluate lim x→3 ( x3-27 x2-9 )
+  m12-pyq-march2012-q46b p 8 [March 2012] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→0 ( tanx-sinx sin3x )
+  m12-pyq-march2012-q47 p 8 [March 2012] (3m) [ACTIVE] [NO-KEY] Prove that d dx( cosx 1+sinx) = -1 1+sinx OR Find the derivative of cotx, using first principle
+  m12-pyq-improvement2011-q48a p 9 [Improvement 2011] (1m) [ACTIVE] [NO-KEY] Evaluate lim x→-1 x5+1 x+1
+  m12-pyq-improvement2011-q48b p 9 [Improvement 2011] (2m) [ACTIVE] [NO-KEY] Find the derivative of lim x→-1(x2 + x+ 1) from first principle.
+  m12-pyq-improvement2011-q49a p 9 [Improvement 2011] (3m) [ACTIVE] [NO-KEY] Differentiate x2 tanx 1+x w.r.t. x OR
+  m12-pyq-improvement2011-q49b p 9 [Improvement 2011] (3m) [ACTIVE] [NO-KEY] Differentiate x+2 cosx 3x+4 sinx w.r.t. x
+  m12-pyq-march2011-q50i p 9 [March 2011] (3m) [ACTIVE] [NO-KEY] Evaluate lim x→-1 x2-5x+6 x-1
+  m12-pyq-march2011-q50ii p 9 [March 2011] (3m) [ACTIVE] [NO-KEY] Evaluatelim x→π Sin(π-x) π(π-x)
+  m12-pyq-march2011-q51 p 9 [March 2011] (3m) [ACTIVE] [NO-KEY] Using first principle, find the derivative of f(x) = 1 x OR Using quotient rule, find the deriv
+  m12-pyq-improvement2010-q52a p 9 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] , (b), (c) or (d), (e), (f). a) If lim x→2 xp-2p x-2 = 192, then P= [2, 4, 6, 10]
+  m12-pyq-improvement2010-q52b p 9 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] lim x→0 √1-x-1 x =. . .. [0, 1, 1 2 , not defined]
+  m12-pyq-improvement2010-q52c p 9 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] lim x→0 sinax xcosbx=. . . . . . . . . .. [0, a, b, not defined] OR
+  m12-pyq-improvement2010-q52d p 9 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] lim x→0 √z-1 1-z=. . . . .. [0, -1 2 , 1 2 , 1]
+  m12-pyq-improvement2010-q52e p10 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] lim x→0 tan(π 4-x) (π 4-x) is [0,1, π 4 , not defined]
+  m12-pyq-improvement2010-q52f p10 [Improvement 2010] (1m) [ACTIVE] [NO-KEY] If lim x→0 = f(x) x2 = k≠0, find lim x→0f(x) = [0, 1, k, not defined]
+  m12-pyq-march2010-q53i p10 [March 2010] (1m) [ACTIVE] [NO-KEY] Evaluate lim x→1 x7-1 x4-1
+  m12-pyq-march2010-q53ii p10 [March 2010] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→0 cos2x-1 cosx-1
+  m12-pyq-march2010-q54 p10 [March 2010] (3m) [ACTIVE] [NO-KEY] If xy = c2, prove that x2 dy dx+ c2 = 0 OR Find the derivative of tanx from first principle.
+  m12-pyq-improvement2009-q55i p10 [Improvement 2009] (1m) [ACTIVE] [NO-KEY] Evaluate lim x→a √x+√a x+a.
+  m12-pyq-improvement2009-q55ii p10 [Improvement 2009] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→2 x3-8 x2-4
+  m12-pyq-improvement2009-q55iii p10 [Improvement 2009] (3m) [ACTIVE] [NO-KEY] Evaluate lim x→0(cosecx-cotx).
+  m12-pyq-march2009-q56a p10 [March 2009] (1m) [ACTIVE] [NO-KEY] Choose the correct value of lim x→-1 [ x10+x5+1 x-1 ] from the bracket. [ 1 2 , - 1 2 , 1 3 , 0
+  m12-pyq-march2009-q56b p10 [March 2009] (2m) [ACTIVE] [NO-KEY] Evaluate lim x→1 [√1+x-1 x ]
+  m12-pyq-march2009-q56c p10 [March 2009] (3m) [ACTIVE] [NO-KEY] Evaluate lim x→0 [√1-cos4x x2 ]

@@ -1,0 +1,662 @@
+{
+  "number": 9,
+  "title": "Mechanical Properties of Fluids",
+  "blurb": "Bernoulli's theorem with proof, viscosity and terminal velocity, surface tension in drops and bubbles, Pascal's law applied to a hydraulic lift, and capillary rise — grouped by topic, with two to four questions on each repeated topic.",
+  "questions": [
+    {
+      "id": "ch09-q16",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch09-t08"
+      ],
+      "question": "<p>Three vessels A, B and C of different shapes contain different amounts of liquid, all up to the same height. This phenomenon is an illustration of ______.</p>",
+      "steps": [
+        "The pressure at a depth $h$ in a liquid at rest is $P = P_a + \\rho gh$.",
+        "It depends only on the depth and the density of the liquid, not on the shape or cross-sectional area of the vessel.",
+        "Therefore the liquid surfaces in all three vessels reach the same level; this is the hydrostatic paradox."
+      ],
+      "finalAnswer": "<p>Hydrostatic paradox (the pressure at a given depth is independent of the shape of the vessel).</p>",
+      "boardTip": "The key phrase is 'same height, same pressure'. The total force on the base may differ, but the pressure at a given depth does not.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2025,
+        "number": 1,
+        "part": "",
+        "page": 35,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 1,
+        "page": 35
+      }
+    },
+    {
+      "id": "ch09-q17",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch09-t08"
+      ],
+      "question": "<p>(a) The pressure at a depth below the surface of a liquid open to the atmosphere is greater than atmospheric pressure. The excess pressure at that depth is called ______.</p><p>(b) Calculate the pressure on a swimmer $10$ m below the surface of a lake.</p>",
+      "steps": [
+        "(a) The excess pressure over atmospheric pressure is called gauge pressure: $P_{gauge} = \\rho gh$.",
+        "(b) The absolute pressure is $P = P_a + \\rho gh$.",
+        "Substitute $P_a = 1.013 \\times 10^5$ Pa, $\\rho = 10^3\\ \\text{kg m}^{-3}$, $g = 9.8\\ \\text{m s}^{-2}$ and $h = 10$ m.",
+        "$P = 1.013 \\times 10^5 + (10^3)(9.8)(10) = 1.993 \\times 10^5$ Pa."
+      ],
+      "finalAnswer": "<p>(a) Gauge pressure. (b) $P \\approx 1.99 \\times 10^5$ Pa.</p>",
+      "boardTip": "Distinguish gauge pressure (ρgh) from absolute pressure (P_a + ρgh). The question asks for the pressure on the swimmer, so include atmospheric pressure.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2025,
+        "number": 2,
+        "part": "",
+        "page": 35,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 2,
+        "page": 35
+      }
+    },
+    {
+      "id": "ch09-q10",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2021",
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch09-t04"
+      ],
+      "question": "<p>Hydraulic lift and hydraulic brakes are applications of a famous law.</p><p>(a) Name and state the law.</p><p>(b) Draw the schematic diagram illustrating the principle behind the hydraulic lift and obtain the equation for the mechanical advantage.</p>",
+      "steps": [
+        "(a) The law is Pascal's law.",
+        "Statement: for a continuous, incompressible fluid in equilibrium, the pressure applied at any point is transmitted equally in all directions and in the same amount.",
+        "(b) The diagram has two cylinders of cross-sectional areas $A_1$ and $A_2$ joined by a pipe and filled with a liquid, with a small piston on the left and a large piston on the right carrying the load.",
+        "By Pascal's law the pressure is the same at both pistons: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.",
+        "Therefore $F_2 = F_1\\frac{A_2}{A_1}$, so the mechanical advantage is $\\frac{F_2}{F_1} = \\frac{A_2}{A_1}$.",
+        "The small piston moves through the larger distance given by $A_1d_1 = A_2d_2$, so the work done is the same: the device multiplies force, not energy."
+      ],
+      "finalAnswer": "<p>(a) Pascal's law — pressure applied to an enclosed fluid is transmitted undiminished to every part of the fluid.</p><p>(b) $$\\frac{F_1}{A_1} = \\frac{F_2}{A_2}, \\qquad \\text{mechanical advantage} = \\frac{F_2}{F_1} = \\frac{A_2}{A_1}$$</p>",
+      "boardTip": "Name the law first, then state it in one sentence, then label F1, A1, F2, A2 on the diagram. The labelled diagram itself carries part of the mark.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2021,
+        "number": 3,
+        "part": "",
+        "page": 35,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 3,
+        "page": 35
+      }
+    },
+    {
+      "id": "ch09-q06",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch09-t03"
+      ],
+      "question": "<p>The excess pressure inside a soap bubble in air is</p><p>(a) $0$ &nbsp;&nbsp; (b) $\\frac{S}{R}$ &nbsp;&nbsp; (c) $\\frac{2S}{R}$ &nbsp;&nbsp; (d) $\\frac{4S}{R}$</p>",
+      "steps": [
+        "A soap bubble is a thin film with two free surfaces, an inner one and an outer one, each curved with the same radius $R$.",
+        "Across a single curved surface the pressure difference is $\\frac{2S}{R}$, so each of the two surfaces contributes that amount.",
+        "The two contributions add: excess pressure $= \\frac{2S}{R} + \\frac{2S}{R} = \\frac{4S}{R}$.",
+        "A liquid drop has only one surface, so its excess pressure is $\\frac{2S}{R}$ — half that of a soap bubble of the same radius."
+      ],
+      "finalAnswer": "<p>(d) $\\frac{4S}{R}$.</p>",
+      "boardTip": "The factor 4 comes from the two surfaces of the film. Remember soap bubble 4S/R and liquid drop 2S/R as a pair.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 4,
+        "part": "",
+        "page": 36,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 4,
+        "page": 36
+      }
+    },
+    {
+      "id": "ch09-q11",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch09-t04"
+      ],
+      "question": "<p>Explain the working of a hydraulic lift.</p>",
+      "steps": [
+        "A hydraulic lift has two cylinders of different cross-sectional areas $A_1$ (small) and $A_2$ (large), connected by a liquid and fitted with pistons.",
+        "By Pascal's law, the pressure applied at the small piston is transmitted equally throughout the liquid: $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.",
+        "Therefore $F_2 = F_1\\frac{A_2}{A_1}$: a small force on the small piston produces a large force on the large piston.",
+        "The factor $\\frac{A_2}{A_1}$ is the mechanical advantage. The small piston moves a larger distance, so the work done is the same in an ideal lift."
+      ],
+      "finalAnswer": "<p>$$\\frac{F_1}{A_1} = \\frac{F_2}{A_2}, \\qquad F_2 = F_1\\frac{A_2}{A_1}$$</p>",
+      "boardTip": "State Pascal's law first, then equate the two pressures. Mention the trade-off (small force moves a larger distance) — it shows you understand why energy is still conserved.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 5,
+        "part": "",
+        "page": 36,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 5,
+        "page": 36
+      }
+    },
+    {
+      "id": "ch09-q04",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch09-t02"
+      ],
+      "question": "<p>(a) What is streamline flow?</p><p>(b) State Bernoulli's principle.</p><p>(c) What is viscous force? Explain the coefficient of viscosity.</p>",
+      "steps": [
+        "(a) The flow is streamline (steady) if at any given point the velocity of each passing fluid particle remains constant in time, so every particle passing that point follows the same path with the same velocity.",
+        "(b) Bernoulli's principle: as we move along a streamline, $P + \\frac{1}{2}\\rho v^2 + \\rho gh$ remains constant.",
+        "(c) When neighbouring layers of a fluid move with different velocities, internal friction acts between them; this opposing force is the viscous force.",
+        "For a layer of area $A$ with velocity gradient $dv/dx$ the force is $F = \\eta A\\,\\frac{dv}{dx}$; for a sphere of radius $r$ moving with speed $v$ in a fluid Stokes' law gives the special case $F = 6\\pi\\eta r v$.",
+        "The coefficient of viscosity is $\\eta = \\frac{F}{A\\,(dv/dx)}$, the shearing stress per unit rate of strain; its SI unit is Pa s (1 poise = 0.1 Pa s)."
+      ],
+      "finalAnswer": "<p>(a) Steady flow — the velocity at a fixed point does not change with time.</p><p>(b) $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$ along a streamline.</p><p>(c) $F = \\eta A\\,\\frac{dv}{dx}$ with $\\eta = \\frac{F}{A\\,dv/dx}$, unit Pa s.</p>",
+      "boardTip": "Keep the two viscous formulas separate: the layer formula uses the velocity gradient, while 6πηrv is Stokes' law for a sphere only.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 6,
+        "part": "",
+        "page": 36,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 6,
+        "page": 36
+      }
+    },
+    {
+      "id": "ch09-q08",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch09-t03"
+      ],
+      "question": "<p>(a) A drop of liquid under no external force is always spherical in shape. Why?</p><p>(b) When a painting brush is dipped in water, its hairs cling together. Why?</p>",
+      "steps": [
+        "(a) Of all shapes, the sphere has the least surface area for a given volume, and surface tension always makes a free surface shrink to the least possible area.",
+        "With no external force such as gravity to deform it, the drop therefore takes the spherical shape, in which its surface energy $S \\times$ area is minimum.",
+        "(b) Water wets the hairs and forms a thin film of water between them; this film has a free surface, and surface tension tries to reduce the area of that surface.",
+        "The contracting film pulls the hairs towards one another, so they cling together. A liquid that does not wet the hairs, or one of low surface tension, does not make them cling."
+      ],
+      "finalAnswer": "<p>(a) Surface tension minimises the free surface, and the sphere has the least surface area for a given volume.</p><p>(b) The water film between the hairs has a free surface whose surface tension contracts and draws the hairs together.</p>",
+      "boardTip": "For (a) say least surface area for a given volume. For (b) mention the free surface of the film and its tendency to contract — a bare mention of surface tension may not score.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2023,
+        "number": 7,
+        "part": "",
+        "page": 36,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 7,
+        "page": 36
+      }
+    },
+    {
+      "id": "ch09-q03",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch09-t01"
+      ],
+      "question": "<p>(a) When water flowing in a broader pipe enters a narrow pipe, its pressure decreases. Do you agree with this statement? Explain.</p><p>(b) Define coefficient of viscosity.</p>",
+      "steps": [
+        "(a) Yes. The same volume of water must pass every cross-section in the same time, so the equation of continuity gives $A_1v_1 = A_2v_2$: the speed increases where the pipe is narrow.",
+        "For a horizontal pipe Bernoulli's principle reduces to $P + \\frac{1}{2}\\rho v^2 = \\text{constant}$, so an increase in speed must be paid for by a decrease in pressure.",
+        "(b) The coefficient of viscosity $\\eta$ of a fluid is the ratio of the shearing stress to the rate of strain: $\\eta = \\frac{F}{A\\,(dv/dx)}$, where $dv/dx$ is the velocity gradient.",
+        "For a layer of area $A$ and uniform velocity gradient $v/l$ it is written $\\eta = \\frac{F l}{A v}$; the SI unit is the pascal second (Pa s)."
+      ],
+      "finalAnswer": "<p>(a) Yes: the narrow section forces a larger speed by continuity, and a larger speed means a smaller pressure by Bernoulli's principle.</p><p>(b) $\\eta = \\frac{\\text{shearing stress}}{\\text{rate of strain}} = \\frac{F}{A\\,dv/dx}$, measured in Pa s.</p>",
+      "boardTip": "Link the two laws in order: continuity first, then Bernoulli. For the definition write the ratio of shearing stress to rate of strain, not the loose phrase friction of the liquid.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "",
+        "page": 37,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 8,
+        "page": 37
+      }
+    },
+    {
+      "id": "ch09-q13",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch09-t05"
+      ],
+      "question": "<p>Due to capillary action, water rises inside a glass tube.</p><p>(a) The angle of contact in this case is ______ (i) acute (ii) obtuse (iii) $90^\\circ$ (iv) zero</p><p>(b) Obtain an expression for the rise of the liquid in the tube.</p><p>(c) Water rises to different heights in glass tubes of different radii. Give reason.</p>",
+      "steps": [
+        "(a) (i) Acute. Water wets clean glass, and for pure water and glass without grease the angle of contact is very small, approaching $0^\\circ$.",
+        "(b) Let the tube have radius $a$, the liquid rise to height $h$, and the concave meniscus have radius of curvature $R$. From the geometry of the meniscus $a = R\\cos\\theta$, so $R = \\frac{a}{\\cos\\theta}$.",
+        "The pressure just below the concave meniscus is less than the atmospheric pressure above it by $\\frac{2S}{R} = \\frac{2S\\cos\\theta}{a}$.",
+        "At the level of the flat free surface outside the tube the pressure must again be atmospheric, and going down a depth $h$ from the meniscus the pressure rises by $h\\rho g$.",
+        "Hence $h\\rho g = \\frac{2S\\cos\\theta}{a}$, giving the capillary ascent $h = \\frac{2S\\cos\\theta}{a\\rho g}$.",
+        "(c) Since $h \\propto \\frac{1}{a}$, the rise is larger in a tube of smaller radius and smaller in a wider tube — that is why the heights differ."
+      ],
+      "finalAnswer": "<p>(a) (i) acute.</p><p>(b) $$h = \\frac{2S\\cos\\theta}{a\\rho g}$$</p><p>(c) $h \\propto \\frac{1}{a}$, so a narrower tube shows a greater rise.</p>",
+      "boardTip": "Draw the meniscus and mark the contact angle; the relation a = R cosθ is the step most often missed. Close with h inversely proportional to the tube radius.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2023,
+        "number": 9,
+        "part": "",
+        "page": 37,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 9,
+        "page": 37
+      }
+    },
+    {
+      "id": "ch09-q07",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch09-t03"
+      ],
+      "question": "<p>The excess pressure inside a liquid drop is ______.</p>",
+      "steps": [
+        "Consider a spherical liquid drop of radius $R$ and surface tension $S$, imagined cut into two hemispheres.",
+        "The surface tension acts along the rim of each hemisphere, giving a force $S \\times 2\\pi R$ pulling the hemisphere inward.",
+        "The excess pressure $\\Delta P$ inside pushes it outward with a force $\\Delta P \\times \\pi R^2$ on the flat circular area.",
+        "In equilibrium $\\Delta P\\,\\pi R^2 = 2\\pi R S$, so $\\Delta P = \\frac{2S}{R}$; a bubble with two surfaces has twice this value."
+      ],
+      "finalAnswer": "<p>$$\\Delta P = \\frac{2S}{R}$$</p>",
+      "boardTip": "Derive it from the hemisphere balance rather than quoting it, and say that the pressure is greater on the concave side of the surface.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 10,
+        "part": "",
+        "page": 38,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 10,
+        "page": 38
+      }
+    },
+    {
+      "id": "ch09-q02",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch09-t01"
+      ],
+      "question": "<p>State Bernoulli's principle.</p>",
+      "steps": [
+        "Bernoulli's principle: as we move along a streamline, the sum of the pressure energy per unit volume, the kinetic energy per unit volume and the potential energy per unit volume of the fluid remains constant throughout the flow.",
+        "In symbols, $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$ along a streamline; the constant has the dimensions of pressure.",
+        "A consequence is that a faster-moving fluid has a smaller pressure, which is why water flowing from a broad pipe into a narrow one loses pressure as its speed rises."
+      ],
+      "finalAnswer": "<p>Along a streamline, $$P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$$</p><p>The constant may have a different value on a different streamline.</p>",
+      "boardTip": "For a one-word question give the statement and the equation. Adding that the constant differs from streamline to streamline shows the exact scope of the principle.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 11,
+        "part": "",
+        "page": 38,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 11,
+        "page": 38
+      }
+    },
+    {
+      "id": "ch09-q14",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch09-t05"
+      ],
+      "question": "<p>When a narrow tube is dipped in water, water rises in the tube to a height $h$.</p><p>(a) Name the phenomenon.</p><p>(b) Arrive at an expression for the capillary rise $h$ in the tube.</p><p>(c) Will the water overflow if the tube is cut at a level below the top of the rise? Justify your answer.</p>",
+      "steps": [
+        "(a) The rise of the liquid in a narrow tube is called capillary rise, or capillarity.",
+        "(b) Let the tube have radius $a$ and let the liquid rise to height $h$ with a concave meniscus of radius of curvature $R$; the geometry gives $a = R\\cos\\theta$.",
+        "The pressure just below the meniscus is $P_0 - \\frac{2S}{R} = P_0 - \\frac{2S\\cos\\theta}{a}$, where $P_0$ is the atmospheric pressure.",
+        "At the level of the outside free surface, a depth $h$ below the meniscus, the pressure is this value increased by $h\\rho g$ and must equal $P_0$: $P_0 = P_0 - \\frac{2S\\cos\\theta}{a} + h\\rho g$.",
+        "Therefore $h\\rho g = \\frac{2S\\cos\\theta}{a}$ and $h = \\frac{2S\\cos\\theta}{a\\rho g}$.",
+        "(c) No, the water will not overflow. If the tube is cut shorter than $h$, the meniscus flattens so that its radius of curvature $R$ increases, keeping the product $hR = \\frac{2S}{\\rho g}$ constant; the water stands at the rim without spilling."
+      ],
+      "finalAnswer": "<p>(a) Capillary rise (capillarity).</p><p>(b) $$h = \\frac{2S\\cos\\theta}{a\\rho g}$$</p><p>(c) No overflow — the meniscus flattens (larger $R$) and $hR$ stays constant.</p>",
+      "boardTip": "In (c) the examiner wants the changed radius of curvature, not just a no. Say the meniscus flattens until the product of height and radius of curvature is unchanged.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 12,
+        "part": "",
+        "page": 38,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 12,
+        "page": 38
+      }
+    },
+    {
+      "id": "ch09-q09",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch09-t03"
+      ],
+      "question": "<p>When the temperature of a liquid increases, its surface tension ______ (increases / decreases / remains the same).</p>",
+      "steps": [
+        "Surface tension arises from the attraction between the molecules of the liquid; a molecule at the surface has fewer neighbours than one in the bulk and so has extra potential energy.",
+        "On heating, the average kinetic energy of the molecules increases, so the intermolecular attraction is weakened and the surface energy per unit area falls.",
+        "Hence surface tension decreases as temperature rises, which is why hot water wets and spreads on a surface more readily than cold water."
+      ],
+      "finalAnswer": "<p>Decreases.</p>",
+      "boardTip": "Answer decreases and give one line of reason: heating weakens intermolecular attraction. Do not confuse it with the effect of temperature on viscosity.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2022,
+        "number": 13,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 13,
+        "page": 39
+      }
+    },
+    {
+      "id": "ch09-q18",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch09-t04"
+      ],
+      "question": "<p>(a) State Pascal's law.</p><p>(b) A hydraulic lift has two pistons of cross-sectional areas $A_1$ (small) and $A_2$ (large). A force $F_1$ is applied to the small piston. Using Pascal's law, find the force $F_2$ exerted by the large piston in terms of $F_1$, $A_1$ and $A_2$.</p>",
+      "steps": [
+        "(a) Pascal's law: for a continuous incompressible fluid in equilibrium, the pressure applied at any point is transmitted equally in all directions and in the same amount.",
+        "(b) The pressure on the small piston is $\\frac{F_1}{A_1}$; by Pascal's law this equals the pressure on the large piston, $\\frac{F_2}{A_2}$.",
+        "Therefore $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$, which gives $F_2 = F_1\\frac{A_2}{A_1}$.",
+        "The factor $\\frac{A_2}{A_1}$ is the mechanical advantage of the lift."
+      ],
+      "finalAnswer": "<p>(a) Pressure applied to an enclosed fluid is transmitted equally in all directions. (b) $F_2 = F_1\\frac{A_2}{A_1}$.</p>",
+      "boardTip": "State Pascal's law in words before using it. The mechanical advantage is the ratio of the piston areas.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2022,
+        "number": 14,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 14,
+        "page": 39
+      }
+    },
+    {
+      "id": "ch09-q05",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch09-t02"
+      ],
+      "question": "<p>A solid sphere of radius $r$ and density $\\rho$ falls through a viscous medium of density $\\sigma$ and coefficient of viscosity $\\eta$.</p><p>(a) What are the forces acting on the sphere?</p><p>(b) Derive an expression for its terminal velocity.</p>",
+      "steps": [
+        "(a) Three forces act: the weight $V\\rho g$ downward; the buoyant force $V\\sigma g$ upward; and the viscous force $6\\pi\\eta r v$ upward.",
+        "As the sphere falls, the viscous force (which grows with speed) increases until the net force becomes zero. The constant speed then reached is the terminal velocity $v_t$.",
+        "(b) At terminal velocity: weight = buoyant force + viscous force.",
+        "$V\\rho g = V\\sigma g + 6\\pi\\eta r v_t$.",
+        "Using $V = \\frac{4}{3}\\pi r^3$: $\\frac{4}{3}\\pi r^3(\\rho - \\sigma)g = 6\\pi\\eta r v_t$.",
+        "Therefore $v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$."
+      ],
+      "finalAnswer": "<p>$$v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$$</p>",
+      "boardTip": "Write all three forces with directions before equating. If the sphere is less dense than the medium it rises instead of falling; the formula assumes the sphere is denser.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2022,
+        "number": 15,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 15,
+        "page": 39
+      }
+    },
+    {
+      "id": "ch09-q01",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2021",
+        "March 2022",
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch09-t01"
+      ],
+      "question": "<p>(a) State and prove Bernoulli's principle for the streamline flow of an ideal fluid.</p><p>(b) Write any two characteristics of a fluid that obeys Bernoulli's principle.</p>",
+      "steps": [
+        "(a) Statement: along a streamline, the sum of the pressure energy, kinetic energy and potential energy per unit volume of an ideal fluid remains constant: $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$.",
+        "Consider flow through a pipe of varying cross-section from region 1 to region 2. In time $\\Delta t$, fluid of volume $\\Delta V$ enters at 1 and an equal volume leaves at 2.",
+        "Work done on the fluid by the pressure at the two ends: $W = P_1\\Delta V - P_2\\Delta V$.",
+        "This work changes the kinetic and potential energy: $P_1\\Delta V - P_2\\Delta V = \\left(\\frac{1}{2}mv_2^2 - \\frac{1}{2}mv_1^2\\right) + (mgh_2 - mgh_1)$.",
+        "Divide throughout by $\\Delta V$ and use $m = \\rho\\Delta V$: $P_1 + \\frac{1}{2}\\rho v_1^2 + \\rho gh_1 = P_2 + \\frac{1}{2}\\rho v_2^2 + \\rho gh_2$.",
+        "(b) The fluid must be non-viscous and incompressible, and the flow must be steady (streamline)."
+      ],
+      "finalAnswer": "<p>$$P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$$</p><p>Valid for a non-viscous, incompressible fluid in steady streamline flow.</p>",
+      "boardTip": "The proof is an energy argument: pressure work at the two ends equals the change in KE plus the change in PE. Name the two end pressures and the volume ΔV clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2021,
+        "number": 16,
+        "part": "",
+        "page": 40,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 16,
+        "page": 40
+      }
+    },
+    {
+      "id": "ch09-q12",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch09-t04"
+      ],
+      "question": "<p>The principle of a hydraulic lift is ______.</p>",
+      "steps": [
+        "A hydraulic lift has two connected cylinders of different cross-sectional areas, one small and one large, with a liquid filling both.",
+        "The pressure applied at the small piston is transmitted undiminished through the liquid to the large piston.",
+        "That equal transmission of pressure in an enclosed fluid is Pascal's law, so the lift works on Pascal's law: the same pressure over a larger area gives a larger force."
+      ],
+      "finalAnswer": "<p>Pascal's law.</p>",
+      "boardTip": "One word is enough: Pascal's law. If a line is allowed, add that the same pressure acting over a bigger area gives the bigger force.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 17,
+        "part": "",
+        "page": 41,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 17,
+        "page": 41
+      }
+    },
+    {
+      "id": "ch09-q15",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch09-t05"
+      ],
+      "question": "<p>Define angle of contact.</p>",
+      "steps": [
+        "The angle of contact $\\theta$ is the angle between the tangent drawn to the liquid surface at the point of contact and the solid surface inside the liquid.",
+        "It decides whether the liquid wets the solid: for pure water and clean glass $\\theta$ is small and acute, nearly $0^\\circ$, so the meniscus is concave and water rises in the tube.",
+        "For mercury and glass $\\theta$ is obtuse, about $140^\\circ$, so the meniscus is convex and the liquid is depressed in the tube; for water and silver $\\theta = 90^\\circ$ and there is no rise."
+      ],
+      "finalAnswer": "<p>The angle between the tangent to the liquid surface at the point of contact and the solid surface inside the liquid.</p>",
+      "boardTip": "The phrase inside the liquid is the mark. Add that a small acute angle wets the solid while an obtuse angle does not.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 18,
+        "part": "",
+        "page": 41,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 18,
+        "page": 41
+      }
+    },
+    {
+      "id": "ch09-q19",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch09-t05"
+      ],
+      "question": "<p>Derive an expression for the height to which a liquid rises in a capillary tube.</p>",
+      "steps": [
+        "Consider a capillary tube of radius $a$ dipping into a liquid. The liquid surface is concave, and the pressure just below it is less than the pressure just above it by $\\frac{2S\\cos\\theta}{a}$, where $S$ is the surface tension and $\\theta$ the angle of contact.",
+        "At the same horizontal level in the liquid outside the tube, the pressure is atmospheric. The column of liquid of height $h$ exerts a hydrostatic pressure $\\rho gh$.",
+        "Equating the two pressures: $\\rho gh = \\frac{2S\\cos\\theta}{a}$.",
+        "Therefore $h = \\frac{2S\\cos\\theta}{a\\rho g}$."
+      ],
+      "finalAnswer": "<p>$$h = \\frac{2S\\cos\\theta}{a\\rho g}$$</p>",
+      "boardTip": "Explain the pressure difference across the curved meniscus first. For a tube of radius a, the radius of curvature is a/cosθ; that is where cosθ enters.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 19,
+        "part": "",
+        "page": 41,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 9,
+        "question": 19,
+        "page": 41
+      }
+    }
+  ]
+}

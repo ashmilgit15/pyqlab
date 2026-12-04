@@ -1,0 +1,2746 @@
+{
+  "number": 3,
+  "title": "Trigonometric Functions",
+  "blurb": "Degree and radian measure, arc length, quadrant signs, graphs and ranges, allied angles, compound/double/half-angle identities, sum-to-product rules, and trigonometric proofs — 99 active board questions from 2008 to 2026.",
+  "questions": [
+    {
+      "id": "m03-q001",
+      "marks": "3",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Show that $\\cos 20^\\circ + \\cos 100^\\circ + \\cos 140^\\circ = 0$.</p>",
+      "steps": [
+        "Group $\\cos 140^\\circ + \\cos 100^\\circ$ and apply $\\cos C + \\cos D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$.",
+        "$\\cos 140^\\circ + \\cos 100^\\circ = 2\\cos\\left(\\frac{140^\\circ + 100^\\circ}{2}\\right)\\cos\\left(\\frac{140^\\circ - 100^\\circ}{2}\\right) = 2\\cos 120^\\circ \\cos 20^\\circ$.",
+        "Substitute $\\cos 120^\\circ = \\cos(180^\\circ - 60^\\circ) = -\\cos 60^\\circ = -\\frac{1}{2}$: the sum becomes $\\cos 20^\\circ + 2\\left(-\\frac{1}{2}\\right)\\cos 20^\\circ = \\cos 20^\\circ - \\cos 20^\\circ = 0$."
+      ],
+      "finalAnswer": "<p>$\\cos 20^\\circ + \\cos 100^\\circ + \\cos 140^\\circ = 0$. Proved.</p>",
+      "boardTip": "Pair the two angles whose average is a standard angle ($\\frac{140^\\circ + 100^\\circ}{2} = 120^\\circ$) and whose half-difference matches the third angle ($20^\\circ$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 1,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q002",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>If $\\sin A + \\cos A = 1$, then the value of $\\sin 2A = \\dots$</p><ul><li>A) $-1$</li><li>B) $2$</li><li>C) $0$</li><li>D) $1$</li></ul>",
+      "steps": [
+        "Square both sides of $\\sin A + \\cos A = 1$: $(\\sin A + \\cos A)^2 = 1^2$.",
+        "Expand using $\\sin^2 A + \\cos^2 A = 1$ and $2\\sin A\\cos A = \\sin 2A$: $1 + \\sin 2A = 1 \\implies \\sin 2A = 0$."
+      ],
+      "finalAnswer": "<p>C) $0$</p>",
+      "boardTip": "Whenever $\\sin A \\pm \\cos A$ is given and $\\sin 2A$ is asked, square both sides immediately to invoke $\\sin^2 A + \\cos^2 A = 1$ and $2\\sin A\\cos A = \\sin 2A$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 2,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>An arc of a circle of radius $80\\text{ cm}$ subtends an angle $10^\\circ$ at the centre. Find the arc length.</p>",
+      "steps": [
+        "Convert the central angle from degrees to radians: $\\theta = 10^\\circ = 10 \\times \\frac{\\pi}{180} = \\frac{\\pi}{18}\\text{ radians}$.",
+        "Apply the arc-length formula $l = r\\theta$: $l = 80 \\times \\frac{\\pi}{18} = \\frac{40\\pi}{9}\\text{ cm}$."
+      ],
+      "finalAnswer": "<p>$\\frac{40\\pi}{9}\\text{ cm}$</p>",
+      "boardTip": "Always convert $\\theta$ to radians before using $l = r\\theta$; plugging in degrees directly is the most common board error.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 2,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q004",
+      "marks": "3",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Show that $\\frac{\\sin 24^\\circ \\cos 6^\\circ - \\sin 6^\\circ \\sin 66^\\circ}{\\sin 21^\\circ \\cos 39^\\circ - \\cos 51^\\circ \\sin 69^\\circ} = 1$.</p>",
+      "steps": [
+        "Rewrite the complementary angles in the numerator and denominator: $\\sin 66^\\circ = \\sin(90^\\circ - 24^\\circ) = \\cos 24^\\circ$, $\\cos 51^\\circ = \\cos(90^\\circ - 39^\\circ) = \\sin 39^\\circ$, and $\\sin 69^\\circ = \\sin(90^\\circ - 21^\\circ) = \\cos 21^\\circ$.",
+        "Substitute these into the left-hand side: $\\text{LHS} = \\frac{\\sin 24^\\circ \\cos 6^\\circ - \\sin 6^\\circ \\cos 24^\\circ}{\\sin 21^\\circ \\cos 39^\\circ - \\sin 39^\\circ \\cos 21^\\circ}$.",
+        "Apply $\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B$: $\\text{LHS} = \\frac{\\sin(24^\\circ - 6^\\circ)}{\\sin(21^\\circ - 39^\\circ)} = \\frac{\\sin 18^\\circ}{\\sin(-18^\\circ)} = \\frac{\\sin 18^\\circ}{-\\sin 18^\\circ} = -1$. (Note: the printed RHS $1$ in the question paper is a sign misprint for $-1$, as confirmed by the official key.)"
+      ],
+      "finalAnswer": "<p>$\\text{LHS} = -1$ (the printed RHS $1$ in the question paper is a sign misprint for $-1$).</p>",
+      "boardTip": "Check the order of angles in $\\sin(A - B)$: $\\sin 21^\\circ \\cos 39^\\circ - \\cos 21^\\circ \\sin 39^\\circ = \\sin(21^\\circ - 39^\\circ) = -\\sin 18^\\circ$, which gives $-1$ rather than $+1$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 2,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Show that $\\sin^2 \\frac{\\pi}{6} + \\cos^2 \\frac{\\pi}{3} - \\tan^2 \\frac{\\pi}{4} = -\\frac{1}{2}$.</p>",
+      "steps": [
+        "Recall the standard trigonometric values: $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$, $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, and $\\tan\\frac{\\pi}{4} = 1$.",
+        "Substitute into the left-hand side: $\\text{LHS} = \\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2 - 1^2 = \\frac{1}{4} + \\frac{1}{4} - 1 = \\frac{1}{2} - 1 = -\\frac{1}{2} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\sin^2 \\frac{\\pi}{6} + \\cos^2 \\frac{\\pi}{3} - \\tan^2 \\frac{\\pi}{4} = -\\frac{1}{2}$. Proved.</p>",
+      "boardTip": "Remember $\\sin\\frac{\\pi}{6}$ and $\\cos\\frac{\\pi}{3}$ are complementary and both equal $\\frac{1}{2}$, so their squares sum to $\\frac{1}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 3,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\cos 7x + \\cos 5x}{\\sin 7x - \\sin 5x} = \\cot x$.</p>",
+      "steps": [
+        "Apply sum-to-product formulas: $\\cos 7x + \\cos 5x = 2\\cos\\left(\\frac{7x+5x}{2}\\right)\\cos\\left(\\frac{7x-5x}{2}\\right) = 2\\cos 6x \\cos x$.",
+        "Similarly, $\\sin 7x - \\sin 5x = 2\\cos\\left(\\frac{7x+5x}{2}\\right)\\sin\\left(\\frac{7x-5x}{2}\\right) = 2\\cos 6x \\sin x$.",
+        "Divide numerator by denominator and cancel $2\\cos 6x$: $\\text{LHS} = \\frac{2\\cos 6x \\cos x}{2\\cos 6x \\sin x} = \\frac{\\cos x}{\\sin x} = \\cot x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 7x + \\cos 5x}{\\sin 7x - \\sin 5x} = \\cot x$. Proved.</p>",
+      "boardTip": "Keep $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$ distinct from $\\sin C + \\sin D$ so the common factor $2\\cos 6x$ cancels cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 3,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q007",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>$\\cos(x + y) + \\cos(x - y) = \\dots$</p>",
+      "steps": [
+        "Expand both compound cosines: $\\cos(x + y) = \\cos x\\cos y - \\sin x\\sin y$ and $\\cos(x - y) = \\cos x\\cos y + \\sin x\\sin y$.",
+        "Add them together: the $\\mp\\sin x\\sin y$ terms cancel, leaving $\\cos(x + y) + \\cos(x - y) = 2\\cos x\\cos y$."
+      ],
+      "finalAnswer": "<p>$2\\cos x \\cos y$</p>",
+      "boardTip": "Note the four standard product-sum identities: $\\cos(x+y)+\\cos(x-y)=2\\cos x\\cos y$, while $\\cos(x+y)-\\cos(x-y)=-2\\sin x\\sin y$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 4,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q008",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\cos\\left(\\frac{3\\pi}{4} + x\\right) + \\cos\\left(\\frac{3\\pi}{4} - x\\right) = -\\sqrt{2}\\cos x$.</p>",
+      "steps": [
+        "Apply $\\cos(A + B) + \\cos(A - B) = 2\\cos A\\cos B$ with $A = \\frac{3\\pi}{4}$ and $B = x$: $\\text{LHS} = 2\\cos\\left(\\frac{3\\pi}{4}\\right)\\cos x$.",
+        "Evaluate $\\cos\\left(\\frac{3\\pi}{4}\\right) = \\cos\\left(\\pi - \\frac{\\pi}{4}\\right) = -\\cos\\frac{\\pi}{4} = -\\frac{1}{\\sqrt{2}}$.",
+        "Substitute back: $\\text{LHS} = 2\\left(-\\frac{1}{\\sqrt{2}}\\right)\\cos x = -\\sqrt{2}\\cos x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\cos\\left(\\frac{3\\pi}{4} + x\\right) + \\cos\\left(\\frac{3\\pi}{4} - x\\right) = -\\sqrt{2}\\cos x$. Proved.</p>",
+      "boardTip": "Note that the PYQ PDF misprinted the first term as $\\cos(\\frac{3\\pi}{4} + 3)$ instead of $\\cos(\\frac{3\\pi}{4} + x)$; using $\\cos(A+B)+\\cos(A-B)=2\\cos A\\cos B$ gives the proof in two lines.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 5,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q009",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>$\\frac{1 - \\tan^2 15^\\circ}{1 + \\tan^2 15^\\circ} = \\dots$</p><ul><li>a) $\\frac{1}{\\sqrt{3}}$</li><li>b) $\\frac{\\sqrt{3}}{2}$</li><li>c) $2$</li><li>d) $\\sqrt{3}$</li></ul>",
+      "steps": [
+        "Use the double-angle identity $\\cos 2\\theta = \\frac{1 - \\tan^2 \\theta}{1 + \\tan^2 \\theta}$ with $\\theta = 15^\\circ$.",
+        "Then $\\frac{1 - \\tan^2 15^\\circ}{1 + \\tan^2 15^\\circ} = \\cos(2 \\times 15^\\circ) = \\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$."
+      ],
+      "finalAnswer": "<p>b) $\\frac{\\sqrt{3}}{2}$</p>",
+      "boardTip": "Recognize $\\frac{1 - \\tan^2\\theta}{1 + \\tan^2\\theta} = \\cos 2\\theta$ immediately so you do not waste time computing $\\tan 15^\\circ = 2 - \\sqrt{3}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 6,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q010",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 3x - \\sin x}{\\cos^2 x - \\sin^2 x} = 2\\sin x$.</p>",
+      "steps": [
+        "Factor the numerator using $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$: $\\sin 3x - \\sin x = 2\\cos 2x \\sin x$.",
+        "Rewrite the denominator using $\\cos^2 x - \\sin^2 x = \\cos 2x$.",
+        "Divide: $\\text{LHS} = \\frac{2\\cos 2x \\sin x}{\\cos 2x} = 2\\sin x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 3x - \\sin x}{\\cos^2 x - \\sin^2 x} = 2\\sin x$. Proved.</p>",
+      "boardTip": "Spot $\\cos^2 x - \\sin^2 x = \\cos 2x$ in the denominator right away; it matches the $2\\cos 2x$ factor from $\\sin 3x - \\sin x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 6,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q011",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>If $\\tan \\theta = \\frac{1}{2}$ and $\\tan \\phi = \\frac{1}{3}$, then show that $\\theta + \\phi = \\frac{\\pi}{4}$.</p>",
+      "steps": [
+        "Compute $\\tan(\\theta + \\phi)$ using the compound-angle formula $\\tan(\\theta + \\phi) = \\frac{\\tan \\theta + \\tan \\phi}{1 - \\tan \\theta \\tan \\phi}$.",
+        "Substitute $\\tan \\theta = \\frac{1}{2}$ and $\\tan \\phi = \\frac{1}{3}$: $\\tan(\\theta + \\phi) = \\frac{\\frac{1}{2} + \\frac{1}{3}}{1 - \\frac{1}{2}\\cdot\\frac{1}{3}} = \\frac{\\frac{5}{6}}{\\frac{5}{6}} = 1$.",
+        "Since $\\tan(\\theta + \\phi) = 1 = \\tan\\frac{\\pi}{4}$ (taking principal acute angles $\\theta, \\phi \\in (0, \\frac{\\pi}{4})$ so $\\theta + \\phi \\in (0, \\frac{\\pi}{2})$), it follows that $\\theta + \\phi = \\frac{\\pi}{4}$."
+      ],
+      "finalAnswer": "<p>$\\theta + \\phi = \\frac{\\pi}{4}$. Proved.</p>",
+      "boardTip": "Avoid circular reasoning: start by evaluating $\\tan(\\theta + \\phi)$ from the given values to obtain $1$, rather than assuming $\\theta + \\phi = \\frac{\\pi}{4}$ at step 1.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 6,
+        "part": "iii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q012",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin x - \\sin y}{\\cos x + \\cos y} = \\tan\\left(\\frac{x - y}{2}\\right)$.</p>",
+      "steps": [
+        "Apply sum-to-product identities: $\\sin x - \\sin y = 2\\cos\\left(\\frac{x+y}{2}\\right)\\sin\\left(\\frac{x-y}{2}\\right)$ and $\\cos x + \\cos y = 2\\cos\\left(\\frac{x+y}{2}\\right)\\cos\\left(\\frac{x-y}{2}\\right)$.",
+        "Cancel the common factor $2\\cos\\left(\\frac{x+y}{2}\\right)$: $\\text{LHS} = \\frac{\\sin\\left(\\frac{x-y}{2}\\right)}{\\cos\\left(\\frac{x-y}{2}\\right)} = \\tan\\left(\\frac{x-y}{2}\\right) = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin x - \\sin y}{\\cos x + \\cos y} = \\tan\\left(\\frac{x - y}{2}\\right)$. Proved.</p>",
+      "boardTip": "Write both sum-to-product expansions explicitly before cancelling $2\\cos\\left(\\frac{x+y}{2}\\right)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q013",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Find the value of $\\cos 75^\\circ$.</p>",
+      "steps": [
+        "Write $75^\\circ = 45^\\circ + 30^\\circ$ and apply $\\cos(A + B) = \\cos A\\cos B - \\sin A\\sin B$.",
+        "$\\cos 75^\\circ = \\cos 45^\\circ \\cos 30^\\circ - \\sin 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} - \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "Watch the minus sign in $\\cos(A + B) = \\cos A\\cos B - \\sin A\\sin B$; students often confuse it with $\\cos(A - B)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q014",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>The minute hand of a watch is $1.5\\text{ cm}$ long. How far does its tip move in $40$ minutes? (Use $\\pi = 3.14$).</p>",
+      "steps": [
+        "In $60$ minutes, a minute hand sweeps one full revolution ($2\\pi$ radians), so in $40$ minutes it sweeps $\\theta = \\frac{40}{60} \\times 2\\pi = \\frac{4\\pi}{3}\\text{ radians}$.",
+        "Use $l = r\\theta$ with $r = 1.5\\text{ cm}$: $l = 1.5 \\times \\frac{4\\pi}{3} = 2\\pi = 2 \\times 3.14 = 6.28\\text{ cm}$."
+      ],
+      "finalAnswer": "<p>$6.28\\text{ cm}$</p>",
+      "boardTip": "Notice $1.5 = \\frac{3}{2}$ cancels neatly with $\\frac{4\\pi}{3}$ to give $2\\pi$ before substituting $\\pi = 3.14$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "iii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q015",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>$25^\\circ = \\dots$</p>",
+      "steps": [
+        "Multiply degrees by $\\frac{\\pi}{180}$ to convert to radians: $25^\\circ = 25 \\times \\frac{\\pi}{180}$.",
+        "Divide numerator and denominator by $5$: $\\frac{5\\pi}{36}\\text{ radians}$."
+      ],
+      "finalAnswer": "<p>$\\frac{5\\pi}{36}\\text{ radians}$</p>",
+      "boardTip": "Keep the conversion factor straight: degrees to radians multiplies by $\\frac{\\pi}{180}$; radians to degrees multiplies by $\\frac{180}{\\pi}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q016",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Find the value of $\\sin 15^\\circ$.</p>",
+      "steps": [
+        "Express $15^\\circ = 45^\\circ - 30^\\circ$ and apply $\\sin(A - B) = \\sin A\\cos B - \\cos A\\sin B$.",
+        "$\\sin 15^\\circ = \\sin 45^\\circ \\cos 30^\\circ - \\cos 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} - \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "Notice $\\sin 15^\\circ = \\cos 75^\\circ = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$ (complementary angles).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q017",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 3x + \\sin x}{\\cos 3x + \\cos x} = \\tan 2x$.</p>",
+      "steps": [
+        "Use $\\sin C + \\sin D = 2\\sin\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$ on the numerator: $\\sin 3x + \\sin x = 2\\sin 2x \\cos x$.",
+        "Use $\\cos C + \\cos D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$ on the denominator: $\\cos 3x + \\cos x = 2\\cos 2x \\cos x$.",
+        "Cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 2x \\cos x}{2\\cos 2x \\cos x} = \\frac{\\sin 2x}{\\cos 2x} = \\tan 2x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 3x + \\sin x}{\\cos 3x + \\cos x} = \\tan 2x$. Proved.</p>",
+      "boardTip": "The average of $3x$ and $x$ is $2x$, so both numerator and denominator immediately yield angle $2x$ with a common $\\cos x$ factor.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "iii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q018",
+      "marks": "3",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\cos x = -\\frac{3}{5}$ and $x$ lies in the third quadrant, find the values of $\\sin x$, $\\tan x$ and $\\sec x$.</p>",
+      "steps": [
+        "Compute $\\sin^2 x = 1 - \\cos^2 x = 1 - \\left(-\\frac{3}{5}\\right)^2 = 1 - \\frac{9}{25} = \\frac{16}{25}$, so $\\sin x = \\pm\\frac{4}{5}$.",
+        "Since $x$ lies in the third quadrant, $\\sin x$ is negative while $\\tan x$ is positive, so $\\sin x = -\\frac{4}{5}$.",
+        "Compute the remaining ratios: $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{-4/5}{-3/5} = \\frac{4}{3}$ and $\\sec x = \\frac{1}{\\cos x} = -\\frac{5}{3}$."
+      ],
+      "finalAnswer": "<p>$\\sin x = -\\frac{4}{5}$, $\\tan x = \\frac{4}{3}$, $\\sec x = -\\frac{5}{3}$</p>",
+      "boardTip": "Use ASTC (All, Sin, Tan, Cos): in the third quadrant only $\\tan x$ and $\\cot x$ are positive; $\\sin x$, $\\cos x$, $\\sec x$, and $\\operatorname{cosec} x$ are all negative.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 9,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q019",
+      "marks": "3",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$.</p>",
+      "steps": [
+        "Apply sum-to-product formulas to numerator and denominator: $\\sin 5x + \\sin 3x = 2\\sin\\left(\\frac{5x+3x}{2}\\right)\\cos\\left(\\frac{5x-3x}{2}\\right) = 2\\sin 4x \\cos x$.",
+        "Similarly, $\\cos 5x + \\cos 3x = 2\\cos\\left(\\frac{5x+3x}{2}\\right)\\cos\\left(\\frac{5x-3x}{2}\\right) = 2\\cos 4x \\cos x$.",
+        "Cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 4x \\cos x}{2\\cos 4x \\cos x} = \\frac{\\sin 4x}{\\cos 4x} = \\tan 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$. Proved.</p>",
+      "boardTip": "This identity is a board favourite (repeated across multiple papers); always show the $\\frac{C+D}{2}$ and $\\frac{C-D}{2}$ step for full marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 10,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q020",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>$25^\\circ = \\dots\\text{ radian}$.</p>",
+      "steps": [
+        "Convert $25^\\circ$ to radians using $1^\\circ = \\frac{\\pi}{180}\\text{ radian}$: $25^\\circ = 25 \\times \\frac{\\pi}{180}$.",
+        "Simplify the fraction by dividing by $5$: $\\frac{5\\pi}{36}\\text{ radian}$."
+      ],
+      "finalAnswer": "<p>$\\frac{5\\pi}{36}$</p>",
+      "boardTip": "Leave the answer as an exact multiple of $\\pi$ unless a decimal approximation is explicitly requested.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 11,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q021",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\tan x = \\frac{5}{12}$ and $x$ lies in the 3rd quadrant, then find the value of $\\sin x$ and $\\cos x$.</p>",
+      "steps": [
+        "Use $\\sec^2 x = 1 + \\tan^2 x = 1 + \\left(\\frac{5}{12}\\right)^2 = 1 + \\frac{25}{144} = \\frac{169}{144}$, so $\\sec x = \\pm\\frac{13}{12}$.",
+        "Since $x$ lies in the 3rd quadrant, both $\\cos x$ and $\\sin x$ are negative, giving $\\sec x = -\\frac{13}{12}$ and $\\cos x = -\\frac{12}{13}$.",
+        "Find $\\sin x = \\tan x \\cos x = \\frac{5}{12} \\times \\left(-\\frac{12}{13}\\right) = -\\frac{5}{13}$."
+      ],
+      "finalAnswer": "<p>$\\sin x = -\\frac{5}{13}$, $\\cos x = -\\frac{12}{13}$</p>",
+      "boardTip": "Verify with the Pythagorean triple $5, 12, 13$: $\\sin^2 x + \\cos^2 x = \\frac{25}{169} + \\frac{144}{169} = 1$. (Note: the published key misprinted $\\cos x = -\\frac{4}{13}$ instead of $-\\frac{12}{13}$.)",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 11,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q022",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\cos 9x - \\cos 5x}{\\sin 17x - \\sin 3x} = -\\frac{\\sin 2x}{\\cos 10x}$.</p>",
+      "steps": [
+        "Apply $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$ to the numerator: $\\cos 9x - \\cos 5x = -2\\sin 7x \\sin 2x$.",
+        "Apply $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$ to the denominator: $\\sin 17x - \\sin 3x = 2\\cos 10x \\sin 7x$.",
+        "Divide and cancel $2\\sin 7x$: $\\text{LHS} = \\frac{-2\\sin 7x \\sin 2x}{2\\cos 10x \\sin 7x} = -\\frac{\\sin 2x}{\\cos 10x} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 9x - \\cos 5x}{\\sin 17x - \\sin 3x} = -\\frac{\\sin 2x}{\\cos 10x}$. Proved.</p>",
+      "boardTip": "Pay close attention to the leading minus sign in $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 12,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q023",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>Convert $\\frac{2\\pi}{3}$ radians into degree measure.</p>",
+      "steps": [
+        "Multiply by $\\frac{180^\\circ}{\\pi}$ to convert radians to degrees: $\\frac{2\\pi}{3} \\times \\frac{180^\\circ}{\\pi}$.",
+        "Cancel $\\pi$ and simplify: $2 \\times 60^\\circ = 120^\\circ$."
+      ],
+      "finalAnswer": "<p>$120^\\circ$</p>",
+      "boardTip": "For quick mental checks, remember $\\frac{\\pi}{3} = 60^\\circ$, so $\\frac{2\\pi}{3} = 2 \\times 60^\\circ = 120^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 13,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q024",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\sin x = \\frac{3}{5}$ and $x$ lies in the second quadrant, then find the values of the trigonometric functions $\\cos x$, $\\sec x$ and $\\tan x$.</p>",
+      "steps": [
+        "Use $\\cos^2 x = 1 - \\sin^2 x = 1 - \\left(\\frac{3}{5}\\right)^2 = 1 - \\frac{9}{25} = \\frac{16}{25}$, so $\\cos x = \\pm\\frac{4}{5}$.",
+        "Since $x$ is in the second quadrant, $\\cos x$ is negative, giving $\\cos x = -\\frac{4}{5}$.",
+        "Compute $\\sec x = \\frac{1}{\\cos x} = -\\frac{5}{4}$ and $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{3/5}{-4/5} = -\\frac{3}{4}$."
+      ],
+      "finalAnswer": "<p>$\\cos x = -\\frac{4}{5}$, $\\sec x = -\\frac{5}{4}$, $\\tan x = -\\frac{3}{4}$</p>",
+      "boardTip": "In the second quadrant only $\\sin x$ and $\\operatorname{cosec} x$ are positive; double-check that $\\cos x$, $\\sec x$, and $\\tan x$ all carry minus signs.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 13,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q025",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\cos(x + y) + \\cos(x - y) = 2\\cos x\\cos y$.</p>",
+      "steps": [
+        "Write the compound-angle expansions: $\\cos(x + y) = \\cos x\\cos y - \\sin x\\sin y$ and $\\cos(x - y) = \\cos x\\cos y + \\sin x\\sin y$.",
+        "Add the two equations: $\\cos(x + y) + \\cos(x - y) = (\\cos x\\cos y - \\sin x\\sin y) + (\\cos x\\cos y + \\sin x\\sin y) = 2\\cos x\\cos y$."
+      ],
+      "finalAnswer": "<p>$\\cos(x + y) + \\cos(x - y) = 2\\cos x\\cos y$. Proved.</p>",
+      "boardTip": "Derive this directly from $\\cos(x \\pm y)$ expansions rather than quoting sum-to-product backwards.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 14,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q026",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Prove that $\\cos\\left(\\frac{\\pi}{4} + x\\right) + \\cos\\left(\\frac{\\pi}{4} - x\\right) = \\sqrt{2}\\cos x$.</p>",
+      "steps": [
+        "Apply $\\cos(A + B) + \\cos(A - B) = 2\\cos A\\cos B$ with $A = \\frac{\\pi}{4}$ and $B = x$: $\\text{LHS} = 2\\cos\\frac{\\pi}{4}\\cos x$.",
+        "Substitute $\\cos\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$: $\\text{LHS} = 2 \\cdot \\frac{1}{\\sqrt{2}}\\cos x = \\sqrt{2}\\cos x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\cos\\left(\\frac{\\pi}{4} + x\\right) + \\cos\\left(\\frac{\\pi}{4} - x\\right) = \\sqrt{2}\\cos x$. Proved.</p>",
+      "boardTip": "Use the identity just proved in part (a) with $x \\to \\frac{\\pi}{4}$ and $y \\to x$ for a one-line finish.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 14,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q027",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Prove that $\\sin^2 \\frac{\\pi}{6} + \\cos^2 \\frac{\\pi}{3} - \\tan^2 \\frac{\\pi}{4} = -\\frac{1}{2}$.</p>",
+      "steps": [
+        "State the exact values: $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$, $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, and $\\tan\\frac{\\pi}{4} = 1$.",
+        "Evaluate each squared term: $\\sin^2\\frac{\\pi}{6} = \\frac{1}{4}$, $\\cos^2\\frac{\\pi}{3} = \\frac{1}{4}$, and $\\tan^2\\frac{\\pi}{4} = 1$.",
+        "Combine: $\\text{LHS} = \\frac{1}{4} + \\frac{1}{4} - 1 = \\frac{1}{2} - 1 = -\\frac{1}{2} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\sin^2 \\frac{\\pi}{6} + \\cos^2 \\frac{\\pi}{3} - \\tan^2 \\frac{\\pi}{4} = -\\frac{1}{2}$. Proved.</p>",
+      "boardTip": "List each standard value first ($\\frac{1}{2}, \\frac{1}{2}, 1$) before squaring so partial marks are secure.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 14,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q028",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\cos x = -\\frac{1}{2}$ and $x$ lies in the 3rd quadrant, find the values of $\\sin x$ and $\\tan x$.</p>",
+      "steps": [
+        "Use $\\sin^2 x = 1 - \\cos^2 x = 1 - \\left(-\\frac{1}{2}\\right)^2 = 1 - \\frac{1}{4} = \\frac{3}{4}$, so $\\sin x = \\pm\\frac{\\sqrt{3}}{2}$.",
+        "Since $x$ is in the 3rd quadrant, $\\sin x < 0$, so $\\sin x = -\\frac{\\sqrt{3}}{2}$.",
+        "Compute $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{-\\sqrt{3}/2}{-1/2} = \\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>$\\sin x = -\\frac{\\sqrt{3}}{2}$, $\\tan x = \\sqrt{3}$</p>",
+      "boardTip": "In the 3rd quadrant, $\\sin x$ and $\\cos x$ are both negative, making their ratio $\\tan x$ positive.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 15,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q029",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Prove that $\\tan^2 \\frac{\\pi}{6} + \\cos^2 \\frac{\\pi}{3} = \\frac{1}{2}$.</p>",
+      "steps": [
+        "Evaluate the printed left-hand side directly: $\\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$ and $\\cos\\frac{\\pi}{3} = \\frac{1}{2}$, so $\\tan^2\\frac{\\pi}{6} + \\cos^2\\frac{\\pi}{3} = \\frac{1}{3} + \\frac{1}{4} = \\frac{7}{12} \\neq \\frac{1}{2}$.",
+        "Thus $\\tan^2\\frac{\\pi}{6}$ in the PYQ paper is a misprint for $\\sin^2\\frac{\\pi}{6}$ (which the published key uses): $\\sin^2\\frac{\\pi}{6} + \\cos^2\\frac{\\pi}{3} = \\left(\\frac{1}{2}\\right)^2 + \\left(\\frac{1}{2}\\right)^2 = \\frac{1}{4} + \\frac{1}{4} = \\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>Printed PYQ has a misprint: $\\tan^2\\frac{\\pi}{6} + \\cos^2\\frac{\\pi}{3} = \\frac{7}{12}$; with the intended $\\sin^2\\frac{\\pi}{6}$, $\\sin^2\\frac{\\pi}{6} + \\cos^2\\frac{\\pi}{3} = \\frac{1}{2}$.</p>",
+      "boardTip": "Always substitute exact values first to check for paper misprints: $\\tan^2\\frac{\\pi}{6} = \\frac{1}{3}$ gives $\\frac{7}{12}$, whereas $\\sin^2\\frac{\\pi}{6} = \\frac{1}{4}$ gives $\\frac{1}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 15,
+        "part": "ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q030",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Evaluate: $\\sin 75^\\circ$.</p>",
+      "steps": [
+        "Split $75^\\circ = 45^\\circ + 30^\\circ$ and apply $\\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B$.",
+        "$\\sin 75^\\circ = \\sin 45^\\circ \\cos 30^\\circ + \\cos 45^\\circ \\sin 30^\\circ$.",
+        "Substitute standard values: $\\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "You can also rationalize the denominator as $\\frac{\\sqrt{6} + \\sqrt{2}}{4}$, though $\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$ matches the standard board key.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 16,
+        "part": "i",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q031",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$.</p>",
+      "steps": [
+        "Apply $\\sin C + \\sin D = 2\\sin\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$ to the numerator: $\\sin 5x + \\sin 3x = 2\\sin 4x \\cos x$.",
+        "Apply $\\cos C + \\cos D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$ to the denominator: $\\cos 5x + \\cos 3x = 2\\cos 4x \\cos x$.",
+        "Cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 4x \\cos x}{2\\cos 4x \\cos x} = \\tan 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$. Proved.</p>",
+      "boardTip": "Check that the middle angle $\\frac{5x + 3x}{2} = 4x$ matches the target $\\tan 4x$ on the RHS.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 16,
+        "part": "ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q032",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Which among the following is the value of $\\sin^2 \\frac{\\pi}{6} + \\tan^2 \\frac{\\pi}{4} + \\cos^2 \\frac{\\pi}{6}$?</p><ul><li>A) $0$</li><li>B) $2$</li><li>C) $\\frac{1}{2}$</li><li>D) $\\frac{1}{\\sqrt{3}}$</li></ul>",
+      "steps": [
+        "Group $\\sin^2\\frac{\\pi}{6} + \\cos^2\\frac{\\pi}{6} = 1$ using the Pythagorean identity $\\sin^2\\theta + \\cos^2\\theta = 1$.",
+        "Add $\\tan^2\\frac{\\pi}{4} = 1^2 = 1$: $1 + 1 = 2$."
+      ],
+      "finalAnswer": "<p>B) $2$</p>",
+      "boardTip": "Spot $\\sin^2\\frac{\\pi}{6} + \\cos^2\\frac{\\pi}{6} = 1$ right away instead of squaring fractions separately.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2020,
+        "number": 17,
+        "part": "i",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q033",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin x - \\sin y}{\\cos x + \\cos y} = \\tan\\left(\\frac{x - y}{2}\\right)$.</p>",
+      "steps": [
+        "Apply sum-to-product formulas: $\\sin x - \\sin y = 2\\cos\\left(\\frac{x+y}{2}\\right)\\sin\\left(\\frac{x-y}{2}\\right)$ and $\\cos x + \\cos y = 2\\cos\\left(\\frac{x+y}{2}\\right)\\cos\\left(\\frac{x-y}{2}\\right)$.",
+        "Cancel $2\\cos\\left(\\frac{x+y}{2}\\right)$ to obtain $\\frac{\\sin\\left(\\frac{x-y}{2}\\right)}{\\cos\\left(\\frac{x-y}{2}\\right)} = \\tan\\left(\\frac{x-y}{2}\\right) = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin x - \\sin y}{\\cos x + \\cos y} = \\tan\\left(\\frac{x - y}{2}\\right)$. Proved.</p>",
+      "boardTip": "Notice the common factor is $2\\cos\\left(\\frac{x+y}{2}\\right)$, leaving the half-difference $\\frac{x - y}{2}$ in $\\tan\\left(\\frac{x-y}{2}\\right)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2020,
+        "number": 17,
+        "part": "ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q034",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Find the value of $\\cos 15^\\circ$.</p>",
+      "steps": [
+        "Write $15^\\circ = 45^\\circ - 30^\\circ$ and apply $\\cos(A - B) = \\cos A\\cos B + \\sin A\\sin B$.",
+        "$\\cos 15^\\circ = \\cos 45^\\circ \\cos 30^\\circ + \\sin 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "Remember $\\cos 15^\\circ = \\sin 75^\\circ = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$ is greater than $\\sin 15^\\circ = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2020,
+        "number": 18,
+        "part": "ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q035",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\tan x = -\\frac{5}{12}$ and $x$ lies in the second quadrant, find all trigonometric functions.</p>",
+      "steps": [
+        "Use $\\sec^2 x = 1 + \\tan^2 x = 1 + \\left(-\\frac{5}{12}\\right)^2 = 1 + \\frac{25}{144} = \\frac{169}{144}$, so $\\sec x = \\pm\\frac{13}{12}$.",
+        "In the second quadrant, $\\sin x$ and $\\operatorname{cosec} x$ are positive while $\\cos x$, $\\sec x$, $\\tan x$, and $\\cot x$ are negative, so $\\sec x = -\\frac{13}{12}$ and $\\cos x = -\\frac{12}{13}$.",
+        "Find the remaining functions: $\\sin x = \\tan x \\cos x = \\left(-\\frac{5}{12}\\right)\\left(-\\frac{12}{13}\\right) = \\frac{5}{13}$, $\\operatorname{cosec} x = \\frac{13}{5}$, and $\\cot x = \\frac{1}{\\tan x} = -\\frac{12}{5}$."
+      ],
+      "finalAnswer": "<p>$\\sin x = \\frac{5}{13}$, $\\cos x = -\\frac{12}{13}$, $\\operatorname{cosec} x = \\frac{13}{5}$, $\\sec x = -\\frac{13}{12}$, $\\cot x = -\\frac{12}{5}$</p>",
+      "boardTip": "Remember the $5\\text{-}12\\text{-}13$ right-triangle triple and check that all five remaining functions are listed.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 19,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q036",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m03-t09"
+      ],
+      "question": "<p>Without using a triangle, find the value of $\\frac{\\sin x + \\cos x}{\\sin x - \\cos x}$, if $\\tan x = \\frac{3}{4}$.</p>",
+      "steps": [
+        "Divide both numerator and denominator by $\\cos x$ (valid since $\\tan x = \\frac{3}{4}$ implies $\\cos x \\neq 0$): $\\frac{\\sin x + \\cos x}{\\sin x - \\cos x} = \\frac{\\frac{\\sin x}{\\cos x} + 1}{\\frac{\\sin x}{\\cos x} - 1} = \\frac{\\tan x + 1}{\\tan x - 1}$.",
+        "Substitute $\\tan x = \\frac{3}{4}$: $\\frac{\\frac{3}{4} + 1}{\\frac{3}{4} - 1} = \\frac{\\frac{7}{4}}{-\\frac{1}{4}} = -7$."
+      ],
+      "finalAnswer": "<p>$-7$</p>",
+      "boardTip": "Dividing numerator and denominator by $\\cos x$ avoids quadrant ambiguity completely (the ratio depends only on $\\tan x$, not the sign of $\\sin x$ or $\\cos x$ separately).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q037",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$.</p>",
+      "steps": [
+        "Rewrite numerator and denominator using sum-to-product rules: $\\sin 5x + \\sin 3x = 2\\sin 4x \\cos x$ and $\\cos 5x + \\cos 3x = 2\\cos 4x \\cos x$.",
+        "Cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 4x \\cos x}{2\\cos 4x \\cos x} = \\tan 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$. Proved.</p>",
+      "boardTip": "State the $\\sin C + \\sin D$ and $\\cos C + \\cos D$ formulas clearly so the step from $5x, 3x$ to $4x, x$ is transparent.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 19,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q038",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>If the measurements of angles of a triangle are in the ratio $4:2:3$, then express the angles:</p><ul><li>i) in degree measure</li><li>ii) in radian measure.</li></ul>",
+      "steps": [
+        "Let the angles of the triangle be $4k$, $2k$, and $3k$. By the angle-sum property, $4k + 2k + 3k = 180^\\circ \\implies 9k = 180^\\circ \\implies k = 20^\\circ$.",
+        "Hence the three angles in degree measure are $4(20^\\circ) = 80^\\circ$, $2(20^\\circ) = 40^\\circ$, and $3(20^\\circ) = 60^\\circ$.",
+        "Convert each angle to radians using $\\times\\frac{\\pi}{180}$: $80^\\circ = \\frac{4\\pi}{9}$, $40^\\circ = \\frac{2\\pi}{9}$, and $60^\\circ = \\frac{\\pi}{3}$ radians."
+      ],
+      "finalAnswer": "<p>i) $80^\\circ,\\ 40^\\circ,\\ 60^\\circ$ &nbsp; ii) $\\frac{4\\pi}{9},\\ \\frac{2\\pi}{9},\\ \\frac{\\pi}{3}\\text{ radians}$</p>",
+      "boardTip": "Do not stop after finding the unit part $k = 20^\\circ = \\frac{\\pi}{9}$ (as the published key did); list all three angles $80^\\circ, 40^\\circ, 60^\\circ$ and their radian equivalents.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 20,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q039",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>$\\tan(2019\\pi - x) = \\dots$</p>",
+      "steps": [
+        "Split $2019\\pi = 2018\\pi + \\pi$. Since $\\tan$ has period $\\pi$ (and $2018\\pi$ is an integer multiple of $\\pi$), $\\tan(2018\\pi + \\pi - x) = \\tan(\\pi - x)$.",
+        "In the second quadrant, $\\tan(\\pi - x) = -\\tan x$."
+      ],
+      "finalAnswer": "<p>$-\\tan x$</p>",
+      "boardTip": "For any integer $n$, $\\tan(n\\pi - x) = -\\tan x$ because $\\tan$ has period $\\pi$ and is an odd function.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 20,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q040",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m03-t09"
+      ],
+      "question": "<p>Prove that $\\sin^2 8x - \\sin^2 4x = \\sin 12x \\sin 4x$.</p>",
+      "steps": [
+        "Recall the identity $\\sin^2 A - \\sin^2 B = \\sin(A + B)\\sin(A - B)$ (derived from $\\sin(A+B)\\sin(A-B) = (\\sin A\\cos B + \\cos A\\sin B)(\\sin A\\cos B - \\cos A\\sin B) = \\sin^2 A(1-\\sin^2 B) - (1-\\sin^2 A)\\sin^2 B$).",
+        "Set $A = 8x$ and $B = 4x$: $\\text{LHS} = \\sin(8x + 4x)\\sin(8x - 4x) = \\sin 12x \\sin 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\sin^2 8x - \\sin^2 4x = \\sin 12x \\sin 4x$. Proved.</p>",
+      "boardTip": "Memorize $\\sin^2 A - \\sin^2 B = \\sin(A + B)\\sin(A - B)$ alongside $\\cos^2 A - \\sin^2 B = \\cos(A + B)\\cos(A - B)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 21,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q041",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m03-t03"
+      ],
+      "question": "<p>Consider the graph of the function $f(x)$. Identify the function $f(x) = \\dots$</p><ul><li>i) $f(x) = \\sin x$</li><li>ii) $f(x) = \\cos x$</li><li>iii) $f(x) = \\tan x$</li><li>iv) $f(x) = \\operatorname{cosec} x$</li></ul>",
+      "steps": [
+        "Observe that the curve passes through the origin $(0, 0)$, reaches a maximum of $1$ at $x = \\frac{\\pi}{2}$, returns to $0$ at $x = \\pi$, and reaches a minimum of $-1$ at $x = \\frac{3\\pi}{2}$.",
+        "It is continuous and bounded between $-1$ and $1$ with period $2\\pi$, which uniquely identifies $f(x) = \\sin x$."
+      ],
+      "finalAnswer": "<p>i) $f(x) = \\sin x$</p>",
+      "boardTip": "Check the value at $x = 0$: $\\sin 0 = 0$ passes through the origin, whereas $\\cos 0 = 1$ starts at $(0, 1)$ and $\\tan x$, $\\operatorname{cosec} x$ have vertical asymptotes.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q22-trig.png",
+          "placement": "question",
+          "alt": "Graph of the sine function y = sin x on [-3pi, 3pi], oscillating between -1 and 1 and passing through the origin (0, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 22,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q042",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Find $\\sin 75^\\circ$.</p>",
+      "steps": [
+        "Write $75^\\circ = 45^\\circ + 30^\\circ$ and apply $\\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B$.",
+        "$\\sin 75^\\circ = \\sin 45^\\circ \\cos 30^\\circ + \\cos 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "Write out the expansion $\\sin(45^\\circ + 30^\\circ)$ explicitly even when an earlier paper key cross-references another question.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 23,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q043",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\cos 9x - \\cos 5x}{\\sin 17x - \\sin 3x} = -\\frac{\\sin 2x}{\\cos 10x}$.</p>",
+      "steps": [
+        "Factor the numerator using $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$: $\\cos 9x - \\cos 5x = -2\\sin 7x \\sin 2x$.",
+        "Factor the denominator using $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$: $\\sin 17x - \\sin 3x = 2\\cos 10x \\sin 7x$.",
+        "Divide and cancel $2\\sin 7x$: $\\text{LHS} = \\frac{-2\\sin 7x \\sin 2x}{2\\cos 10x \\sin 7x} = -\\frac{\\sin 2x}{\\cos 10x} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 9x - \\cos 5x}{\\sin 17x - \\sin 3x} = -\\frac{\\sin 2x}{\\cos 10x}$. Proved.</p>",
+      "boardTip": "Notice how $\\frac{9x+5x}{2} = 7x$ matches $\\frac{17x-3x}{2} = 7x$, producing the cancelling $\\sin 7x$ factor.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 24,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q044",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m03-t09"
+      ],
+      "question": "<p>Evaluate: $\\lim_{x \\to 0} \\frac{\\cos 9x - \\cos 5x}{\\sin 17x - \\sin 3x}$ <em>[Chapter 3 and 13 combined question]</em>.</p>",
+      "steps": [
+        "Substitute the trigonometric identity proved in part (a): $\\frac{\\cos 9x - \\cos 5x}{\\sin 17x - \\sin 3x} = -\\frac{\\sin 2x}{\\cos 10x}$ (for $x$ near $0$, $\\sin 7x \\neq 0$).",
+        "Take the limit as $x \\to 0$: $\\lim_{x \\to 0}\\left(-\\frac{\\sin 2x}{\\cos 10x}\\right) = -\\frac{\\sin 0}{\\cos 0} = -\\frac{0}{1} = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Using part (a) removes the $\\frac{0}{0}$ indeterminate form immediately without needing $\\lim_{x \\to 0}\\frac{\\sin x}{x} = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 24,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q045",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Find the value of $\\sin 75^\\circ$.</p>",
+      "steps": [
+        "Write $75^\\circ = 45^\\circ + 30^\\circ$ and apply $\\sin(A + B) = \\sin A\\cos B + \\cos A\\sin B$.",
+        "$\\sin 75^\\circ = \\sin 45^\\circ \\cos 30^\\circ + \\cos 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "Part (a) sets up the value $\\sin 75^\\circ = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$ needed in part (c) to find the chord length $AB$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 25,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q046",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>In the figure, $\\angle AOB = 30^\\circ$ and radius of the circle is $2\\text{ units}$. Find the length of minor arc $APB$ <em>(printed in the PYQ PDF as “length of chord $AB$”, which is asked in part (c))</em>.</p>",
+      "steps": [
+        "Convert the central angle $\\angle AOB = 30^\\circ$ to radians: $\\theta = 30 \\times \\frac{\\pi}{180} = \\frac{\\pi}{6}\\text{ radians}$.",
+        "Apply the arc-length formula $l = r\\theta$ with $r = 2\\text{ units}$: $l = 2 \\times \\frac{\\pi}{6} = \\frac{\\pi}{3} \\approx \\frac{3.14}{3} \\approx 1.05\\text{ units}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\pi}{3}\\text{ units}$ (approximately $1.05\\text{ units}$)</p>",
+      "boardTip": "Note two source errors: the PYQ repeated “chord $AB$” from part (c) instead of “arc $APB$”, and the published key miscalculated $\\frac{3.14}{3}$ as $1.57$ (which is $\\frac{3.14}{2}$); the true value is $\\frac{\\pi}{3} \\approx 1.05$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch03-imp2018-q25b-chord.png",
+          "placement": "question",
+          "alt": "Circle with centre O and chord AB subtending angle AOB = 30 degrees, with base angles OAB = OBA = 75 degrees and point P on minor arc AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 25,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q047",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m03-t09"
+      ],
+      "question": "<p>In the given circle of radius $2\\text{ units}$ with $\\angle AOB = 30^\\circ$, find the length of chord $AB$.</p>",
+      "steps": [
+        "In isosceles $\\Delta OAB$, $OA = OB = 2\\text{ units}$ and $\\angle AOB = 30^\\circ$, so the base angles are $\\angle OAB = \\angle OBA = \\frac{180^\\circ - 30^\\circ}{2} = 75^\\circ$.",
+        "Apply the sine rule in $\\Delta OAB$: $\\frac{AB}{\\sin 30^\\circ} = \\frac{OB}{\\sin 75^\\circ} \\implies \\frac{AB}{1/2} = \\frac{2}{\\sin 75^\\circ} \\implies AB = \\frac{1}{\\sin 75^\\circ}$.",
+        "Substitute $\\sin 75^\\circ = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$ from part (a): $AB = \\frac{2\\sqrt{2}}{\\sqrt{3} + 1} = \\sqrt{2}(\\sqrt{3} - 1) = \\sqrt{6} - \\sqrt{2}\\text{ units}$."
+      ],
+      "finalAnswer": "<p>$\\frac{2\\sqrt{2}}{\\sqrt{3} + 1}\\text{ units}$ (or $\\sqrt{6} - \\sqrt{2}\\text{ units}$)</p>",
+      "boardTip": "Using the sine rule $\\frac{AB}{\\sin 30^\\circ} = \\frac{r}{\\sin 75^\\circ}$ directly links parts (a) and (c); you can leave the answer as $\\frac{2\\sqrt{2}}{\\sqrt{3}+1}$ or rationalize to $\\sqrt{6} - \\sqrt{2}$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch03-imp2018-q25b-chord.png",
+          "placement": "question",
+          "alt": "Circle with centre O and chord AB subtending angle AOB = 30 degrees, with base angles OAB = OBA = 75 degrees and point P on minor arc AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 25,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q048",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "m03-t03"
+      ],
+      "question": "<p>The maximum value of the function $f(x) = \\sin x$ is $\\dots$</p><ul><li>i) $1$</li><li>ii) $\\frac{\\sqrt{3}}{2}$</li><li>iii) $\\frac{1}{2}$</li><li>iv) $2$</li></ul>",
+      "steps": [
+        "For all real $x$, the range of $\\sin x$ is $[-1, 1]$, i.e. $-1 \\le \\sin x \\le 1$.",
+        "The value $1$ is attained at $x = \\frac{\\pi}{2}$, so the maximum value is $1$."
+      ],
+      "finalAnswer": "<p>i) $1$</p>",
+      "boardTip": "Both $\\sin x$ and $\\cos x$ have range $[-1, 1]$ (minimum $-1$, maximum $1$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 26,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q049",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>Prove that $(\\sin x + \\cos x)^2 = 1 + \\sin 2x$.</p>",
+      "steps": [
+        "Expand the square: $(\\sin x + \\cos x)^2 = \\sin^2 x + \\cos^2 x + 2\\sin x\\cos x$.",
+        "Substitute $\\sin^2 x + \\cos^2 x = 1$ and $2\\sin x\\cos x = \\sin 2x$: $\\text{LHS} = 1 + \\sin 2x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$(\\sin x + \\cos x)^2 = 1 + \\sin 2x$. Proved.</p>",
+      "boardTip": "Keep this identity handy: it immediately bounds $|\\sin x + \\cos x|$ using $-1 \\le \\sin 2x \\le 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 26,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q050",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "m03-t03"
+      ],
+      "question": "<p>Find the maximum value of $\\sin x + \\cos x$.</p>",
+      "steps": [
+        "From part (b), $(\\sin x + \\cos x)^2 = 1 + \\sin 2x$.",
+        "Since the maximum value of $\\sin 2x$ is $1$ (attained at $x = \\frac{\\pi}{4}$), the maximum value of $(\\sin x + \\cos x)^2$ is $1 + 1 = 2$, so the maximum value of $\\sin x + \\cos x$ is $\\sqrt{2}$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{2}$</p>",
+      "boardTip": "A common trap is adding the separate maxima ($1 + 1 = 2$), which is wrong because $\\sin x$ and $\\cos x$ do not reach $1$ at the same $x$; use $a\\sin x + b\\cos x \\le \\sqrt{a^2 + b^2} = \\sqrt{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 26,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q051",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>$\\sin 765^\\circ = \\dots$</p>",
+      "steps": [
+        "Subtract multiples of $360^\\circ$ ($2 \\times 360^\\circ = 720^\\circ$): $\\sin 765^\\circ = \\sin(2 \\times 360^\\circ + 45^\\circ) = \\sin 45^\\circ$.",
+        "Evaluate $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{\\sqrt{2}}$</p>",
+      "boardTip": "Divide the angle by $360^\\circ$ to strip full revolutions cleanly: $765 = 2 \\times 360 + 45$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 27,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q052",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that: $\\frac{\\cos 7x + \\cos 5x}{\\sin 7x - \\sin 5x} = \\cot x$.</p>",
+      "steps": [
+        "Use $\\cos 7x + \\cos 5x = 2\\cos 6x \\cos x$ and $\\sin 7x - \\sin 5x = 2\\cos 6x \\sin x$.",
+        "Divide and cancel $2\\cos 6x$: $\\text{LHS} = \\frac{2\\cos 6x \\cos x}{2\\cos 6x \\sin x} = \\frac{\\cos x}{\\sin x} = \\cot x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 7x + \\cos 5x}{\\sin 7x - \\sin 5x} = \\cot x$. Proved.</p>",
+      "boardTip": "Notice how $\\frac{7x + 5x}{2} = 6x$ cancels out, leaving only the half-difference $\\frac{7x - 5x}{2} = x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 27,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q053",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>Prove that $\\cos 4x = 1 - 8\\sin^2 x \\cos^2 x$.</p>",
+      "steps": [
+        "Start with the double-angle identity $\\cos 2\\theta = 1 - 2\\sin^2 \\theta$ and set $\\theta = 2x$: $\\cos 4x = 1 - 2\\sin^2 2x$.",
+        "Substitute $\\sin 2x = 2\\sin x\\cos x$: $\\cos 4x = 1 - 2(2\\sin x\\cos x)^2 = 1 - 2(4\\sin^2 x\\cos^2 x) = 1 - 8\\sin^2 x\\cos^2 x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\cos 4x = 1 - 8\\sin^2 x \\cos^2 x$. Proved.</p>",
+      "boardTip": "Notice $(2\\sin x\\cos x)^2 = 4\\sin^2 x\\cos^2 x$, and multiplying by $2$ gives the coefficient $8$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 27,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q054",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>$\\sin(\\pi - x) = \\dots$</p>",
+      "steps": [
+        "The angle $\\pi - x$ (for acute $x$) lies in the second quadrant, where $\\sin$ is positive.",
+        "Since $\\pi$ is a horizontal axis angle, the function remains $\\sin$, giving $\\sin(\\pi - x) = \\sin x$."
+      ],
+      "finalAnswer": "<p>$\\sin x$</p>",
+      "boardTip": "At $\\pi \\pm x$ and $2\\pi \\pm x$, the trig ratio keeps its name ($\\sin \\to \\sin$); only check the quadrant sign.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 27,
+        "part": "or-a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q055",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$.</p>",
+      "steps": [
+        "Factor numerator and denominator: $\\sin 5x + \\sin 3x = 2\\sin 4x \\cos x$ and $\\cos 5x + \\cos 3x = 2\\cos 4x \\cos x$.",
+        "Cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 4x \\cos x}{2\\cos 4x \\cos x} = \\tan 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$. Proved.</p>",
+      "boardTip": "Always verify that $\\cos x$ cancels in both numerator and denominator, leaving $\\frac{\\sin 4x}{\\cos 4x} = \\tan 4x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 27,
+        "part": "or-b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q056",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>$\\sin 405^\\circ = \\dots$</p><ul><li>i) $\\frac{1}{2}$</li><li>ii) $\\frac{1}{\\sqrt{2}}$</li><li>iii) $\\frac{\\sqrt{3}}{2}$</li><li>iv) $1$</li></ul>",
+      "steps": [
+        "Subtract one full revolution $360^\\circ$: $\\sin 405^\\circ = \\sin(360^\\circ + 45^\\circ) = \\sin 45^\\circ$.",
+        "Recall $\\sin 45^\\circ = \\frac{1}{\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>ii) $\\frac{1}{\\sqrt{2}}$</p>",
+      "boardTip": "Angles differing by multiples of $360^\\circ$ are coterminal and have identical trigonometric values.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 28,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q057",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\sin x = \\frac{3}{5}$ and $x$ lies in the second quadrant, find the values $\\cos x$, $\\sec x$, $\\tan x$ and $\\cot x$.</p>",
+      "steps": [
+        "Find $\\cos^2 x = 1 - \\sin^2 x = 1 - \\frac{9}{25} = \\frac{16}{25}$; since $x$ is in the second quadrant, $\\cos x = -\\frac{4}{5}$.",
+        "Compute the remaining three ratios: $\\sec x = \\frac{1}{\\cos x} = -\\frac{5}{4}$, $\\tan x = \\frac{\\sin x}{\\cos x} = -\\frac{3}{4}$, and $\\cot x = \\frac{1}{\\tan x} = -\\frac{4}{3}$."
+      ],
+      "finalAnswer": "<p>$\\cos x = -\\frac{4}{5}$, $\\sec x = -\\frac{5}{4}$, $\\tan x = -\\frac{3}{4}$, $\\cot x = -\\frac{4}{3}$</p>",
+      "boardTip": "Read the list of requested functions carefully: all four requested ratios ($\\cos x, \\sec x, \\tan x, \\cot x$) are negative in Q2.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 28,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q058",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>$\\frac{7\\pi}{6}\\text{ radian} = \\dots\\text{ degree}$</p><ul><li>i) $210$</li><li>ii) $300$</li><li>iii) $240$</li><li>iv) $120$</li></ul>",
+      "steps": [
+        "Convert radians to degrees by multiplying by $\\frac{180}{\\pi}$: $\\frac{7\\pi}{6} \\times \\frac{180}{\\pi}$.",
+        "Simplify: $7 \\times 30 = 210^\\circ$."
+      ],
+      "finalAnswer": "<p>i) $210$</p>",
+      "boardTip": "Substitute $\\pi = 180^\\circ$ mentally: $\\frac{7}{6} \\times 180 = 7 \\times 30 = 210$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 28,
+        "part": "or-a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q059",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Find the value of $\\tan 75^\\circ$.</p>",
+      "steps": [
+        "Write $75^\\circ = 45^\\circ + 30^\\circ$ and apply $\\tan(A + B) = \\frac{\\tan A + \\tan B}{1 - \\tan A\\tan B}$.",
+        "$\\tan 75^\\circ = \\frac{\\tan 45^\\circ + \\tan 30^\\circ}{1 - \\tan 45^\\circ \\tan 30^\\circ} = \\frac{1 + \\frac{1}{\\sqrt{3}}}{1 - 1\\cdot\\frac{1}{\\sqrt{3}}} = \\frac{\\sqrt{3} + 1}{\\sqrt{3} - 1}$.",
+        "Rationalize the denominator by multiplying numerator and denominator by $\\sqrt{3} + 1$: $\\frac{(\\sqrt{3} + 1)^2}{3 - 1} = \\frac{4 + 2\\sqrt{3}}{2} = 2 + \\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>$2 + \\sqrt{3}$</p>",
+      "boardTip": "Rationalize $\\frac{\\sqrt{3}+1}{\\sqrt{3}-1}$ to $2 + \\sqrt{3}$; notice $\\tan 75^\\circ = \\cot 15^\\circ = 2 + \\sqrt{3}$ while $\\tan 15^\\circ = 2 - \\sqrt{3}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 28,
+        "part": "or-b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q060",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>$40^\\circ 20' = \\dots\\text{ radians}$</p><ul><li>i) $\\frac{112\\pi}{540}$</li><li>ii) $\\frac{211\\pi}{540}$</li><li>iii) $\\frac{122\\pi}{540}$</li><li>iv) $\\frac{121\\pi}{540}$</li></ul>",
+      "steps": [
+        "Convert minutes to degrees using $1^\\circ = 60'$: $40^\\circ 20' = \\left(40 + \\frac{20}{60}\\right)^\\circ = \\left(40\\frac{1}{3}\\right)^\\circ = \\frac{121}{3}^\\circ$.",
+        "Multiply by $\\frac{\\pi}{180}$: $\\frac{121}{3} \\times \\frac{\\pi}{180} = \\frac{121\\pi}{540}\\text{ radians}$."
+      ],
+      "finalAnswer": "<p>iv) $\\frac{121\\pi}{540}$</p>",
+      "boardTip": "Convert minutes into a single improper fraction of degrees ($40\\frac{1}{3} = \\frac{121}{3}$) before multiplying by $\\frac{\\pi}{180}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 29,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q061",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Prove that: $3\\sin\\left(\\frac{\\pi}{6}\\right)\\sec\\left(\\frac{\\pi}{3}\\right) - 4\\sin\\left(\\frac{5\\pi}{6}\\right)\\cot\\left(\\frac{\\pi}{4}\\right) = 1$.</p>",
+      "steps": [
+        "Evaluate the standard values: $\\sin\\frac{\\pi}{6} = \\frac{1}{2}$, $\\sec\\frac{\\pi}{3} = 2$, $\\cot\\frac{\\pi}{4} = 1$, and $\\sin\\frac{5\\pi}{6} = \\sin\\left(\\pi - \\frac{\\pi}{6}\\right) = \\sin\\frac{\\pi}{6} = \\frac{1}{2}$.",
+        "Substitute into the left-hand side: $\\text{LHS} = 3\\left(\\frac{1}{2}\\right)(2) - 4\\left(\\frac{1}{2}\\right)(1) = 3 - 2 = 1 = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$3\\sin\\left(\\frac{\\pi}{6}\\right)\\sec\\left(\\frac{\\pi}{3}\\right) - 4\\sin\\left(\\frac{5\\pi}{6}\\right)\\cot\\left(\\frac{\\pi}{4}\\right) = 1$. Proved.</p>",
+      "boardTip": "Reduce $\\sin\\left(\\frac{5\\pi}{6}\\right) = \\sin\\left(\\pi - \\frac{\\pi}{6}\\right) = +\\sin\\frac{\\pi}{6}$ carefully; $\\frac{5\\pi}{6}$ is in the second quadrant where $\\sin$ is positive.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 29,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q062",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>The degree measure of $\\frac{7\\pi}{6}$ radians is $\\dots$</p><ul><li>i) $120^\\circ$</li><li>ii) $102^\\circ$</li><li>iii) $201^\\circ$</li><li>iv) $210^\\circ$</li></ul>",
+      "steps": [
+        "Multiply by $\\frac{180^\\circ}{\\pi}$: $\\frac{7\\pi}{6} \\times \\frac{180^\\circ}{\\pi}$.",
+        "Simplify: $7 \\times 30^\\circ = 210^\\circ$."
+      ],
+      "finalAnswer": "<p>iv) $210^\\circ$</p>",
+      "boardTip": "Do not misread $210^\\circ$ as $201^\\circ$ among the distractor options.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 30,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\cos 7x + \\cos 5x}{\\sin 7x - \\sin 5x} = \\cot x$.</p>",
+      "steps": [
+        "Apply sum-to-product rules: $\\cos 7x + \\cos 5x = 2\\cos 6x \\cos x$ and $\\sin 7x - \\sin 5x = 2\\cos 6x \\sin x$.",
+        "Cancel $2\\cos 6x$: $\\text{LHS} = \\frac{2\\cos 6x \\cos x}{2\\cos 6x \\sin x} = \\cot x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 7x + \\cos 5x}{\\sin 7x - \\sin 5x} = \\cot x$. Proved.</p>",
+      "boardTip": "Write out the full sum-to-product step cleanly in the exam even if it feels routine.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 30,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q064",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>Which of the following is equal to $520^\\circ$?</p><ul><li>i) $\\frac{26\\pi}{9}$</li><li>ii) $9\\pi$</li><li>iii) $26\\pi$</li><li>iv) $\\frac{9\\pi}{26}$</li></ul>",
+      "steps": [
+        "Multiply $520^\\circ$ by $\\frac{\\pi}{180}$: $520 \\times \\frac{\\pi}{180} = \\frac{52\\pi}{18}$.",
+        "Divide numerator and denominator by $2$: $\\frac{26\\pi}{9}$."
+      ],
+      "finalAnswer": "<p>i) $\\frac{26\\pi}{9}$</p>",
+      "boardTip": "Note that the PYQ PDF dropped the degree superscript and printed `5200`; converting $520^\\circ$ gives $\\frac{26\\pi}{9}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 31,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q065",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m03-t03"
+      ],
+      "question": "<p>Which one of the following values of $\\sin x$ is incorrect?</p><ul><li>i) $0$</li><li>ii) $\\frac{1}{2}$</li><li>iii) $3$</li><li>iv) $1$</li></ul>",
+      "steps": [
+        "For every real angle $x$, $\\sin x$ satisfies $-1 \\le \\sin x \\le 1$.",
+        "Since $3 > 1$, $\\sin x = 3$ is impossible for any real $x$."
+      ],
+      "finalAnswer": "<p>iii) $3$</p>",
+      "boardTip": "Always check the range $[-1, 1]$ for both $\\sin x$ and $\\cos x$; any real value outside $[-1, 1]$ is invalid.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 32,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q066",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Prove that $\\cos\\left(\\frac{\\pi}{4} + x\\right) + \\cos\\left(\\frac{\\pi}{4} - x\\right) = \\sqrt{2}\\cos x$.</p>",
+      "steps": [
+        "Use $\\cos(A + B) + \\cos(A - B) = 2\\cos A\\cos B$ with $A = \\frac{\\pi}{4}$ and $B = x$: $\\text{LHS} = 2\\cos\\left(\\frac{\\pi}{4}\\right)\\cos x$.",
+        "Substitute $\\cos\\frac{\\pi}{4} = \\frac{1}{\\sqrt{2}}$: $\\text{LHS} = 2 \\times \\frac{1}{\\sqrt{2}}\\cos x = \\sqrt{2}\\cos x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\cos\\left(\\frac{\\pi}{4} + x\\right) + \\cos\\left(\\frac{\\pi}{4} - x\\right) = \\sqrt{2}\\cos x$. Proved.</p>",
+      "boardTip": "Both $\\cos(A+B)+\\cos(A-B)=2\\cos A\\cos B$ and sum-to-product $\\cos C + \\cos D$ give the same two-line proof.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 32,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q067",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>$\\sin 225^\\circ = \\dots$</p><ul><li>i) $\\frac{1}{\\sqrt{2}}$</li><li>ii) $\\frac{\\sqrt{3}}{2}$</li><li>iii) $-\\frac{1}{\\sqrt{2}}$</li><li>iv) $\\frac{1}{2}$</li></ul>",
+      "steps": [
+        "Write $225^\\circ = 180^\\circ + 45^\\circ$, which lies in the third quadrant where $\\sin$ is negative.",
+        "$\\sin(180^\\circ + 45^\\circ) = -\\sin 45^\\circ = -\\frac{1}{\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>iii) $-\\frac{1}{\\sqrt{2}}$</p>",
+      "boardTip": "Note that $225^\\circ$ is in Q3 ($180^\\circ < 225^\\circ < 270^\\circ$), so $\\sin 225^\\circ$ must be negative.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 32,
+        "part": "or-a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q068",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>$\\frac{2\\pi}{3}\\text{ radians} = \\dots\\text{ degree}$.</p>",
+      "steps": [
+        "Multiply $\\frac{2\\pi}{3}$ by $\\frac{180^\\circ}{\\pi}$: $\\frac{2\\pi}{3} \\times \\frac{180^\\circ}{\\pi}$.",
+        "Cancel $\\pi$ and simplify: $2 \\times 60^\\circ = 120^\\circ$."
+      ],
+      "finalAnswer": "<p>$120^\\circ$</p>",
+      "boardTip": "Notice $\\frac{2\\pi}{3}$ is two thirds of $180^\\circ$, which immediately gives $120^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 33,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q069",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>$\\cos(2\\pi - x) = \\dots$</p>",
+      "steps": [
+        "The angle $2\\pi - x$ (for acute $x$) lies in the fourth quadrant, where $\\cos$ is positive.",
+        "Alternatively, $\\cos(2\\pi - x) = \\cos(-x) = \\cos x$ since cosine has period $2\\pi$ and is an even function."
+      ],
+      "finalAnswer": "<p>$\\cos x$</p>",
+      "boardTip": "Cosine and secant are the only functions positive in the fourth quadrant, so $\\cos(2\\pi - x) = +\\cos x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 33,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q070",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>The value of $\\sin(\\pi - x) = \\dots$</p>",
+      "steps": [
+        "For acute $x$, $\\pi - x$ lies in the second quadrant where $\\sin$ is positive.",
+        "Using $\\sin(\\pi - x) = \\sin\\pi\\cos x - \\cos\\pi\\sin x = 0 - (-1)\\sin x = \\sin x$."
+      ],
+      "finalAnswer": "<p>$\\sin x$</p>",
+      "boardTip": "In the second quadrant $\\sin$ is positive, so $\\sin(\\pi - x) = \\sin x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 34,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q071",
+      "marks": "3",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\cos 4x + \\cos 3x + \\cos 2x}{\\sin 4x + \\sin 3x + \\sin 2x} = \\cot 3x$.</p>",
+      "steps": [
+        "Pair the $4x$ and $2x$ terms in both numerator and denominator because their average is $3x$: $\\text{LHS} = \\frac{(\\cos 4x + \\cos 2x) + \\cos 3x}{(\\sin 4x + \\sin 2x) + \\sin 3x}$.",
+        "Apply sum-to-product rules: $\\cos 4x + \\cos 2x = 2\\cos 3x \\cos x$ and $\\sin 4x + \\sin 2x = 2\\sin 3x \\cos x$.",
+        "Factor out $\\cos 3x$ from the numerator and $\\sin 3x$ from the denominator: $\\frac{\\cos 3x(2\\cos x + 1)}{\\sin 3x(2\\cos x + 1)} = \\frac{\\cos 3x}{\\sin 3x} = \\cot 3x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 4x + \\cos 3x + \\cos 2x}{\\sin 4x + \\sin 3x + \\sin 2x} = \\cot 3x$. Proved.</p>",
+      "boardTip": "Always group the outer angles ($4x$ and $2x$) whose mean equals the middle angle ($3x$) so $(2\\cos x + 1)$ factors out cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 34,
+        "part": "c",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q072",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Show that $\\tan 15^\\circ = 2 - \\sqrt{3}$.</p>",
+      "steps": [
+        "Write $15^\\circ = 45^\\circ - 30^\\circ$ and apply $\\tan(A - B) = \\frac{\\tan A - \\tan B}{1 + \\tan A\\tan B}$: $\\tan 15^\\circ = \\frac{\\tan 45^\\circ - \\tan 30^\\circ}{1 + \\tan 45^\\circ \\tan 30^\\circ}$.",
+        "Substitute $\\tan 45^\\circ = 1$ and $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$: $\\tan 15^\\circ = \\frac{1 - \\frac{1}{\\sqrt{3}}}{1 + 1\\cdot\\frac{1}{\\sqrt{3}}} = \\frac{\\sqrt{3} - 1}{\\sqrt{3} + 1}$.",
+        "Rationalize the denominator by multiplying by $\\sqrt{3} - 1$: $\\frac{(\\sqrt{3} - 1)^2}{3 - 1} = \\frac{3 - 2\\sqrt{3} + 1}{2} = \\frac{4 - 2\\sqrt{3}}{2} = 2 - \\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>$\\tan 15^\\circ = 2 - \\sqrt{3}$. Proved.</p>",
+      "boardTip": "Note that the published key accidentally printed $\\tan 15$ instead of $\\tan 30$ in the formula line, though it substituted $\\frac{1}{\\sqrt{3}}$ correctly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 35,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q073",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m03-t09"
+      ],
+      "question": "<p>Show that $\\tan 15^\\circ + \\cot 15^\\circ = 4$.</p>",
+      "steps": [
+        "From part (a), $\\tan 15^\\circ = 2 - \\sqrt{3}$.",
+        "Compute $\\cot 15^\\circ = \\frac{1}{\\tan 15^\\circ} = \\frac{1}{2 - \\sqrt{3}} = \\frac{2 + \\sqrt{3}}{4 - 3} = 2 + \\sqrt{3}$.",
+        "Add them: $\\tan 15^\\circ + \\cot 15^\\circ = (2 - \\sqrt{3}) + (2 + \\sqrt{3}) = 4 = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\tan 15^\\circ + \\cot 15^\\circ = 4$. Proved.</p>",
+      "boardTip": "You can also prove this directly via $\\frac{\\sin 15^\\circ}{\\cos 15^\\circ} + \\frac{\\cos 15^\\circ}{\\sin 15^\\circ} = \\frac{1}{\\sin 15^\\circ \\cos 15^\\circ} = \\frac{2}{\\sin 30^\\circ} = 4$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 35,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q074",
+      "marks": "3",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$.</p>",
+      "steps": [
+        "Use $\\sin C + \\sin D = 2\\sin\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$: $\\sin 5x + \\sin 3x = 2\\sin 4x \\cos x$.",
+        "Use $\\cos C + \\cos D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$: $\\cos 5x + \\cos 3x = 2\\cos 4x \\cos x$.",
+        "Cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 4x \\cos x}{2\\cos 4x \\cos x} = \\tan 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$. Proved.</p>",
+      "boardTip": "For a 3-mark proof, state the sum-to-product identities explicitly before substituting $C = 5x$ and $D = 3x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 37,
+        "part": "",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q075",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Prove that $\\frac{\\tan\\left(\\frac{\\pi}{4} + x\\right)}{\\tan\\left(\\frac{\\pi}{4} - x\\right)} = \\left(\\frac{1 + \\tan x}{1 - \\tan x}\\right)^2$.</p>",
+      "steps": [
+        "Expand numerator and denominator using $\\tan(A \\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}$ with $\\tan\\frac{\\pi}{4} = 1$: $\\tan\\left(\\frac{\\pi}{4} + x\\right) = \\frac{1 + \\tan x}{1 - \\tan x}$ and $\\tan\\left(\\frac{\\pi}{4} - x\\right) = \\frac{1 - \\tan x}{1 + \\tan x}$.",
+        "Take their ratio: $\\text{LHS} = \\frac{\\frac{1 + \\tan x}{1 - \\tan x}}{\\frac{1 - \\tan x}{1 + \\tan x}} = \\frac{(1 + \\tan x)^2}{(1 - \\tan x)^2} = \\left(\\frac{1 + \\tan x}{1 - \\tan x}\\right)^2 = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\tan\\left(\\frac{\\pi}{4} + x\\right)}{\\tan\\left(\\frac{\\pi}{4} - x\\right)} = \\left(\\frac{1 + \\tan x}{1 - \\tan x}\\right)^2$. Proved.</p>",
+      "boardTip": "Remember the shortcut formulas $\\tan\\left(\\frac{\\pi}{4} + x\\right) = \\frac{1+\\tan x}{1-\\tan x}$ and $\\tan\\left(\\frac{\\pi}{4} - x\\right) = \\frac{1-\\tan x}{1+\\tan x}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 38,
+        "part": "",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q076",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>Show that $\\tan x \\tan 2x \\tan 3x = \\tan 3x - \\tan 2x - \\tan x$.</p>",
+      "steps": [
+        "Write $3x = 2x + x$ and take $\\tan$ on both sides: $\\tan 3x = \\tan(2x + x) = \\frac{\\tan 2x + \\tan x}{1 - \\tan 2x \\tan x}$.",
+        "Cross-multiply by $1 - \\tan 2x \\tan x$: $\\tan 3x(1 - \\tan 2x \\tan x) = \\tan 2x + \\tan x$.",
+        "Expand and rearrange: $\\tan 3x - \\tan 3x \\tan 2x \\tan x = \\tan 2x + \\tan x \\implies \\tan x \\tan 2x \\tan 3x = \\tan 3x - \\tan 2x - \\tan x$."
+      ],
+      "finalAnswer": "<p>$\\tan x \\tan 2x \\tan 3x = \\tan 3x - \\tan 2x - \\tan x$. Proved.</p>",
+      "boardTip": "Whenever you see a product of tangents equal to a sum/difference of tangents where $A + B = C$, start from $\\tan C = \\tan(A + B)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 39,
+        "part": "",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Evaluate $\\tan\\left(\\frac{13\\pi}{6}\\right)$.</p>",
+      "steps": [
+        "Split $\\frac{13\\pi}{6} = \\frac{12\\pi + \\pi}{6} = 2\\pi + \\frac{\\pi}{6}$.",
+        "Since $\\tan$ has period $2\\pi$ (indeed $\\pi$), $\\tan\\left(2\\pi + \\frac{\\pi}{6}\\right) = \\tan\\frac{\\pi}{6} = \\frac{1}{\\sqrt{3}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{\\sqrt{3}}$</p>",
+      "boardTip": "Split improper multiples of $\\pi$ into an integer multiple of $2\\pi$ (or $\\pi$ for $\\tan$) plus an acute remainder.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 41,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q078",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\tan x = \\frac{1}{2}$ and $x$ is in the third quadrant, find $\\sin x$ and $\\cos x$.</p>",
+      "steps": [
+        "Use $\\sec^2 x = 1 + \\tan^2 x = 1 + \\left(\\frac{1}{2}\\right)^2 = \\frac{5}{4}$, so $\\sec x = \\pm\\frac{\\sqrt{5}}{2}$.",
+        "Since $x$ is in the third quadrant, $\\cos x$ and $\\sin x$ are both negative: $\\cos x = -\\frac{2}{\\sqrt{5}}$.",
+        "Then $\\sin x = \\tan x \\cos x = \\frac{1}{2}\\left(-\\frac{2}{\\sqrt{5}}\\right) = -\\frac{1}{\\sqrt{5}}$."
+      ],
+      "finalAnswer": "<p>$\\sin x = -\\frac{1}{\\sqrt{5}}$, $\\cos x = -\\frac{2}{\\sqrt{5}}$</p>",
+      "boardTip": "With legs $1$ and $2$, the hypotenuse is $\\sqrt{1^2 + 2^2} = \\sqrt{5}$; attach minus signs to both $\\sin x$ and $\\cos x$ for Q3.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 41,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q079",
+      "marks": "3",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\cos 3x + \\cos 7x - \\cos 2x}{\\sin 7x - \\sin 3x - \\sin 2x} = \\cot 2x$.</p>",
+      "steps": [
+        "Group the $7x$ and $3x$ terms because $\\frac{7x + 3x}{2} = 5x$ and $\\frac{7x - 3x}{2} = 2x$: $\\text{LHS} = \\frac{(\\cos 7x + \\cos 3x) - \\cos 2x}{(\\sin 7x - \\sin 3x) - \\sin 2x}$.",
+        "Apply sum-to-product rules: $\\cos 7x + \\cos 3x = 2\\cos 5x \\cos 2x$ and $\\sin 7x - \\sin 3x = 2\\cos 5x \\sin 2x$.",
+        "Factor out $\\cos 2x$ and $\\sin 2x$: $\\frac{2\\cos 5x \\cos 2x - \\cos 2x}{2\\cos 5x \\sin 2x - \\sin 2x} = \\frac{\\cos 2x(2\\cos 5x - 1)}{\\sin 2x(2\\cos 5x - 1)} = \\frac{\\cos 2x}{\\sin 2x} = \\cot 2x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 3x + \\cos 7x - \\cos 2x}{\\sin 7x - \\sin 3x - \\sin 2x} = \\cot 2x$. Proved.</p>",
+      "boardTip": "Pair the two angles whose half-difference gives the remaining angle ($\\frac{7x - 3x}{2} = 2x$) so $(2\\cos 5x - 1)$ cancels.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 42,
+        "part": "",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q080",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $x$ is in the third quadrant, then choose the possible value of $\\operatorname{cosec} x$ from the bracket: $\\left[-\\frac{3}{5},\\ \\frac{3}{5},\\ \\frac{5}{3},\\ -\\frac{5}{3}\\right]$.</p>",
+      "steps": [
+        "In the third quadrant, $\\sin x < 0$, so its reciprocal $\\operatorname{cosec} x$ must also be negative; this eliminates $\\frac{3}{5}$ and $\\frac{5}{3}$.",
+        "Furthermore, $|\\sin x| \\le 1$ implies $|\\operatorname{cosec} x| \\ge 1$; since $\\left|-\\frac{3}{5}\\right| < 1$, only $-\\frac{5}{3}$ is possible."
+      ],
+      "finalAnswer": "<p>$-\\frac{5}{3}$</p>",
+      "boardTip": "Check BOTH conditions for $\\operatorname{cosec} x$ in Q3: it must be negative AND satisfy $|\\operatorname{cosec} x| \\ge 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 43,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q081",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>Evaluate $\\tan x$ and $\\sec x$ for the $x$ in part (a) (where $x$ is in the third quadrant and $\\operatorname{cosec} x = -\\frac{5}{3}$).</p>",
+      "steps": [
+        "From part (a), $\\operatorname{cosec} x = -\\frac{5}{3}$, so $\\sin x = -\\frac{3}{5}$.",
+        "Find $\\cos^2 x = 1 - \\sin^2 x = 1 - \\frac{9}{25} = \\frac{16}{25}$; since $x$ is in the third quadrant, $\\cos x = -\\frac{4}{5}$.",
+        "Compute $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{-3/5}{-4/5} = \\frac{3}{4}$ and $\\sec x = \\frac{1}{\\cos x} = -\\frac{5}{4}$."
+      ],
+      "finalAnswer": "<p>$\\tan x = \\frac{3}{4}$, $\\sec x = -\\frac{5}{4}$</p>",
+      "boardTip": "Remember the $3\\text{-}4\\text{-}5$ triple and keep $\\tan x > 0$, $\\sec x < 0$ in the third quadrant.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 43,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q082",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Find the value of $\\sin\\left(\\frac{31\\pi}{3}\\right)$.</p>",
+      "steps": [
+        "Rewrite $\\frac{31\\pi}{3} = \\frac{30\\pi + \\pi}{3} = 10\\pi + \\frac{\\pi}{3}$.",
+        "Since $10\\pi = 5(2\\pi)$ is an integer multiple of the period $2\\pi$, $\\sin\\left(10\\pi + \\frac{\\pi}{3}\\right) = \\sin\\frac{\\pi}{3} = \\frac{\\sqrt{3}}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3}}{2}$</p>",
+      "boardTip": "Always extract an EVEN multiple of $\\pi$ ($10\\pi$, not $9\\pi$) when using $2\\pi$-periodicity of $\\sin$ and $\\cos$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 45,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q083",
+      "marks": "3",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m03-t07"
+      ],
+      "question": "<p>Show that $(\\cos x + \\cos y)^2 + (\\sin x + \\sin y)^2 = 4\\cos^2\\left(\\frac{x - y}{2}\\right)$.</p>",
+      "steps": [
+        "Expand both squares on the left-hand side: $\\text{LHS} = (\\cos^2 x + \\sin^2 x) + (\\cos^2 y + \\sin^2 y) + 2(\\cos x\\cos y + \\sin x\\sin y)$.",
+        "Simplify using $\\cos^2 \\theta + \\sin^2 \\theta = 1$ and $\\cos x\\cos y + \\sin x\\sin y = \\cos(x - y)$: $\\text{LHS} = 1 + 1 + 2\\cos(x - y) = 2[1 + \\cos(x - y)]$.",
+        "Apply the half-angle identity $1 + \\cos\\theta = 2\\cos^2\\left(\\frac{\\theta}{2}\\right)$ with $\\theta = x - y$: $\\text{LHS} = 2 \\cdot 2\\cos^2\\left(\\frac{x - y}{2}\\right) = 4\\cos^2\\left(\\frac{x - y}{2}\\right) = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$(\\cos x + \\cos y)^2 + (\\sin x + \\sin y)^2 = 4\\cos^2\\left(\\frac{x - y}{2}\\right)$. Proved.</p>",
+      "boardTip": "Do not drop the $/2$ in $1 + \\cos(x - y) = 2\\cos^2\\left(\\frac{x - y}{2}\\right)$ (the published key omitted `/2` in its final two lines).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 45,
+        "part": "iii",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q084",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>Expand $\\cos(x + y)$ and hence prove $\\cos 2x = 1 - 2\\sin^2 x$.</p>",
+      "steps": [
+        "Expand $\\cos(x + y) = \\cos x\\cos y - \\sin x\\sin y$.",
+        "Set $y = x$: $\\cos 2x = \\cos(x + x) = \\cos^2 x - \\sin^2 x$.",
+        "Substitute $\\cos^2 x = 1 - \\sin^2 x$: $\\cos 2x = (1 - \\sin^2 x) - \\sin^2 x = 1 - 2\\sin^2 x$."
+      ],
+      "finalAnswer": "<p>$\\cos(x + y) = \\cos x\\cos y - \\sin x\\sin y$; setting $y = x$ gives $\\cos 2x = 1 - 2\\sin^2 x$. Proved.</p>",
+      "boardTip": "Note that the PYQ PDF misprinted `1 - 2 sin 2x` (dropping the superscript on $\\sin^2 x$); write both $\\cos(x + y)$ and the substitution $y = x$ clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 46,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q085",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Show that $\\frac{\\cos 8A \\cos 5A - \\cos 12A \\cos 9A}{\\sin 8A \\cos 5A + \\cos 12A \\sin 9A} = \\tan 4A$.</p>",
+      "steps": [
+        "Multiply numerator and denominator by $2$ and apply product-to-sum rules ($2\\cos X\\cos Y = \\cos(X+Y)+\\cos(X-Y)$, $2\\sin X\\cos Y = \\sin(X+Y)+\\sin(X-Y)$, $2\\cos X\\sin Y = \\sin(X+Y)-\\sin(X-Y)$):",
+        "Numerator: $2\\cos 8A\\cos 5A - 2\\cos 12A\\cos 9A = (\\cos 13A + \\cos 3A) - (\\cos 21A + \\cos 3A) = \\cos 13A - \\cos 21A$.",
+        "Denominator: $2\\sin 8A\\cos 5A + 2\\cos 12A\\sin 9A = (\\sin 13A + \\sin 3A) + (\\sin 21A - \\sin 3A) = \\sin 13A + \\sin 21A$.",
+        "Now apply sum-to-product rules: $\\frac{\\cos 13A - \\cos 21A}{\\sin 21A + \\sin 13A} = \\frac{-2\\sin 17A \\sin(-4A)}{2\\sin 17A \\cos 4A} = \\frac{2\\sin 17A \\sin 4A}{2\\sin 17A \\cos 4A} = \\frac{\\sin 4A}{\\cos 4A} = \\tan 4A = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\cos 8A \\cos 5A - \\cos 12A \\cos 9A}{\\sin 8A \\cos 5A + \\cos 12A \\sin 9A} = \\tan 4A$. Proved.</p>",
+      "boardTip": "Product-to-sum identities do NOT divide angles by $2$ (unlike sum-to-product): $2\\cos 8A\\cos 5A = \\cos 13A + \\cos 3A$. (The published key wrongly divided by $2$ and obtained $\\tan 2A$ instead of $\\tan 4A$.)",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 47,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q086",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>Find the degree measure corresponding to $\\frac{11}{14}$ radians (Use $\\pi = \\frac{22}{7}$).</p>",
+      "steps": [
+        "Multiply by $\\frac{180^\\circ}{\\pi}$ and substitute $\\pi = \\frac{22}{7}$: $\\frac{11}{14} \\times \\frac{180^\\circ}{\\pi} = \\frac{11}{14} \\times 180^\\circ \\times \\frac{7}{22}$.",
+        "Cancel $11/22 = \\frac{1}{2}$ and $7/14 = \\frac{1}{2}$: $\\frac{180^\\circ}{4} = 45^\\circ$."
+      ],
+      "finalAnswer": "<p>$45^\\circ$</p>",
+      "boardTip": "When $\\pi = \\frac{22}{7}$ is given, replace $\\frac{1}{\\pi}$ directly by $\\frac{7}{22}$ before simplifying.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 48,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q087",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m03-t02"
+      ],
+      "question": "<p>If $\\cos x = -\\frac{1}{2}$ and $x$ lies in the third quadrant, find $\\sin x$ and $\\tan x$.</p>",
+      "steps": [
+        "Use $\\sin^2 x = 1 - \\cos^2 x = 1 - \\frac{1}{4} = \\frac{3}{4}$; since $x$ is in the third quadrant, $\\sin x = -\\frac{\\sqrt{3}}{2}$.",
+        "Compute $\\tan x = \\frac{\\sin x}{\\cos x} = \\frac{-\\sqrt{3}/2}{-1/2} = \\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>$\\sin x = -\\frac{\\sqrt{3}}{2}$, $\\tan x = \\sqrt{3}$</p>",
+      "boardTip": "In the third quadrant, $\\sin x < 0$ and $\\tan x > 0$; verify $\\sin^2 x + \\cos^2 x = \\frac{3}{4} + \\frac{1}{4} = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 48,
+        "part": "ii",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q088",
+      "marks": "3",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$.</p>",
+      "steps": [
+        "Use $\\sin C + \\sin D = 2\\sin\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$: $\\sin 5x + \\sin 3x = 2\\sin 4x \\cos x$.",
+        "Use $\\cos C + \\cos D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\cos\\left(\\frac{C-D}{2}\\right)$: $\\cos 5x + \\cos 3x = 2\\cos 4x \\cos x$.",
+        "Divide and cancel $2\\cos x$: $\\text{LHS} = \\frac{2\\sin 4x \\cos x}{2\\cos 4x \\cos x} = \\tan 4x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x + \\sin 3x}{\\cos 5x + \\cos 3x} = \\tan 4x$. Proved.</p>",
+      "boardTip": "State both sum-to-product formulas before substituting $5x$ and $3x$ to ensure all 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 49,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q089",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>Convert $\\frac{31}{3}\\pi$ radian into degree measure.</p>",
+      "steps": [
+        "Multiply by $\\frac{180^\\circ}{\\pi}$: $\\frac{31\\pi}{3} \\times \\frac{180^\\circ}{\\pi}$.",
+        "Simplify: $31 \\times 60^\\circ = 1860^\\circ$."
+      ],
+      "finalAnswer": "<p>$1860^\\circ$</p>",
+      "boardTip": "Replacing $\\pi$ by $180^\\circ$ gives $31 \\times \\frac{180^\\circ}{3} = 31 \\times 60^\\circ = 1860^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 50,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q090",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m03-t04"
+      ],
+      "question": "<p>Find the value of $\\sin\\frac{31\\pi}{3}$.</p>",
+      "steps": [
+        "Using part (i), $\\frac{31\\pi}{3} = 1860^\\circ = 5 \\times 360^\\circ + 60^\\circ$ (equivalently $10\\pi + \\frac{\\pi}{3}$).",
+        "Since full revolutions of $360^\\circ$ do not change $\\sin$, $\\sin\\frac{31\\pi}{3} = \\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sqrt{3}}{2}$</p>",
+      "boardTip": "Always check the remainder after subtracting multiples of $360^\\circ$ (or $2\\pi$); here $1860 - 1800 = 60^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 50,
+        "part": "ii",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q091",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m03-t08"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin 5x - 2\\sin 3x + \\sin x}{\\cos 5x - \\cos x} = \\tan x$.</p>",
+      "steps": [
+        "Group $\\sin 5x + \\sin x$ in the numerator and apply sum-to-product rules: $\\sin 5x + \\sin x = 2\\sin 3x \\cos 2x$, and $\\cos 5x - \\cos x = -2\\sin 3x \\sin 2x$.",
+        "Substitute into the left-hand side and factor $2\\sin 3x$: $\\text{LHS} = \\frac{2\\sin 3x \\cos 2x - 2\\sin 3x}{-2\\sin 3x \\sin 2x} = \\frac{2\\sin 3x(\\cos 2x - 1)}{-2\\sin 3x \\sin 2x} = \\frac{1 - \\cos 2x}{\\sin 2x}$.",
+        "Apply double-angle identities $1 - \\cos 2x = 2\\sin^2 x$ and $\\sin 2x = 2\\sin x\\cos x$: $\\text{LHS} = \\frac{2\\sin^2 x}{2\\sin x\\cos x} = \\frac{\\sin x}{\\cos x} = \\tan x = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin 5x - 2\\sin 3x + \\sin x}{\\cos 5x - \\cos x} = \\tan x$. Proved.</p>",
+      "boardTip": "Grouping $\\sin 5x + \\sin x$ brings out $\\sin 3x$, which cancels with the $-2\\sin 3x$ factor from $\\cos 5x - \\cos x$; finish with $1 - \\cos 2x = 2\\sin^2 x$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 51,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q092",
+      "marks": "1",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m03-t01"
+      ],
+      "question": "<p>Convert $20^\\circ 40'$ into radian measure.</p>",
+      "steps": [
+        "Convert $40'$ into degrees using $60' = 1^\\circ$: $20^\\circ 40' = \\left(20 + \\frac{40}{60}\\right)^\\circ = \\left(20 + \\frac{2}{3}\\right)^\\circ = \\frac{62}{3}^\\circ$.",
+        "Multiply by $\\frac{\\pi}{180}$: $\\frac{62}{3} \\times \\frac{\\pi}{180} = \\frac{31\\pi}{270}\\text{ radians}$."
+      ],
+      "finalAnswer": "<p>$\\frac{31\\pi}{270}\\text{ radians}$</p>",
+      "boardTip": "Reduce $\\frac{62}{180} = \\frac{31}{90}$ before multiplying by $\\frac{1}{3}$ to avoid arithmetic slips.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 52,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q093",
+      "marks": "1",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m03-t06"
+      ],
+      "question": "<p>If $\\sin x = \\frac{12}{13}$ and $x$ is an acute angle, find the value of $\\cos 2x$.</p>",
+      "steps": [
+        "Use the double-angle identity $\\cos 2x = 1 - 2\\sin^2 x$.",
+        "Substitute $\\sin x = \\frac{12}{13}$: $\\cos 2x = 1 - 2\\left(\\frac{12}{13}\\right)^2 = 1 - \\frac{288}{169} = \\frac{169 - 288}{169} = -\\frac{119}{169}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{119}{169}$</p>",
+      "boardTip": "Notice $\\cos 2x$ is negative even though $x$ is acute ($\\sin x = \\frac{12}{13} > \\frac{1}{\\sqrt{2}}$ implies $45^\\circ < x < 90^\\circ$, so $90^\\circ < 2x < 180^\\circ$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 52,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q094",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Show that: $\\sin(40^\\circ + x)\\cos(10^\\circ + x) - \\cos(40^\\circ + x)\\sin(10^\\circ + x) = \\frac{1}{2}$.</p>",
+      "steps": [
+        "Recognize the pattern $\\sin A\\cos B - \\cos A\\sin B = \\sin(A - B)$ with $A = 40^\\circ + x$ and $B = 10^\\circ + x$.",
+        "Then $\\text{LHS} = \\sin[(40^\\circ + x) - (10^\\circ + x)] = \\sin 30^\\circ = \\frac{1}{2} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\sin(40^\\circ + x)\\cos(10^\\circ + x) - \\cos(40^\\circ + x)\\sin(10^\\circ + x) = \\frac{1}{2}$. Proved.</p>",
+      "boardTip": "Look for matching $(40^\\circ + x)$ and $(10^\\circ + x)$ arguments before expanding anything; the $x$ cancels immediately inside $\\sin(A - B)$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 52,
+        "part": "c",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q095",
+      "marks": "4",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m03-t09"
+      ],
+      "question": "<p>If $x + y = \\frac{\\pi}{4}$, then prove that $(1 + \\tan x)(1 + \\tan y) = 2$ and hence deduce $\\tan \\frac{\\pi}{8}$.</p>",
+      "steps": [
+        "Take $\\tan$ on both sides of $x + y = \\frac{\\pi}{4}$: $\\tan(x + y) = \\tan\\frac{\\pi}{4} = 1$, so $\\frac{\\tan x + \\tan y}{1 - \\tan x\\tan y} = 1$.",
+        "Cross-multiply and rearrange: $\\tan x + \\tan y = 1 - \\tan x\\tan y \\implies \\tan x + \\tan y + \\tan x\\tan y = 1$.",
+        "Add $1$ to both sides and factor: $1 + \\tan x + \\tan y(1 + \\tan x) = 2 \\implies (1 + \\tan x)(1 + \\tan y) = 2$. Proved.",
+        "To deduce $\\tan\\frac{\\pi}{8}$, set $x = y = \\frac{\\pi}{8}$ (so $x + y = \\frac{\\pi}{4}$): $\\left(1 + \\tan\\frac{\\pi}{8}\\right)^2 = 2$. Since $0 < \\frac{\\pi}{8} < \\frac{\\pi}{2}$, $\\tan\\frac{\\pi}{8} > 0$, so $1 + \\tan\\frac{\\pi}{8} = \\sqrt{2} \\implies \\tan\\frac{\\pi}{8} = \\sqrt{2} - 1$."
+      ],
+      "finalAnswer": "<p>$(1 + \\tan x)(1 + \\tan y) = 2$ (proved); $\\tan\\frac{\\pi}{8} = \\sqrt{2} - 1$.</p>",
+      "boardTip": "Remember to finish the deduction of $\\tan\\frac{\\pi}{8} = \\sqrt{2} - 1$ by putting $x = y = \\frac{\\pi}{8}$ and rejecting $1 + \\tan\\frac{\\pi}{8} = -\\sqrt{2}$ (as $\\tan\\frac{\\pi}{8} > 0$); the published key stopped after proving $(1+\\tan x)(1+\\tan y)=2$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 53,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q096",
+      "marks": "2",
+      "examTags": [
+        "March 2008"
+      ],
+      "topicIds": [
+        "m03-t07"
+      ],
+      "question": "<p>Prove that $\\frac{\\sin x}{1 + \\cos x} = \\tan \\frac{x}{2}$.</p>",
+      "steps": [
+        "Apply half-angle formulas: $\\sin x = 2\\sin\\frac{x}{2}\\cos\\frac{x}{2}$ and $1 + \\cos x = 2\\cos^2\\frac{x}{2}$.",
+        "Substitute and cancel $2\\cos\\frac{x}{2}$: $\\text{LHS} = \\frac{2\\sin\\frac{x}{2}\\cos\\frac{x}{2}}{2\\cos^2\\frac{x}{2}} = \\frac{\\sin\\frac{x}{2}}{\\cos\\frac{x}{2}} = \\tan\\frac{x}{2} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$\\frac{\\sin x}{1 + \\cos x} = \\tan \\frac{x}{2}$. Proved.</p>",
+      "boardTip": "Remember the twin half-angle identities: $1 + \\cos x = 2\\cos^2\\frac{x}{2}$ and $1 - \\cos x = 2\\sin^2\\frac{x}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2008,
+        "number": 54,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q097",
+      "marks": "2",
+      "examTags": [
+        "March 2008"
+      ],
+      "topicIds": [
+        "m03-t03"
+      ],
+      "question": "<p>Find the domain and range of $f(x) = \\cos 2x$.</p>",
+      "steps": [
+        "Since $\\cos 2x$ is defined for every real number $x$, its domain is the set of all real numbers $\\mathbb{R}$.",
+        "Because $-1 \\le \\cos \\theta \\le 1$ for every real $\\theta = 2x$, the values of $\\cos 2x$ cover the entire closed interval $[-1, 1]$."
+      ],
+      "finalAnswer": "<p>$\\text{Domain} = \\mathbb{R}$, $\\text{Range} = [-1, 1]$</p>",
+      "boardTip": "Scaling the angle ($2x$ instead of $x$) changes the period from $2\\pi$ to $\\pi$, NOT the domain $\\mathbb{R}$ or range $[-1, 1]$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2008,
+        "number": 54,
+        "part": "ii",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q098",
+      "marks": "2",
+      "examTags": [
+        "March 2008"
+      ],
+      "topicIds": [
+        "m03-t05"
+      ],
+      "question": "<p>Calculate $\\cos 75^\\circ$ and $\\cos 15^\\circ$ using the values of $\\cos 45^\\circ$ and $\\cos 30^\\circ$.</p>",
+      "steps": [
+        "For $\\cos 75^\\circ = \\cos(45^\\circ + 30^\\circ) = \\cos 45^\\circ \\cos 30^\\circ - \\sin 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} - \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$.",
+        "For $\\cos 15^\\circ = \\cos(45^\\circ - 30^\\circ) = \\cos 45^\\circ \\cos 30^\\circ + \\sin 45^\\circ \\sin 30^\\circ = \\frac{1}{\\sqrt{2}}\\cdot\\frac{\\sqrt{3}}{2} + \\frac{1}{\\sqrt{2}}\\cdot\\frac{1}{2} = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$."
+      ],
+      "finalAnswer": "<p>$\\cos 75^\\circ = \\frac{\\sqrt{3} - 1}{2\\sqrt{2}}$, $\\cos 15^\\circ = \\frac{\\sqrt{3} + 1}{2\\sqrt{2}}$</p>",
+      "boardTip": "Since cosine decreases on $[0^\\circ, 90^\\circ]$, $\\cos 15^\\circ > \\cos 75^\\circ$ — use this sanity check to confirm the $+$ and $-$ signs.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2008,
+        "number": 55,
+        "part": "i",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m03-q099",
+      "marks": "3",
+      "examTags": [
+        "March 2008"
+      ],
+      "topicIds": [
+        "m03-t03"
+      ],
+      "question": "<p>Draw the graph of $f(x) = \\sin 2x$.</p>",
+      "steps": [
+        "Note that $f(x) = \\sin 2x$ has domain $\\mathbb{R}$, range $[-1, 1]$, and period $\\frac{2\\pi}{2} = \\pi$.",
+        "Tabulate values across $\\left[-\\frac{3\\pi}{2}, \\frac{3\\pi}{2}\\right]$ at steps of $\\frac{\\pi}{4}$: $(-\\frac{3\\pi}{2}, 0)$, $(-\\frac{5\\pi}{4}, -1)$, $(-\\pi, 0)$, $(-\\frac{3\\pi}{4}, 1)$, $(-\\frac{\\pi}{2}, 0)$, $(-\\frac{\\pi}{4}, -1)$, $(0, 0)$, $(\\frac{\\pi}{4}, 1)$, $(\\frac{\\pi}{2}, 0)$, $(\\frac{3\\pi}{4}, -1)$, $(\\pi, 0)$, $(\\frac{5\\pi}{4}, 1)$, $(\\frac{3\\pi}{2}, 0)$.",
+        "Plot the points and join them with a smooth sinusoidal wave oscillating between $-1$ and $1$, as shown in the figure."
+      ],
+      "finalAnswer": "<p>Smooth sinusoidal curve $y = \\sin 2x$ with range $[-1, 1]$, period $\\pi$, zeros at $\\frac{n\\pi}{2}$, maxima $1$ at $\\frac{\\pi}{4} + n\\pi$, and minima $-1$ at $\\frac{3\\pi}{4} + n\\pi$ (see graph).</p>",
+      "boardTip": "Always prepare a value table at multiples of $\\frac{\\pi}{4}$ (quarter-period) before sketching $y = \\sin 2x$ so the peaks and zeros land cleanly.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-sin-2x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = sin 2x on [-3pi/2, 3pi/2], oscillating between -1 and 1 with zeros at integer multiples of pi/2.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2008,
+        "number": 55,
+        "part": "ii",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

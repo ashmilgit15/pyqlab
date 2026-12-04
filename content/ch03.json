@@ -1,0 +1,3796 @@
+{
+  "number": 3,
+  "title": "Motion in a Plane",
+  "blurb": "Scalars and vectors, vector addition, dot and cross products, projectile motion, 2D relative velocity, and uniform circular motion — 130 board sub-parts from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "ch03-q001",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>Define vector product of two vectors $\\vec{A}$ and $\\vec{B}$.</p>",
+      "steps": [
+        "The vector (cross) product of two vectors $\\vec{A}$ and $\\vec{B}$ inclined at an angle $\\theta$ is a vector $\\vec{C} = \\vec{A} \\times \\vec{B}$ whose magnitude is $C = AB\\sin\\theta$.",
+        "Its direction is perpendicular to the plane containing $\\vec{A}$ and $\\vec{B}$, given by the right-hand screw (or right-hand thumb) rule: $\\vec{A} \\times \\vec{B} = |\\vec{A}||\\vec{B}|\\sin\\theta\\,\\hat{n}$."
+      ],
+      "finalAnswer": "<p>$\\vec{A} \\times \\vec{B} = |\\vec{A}||\\vec{B}|\\sin\\theta\\,\\hat{n}$, where $\\theta$ is the angle between $\\vec{A}$ and $\\vec{B}$ and $\\hat{n}$ is the unit vector perpendicular to the plane of $\\vec{A}$ and $\\vec{B}$ (by the right-hand rule).</p>",
+      "boardTip": "Write both the magnitude formula ($AB\\sin\\theta$) and the unit vector $\\hat{n}$ specifying direction perpendicular to the plane containing $\\vec{A}$ and $\\vec{B}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 19,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q002",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Two forces $5\\ \\mathrm{N}$ and $7\\ \\mathrm{N}$ act on a particle with an angle of $60^\\circ$ between their directions. Find the resultant force.</p>",
+      "steps": [
+        "Let $A = 5\\ \\mathrm{N}$, $B = 7\\ \\mathrm{N}$, and $\\theta = 60^\\circ$.",
+        "By the parallelogram law, the magnitude of the resultant force is $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$.",
+        "Substitute the values: $R = \\sqrt{5^2 + 7^2 + 2 \\times 5 \\times 7 \\times \\cos 60^\\circ} = \\sqrt{25 + 49 + 70 \\times \\frac{1}{2}} = \\sqrt{25 + 49 + 35} = \\sqrt{109} \\approx 10.44\\ \\mathrm{N}$."
+      ],
+      "finalAnswer": "<p>$R = \\sqrt{109}\\ \\mathrm{N} \\approx 10.44\\ \\mathrm{N}$</p>",
+      "boardTip": "Recall $\\cos 60^\\circ = \\frac{1}{2}$ so the cross term $2AB\\cos 60^\\circ$ simplifies directly to $AB = 35$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q003",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>What is a projectile?</p>",
+      "steps": [
+        "A projectile is any body given an initial velocity at an angle to the horizontal (or projected into space) that then moves solely under the action of gravity (neglecting air resistance).",
+        "In uniform gravity near Earth's surface, its horizontal velocity stays constant while its vertical velocity changes uniformly, producing a parabolic path."
+      ],
+      "finalAnswer": "<p>A body projected with an initial velocity that moves under the influence of gravitational force alone (with negligible air resistance).</p>",
+      "boardTip": "Include both key phrases: 'initial velocity' and 'under the influence of gravity alone'.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 27,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q004",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>Complete the following figure showing the variation of horizontal and vertical components of velocity of a projectile at the points $p$, $q$, $r$ and $s$.</p>",
+      "steps": [
+        "In projectile motion (neglecting air resistance), there is no horizontal acceleration ($a_x = 0$), so the horizontal component of velocity remains constant at $v_x = u_x\\hat{i} = u\\cos\\theta\\,\\hat{i}$ at every point $p, q, r, s$.",
+        "Vertical acceleration is $a_y = -g$ downward, so the vertical component $v_y$ decreases during ascent, vanishes at the highest point $q$, and reverses downward with increasing magnitude during descent:",
+        "<table class=\"data-table\"><thead><tr><th>Point</th><th>Horizontal component ($v_x$)</th><th>Vertical component ($v_y$)</th></tr></thead><tbody><tr><td>$p$ (ascending)</td><td>$u\\cos\\theta\\,\\hat{i}$ (rightward)</td><td>$+v_{py}\\,\\hat{j}$ (upward, smaller than $u_y$)</td></tr><tr><td>$q$ (highest point)</td><td>$u\\cos\\theta\\,\\hat{i}$ (rightward)</td><td>$0$</td></tr><tr><td>$r$ (descending)</td><td>$u\\cos\\theta\\,\\hat{i}$ (rightward)</td><td>$-v_{ry}\\,\\hat{j}$ (downward)</td></tr><tr><td>$s$ (lower descending)</td><td>$u\\cos\\theta\\,\\hat{i}$ (rightward)</td><td>$-v_{sy}\\,\\hat{j}$ (larger downward arrow)</td></tr></tbody></table>"
+      ],
+      "finalAnswer": "<p>At all points $p, q, r, s$, the horizontal arrow has constant length $u_x = u\\cos\\theta$ to the right. The vertical arrow points upward at $p$, is zero at the apex $q$, points downward at $r$, and is a longer downward arrow at $s$.</p>",
+      "boardTip": "Draw all four horizontal arrows with identical lengths ($u\\cos\\theta\\,\\hat{i}$), leave $v_y = 0$ at $q$, and draw the downward vertical arrow at $s$ longer than at $r$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2026-q27-projectile-pqrs.png",
+          "placement": "question",
+          "alt": "Projectile trajectory with initial velocity u at angle θ and four points p, q (apex), r, and s marked along the curve, plus downward g arrow.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 27,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Obtain the expression for time of flight of the projectile.</p>",
+      "steps": [
+        "Resolve the initial velocity $u$ at projection angle $\\theta$: $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$, with vertical acceleration $a_y = -g$.",
+        "Over the total time of flight $T$, the projectile returns to the launch level, so net vertical displacement is $y = 0$.",
+        "Using $y = u_y t + \\frac{1}{2}a_y t^2$: $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2$.",
+        "Since $T \\neq 0$, dividing by $T$ gives $\\frac{1}{2}gT = u\\sin\\theta$, hence $T = \\frac{2u\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time of flight:</p>$$T = \\frac{2u\\sin\\theta}{g}$$",
+      "boardTip": "You may also use $v_y = u_y - gt$ to find rise time $t = \\frac{u\\sin\\theta}{g}$ and double it by symmetry; both methods carry full credit.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2026,
+        "number": 27,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q006",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>State true or false: A null vector has no magnitude.</p>",
+      "steps": [
+        "A null (zero) vector is defined as a vector whose magnitude is zero ($|\\vec{0}| = 0$) and whose direction is arbitrary (indeterminate).",
+        "In the context of this board statement, having zero magnitude is expressed as having no magnitude, so the statement is True."
+      ],
+      "finalAnswer": "<p><strong>True.</strong> (A null vector has zero magnitude and an arbitrary direction.)</p>",
+      "boardTip": "State clearly that the statement is True because a null vector has zero magnitude.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 9,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q007",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>It was Galileo who first stated the independency of the horizontal and the vertical components of projectile motion. Write down the horizontal and the vertical components of initial velocity of a projectile.</p>",
+      "steps": [
+        "Let a projectile be launched with initial speed $u$ at an angle $\\theta$ with the horizontal.",
+        "Resolving $\\vec{u}$ along the horizontal ($x$) and vertical ($y$) axes gives $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$."
+      ],
+      "finalAnswer": "<p>Horizontal component: $u_x = u\\cos\\theta$; Vertical component: $u_y = u\\sin\\theta$.</p>",
+      "boardTip": "Label both components clearly with $u_x$ and $u_y$ (or $v_{0x}$ and $v_{0y}$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 26,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q008",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive equation of maximum height attained by a projectile.</p>",
+      "steps": [
+        "Consider the vertical motion of a projectile launched with speed $u$ at angle $\\theta$: initial vertical velocity $u_y = u\\sin\\theta$ and vertical acceleration $a_y = -g$.",
+        "At the maximum height $H$, the vertical component of velocity becomes zero ($v_y = 0$).",
+        "Substituting into $v_y^2 = u_y^2 + 2a_y y$ gives $0 = (u\\sin\\theta)^2 - 2gH$.",
+        "Solving for $H$ yields $H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{u^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Explicitly mention $v_y = 0$ at the highest point before applying $v_y^2 = u_y^2 + 2a_y y$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 26,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q009",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A cricket ball is thrown at a speed of $28\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ in a direction $30^\\circ$ above the horizontal. Calculate the maximum height.</p>",
+      "steps": [
+        "Given $u = 28\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, $\\theta = 30^\\circ$, and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "Use $H = \\frac{u^2\\sin^2\\theta}{2g}$.",
+        "Substitute: $H = \\frac{28^2 \\times (\\sin 30^\\circ)^2}{2 \\times 9.8} = \\frac{784 \\times (0.5)^2}{19.6} = \\frac{784 \\times 0.25}{19.6} = \\frac{196}{19.6} = 10\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$H = 10\\ \\mathrm{m}$</p>",
+      "boardTip": "Remember to square $\\sin 30^\\circ = 0.5$ to get $0.25$; using $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ gives an exact integer answer ($10\\ \\mathrm{m}$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 26,
+        "part": "c",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q010",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>State and explain parallelogram law of vector addition.</p>",
+      "steps": [
+        "Statement: If two vectors acting simultaneously at a point are represented in magnitude and direction by the two adjacent sides of a parallelogram drawn from that point, then their resultant is represented in magnitude and direction by the diagonal of the parallelogram passing through the same point.",
+        "Explanation: Let $\\vec{A}$ ($OA$) and $\\vec{B}$ ($OB$) be inclined at angle $\\theta$. Complete parallelogram $OACB$, and drop perpendicular $CD$ from $C$ onto $OA$ produced.",
+        "In right triangle $ACD$, $AD = B\\cos\\theta$ and $CD = B\\sin\\theta$. In right triangle $OCD$, $OD = A + B\\cos\\theta$.",
+        "By Pythagoras' theorem, $R^2 = OD^2 + CD^2 = (A + B\\cos\\theta)^2 + (B\\sin\\theta)^2 = A^2 + B^2 + 2AB\\cos\\theta$, so $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$.",
+        "The angle $\\alpha$ made by $\\vec{R}$ with $\\vec{A}$ is given by $\\tan\\alpha = \\frac{CD}{OD} = \\frac{B\\sin\\theta}{A + B\\cos\\theta}$."
+      ],
+      "finalAnswer": "<p>Resultant magnitude and direction:</p>$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}, \\qquad \\tan\\alpha = \\frac{B\\sin\\theta}{A + B\\cos\\theta}$$",
+      "boardTip": "For 3 marks, include the formal statement, the labelled parallelogram diagram, and both the magnitude and direction derivations.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 15,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q011",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Figure shows the path of a projectile motion of a body. Derive the expression for maximum height attained by the body.</p>",
+      "steps": [
+        "Resolve the initial velocity $u$ (at angle $\\theta$ to the horizontal) into $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$.",
+        "For vertical motion under gravity ($a_y = -g$), the vertical velocity at the maximum height $H$ is $v_y = 0$.",
+        "Using $v_y^2 = u_y^2 + 2a_y y$: $0 = (u\\sin\\theta)^2 - 2gH \\implies H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{u^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Write the vertical component equation $v_y^2 = u_y^2 + 2a_y y$ clearly and substitute $v_y = 0, a_y = -g, y = H$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2024-q27-projectile.png",
+          "placement": "question",
+          "alt": "Parabolic trajectory of a projectile launched with initial speed u at angle θ to the horizontal, reaching maximum height H.",
+          "caption": "Source: HSSLive (DHSE March 2024)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 27,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q012",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A ball is thrown at a speed of $28\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ in a direction $30^\\circ$ above the horizontal. Calculate its horizontal range.</p>",
+      "steps": [
+        "Given $u = 28\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, $\\theta = 30^\\circ$, and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "Horizontal range is $R = \\frac{u^2\\sin 2\\theta}{g}$.",
+        "Substitute: $R = \\frac{28^2 \\times \\sin 60^\\circ}{9.8} = \\frac{784 \\times \\frac{\\sqrt{3}}{2}}{9.8} = 80 \\times \\frac{\\sqrt{3}}{2} = 40\\sqrt{3} \\approx 69.28\\ \\mathrm{m}$ (rounded to $69\\ \\mathrm{m}$ in the official key)."
+      ],
+      "finalAnswer": "<p>$R = 40\\sqrt{3}\\ \\mathrm{m} \\approx 69.28\\ \\mathrm{m}$ (or $69\\ \\mathrm{m}$)</p>",
+      "boardTip": "Note that $28^2 / 9.8 = 784 / 9.8 = 80$ simplifies the arithmetic cleanly before multiplying by $\\sin 60^\\circ = \\frac{\\sqrt{3}}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 27,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q013",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>At what angle of projection is the horizontal range maximum?</p>",
+      "steps": [
+        "The horizontal range of a projectile is $R = \\frac{u^2\\sin 2\\theta}{g}$.",
+        "For a given launch speed $u$, $R$ is maximum when $\\sin 2\\theta = 1$, which occurs at $2\\theta = 90^\\circ$, i.e., $\\theta = 45^\\circ$."
+      ],
+      "finalAnswer": "<p>$\\theta = 45^\\circ$</p>",
+      "boardTip": "Write the reason $\\sin 2\\theta = 1 \\implies 2\\theta = 90^\\circ$ alongside $\\theta = 45^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 27,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q014",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of two vectors in terms of their magnitudes and the angle between them.</p>",
+      "steps": [
+        "Let $\\vec{A}$ and $\\vec{B}$ be drawn from a common point $O$ with an angle $\\theta$ between them. Complete the parallelogram $OACB$ so that the diagonal $OC$ represents the resultant $\\vec{R}$.",
+        "Drop a perpendicular $CD$ onto $OA$ produced. In right triangle $ACD$, $AD = B\\cos\\theta$ and $CD = B\\sin\\theta$.",
+        "In right triangle $OCD$, $OD = OA + AD = A + B\\cos\\theta$ and $CD = B\\sin\\theta$.",
+        "By Pythagoras' theorem, $R^2 = OD^2 + CD^2 = (A + B\\cos\\theta)^2 + (B\\sin\\theta)^2 = A^2 + 2AB\\cos\\theta + B^2(\\cos^2\\theta + \\sin^2\\theta)$.",
+        "Using $\\cos^2\\theta + \\sin^2\\theta = 1$ gives $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$."
+      ],
+      "finalAnswer": "<p>Magnitude of the resultant:</p>$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$$",
+      "boardTip": "Draw the parallelogram with the perpendicular dropped from $C$ onto $OA$ produced; the diagram and right-triangle resolution carry the bulk of the marks.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 11,
+        "part": "",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q015",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>When a body is projected into air with certain initial velocity making an angle $\\theta$ with the horizontal, it will travel in a parabolic path. What is the horizontal and vertical component of velocity at the highest point?</p>",
+      "steps": [
+        "Because there is no horizontal acceleration ($a_x = 0$), the horizontal component remains equal to its initial value $v_h = u\\cos\\theta$.",
+        "At the highest point, the projectile momentarily stops rising, so its vertical component of velocity is $v_v = 0$."
+      ],
+      "finalAnswer": "<p>Horizontal component: $v_h = u\\cos\\theta$; Vertical component: $v_v = 0$.</p>",
+      "boardTip": "Do not confuse velocity with acceleration at the top: $v_v = 0$, while acceleration remains $g$ downward.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 12,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q016",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>When a body is projected into air with certain initial velocity making an angle $\\theta$ with the horizontal, it will travel in a parabolic path. Derive expressions for time of flight and maximum height.</p>",
+      "steps": [
+        "Resolve the initial velocity $u$ into $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$; vertical acceleration is $a_y = -g$.",
+        "Time of flight ($T$): Using $y = u_y t + \\frac{1}{2}a_y t^2$ with net vertical displacement $y = 0$ at $t = T$: $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2u\\sin\\theta}{g}$.",
+        "Maximum height ($H$): At the apex, $v_y = 0$ and $y = H$. Using $v_y^2 = u_y^2 + 2a_y y$: $0 = (u\\sin\\theta)^2 - 2gH \\implies H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Time of flight and maximum height:</p>$$T = \\frac{2u\\sin\\theta}{g}, \\qquad H = \\frac{u^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Show each derivation separately with its boundary condition ($y = 0$ for $T$, and $v_y = 0$ for $H$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 12,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q017",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>What is a null (zero) vector? Give any two properties.</p>",
+      "steps": [
+        "A null (zero) vector $\\vec{0}$ is a vector of zero magnitude and an arbitrary (undefined) direction.",
+        "Property 1: Adding a null vector to any vector leaves the vector unchanged: $\\vec{A} + \\vec{0} = \\vec{A}$.",
+        "Property 2: Multiplying any vector by zero gives a null vector ($0\\vec{A} = \\vec{0}$), and multiplying a null vector by any scalar $\\lambda$ gives a null vector ($\\lambda\\vec{0} = \\vec{0}$)."
+      ],
+      "finalAnswer": "<p>A vector of zero magnitude with an arbitrary direction. Properties: (1) $\\vec{A} + \\vec{0} = \\vec{A}$; (2) $0\\vec{A} = \\vec{0}$ and $\\lambda\\vec{0} = \\vec{0}$.</p>",
+      "boardTip": "Give one mark for the definition (zero magnitude, arbitrary direction) and one mark for two clear vector-algebra properties.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 9,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q018",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A boy throws a cricket ball with velocity $u$ at an angle $\\theta$ with the horizontal. What is the trajectory of the ball?</p>",
+      "steps": [
+        "Eliminating time $t = \\frac{x}{u\\cos\\theta}$ from $y = (u\\sin\\theta)t - \\frac{1}{2}gt^2$ gives $y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$.",
+        "This quadratic equation of the form $y = ax - bx^2$ represents a parabola."
+      ],
+      "finalAnswer": "<p>A parabola (parabolic path).</p>",
+      "boardTip": "For 1 mark, naming 'parabola' directly earns full credit.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 26,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q019",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A boy throws a cricket ball with velocity $u$ at an angle $\\theta$ with the horizontal. Deduce an expression for maximum height reached by the ball.</p>",
+      "steps": [
+        "For vertical motion, $u_y = u\\sin\\theta$ and $a_y = -g$. At the highest point $y = H$, the vertical velocity is $v_y = 0$.",
+        "Using $v_y^2 = u_y^2 + 2a_y y$ gives $0 = (u\\sin\\theta)^2 - 2gH$.",
+        "Rearranging gives $H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{u^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "State $v_y = 0$ at maximum height before writing the kinematic equation.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 26,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q020",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>If the boy can throw the ball to a maximum height $h$, what is the maximum horizontal distance to which he can throw?</p>",
+      "steps": [
+        "To reach the greatest possible vertical height $h$ with fixed throwing speed $u$, the boy throws vertically upward ($\\theta = 90^\\circ$), giving $h = \\frac{u^2\\sin^2 90^\\circ}{2g} = \\frac{u^2}{2g}$, so $u^2 = 2gh$.",
+        "With the same speed $u$, horizontal range $R = \\frac{u^2\\sin 2\\theta}{g}$ is maximum when $\\theta = 45^\\circ$: $R_{\\max} = \\frac{u^2}{g}$.",
+        "Substituting $u^2 = 2gh$ gives $R_{\\max} = \\frac{2gh}{g} = 2h$."
+      ],
+      "finalAnswer": "<p>Maximum horizontal distance:</p>$$R_{\\max} = 2h$$",
+      "boardTip": "Key link: maximum vertical throw uses $\\theta = 90^\\circ$ ($h = \\frac{u^2}{2g}$), whereas maximum horizontal range uses $\\theta = 45^\\circ$ ($R_{\\max} = \\frac{u^2}{g}$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 26,
+        "part": "c",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q021",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>Magnitude of null vector is _______.</p>",
+      "steps": [
+        "A null (zero) vector is defined as a vector whose length (magnitude) is zero and whose direction is arbitrary.",
+        "Hence its magnitude is $0$ (zero)."
+      ],
+      "finalAnswer": "<p>Zero ($0$).</p>",
+      "boardTip": "Write 'zero' (or $0$) clearly in the blank.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 13,
+        "part": "",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q022",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Find the magnitude of the resultant of two vectors $\\vec{A}$ and $\\vec{B}$ in terms of their magnitudes and angle $\\theta$ between them.</p>",
+      "steps": [
+        "Represent $\\vec{A}$ and $\\vec{B}$ as two adjacent sides $OA$ and $OB$ of a parallelogram $OACB$ with angle $\\theta$ between them. The diagonal $OC$ represents the resultant $\\vec{R}$.",
+        "Drop a perpendicular $CD$ onto $OA$ produced, so $AD = B\\cos\\theta$ and $CD = B\\sin\\theta$.",
+        "In right triangle $OCD$, $R^2 = OD^2 + CD^2 = (A + B\\cos\\theta)^2 + (B\\sin\\theta)^2$.",
+        "Expanding and using $\\cos^2\\theta + \\sin^2\\theta = 1$ gives $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$."
+      ],
+      "finalAnswer": "<p>Magnitude of the resultant:</p>$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$$",
+      "boardTip": "Include the parallelogram diagram with the perpendicular drop $CD$ so every step in Pythagoras' theorem is justified.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 14,
+        "part": "",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q023",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A stone is projected at an angle $\\theta$ with the horizontal. Name the path followed by the stone.</p>",
+      "steps": [
+        "Under uniform downward gravity and zero horizontal acceleration, the vertical displacement is a quadratic function of the horizontal displacement.",
+        "Therefore, the trajectory of the stone is a parabola."
+      ],
+      "finalAnswer": "<p>Parabola.</p>",
+      "boardTip": "A 1-mark naming question only needs 'Parabola'.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 15,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q024",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A stone is projected at an angle $\\theta$ with the horizontal. Derive an equation for the path followed by the ball.</p>",
+      "steps": [
+        "Let the stone be projected from the origin with initial velocity $u$ at angle $\\theta$ to the horizontal. Its velocity components are $u_x = u\\cos\\theta$ ($a_x = 0$) and $u_y = u\\sin\\theta$ ($a_y = -g$).",
+        "After time $t$, the horizontal displacement is $x = (u\\cos\\theta)t$, which gives $t = \\frac{x}{u\\cos\\theta}$.",
+        "The vertical displacement at time $t$ is $y = (u\\sin\\theta)t - \\frac{1}{2}gt^2$.",
+        "Substituting $t = \\frac{x}{u\\cos\\theta}$ yields $y = (u\\sin\\theta)\\frac{x}{u\\cos\\theta} - \\frac{1}{2}g\\left(\\frac{x}{u\\cos\\theta}\\right)^2 = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$.",
+        "Since this has the form $y = ax - bx^2$ ($a, b$ constants), the trajectory is a parabola."
+      ],
+      "finalAnswer": "<p>Equation of trajectory (a parabola):</p>$$y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$$",
+      "boardTip": "Conclude explicitly by comparing with $y = ax - bx^2$ to prove that the equation represents a parabola.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 15,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q025",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A projectile is projected with a velocity $v_0$ making an angle $\\theta$ with the horizontal. Find the expression for maximum height.</p>",
+      "steps": [
+        "Resolve the initial velocity into horizontal component $v_0\\cos\\theta$ and vertical component $v_0\\sin\\theta$.",
+        "At the highest point, vertical velocity $v_y = 0$, while vertical acceleration is $a_y = -g$.",
+        "Using $v_y^2 = u_y^2 + 2a_y y$: $0 = (v_0\\sin\\theta)^2 - 2gH \\implies H = \\frac{v_0^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{v_0^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Match the symbol in the question stem ($v_0$, not $u$) throughout your derivation.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 6,
+        "part": "i",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q026",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A projectile is projected with a velocity $v_0$ making an angle $\\theta$ with the horizontal. Find the expression for time of flight.</p>",
+      "steps": [
+        "For vertical motion, $u_y = v_0\\sin\\theta$ and $a_y = -g$.",
+        "When the projectile returns to the ground after time of flight $T$, the net vertical displacement is $y = 0$.",
+        "From $y = u_y t + \\frac{1}{2}a_y t^2$: $0 = (v_0\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2v_0\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time of flight:</p>$$T = \\frac{2v_0\\sin\\theta}{g}$$",
+      "boardTip": "State clearly that $y = 0$ at $t = T$ (or double the rise time $t = \\frac{v_0\\sin\\theta}{g}$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 6,
+        "part": "ii",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q027",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>$|\\vec{A} + \\vec{B}| = |\\vec{A} - \\vec{B}|$. The angle between vectors $\\vec{A}$ and $\\vec{B}$ is _______.</p>",
+      "steps": [
+        "Squaring both sides gives $|\\vec{A} + \\vec{B}|^2 = |\\vec{A} - \\vec{B}|^2$.",
+        "Expanding magnitudes: $A^2 + B^2 + 2AB\\cos\\theta = A^2 + B^2 - 2AB\\cos\\theta \\implies 4AB\\cos\\theta = 0$.",
+        "For non-zero vectors $\\vec{A}$ and $\\vec{B}$, $\\cos\\theta = 0$, so $\\theta = 90^\\circ$ (or $\\frac{\\pi}{2}\\ \\mathrm{rad}$)."
+      ],
+      "finalAnswer": "<p>$90^\\circ$ (or $\\frac{\\pi}{2}\\ \\mathrm{rad}$).</p>",
+      "boardTip": "Squaring both sides is the fastest method: only the $+2AB\\cos\\theta$ and $-2AB\\cos\\theta$ terms differ.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 3,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q028",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A javelin is projected at an angle of $30^\\circ$ with an initial velocity of $5\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ from the ground. What are its velocity and acceleration at highest point?</p>",
+      "steps": [
+        "At the highest point, the vertical component of velocity is zero ($v_y = 0$), leaving only the constant horizontal component.",
+        "Horizontal velocity: $v_x = u\\cos\\theta = 5\\cos 30^\\circ = 5 \\times \\frac{\\sqrt{3}}{2} \\approx 4.33\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, directed horizontally.",
+        "The acceleration throughout the flight is the acceleration due to gravity: $a = g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ vertically downward (not zero at the top)."
+      ],
+      "finalAnswer": "<p>Velocity $= 4.33\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ (horizontal); Acceleration $= 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ vertically downward (i.e., $a = -g$).</p>",
+      "boardTip": "Always give both magnitude and direction: $v = 4.33\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ horizontally and $a = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ vertically downward.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 9,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q029",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Obtain an expression for centripetal acceleration of a body in uniform circular motion.</p>",
+      "steps": [
+        "Consider a particle moving along a circle of radius $r$ with constant speed $v$. In a small time $\\Delta t$, it moves from $A$ to $B$ while its position vector $\\vec{r}$ and velocity vector $\\vec{v}$ both turn through the same small angle $\\Delta\\phi$.",
+        "Because $\\vec{v}_1 \\perp \\vec{r}_1$ and $\\vec{v}_2 \\perp \\vec{r}_2$, the isosceles velocity triangle ($v, v, |\\Delta\\vec{v}|$) is geometrically similar to the position triangle $OAB$ ($r, r, |\\Delta\\vec{r}|$).",
+        "Therefore $\\frac{|\\Delta\\vec{v}|}{v} = \\frac{|\\Delta\\vec{r}|}{r} \\implies |\\Delta\\vec{v}| = \\frac{v}{r}|\\Delta\\vec{r}|$.",
+        "Dividing both sides by $\\Delta t$ and taking the limit $\\Delta t \\to 0$: $a_c = \\lim_{\\Delta t \\to 0}\\frac{|\\Delta\\vec{v}|}{\\Delta t} = \\frac{v}{r}\\lim_{\\Delta t \\to 0}\\frac{|\\Delta\\vec{r}|}{\\Delta t} = \\frac{v}{r}v = \\frac{v^2}{r}$.",
+        "Using $v = r\\omega$, we can also write $a_c = \\omega^2 r = v\\omega$, directed radially towards the centre."
+      ],
+      "finalAnswer": "<p>Centripetal acceleration (directed towards the centre):</p>$$a_c = \\frac{v^2}{r} = \\omega^2 r = v\\omega$$",
+      "boardTip": "Draw both the circle ($\\vec{r}_1, \\vec{r}_2$) and the velocity triangle ($\\vec{v}_1, \\vec{v}_2, \\Delta\\vec{v}$); in the official marking scheme, the figure alone carries 1 mark.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-apt21-centripetal-ans.png",
+          "placement": "answer",
+          "alt": "Uniform circular motion diagram showing position vectors r1, r2, velocity vectors v1, v2 swept through Δφ, and similar velocity triangle with Δv.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 16,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q030",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>Momentum is a _______ quantity. (vector/scalar)</p>",
+      "steps": [
+        "Linear momentum is defined as $\\vec{p} = m\\vec{v}$, the product of scalar mass $m$ and velocity vector $\\vec{v}$.",
+        "Hence momentum has both magnitude and direction (the same direction as velocity), making it a vector quantity."
+      ],
+      "finalAnswer": "<p>Vector.</p>",
+      "boardTip": "Select 'vector' directly from the choices provided.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 3,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q031",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Two vectors $\\vec{A}$ and $\\vec{B}$ are given below. Redraw the figure and show the vector sum using parallelogram method.</p>",
+      "steps": [
+        "Redraw $\\vec{OP} = \\vec{A}$ and $\\vec{OQ} = \\vec{B}$ originating from the common point $O$.",
+        "From $P$, draw a line parallel and equal in length to $OQ$; from $Q$, draw a line parallel and equal in length to $OP$, meeting at $C$ (or $S$) to complete the parallelogram.",
+        "Draw the diagonal from $O$ to the opposite vertex $C$; this diagonal $\\vec{OC} = \\vec{R} = \\vec{A} + \\vec{B}$ represents the vector sum."
+      ],
+      "finalAnswer": "<p>Complete the parallelogram with $\\vec{A}$ and $\\vec{B}$ as adjacent sides from $O$; the diagonal from $O$ represents $\\vec{R} = \\vec{A} + \\vec{B}$ (with magnitude $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$).</p>",
+      "boardTip": "Put arrowheads on both sides and on the diagonal starting from $O$ and pointing to the opposite corner.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-vectors.png",
+          "placement": "question",
+          "alt": "Two vectors OP = A (horizontal) and OQ = B (inclined upward) originating from common point O.",
+          "caption": "Source: HSSLive (DHSE March 2021)"
+        },
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 8,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q032",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>What are the conditions for equality of two vectors?</p>",
+      "steps": [
+        "Two vectors $\\vec{A}$ and $\\vec{B}$ (representing the same physical quantity) are equal if and only if they have the same magnitude ($|\\vec{A}| = |\\vec{B}|$).",
+        "They must also point in the exact same direction (parallel and same sense), regardless of their initial points."
+      ],
+      "finalAnswer": "<p>Two vectors are equal if they have the <strong>same magnitude</strong> and the <strong>same direction</strong> (and represent the same physical quantity).</p>",
+      "boardTip": "Mention both 'same magnitude' and 'same direction'; they carry 1 mark each.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 9,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q033",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>Define angular velocity. Write the equation showing its relation with linear velocity.</p>",
+      "steps": [
+        "Angular velocity ($\\omega$) of a particle in circular or rotational motion is defined as the time rate of change of angular displacement: $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$ (or instantaneously $\\omega = \\frac{d\\theta}{dt}$), with SI unit $\\mathrm{rad}\\,\\mathrm{s}^{-1}$.",
+        "In a small time $\\Delta t$, the arc length covered is $\\Delta s = r\\,\\Delta\\theta$. Dividing by $\\Delta t$ gives $\\frac{\\Delta s}{\\Delta t} = r\\frac{\\Delta\\theta}{\\Delta t}$.",
+        "Hence linear velocity and angular velocity are related by $v = r\\omega$ (or in vector form, $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$)."
+      ],
+      "finalAnswer": "<p>Angular velocity is the rate of change of angular displacement ($\\omega = \\frac{\\Delta\\theta}{\\Delta t}$). Relation with linear velocity: $v = r\\omega$ (or $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$).</p>",
+      "boardTip": "Writing the definition plus $\\omega = \\frac{d\\theta}{dt}$ gets 2 marks, and $v = r\\omega$ gets the remaining 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 21,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q034",
+      "marks": "4",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive an expression for maximum height, $H$ and horizontal range, $R$ of a projectile using the given figure.</p>",
+      "steps": [
+        "From the figure, the initial velocity $\\vec{v}_0$ at angle $\\theta$ has components $v_{0x} = v_0\\cos\\theta$ (constant, $a_x = 0$) and $v_{0y} = v_0\\sin\\theta$ ($a_y = -g$).",
+        "Maximum height ($H$): At the peak, $v_y = 0$. From $v_y^2 = v_{0y}^2 + 2a_y y$, $0 = (v_0\\sin\\theta)^2 - 2gH \\implies H = \\frac{v_0^2\\sin^2\\theta}{2g}$.",
+        "Time of flight ($T$): Using $y = v_{0y}t + \\frac{1}{2}a_y t^2$ with $y = 0$ at $t = T$: $0 = (v_0\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2v_0\\sin\\theta}{g}$.",
+        "Horizontal range ($R$): Since horizontal motion is uniform, $R = v_{0x} \\cdot T = (v_0\\cos\\theta)\\left(\\frac{2v_0\\sin\\theta}{g}\\right) = \\frac{v_0^2(2\\sin\\theta\\cos\\theta)}{g} = \\frac{v_0^2\\sin 2\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Maximum height and horizontal range:</p>$$H = \\frac{v_0^2\\sin^2\\theta}{2g}, \\qquad R = \\frac{v_0^2\\sin 2\\theta}{g}$$",
+      "boardTip": "Notice the figure labels initial speed as $v_0$; keep $v_0$ consistent and show the identity $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$ when deriving $R$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q25-projectile.png",
+          "placement": "question",
+          "alt": "Parabolic trajectory of a projectile launched with velocity v0 at angle θ, showing components v0 cos θ and v0 sin θ, maximum height H, and horizontal range R.",
+          "caption": "Source: HSSLive (DHSE March 2021)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 25,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q035",
+      "marks": "4",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>A stone tied to the end of a string $80\\ \\mathrm{cm}$ long is whirled in a horizontal circle with a constant speed. If the stone makes $14$ revolutions in $25\\ \\mathrm{s}$, what is the magnitude and direction of centripetal acceleration of the stone?</p>",
+      "steps": [
+        "Given radius $r = 80\\ \\mathrm{cm} = 0.80\\ \\mathrm{m}$, and frequency $f = \\frac{14}{25}\\ \\mathrm{s}^{-1} = 0.56\\ \\mathrm{Hz}$.",
+        "Angular speed: $\\omega = 2\\pi f = 2 \\times \\frac{22}{7} \\times \\frac{14}{25} = \\frac{88}{25} = 3.52\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ (or $3.519\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ using $\\pi = 3.1416$).",
+        "Magnitude of centripetal acceleration: $a_c = r\\omega^2 = 0.80 \\times (3.52)^2 = 0.80 \\times 12.3904 \\approx 9.91\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (or $9.90\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ with exact $\\pi$).",
+        "Direction: Always directed radially along the string towards the centre of the circular path."
+      ],
+      "finalAnswer": "<p>$a_c \\approx 9.91\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (or $9.90\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$), directed along the radius towards the centre of the circle.</p>",
+      "boardTip": "Using $\\pi = \\frac{22}{7}$ makes $2 \\times \\frac{22}{7} \\times \\frac{14}{25} = \\frac{88}{25} = 3.52\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ exact, matching the official key ($9.91\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$). Always state the direction for full marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 26,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q036",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>An object is projected with an initial velocity $v_0$ making an angle $\\theta$ with the horizontal. What is the shape of the path of the projectile?</p>",
+      "steps": [
+        "The horizontal motion has zero acceleration ($x = v_0\\cos\\theta\\,t$) while the vertical motion has constant downward acceleration $g$ ($y = v_0\\sin\\theta\\,t - \\frac{1}{2}gt^2$).",
+        "Eliminating $t$ yields $y = x\\tan\\theta - \\frac{g}{2v_0^2\\cos^2\\theta}x^2$, which is the equation of a parabola."
+      ],
+      "finalAnswer": "<p>Parabola.</p>",
+      "boardTip": "State 'Parabola' concisely for 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q037",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>An object is projected with an initial velocity $v_0$ making an angle $\\theta$ with the horizontal. Obtain an equation for time of flight and horizontal range of the projectile.</p>",
+      "steps": [
+        "Resolve $\\vec{v}_0$ into $v_{0x} = v_0\\cos\\theta$ ($a_x = 0$) and $v_{0y} = v_0\\sin\\theta$ ($a_y = -g$).",
+        "Time of flight ($T$): Setting vertical displacement $y = 0$ at $t = T$ in $y = v_{0y}t + \\frac{1}{2}a_y t^2$ gives $0 = (v_0\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2v_0\\sin\\theta}{g}$.",
+        "Horizontal range ($R$): $R = v_{0x}T = (v_0\\cos\\theta)\\left(\\frac{2v_0\\sin\\theta}{g}\\right) = \\frac{v_0^2\\sin 2\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time of flight and horizontal range:</p>$$T = \\frac{2v_0\\sin\\theta}{g}, \\qquad R = \\frac{v_0^2\\sin 2\\theta}{g}$$",
+      "boardTip": "Keep $v_0$ (not $u$) as the initial velocity symbol and explicitly show $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q038",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Derive an expression for centripetal acceleration with neat figure.</p>",
+      "steps": [
+        "Let a particle move on a circle of radius $r$ with constant speed $v$. Over a short interval $\\Delta t$, the position vector rotates from $\\vec{r}_1$ to $\\vec{r}_2$ and the velocity vector rotates from $\\vec{v}_1$ to $\\vec{v}_2$ through the same angle $\\Delta\\phi$.",
+        "By similarity of the position triangle and the velocity vector triangle, $\\frac{|\\Delta\\vec{v}|}{v} = \\frac{|\\Delta\\vec{r}|}{r} \\implies |\\Delta\\vec{v}| = \\frac{v}{r}|\\Delta\\vec{r}|$.",
+        "Dividing by $\\Delta t$ and taking $\\Delta t \\to 0$: $a_c = \\frac{v}{r}\\lim_{\\Delta t \\to 0}\\frac{|\\Delta\\vec{r}|}{\\Delta t} = \\frac{v^2}{r} = \\omega^2 r$, directed towards the centre."
+      ],
+      "finalAnswer": "<p>Centripetal acceleration (towards the centre):</p>$$a_c = \\frac{v^2}{r} = \\omega^2 r$$",
+      "boardTip": "Draw both the circular path and the similar velocity triangle side by side, labelling $\\Delta\\phi$, $\\Delta\\vec{r}$, and $\\Delta\\vec{v}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-apt21-centripetal-ans.png",
+          "placement": "answer",
+          "alt": "Uniform circular motion diagram showing position vectors r1, r2, velocity vectors v1, v2 swept through Δφ, and similar velocity triangle with Δv.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q039",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>The position vector $\\vec{r}$ of a particle $P$ located in an $x$-$y$ plane is shown in figure. Redraw the figure by showing the rectangular components.</p>",
+      "steps": [
+        "From point $P$, drop perpendiculars to the $x$-axis and $y$-axis.",
+        "The horizontal projection along the $x$-axis has length $x$ (vector $x\\hat{i}$) and the vertical projection along the $y$-axis has length $y$ (vector $y\\hat{j}$)."
+      ],
+      "finalAnswer": "<p>Drop perpendiculars from $P$ to both axes to show the horizontal component $x\\hat{i}$ (or $x = r\\cos\\theta$) along the $x$-axis and vertical component $y\\hat{j}$ (or $y = r\\sin\\theta$) along the $y$-axis.</p>",
+      "boardTip": "Draw dashed perpendicular lines from $P$ to the $x$- and $y$-axes and mark the intercepts as $x\\hat{i}$ and $y\\hat{j}$ (or $x$ and $y$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2020-q03-posvec.png",
+          "placement": "question",
+          "alt": "Position vector r of particle P in the first quadrant of the x-y plane.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        },
+        {
+          "src": "assets/figures/ch03-march2020-q03-posvec-ans.png",
+          "placement": "answer",
+          "alt": "Position vector r of point P(x, y) resolved into horizontal component x i-hat and vertical component y j-hat.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "a",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q040",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>Write the position vector $\\vec{r}$ in terms of rectangular components.</p>",
+      "steps": [
+        "Using the orthogonal unit vectors $\\hat{i}$ along the $x$-axis and $\\hat{j}$ along the $y$-axis, the components are $x\\hat{i}$ and $y\\hat{j}$.",
+        "By vector addition, $\\vec{r} = x\\hat{i} + y\\hat{j}$ (or $x = r\\cos\\theta,\\ y = r\\sin\\theta$)."
+      ],
+      "finalAnswer": "<p>$\\vec{r} = x\\hat{i} + y\\hat{j}$ (with $x = r\\cos\\theta$ and $y = r\\sin\\theta$).</p>",
+      "boardTip": "Include unit vector hats on $\\hat{i}$ and $\\hat{j}$ and the vector arrow on $\\vec{r}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "b",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q041",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Write an equation to find the magnitude of the resultant of two vectors $\\vec{A}$ and $\\vec{B}$.</p>",
+      "steps": [
+        "If two vectors $\\vec{A}$ and $\\vec{B}$ act at an angle $\\theta$ to each other, the parallelogram law gives the resultant magnitude $R$.",
+        "The equation is $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$."
+      ],
+      "finalAnswer": "$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$$",
+      "boardTip": "State clearly that $\\theta$ is the angle between $\\vec{A}$ and $\\vec{B}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "c",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q042",
+      "marks": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>The figure shows three paths for a football kicked from ground level with same velocity. Ignore the effects of air resistance. Derive an equation for the maximum height of this football.</p>",
+      "steps": [
+        "Let the football be kicked with initial velocity $v_0$ (or $u$) at angle $\\theta$ with the horizontal. Its initial vertical velocity is $v_{0y} = v_0\\sin\\theta$ and vertical acceleration is $a_y = -g$.",
+        "At the maximum height $H$, the vertical component of velocity becomes zero ($v_y = 0$).",
+        "Applying $v_y^2 = v_{0y}^2 + 2a_y y$: $0 = (v_0\\sin\\theta)^2 - 2gH \\implies H = \\frac{v_0^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H_{\\max} = \\frac{v_0^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Show the resolution $v_{0y} = v_0\\sin\\theta$, the apex condition $v_y = 0$, and the algebraic step $2gH = v_0^2\\sin^2\\theta$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2020-q04-three-paths.png",
+          "placement": "question",
+          "alt": "Three parabolic trajectories 1, 2, and 3 of a football kicked from ground level reaching the same maximum height.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "a",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q043",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>In which path is the horizontal component of velocity maximum?</p>",
+      "steps": [
+        "All three trajectories reach the same maximum height $H$, so they share the same vertical initial velocity $v_{0y} = \\sqrt{2gH}$ and hence the same time of flight $T = \\frac{2v_{0y}}{g}$.",
+        "Since horizontal range is $R = v_{0x} T$ and $T$ is identical for all three paths, the horizontal component $v_{0x}$ is largest for the path with the greatest horizontal range, which is <strong>Path 3</strong>."
+      ],
+      "finalAnswer": "<p><strong>Path 3</strong> (it has the largest horizontal range for the same maximum height/time of flight).</p>",
+      "boardTip": "Pick Path 3 directly; notice that equal $H$ implies equal $T$, so $v_{0x} \\propto R$ is largest for Path 3.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2020-q04-three-paths.png",
+          "placement": "question",
+          "alt": "Three parabolic trajectories 1, 2, and 3 of a football kicked from ground level reaching the same maximum height.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "b",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q044",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>Obtain the relation between linear velocity and angular velocity.</p>",
+      "steps": [
+        "Consider a particle moving along a circle of radius $r$ and covering a small arc length $\\Delta s$ while sweeping a small angle $\\Delta\\theta$ in time $\\Delta t$.",
+        "By definition of angle in radians, $\\Delta\\theta = \\frac{\\Delta s}{r} \\implies \\Delta s = r\\,\\Delta\\theta$.",
+        "Dividing both sides by $\\Delta t$ and taking $\\Delta t \\to 0$: $\\lim_{\\Delta t \\to 0}\\frac{\\Delta s}{\\Delta t} = r\\lim_{\\Delta t \\to 0}\\frac{\\Delta\\theta}{\\Delta t}$, which gives $v = r\\omega$."
+      ],
+      "finalAnswer": "$$v = r\\omega$$",
+      "boardTip": "Start from $\\Delta s = r\\,\\Delta\\theta$ (angle in radians) and divide by $\\Delta t$ rather than stating $v = r\\omega$ directly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "",
+        "page": 18,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q045",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>The figure below shows the path of a projectile motion. Obtain the expressions for maximum height and time of flight.</p>",
+      "steps": [
+        "From the figure, initial velocity $\\vec{v}_0$ makes angle $\\theta$ with the horizontal, so $v_{0x} = v_0\\cos\\theta$ and $v_{0y} = v_0\\sin\\theta$ with $a_y = -g$.",
+        "Maximum height ($H$): At the peak, $v_y = 0$. From $v_y^2 = v_{0y}^2 + 2a_y y$, $0 = (v_0\\sin\\theta)^2 - 2gH \\implies H = \\frac{v_0^2\\sin^2\\theta}{2g}$.",
+        "Time of flight ($T$): Using $y = v_{0y}t + \\frac{1}{2}a_y t^2$ with $y = 0$ at $t = T$: $0 = (v_0\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2v_0\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Maximum height and time of flight:</p>$$H = \\frac{v_0^2\\sin^2\\theta}{2g}, \\qquad T = \\frac{2v_0\\sin\\theta}{g}$$",
+      "boardTip": "Use $v_0$ as shown on the figure and separate the two derivations clearly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-imp2019-q06-projectile.png",
+          "placement": "question",
+          "alt": "Parabolic trajectory of a projectile launched with initial velocity v0 at angle θ to the horizontal.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "a",
+        "page": 18,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q046",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>What is the angle of projection for maximum horizontal range?</p>",
+      "steps": [
+        "Horizontal range is given by $R = \\frac{v_0^2\\sin 2\\theta}{g}$.",
+        "$R$ is maximum when $\\sin 2\\theta = 1 \\implies 2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$."
+      ],
+      "finalAnswer": "<p>$\\theta = 45^\\circ$</p>",
+      "boardTip": "Write $45^\\circ$ with the degree symbol.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "b",
+        "page": 18,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q047",
+      "marks": "3",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Find the magnitude of the resultant of two vectors $\\vec{A}$ and $\\vec{B}$ in terms of their magnitudes and angle $\\theta$ between them.</p>",
+      "steps": [
+        "Draw $\\vec{A}$ and $\\vec{B}$ from a common origin $O$ with angle $\\theta$ between them and complete parallelogram $OACB$ so diagonal $OC$ is the resultant $\\vec{R}$.",
+        "Drop perpendicular $CD$ onto $OA$ produced: $AD = B\\cos\\theta$ and $CD = B\\sin\\theta$.",
+        "In right triangle $OCD$, $R^2 = OD^2 + CD^2 = (A + B\\cos\\theta)^2 + (B\\sin\\theta)^2 = A^2 + B^2 + 2AB\\cos\\theta$.",
+        "Taking the square root gives $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$."
+      ],
+      "finalAnswer": "$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$$",
+      "boardTip": "Include the parallelogram construction diagram with the perpendicular $CD$; it carries 1 of the 3 marks in the official key.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q048",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Figure shows the path of an object in uniform circular motion. Redraw the figure and mark the directions of velocity and acceleration of the particle at $P$.</p>",
+      "steps": [
+        "In uniform circular motion, the instantaneous velocity vector $\\vec{v}$ is always tangent to the circle in the sense of motion (at point $P$ on the right moving anticlockwise as shown by the top arrow, $\\vec{v}$ points vertically upward along the tangent).",
+        "The centripetal acceleration $\\vec{a}$ is always directed radially inward along $PO$ towards the centre $O$."
+      ],
+      "finalAnswer": "<p>At $P$, draw $\\vec{v}$ along the tangent to the circle (upward along the direction of motion) and $\\vec{a}$ radially inward towards the centre $O$.</p>",
+      "boardTip": "Check the sense of the arrow on the circle (anticlockwise at the top) so your tangential velocity arrow at $P$ points upward.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2019-q08-ucm.png",
+          "placement": "question",
+          "alt": "Circular path with centre O and point P on the circumference for uniform circular motion.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 8,
+        "part": "a",
+        "page": 18,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q049",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>An object moving uniformly in a circular path of radius $12\\ \\mathrm{cm}$ completes $7$ revolutions in $100\\ \\mathrm{s}$. What is the angular speed, and the linear speed of the motion?</p>",
+      "steps": [
+        "Given radius $r = 12\\ \\mathrm{cm} = 0.12\\ \\mathrm{m}$ and frequency $f = \\frac{7}{100} = 0.07\\ \\mathrm{s}^{-1}$.",
+        "Angular speed: $\\omega = 2\\pi f = 2 \\times \\frac{22}{7} \\times \\frac{7}{100} = \\frac{44}{100} = 0.44\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ (or $0.4398\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$).",
+        "Linear speed: $v = r\\omega = 0.12 \\times 0.44 = 0.0528\\ \\mathrm{m}\\,\\mathrm{s}^{-1} \\approx 0.053\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ (or $5.28\\ \\mathrm{cm}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>Angular speed $\\omega \\approx 0.44\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$; Linear speed $v \\approx 0.053\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ ($5.28\\ \\mathrm{cm}\\,\\mathrm{s}^{-1}$).</p>",
+      "boardTip": "Convert $r = 12\\ \\mathrm{cm}$ to $0.12\\ \\mathrm{m}$ first so linear speed comes out in SI units ($\\mathrm{m}\\,\\mathrm{s}^{-1}$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 8,
+        "part": "b",
+        "page": 19,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q050",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>An insect trapped in a circular groove of radius $12\\ \\mathrm{cm}$ moves along the groove steadily and completes $7$ revolutions in $100\\ \\mathrm{s}$. What is the linear speed of the motion?</p>",
+      "steps": [
+        "Given $r = 12\\ \\mathrm{cm} = 0.12\\ \\mathrm{m}$ and $f = \\frac{7}{100}\\ \\mathrm{s}^{-1}$.",
+        "Angular speed $\\omega = 2\\pi f = 2 \\times \\frac{22}{7} \\times \\frac{7}{100} = 0.44\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$.",
+        "Linear speed $v = r\\omega = 0.12 \\times 0.44 = 0.0528\\ \\mathrm{m}\\,\\mathrm{s}^{-1} \\approx 0.053\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ (or $5.3\\ \\mathrm{cm}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>$v \\approx 0.053\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ ($5.28\\ \\mathrm{cm}\\,\\mathrm{s}^{-1}$).</p>",
+      "boardTip": "Notice that $\\pi = \\frac{22}{7}$ cancels the $7$ revolutions cleanly to give $\\omega = 0.44\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "a",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q051",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>An insect trapped in a circular groove of radius $12\\ \\mathrm{cm}$ moves along the groove steadily and completes $7$ revolutions in $100\\ \\mathrm{s}$. Is the acceleration vector a constant vector? What is its magnitude?</p>",
+      "steps": [
+        "No, the centripetal acceleration vector is <strong>not</strong> a constant vector: although its magnitude is constant, its direction always points towards the centre of the circle and therefore changes continuously as the insect moves.",
+        "Magnitude of centripetal acceleration: $a_c = r\\omega^2 = 0.12 \\times (0.44)^2 = 0.12 \\times 0.1936 = 0.0232\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (or $2.32\\ \\mathrm{cm}\\,\\mathrm{s}^{-2}$)."
+      ],
+      "finalAnswer": "<p>No (its direction changes continuously towards the centre). Magnitude: $a_c \\approx 0.0232\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ ($2.32\\ \\mathrm{cm}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "Answer both parts explicitly: state 'No' with the changing-direction reason, and calculate $a_c = r\\omega^2$ (or $v^2/r$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "b",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q052",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A boy throws a ball of mass $200\\ \\mathrm{g}$ with a velocity $20\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ at an angle of $40^\\circ$ with the horizontal. What is the kinetic energy of the ball at the highest point of the trajectory?</p>",
+      "steps": [
+        "Given mass $m = 200\\ \\mathrm{g} = 0.2\\ \\mathrm{kg}$, initial speed $u = 20\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, and angle $\\theta = 40^\\circ$.",
+        "At the highest point, the vertical velocity is zero and the velocity equals the horizontal component $v = u\\cos\\theta$.",
+        "Kinetic energy at the highest point: $K = \\frac{1}{2}m(u\\cos\\theta)^2 = \\frac{1}{2} \\times 0.2 \\times (20\\cos 40^\\circ)^2$.",
+        "Using $\\cos 40^\\circ \\approx 0.76604$: $v = 20 \\times 0.76604 = 15.321\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, so $K = 0.1 \\times (15.321)^2 \\approx 23.47\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$K \\approx 23.47\\ \\mathrm{J}$</p>",
+      "boardTip": "Convert $200\\ \\mathrm{g}$ to $0.2\\ \\mathrm{kg}$ and remember the kinetic energy at the top is not zero because of the horizontal velocity $u\\cos\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 10,
+        "part": "",
+        "page": 19,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q053",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>A stone tied to the end of a string $80\\ \\mathrm{cm}$ long is whirled in a horizontal circle with a constant speed. What is the angle between velocity and acceleration at any instant of motion?</p>",
+      "steps": [
+        "In uniform circular motion, the velocity vector $\\vec{v}$ is tangent to the circular path.",
+        "The centripetal acceleration vector $\\vec{a}_c$ is directed radially inward towards the centre, perpendicular to the tangent. Hence the angle between them is $90^\\circ$."
+      ],
+      "finalAnswer": "<p>$90^\\circ$ (perpendicular).</p>",
+      "boardTip": "Tangent and radius are always perpendicular at the point of contact.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 11,
+        "part": "a",
+        "page": 19,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q054",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>If the stone (whirled on an $80\\ \\mathrm{cm}$ string) makes $14$ revolutions in $25\\ \\mathrm{s}$, what is the magnitude of the acceleration of the stone?</p>",
+      "steps": [
+        "Given radius $r = 80\\ \\mathrm{cm} = 0.80\\ \\mathrm{m}$ and frequency $f = \\frac{14}{25} = 0.56\\ \\mathrm{s}^{-1}$.",
+        "Angular speed: $\\omega = 2\\pi f = 2 \\times \\frac{22}{7} \\times \\frac{14}{25} = \\frac{88}{25} = 3.52\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ (or $3.519\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$).",
+        "Magnitude of centripetal acceleration: $a_c = r\\omega^2 = 0.80 \\times (3.52)^2 \\approx 9.91\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (or $9.90\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ with exact $\\pi$)."
+      ],
+      "finalAnswer": "<p>$a_c \\approx 9.91\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (or $9.90\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$)</p>",
+      "boardTip": "Write the formula $a_c = r\\omega^2 = r(2\\pi f)^2$ first; in the official key, formula and substitution carry 2 of the 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 11,
+        "part": "b",
+        "page": 19,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q055",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>If $\\vec{A}$ is perpendicular to $\\vec{B}$, what is the value of $\\vec{A} \\cdot \\vec{B}$?</p>",
+      "steps": [
+        "By definition of the scalar (dot) product, $\\vec{A} \\cdot \\vec{B} = AB\\cos\\theta$.",
+        "When $\\vec{A} \\perp \\vec{B}$, $\\theta = 90^\\circ$ and $\\cos 90^\\circ = 0$, so $\\vec{A} \\cdot \\vec{B} = 0$."
+      ],
+      "finalAnswer": "<p>$\\vec{A} \\cdot \\vec{B} = 0$</p>",
+      "boardTip": "Zero is a scalar number here (not $\\vec{0}$), because the dot product produces a scalar.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 12,
+        "part": "a",
+        "page": 19,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q056",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>Find the angle between the force $\\vec{F} = (3\\hat{i} + 4\\hat{j} - 5\\hat{k})\\ \\mathrm{N}$ and displacement $\\vec{d} = (5\\hat{i} + 4\\hat{j} + 3\\hat{k})\\ \\mathrm{m}$.</p>",
+      "steps": [
+        "Compute the dot product: $\\vec{F} \\cdot \\vec{d} = (3)(5) + (4)(4) + (-5)(3) = 15 + 16 - 15 = 16\\ \\mathrm{N}\\,\\mathrm{m}$.",
+        "Compute the magnitudes: $|\\vec{F}| = \\sqrt{3^2 + 4^2 + (-5)^2} = \\sqrt{9 + 16 + 25} = \\sqrt{50}\\ \\mathrm{N}$, and $|\\vec{d}| = \\sqrt{5^2 + 4^2 + 3^2} = \\sqrt{25 + 16 + 9} = \\sqrt{50}\\ \\mathrm{m}$.",
+        "Using $\\cos\\theta = \\frac{\\vec{F} \\cdot \\vec{d}}{|\\vec{F}||\\vec{d}|} = \\frac{16}{\\sqrt{50}\\sqrt{50}} = \\frac{16}{50} = 0.32$.",
+        "Thus $\\theta = \\cos^{-1}(0.32) \\approx 71.34^\\circ$."
+      ],
+      "finalAnswer": "<p>$\\theta = \\cos^{-1}(0.32) \\approx 71.34^\\circ$</p>",
+      "boardTip": "Notice both vectors have magnitude $\\sqrt{50}$, so their product is an exact integer $50$. If a trig table/calculator is unavailable, leaving $\\cos\\theta = 0.32$ or $\\theta = \\cos^{-1}(0.32)$ matches the official key.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 12,
+        "part": "b",
+        "page": 19,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q057",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>The angle between $\\vec{A} = (\\hat{i} + \\hat{j})$ and $\\vec{B} = (\\hat{i} - \\hat{j})$ is:</p><ul><li>(a) $45^\\circ$</li><li>(b) $90^\\circ$</li><li>(c) $60^\\circ$</li><li>(d) $180^\\circ$</li></ul>",
+      "steps": [
+        "Compute the dot product: $\\vec{A} \\cdot \\vec{B} = (1)(1) + (1)(-1) = 1 - 1 = 0$.",
+        "Since $\\vec{A} \\cdot \\vec{B} = AB\\cos\\theta = 0$ and neither vector is zero, $\\cos\\theta = 0 \\implies \\theta = 90^\\circ$."
+      ],
+      "finalAnswer": "<p><strong>(b) $90^\\circ$</strong></p>",
+      "boardTip": "Take the dot product first: $(1)(1) + (1)(-1) = 0$ immediately proves perpendicularity.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 13,
+        "part": "",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q058",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of two vectors in terms of their magnitudes and angle between them.</p>",
+      "steps": [
+        "Let $\\vec{A}$ and $\\vec{B}$ be drawn from $O$ with angle $\\theta$ between them; complete parallelogram $OACB$ and drop perpendicular $CD$ onto $OA$ produced.",
+        "With $OD = A + B\\cos\\theta$ and $CD = B\\sin\\theta$, Pythagoras' theorem gives $R^2 = (A + B\\cos\\theta)^2 + (B\\sin\\theta)^2 = A^2 + B^2 + 2AB\\cos\\theta$.",
+        "Hence $R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$."
+      ],
+      "finalAnswer": "$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$$",
+      "boardTip": "Draw the parallelogram and right triangle $OCD$ before writing the algebraic expansion.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 14,
+        "part": "",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q059",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A projectile is any body that is given an initial velocity and then follows a path determined entirely by the effects of gravitational acceleration and air resistance. The path of a projectile is _______:</p><ul><li>(i) straight line</li><li>(ii) parabola</li><li>(iii) circle</li><li>(iv) semi circle</li></ul>",
+      "steps": [
+        "In uniform gravity (neglecting air resistance), horizontal velocity is constant ($x = u\\cos\\theta\\,t$) while vertical displacement obeys $y = u\\sin\\theta\\,t - \\frac{1}{2}gt^2$.",
+        "Eliminating $t$ gives $y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$, which is a parabola."
+      ],
+      "finalAnswer": "<p><strong>(ii) parabola</strong></p>",
+      "boardTip": "Choose option (ii) parabola.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 15,
+        "part": "a",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q060",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive an expression for time to reach maximum height and hence the time of flight of a projectile.</p>",
+      "steps": [
+        "Take initial vertical velocity $u_y = u\\sin\\theta$ and vertical acceleration $a_y = -g$. At the maximum height, $v_y = 0$.",
+        "From $v_y = u_y + a_y t$: $0 = u\\sin\\theta - gt_m \\implies t_m = \\frac{u\\sin\\theta}{g}$ (time to reach maximum height).",
+        "By symmetry of the parabolic flight between launch and landing at the same level, total time of flight $T = 2t_m = \\frac{2u\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time to reach maximum height $t_m = \\frac{u\\sin\\theta}{g}$; Time of flight $T = \\frac{2u\\sin\\theta}{g}$.</p>",
+      "boardTip": "Show both $t_m$ and $T = 2t_m$ because the prompt specifically asks for 'time to reach maximum height and hence the time of flight'.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 15,
+        "part": "b",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q061",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch03-t09"
+      ],
+      "question": "<p>A baseball leaves a bat with an initial speed of $37\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ at an angle of $53.1^\\circ$. Find the position of the ball when $t = 2\\ \\mathrm{s}$ (treat baseball as a projectile and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$).</p>",
+      "steps": [
+        "Resolve the initial velocity: $v_{0x} = 37\\cos 53.1^\\circ \\approx 37 \\times 0.6004 = 22.22\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ and $v_{0y} = 37\\sin 53.1^\\circ \\approx 37 \\times 0.7997 = 29.59\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$.",
+        "Use the 2D constant-acceleration position equations with $\\vec{a} = -g\\hat{j}$ ($a_x = 0,\\ a_y = -9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$) at $t = 2\\ \\mathrm{s}$:",
+        "$x = v_{0x}t = 22.22 \\times 2 \\approx 44.43\\ \\mathrm{m}$ (or $44.4\\ \\mathrm{m}$).",
+        "$y = v_{0y}t + \\frac{1}{2}a_y t^2 = 29.59 \\times 2 - \\frac{1}{2}(9.8)(2)^2 = 59.18 - 19.60 = 39.58\\ \\mathrm{m}$ (or $39.6\\ \\mathrm{m}$)."
+      ],
+      "finalAnswer": "<p>Position at $t = 2\\ \\mathrm{s}$: $x \\approx 44.43\\ \\mathrm{m}$, $y \\approx 39.58\\ \\mathrm{m}$ (i.e., $\\vec{r} \\approx (44.4\\hat{i} + 39.6\\hat{j})\\ \\mathrm{m}$).</p>",
+      "boardTip": "Notice $53.1^\\circ$ is the $3$-$4$-$5$ triangle angle ($\\cos 53.1^\\circ \\approx 0.6$, $\\sin 53.1^\\circ \\approx 0.8$); always compute both $x$ and $y$ coordinates for 'position'.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 15,
+        "part": "c",
+        "page": 19,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q062",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Choose the correct statement/statements related to uniform circular motion:</p><ul><li>(i) The acceleration in uniform circular motion is tangential to the circle.</li><li>(ii) The acceleration in uniform circular motion is directed radially inwards.</li><li>(iii) The velocity in uniform circular motion has constant magnitude.</li><li>(iv) The velocity in uniform circular motion is directed radially inwards.</li></ul>",
+      "steps": [
+        "In uniform circular motion, speed is constant, so the magnitude of velocity is constant (statement iii is correct), while its direction is tangential (statement iv is false).",
+        "Because speed is constant, tangential acceleration is zero (statement i is false); the acceleration is purely centripetal, directed radially inwards towards the centre (statement ii is correct)."
+      ],
+      "finalAnswer": "<p><strong>(ii) and (iii)</strong> are correct.</p>",
+      "boardTip": "Notice the plural prompt ('statement/statements'): select BOTH (ii) and (iii) to earn both marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 16,
+        "part": "a",
+        "page": 20,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A particle is projected up into the air from a point with a speed of $20\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ at an angle of projection $30^\\circ$. What is the maximum height reached by it?</p>",
+      "steps": [
+        "Given $u = 20\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, $\\theta = 30^\\circ$, and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "Use $H = \\frac{u^2\\sin^2\\theta}{2g} = \\frac{20^2 \\times \\sin^2 30^\\circ}{2 \\times 9.8} = \\frac{400 \\times 0.25}{19.6} = \\frac{100}{19.6} \\approx 5.10\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$H \\approx 5.10\\ \\mathrm{m}$ ($5.1\\ \\mathrm{m}$).</p>",
+      "boardTip": "Use $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (gives $5.1\\ \\mathrm{m}$ as in the official key), since $g = 10$ is not specified.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 16,
+        "part": "b",
+        "page": 20,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q064",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Observe the following diagram. The forces $\\vec{F}_1, \\vec{F}_2, \\vec{F}_3$ are together called _______.</p>",
+      "steps": [
+        "The lines of action of $\\vec{F}_1$, $\\vec{F}_2$, and $\\vec{F}_3$ all pass through (act at) a single common point.",
+        "Forces whose lines of action intersect at a common point are called concurrent forces (or coplanar concurrent forces)."
+      ],
+      "finalAnswer": "<p>Concurrent forces (or coplanar concurrent forces).</p>",
+      "boardTip": "Write 'concurrent forces' (also acceptable: forces in equilibrium / coplanar concurrent forces).",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-imp2016-q17-stone-pulleys.png",
+          "placement": "question",
+          "alt": "A stone suspended by three concurrent forces F1, F2 (at 90 degrees to each other over two pulleys carrying 150 g and 100 g masses), and vertical F3.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 17,
+        "part": "a",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q065",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>Calculate the mass of the stone using the parallelogram law of vector addition.</p>",
+      "steps": [
+        "From the diagram, the tensions are $F_1 = 0.150g\\ \\mathrm{N}$ (from the $150\\ \\mathrm{g}$ mass) and $F_2 = 0.100g\\ \\mathrm{N}$ (from the $100\\ \\mathrm{g}$ mass), acting at $\\theta = 90^\\circ$ to each other.",
+        "By the parallelogram law, the magnitude of the resultant upward force balancing the stone's weight $F_3 = mg$ is $R = \\sqrt{F_1^2 + F_2^2 + 2F_1F_2\\cos 90^\\circ} = \\sqrt{F_1^2 + F_2^2}$.",
+        "Equating $mg = \\sqrt{(150\\ \\mathrm{g})^2 + (100\\ \\mathrm{g})^2}\\,g$ cancels $g$: $m = \\sqrt{150^2 + 100^2} = \\sqrt{22500 + 10000} = \\sqrt{32500} \\approx 180.28\\ \\mathrm{g}$ (or $0.180\\ \\mathrm{kg}$)."
+      ],
+      "finalAnswer": "<p>$m = \\sqrt{32500}\\ \\mathrm{g} \\approx 180.28\\ \\mathrm{g}$ ($0.180\\ \\mathrm{kg}$).</p>",
+      "boardTip": "Since $\\theta = 90^\\circ$, $\\cos 90^\\circ = 0$ and the resultant weight equals $\\sqrt{150^2 + 100^2}\\ \\mathrm{gf}$; $g$ cancels cleanly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-imp2016-q17-stone-pulleys.png",
+          "placement": "question",
+          "alt": "A stone suspended by three concurrent forces F1, F2 (at 90 degrees to each other over two pulleys carrying 150 g and 100 g masses), and vertical F3.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 17,
+        "part": "b",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q066",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>Identify the scalar quantity from the following alternatives:</p><ul><li>(i) Momentum</li><li>(ii) Work</li><li>(iii) Torque</li><li>(iv) Acceleration</li></ul>",
+      "steps": [
+        "Momentum ($\\vec{p} = m\\vec{v}$), torque ($\\vec{\\tau} = \\vec{r} \\times \\vec{F}$), and acceleration ($\\vec{a}$) all have both magnitude and direction and obey vector addition.",
+        "Work ($W = \\vec{F} \\cdot \\vec{s}$) is the dot product of two vectors, which has only magnitude (and algebraic sign) and no direction, so it is a scalar."
+      ],
+      "finalAnswer": "<p><strong>(ii) Work</strong></p>",
+      "boardTip": "Dot product of two vectors ($\\vec{F} \\cdot \\vec{s}$) is always a scalar.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "a",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q067",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A man throws a stone up into air at an angle $\\theta$ with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position.</p>",
+      "steps": [
+        "Sketch a symmetric parabolic arc starting at the origin at angle $\\theta$ to the horizontal.",
+        "At the highest point of the parabola, draw the velocity vector $\\vec{v} = u\\cos\\theta\\,\\hat{i}$ pointing horizontally forward (tangent to the peak), and draw the acceleration vector $\\vec{g}$ pointing vertically downward."
+      ],
+      "finalAnswer": "<p>A parabolic trajectory with velocity $\\vec{v}$ directed horizontally at the apex and acceleration $\\vec{g}$ directed vertically downward.</p>",
+      "boardTip": "Clearly show the $90^\\circ$ angle between $\\vec{v}$ (horizontal) and $\\vec{g}$ (downward) at the peak.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "b",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q068",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive an expression for the maximum height reached by the stone (projected with speed $u$ at angle $\\theta$ with the horizontal).</p>",
+      "steps": [
+        "For vertical motion under gravity, initial vertical velocity is $u_y = u\\sin\\theta$ and acceleration is $a_y = -g$.",
+        "At the maximum height $H$, vertical velocity $v_y = 0$.",
+        "Using $v_y^2 = u_y^2 + 2a_y y$: $0 = (u\\sin\\theta)^2 - 2gH \\implies H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{u^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Define $u_y = u\\sin\\theta$, $v_y = 0$, and $a_y = -g$ before substituting into the third kinematic equation.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "c",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q069",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>When a body is projected into air with certain initial velocity making an angle with the horizontal, it will travel in a parabolic path. What are the vertical and horizontal components of velocity?</p>",
+      "steps": [
+        "If the body is launched with initial speed $u$ at angle $\\theta$ to the horizontal, its initial horizontal velocity is $u_x = u\\cos\\theta$ and initial vertical velocity is $u_y = u\\sin\\theta$.",
+        "At any time $t$, $v_x = u\\cos\\theta$ (constant) and $v_y = u\\sin\\theta - gt$ (at the highest point, $v_y = 0$)."
+      ],
+      "finalAnswer": "<p>Initial horizontal component: $u\\cos\\theta$ (stays constant); initial vertical component: $u\\sin\\theta$ (at time $t$, $v_y = u\\sin\\theta - gt$).</p>",
+      "boardTip": "Note the order asked in the question ('vertical and horizontal'): label each expression explicitly so there is no ambiguity.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "a",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q070",
+      "marks": "4",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>With a diagram, derive an expression for (i) maximum height and (ii) time of flight.</p>",
+      "steps": [
+        "Draw the parabolic path showing launch velocity $u$ at angle $\\theta$, components $u\\cos\\theta$ and $u\\sin\\theta$, maximum height $H$, and horizontal range $R$.",
+        "(i) Maximum height: At the apex, $v_y = 0$ and $a_y = -g$. From $v_y^2 = u_y^2 + 2a_y y$, $0 = (u\\sin\\theta)^2 - 2gH \\implies H = \\frac{u^2\\sin^2\\theta}{2g}$.",
+        "(ii) Time of flight: Over total flight time $T$, net vertical displacement $y = 0$. From $y = u_y t + \\frac{1}{2}a_y t^2$, $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2u\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>(i) Maximum height and (ii) time of flight:</p>$$H = \\frac{u^2\\sin^2\\theta}{2g}, \\qquad T = \\frac{2u\\sin\\theta}{g}$$",
+      "boardTip": "Because this part carries 4 marks and explicitly asks 'With a diagram', draw a neat labelled trajectory showing $u$, $\\theta$, $u\\cos\\theta$, $u\\sin\\theta$, and $H$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-imp2019-q06-projectile.png",
+          "placement": "question",
+          "alt": "Parabolic trajectory of a projectile launched with initial velocity v0 at angle θ to the horizontal.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "b",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q071",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A ball is dropped through the window of a train travelling with high velocity, to a man standing near the track. The ball _______:</p><ul><li>(i) Falls down vertically</li><li>(ii) Moves straight horizontally</li><li>(iii) Follows an elliptical path</li><li>(iv) Follows a parabolic path</li></ul>",
+      "steps": [
+        "At the instant the ball is released, it possesses the horizontal velocity of the moving train ($v_x = v_{\\text{train}}$) relative to the observer standing near the track.",
+        "Under downward gravity ($a_y = g$) combined with constant horizontal velocity, the man on the ground sees the ball follow a parabolic path."
+      ],
+      "finalAnswer": "<p><strong>(iv) Follows a parabolic path</strong></p>",
+      "boardTip": "Distinguish the frames of reference: a passenger inside the train sees a vertical straight line, whereas an observer on the ground sees a parabola.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "c",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q072",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A body is projected into air at an angle $\\theta$ with the horizontal. What is the trajectory followed by this projectile?</p><ul><li>(i) Ellipse</li><li>(ii) Parabola</li><li>(iii) Straight line</li><li>(iv) Circle</li></ul>",
+      "steps": [
+        "The horizontal coordinate increases linearly with time ($x = u\\cos\\theta\\,t$) while the vertical coordinate is quadratic in time ($y = u\\sin\\theta\\,t - \\frac{1}{2}gt^2$).",
+        "Hence $y$ is a quadratic function of $x$, which describes a parabola."
+      ],
+      "finalAnswer": "<p><strong>(ii) Parabola</strong></p>",
+      "boardTip": "Select (ii) Parabola.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 20,
+        "part": "a",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q073",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>Give a mathematical proof that the trajectory of a projectile launched at angle $\\theta$ with the horizontal is a parabola.</p>",
+      "steps": [
+        "Let initial velocity be $u$ at angle $\\theta$. Resolve into $u_x = u\\cos\\theta$ ($a_x = 0$) and $u_y = u\\sin\\theta$ ($a_y = -g$).",
+        "Horizontal position after time $t$: $x = (u\\cos\\theta)t \\implies t = \\frac{x}{u\\cos\\theta}$.",
+        "Substitute into $y = u_y t + \\frac{1}{2}a_y t^2$: $y = (u\\sin\\theta)\\frac{x}{u\\cos\\theta} - \\frac{1}{2}g\\left(\\frac{x}{u\\cos\\theta}\\right)^2 = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$.",
+        "This is of the form $y = ax - bx^2$ ($a, b$ constants), which is the standard equation of a parabola."
+      ],
+      "finalAnswer": "<p>$y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$ (form $y = ax - bx^2$, hence a parabola).</p>",
+      "boardTip": "Explicitly show the substitution $t = \\frac{x}{u\\cos\\theta}$ and state the quadratic form $y = ax - bx^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 20,
+        "part": "b",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q074",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>Trajectory of a body in a projectile motion is given by $y = x - \\frac{x^2}{80}$, where $x$ and $y$ are in metres. Find maximum height of this projectile.</p>",
+      "steps": [
+        "Compare $y = x - \\frac{x^2}{80}$ with the trajectory equation $y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$.",
+        "Matching the linear coefficient gives $\\tan\\theta = 1 \\implies \\theta = 45^\\circ$, so $\\cos^2 45^\\circ = \\frac{1}{2}$ and $\\sin^2 45^\\circ = \\frac{1}{2}$.",
+        "Matching the quadratic coefficient gives $\\frac{g}{2u^2(\\frac{1}{2})} = \\frac{g}{u^2} = \\frac{1}{80} \\implies \\frac{u^2}{g} = 80\\ \\mathrm{m}$.",
+        "Alternatively, $y = x - \\frac{x^2}{80}$ has its vertex at $\\frac{dy}{dx} = 1 - \\frac{2x}{80} = 0 \\implies x = 40\\ \\mathrm{m}$.",
+        "Substitute $x = 40\\ \\mathrm{m}$ (or use $H = \\frac{u^2\\sin^2\\theta}{2g} = \\frac{80 \\times 0.5}{2}$): $H = 40 - \\frac{40^2}{80} = 40 - 20 = 20\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$H = 20\\ \\mathrm{m}$</p>",
+      "boardTip": "Either coefficient matching ($\\tan\\theta = 1,\\ u^2/g = 80$) or completing the square / setting $\\frac{dy}{dx} = 0$ gives $H = 20\\ \\mathrm{m}$ immediately without needing the value of $g$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 20,
+        "part": "c",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q075",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>A stone is thrown with the help of a sling with initial velocity $v_0$ at an angle $\\theta$ from the horizontal. Working of sling is based on _______ law of vector addition.</p>",
+      "steps": [
+        "The two bands of the Y-shaped sling pull the stone along two lines meeting at a point.",
+        "The resultant launching force acts along the diagonal between the two forces, illustrating the parallelogram law of vector addition."
+      ],
+      "finalAnswer": "<p>Parallelogram law of vector addition.</p>",
+      "boardTip": "Write 'Parallelogram' in the blank.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2015-q21-sling.png",
+          "placement": "question",
+          "alt": "Diagram of a stone in a Y-shaped sling being pulled back to launch.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 21,
+        "part": "a",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q076",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>With the help of a vector diagram, state the parallelogram law of vector addition.</p>",
+      "steps": [
+        "Draw two vectors $\\vec{A}$ and $\\vec{B}$ from a common point $O$, complete the parallelogram $OACB$, and label the diagonal $\\vec{R} = \\vec{A} + \\vec{B}$.",
+        "State the law: If two vectors are represented in magnitude and direction by the two adjacent sides of a parallelogram drawn from a point, then their resultant is represented in magnitude and direction by the diagonal of the parallelogram passing through that point."
+      ],
+      "finalAnswer": "<p>If two vectors are represented in magnitude and direction by two adjacent sides of a parallelogram drawn from a point, their resultant is given in magnitude and direction by the diagonal of the parallelogram through that point.</p>",
+      "boardTip": "Always draw the labelled parallelogram diagram alongside the statement.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 21,
+        "part": "b",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive the expression for the maximum height reached by the stone (launched with velocity $v_0$ at angle $\\theta$ from the horizontal).</p>",
+      "steps": [
+        "Take initial vertical velocity $v_{0y} = v_0\\sin\\theta$ and acceleration $a_y = -g$. At the peak, $v_y = 0$.",
+        "From $v_y^2 = v_{0y}^2 + 2a_y y$: $0 = (v_0\\sin\\theta)^2 - 2gH \\implies H = \\frac{v_0^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{v_0^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Use $v_0$ to match the problem statement.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 21,
+        "part": "c",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q078",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Projectile is a particle which is projected into the air with an initial velocity against gravity. What is the angle of projection for maximum horizontal range?</p>",
+      "steps": [
+        "Since horizontal range is $R = \\frac{u^2\\sin 2\\theta}{g}$, $R$ is maximum when $\\sin 2\\theta = 1$.",
+        "This gives $2\\theta = 90^\\circ$, or $\\theta = 45^\\circ$."
+      ],
+      "finalAnswer": "<p>$45^\\circ$</p>",
+      "boardTip": "State $45^\\circ$ clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 22,
+        "part": "a",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q079",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>Draw the trajectory of a projectile.</p>",
+      "steps": [
+        "Draw perpendicular coordinate axes ($x$ horizontal, $y$ vertical) with origin $O$.",
+        "Sketch a symmetric downward-opening parabola starting at $O$ with initial velocity $\\vec{v}_0$ at angle $\\theta$ to the $x$-axis, and mark the maximum height $H$ and horizontal range $R$."
+      ],
+      "finalAnswer": "<p>A symmetric parabolic curve in the $x$-$y$ plane starting from $O$ at launch angle $\\theta$, reaching apex height $H$, and landing at horizontal distance $R$.</p>",
+      "boardTip": "Label the axes, launch angle $\\theta$, initial velocity $v_0$ (or $u$), $H$, and $R$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q25-projectile.png",
+          "placement": "answer",
+          "alt": "Parabolic trajectory of a projectile launched with velocity v0 at angle θ, showing components v0 cos θ and v0 sin θ, maximum height H, and horizontal range R.",
+          "caption": "Source: HSSLive (DHSE March 2021)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 22,
+        "part": "b",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q080",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Obtain the expression for time of flight of a projectile.</p>",
+      "steps": [
+        "Take initial vertical velocity $u_y = u\\sin\\theta$ and vertical acceleration $a_y = -g$.",
+        "When the projectile returns to the launch level after time of flight $T$, the vertical displacement is $y = 0$.",
+        "Substituting into $y = u_y t + \\frac{1}{2}a_y t^2$ gives $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2u\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time of flight:</p>$$T = \\frac{2u\\sin\\theta}{g}$$",
+      "boardTip": "Remember to exclude the $T = 0$ root (launch instant) when solving $\\frac{1}{2}gT^2 = (u\\sin\\theta)T$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 22,
+        "part": "c",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q081",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Uniform circular motion is a special case of two-dimensional motion having centripetal acceleration. Define centripetal acceleration.</p>",
+      "steps": [
+        "When an object moves along a circular path with constant speed, the direction of its velocity changes continuously.",
+        "The acceleration responsible for changing the direction of velocity, always directed along the radius towards the centre of the circle, is called centripetal acceleration ($a_c = \\frac{v^2}{r}$)."
+      ],
+      "finalAnswer": "<p>The acceleration of a body moving in a circular path that is always directed towards the centre of the circle, given by $a_c = \\frac{v^2}{r}$.</p>",
+      "boardTip": "Highlight 'directed towards the centre of the circle'—'centripetal' literally means centre-seeking.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "a",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q082",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Can a body have acceleration with constant speed? Explain.</p>",
+      "steps": [
+        "Yes. Acceleration is the rate of change of <em>velocity</em> (a vector), which depends on both magnitude (speed) and direction.",
+        "In uniform circular motion, speed remains constant while the direction of velocity changes continuously, producing a non-zero centripetal acceleration towards the centre."
+      ],
+      "finalAnswer": "<p><strong>Yes.</strong> In uniform circular motion, speed is constant, but the direction of velocity continuously changes, so the body has centripetal acceleration towards the centre.</p>",
+      "boardTip": "Give both 'Yes' and the example of uniform circular motion (changing direction of velocity).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "b",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q083",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>Express angular velocity in terms of angular displacement.</p>",
+      "steps": [
+        "If a particle sweeps an angular displacement $\\Delta\\theta$ in a time interval $\\Delta t$, the average angular velocity is $\\omega = \\frac{\\Delta\\theta}{\\Delta t}$.",
+        "Instantaneous angular velocity is $\\omega = \\lim_{\\Delta t \\to 0}\\frac{\\Delta\\theta}{\\Delta t} = \\frac{d\\theta}{dt}$."
+      ],
+      "finalAnswer": "<p>$\\omega = \\frac{\\Delta\\theta}{\\Delta t}$ (or instantaneously $\\omega = \\frac{d\\theta}{dt}$).</p>",
+      "boardTip": "Define the symbols $\\Delta\\theta$ (angular displacement) and $\\Delta t$ (time interval).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "c",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q084",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch03-t07"
+      ],
+      "question": "<p>$A$ and $B$ are two objects moving with velocities $\\vec{V}_A$ and $\\vec{V}_B$. What is the velocity of $A$ relative to $B$?</p>",
+      "steps": [
+        "The velocity of object $A$ as observed from object $B$ is obtained by subtracting $B$'s velocity vector from $A$'s velocity vector.",
+        "Thus $\\vec{V}_{AB} = \\vec{V}_A - \\vec{V}_B$."
+      ],
+      "finalAnswer": "$$\\vec{V}_{AB} = \\vec{V}_A - \\vec{V}_B$$",
+      "boardTip": "Write vector arrows carefully and keep the order $\\vec{V}_A - \\vec{V}_B$ (not $\\vec{V}_B - \\vec{V}_A$).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "a",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q085",
+      "marks": "3",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch03-t07"
+      ],
+      "question": "<p>Rain is falling vertically with a speed of $35\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$. A woman rides a bicycle with a speed of $12\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ in the east to west direction. What is the direction in which she should hold her umbrella?</p>",
+      "steps": [
+        "Let the east-to-west direction be $-\\hat{i}$ and vertically downward be $-\\hat{j}$. Then the rain's velocity is $\\vec{v}_r = -35\\hat{j}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ and the bicycle's velocity is $\\vec{v}_b = -12\\hat{i}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$.",
+        "The velocity of rain relative to the woman is $\\vec{v}_{rb} = \\vec{v}_r - \\vec{v}_b = +12\\hat{i} - 35\\hat{j}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ — meaning rain appears to travel forward (eastward) and downward, hitting her from the west.",
+        "Let $\\theta$ be the angle $\\vec{v}_{rb}$ makes with the vertical: $\\tan\\theta = \\frac{v_b}{v_r} = \\frac{12}{35} \\approx 0.3429$.",
+        "Hence $\\theta = \\tan^{-1}\\left(\\frac{12}{35}\\right) \\approx 18.92^\\circ$ ($\\approx 19^\\circ$). To block the rain coming from the west, she must tilt the umbrella forward (towards the <strong>west</strong>) at about $19^\\circ$ with the vertical."
+      ],
+      "finalAnswer": "<p>At an angle $\\theta = \\tan^{-1}\\left(\\frac{12}{35}\\right) \\approx 18.92^\\circ$ ($\\approx 19^\\circ$) with the vertical, tilted forward towards the <strong>west</strong>.</p>",
+      "boardTip": "Always check the tilt direction using $\\vec{v}_{rb} = \\vec{v}_r - \\vec{v}_b$: you always tilt the umbrella into the direction you are moving (here, towards the west).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "b",
+        "page": 21,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q086",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p><strong>Assertion:</strong> The range of a projectile remains the same for the angle of projection $30^\\circ$ and $60^\\circ$.<br><strong>Reason:</strong> The range does not depend on the angle of projection.<br>Choose the correct answer:</p><ul><li>A: Both assertion and reason are correct.</li><li>B: Both assertion and reason are wrong.</li><li>C: Assertion is correct, but reason is wrong.</li><li>D: Assertion is wrong, but reason is correct.</li></ul>",
+      "steps": [
+        "Since $30^\\circ$ and $60^\\circ$ are complementary ($30^\\circ + 60^\\circ = 90^\\circ$) and $\\sin(2 \\times 30^\\circ) = \\sin 60^\\circ = \\sin 120^\\circ = \\sin(2 \\times 60^\\circ)$, the horizontal range $R = \\frac{u^2\\sin 2\\theta}{g}$ is the same for both angles. So the Assertion is correct.",
+        "However, $R$ clearly depends on the projection angle $\\theta$ via $\\sin 2\\theta$. So the Reason is wrong."
+      ],
+      "finalAnswer": "<p><strong>C: Assertion is correct, but reason is wrong.</strong></p>",
+      "boardTip": "Complementary angles $\\theta$ and $90^\\circ - \\theta$ always yield equal horizontal range for the same launch speed.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "c",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q087",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A stone is thrown upward from a moving train. Name the path followed by the stone.</p>",
+      "steps": [
+        "To an observer standing on the ground, the stone already possesses the horizontal velocity of the train in addition to the upward vertical velocity given to it.",
+        "Moving with constant horizontal velocity and constant downward acceleration $g$, the stone traces a parabolic path (for an observer inside the train moving at constant speed, it moves vertically up and down)."
+      ],
+      "finalAnswer": "<p><strong>Parabolic path</strong> (parabola, as seen from the ground; vertical straight line relative to the uniformly moving train).</p>",
+      "boardTip": "State 'Parabola (parabolic path)' as the primary answer and briefly note the ground reference frame.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 25,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q088",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A particle is projected with a velocity $u$ in the direction making an angle $\\theta$ with the horizontal. Find: (1) Time of flight, (2) Maximum height.</p>",
+      "steps": [
+        "Resolve the initial velocity into $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$, with $a_y = -g$.",
+        "(1) Time of flight ($T$): For the complete trajectory returning to launch height, $y = 0$. From $y = u_y t + \\frac{1}{2}a_y t^2$: $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2u\\sin\\theta}{g}$.",
+        "(2) Maximum height ($H$): At the top, $v_y = 0$. From $v_y^2 = u_y^2 + 2a_y y$: $0 = (u\\sin\\theta)^2 - 2gH \\implies H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>(1) Time of flight $T = \\frac{2u\\sin\\theta}{g}$; (2) Maximum height $H = \\frac{u^2\\sin^2\\theta}{2g}$.</p>",
+      "boardTip": "Number both derivations (1) and (2) clearly to match the question.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 25,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q089",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A man can jump on Moon six times as high as on Earth. Why?</p>",
+      "steps": [
+        "For a jump with initial upward speed $u$, the maximum height reached is $H = \\frac{u^2}{2g}$, so $H \\propto \\frac{1}{g}$ for a given takeoff speed.",
+        "Because the acceleration due to gravity on the Moon is one-sixth that on Earth ($g_{\\text{Moon}} = \\frac{g_{\\text{Earth}}}{6}$), the maximum jump height on the Moon is six times larger."
+      ],
+      "finalAnswer": "<p>Maximum height $H = \\frac{u^2}{2g}$ is inversely proportional to $g$. Since gravity on the Moon is $\\frac{1}{6}$ of that on Earth, a person can jump six times higher on the Moon.</p>",
+      "boardTip": "Write the formula $H = \\frac{u^2}{2g}$ alongside $g_{\\text{Moon}} = g_{\\text{Earth}}/6$ so the inverse proportionality is explicit.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 25,
+        "part": "c",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q090",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>An athlete jumps at an angle of $30^\\circ$ with a maximum speed of $9.4\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$. What is the shape of the path followed by the athlete in the jump?</p>",
+      "steps": [
+        "Once airborne, the athlete acts as a projectile moving under constant downward acceleration $g$ and constant horizontal velocity.",
+        "The trajectory is therefore a parabola."
+      ],
+      "finalAnswer": "<p>Parabola (parabolic path).</p>",
+      "boardTip": "Identify the path as a parabola.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 26,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q091",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>An athlete jumps at an angle of $30^\\circ$ with a maximum speed of $9.4\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$. Obtain an expression to calculate the horizontal range covered by the athlete.</p>",
+      "steps": [
+        "Let initial speed be $u$ at angle $\\theta$. The horizontal and vertical components are $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$.",
+        "Time of flight from $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2$ is $T = \\frac{2u\\sin\\theta}{g}$.",
+        "Horizontal range $R = u_x T = (u\\cos\\theta)\\left(\\frac{2u\\sin\\theta}{g}\\right) = \\frac{u^2\\sin 2\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Horizontal range:</p>$$R = \\frac{u^2\\sin 2\\theta}{g}$$",
+      "boardTip": "Derive $T$ first, then multiply by $u\\cos\\theta$ and apply $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 26,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q092",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Find the range covered by the athlete (jumping at $30^\\circ$ with $u = 9.4\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$). Suggest the angle by which the athlete can attain the maximum range.</p>",
+      "steps": [
+        "Given $u = 9.4\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, $\\theta = 30^\\circ$, and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "Range: $R = \\frac{u^2\\sin 2\\theta}{g} = \\frac{9.4^2 \\times \\sin 60^\\circ}{9.8} = \\frac{88.36 \\times 0.8660}{9.8} \\approx 7.81\\ \\mathrm{m}$.",
+        "For maximum range, $\\sin 2\\theta = 1 \\implies 2\\theta = 90^\\circ \\implies \\theta = 45^\\circ$."
+      ],
+      "finalAnswer": "<p>Range $R \\approx 7.81\\ \\mathrm{m}$; angle for maximum range is $\\theta = 45^\\circ$.</p>",
+      "boardTip": "Answer both questions: calculate $R \\approx 7.81\\ \\mathrm{m}$ and state $\\theta = 45^\\circ$ for maximum range.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 26,
+        "part": "c",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q093",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>Find whether the given vectors $(2\\hat{i} + 3\\hat{j} + 4\\hat{k})$ and $(4\\hat{i} + 6\\hat{j} + 8\\hat{k})$ are parallel or not.</p>",
+      "steps": [
+        "Let $\\vec{A} = 2\\hat{i} + 3\\hat{j} + 4\\hat{k}$ and $\\vec{B} = 4\\hat{i} + 6\\hat{j} + 8\\hat{k}$.",
+        "Factoring out $2$ from $\\vec{B}$ gives $\\vec{B} = 2(2\\hat{i} + 3\\hat{j} + 4\\hat{k}) = 2\\vec{A}$ (equivalently, $\\frac{4}{2} = \\frac{6}{3} = \\frac{8}{4} = 2$, or $\\vec{A} \\times \\vec{B} = \\vec{0}$).",
+        "Since $\\vec{B}$ is a positive scalar multiple of $\\vec{A}$, the two vectors are parallel."
+      ],
+      "finalAnswer": "<p><strong>Yes, the two vectors are parallel</strong> (since $\\vec{B} = 2\\vec{A}$).</p>",
+      "boardTip": "Showing $\\vec{B} = 2\\vec{A}$ (or equal component ratios $\\frac{4}{2} = \\frac{6}{3} = \\frac{8}{4}$) is the quickest proof.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 27,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q094",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>What are orthogonal unit vectors?</p>",
+      "steps": [
+        "Unit vectors are vectors of unit magnitude ($1$) used to specify direction.",
+        "Orthogonal unit vectors are mutually perpendicular unit vectors along the three coordinate axes $X, Y, Z$, denoted by $\\hat{i}, \\hat{j}, \\hat{k}$ respectively ($|\\hat{i}| = |\\hat{j}| = |\\hat{k}| = 1$ and $\\hat{i} \\cdot \\hat{j} = \\hat{j} \\cdot \\hat{k} = \\hat{k} \\cdot \\hat{i} = 0$)."
+      ],
+      "finalAnswer": "<p>Mutually perpendicular vectors of unit magnitude along the $X, Y, Z$ coordinate axes, denoted by $\\hat{i}, \\hat{j}, \\hat{k}$.</p>",
+      "boardTip": "Name $\\hat{i}, \\hat{j}, \\hat{k}$ and state both properties: unit magnitude and mutually perpendicular.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 27,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q095",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>What is zero vector? Give its significance in Physics with an example.</p>",
+      "steps": [
+        "A zero (null) vector $\\vec{0}$ is a vector with zero magnitude and an arbitrary direction.",
+        "Significance: It ensures closure of vector addition and subtraction (subtracting two equal vectors $\\vec{A} - \\vec{A} = \\vec{0}$ or multiplying a vector by $0$ must still yield a vector).",
+        "Examples: The displacement vector of an object returning to its starting point, the velocity of a stationary object, or the acceleration of a body moving with uniform velocity."
+      ],
+      "finalAnswer": "<p>A vector of zero magnitude and arbitrary direction. Significance: keeps vector operations closed under subtraction/zero scaling (e.g., velocity of a body at rest or displacement over a closed round trip is $\\vec{0}$).</p>",
+      "boardTip": "Pair the definition with a concrete physical example such as displacement after a complete round trip or velocity of a stationary particle.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 27,
+        "part": "c",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q096",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Obtain expression for time of flight for a projectile motion.</p>",
+      "steps": [
+        "Resolve the initial velocity $u$ at angle $\\theta$ into $u_x = u\\cos\\theta$ and $u_y = u\\sin\\theta$; vertical acceleration is $a_y = -g$.",
+        "At the end of flight ($t = T$), vertical displacement $y = 0$. Substituting into $y = u_y t + \\frac{1}{2}a_y t^2$ gives $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2$.",
+        "Dividing by $T \\neq 0$ gives $T = \\frac{2u\\sin\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time of flight:</p>$$T = \\frac{2u\\sin\\theta}{g}$$",
+      "boardTip": "Clearly write $y = 0$ at $t = T$ before factoring out $T$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 28,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q097",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>What is the angle of projection for maximum horizontal range?</p>",
+      "steps": [
+        "Horizontal range is $R = \\frac{u^2\\sin 2\\theta}{g}$, which reaches its maximum value $R_{\\max} = \\frac{u^2}{g}$ when $\\sin 2\\theta = 1$.",
+        "Thus $2\\theta = 90^\\circ$, so $\\theta = 45^\\circ$."
+      ],
+      "finalAnswer": "<p>$45^\\circ$</p>",
+      "boardTip": "Write $45^\\circ$ directly with the $\\sin 2\\theta = 1$ condition.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 28,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q098",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>The ceiling of a long hall is $25\\ \\mathrm{m}$ high. What is the maximum horizontal distance that the ball thrown with a speed of $40\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ can go without hitting the ceiling of the hall?</p>",
+      "steps": [
+        "Given maximum height $H = 25\\ \\mathrm{m}$, $u = 40\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "To achieve the greatest range without hitting the ceiling, the apex must just graze $H = 25\\ \\mathrm{m}$: $H = \\frac{u^2\\sin^2\\theta}{2g} \\implies \\sin^2\\theta = \\frac{2gH}{u^2} = \\frac{2 \\times 9.8 \\times 25}{40^2} = \\frac{490}{1600} = 0.30625$.",
+        "Thus $\\sin\\theta = \\sqrt{0.30625} \\approx 0.5534$, giving $\\theta \\approx 33.60^\\circ$ ($33^\\circ 36'$).",
+        "Horizontal range: $R = \\frac{u^2\\sin 2\\theta}{g} = \\frac{1600 \\times \\sin 67.20^\\circ}{9.8} \\approx \\frac{1600 \\times 0.9219}{9.8} \\approx 150.51\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$R \\approx 150.51\\ \\mathrm{m}$ ($150.5\\ \\mathrm{m}$).</p>",
+      "boardTip": "Do not blindly use $\\theta = 45^\\circ$ here: at $45^\\circ$, $H = \\frac{1600 \\times 0.5}{19.6} = 40.8\\ \\mathrm{m} > 25\\ \\mathrm{m}$, so the ball would hit the ceiling! Always find the limiting angle $\\theta$ from $H = 25\\ \\mathrm{m}$ first.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 28,
+        "part": "c",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q099",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>A parallelogram law helps to find the magnitude and direction of the resultant of two forces. State the law.</p>",
+      "steps": [
+        "Consider two vectors acting simultaneously at a point, represented in magnitude and direction by two adjacent sides of a parallelogram drawn from that point.",
+        "The law states that their resultant is represented in both magnitude and direction by the diagonal of the parallelogram passing through that same common point."
+      ],
+      "finalAnswer": "<p>If two vectors acting simultaneously at a point are represented in magnitude and direction by the two adjacent sides of a parallelogram drawn from that point, their resultant is represented in magnitude and direction by the diagonal of the parallelogram passing through that point.</p>",
+      "boardTip": "Include both 'magnitude and direction' and 'diagonal passing through that common point'.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 29,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q100",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>If the magnitude of two vectors and their resultant are the same, what is the angle between the two vectors?</p>",
+      "steps": [
+        "Let $|\\vec{A}| = |\\vec{B}| = R = a$.",
+        "From $R^2 = A^2 + B^2 + 2AB\\cos\\theta$, we get $a^2 = a^2 + a^2 + 2a^2\\cos\\theta$.",
+        "Simplifying: $2a^2\\cos\\theta = -a^2 \\implies \\cos\\theta = -\\frac{1}{2} \\implies \\theta = 120^\\circ$."
+      ],
+      "finalAnswer": "<p>$\\theta = 120^\\circ$</p>",
+      "boardTip": "Remember $\\cos 120^\\circ = -\\frac{1}{2}$, which makes $\\sqrt{a^2 + a^2 - a^2} = a$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 29,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q101",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>Determine the value of $(\\vec{A} - \\vec{B}) \\times (\\vec{A} + \\vec{B})$.</p>",
+      "steps": [
+        "Expand the cross product distributively: $(\\vec{A} - \\vec{B}) \\times (\\vec{A} + \\vec{B}) = (\\vec{A} \\times \\vec{A}) + (\\vec{A} \\times \\vec{B}) - (\\vec{B} \\times \\vec{A}) - (\\vec{B} \\times \\vec{B})$.",
+        "Since the cross product of any vector with itself is zero, $\\vec{A} \\times \\vec{A} = \\vec{0}$ and $\\vec{B} \\times \\vec{B} = \\vec{0}$.",
+        "Using anticommutativity $\\vec{B} \\times \\vec{A} = -(\\vec{A} \\times \\vec{B})$, we get $(\\vec{A} \\times \\vec{B}) - (-\\vec{A} \\times \\vec{B}) = 2(\\vec{A} \\times \\vec{B})$."
+      ],
+      "finalAnswer": "$$(\\vec{A} - \\vec{B}) \\times (\\vec{A} + \\vec{B}) = 2(\\vec{A} \\times \\vec{B})$$",
+      "boardTip": "Do not drop the sign when reversing $\\vec{B} \\times \\vec{A} = -\\vec{A} \\times \\vec{B}$; the two cross terms add rather than cancel.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 29,
+        "part": "c",
+        "page": 22,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q102",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A boy throws a cricket ball with a velocity $u$ at an angle $\\theta$ with the horizontal. Name the path followed by the ball.</p>",
+      "steps": [
+        "Under uniform gravity and constant horizontal velocity, the coordinates satisfy $y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$.",
+        "This quadratic equation represents a parabola."
+      ],
+      "finalAnswer": "<p>Parabola.</p>",
+      "boardTip": "Write 'Parabola' (or parabolic path).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "a",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q103",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>At the highest point, what are the vertical and horizontal components of velocity of the cricket ball?</p>",
+      "steps": [
+        "At the apex of the trajectory, upward motion ceases momentarily, so the vertical component is $v_y = 0$.",
+        "There is no horizontal acceleration, so the horizontal component remains $v_x = u\\cos\\theta$."
+      ],
+      "finalAnswer": "<p>Vertical component $= 0$; Horizontal component $= u\\cos\\theta$.</p>",
+      "boardTip": "Keep the order asked ('vertical and horizontal'): vertical is $0$, horizontal is $u\\cos\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "b",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q104",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive an expression for the maximum height reached by the ball.</p>",
+      "steps": [
+        "Initial vertical velocity is $u_y = u\\sin\\theta$ and vertical acceleration is $a_y = -g$.",
+        "At maximum height $H$, $v_y = 0$. Using $v_y^2 = u_y^2 + 2a_y y$: $0 = (u\\sin\\theta)^2 - 2gH \\implies H = \\frac{u^2\\sin^2\\theta}{2g}$."
+      ],
+      "finalAnswer": "<p>Maximum height:</p>$$H = \\frac{u^2\\sin^2\\theta}{2g}$$",
+      "boardTip": "Always explicitly state $v_y = 0$ at $y = H$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "c",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q105",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>If $\\theta_1 = 30^\\circ$ in the given projectile trajectories of equal range and initial speed $u$, what is the value of $\\theta_2$?</p>",
+      "steps": [
+        "For a fixed projection speed $u$, two launch angles produce the same horizontal range $R = \\frac{u^2\\sin 2\\theta}{g}$ when they are complementary: $\\theta_1 + \\theta_2 = 90^\\circ$.",
+        "Given $\\theta_1 = 30^\\circ$, $\\theta_2 = 90^\\circ - 30^\\circ = 60^\\circ$ (since $\\sin 60^\\circ = \\sin 120^\\circ$)."
+      ],
+      "finalAnswer": "<p>$\\theta_2 = 60^\\circ$</p>",
+      "boardTip": "Note from the figure that $\\theta_1$ is the steeper trajectory ($60^\\circ$) or label swap — mathematically complementary angles satisfy $\\theta_1 + \\theta_2 = 90^\\circ$, giving $60^\\circ$ when $\\theta_1 = 30^\\circ$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2012-q30-two-angles.png",
+          "placement": "question",
+          "alt": "Two parabolic projectile paths launched with the same speed u at complementary angles θ1 and θ2 achieving the same horizontal range.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "d",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q106",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A food packet is dropped from a plane flying horizontally. Sketch the path of the falling food packet.</p>",
+      "steps": [
+        "Upon release, the packet retains the horizontal velocity $u_x$ of the plane while accelerating vertically downward under gravity ($a_y = g$, $u_y = 0$).",
+        "Its coordinates satisfy $x = u_x t$ and $y = \\frac{1}{2}gt^2 = \\frac{g}{2u_x^2}x^2$, which is a downward-curving half-parabola starting horizontally from the release point."
+      ],
+      "finalAnswer": "<p>A half-parabolic curve curving downward and forward from the plane's release point (governed by $y = \\frac{g}{2u_x^2}x^2$).</p>",
+      "boardTip": "Sketch the plane flying horizontally at height $h$ and draw the curved parabolic path curving forward and downward to the ground.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 31,
+        "part": "a",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q107",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>If the time taken by the food packet (dropped from a horizontally flying plane) to reach the Earth's surface is $6\\ \\mathrm{s}$, calculate the height from which the packet is dropped. (Take $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$)</p>",
+      "steps": [
+        "For vertical motion from the release point, initial vertical velocity $u_y = 0$, $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$, and $t = 6\\ \\mathrm{s}$.",
+        "Vertical distance fallen: $h = u_y t + \\frac{1}{2}gt^2 = 0 + \\frac{1}{2} \\times 10 \\times 6^2 = 5 \\times 36 = 180\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$h = 180\\ \\mathrm{m}$</p>",
+      "boardTip": "Horizontal velocity of the plane does not affect the vertical fall time: use $h = \\frac{1}{2}gt^2$ with $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ as specified.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 31,
+        "part": "b",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q108",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>A physical quantity having both magnitude and direction is a vector and if it has only magnitude it is a scalar. Categorise the following physical quantities into scalars and vectors: (a) Force, (b) Angular momentum, (c) Time, (d) Work.</p>",
+      "steps": [
+        "Force ($\\vec{F} = m\\vec{a}$) and angular momentum ($\\vec{L} = \\vec{r} \\times \\vec{p}$) possess both magnitude and direction and follow vector addition laws — they are vectors.",
+        "Time and work ($W = \\vec{F} \\cdot \\vec{s}$) have magnitude only and no direction — they are scalars."
+      ],
+      "finalAnswer": "<p><strong>Vectors:</strong> (a) Force, (b) Angular momentum.<br><strong>Scalars:</strong> (c) Time, (d) Work.</p>",
+      "boardTip": "Present two clearly labelled lists ('Vectors' and 'Scalars') so every item is easy to mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q109",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>Motion along a plane is called two-dimensional motion. A body moving in two dimensions is found to have acceleration in one dimension. Identify the motion.</p>",
+      "steps": [
+        "In projectile motion near Earth's surface, the body moves in a vertical $x$-$y$ plane (2D motion).",
+        "However, its acceleration is solely due to gravity along the vertical axis ($\\vec{a} = -g\\hat{j}$, 1D acceleration), while horizontal acceleration is zero."
+      ],
+      "finalAnswer": "<p>Projectile motion.</p>",
+      "boardTip": "Projectile motion is the classic example of 2D motion under 1D (constant vertical) acceleration.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "a",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q110",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>A ball thrown by a player reaches another player in $2\\ \\mathrm{s}$. What is the maximum height attained by the ball above the point of projection? (Take $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$).</p>",
+      "steps": [
+        "The total time of flight is $T = \\frac{2u\\sin\\theta}{g} = 2\\ \\mathrm{s}$, so $u\\sin\\theta = \\frac{gT}{2} = \\frac{10 \\times 2}{2} = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$.",
+        "Maximum height is $H = \\frac{(u\\sin\\theta)^2}{2g} = \\frac{10^2}{2 \\times 10} = \\frac{100}{20} = 5\\ \\mathrm{m}$ (equivalently $H = \\frac{1}{8}gT^2 = \\frac{1}{8}(10)(4) = 5\\ \\mathrm{m}$)."
+      ],
+      "finalAnswer": "<p>$H = 5\\ \\mathrm{m}$</p>",
+      "boardTip": "Notice you do not need $u$ or $\\theta$ separately: $T$ directly gives $u\\sin\\theta = \\frac{gT}{2}$, or use $H = \\frac{1}{8}gT^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "b",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q111",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch03-t04"
+      ],
+      "question": "<p>In the figure, the point $P$ on a wheel of radius $R$ is in contact with the ground. What is the displacement of the point, when the wheel rolls a half revolution?</p>",
+      "steps": [
+        "In half a revolution without slipping, the wheel rolls forward along the ground by half its circumference: horizontal displacement $x = \\frac{1}{2}(2\\pi R) = \\pi R$.",
+        "Meanwhile, point $P$ moves from the bottom of the wheel to the very top, so its vertical displacement is $y = 2R$ (diameter).",
+        "By Pythagoras' theorem, the net displacement magnitude is $s = \\sqrt{x^2 + y^2} = \\sqrt{(\\pi R)^2 + (2R)^2} = R\\sqrt{\\pi^2 + 4} \\approx 3.72 R$, directed at $\\tan^{-1}\\left(\\frac{2}{\\pi}\\right) \\approx 32.48^\\circ$ above the horizontal."
+      ],
+      "finalAnswer": "<p>$s = R\\sqrt{\\pi^2 + 4} \\approx 3.72 R$, at an angle $\\tan^{-1}\\left(\\frac{2}{\\pi}\\right) \\approx 32.5^\\circ$ with the horizontal.</p>",
+      "boardTip": "Find the horizontal shift ($\\pi R$) and vertical shift ($2R$) separately, then combine them with $\\sqrt{(\\pi R)^2 + (2R)^2}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-imp2011-q33-wheel.png",
+          "placement": "question",
+          "alt": "Wheel of radius R resting on level ground with point P marked at the bottom point of contact.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "c",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q112",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A stone is thrown up with velocity $\\vec{u}$ which makes an angle $\\theta$ with the horizontal. What are the magnitudes of the vertical and horizontal components of velocity?</p>",
+      "steps": [
+        "Resolving the initial velocity $\\vec{u}$ along the vertical and horizontal axes:",
+        "Magnitude of vertical component: $u_y = u\\sin\\theta$; magnitude of horizontal component: $u_x = u\\cos\\theta$."
+      ],
+      "finalAnswer": "<p>Vertical component: $u\\sin\\theta$; Horizontal component: $u\\cos\\theta$.</p>",
+      "boardTip": "Write vertical first ($u\\sin\\theta$) and horizontal second ($u\\cos\\theta$) to match the question wording.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "a",
+        "page": 23,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q113",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>How do the horizontal and vertical components of velocity of the stone change with time?</p>",
+      "steps": [
+        "Horizontal component ($v_x = u\\cos\\theta$): Because there is no horizontal force (neglecting air resistance), $a_x = 0$, so the horizontal component remains constant throughout the motion.",
+        "Vertical component ($v_y = u\\sin\\theta - gt$): Because gravity acts vertically downward ($a_y = -g$), the vertical component decreases linearly during ascent, becomes zero at the highest point, and increases in magnitude downward during descent."
+      ],
+      "finalAnswer": "<p>The horizontal component ($u\\cos\\theta$) remains constant; the vertical component ($v_y = u\\sin\\theta - gt$) decreases linearly to zero at the peak and then increases downward.</p>",
+      "boardTip": "Mention both components and relate each to the presence/absence of acceleration along that axis.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q114",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch03-t09"
+      ],
+      "question": "<p>After $t$ seconds, what will be the magnitude and direction of the resultant velocity of the stone?</p>",
+      "steps": [
+        "Using $\\vec{v}(t) = \\vec{u} + \\vec{a}t$ with $\\vec{a} = -g\\hat{j}$, the components at time $t$ are $v_x = u\\cos\\theta$ and $v_y = u\\sin\\theta - gt$.",
+        "Magnitude of resultant velocity: $v = \\sqrt{v_x^2 + v_y^2} = \\sqrt{(u\\cos\\theta)^2 + (u\\sin\\theta - gt)^2} = \\sqrt{u^2 + g^2 t^2 - 2ugt\\sin\\theta}$.",
+        "Direction: If $\\alpha$ is the angle made by $\\vec{v}$ with the horizontal, $\\tan\\alpha = \\frac{v_y}{v_x} = \\frac{u\\sin\\theta - gt}{u\\cos\\theta}$."
+      ],
+      "finalAnswer": "<p>Magnitude and direction at time $t$:</p>$$v = \\sqrt{u^2 + g^2t^2 - 2ugt\\sin\\theta}, \\qquad \\alpha = \\tan^{-1}\\left(\\frac{u\\sin\\theta - gt}{u\\cos\\theta}\\right)$$",
+      "boardTip": "Use $\\cos^2\\theta + \\sin^2\\theta = 1$ to simplify $(u\\cos\\theta)^2 + (u\\sin\\theta - gt)^2$ into $u^2 + g^2 t^2 - 2ugt\\sin\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "c",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q115",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>Ramesh observes the motion of an insect in a circle. He finds that it travels $6$ revolutions in an anticlockwise direction for a time of $31.4\\ \\mathrm{s}$. Find the angular velocity of the insect.</p>",
+      "steps": [
+        "Angular displacement for $6$ revolutions: $\\Delta\\theta = 6 \\times 2\\pi = 12\\pi\\ \\mathrm{rad}$.",
+        "With $\\pi \\approx 3.14$ and $t = 31.4\\ \\mathrm{s}$: $\\omega = \\frac{\\Delta\\theta}{t} = \\frac{12 \\times 3.14}{31.4} = \\frac{12}{10} = 1.2\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ (exact $1.201\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>$\\omega = 1.2\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$ (anticlockwise).</p>",
+      "boardTip": "Use $\\pi = 3.14$ here so $\\frac{3.14}{31.4} = 0.1$ simplifies cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "a",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q116",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>If the insect then travels $4$ revolutions in the clockwise direction for a time of $8.6\\ \\mathrm{s}$, what will be the angular speed averaged over the total time?</p>",
+      "steps": [
+        "Total angular distance (regardless of clockwise/anticlockwise reversal) is $\\theta_{\\text{total}} = (6 + 4) \\times 2\\pi = 20\\pi\\ \\mathrm{rad}$.",
+        "Total time taken is $t_{\\text{total}} = 31.4 + 8.6 = 40.0\\ \\mathrm{s}$.",
+        "Average angular speed: $\\omega_{\\text{avg}} = \\frac{\\theta_{\\text{total}}}{t_{\\text{total}}} = \\frac{20\\pi}{40} = \\frac{\\pi}{2} \\approx 1.57\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Average angular speed $= \\frac{\\pi}{2} \\approx 1.57\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$.</p>",
+      "boardTip": "Careful: angular <em>speed</em> uses total angular path $(6 + 4 = 10\\text{ rev})$, whereas average angular <em>velocity</em> would use net displacement $(6 - 4 = 2\\text{ rev})$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q117",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Obtain the expression for centripetal acceleration ($a_c$) in terms of angular speed ($\\omega$).</p>",
+      "steps": [
+        "From uniform circular motion, centripetal acceleration is $a_c = \\frac{v^2}{r}$.",
+        "Substituting the linear–angular velocity relation $v = r\\omega$ gives $a_c = \\frac{(r\\omega)^2}{r} = \\frac{r^2\\omega^2}{r} = \\omega^2 r$."
+      ],
+      "finalAnswer": "$$a_c = \\omega^2 r$$",
+      "boardTip": "If asked independently, you can briefly derive $a_c = \\frac{v^2}{r}$ via the velocity triangle before substituting $v = r\\omega$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "c",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q118",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch03-t07"
+      ],
+      "question": "<p>Imagine yourself in a rain steadily falling vertically with a speed of $2\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$. If you start moving with $1\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ due east, in which direction should you hold the umbrella to protect yourself from the rain?</p>",
+      "steps": [
+        "Take east as $+\\hat{i}$ and upward as $+\\hat{j}$. Rain velocity is $\\vec{v}_r = -2\\hat{j}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ and your velocity is $\\vec{v}_m = +1\\hat{i}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$.",
+        "Velocity of rain relative to you: $\\vec{v}_{rm} = \\vec{v}_r - \\vec{v}_m = -1\\hat{i} - 2\\hat{j}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, so the rain appears to come from the east (ahead of you) at an angle $\\theta$ with the vertical.",
+        "$\\tan\\theta = \\frac{v_m}{v_r} = \\frac{1}{2} = 0.5 \\implies \\theta = \\tan^{-1}(0.5) \\approx 26.57^\\circ$ ($26^\\circ 34'$).",
+        "Hold the umbrella tilted forward towards the <strong>east</strong> at $26.57^\\circ$ to the vertical."
+      ],
+      "finalAnswer": "<p>Hold the umbrella at $\\theta = \\tan^{-1}(0.5) \\approx 26.57^\\circ$ ($26^\\circ 34'$) with the vertical, tilted towards the <strong>east</strong>.</p>",
+      "boardTip": "Always specify BOTH the angle with the vertical and the compass tilt direction (east).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 36,
+        "part": "a",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q119",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch03-t07"
+      ],
+      "question": "<p>On a sunny day at $12$ noon, you hold the umbrella vertically. If you run at certain speed, do you need to incline the umbrella? Justify your answer.</p>",
+      "steps": [
+        "No, you do not need to incline the umbrella.",
+        "Light travels at an enormous speed ($c = 3 \\times 10^8\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$) compared to a runner's speed $v$ ($\\sim 5\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$).",
+        "Thus $\\tan\\theta = \\frac{v}{c} \\approx 0$, so the apparent direction of vertical sunlight remains virtually vertical ($\\theta \\approx 0^\\circ$)."
+      ],
+      "finalAnswer": "<p><strong>No.</strong> Because the speed of light ($c \\approx 3 \\times 10^8\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$) is enormously greater than running speed $v$, $\\tan\\theta = \\frac{v}{c} \\approx 0$, so sunlight still arrives vertically.</p>",
+      "boardTip": "Contrast $v/c \\approx 0$ for sunlight with $v_m / v_{\\text{rain}}$ for falling raindrops.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 36,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q120",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>A body moving along a circle has uniform speed but the velocity is varying. This is because of the centripetal acceleration of the body. From the relationship between linear and angular velocities, find the relationship between linear and angular accelerations.</p>",
+      "steps": [
+        "For circular motion of fixed radius $r$, linear speed and angular speed are related by $v = r\\omega$ (or vectorially $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$).",
+        "Differentiating with respect to time $t$ (with $r$ constant): $\\frac{dv}{dt} = r\\frac{d\\omega}{dt}$.",
+        "Since $\\frac{dv}{dt} = a_t$ (tangential linear acceleration) and $\\frac{d\\omega}{dt} = \\alpha$ (angular acceleration), we obtain $a_t = r\\alpha$ (or $\\vec{a} = \\vec{\\alpha} \\times \\vec{r} + \\vec{\\omega} \\times \\vec{v}$, where $\\vec{\\alpha} \\times \\vec{r}$ is tangential and $\\vec{\\omega} \\times \\vec{v}$ is centripetal acceleration)."
+      ],
+      "finalAnswer": "<p>$a = r\\alpha$ (specifically tangential acceleration $a_t = r\\alpha$, and in uniform circular motion $\\alpha = 0$ so only centripetal acceleration $a_c = \\omega^2 r$ acts).</p>",
+      "boardTip": "Show the differentiation $\\frac{dv}{dt} = r\\frac{d\\omega}{dt}$ and state $a = r\\alpha$ clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 37,
+        "part": "a",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q121",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>Find the angular velocities of the minute and second hands of a clock.</p>",
+      "steps": [
+        "For the minute hand, one complete revolution ($2\\pi\\ \\mathrm{rad}$) takes $T_{\\min} = 60\\ \\mathrm{min} = 3600\\ \\mathrm{s}$: $\\omega_{\\min} = \\frac{2\\pi}{3600} = \\frac{\\pi}{1800} \\approx 1.745 \\times 10^{-3}\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$.",
+        "For the second hand, one complete revolution takes $T_{\\sec} = 60\\ \\mathrm{s}$: $\\omega_{\\sec} = \\frac{2\\pi}{60} = \\frac{\\pi}{30} \\approx 0.1047\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Minute hand: $\\omega_{\\min} = \\frac{\\pi}{1800} \\approx 1.745 \\times 10^{-3}\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$; Second hand: $\\omega_{\\sec} = \\frac{\\pi}{30} \\approx 0.105\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$.</p>",
+      "boardTip": "Convert the minute hand's period to seconds ($60 \\times 60 = 3600\\ \\mathrm{s}$) before dividing into $2\\pi$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 37,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q122",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch03-t08"
+      ],
+      "question": "<p>A ball trapped in a circular path of radius $10\\ \\mathrm{cm}$ moves steadily and completes $10$ revolutions in $100\\ \\mathrm{s}$. What is the angular velocity and what is the linear velocity of its motion? Is the acceleration vector a constant vector?</p>",
+      "steps": [
+        "Given radius $r = 10\\ \\mathrm{cm} = 0.10\\ \\mathrm{m}$ and frequency $f = \\frac{10}{100} = 0.1\\ \\mathrm{s}^{-1}$.",
+        "Angular velocity: $\\omega = 2\\pi f = 2 \\times 3.1416 \\times 0.1 \\approx 0.628\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$.",
+        "Linear speed: $v = r\\omega = 0.10 \\times 0.6283 \\approx 0.0628\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ ($6.28\\ \\mathrm{cm}\\,\\mathrm{s}^{-1}$).",
+        "Is the acceleration vector constant? <strong>No.</strong> Although its magnitude ($a_c = r\\omega^2 \\approx 0.0395\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$) is constant, its direction always points towards the centre and therefore changes continuously."
+      ],
+      "finalAnswer": "<p>$\\omega \\approx 0.628\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$; $v \\approx 0.0628\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$; No, the acceleration vector is not constant because its direction continuously changes towards the centre.</p>",
+      "boardTip": "Answer all three questions in order: $\\omega$, $v$, and 'No' with the direction explanation.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 37,
+        "part": "c",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q123",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>A boy throws a cricket ball with a velocity $u$ at an angle $\\theta$ with the horizontal. What is the path followed by the ball?</p>",
+      "steps": [
+        "With constant horizontal velocity $u\\cos\\theta$ and constant downward acceleration $g$, the trajectory satisfies $y = x\\tan\\theta - \\frac{g}{2u^2\\cos^2\\theta}x^2$.",
+        "Therefore the ball follows a parabolic path."
+      ],
+      "finalAnswer": "<p>Parabola (parabolic path).</p>",
+      "boardTip": "Write 'Parabola' or 'Parabolic path'.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 38,
+        "part": "a",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q124",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch03-t01"
+      ],
+      "question": "<p>At the highest point, what are the vertical and horizontal components of velocity of the cricket ball?</p>",
+      "steps": [
+        "At the highest point, vertical velocity drops to zero ($v_y = 0$).",
+        "Horizontal velocity remains unchanged ($v_x = u\\cos\\theta$)."
+      ],
+      "finalAnswer": "<p>Vertical component $= 0$; Horizontal component $= u\\cos\\theta$.</p>",
+      "boardTip": "State both components in the order asked: vertical $= 0$, horizontal $= u\\cos\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 38,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q125",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch03-t06"
+      ],
+      "question": "<p>Derive the expressions for 'time of flight' and 'horizontal range' of the ball.</p>",
+      "steps": [
+        "Resolve initial velocity $u$ at angle $\\theta$ into $u_x = u\\cos\\theta$ ($a_x = 0$) and $u_y = u\\sin\\theta$ ($a_y = -g$).",
+        "Time of flight ($T$): Setting $y = 0$ at $t = T$ in $y = u_y t + \\frac{1}{2}a_y t^2$ gives $0 = (u\\sin\\theta)T - \\frac{1}{2}gT^2 \\implies T = \\frac{2u\\sin\\theta}{g}$.",
+        "Horizontal range ($R$): $R = u_x T = (u\\cos\\theta)\\left(\\frac{2u\\sin\\theta}{g}\\right) = \\frac{u^2\\sin 2\\theta}{g}$."
+      ],
+      "finalAnswer": "<p>Time of flight and horizontal range:</p>$$T = \\frac{2u\\sin\\theta}{g}, \\qquad R = \\frac{u^2\\sin 2\\theta}{g}$$",
+      "boardTip": "Always show the identity $2\\sin\\theta\\cos\\theta = \\sin 2\\theta$ in the range step.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 38,
+        "part": "c",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q126",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>$\\vec{A}$ and $\\vec{B}$ are two non-zero vectors. If $|\\vec{A} \\times \\vec{B}| = \\vec{A} \\cdot \\vec{B}$, what is the angle between $\\vec{A}$ and $\\vec{B}$?</p>",
+      "steps": [
+        "Write both magnitudes in terms of angle $\\theta$ between $\\vec{A}$ and $\\vec{B}$: $|\\vec{A} \\times \\vec{B}| = AB\\sin\\theta$ and $\\vec{A} \\cdot \\vec{B} = AB\\cos\\theta$.",
+        "Equating them: $AB\\sin\\theta = AB\\cos\\theta$. Since $A, B \\neq 0$, $\\sin\\theta = \\cos\\theta \\implies \\tan\\theta = 1$.",
+        "Therefore $\\theta = 45^\\circ$ (since $0^\\circ \\le \\theta \\le 180^\\circ$)."
+      ],
+      "finalAnswer": "<p>$\\theta = 45^\\circ$</p>",
+      "boardTip": "Remember that $\\theta$ lies in $[0^\\circ, 180^\\circ]$, and $\\cos\\theta$ must be positive here because $|\\vec{A}\\times\\vec{B}| \\ge 0$, leaving $\\theta = 45^\\circ$ uniquely.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 39,
+        "part": "a",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q127",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch03-t05"
+      ],
+      "question": "<p>Find the value of $\\vec{A} \\cdot (\\vec{A} \\times \\vec{B})$.</p>",
+      "steps": [
+        "The cross product $\\vec{C} = \\vec{A} \\times \\vec{B}$ is a vector perpendicular to the plane containing $\\vec{A}$ and $\\vec{B}$, so $\\vec{C} \\perp \\vec{A}$.",
+        "The dot product of two perpendicular vectors is zero: $\\vec{A} \\cdot (\\vec{A} \\times \\vec{B}) = A\\,|\\vec{A} \\times \\vec{B}|\\cos 90^\\circ = 0$."
+      ],
+      "finalAnswer": "<p>$\\vec{A} \\cdot (\\vec{A} \\times \\vec{B}) = 0$</p>",
+      "boardTip": "State clearly why the answer is $0$: $\\vec{A} \\times \\vec{B}$ is perpendicular to $\\vec{A}$.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 39,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q128",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch03-t03"
+      ],
+      "question": "<p>The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of these two vectors in terms of their magnitudes and the angle between them.</p>",
+      "steps": [
+        "Represent $\\vec{A}$ and $\\vec{B}$ by adjacent sides $OA$ and $OB$ of parallelogram $OACB$ with angle $\\theta$ between them; the diagonal $OC$ represents $\\vec{R}$.",
+        "Drop perpendicular $CD$ onto $OA$ produced, so $OD = A + B\\cos\\theta$ and $CD = B\\sin\\theta$.",
+        "By Pythagoras' theorem, $R = \\sqrt{(A + B\\cos\\theta)^2 + (B\\sin\\theta)^2} = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$."
+      ],
+      "finalAnswer": "$$R = \\sqrt{A^2 + B^2 + 2AB\\cos\\theta}$$",
+      "boardTip": "Include the parallelogram construction diagram with the perpendicular $CD$ to support the derivation.",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+          "placement": "answer",
+          "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 39,
+        "part": "c",
+        "page": 24,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch03-q129",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>What is meant by uniform circular motion?</p>",
+      "steps": [
+        "When an object moves along a circular path with constant speed, its motion is called uniform circular motion.",
+        "In uniform circular motion, the object covers equal arc lengths in equal intervals of time, and the radius vector sweeps equal angles in equal intervals of time (constant angular speed $\\omega$)."
+      ],
+      "finalAnswer": "<p>Motion of a body along a circular path with constant speed (covering equal distances / sweeping equal angles in equal intervals of time).</p>",
+      "boardTip": "Emphasize constant <em>speed</em> (not constant velocity, since direction changes continuously).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch03-q130",
+      "marks": "3",
+      "examTags": [],
+      "topicIds": [
+        "ch03-t02"
+      ],
+      "question": "<p>Derive the expression for centripetal acceleration of a body in uniform circular motion.</p>",
+      "steps": [
+        "Let a particle move on a circle of radius $r$ with constant speed $v$. In small time $\\Delta t$, its position vector turns from $\\vec{r}_1$ to $\\vec{r}_2$ through $\\Delta\\phi$, and its velocity turns from $\\vec{v}_1$ to $\\vec{v}_2$ through the same angle $\\Delta\\phi$.",
+        "By similarity of the position triangle and velocity triangle, $\\frac{|\\Delta\\vec{v}|}{v} = \\frac{|\\Delta\\vec{r}|}{r} \\implies |\\Delta\\vec{v}| = \\frac{v}{r}|\\Delta\\vec{r}|$.",
+        "Dividing by $\\Delta t$ and taking $\\Delta t \\to 0$ gives $a_c = \\frac{v}{r}\\frac{|\\Delta\\vec{r}|}{\\Delta t} = \\frac{v}{r}v = \\frac{v^2}{r} = \\omega^2 r$, directed towards the centre."
+      ],
+      "finalAnswer": "<p>Centripetal acceleration (directed towards the centre):</p>$$a_c = \\frac{v^2}{r} = \\omega^2 r = v\\omega$$",
+      "boardTip": "Draw both the circular path ($\\vec{r}_1, \\vec{r}_2$) and the similar velocity triangle ($\\vec{v}_1, \\vec{v}_2, \\Delta\\vec{v}$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch03-apt21-centripetal-ans.png",
+          "placement": "answer",
+          "alt": "Uniform circular motion diagram showing position vectors r1, r2, velocity vectors v1, v2 swept through Δφ, and similar velocity triangle with Δv.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

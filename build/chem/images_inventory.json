@@ -1,0 +1,4354 @@
+{
+  "dpi": 175,
+  "pdfCount": 14,
+  "totalPages": 124,
+  "qPages": 37,
+  "keyPages": 87,
+  "renderedPngs": 124,
+  "imagePlacements": 57,
+  "uniqueImageCount": 42,
+  "excludedNoiseCount": 124,
+  "pagesWithImagesCount": 35,
+  "chapters": [
+    {
+      "chapter": 1,
+      "title": "Some Basic Concepts of Chemistry",
+      "qPages": 4,
+      "keyPages": 11,
+      "images": 0
+    },
+    {
+      "chapter": 2,
+      "title": "Structure of Atom",
+      "qPages": 6,
+      "keyPages": 15,
+      "images": 10
+    },
+    {
+      "chapter": 3,
+      "title": "Classification of Elements and Periodicity in Properties",
+      "qPages": 6,
+      "keyPages": 10,
+      "images": 12
+    },
+    {
+      "chapter": 4,
+      "title": "Chemical Bonding and Molecular Structure",
+      "qPages": 6,
+      "keyPages": 16,
+      "images": 31
+    },
+    {
+      "chapter": 5,
+      "title": "Thermodynamics",
+      "qPages": 5,
+      "keyPages": 11,
+      "images": 2
+    },
+    {
+      "chapter": 6,
+      "title": "Equilibrium",
+      "qPages": 6,
+      "keyPages": 13,
+      "images": 0
+    },
+    {
+      "chapter": 7,
+      "title": "Redox Reactions",
+      "qPages": 4,
+      "keyPages": 11,
+      "images": 2
+    }
+  ],
+  "images": [
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch02/key-p05.png",
+      "xref": 63,
+      "width": 322,
+      "height": 187,
+      "ext": "png",
+      "bboxes": [
+        [
+          101.85,
+          171.91,
+          218.1,
+          239.41
+        ]
+      ],
+      "md5": "3c2e47d924a6",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch02/key-p08.png",
+      "xref": 70,
+      "width": 267,
+      "height": 116,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          100.35,
+          314.73,
+          294.5,
+          399.08
+        ]
+      ],
+      "md5": "e84faa31bbf8",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch02/key-p08.png",
+      "xref": 71,
+      "width": 229,
+      "height": 108,
+      "ext": "png",
+      "bboxes": [
+        [
+          115.9,
+          611.48,
+          320.9,
+          703.03
+        ]
+      ],
+      "md5": "63441cbd9e86",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch02/key-p11.png",
+      "xref": 78,
+      "width": 147,
+      "height": 155,
+      "ext": "png",
+      "bboxes": [
+        [
+          92.98,
+          230.5,
+          185.21,
+          327.75
+        ]
+      ],
+      "md5": "97468ad406d5",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch02/key-p12.png",
+      "xref": 86,
+      "width": 165,
+      "height": 156,
+      "ext": "png",
+      "bboxes": [
+        [
+          64.35,
+          543.24,
+          205.05,
+          665.04
+        ]
+      ],
+      "md5": "48761a5a6f4b",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch02/key-p15.png",
+      "xref": 93,
+      "width": 470,
+      "height": 186,
+      "ext": "png",
+      "bboxes": [
+        [
+          64.35,
+          118.44,
+          270.29,
+          199.94
+        ]
+      ],
+      "md5": "138f40bc8e51",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch02/key-p15.png",
+      "xref": 94,
+      "width": 106,
+      "height": 105,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          104.31,
+          272.23,
+          167.91,
+          335.23
+        ]
+      ],
+      "md5": "7c139293a636",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch02/key-p15.png",
+      "xref": 95,
+      "width": 172,
+      "height": 166,
+      "ext": "png",
+      "bboxes": [
+        [
+          192.33,
+          261.73,
+          267.81,
+          334.58
+        ]
+      ],
+      "md5": "99064aea5d3b",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch02/q-p02.png",
+      "xref": 33,
+      "width": 322,
+      "height": 187,
+      "ext": "png",
+      "bboxes": [
+        [
+          105.0,
+          573.91,
+          221.25,
+          641.41
+        ]
+      ],
+      "md5": "3c2e47d924a6",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch02/q-p06.png",
+      "xref": 54,
+      "width": 470,
+      "height": 186,
+      "ext": "png",
+      "bboxes": [
+        [
+          67.5,
+          446.58,
+          273.44,
+          528.08
+        ]
+      ],
+      "md5": "138f40bc8e51",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch03/key-p02.png",
+      "xref": 46,
+      "width": 251,
+      "height": 285,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          144.01,
+          338.65,
+          286.66
+        ]
+      ],
+      "md5": "dbfea34abb7a",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch03/key-p02.png",
+      "xref": 47,
+      "width": 311,
+      "height": 280,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          428.59,
+          342.75,
+          564.44
+        ]
+      ],
+      "md5": "fd2a8aa82b79",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch03/key-p03.png",
+      "xref": 50,
+      "width": 298,
+      "height": 250,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          31.5,
+          349.55,
+          161.25
+        ]
+      ],
+      "md5": "96d59a763113",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch03/key-p03.png",
+      "xref": 51,
+      "width": 649,
+      "height": 441,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          556.02,
+          410.65,
+          714.97
+        ]
+      ],
+      "md5": "147f1915dd8b",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch03/key-p05.png",
+      "xref": 63,
+      "width": 435,
+      "height": 303,
+      "ext": "png",
+      "bboxes": [
+        [
+          87.0,
+          127.1,
+          372.95,
+          326.1
+        ]
+      ],
+      "md5": "165411d357b1",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch03/key-p10.png",
+      "xref": 81,
+      "width": 714,
+      "height": 486,
+      "ext": "png",
+      "bboxes": [
+        [
+          83.04,
+          31.5,
+          316.45,
+          190.5
+        ]
+      ],
+      "md5": "e0da178b150d",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch03/q-p01.png",
+      "xref": 33,
+      "width": 251,
+      "height": 285,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          360.16,
+          338.65,
+          502.81
+        ]
+      ],
+      "md5": "dbfea34abb7a",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch03/q-p01.png",
+      "xref": 34,
+      "width": 311,
+      "height": 280,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          580.02,
+          342.75,
+          715.87
+        ]
+      ],
+      "md5": "fd2a8aa82b79",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch03/q-p02.png",
+      "xref": 38,
+      "width": 649,
+      "height": 441,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          536.8,
+          410.65,
+          695.75
+        ]
+      ],
+      "md5": "147f1915dd8b",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch03/q-p02.png",
+      "xref": 37,
+      "width": 298,
+      "height": 250,
+      "ext": "png",
+      "bboxes": [
+        [
+          177.0,
+          139.59,
+          349.55,
+          269.34
+        ]
+      ],
+      "md5": "96d59a763113",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch03/q-p03.png",
+      "xref": 41,
+      "width": 435,
+      "height": 303,
+      "ext": "png",
+      "bboxes": [
+        [
+          85.5,
+          386.67,
+          364.8,
+          581.04
+        ]
+      ],
+      "md5": "165411d357b1",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch03/q-p06.png",
+      "xref": 38,
+      "width": 649,
+      "height": 441,
+      "ext": "png",
+      "bboxes": [
+        [
+          67.5,
+          31.5,
+          301.15,
+          190.45
+        ]
+      ],
+      "md5": "147f1915dd8b",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch04/key-p01.png",
+      "xref": 27,
+      "width": 129,
+      "height": 70,
+      "ext": "png",
+      "bboxes": [
+        [
+          145.66,
+          326.24,
+          231.91,
+          372.44
+        ]
+      ],
+      "md5": "eaf38454aff9",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch04/key-p01.png",
+      "xref": 28,
+      "width": 137,
+      "height": 79,
+      "ext": "png",
+      "bboxes": [
+        [
+          350.82,
+          322.84,
+          437.07,
+          372.44
+        ]
+      ],
+      "md5": "54f074b60763",
+      "occurrencesInPdf": 3,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch04/key-p01.png",
+      "xref": 29,
+      "width": 458,
+      "height": 470,
+      "ext": "png",
+      "bboxes": [
+        [
+          151.09,
+          543.09,
+          331.64,
+          728.48
+        ]
+      ],
+      "md5": "ace446da7df6",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch04/key-p02.png",
+      "xref": 27,
+      "width": 129,
+      "height": 70,
+      "ext": "png",
+      "bboxes": [
+        [
+          154.24,
+          347.55,
+          240.49,
+          393.75
+        ]
+      ],
+      "md5": "eaf38454aff9",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch04/key-p02.png",
+      "xref": 28,
+      "width": 137,
+      "height": 79,
+      "ext": "png",
+      "bboxes": [
+        [
+          310.56,
+          347.7,
+          396.54,
+          393.75
+        ]
+      ],
+      "md5": "54f074b60763",
+      "occurrencesInPdf": 3,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch04/key-p02.png",
+      "xref": 42,
+      "width": 445,
+      "height": 331,
+      "ext": "png",
+      "bboxes": [
+        [
+          130.37,
+          631.79,
+          318.72,
+          771.99
+        ]
+      ],
+      "md5": "156c888d182a",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch04/key-p03.png",
+      "xref": 50,
+      "width": 183,
+      "height": 193,
+      "ext": "png",
+      "bboxes": [
+        [
+          193.97,
+          351.53,
+          318.22,
+          482.57
+        ]
+      ],
+      "md5": "8d5083d2ded3",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch04/key-p04.png",
+      "xref": 53,
+      "width": 326,
+      "height": 151,
+      "ext": "png",
+      "bboxes": [
+        [
+          176.24,
+          175.27,
+          339.94,
+          243.17
+        ]
+      ],
+      "md5": "60b017c91521",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch04/key-p04.png",
+      "xref": 54,
+      "width": 300,
+      "height": 92,
+      "ext": "png",
+      "bboxes": [
+        [
+          108.67,
+          615.97,
+          202.14,
+          649.37
+        ]
+      ],
+      "md5": "a8a3e650be7e",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch04/key-p04.png",
+      "xref": 55,
+      "width": 288,
+      "height": 92,
+      "ext": "png",
+      "bboxes": [
+        [
+          222.38,
+          724.55,
+          402.88,
+          773.2
+        ]
+      ],
+      "md5": "3e82dcb2a2af",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch04/key-p06.png",
+      "xref": 60,
+      "width": 158,
+      "height": 198,
+      "ext": "png",
+      "bboxes": [
+        [
+          195.82,
+          344.93,
+          273.77,
+          442.49
+        ]
+      ],
+      "md5": "c80f6592a651",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch04/key-p06.png",
+      "xref": 61,
+      "width": 120,
+      "height": 101,
+      "ext": "png",
+      "bboxes": [
+        [
+          208.06,
+          633.57,
+          294.13,
+          706.12
+        ]
+      ],
+      "md5": "a65064af4524",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch04/key-p06.png",
+      "xref": 55,
+      "width": 288,
+      "height": 92,
+      "ext": "png",
+      "bboxes": [
+        [
+          159.7,
+          555.62,
+          340.15,
+          604.27
+        ]
+      ],
+      "md5": "3e82dcb2a2af",
+      "occurrencesInPdf": 2,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch04/key-p07.png",
+      "xref": 65,
+      "width": 137,
+      "height": 79,
+      "ext": "png",
+      "bboxes": [
+        [
+          178.22,
+          596.41,
+          280.6,
+          654.81
+        ]
+      ],
+      "md5": "54f074b60763",
+      "occurrencesInPdf": 3,
+      "occurrencesAcrossPdfs": 3
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch04/key-p08.png",
+      "xref": 68,
+      "width": 160,
+      "height": 79,
+      "ext": "png",
+      "bboxes": [
+        [
+          215.21,
+          461.64,
+          294.01,
+          501.04
+        ]
+      ],
+      "md5": "e61f413ce884",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch04/key-p09.png",
+      "xref": 71,
+      "width": 434,
+      "height": 116,
+      "ext": "png",
+      "bboxes": [
+        [
+          95.11,
+          242.65,
+          322.66,
+          303.1
+        ]
+      ],
+      "md5": "e2cb52686ef2",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch04/key-p09.png",
+      "xref": 72,
+      "width": 381,
+      "height": 96,
+      "ext": "png",
+      "bboxes": [
+        [
+          130.37,
+          548.94,
+          322.59,
+          597.34
+        ]
+      ],
+      "md5": "6dbcc62951f3",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch04/key-p09.png",
+      "xref": 73,
+      "width": 305,
+      "height": 173,
+      "ext": "png",
+      "bboxes": [
+        [
+          135.8,
+          633.23,
+          294.57,
+          705.18
+        ]
+      ],
+      "md5": "d2c192b45762",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch04/key-p10.png",
+      "xref": 76,
+      "width": 858,
+      "height": 549,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          92.39,
+          107.88,
+          402.64,
+          306.48
+        ]
+      ],
+      "md5": "14f0af4a94fc",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch04/key-p10.png",
+      "xref": 77,
+      "width": 247,
+      "height": 87,
+      "ext": "png",
+      "bboxes": [
+        [
+          59.84,
+          427.45,
+          147.92,
+          458.15
+        ]
+      ],
+      "md5": "750cdba99ab7",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch04/key-p10.png",
+      "xref": 78,
+      "width": 214,
+      "height": 148,
+      "ext": "png",
+      "bboxes": [
+        [
+          293.61,
+          409.75,
+          363.38,
+          458.15
+        ]
+      ],
+      "md5": "61e6ae7892ca",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch04/key-p11.png",
+      "xref": 82,
+      "width": 196,
+      "height": 143,
+      "ext": "png",
+      "bboxes": [
+        [
+          124.95,
+          507.51,
+          229.37,
+          584.0
+        ]
+      ],
+      "md5": "21e7b3d4f963",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch04/key-p12.png",
+      "xref": 85,
+      "width": 115,
+      "height": 75,
+      "ext": "png",
+      "bboxes": [
+        [
+          81.54,
+          322.93,
+          178.69,
+          386.78
+        ]
+      ],
+      "md5": "c57b13b33ce6",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch04/key-p12.png",
+      "xref": 86,
+      "width": 115,
+      "height": 95,
+      "ext": "png",
+      "bboxes": [
+        [
+          253.79,
+          310.03,
+          346.19,
+          386.78
+        ]
+      ],
+      "md5": "fffc1c66553a",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch04/key-p12.png",
+      "xref": 87,
+      "width": 696,
+      "height": 171,
+      "ext": "png",
+      "bboxes": [
+        [
+          51.7,
+          675.35,
+          368.25,
+          753.45
+        ]
+      ],
+      "md5": "258cb2fd6d43",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/chem/pages/ch04/key-p13.png",
+      "xref": 90,
+      "width": 249,
+      "height": 202,
+      "ext": "png",
+      "bboxes": [
+        [
+          218.4,
+          337.43,
+          286.67,
+          392.78
+        ]
+      ],
+      "md5": "919a6b692e26",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 14,
+      "pageImage": "build/chem/pages/ch04/key-p14.png",
+      "xref": 93,
+      "width": 668,
+      "height": 393,
+      "ext": "png",
+      "bboxes": [
+        [
+          69.19,
+          478.49,
+          330.99,
+          632.29
+        ]
+      ],
+      "md5": "ad941c967204",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch04/key-p15.png",
+      "xref": 96,
+      "width": 324,
+      "height": 156,
+      "ext": "png",
+      "bboxes": [
+        [
+          73.88,
+          626.86,
+          183.73,
+          679.46
+        ]
+      ],
+      "md5": "4c94a803ebdc",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch04/key-p15.png",
+      "xref": 97,
+      "width": 139,
+      "height": 123,
+      "ext": "png",
+      "bboxes": [
+        [
+          221.94,
+          587.16,
+          325.79,
+          679.46
+        ]
+      ],
+      "md5": "06d35f101012",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch04/q-p04.png",
+      "xref": 40,
+      "width": 696,
+      "height": 171,
+      "ext": "png",
+      "bboxes": [
+        [
+          65.85,
+          439.01,
+          425.1,
+          527.51
+        ]
+      ],
+      "md5": "258cb2fd6d43",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch04/q-p05.png",
+      "xref": 43,
+      "width": 668,
+      "height": 393,
+      "ext": "png",
+      "bboxes": [
+        [
+          83.34,
+          351.83,
+          344.59,
+          505.53
+        ]
+      ],
+      "md5": "ad941c967204",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch05/key-p03.png",
+      "xref": 54,
+      "width": 400,
+      "height": 246,
+      "ext": "jpeg",
+      "bboxes": [
+        [
+          88.64,
+          336.32,
+          369.07,
+          488.97
+        ]
+      ],
+      "md5": "b5d7a1d198a1",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch05/key-p07.png",
+      "xref": 80,
+      "width": 502,
+      "height": 62,
+      "ext": "png",
+      "bboxes": [
+        [
+          81.72,
+          22.5,
+          304.34,
+          50.0
+        ]
+      ],
+      "md5": "8ff3bd51302a",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 1
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch07/key-p02.png",
+      "xref": 41,
+      "width": 524,
+      "height": 335,
+      "ext": "png",
+      "bboxes": [
+        [
+          167.25,
+          336.55,
+          359.25,
+          457.3
+        ]
+      ],
+      "md5": "c728804365a7",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "q",
+      "pdf": "07 Redox Reactions - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch07/q-p01.png",
+      "xref": 37,
+      "width": 524,
+      "height": 335,
+      "ext": "png",
+      "bboxes": [
+        [
+          167.25,
+          480.24,
+          359.25,
+          600.99
+        ]
+      ],
+      "md5": "c728804365a7",
+      "occurrencesInPdf": 1,
+      "occurrencesAcrossPdfs": 2
+    }
+  ],
+  "excluded": [
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch01/key-p01.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch01/key-p02.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch01/key-p03.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch01/key-p04.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch01/key-p05.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch01/key-p06.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch01/key-p07.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch01/key-p08.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch01/key-p09.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch01/key-p10.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "key",
+      "pdf": "01 Some Basic Concepts - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch01/key-p11.png",
+      "xref": 1247,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "q",
+      "pdf": "01 Some Basic Concepts - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch01/q-p01.png",
+      "xref": 529,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "q",
+      "pdf": "01 Some Basic Concepts - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch01/q-p02.png",
+      "xref": 529,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "q",
+      "pdf": "01 Some Basic Concepts - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch01/q-p03.png",
+      "xref": 529,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 1,
+      "chapterTitle": "Some Basic Concepts of Chemistry",
+      "kind": "q",
+      "pdf": "01 Some Basic Concepts - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch01/q-p04.png",
+      "xref": 529,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch02/key-p01.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch02/key-p02.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch02/key-p03.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch02/key-p04.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch02/key-p05.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch02/key-p06.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch02/key-p07.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch02/key-p08.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch02/key-p09.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch02/key-p10.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch02/key-p11.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch02/key-p12.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/chem/pages/ch02/key-p13.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 14,
+      "pageImage": "build/chem/pages/ch02/key-p14.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "key",
+      "pdf": "02 Atomic Structure - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch02/key-p15.png",
+      "xref": 1468,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 15,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch02/q-p01.png",
+      "xref": 662,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch02/q-p02.png",
+      "xref": 662,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch02/q-p03.png",
+      "xref": 662,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch02/q-p04.png",
+      "xref": 662,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch02/q-p05.png",
+      "xref": 662,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 2,
+      "chapterTitle": "Structure of Atom",
+      "kind": "q",
+      "pdf": "02 Atomic Structure - Questions.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch02/q-p06.png",
+      "xref": 662,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch03/key-p01.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch03/key-p02.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch03/key-p03.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch03/key-p04.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch03/key-p05.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch03/key-p06.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch03/key-p07.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch03/key-p08.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch03/key-p09.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "key",
+      "pdf": "03 Classification of Elements - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch03/key-p10.png",
+      "xref": 894,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 10,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch03/q-p01.png",
+      "xref": 599,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch03/q-p02.png",
+      "xref": 599,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch03/q-p03.png",
+      "xref": 599,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch03/q-p04.png",
+      "xref": 599,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch03/q-p05.png",
+      "xref": 599,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 3,
+      "chapterTitle": "Classification of Elements and Periodicity in Properties",
+      "kind": "q",
+      "pdf": "03 Classification of Elements - Questions.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch03/q-p06.png",
+      "xref": 599,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch04/key-p01.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch04/key-p02.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch04/key-p03.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch04/key-p04.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch04/key-p05.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch04/key-p06.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch04/key-p07.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch04/key-p08.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch04/key-p09.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch04/key-p10.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch04/key-p11.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch04/key-p12.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/chem/pages/ch04/key-p13.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 14,
+      "pageImage": "build/chem/pages/ch04/key-p14.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 15,
+      "pageImage": "build/chem/pages/ch04/key-p15.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "key",
+      "pdf": "04 Chemical Bonding - Answer Key.pdf",
+      "page": 16,
+      "pageImage": "build/chem/pages/ch04/key-p16.png",
+      "xref": 1460,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 16,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch04/q-p01.png",
+      "xref": 690,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch04/q-p02.png",
+      "xref": 690,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch04/q-p03.png",
+      "xref": 690,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch04/q-p04.png",
+      "xref": 690,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch04/q-p05.png",
+      "xref": 690,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 4,
+      "chapterTitle": "Chemical Bonding and Molecular Structure",
+      "kind": "q",
+      "pdf": "04 Chemical Bonding - Questions.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch04/q-p06.png",
+      "xref": 690,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          123.3,
+          595.32,
+          718.62
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch05/key-p01.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch05/key-p02.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch05/key-p03.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch05/key-p04.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch05/key-p05.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch05/key-p06.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch05/key-p07.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch05/key-p08.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch05/key-p09.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch05/key-p10.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "key",
+      "pdf": "05 Thermodynamics - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch05/key-p11.png",
+      "xref": 1021,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "q",
+      "pdf": "05 Thermodynamics - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch05/q-p01.png",
+      "xref": 586,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "q",
+      "pdf": "05 Thermodynamics - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch05/q-p02.png",
+      "xref": 586,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "q",
+      "pdf": "05 Thermodynamics - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch05/q-p03.png",
+      "xref": 586,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "q",
+      "pdf": "05 Thermodynamics - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch05/q-p04.png",
+      "xref": 586,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 5,
+      "chapterTitle": "Thermodynamics",
+      "kind": "q",
+      "pdf": "05 Thermodynamics - Questions.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch05/q-p05.png",
+      "xref": 586,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 5,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch06/key-p01.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch06/key-p02.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch06/key-p03.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch06/key-p04.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch06/key-p05.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch06/key-p06.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch06/key-p07.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch06/key-p08.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch06/key-p09.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch06/key-p10.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch06/key-p11.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 12,
+      "pageImage": "build/chem/pages/ch06/key-p12.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "key",
+      "pdf": "06 Equilibrium - Answer Key.pdf",
+      "page": 13,
+      "pageImage": "build/chem/pages/ch06/key-p13.png",
+      "xref": 1169,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 13,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "q",
+      "pdf": "06 Equilibrium - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch06/q-p01.png",
+      "xref": 641,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "q",
+      "pdf": "06 Equilibrium - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch06/q-p02.png",
+      "xref": 641,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "q",
+      "pdf": "06 Equilibrium - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch06/q-p03.png",
+      "xref": 641,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "q",
+      "pdf": "06 Equilibrium - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch06/q-p04.png",
+      "xref": 641,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "q",
+      "pdf": "06 Equilibrium - Questions.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch06/q-p05.png",
+      "xref": 641,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 6,
+      "chapterTitle": "Equilibrium",
+      "kind": "q",
+      "pdf": "06 Equilibrium - Questions.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch06/q-p06.png",
+      "xref": 641,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 6,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch07/key-p01.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch07/key-p02.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch07/key-p03.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch07/key-p04.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 5,
+      "pageImage": "build/chem/pages/ch07/key-p05.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 6,
+      "pageImage": "build/chem/pages/ch07/key-p06.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 7,
+      "pageImage": "build/chem/pages/ch07/key-p07.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 8,
+      "pageImage": "build/chem/pages/ch07/key-p08.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 9,
+      "pageImage": "build/chem/pages/ch07/key-p09.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 10,
+      "pageImage": "build/chem/pages/ch07/key-p10.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "key",
+      "pdf": "07 Redox Reactions - Answer Key.pdf",
+      "page": 11,
+      "pageImage": "build/chem/pages/ch07/key-p11.png",
+      "xref": 921,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 11,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "q",
+      "pdf": "07 Redox Reactions - Questions.pdf",
+      "page": 1,
+      "pageImage": "build/chem/pages/ch07/q-p01.png",
+      "xref": 496,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "q",
+      "pdf": "07 Redox Reactions - Questions.pdf",
+      "page": 2,
+      "pageImage": "build/chem/pages/ch07/q-p02.png",
+      "xref": 496,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "q",
+      "pdf": "07 Redox Reactions - Questions.pdf",
+      "page": 3,
+      "pageImage": "build/chem/pages/ch07/q-p03.png",
+      "xref": 496,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    },
+    {
+      "chapter": 7,
+      "chapterTitle": "Redox Reactions",
+      "kind": "q",
+      "pdf": "07 Redox Reactions - Questions.pdf",
+      "page": 4,
+      "pageImage": "build/chem/pages/ch07/q-p04.png",
+      "xref": 496,
+      "width": 1080,
+      "height": 1080,
+      "ext": "png",
+      "bboxes": [
+        [
+          0.0,
+          90.0,
+          612.0,
+          702.0
+        ]
+      ],
+      "md5": "13f777a8692b",
+      "occurrencesInPdf": 4,
+      "occurrencesAcrossPdfs": 124,
+      "excludedReason": "shared_watermark"
+    }
+  ]
+}

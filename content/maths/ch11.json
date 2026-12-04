@@ -1,0 +1,770 @@
+{
+  "number": 11,
+  "title": "Three Dimensional Geometry",
+  "blurb": "Coordinate axes and octants, points on coordinate planes, 3D distance formula, collinearity and triangle classification, equidistant loci, ratio of division, and centroids — 45 active board questions from 2010 to 2026.",
+  "questions": [
+    {
+      "id": "m11-q001",
+      "marks": "3",
+      "examTags": ["March 2026"],
+      "topicIds": ["m11-t05"],
+      "question": "<p>Find a point on $y$-axis which is equidistant from the points $(3, 1, 2)$ and $(5, 5, 2)$.</p>",
+      "steps": [
+        "Any point on the $y$-axis has coordinates $P(0, y, 0)$. Let $A = (3, 1, 2)$ and $B = (5, 5, 2)$.",
+        "Since $PA = PB$, we have $PA^2 = PB^2$: $(0 - 3)^2 + (y - 1)^2 + (0 - 2)^2 = (0 - 5)^2 + (y - 5)^2 + (0 - 2)^2$.",
+        "Expanding both sides: $9 + (y^2 - 2y + 1) + 4 = 25 + (y^2 - 10y + 25) + 4 \\implies y^2 - 2y + 14 = y^2 - 10y + 54$.",
+        "Cancel $y^2$ and solve: $8y = 40 \\implies y = 5$, so the required point is $(0, 5, 0)$."
+      ],
+      "finalAnswer": "<p>$(0, 5, 0)$</p>",
+      "boardTip": "A point on the $y$-axis always has the form $(0, y, 0)$; verify $PA^2 = 9 + 16 + 4 = 29$ and $PB^2 = 25 + 0 + 4 = 29$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2026, "number": 1, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q002",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m11-t01"],
+      "question": "<p>Name the octant in which the point $(4, -5, 6)$ belongs.</p>",
+      "steps": [
+        "Check the signs of the coordinates of $(4, -5, 6)$: $x = 4 > 0$ ($+$), $y = -5 < 0$ ($-$), and $z = 6 > 0$ ($+$).",
+        "In the standard 3D octant convention, the sign pattern $(+, -, +)$ corresponds to the fourth octant (IV, $XOY'Z$)."
+      ],
+      "finalAnswer": "<p>Fourth octant (Octant IV / $XOY'Z$)</p>",
+      "boardTip": "Octants I–IV have $z > 0$ and match quadrants I–IV in the $xy$-plane: $(+, -, +)$ matches Quadrant IV, so it is the fourth octant.",
+      "figures": [
+        {
+          "src": "assets/maths/axes-3d-octants.svg",
+          "placement": "answer",
+          "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "march", "year": 2025, "number": 2, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q003",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Find the distance between the points $A(2, 3, 5)$ and $B(4, 3, 1)$.</p>",
+      "steps": [
+        "Use the 3D distance formula $AB = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2 + (z_2 - z_1)^2}$.",
+        "Substitute $A(2, 3, 5)$ and $B(4, 3, 1)$: $AB = \\sqrt{(4 - 2)^2 + (3 - 3)^2 + (1 - 5)^2} = \\sqrt{2^2 + 0^2 + (-4)^2} = \\sqrt{4 + 16} = \\sqrt{20} = 2\\sqrt{5}$."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{5}$ (or $\\sqrt{20}$) units</p>",
+      "boardTip": "Write $\\sqrt{20} = 2\\sqrt{5}$ in simplified surd form.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2025, "number": 3, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q004",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m11-t01"],
+      "question": "<p>Give an example of any one point which lie in second octant.</p>",
+      "steps": [
+        "In the second octant ($X'OYZ$), $x < 0$, $y > 0$, and $z > 0$, corresponding to the sign pattern $(-, +, +)$.",
+        "Any point with negative $x$ and positive $y, z$ lies in the second octant — for example, $(-2, 3, 5)$."
+      ],
+      "finalAnswer": "<p>$(-2, 3, 5)$ (any point $(x, y, z)$ with $x < 0, y > 0, z > 0$)</p>",
+      "boardTip": "Second octant has signs $(-, +, +)$, matching Quadrant II in the $xy$-plane with $z > 0$.",
+      "figures": [
+        {
+          "src": "assets/maths/axes-3d-octants.svg",
+          "placement": "answer",
+          "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "march", "year": 2024, "number": 4, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q005",
+      "marks": "3",
+      "examTags": ["March 2024"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>Show that the points $A(0, 7, 10)$, $B(-1, 6, 6)$ and $C(-4, 9, 6)$ are the vertices of a right-angled triangle.</p>",
+      "steps": [
+        "Compute the three side lengths using the 3D distance formula:",
+        "$AB = \\sqrt{(-1 - 0)^2 + (6 - 7)^2 + (6 - 10)^2} = \\sqrt{1 + 1 + 16} = \\sqrt{18}$.",
+        "$BC = \\sqrt{(-4 - (-1))^2 + (9 - 6)^2 + (6 - 6)^2} = \\sqrt{(-3)^2 + 3^2 + 0} = \\sqrt{18}$.",
+        "$AC = \\sqrt{(-4 - 0)^2 + (9 - 7)^2 + (6 - 10)^2} = \\sqrt{(-4)^2 + 2^2 + (-4)^2} = \\sqrt{16 + 4 + 16} = \\sqrt{36} = 6$.",
+        "Check Pythagoras: $AB^2 + BC^2 = 18 + 18 = 36 = AC^2$, so $\\Delta ABC$ is right-angled at $B$ (and isosceles)."
+      ],
+      "finalAnswer": "<p>$AB^2 + BC^2 = 18 + 18 = 36 = AC^2$, hence $\\Delta ABC$ is a right-angled triangle.</p>",
+      "boardTip": "Compute all three squared side lengths cleanly before checking $AB^2 + BC^2 = AC^2$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2024, "number": 4, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q006",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m11-t01"],
+      "question": "<p>The point $(-2, 1, 3)$ belongs to ………. octant.</p><ul><li>A) $XOYZ$</li><li>B) $XOY'Z$</li><li>C) $XOYZ'$</li><li>D) $X'OYZ$</li></ul>",
+      "steps": [
+        "For $(-2, 1, 3)$, we have $x = -2 < 0$ (along $OX'$), $y = 1 > 0$ (along $OY$), and $z = 3 > 0$ (along $OZ$).",
+        "This places the point in the $X'OYZ$ octant (second octant), which is option D)."
+      ],
+      "finalAnswer": "<p>D) $X'OYZ$</p>",
+      "boardTip": "Each primed axis denotes a negative coordinate: $X'$ for $x < 0$, $Y'$ for $y < 0$, and $Z'$ for $z < 0$.",
+      "figures": [
+        {
+          "src": "assets/maths/axes-3d-octants.svg",
+          "placement": "answer",
+          "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2023, "number": 5, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q007",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m11-t05"],
+      "question": "<p>Show that the point $P(-2, 3, -1)$ is equidistant from $A(1, 2, 3)$ and $B(3, 2, -1)$.</p>",
+      "steps": [
+        "Compute $PA = \\sqrt{(1 - (-2))^2 + (2 - 3)^2 + (3 - (-1))^2} = \\sqrt{3^2 + (-1)^2 + 4^2} = \\sqrt{9 + 1 + 16} = \\sqrt{26}$.",
+        "Compute $PB = \\sqrt{(3 - (-2))^2 + (2 - 3)^2 + (-1 - (-1))^2} = \\sqrt{5^2 + (-1)^2 + 0^2} = \\sqrt{25 + 1} = \\sqrt{26}$.",
+        "Since $PA = PB = \\sqrt{26}$, $P$ is equidistant from $A$ and $B$."
+      ],
+      "finalAnswer": "<p>$PA = PB = \\sqrt{26}$, so $P$ is equidistant from $A$ and $B$.</p>",
+      "boardTip": "State $PA = PB = \\sqrt{26}$ explicitly before concluding.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2023, "number": 5, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q008",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>The point $(0, 5, 7)$ lies in</p><ul><li>a) $XY$ Plane</li><li>b) $YZ$ plane</li><li>c) $XZ$ Plane</li><li>d) $x$ axis</li></ul>",
+      "steps": [
+        "In the point $(0, 5, 7)$, the $x$-coordinate is $0$ while $y = 5 \\neq 0$ and $z = 7 \\neq 0$.",
+        "The plane with equation $x = 0$ is the $YZ$-plane, so the correct option is b)."
+      ],
+      "finalAnswer": "<p>b) $YZ$ plane</p>",
+      "boardTip": "Whichever coordinate is zero tells you which axis is missing from the plane name: $x = 0 \\implies YZ$-plane.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2023, "number": 6, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q009",
+      "marks": "2",
+      "examTags": ["March 2023"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Find the distance between $(2, -3, -1)$ and $(-2, 4, 3)$.</p>",
+      "steps": [
+        "Let $A = (2, -3, -1)$ and $B = (-2, 4, 3)$.",
+        "Using the 3D distance formula: $AB = \\sqrt{(-2 - 2)^2 + (4 - (-3))^2 + (3 - (-1))^2} = \\sqrt{(-4)^2 + 7^2 + 4^2} = \\sqrt{16 + 49 + 16} = \\sqrt{81} = 9$."
+      ],
+      "finalAnswer": "<p>$9$ units</p>",
+      "boardTip": "Watch the double minus signs: $4 - (-3) = 7$ and $3 - (-1) = 4$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2023, "number": 6, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q010",
+      "marks": "1",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>Which of the following points lie on $YZ$ plane?</p><ul><li>i) $(1, 2, 0)$</li><li>ii) $(1, 2, -1)$</li><li>iii) $(3, 0, 2)$</li><li>iv) $(0, 1, 2)$</li></ul>",
+      "steps": [
+        "Every point on the $YZ$-plane has $x$-coordinate equal to $0$ ($x = 0$).",
+        "Among the four options, only iv) $(0, 1, 2)$ has $x = 0$."
+      ],
+      "finalAnswer": "<p>iv) $(0, 1, 2)$</p>",
+      "boardTip": "Quickly inspect the first coordinate: $(1, 2, 0)$ is in the $XY$-plane ($z = 0$) and $(3, 0, 2)$ is in the $XZ$-plane ($y = 0$).",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2022, "number": 7, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q011",
+      "marks": "2",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Find the distance between the points $(1, -2, 3)$ and $(4, 1, 2)$.</p>",
+      "steps": [
+        "Let $A = (1, -2, 3)$ and $B = (4, 1, 2)$.",
+        "$AB = \\sqrt{(4 - 1)^2 + (1 - (-2))^2 + (2 - 3)^2} = \\sqrt{3^2 + 3^2 + (-1)^2} = \\sqrt{9 + 9 + 1} = \\sqrt{19}$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{19}$ units</p>",
+      "boardTip": "Be careful with $1 - (-2) = 3$, not $-1$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2021, "number": 8, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q012",
+      "marks": "1",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>Which of the following is a point on $XY$ plane?</p><ul><li>i) $(1, 2, 0)$</li><li>ii) $(2, -3, 1)$</li><li>iii) $(0, 3, 1)$</li><li>iv) $(4, 0, 1)$</li></ul>",
+      "steps": [
+        "In the $XY$-plane, the $z$-coordinate is always $0$ ($z = 0$).",
+        "Checking the options, only i) $(1, 2, 0)$ has $z = 0$."
+      ],
+      "finalAnswer": "<p>i) $(1, 2, 0)$</p>",
+      "boardTip": "Equation of the $XY$-plane is $z = 0$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2021, "number": 8, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q013",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>The point $(0, 2, 3)$ lies in ……….</p><ul><li>a) $XY$ plane</li><li>b) $YZ$ plane</li><li>c) $XZ$ plane</li><li>d) None of these</li></ul>",
+      "steps": [
+        "The point $(0, 2, 3)$ has $x = 0$, $y = 2$, and $z = 3$.",
+        "All points with $x = 0$ lie in the $YZ$-plane, which is option b)."
+      ],
+      "finalAnswer": "<p>b) $YZ$ plane</p>",
+      "boardTip": "$x = 0 \\implies YZ$-plane; $y = 0 \\implies XZ$-plane; $z = 0 \\implies XY$-plane.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2021, "number": 9, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q014",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Find the distance between the points $P(-3, 7, 2)$ and $Q(2, 4, -1)$.</p>",
+      "steps": [
+        "Apply the distance formula to $P(-3, 7, 2)$ and $Q(2, 4, -1)$:",
+        "$PQ = \\sqrt{(2 - (-3))^2 + (4 - 7)^2 + (-1 - 2)^2} = \\sqrt{5^2 + (-3)^2 + (-3)^2} = \\sqrt{25 + 9 + 9} = \\sqrt{43}$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{43}$ units</p>",
+      "boardTip": "Keep the label $PQ$ consistent with the given point names $P$ and $Q$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2021, "number": 9, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q015",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Consider the given figure. Find the distance $PQ$.</p>",
+      "steps": [
+        "From the cuboid with origin $O(0, 0, 0)$ and edge lengths $3$ along $OX$, $4$ along $OY$, and $5$ along $OZ$, read off the coordinates of $P$ and $Q$: $P = (3, 4, 5)$ and $Q = (0, 4, 0)$.",
+        "Compute the distance: $PQ = \\sqrt{(0 - 3)^2 + (4 - 4)^2 + (0 - 5)^2} = \\sqrt{9 + 0 + 25} = \\sqrt{34}$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{34}$ units</p>",
+      "boardTip": "Since $P$ and $Q$ lie on the same right face $y = 4$, $PQ$ is simply the face diagonal $\\sqrt{3^2 + 5^2} = \\sqrt{34}$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch11-march2020-q10-cuboid.png",
+          "placement": "question",
+          "alt": "Rectangular cuboid in the first octant with one corner at origin O, edge lengths 3 along X, 4 along Y, and 5 along Z, and vertices P, Q, R, S.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "march", "year": 2020, "number": 10, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q016",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m11-t08"],
+      "question": "<p>Origin is the centroid of $\\Delta PQR$ with vertices $P(2a, 2, 6)$, $Q(-4, 3b, -10)$ and $R(8, 14, 2c)$; find the values of $a$, $b$ and $c$.</p>",
+      "steps": [
+        "The centroid of $\\Delta PQR$ is $G = \\left(\\frac{2a + (-4) + 8}{3}, \\frac{2 + 3b + 14}{3}, \\frac{6 + (-10) + 2c}{3}\\right) = (0, 0, 0)$.",
+        "Equate each coordinate to $0$: $\\frac{2a + 4}{3} = 0 \\implies 2a = -4 \\implies a = -2$.",
+        "$\\frac{3b + 16}{3} = 0 \\implies 3b = -16 \\implies b = -\\frac{16}{3}$.",
+        "$\\frac{2c - 4}{3} = 0 \\implies 2c = 4 \\implies c = 2$."
+      ],
+      "finalAnswer": "<p>$a = -2$, $b = -\\frac{16}{3}$, $c = 2$</p>",
+      "boardTip": "Do not expect $b$ to be an integer — leave $b = -\\frac{16}{3}$ as an exact fraction for part (b).",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2019, "number": 11, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q017",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Origin is the centroid of $\\Delta PQR$ with vertices $P(2a, 2, 6)$, $Q(-4, 3b, -10)$ and $R(8, 14, 2c)$. Find the length of the side $PQ$ of $\\Delta PQR$.</p>",
+      "steps": [
+        "Substitute $a = -2$ and $b = -\\frac{16}{3}$ from part (a): $P = (2(-2), 2, 6) = (-4, 2, 6)$ and $Q = \\left(-4, 3\\left(-\\frac{16}{3}\\right), -10\\right) = (-4, -16, -10)$.",
+        "Compute $PQ = \\sqrt{(-4 - (-4))^2 + (-16 - 2)^2 + (-10 - 6)^2} = \\sqrt{0^2 + (-18)^2 + (-16)^2} = \\sqrt{324 + 256} = \\sqrt{580} = 2\\sqrt{145}$."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{145}$ (or $\\sqrt{580}$) units</p>",
+      "boardTip": "Notice $3b = -16$ directly cancels the denominator $3$ in $Q(-4, 3b, -10)$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2019, "number": 11, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q018",
+      "marks": "3",
+      "examTags": ["March 2019"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>Let $A(0, 7, 10)$, $B(-1, 6, 6)$ and $C(-4, 9, 6)$ are the vertices of a triangle. Show that it is a right triangle.</p>",
+      "steps": [
+        "Compute the lengths of all three sides using the 3D distance formula:",
+        "$AB = \\sqrt{(-1 - 0)^2 + (6 - 7)^2 + (6 - 10)^2} = \\sqrt{1 + 1 + 16} = \\sqrt{18}$.",
+        "$BC = \\sqrt{(-4 - (-1))^2 + (9 - 6)^2 + (6 - 6)^2} = \\sqrt{9 + 9 + 0} = \\sqrt{18}$.",
+        "$AC = \\sqrt{(-4 - 0)^2 + (9 - 7)^2 + (6 - 10)^2} = \\sqrt{16 + 4 + 16} = \\sqrt{36} = 6$.",
+        "Since $AB^2 + BC^2 = 18 + 18 = 36 = AC^2$, by the converse of the Pythagorean theorem, $\\Delta ABC$ is a right triangle (right-angled at $B$)."
+      ],
+      "finalAnswer": "<p>$AB^2 + BC^2 = 18 + 18 = 36 = AC^2$, so $\\Delta ABC$ is a right triangle at $B$.</p>",
+      "boardTip": "Explicitly identify the hypotenuse $AC$ so you can use its midpoint directly in part (b).",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2019, "number": 12, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q019",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m11-t06"],
+      "question": "<p>Let $A(0, 7, 10)$, $B(-1, 6, 6)$ and $C(-4, 9, 6)$ are the vertices of a triangle. Find the coordinates of the centre of the circle passing through the points $A$, $B$ and $C$.</p>",
+      "steps": [
+        "In any right-angled triangle, the circumcentre (centre of the circle passing through all three vertices) is the midpoint of the hypotenuse.",
+        "From part (a), the hypotenuse is $AC$ joining $A(0, 7, 10)$ and $C(-4, 9, 6)$. Using the $1 : 1$ section (midpoint) formula: $\\left(\\frac{0 + (-4)}{2}, \\frac{7 + 9}{2}, \\frac{10 + 6}{2}\\right) = \\left(-\\frac{4}{2}, \\frac{16}{2}, \\frac{16}{2}\\right) = (-2, 8, 8)$."
+      ],
+      "finalAnswer": "<p>$(-2, 8, 8)$</p>",
+      "boardTip": "Remember the geometry theorem: the angle in a semicircle is $90^\\circ$, so the hypotenuse $AC$ is a diameter and its midpoint is the centre.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2019, "number": 12, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q020",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>Consider a point $A(4, 8, 10)$ in space. Find the distance of the point $A$ from $XY$-plane.</p>",
+      "steps": [
+        "The foot of the perpendicular from $A(4, 8, 10)$ to the $XY$-plane ($z = 0$) is $(4, 8, 0)$.",
+        "The perpendicular distance is $|z| = |10| = 10$ units."
+      ],
+      "finalAnswer": "<p>$10$ units</p>",
+      "boardTip": "Distance of $(x, y, z)$ from $XY$-plane is $|z|$; from $YZ$-plane is $|x|$; from $XZ$-plane is $|y|$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2018, "number": 13, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q021",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Consider a point $A(4, 8, 10)$ in space. Find the distance of the point $A$ from $x$-axis.</p>",
+      "steps": [
+        "The foot of the perpendicular from $A(4, 8, 10)$ to the $x$-axis is $P(4, 0, 0)$.",
+        "The distance is $AP = \\sqrt{(4 - 4)^2 + (8 - 0)^2 + (10 - 0)^2} = \\sqrt{0 + 64 + 100} = \\sqrt{164} = 2\\sqrt{41}$ units."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{41}$ (or $\\sqrt{164}$) units</p>",
+      "boardTip": "Distance of $(x, y, z)$ from the $x$-axis is $\\sqrt{y^2 + z^2}$ (not $|x|$!).",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2018, "number": 13, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q022",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>Co-ordinates of a point on $XY$ plane is …….</p><ul><li>i) $(1, 2, 0)$</li><li>ii) $(2, -3, -1)$</li><li>iii) $(0, 3, 1)$</li><li>iv) $(4, 0, 1)$</li></ul>",
+      "steps": [
+        "Any point on the $XY$-plane has $z$-coordinate equal to $0$.",
+        "Among the choices, only i) $(1, 2, 0)$ has $z = 0$."
+      ],
+      "finalAnswer": "<p>i) $(1, 2, 0)$</p>",
+      "boardTip": "In the $XY$-plane, $z = 0$; check the third coordinate.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2017, "number": 13, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q023",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>The distance between the point $(1, -2, 3)$ and $(4, 1, 2)$ is ……</p><ul><li>i) $\\sqrt{12}$</li><li>ii) $\\sqrt{19}$</li><li>iii) $\\sqrt{11}$</li><li>iv) $\\sqrt{15}$</li></ul>",
+      "steps": [
+        "Apply the 3D distance formula: $d = \\sqrt{(4 - 1)^2 + (1 - (-2))^2 + (2 - 3)^2}$.",
+        "Simplify: $d = \\sqrt{3^2 + 3^2 + (-1)^2} = \\sqrt{9 + 9 + 1} = \\sqrt{19}$, which is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $\\sqrt{19}$</p>",
+      "boardTip": "Compute $1 - (-2) = 3$, giving $3^2 = 9$ in the middle term.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2017, "number": 14, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q024",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m11-t08"],
+      "question": "<p>The centroid of a triangle $ABC$ is at the point $(1, 2, 3)$. If the coordinates of $A$ and $B$ are $(3, -5, 7)$ and $(-1, 7, -6)$ respectively. Find the coordinates of $C$.</p>",
+      "steps": [
+        "Let the coordinates of the third vertex be $C(x, y, z)$. Using the centroid formula $G = \\left(\\frac{x_1 + x_2 + x_3}{3}, \\frac{y_1 + y_2 + y_3}{3}, \\frac{z_1 + z_2 + z_3}{3}\\right)$:",
+        "$\\frac{3 + (-1) + x}{3} = 1 \\implies 2 + x = 3 \\implies x = 1$.",
+        "$\\frac{-5 + 7 + y}{3} = 2 \\implies 2 + y = 6 \\implies y = 4$.",
+        "$\\frac{7 + (-6) + z}{3} = 3 \\implies 1 + z = 9 \\implies z = 8$. Hence $C = (1, 4, 8)$."
+      ],
+      "finalAnswer": "<p>$(1, 4, 8)$</p>",
+      "boardTip": "Multiply the centroid coordinates by $3$ first to check quickly: $3G - A - B = (3, 6, 9) - (3, -5, 7) - (-1, 7, -6) = (1, 4, 8)$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2017, "number": 14, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q025",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m11-t01"],
+      "question": "<p>State whether the following is TRUE or FALSE. “The point $(4, -2, -5)$ lies in the eighth octant.”</p>",
+      "steps": [
+        "For $(4, -2, -5)$, the coordinate signs are $x > 0$ ($+$), $y < 0$ ($-$), and $z < 0$ ($-$).",
+        "In the standard octant table, $(+, -, -)$ is the eighth octant (VIII, $XOY'Z'$). Hence the statement is True."
+      ],
+      "finalAnswer": "<p>True</p>",
+      "boardTip": "Octants V–VIII have $z < 0$ and mirror Quadrants I–IV: $(+, -, -)$ mirrors Quadrant IV, giving $4 + 4 = 8$ (eighth octant).",
+      "figures": [
+        {
+          "src": "assets/maths/axes-3d-octants.svg",
+          "placement": "answer",
+          "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2016, "number": 15, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q026",
+      "marks": "3",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m11-t05"],
+      "question": "<p>Find the equation of the set of points such that its distance from the points $A(3, 4, -5)$ and $B(-2, 1, 4)$ are equal.</p>",
+      "steps": [
+        "Let $P(x, y, z)$ be any point on the locus. Given $PA = PB$, squaring gives $PA^2 = PB^2$.",
+        "$(x - 3)^2 + (y - 4)^2 + (z + 5)^2 = (x + 2)^2 + (y - 1)^2 + (z - 4)^2$.",
+        "Expand both sides: $(x^2 - 6x + 9) + (y^2 - 8y + 16) + (z^2 + 10z + 25) = (x^2 + 4x + 4) + (y^2 - 2y + 1) + (z^2 - 8z + 16)$.",
+        "Cancel $x^2 + y^2 + z^2$: $-6x - 8y + 10z + 50 = 4x - 2y - 8z + 21$.",
+        "Bring all terms to one side: $-10x - 6y + 18z + 29 = 0$, i.e., $10x + 6y - 18z - 29 = 0$."
+      ],
+      "finalAnswer": "<p>$10x + 6y - 18z - 29 = 0$</p>",
+      "boardTip": "Do not drop the $4$ in $(x + 2)^2 = x^2 + 4x + 4$; verify the $x$-coefficient by checking $2(-2) - 2(3) = -10$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2016, "number": 15, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q027",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m11-t01"],
+      "question": "<p>Which one of the following points lies in the sixth octant?</p><ul><li>i) $(-4, 2, -5)$</li><li>ii) $(-4, -2, -5)$</li><li>iii) $(4, -2, -5)$</li><li>iv) $(4, 2, 5)$</li></ul>",
+      "steps": [
+        "The sixth octant ($X'OYZ'$) has $z < 0$ and corresponds to Quadrant II ($x < 0, y > 0$), so its sign pattern is $(-, +, -)$.",
+        "Among the choices, only i) $(-4, 2, -5)$ has signs $(-, +, -)$."
+      ],
+      "finalAnswer": "<p>i) $(-4, 2, -5)$</p>",
+      "boardTip": "Remember: $6 = 2 + 4$, so Octant VI has the $(x, y)$ signs of Quadrant II $(-, +)$ together with $z < 0$ $(-)$.",
+      "figures": [
+        {
+          "src": "assets/maths/axes-3d-octants.svg",
+          "placement": "answer",
+          "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "march", "year": 2016, "number": 16, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q028",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m11-t01"],
+      "question": "<p>Which of the following lies in the sixth octant?</p><ul><li>i) $(-3, -1, -2)$</li><li>ii) $(-3, 1, -2)$</li><li>iii) $(3, -1, 2)$</li><li>iv) $(3, -1, -2)$</li></ul>",
+      "steps": [
+        "The sixth octant has sign convention $(-, +, -)$ (negative $x$, positive $y$, negative $z$).",
+        "Checking the options, ii) $(-3, 1, -2)$ satisfies $(-, +, -)$."
+      ],
+      "finalAnswer": "<p>ii) $(-3, 1, -2)$</p>",
+      "boardTip": "Sixth octant is $(-, +, -)$; don't confuse it with seventh $(-, -, -)$ or eighth $(+, -, -)$.",
+      "figures": [
+        {
+          "src": "assets/maths/axes-3d-octants.svg",
+          "placement": "answer",
+          "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2015, "number": 17, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q029",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>A point in the $XZ$ plane is ………</p><ul><li>i) $(1, 1, 1)$</li><li>ii) $(2, 0, 3)$</li><li>iii) $(2, 3, 0)$</li><li>iv) $(-1, 2, 3)$</li></ul>",
+      "steps": [
+        "Any point in the $XZ$-plane has $y$-coordinate equal to $0$ ($y = 0$).",
+        "Only option ii) $(2, 0, 3)$ has $y = 0$."
+      ],
+      "finalAnswer": "<p>ii) $(2, 0, 3)$</p>",
+      "boardTip": "In the $XZ$-plane, $y = 0$; check the middle coordinate.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2015, "number": 18, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q030",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>Show that the points $A(1, 2, 3)$, $B(-1, -2, -1)$, $C(2, 3, 2)$ and $D(4, 7, 6)$ are the vertices of a parallelogram.</p>",
+      "steps": [
+        "A quadrilateral $ABCD$ is a parallelogram if and only if its diagonals $AC$ and $BD$ bisect each other (have the same midpoint) and vertices $A, B, C$ are not collinear.",
+        "Midpoint of $AC = \\left(\\frac{1 + 2}{2}, \\frac{2 + 3}{2}, \\frac{3 + 2}{2}\\right) = \\left(\\frac{3}{2}, \\frac{5}{2}, \\frac{5}{2}\\right)$.",
+        "Midpoint of $BD = \\left(\\frac{-1 + 4}{2}, \\frac{-2 + 7}{2}, \\frac{-1 + 6}{2}\\right) = \\left(\\frac{3}{2}, \\frac{5}{2}, \\frac{5}{2}\\right)$.",
+        "Since $\\text{Midpoint of } AC = \\text{Midpoint of } BD$ (and $AB = 6, BC = \\sqrt{43}, AC = \\sqrt{3}$ are not collinear), $A, B, C, D$ are the vertices of a parallelogram."
+      ],
+      "finalAnswer": "<p>Midpoint of $AC = \\left(\\frac{3}{2}, \\frac{5}{2}, \\frac{5}{2}\\right) = \\text{Midpoint of } BD$; hence $ABCD$ is a parallelogram.</p>",
+      "boardTip": "Using midpoints of the diagonals $AC$ and $BD$ takes only two calculations, instead of four side lengths.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2015, "number": 18, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q031",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Find the distance between the points $(2, 3, 5)$ and $(4, 3, 1)$.</p>",
+      "steps": [
+        "Apply the 3D distance formula to $(2, 3, 5)$ and $(4, 3, 1)$:",
+        "$\\text{Distance} = \\sqrt{(4 - 2)^2 + (3 - 3)^2 + (1 - 5)^2} = \\sqrt{2^2 + 0^2 + (-4)^2} = \\sqrt{4 + 16} = \\sqrt{20} = 2\\sqrt{5}$ units."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{5}$ (or $\\sqrt{20}$) units</p>",
+      "boardTip": "Write $\\sqrt{20} = 2\\sqrt{5}$ in simplest radical form.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2014, "number": 19, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m11-q032",
+      "marks": "1",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m11-t02"],
+      "question": "<p>If $P$ is a point in $YZ$-plane, then its $x$ coordinate is …………</p>",
+      "steps": [
+        "Every point lying on the $YZ$-plane has zero displacement along the $x$-axis.",
+        "Therefore, the $x$-coordinate of $P$ is $0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Equation of the $YZ$-plane is $x = 0$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2013, "number": 20, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q033",
+      "marks": "3",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m11-t07"],
+      "question": "<p>Find the ratio in which the $YZ$-plane divides the line segment formed by joining the points $(-2, 4, 7)$ and $(3, -5, 8)$.</p>",
+      "steps": [
+        "Let the $YZ$-plane divide the segment joining $A(-2, 4, 7)$ and $B(3, -5, 8)$ in the ratio $k : 1$.",
+        "By the section formula, the point of division is $\\left(\\frac{3k - 2}{k + 1}, \\frac{-5k + 4}{k + 1}, \\frac{8k + 7}{k + 1}\\right)$.",
+        "Since this point lies on the $YZ$-plane, its $x$-coordinate is $0$: $\\frac{3k - 2}{k + 1} = 0 \\implies 3k - 2 = 0 \\implies k = \\frac{2}{3}$.",
+        "Since $k > 0$, the $YZ$-plane divides the segment internally in the ratio $2 : 3$."
+      ],
+      "finalAnswer": "<p>$2 : 3$ (internally)</p>",
+      "boardTip": "Using ratio $k : 1$ reduces the problem to a single linear equation; a positive $k$ confirms internal division.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2013, "number": 20, "part": "b", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q034",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Find the distance between the points $(2, -1, 3)$ and $(-2, 1, 3)$.</p>",
+      "steps": [
+        "Apply the 3D distance formula: $d = \\sqrt{(-2 - 2)^2 + (1 - (-1))^2 + (3 - 3)^2}$.",
+        "Simplify: $d = \\sqrt{(-4)^2 + 2^2 + 0^2} = \\sqrt{16 + 4} = \\sqrt{20} = 2\\sqrt{5}$."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{5}$ (or $\\sqrt{20}$) units</p>",
+      "boardTip": "Notice the $z$-coordinates are equal ($3 - 3 = 0$), so only $x$ and $y$ differences contribute.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2013, "number": 21, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q035",
+      "marks": "1",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Given three points $A(-4, 6, 10)$, $B(2, 4, 6)$ and $C(14, 0, -2)$. Find $AB$.</p>",
+      "steps": [
+        "Use the distance formula for $A(-4, 6, 10)$ and $B(2, 4, 6)$:",
+        "$AB = \\sqrt{(2 - (-4))^2 + (4 - 6)^2 + (6 - 10)^2} = \\sqrt{6^2 + (-2)^2 + (-4)^2} = \\sqrt{36 + 4 + 16} = \\sqrt{56} = 2\\sqrt{14}$."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{14}$ (or $\\sqrt{56}$)</p>",
+      "boardTip": "Factor out $4$ from $\\sqrt{56} = \\sqrt{4 \\times 14} = 2\\sqrt{14}$ so it combines easily with $BC$ and $AC$ in part (b).",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2012, "number": 22, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q036",
+      "marks": "3",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>Given three points $A(-4, 6, 10)$, $B(2, 4, 6)$ and $C(14, 0, -2)$. Prove that the points $A$, $B$ and $C$ are collinear.</p>",
+      "steps": [
+        "From part (a), $AB = 2\\sqrt{14}$. Now compute $BC$ and $AC$:",
+        "$BC = \\sqrt{(14 - 2)^2 + (0 - 4)^2 + (-2 - 6)^2} = \\sqrt{12^2 + (-4)^2 + (-8)^2} = \\sqrt{144 + 16 + 64} = \\sqrt{224} = 4\\sqrt{14}$.",
+        "$AC = \\sqrt{(14 - (-4))^2 + (0 - 6)^2 + (-2 - 10)^2} = \\sqrt{18^2 + (-6)^2 + (-12)^2} = \\sqrt{324 + 36 + 144} = \\sqrt{504} = 6\\sqrt{14}$.",
+        "Since $AB + BC = 2\\sqrt{14} + 4\\sqrt{14} = 6\\sqrt{14} = AC$, the points $A, B, C$ are collinear."
+      ],
+      "finalAnswer": "<p>$AB + BC = 2\\sqrt{14} + 4\\sqrt{14} = 6\\sqrt{14} = AC$; hence $A, B, C$ are collinear.</p>",
+      "boardTip": "Always simplify $\\sqrt{56}, \\sqrt{224}, \\sqrt{504}$ as multiples of $\\sqrt{14}$ so the sum $AB + BC = AC$ is immediately visible.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2012, "number": 22, "part": "b", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q037",
+      "marks": "3",
+      "examTags": ["March 2012"],
+      "topicIds": ["m11-t08"],
+      "question": "<p>If $\\left(\\frac{5}{3}, \\frac{22}{3}, \\frac{-22}{3}\\right)$ is the centroid of $\\Delta PQR$ with vertices $P(a, 7, -10)$, $Q(1, 2b, -6)$, $R(4, 9, 3c)$, find the values of $a$, $b$ and $c$.</p>",
+      "steps": [
+        "Equate the centroid formula $\\left(\\frac{a + 1 + 4}{3}, \\frac{7 + 2b + 9}{3}, \\frac{-10 - 6 + 3c}{3}\\right)$ to $\\left(\\frac{5}{3}, \\frac{22}{3}, \\frac{-22}{3}\\right)$.",
+        "For $x$: $\\frac{a + 5}{3} = \\frac{5}{3} \\implies a + 5 = 5 \\implies a = 0$.",
+        "For $y$: $\\frac{2b + 16}{3} = \\frac{22}{3} \\implies 2b + 16 = 22 \\implies 2b = 6 \\implies b = 3$.",
+        "For $z$: $\\frac{3c - 16}{3} = -\\frac{22}{3} \\implies 3c - 16 = -22 \\implies 3c = -6 \\implies c = -2$."
+      ],
+      "finalAnswer": "<p>$a = 0$, $b = 3$, $c = -2$</p>",
+      "boardTip": "Cancel the common denominator $3$ on both sides right away to avoid arithmetic errors.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2012, "number": 23, "part": "a", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q038",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>If $\\left(\\frac{5}{3}, \\frac{22}{3}, \\frac{-22}{3}\\right)$ is the centroid of $\\Delta PQR$ with vertices $P(a, 7, -10)$, $Q(1, 2b, -6)$, $R(4, 9, 3c)$, prove that $\\Delta PQR$ is isosceles.</p>",
+      "steps": [
+        "Substitute $a = 0, b = 3, c = -2$ from part (a) to get $P(0, 7, -10)$, $Q(1, 6, -6)$, and $R(4, 9, -6)$.",
+        "Compute the side lengths: $PQ = \\sqrt{(1 - 0)^2 + (6 - 7)^2 + (-6 - (-10))^2} = \\sqrt{1 + 1 + 16} = \\sqrt{18} = 3\\sqrt{2}$.",
+        "$QR = \\sqrt{(4 - 1)^2 + (9 - 6)^2 + (-6 - (-6))^2} = \\sqrt{9 + 9 + 0} = \\sqrt{18} = 3\\sqrt{2}$, and $PR = \\sqrt{4^2 + 2^2 + 4^2} = \\sqrt{36} = 6$.",
+        "Since $PQ = QR = 3\\sqrt{2}$ (with $PQ + QR > PR$), $\\Delta PQR$ is isosceles."
+      ],
+      "finalAnswer": "<p>$PQ = QR = 3\\sqrt{2}$; hence $\\Delta PQR$ is an isosceles triangle.</p>",
+      "boardTip": "Check that the third side $PR = 6$ is non-zero and satisfies the triangle inequality $3\\sqrt{2} + 3\\sqrt{2} > 6$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2012, "number": 23, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q039",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m11-t05"],
+      "question": "<p>Determine a point on the $x$-axis which is equidistant from the points $(-2, 3, 5)$ and $(1, 2, 3)$.</p>",
+      "steps": [
+        "Any point on the $x$-axis has the form $P(x, 0, 0)$. Let $A = (-2, 3, 5)$ and $B = (1, 2, 3)$.",
+        "Equate $PA^2 = PB^2$: $(x + 2)^2 + (0 - 3)^2 + (0 - 5)^2 = (x - 1)^2 + (0 - 2)^2 + (0 - 3)^2$.",
+        "Expand: $x^2 + 4x + 4 + 9 + 25 = x^2 - 2x + 1 + 4 + 9 \\implies x^2 + 4x + 38 = x^2 - 2x + 14$.",
+        "Cancel $x^2$: $6x = -24 \\implies x = -4$, so the required point is $(-4, 0, 0)$."
+      ],
+      "finalAnswer": "<p>$(-4, 0, 0)$</p>",
+      "boardTip": "Verify: $(-4 + 2)^2 + 3^2 + 5^2 = 4 + 9 + 25 = 38$ and $(-4 - 1)^2 + 2^2 + 3^2 = 25 + 4 + 9 = 38$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2011, "number": 24, "part": "a", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q040",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m11-t08"],
+      "question": "<p>If the centroid of the triangle with vertices $(a, 2, 5)$, $(1, b, 0)$ and $(-3, -1, c)$ is $(1, 2, 3)$, then find $a$, $b$ and $c$.</p>",
+      "steps": [
+        "Equate the centroid $\\left(\\frac{a + 1 - 3}{3}, \\frac{2 + b - 1}{3}, \\frac{5 + 0 + c}{3}\\right)$ to $(1, 2, 3)$.",
+        "$\\frac{a - 2}{3} = 1 \\implies a - 2 = 3 \\implies a = 5$.",
+        "$\\frac{b + 1}{3} = 2 \\implies b + 1 = 6 \\implies b = 5$.",
+        "$\\frac{c + 5}{3} = 3 \\implies c + 5 = 9 \\implies c = 4$."
+      ],
+      "finalAnswer": "<p>$a = 5$, $b = 5$, $c = 4$</p>",
+      "boardTip": "Quick check: $\\frac{5 + 1 - 3}{3} = 1$, $\\frac{2 + 5 - 1}{3} = 2$, $\\frac{5 + 0 + 4}{3} = 3$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "improvement", "year": 2011, "number": 24, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q041",
+      "marks": "Unprinted",
+      "examTags": ["March 2011"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>Consider the points $A(-2, 3, 5)$, $B(1, 2, 3)$ and $C(7, 0, -1)$. Using the distance formula, show that the points $A$, $B$ and $C$ are collinear.</p>",
+      "steps": [
+        "Compute the pairwise distances using the 3D distance formula:",
+        "$AB = \\sqrt{(1 - (-2))^2 + (2 - 3)^2 + (3 - 5)^2} = \\sqrt{3^2 + (-1)^2 + (-2)^2} = \\sqrt{9 + 1 + 4} = \\sqrt{14}$.",
+        "$BC = \\sqrt{(7 - 1)^2 + (0 - 2)^2 + (-1 - 3)^2} = \\sqrt{6^2 + (-2)^2 + (-4)^2} = \\sqrt{36 + 4 + 16} = \\sqrt{56} = 2\\sqrt{14}$.",
+        "$AC = \\sqrt{(7 - (-2))^2 + (0 - 3)^2 + (-1 - 5)^2} = \\sqrt{9^2 + (-3)^2 + (-6)^2} = \\sqrt{81 + 9 + 36} = \\sqrt{126} = 3\\sqrt{14}$.",
+        "Since $AB + BC = \\sqrt{14} + 2\\sqrt{14} = 3\\sqrt{14} = AC$, the points $A, B, C$ are collinear."
+      ],
+      "finalAnswer": "<p>$AB + BC = \\sqrt{14} + 2\\sqrt{14} = 3\\sqrt{14} = AC$; hence $A, B, C$ are collinear.</p>",
+      "boardTip": "Factor out perfect squares ($56 = 4 \\times 14$ and $126 = 9 \\times 14$) to express every length as a multiple of $\\sqrt{14}$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2011, "number": 25, "part": "a", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q042",
+      "marks": "Unprinted",
+      "examTags": ["September 2010"],
+      "topicIds": ["m11-t05"],
+      "question": "<p>Find the locus of the set of points $P$ such that the distance from $A(2, 3, 4)$ is equal to twice the distance from $B(-2, 1, 2)$.</p>",
+      "steps": [
+        "Let $P(x, y, z)$ be a point on the locus. The given condition $PA = 2PB$ squares to $PA^2 = 4PB^2$.",
+        "Substitute the distance formula: $(x - 2)^2 + (y - 3)^2 + (z - 4)^2 = 4\\left[(x + 2)^2 + (y - 1)^2 + (z - 2)^2\\right]$.",
+        "Expand both sides: $x^2 + y^2 + z^2 - 4x - 6y - 8z + 29 = 4(x^2 + y^2 + z^2 + 4x - 2y - 4z + 9)$.",
+        "Simplify the right-hand side: $x^2 + y^2 + z^2 - 4x - 6y - 8z + 29 = 4x^2 + 4y^2 + 4z^2 + 16x - 8y - 16z + 36$.",
+        "Subtract the left-hand side from the right-hand side: $3x^2 + 3y^2 + 3z^2 + 20x - 2y - 8z + 7 = 0$."
+      ],
+      "finalAnswer": "<p>$3x^2 + 3y^2 + 3z^2 + 20x - 2y - 8z + 7 = 0$</p>",
+      "boardTip": "Remember to square the factor $2$ when moving from $PA = 2PB$ to $PA^2 = 4PB^2$ — unlike $PA = PB$, the $x^2, y^2, z^2$ terms do not cancel here.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "september", "year": 2010, "number": 26, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q043",
+      "marks": "Unprinted",
+      "examTags": ["March 2010"],
+      "topicIds": ["m11-t03"],
+      "question": "<p>Consider the triangle with vertices $A(0, 7, -10)$, $B(1, 6, -6)$, $C(4, 9, -6)$. Find the sides $AB$, $BC$, $AC$.</p>",
+      "steps": [
+        "Apply the 3D distance formula to each pair of vertices:",
+        "$AB = \\sqrt{(1 - 0)^2 + (6 - 7)^2 + (-6 - (-10))^2} = \\sqrt{1^2 + (-1)^2 + 4^2} = \\sqrt{1 + 1 + 16} = \\sqrt{18} = 3\\sqrt{2}$.",
+        "$BC = \\sqrt{(4 - 1)^2 + (9 - 6)^2 + (-6 - (-6))^2} = \\sqrt{3^2 + 3^2 + 0^2} = \\sqrt{9 + 9} = \\sqrt{18} = 3\\sqrt{2}$.",
+        "$AC = \\sqrt{(4 - 0)^2 + (9 - 7)^2 + (-6 - (-10))^2} = \\sqrt{4^2 + 2^2 + 4^2} = \\sqrt{16 + 4 + 16} = \\sqrt{36} = 6$."
+      ],
+      "finalAnswer": "<p>$AB = 3\\sqrt{2}$ (or $\\sqrt{18}$), $BC = 3\\sqrt{2}$ (or $\\sqrt{18}$), $AC = 6$</p>",
+      "boardTip": "Watch the negative $z$-coordinates: $-6 - (-10) = +4$ and $-6 - (-6) = 0$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2010, "number": 27, "part": "i", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q044",
+      "marks": "Unprinted",
+      "examTags": ["March 2010"],
+      "topicIds": ["m11-t04"],
+      "question": "<p>Consider the triangle with vertices $A(0, 7, -10)$, $B(1, 6, -6)$, $C(4, 9, -6)$. Prove that the triangle is right angled.</p>",
+      "steps": [
+        "From part (i), the side lengths are $AB = \\sqrt{18}$, $BC = \\sqrt{18}$, and $AC = 6$.",
+        "Check the sum of squares of the two shorter sides: $AB^2 + BC^2 = 18 + 18 = 36 = 6^2 = AC^2$.",
+        "By the converse of the Pythagorean theorem, $\\Delta ABC$ is right-angled at $B$."
+      ],
+      "finalAnswer": "<p>$AB^2 + BC^2 = 18 + 18 = 36 = AC^2$; hence $\\Delta ABC$ is right-angled at $B$.</p>",
+      "boardTip": "Name the vertex of the right angle ($B$, opposite the longest side $AC$) for a complete geometric proof.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2010, "number": 27, "part": "ii", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m11-q045",
+      "marks": "Unprinted",
+      "examTags": ["March 2010"],
+      "topicIds": ["m11-t08"],
+      "question": "<p>Consider the triangle with vertices $A(0, 7, -10)$, $B(1, 6, -6)$, $C(4, 9, -6)$. Find the centroid of the triangle.</p>",
+      "steps": [
+        "Use the centroid formula $G = \\left(\\frac{x_1 + x_2 + x_3}{3}, \\frac{y_1 + y_2 + y_3}{3}, \\frac{z_1 + z_2 + z_3}{3}\\right)$ with $A(0, 7, -10)$, $B(1, 6, -6)$, and $C(4, 9, -6)$.",
+        "$G = \\left(\\frac{0 + 1 + 4}{3}, \\frac{7 + 6 + 9}{3}, \\frac{-10 - 6 - 6}{3}\\right) = \\left(\\frac{5}{3}, \\frac{22}{3}, -\\frac{22}{3}\\right)$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{5}{3}, \\frac{22}{3}, -\\frac{22}{3}\\right)$</p>",
+      "boardTip": "Leave the coordinates as exact improper fractions $\\left(\\frac{5}{3}, \\frac{22}{3}, -\\frac{22}{3}\\right)$.",
+      "figures": [],
+      "source": {"chapter": 11, "kind": "march", "year": 2010, "number": 27, "part": "iii", "page": 5, "keyStatus": "authored"}
+    }
+  ]
+}

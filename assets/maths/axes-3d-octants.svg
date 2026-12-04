@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Three-dimensional Cartesian coordinate system showing X'OX, Y'OY, and Z'OZ axes intersecting at the origin O and dividing space into eight octants">
+  <rect width="320" height="240" fill="#fff"/>
+  <!-- Origin at (160, 120) -->
+  <!-- Dashed negative axes -->
+  <line x1="160" y1="120" x2="235" y2="55" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="160" y1="120" x2="42" y2="120" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="160" y1="120" x2="160" y2="218" stroke="#64748b" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <!-- Solid positive axes -->
+  <line x1="160" y1="120" x2="82" y2="188" stroke="#1e293b" stroke-width="2.2"/>
+  <polygon points="78,191 87,188 82,182" fill="#1e293b"/>
+  <line x1="160" y1="120" x2="280" y2="120" stroke="#1e293b" stroke-width="2.2"/>
+  <polygon points="284,120 276,116 276,124" fill="#1e293b"/>
+  <line x1="160" y1="120" x2="160" y2="24" stroke="#1e293b" stroke-width="2.2"/>
+  <polygon points="160,20 156,28 164,28" fill="#1e293b"/>
+  <circle cx="160" cy="120" r="3" fill="#0f172a"/>
+  <!-- Labels -->
+  <text x="64" y="200" font-family="Georgia, serif" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">X</text>
+  <text x="240" y="52" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#475569">X′</text>
+  <text x="288" y="124" font-family="Georgia, serif" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">Y</text>
+  <text x="24" y="124" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#475569">Y′</text>
+  <text x="167" y="28" font-family="Georgia, serif" font-size="14" font-style="italic" font-weight="bold" fill="#0f172a">Z</text>
+  <text x="167" y="224" font-family="Georgia, serif" font-size="14" font-style="italic" fill="#475569">Z′</text>
+  <text x="145" y="114" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#0f172a">O</text>
+  <text x="184" y="88" font-family="Georgia, serif" font-size="11.5" fill="#1d4ed8">I: (+, +, +)</text>
+</svg>

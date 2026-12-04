@@ -1,0 +1,451 @@
+{
+  "number": 11,
+  "title": "Thermodynamics",
+  "blurb": "The Carnot cycle, the first law, isothermal work and the standard process comparisons — grouped by repeated topic, two to four questions each.",
+  "questions": [
+    {
+      "id": "ch11-q09",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch11-t09"
+      ],
+      "question": "<p>Match the processes with the quantity that stays constant:</p><ul><li>Isothermal process</li><li>Adiabatic process</li><li>Isochoric process</li><li>Isobaric process</li></ul>",
+      "steps": [
+        "The prefix of each process names the quantity that is held constant.",
+        "Isothermal: the temperature $T$ is constant, so $PV = \\text{constant}$.",
+        "Adiabatic: no heat is transferred, $\\Delta Q = 0$, so $PV^{\\gamma} = \\text{constant}$.",
+        "Isochoric: the volume $V$ is constant, so no work is done ($W = 0$).",
+        "Isobaric: the pressure $P$ is constant, so $W = P\\Delta V$."
+      ],
+      "finalAnswer": "<p>Isothermal — temperature constant; adiabatic — no heat transfer; isochoric — volume constant; isobaric — pressure constant.</p>",
+      "boardTip": "Remember the prefixes: iso = same, therm = temperature, bar = pressure, chor = volume. For the adiabatic row, write “no heat transfer” rather than “temperature constant”.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "curated",
+        "year": 0,
+        "number": 1,
+        "part": "",
+        "page": 46,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 1,
+        "page": 46
+      }
+    },
+    {
+      "id": "ch11-q01",
+      "marks": "2+1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch11-t04"
+      ],
+      "question": "<p>Sadi Carnot described a cycle of processes that gives a heat engine the maximum possible efficiency.</p><p>(a) Name the four processes in the Carnot cycle.</p><p>(b) Draw the $P$&ndash;$V$ diagram of the Carnot cycle for an ideal gas.</p>",
+      "steps": [
+        "(a) The four processes are: isothermal expansion, adiabatic expansion, isothermal compression and adiabatic compression.",
+        "The working substance absorbs heat $Q_1$ from the source at $T_1$ during the isothermal expansion.",
+        "It expands further and cools from $T_1$ to $T_2$ during the adiabatic expansion.",
+        "It rejects heat $Q_2$ to the sink at $T_2$ during the isothermal compression.",
+        "The adiabatic compression returns the gas to its initial state. The cycle is closed and reversible.",
+        "(b) The $P$&ndash;$V$ diagram has two isotherms at $T_1$ and $T_2$, joined by two adiabats (see figure)."
+      ],
+      "finalAnswer": "<p>Isothermal expansion, adiabatic expansion, isothermal compression, adiabatic compression; the closed loop between $T_1$ and $T_2$ on the $P$&ndash;$V$ diagram.</p>",
+      "boardTip": "Name the four processes in order around the cycle, not just as a list. On the P-V diagram label T1 and T2 and mark which curve is an isotherm and which is an adiabat.",
+      "figures": [
+        {
+          "src": "assets/figures/ch11-q02-carnot-pv.svg",
+          "alt": "Carnot cycle pressure-volume diagram with two isotherms at T1 and T2 joined by two adiabats",
+          "caption": "Model answer: Carnot cycle on a P–V diagram.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 11,
+        "kind": "march",
+        "year": 2024,
+        "number": 2,
+        "part": "",
+        "page": 46,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 2,
+        "page": 46
+      }
+    },
+    {
+      "id": "ch11-q07",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch11-t08"
+      ],
+      "question": "<p>“The heat given to a system is used to increase the internal energy and to do external work.” This is the</p><p>(a) Zeroth law of thermodynamics &nbsp; (b) First law of thermodynamics &nbsp; (c) Second law of thermodynamics &nbsp; (d) Newton's third law of motion</p>",
+      "steps": [
+        "The statement $\\Delta Q = \\Delta U + \\Delta W$ is the first law of thermodynamics.",
+        "It is a statement of the conservation of energy applied to heat processes.",
+        "The zeroth law defines thermal equilibrium, and the second law gives the direction of heat flow and limits on efficiency."
+      ],
+      "finalAnswer": "<p>(b) First law of thermodynamics.</p>",
+      "boardTip": "Write the equation ΔQ = ΔU + ΔW next to the option; it proves the choice in one line.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "curated",
+        "year": 0,
+        "number": 3,
+        "part": "",
+        "page": 46,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 3,
+        "page": 46
+      }
+    },
+    {
+      "id": "ch11-q04",
+      "marks": "2+2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch11-t03"
+      ],
+      "question": "<p>(a) What are isothermal and adiabatic processes?</p><p>(b) Derive the expression for the work done in an isothermal process.</p>",
+      "steps": [
+        "(a) An isothermal process is one in which the temperature of the system stays constant throughout; for an ideal gas $PV = \\text{constant}$.",
+        "An adiabatic process is one in which no heat is transferred between the system and the surroundings; for an ideal gas $PV^{\\gamma} = \\text{constant}$ and $\\Delta Q = 0$.",
+        "(b) The work done by the gas is $W = \\int_{V_1}^{V_2} P\\,dV$.",
+        "For an ideal gas $PV = \\mu RT$, so $P = \\frac{\\mu RT}{V}$.",
+        "Substituting: $W = \\mu RT\\int_{V_1}^{V_2}\\frac{dV}{V} = \\mu RT\\ln\\left(\\frac{V_2}{V_1}\\right)$."
+      ],
+      "finalAnswer": "<p>(a) Isothermal: $T$ constant, $PV = $ constant; adiabatic: no heat transfer, $PV^{\\gamma} = $ constant. (b) $W = \\mu RT\\ln\\left(\\frac{V_2}{V_1}\\right)$.</p>",
+      "boardTip": "Quote the constancy condition for each process, then do the integral with P = μRT/V and the limits V1, V2. Do not forget the logarithm.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "march",
+        "year": 2023,
+        "number": 4,
+        "part": "",
+        "page": 47,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 4,
+        "page": 47
+      }
+    },
+    {
+      "id": "ch11-q05",
+      "marks": "1+2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch11-t03"
+      ],
+      "question": "<p>(a) State the first law of thermodynamics.</p><p>(b) One mole of an ideal gas expands from volume $V_1$ to $V_2$ at constant temperature $T$. Derive an expression for the work done.</p>",
+      "steps": [
+        "(a) The heat supplied to a system equals the increase in its internal energy plus the work done by the system on its surroundings: $\\Delta Q = \\Delta U + \\Delta W$.",
+        "(b) For an isothermal process the temperature is constant, so the internal energy does not change: $\\Delta U = 0$.",
+        "Therefore $\\Delta Q = \\Delta W$, and the work done is $W = \\int_{V_1}^{V_2} P\\,dV$.",
+        "For one mole of an ideal gas, $PV = RT$, so $P = \\frac{RT}{V}$.",
+        "Substituting: $W = RT\\int_{V_1}^{V_2}\\frac{dV}{V} = RT\\ln\\left(\\frac{V_2}{V_1}\\right)$."
+      ],
+      "finalAnswer": "<p>$$\\Delta Q = \\Delta U + \\Delta W, \\qquad W = RT\\ln\\left(\\frac{V_2}{V_1}\\right)$$</p>",
+      "boardTip": "Explicitly say ΔU = 0 for an isothermal process before pulling T out of the integral. The limits V1 and V2 must appear in the integral.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 5,
+        "part": "",
+        "page": 47,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 5,
+        "page": 47
+      }
+    },
+    {
+      "id": "ch11-q11",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch11-t09"
+      ],
+      "question": "<p>The thermodynamic variable whose value is equal for two systems in thermal equilibrium is called ______.</p>",
+      "steps": [
+        "The zeroth law of thermodynamics states that if two systems are separately in thermal equilibrium with a third system, they are in thermal equilibrium with each other.",
+        "The property that is equal for systems in thermal equilibrium is temperature.",
+        "A thermometer uses this property to compare temperatures."
+      ],
+      "finalAnswer": "<p>Temperature.</p>",
+      "boardTip": "Link the answer to the zeroth law. Temperature is the quantity that decides the direction of heat flow.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "curated",
+        "year": 0,
+        "number": 6,
+        "part": "",
+        "page": 47,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 6,
+        "page": 47
+      }
+    },
+    {
+      "id": "ch11-q03",
+      "marks": "1+2+1",
+      "examTags": [
+        "June 2022"
+      ],
+      "topicIds": [
+        "ch11-t01"
+      ],
+      "question": "<p>Thermodynamic state variables are of two kinds, extensive and intensive.</p><p>(a) Which of the following is extensive? (i) Pressure (ii) Temperature (iii) Density (iv) Mass</p><p>(b) Explain the Carnot cycle.</p><p>(c) What is the difference between an isothermal and an adiabatic process?</p>",
+      "steps": [
+        "(a) An extensive variable depends on the amount of matter. Mass is extensive; pressure, temperature and density are intensive.",
+        "(b) The Carnot cycle is the reversible cycle of four operations: isothermal expansion at $T_1$, adiabatic expansion cooling to $T_2$, isothermal compression at $T_2$ and adiabatic compression back to $T_1$.",
+        "Heat $Q_1$ is taken from the source at $T_1$, heat $Q_2$ is rejected to the sink at $T_2$, and work $W = Q_1 - Q_2$ is delivered per cycle.",
+        "(c) In an isothermal process the temperature stays constant and heat is exchanged; in an adiabatic process no heat is exchanged and the temperature changes.",
+        "For an ideal gas, $PV = \\text{constant}$ for the isotherm and $PV^{\\gamma} = \\text{constant}$ for the adiabat."
+      ],
+      "finalAnswer": "<p>(a) Mass. (b) A four-step reversible cycle between $T_1$ and $T_2$. (c) Isothermal: $T$ constant, heat flows; adiabatic: no heat flow, $T$ changes.</p>",
+      "boardTip": "For (a), state the definition of an extensive variable before choosing. For (c), contrast both the heat exchange and the constancy of T.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "june",
+        "year": 2022,
+        "number": 7,
+        "part": "",
+        "page": 47,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 7,
+        "page": 47
+      }
+    },
+    {
+      "id": "ch11-q06",
+      "marks": "1+3+1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch11-t03"
+      ],
+      "question": "<p>(a) Write the equation of an isothermal process.</p><p>(b) Obtain an expression for the work done in an isothermal process.</p><p>(c) A Carnot engine operates between $398$ K and $293$ K. Find its efficiency.</p>",
+      "steps": [
+        "(a) For an isothermal process, $PV = \\text{constant}$ and also $PV = \\mu RT$.",
+        "(b) Work done is $W = \\int_{V_1}^{V_2} P\\,dV$ with $P = \\frac{\\mu RT}{V}$.",
+        "Since $T$ is constant, $W = \\mu RT\\ln\\left(\\frac{V_2}{V_1}\\right)$.",
+        "(c) The efficiency of a Carnot engine is $\\eta = 1 - \\frac{T_2}{T_1}$.",
+        "Substituting $T_1 = 398$ K and $T_2 = 293$ K: $\\eta = 1 - \\frac{293}{398} = 0.264$.",
+        "Therefore $\\eta \\approx 26.4\\%$."
+      ],
+      "finalAnswer": "<p>(a) $PV = \\text{constant}$. (b) $W = \\mu RT\\ln\\left(\\frac{V_2}{V_1}\\right)$. (c) $\\eta = 26.4\\%$.</p>",
+      "boardTip": "For the efficiency, use the absolute temperatures in kelvin and subtract from 1 in the correct order. A result above 100% means the temperatures were inverted.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 8,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 8,
+        "page": 48
+      }
+    },
+    {
+      "id": "ch11-q02",
+      "marks": "4",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch11-t01"
+      ],
+      "question": "<p>The Carnot engine is an ideal heat engine. Explain the Carnot cycle.</p>",
+      "steps": [
+        "The Carnot cycle is a reversible cycle of four operations performed on an ideal gas between a source at $T_1$ and a sink at $T_2$.",
+        "(1) Isothermal expansion: the gas absorbs $Q_1$ from the source at constant temperature $T_1$ and does work.",
+        "(2) Adiabatic expansion: no heat is exchanged; the gas does work at the cost of its internal energy and cools to $T_2$.",
+        "(3) Isothermal compression: the gas is compressed at constant temperature $T_2$, rejecting heat $Q_2$ to the sink.",
+        "(4) Adiabatic compression: the gas is compressed with no heat exchange and its temperature rises back to $T_1$.",
+        "The work done per cycle is the area enclosed by the cycle on the $P$&ndash;$V$ diagram, and the efficiency is $\\eta = 1 - \\frac{T_2}{T_1}$."
+      ],
+      "finalAnswer": "<p>A reversible cycle of isothermal expansion, adiabatic expansion, isothermal compression and adiabatic compression, with $\\eta = 1 - T_2/T_1$.</p>",
+      "boardTip": "Describe the four steps in order and say where heat is absorbed or rejected. Add the efficiency expression to complete a four-mark answer.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "september",
+        "year": 2021,
+        "number": 9,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 9,
+        "page": 48
+      }
+    },
+    {
+      "id": "ch11-q10",
+      "marks": "1+1",
+      "examTags": [],
+      "topicIds": [
+        "ch11-t09"
+      ],
+      "question": "<p>What is the difference between an isobaric process and an isochoric process?</p>",
+      "steps": [
+        "An isobaric process takes place at constant pressure: $P = \\text{constant}$.",
+        "In an isobaric process the gas may change volume, so work can be done: $W = P\\Delta V \\neq 0$.",
+        "An isochoric process takes place at constant volume: $V = \\text{constant}$.",
+        "In an isochoric process $\\Delta V = 0$, so the work done is zero, $W = P\\Delta V = 0$."
+      ],
+      "finalAnswer": "<p>Isobaric: pressure constant, work $W = P\\Delta V \\neq 0$. Isochoric: volume constant, work $W = 0$.</p>",
+      "boardTip": "Give the defining condition and the consequence for work for each process; the contrast is what earns both marks.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "curated",
+        "year": 0,
+        "number": 10,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 10,
+        "page": 48
+      }
+    },
+    {
+      "id": "ch11-q08",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch11-t08"
+      ],
+      "question": "<p>State the first law of thermodynamics.</p>",
+      "steps": [
+        "The first law states that the heat supplied to a system is used partly to increase its internal energy and partly to do work on the surroundings.",
+        "In symbols, $\\Delta Q = \\Delta U + \\Delta W$, where $\\Delta Q$ is the heat absorbed, $\\Delta U$ the change in internal energy and $\\Delta W$ the work done by the system.",
+        "It is the law of conservation of energy applied to thermal processes."
+      ],
+      "finalAnswer": "<p>$\\Delta Q = \\Delta U + \\Delta W$: the heat supplied to a system raises its internal energy and does external work.</p>",
+      "boardTip": "State both the words and the equation. Mention the sign convention: heat absorbed and work done by the system are positive.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 11,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 11,
+        "page": 48
+      }
+    },
+    {
+      "id": "ch11-q12",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch11-t03"
+      ],
+      "question": "<p>Derive an expression for the work done in an isothermal process.</p>",
+      "steps": [
+        "For a quasi-static process, $W = \\int_{V_1}^{V_2} P\\,dV$.",
+        "For an ideal gas, $P = \\frac{\\mu RT}{V}$. In an isothermal process $T$ is constant.",
+        "Therefore $W = \\mu RT\\int_{V_1}^{V_2}\\frac{dV}{V} = \\mu RT\\ln\\frac{V_2}{V_1}$.",
+        "Using Boyle's law, $\\frac{V_2}{V_1} = \\frac{P_1}{P_2}$, so the work can also be written $W = \\mu RT\\ln\\frac{P_1}{P_2}$."
+      ],
+      "finalAnswer": "<p>$$W = \\mu RT\\ln\\frac{V_2}{V_1} = \\mu RT\\ln\\frac{P_1}{P_2}$$</p>",
+      "boardTip": "Take T outside the integral because it is constant. The logarithm is natural (ln), not log base 10.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "curated",
+        "year": 0,
+        "number": 12,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 12,
+        "page": 48
+      }
+    },
+    {
+      "id": "ch11-q13",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch11-t04"
+      ],
+      "question": "<p>Draw the schematic diagram of a heat engine and explain its working.</p>",
+      "steps": [
+        "A heat engine has three parts: a hot source at temperature $T_1$, a working substance, and a cold sink at temperature $T_2$.",
+        "The working substance absorbs heat $Q_1$ from the source, does work $W$, and rejects heat $Q_2$ to the sink.",
+        "By conservation of energy, $Q_1 = W + Q_2$.",
+        "The efficiency is $\\eta = \\frac{W}{Q_1} = 1 - \\frac{Q_2}{Q_1}$."
+      ],
+      "finalAnswer": "<p>Source ($T_1$) → working substance → sink ($T_2$), with $Q_1 = W + Q_2$ and $\\eta = 1 - \\frac{Q_2}{Q_1}$.</p>",
+      "boardTip": "Draw three boxes (source, engine, sink) with arrows for Q1, W and Q2. Label the temperatures and state that Q1 = W + Q2.",
+      "figures": [],
+      "source": {
+        "chapter": 11,
+        "kind": "curated",
+        "year": 0,
+        "number": 13,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 11,
+        "question": 13,
+        "page": 48
+      }
+    }
+  ]
+}

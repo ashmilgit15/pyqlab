@@ -1,0 +1,440 @@
+{
+  "number": 12,
+  "title": "Kinetic Theory",
+  "blurb": "Equipartition of energy, the kinetic-theory proof that average kinetic energy tracks absolute temperature, and the pressure derivation — grouped by repeated topic, two to four questions each.",
+  "questions": [
+    {
+      "id": "ch12-q10",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch12-t04"
+      ],
+      "question": "<p>Write the perfect gas equation.</p>",
+      "steps": [
+        "For $\\mu$ moles of an ideal gas, the perfect gas equation is $PV = \\mu RT$.",
+        "With $N$ molecules and Boltzmann's constant, the same equation is written $PV = Nk_BT$.",
+        "Here $R = N_A k_B$, where $N_A$ is Avogadro's number.",
+        "This equation combines Boyle's law, Charles's law and Avogadro's law."
+      ],
+      "finalAnswer": "<p>$$PV = \\mu RT = Nk_BT$$</p>",
+      "boardTip": "Give both forms; the molecular form with k_B is what the kinetic-theory derivations use.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "curated",
+        "year": 0,
+        "number": 1,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 1,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q05",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch12-t02"
+      ],
+      "question": "<p>Using the kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is proportional to the absolute temperature of the gas.</p>",
+      "steps": [
+        "For an ideal gas, kinetic theory gives $PV = \\frac{1}{3}M\\overline{v^2}$, where $M$ is the total mass and $\\overline{v^2}$ is the mean square speed.",
+        "The ideal-gas equation is $PV = Nk_BT$, where $N$ is the number of molecules.",
+        "Equating the two expressions: $\\frac{1}{3}M\\overline{v^2} = Nk_BT$.",
+        "Since $M = Nm$, where $m$ is the mass of one molecule: $\\frac{1}{3}Nm\\overline{v^2} = Nk_BT$.",
+        "Divide by $N$ and rearrange: $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}k_BT$.",
+        "The left side is the average kinetic energy per molecule, so $\\overline{K} = \\frac{3}{2}k_BT \\propto T$."
+      ],
+      "finalAnswer": "<p>$$\\overline{K} = \\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}k_BT \\;\\propto\\; T$$</p>",
+      "boardTip": "Start from PV = ⅓Mv̄² and PV = NkBT and equate them. The step M = Nm is what converts total mass to per-molecule energy — show it.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "march",
+        "year": 2021,
+        "number": 2,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 2,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q09",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch12-t04"
+      ],
+      "question": "<p>Derive an expression for the pressure exerted by an ideal gas on the basis of kinetic theory.</p>",
+      "steps": [
+        "Consider $N$ molecules, each of mass $m$, in a cubical vessel of side $L$. One molecule has velocity components $v_x, v_y, v_z$.",
+        "When it hits a wall perpendicular to the $x$-axis, its $x$-component reverses. The momentum change is $2mv_x$; the time between two hits on the same wall is $\\frac{2L}{v_x}$.",
+        "The force exerted by this molecule is $\\frac{2mv_x}{2L/v_x} = \\frac{mv_x^2}{L}$.",
+        "Summing over all molecules: $F = \\frac{m}{L}\\sum v_x^2$.",
+        "Pressure is force per unit area: $P = \\frac{F}{L^2} = \\frac{m}{L^3}\\sum v_x^2 = \\frac{mN}{V}\\overline{v_x^2}$.",
+        "For an isotropic gas, $\\overline{v_x^2} = \\overline{v_y^2} = \\overline{v_z^2} = \\frac{1}{3}\\overline{v^2}$.",
+        "Therefore $P = \\frac{1}{3}\\frac{mN}{V}\\overline{v^2} = \\frac{1}{3}\\rho\\overline{v^2}$, where $\\rho$ is the density."
+      ],
+      "finalAnswer": "<p>$$P = \\frac{1}{3}\\frac{M}{V}\\overline{v^2} = \\frac{1}{3}\\rho\\overline{v^2}$$</p>",
+      "boardTip": "The momentum-change and collision-time steps are the derivation. State the isotropy assumption (all three directions equal) before replacing vx² by one-third of v².",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "curated",
+        "year": 0,
+        "number": 3,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 3,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q06",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch12-t02"
+      ],
+      "question": "<p>Using the kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is proportional to the absolute temperature of the gas.</p>",
+      "steps": [
+        "Kinetic theory gives the pressure of an ideal gas as $PV = \\frac{1}{3}M\\overline{v^2}$.",
+        "For one mole the ideal-gas equation is $PV = RT$, and for $N$ molecules it is $PV = Nk_BT$.",
+        "Writing $M = Nm$ and equating: $\\frac{1}{3}Nm\\overline{v^2} = Nk_BT$.",
+        "So $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}k_BT$, i.e. the average kinetic energy per molecule is $\\frac{3}{2}k_BT$.",
+        "Since $k_B$ is constant, the average kinetic energy is directly proportional to the absolute temperature $T$."
+      ],
+      "finalAnswer": "<p>Average kinetic energy per molecule $= \\frac{3}{2}k_BT \\propto T$.</p>",
+      "boardTip": "State both starting equations, then show the division by N. End by saying k_B is a constant, so the proportionality is to T itself.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 4,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 4,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q11",
+      "marks": "Unprinted",
+      "examTags": [
+        "2022 March"
+      ],
+      "topicIds": [
+        "ch12-t04"
+      ],
+      "question": "<p>The pressure exerted by a gas is $P = \\frac{1}{3}nm\\overline{v^2}$, where $n$ is the number density, $m$ the mass of a molecule and $\\overline{v^2}$ the mean square speed. Find the average kinetic energy of a molecule.</p>",
+      "steps": [
+        "Multiply the given expression by the volume $V$: $PV = \\frac{1}{3}Nm\\overline{v^2}$, where $N = nV$ is the total number of molecules.",
+        "For an ideal gas, $PV = NkT$.",
+        "Equating the two expressions: $\\frac{1}{3}Nm\\overline{v^2} = NkT$.",
+        "The average kinetic energy per molecule is $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}kT$."
+      ],
+      "finalAnswer": "<p>$$\\overline{K} = \\frac{3}{2}kT$$</p>",
+      "boardTip": "Multiply by V to convert number density n into the total number N. Then compare with PV = NkT and multiply by 3/2.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "march",
+        "year": 2022,
+        "number": 5,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 5,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q01",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch12-t01"
+      ],
+      "question": "<p>State the law of equipartition of energy.</p>",
+      "steps": [
+        "In thermal equilibrium, the total energy of a dynamical system is distributed equally among all its possible energy modes.",
+        "Each quadratic degree of freedom contributes an average energy of $\\frac{1}{2}k_BT$ per molecule, where $k_B$ is Boltzmann's constant and $T$ is the absolute temperature.",
+        "A monatomic gas has 3 translational degrees of freedom, so its average energy per molecule is $\\frac{3}{2}k_BT$.",
+        "A diatomic gas has 3 translational and 2 rotational degrees of freedom at ordinary temperatures, giving $\\frac{5}{2}k_BT$ per molecule."
+      ],
+      "finalAnswer": "<p>Each degree of freedom carries $\\frac{1}{2}k_BT$ on average; total energy per molecule $= \\frac{f}{2}k_BT$.</p>",
+      "boardTip": "Quote the ½kBT per degree of freedom explicitly, then apply it to the gas named in the question. Do not just say “energy is equally distributed”.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 6,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 6,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q07",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch12-t02"
+      ],
+      "question": "<p>The kinetic energy of a gas molecule is directly proportional to the ________ of the gas.</p>",
+      "steps": [
+        "From kinetic theory, the average kinetic energy of a molecule is $\\frac{1}{2}m\\overline{v^2} = \\frac{3}{2}k_BT$.",
+        "Here $T$ must be measured on the absolute (kelvin) scale.",
+        "Therefore the kinetic energy is directly proportional to the absolute temperature of the gas."
+      ],
+      "finalAnswer": "<p>Absolute temperature.</p>",
+      "boardTip": "The word “absolute” matters: the proportion holds for kelvin temperature, not for °C.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 7,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q12",
+      "marks": "Unprinted",
+      "examTags": [
+        "2023 March"
+      ],
+      "topicIds": [
+        "ch12-t01"
+      ],
+      "question": "<p>(a) State the law of equipartition of energy.</p><p>(b) A box contains equal numbers of hydrogen and oxygen molecules. If there is a fine hole on top, which gas will leak more rapidly? Why?</p><p>(c) When a gas is heated, its temperature increases. Explain this using the kinetic theory of gases.</p>",
+      "steps": [
+        "(a) In thermal equilibrium, the total energy of a dynamical system is equally distributed among all its degrees of freedom, with $\\frac{1}{2}kT$ per degree of freedom.",
+        "(b) The rms speed is $v_{rms} = \\sqrt{\\frac{3kT}{M}}$, so $v_{rms} \\propto \\frac{1}{\\sqrt{M}}$. Hydrogen has the smaller molar mass, so it moves faster and leaks more rapidly.",
+        "(c) The temperature of a gas is proportional to the average kinetic energy of its molecules. Heating increases this kinetic energy, so the molecules move faster and the temperature rises."
+      ],
+      "finalAnswer": "<p>(a) $\\frac{1}{2}kT$ per degree of freedom. (b) Hydrogen, because $v_{rms} \\propto 1/\\sqrt{M}$. (c) Heating increases the average molecular kinetic energy, hence the temperature.</p>",
+      "boardTip": "For the leak, compare molar masses and use v_rms ∝ 1/√M. For the heating part, link temperature to average kinetic energy, not to the total energy alone.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 8,
+        "page": 49
+      }
+    },
+    {
+      "id": "ch12-q04",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch12-t03"
+      ],
+      "question": "<p>Write short notes on: (a) the law of equipartition of energy, and (b) the mean free path.</p>",
+      "steps": [
+        "(a) In thermal equilibrium the total energy of a dynamical system is equally distributed among all possible energy modes, each quadratic mode having an average energy $\\frac{1}{2}k_BT$.",
+        "This gives $\\frac{f}{2}k_BT$ per molecule for $f$ degrees of freedom, and explains why $C_V = \\frac{f}{2}R$ and $C_P = C_V + R$.",
+        "(b) The mean free path is the average distance travelled by a gas molecule between two successive collisions.",
+        "For a gas of $n$ molecules per unit volume and molecular diameter $d$, $\\lambda = \\frac{1}{\\sqrt{2}\\,\\pi n d^2}$."
+      ],
+      "finalAnswer": "<p>(a) Energy is shared equally, $\\frac{1}{2}k_BT$ per degree of freedom. (b) Mean free path is the average distance between collisions, $\\lambda = \\frac{1}{\\sqrt{2}\\,\\pi n d^2}$.</p>",
+      "boardTip": "For the short notes give one definition plus one formula for each part. The √2 in the mean-free-path denominator comes from the relative motion of molecules.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 9,
+        "part": "",
+        "page": 50,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 9,
+        "page": 50
+      }
+    },
+    {
+      "id": "ch12-q13",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch12-t03"
+      ],
+      "question": "<p>According to the kinetic theory of gases, 'the collisions between gas molecules are elastic'. State whether this statement is true or false.</p>",
+      "steps": [
+        "The kinetic theory assumes that collisions between gas molecules are perfectly elastic.",
+        "In an elastic collision, kinetic energy is conserved; only the directions and speeds of the molecules change.",
+        "This assumption is consistent with the observed constancy of temperature in an isolated gas at equilibrium."
+      ],
+      "finalAnswer": "<p>True.</p>",
+      "boardTip": "Explain what 'elastic' means here: no loss of kinetic energy in a collision. This is one of the basic postulates of the kinetic theory.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "curated",
+        "year": 0,
+        "number": 10,
+        "part": "",
+        "page": 50,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 10,
+        "page": 50
+      }
+    },
+    {
+      "id": "ch12-q02",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch12-t01"
+      ],
+      "question": "<p>Write the $C_V$ and $C_P$ values of one mole of a diatomic gas.</p>",
+      "steps": [
+        "By equipartition, a diatomic molecule has 3 translational and 2 rotational degrees of freedom at ordinary temperatures, so $f = 5$.",
+        "The molar specific heat at constant volume is $C_V = \\frac{f}{2}R = \\frac{5}{2}R$.",
+        "The molar specific heat at constant pressure is $C_P = C_V + R = \\frac{7}{2}R$.",
+        "The ratio is $\\gamma = \\frac{C_P}{C_V} = \\frac{7}{5} = 1.4$."
+      ],
+      "finalAnswer": "<p>$C_V = \\frac{5}{2}R$, $C_P = \\frac{7}{2}R$, $\\gamma = 7/5$.</p>",
+      "boardTip": "Count the degrees of freedom first (f = 5), then use CV = fR/2 and CP = CV + R. Show γ as a check.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "march",
+        "year": 2024,
+        "number": 11,
+        "part": "",
+        "page": 50,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 11,
+        "page": 50
+      }
+    },
+    {
+      "id": "ch12-q08",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch12-t02"
+      ],
+      "question": "<p>Write the expression relating the average kinetic energy of a molecule to the absolute temperature of the gas.</p>",
+      "steps": [
+        "The average kinetic energy of one molecule of an ideal gas is $\\overline{K} = \\frac{1}{2}m\\overline{v^2}$.",
+        "Kinetic theory gives $\\overline{K} = \\frac{3}{2}k_BT$, where $k_B = 1.38 \\times 10^{-23}$ J K$^{-1}$.",
+        "For one mole, multiplying by Avogadro's number, the internal translational energy is $\\frac{3}{2}RT$."
+      ],
+      "finalAnswer": "<p>$$\\overline{K} = \\frac{3}{2}k_BT$$</p>",
+      "boardTip": "Quote the expression with k_B and add its value; the per-mole form 3RT/2 earns a bonus mark if asked.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "curated",
+        "year": 0,
+        "number": 12,
+        "part": "",
+        "page": 50,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 12,
+        "page": 50
+      }
+    },
+    {
+      "id": "ch12-q03",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch12-t01"
+      ],
+      "question": "<p>State the law of equipartition of energy.</p>",
+      "steps": [
+        "In thermal equilibrium, the total energy of a system is shared equally among all its degrees of freedom.",
+        "Each translational degree of freedom carries an average energy $\\frac{1}{2}k_BT$ per molecule.",
+        "For $f$ degrees of freedom the average energy per molecule is $\\frac{f}{2}k_BT$, and the internal energy of one mole is $\\frac{f}{2}RT$."
+      ],
+      "finalAnswer": "<p>In equilibrium the energy is shared equally, each degree of freedom carrying $\\frac{1}{2}k_BT$ per molecule.</p>",
+      "boardTip": "Two sentences are enough: equal sharing, and ½kBT per degree of freedom. Add f/2 RT for a one-mole gas if space allows.",
+      "figures": [],
+      "source": {
+        "chapter": 12,
+        "kind": "march",
+        "year": 2025,
+        "number": 13,
+        "part": "",
+        "page": 50,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 12,
+        "question": 13,
+        "page": 50
+      }
+    }
+  ]
+}

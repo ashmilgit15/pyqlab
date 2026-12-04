@@ -1,0 +1,3292 @@
+{
+  "number": 9,
+  "title": "Straight Lines",
+  "blurb": "Slope and collinearity, parallel and perpendicular lines, angle between lines, point-slope, intercept and normal forms, distance formulas, foot of perpendicular, and image of a point — 117 board questions from 2008 to 2026.",
+  "questions": [
+    {
+      "id": "m09-q001",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m09-t09"
+      ],
+      "question": "<p>The distance between the lines $3x + 4y = 7$ and $3x + 4y = 2$ is $k$. Find the value of $k$.</p>",
+      "steps": [
+        "Rewrite both parallel lines in standard form $Ax + By + C = 0$: $3x + 4y - 7 = 0$ and $3x + 4y - 2 = 0$, so $A = 3$, $B = 4$, $C_1 = -7$, and $C_2 = -2$.",
+        "Use the distance formula between parallel lines: $k = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}} = \\frac{|-7 - (-2)|}{\\sqrt{3^2 + 4^2}} = \\frac{5}{5} = 1$."
+      ],
+      "finalAnswer": "<p>$k = 1$</p>",
+      "boardTip": "Always move the constant term to the same side of the equation (or keep both on the RHS) before taking $|C_1 - C_2|$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2026,
+        "number": 1,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q002",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of a line through the point $(0, 2)$ making an angle $\\frac{2\\pi}{3}$ with the positive direction of the $x$-axis.</p>",
+      "steps": [
+        "Find the slope of the line: $m = \\tan\\left(\\frac{2\\pi}{3}\\right) = \\tan\\left(\\pi - \\frac{\\pi}{3}\\right) = -\\tan\\left(\\frac{\\pi}{3}\\right) = -\\sqrt{3}$.",
+        "Use point-slope form $y - y_1 = m(x - x_1)$ with $(x_1, y_1) = (0, 2)$: $y - 2 = -\\sqrt{3}(x - 0)$, which rearranges to $\\sqrt{3}x + y - 2 = 0$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{3}x + y - 2 = 0$ (or $y = -\\sqrt{3}x + 2$)</p>",
+      "boardTip": "Remember that $\\tan(2\\pi/3)$ lies in Quadrant II and is negative, whereas $\\tan(\\pi/3) = +\\sqrt{3}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2026,
+        "number": 1,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q003",
+      "marks": "4",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the perpendicular bisector of the line segment joining the points $A(2, 3)$ and $B(6, -5)$.</p>",
+      "steps": [
+        "Find the midpoint $M$ of $AB$: $M = \\left(\\frac{2 + 6}{2}, \\frac{3 + (-5)}{2}\\right) = (4, -1)$.",
+        "Find the slope of $AB$: $m_{AB} = \\frac{-5 - 3}{6 - 2} = \\frac{-8}{4} = -2$.",
+        "The perpendicular bisector has slope $m_{\\perp} = -\\frac{1}{m_{AB}} = \\frac{1}{2}$ and passes through $M(4, -1)$.",
+        "Using point-slope form: $y - (-1) = \\frac{1}{2}(x - 4) \\implies 2y + 2 = x - 4 \\implies x - 2y - 6 = 0$."
+      ],
+      "finalAnswer": "<p>$x - 2y - 6 = 0$</p>",
+      "boardTip": "Verify your final equation by substituting the midpoint $(4, -1)$ into $x - 2y - 6$: $4 - 2(-1) - 6 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2026,
+        "number": 2,
+        "part": "",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m09-t04"
+      ],
+      "question": "<p>The equation of $x$-axis is</p><ul><li>a) $x = k$</li><li>b) $x = 0$</li><li>c) $y = k$</li><li>d) $y = 0$</li></ul>",
+      "steps": [
+        "Every point lying on the $x$-axis has $y$-coordinate equal to $0$.",
+        "Therefore, the equation representing the $x$-axis is $y = 0$."
+      ],
+      "finalAnswer": "<p>d) $y = 0$</p>",
+      "boardTip": "Do not mix up the two axes: $y = 0$ is the $x$-axis, and $x = 0$ is the $y$-axis.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2025,
+        "number": 3,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q005",
+      "marks": "3",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line through $(2, 3)$ and perpendicular to the line through $(2, 5)$ and $(-3, 6)$.</p>",
+      "steps": [
+        "Find the slope of the line joining $(2, 5)$ and $(-3, 6)$: $m_1 = \\frac{6 - 5}{-3 - 2} = \\frac{1}{-5} = -\\frac{1}{5}$.",
+        "The required perpendicular line has slope $m_2 = -\\frac{1}{m_1} = 5$.",
+        "Using point-slope form through $(2, 3)$: $y - 3 = 5(x - 2) \\implies y - 3 = 5x - 10 \\implies 5x - y - 7 = 0$."
+      ],
+      "finalAnswer": "<p>$5x - y - 7 = 0$</p>",
+      "boardTip": "Check that the product of slopes is $(-1/5) \\times 5 = -1$ and that $(2, 3)$ satisfies $5(2) - 3 - 7 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2025,
+        "number": 3,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m09-t08"
+      ],
+      "question": "<p>Find the distance of the point $(2, -1)$ from the line $4x - 3y - 1 = 0$.</p>",
+      "steps": [
+        "Identify $A = 4$, $B = -3$, $C = -1$ and $(x_1, y_1) = (2, -1)$.",
+        "Apply the point-to-line distance formula: $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}} = \\frac{|4(2) - 3(-1) - 1|}{\\sqrt{4^2 + (-3)^2}} = \\frac{|8 + 3 - 1|}{\\sqrt{16 + 9}} = \\frac{10}{5} = 2$."
+      ],
+      "finalAnswer": "<p>$2$ units</p>",
+      "boardTip": "Keep the absolute value bars in the numerator and watch the sign of $-3(-1) = +3$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2025,
+        "number": 3,
+        "part": "iii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q007",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Consider the line $L_1: 3x - 4y + 12 = 0$ and a point $A(2, -3)$. Find the equation of the line passing through $A$ and parallel to the given line $L_1$.</p>",
+      "steps": [
+        "Any line parallel to $3x - 4y + 12 = 0$ has the same $x$ and $y$ coefficients: $3x - 4y + k = 0$ (or slope $m = \\frac{3}{4}$).",
+        "Substitute $A(2, -3)$: $3(2) - 4(-3) + k = 0 \\implies 6 + 12 + k = 0 \\implies k = -18$.",
+        "Hence the parallel line is $3x - 4y - 18 = 0$."
+      ],
+      "finalAnswer": "<p>$3x - 4y - 18 = 0$</p>",
+      "boardTip": "Using the template $Ax + By + k = 0$ for a parallel line avoids fraction arithmetic.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 4,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q008",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m09-t08"
+      ],
+      "question": "<p>Consider the line $L_1: 3x - 4y + 12 = 0$. Find the distance from the origin to the given line $L_1$.</p>",
+      "steps": [
+        "Substitute $(x_1, y_1) = (0, 0)$ into the distance formula for $3x - 4y + 12 = 0$.",
+        "$d = \\frac{|3(0) - 4(0) + 12|}{\\sqrt{3^2 + (-4)^2}} = \\frac{12}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{12}{5}$ units</p>",
+      "boardTip": "The distance of $Ax + By + C = 0$ from the origin is simply $\\frac{|C|}{\\sqrt{A^2 + B^2}}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 4,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q009",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>The vertices of $\\Delta PQR$ are $P(1, 0)$, $Q(5, 4)$ and $R(-1, 4)$. Find the equation of the line representing the side $PQ$.</p>",
+      "steps": [
+        "Find the slope of $PQ$ using $P(1, 0)$ and $Q(5, 4)$: $m_{PQ} = \\frac{4 - 0}{5 - 1} = \\frac{4}{4} = 1$.",
+        "Use point-slope form through $P(1, 0)$: $y - 0 = 1(x - 1) \\implies x - y - 1 = 0$."
+      ],
+      "finalAnswer": "<p>$x - y - 1 = 0$</p>",
+      "boardTip": "Always check both endpoints $P(1, 0)$ and $Q(5, 4)$ in your final equation: $1 - 0 - 1 = 0$ and $5 - 4 - 1 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 5,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q010",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>The vertices of $\\Delta PQR$ are $P(1, 0)$, $Q(5, 4)$ and $R(-1, 4)$. Find the equation of the line through $R$ and perpendicular to the side $PQ$.</p>",
+      "steps": [
+        "From $P(1, 0)$ and $Q(5, 4)$, the slope of side $PQ$ is $m_{PQ} = \\frac{4 - 0}{5 - 1} = 1$.",
+        "A line perpendicular to $PQ$ has slope $m = -\\frac{1}{1} = -1$.",
+        "Using point-slope form through $R(-1, 4)$: $y - 4 = -1(x - (-1)) \\implies y - 4 = -x - 1 \\implies x + y - 3 = 0$."
+      ],
+      "finalAnswer": "<p>$x + y - 3 = 0$</p>",
+      "boardTip": "A line through a vertex perpendicular to the opposite side is the altitude from $R$ to $PQ$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2024,
+        "number": 5,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q011",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Consider the triangle given in the following figure. Find the slope of the line joining the points $A(2, 0)$ and $B(0, 2)$.</p>",
+      "steps": [
+        "Read the coordinates from the diagram: $A = (2, 0)$ and $B = (0, 2)$.",
+        "Apply the slope formula: $m_{AB} = \\frac{y_2 - y_1}{x_2 - x_1} = \\frac{2 - 0}{0 - 2} = \\frac{2}{-2} = -1$."
+      ],
+      "finalAnswer": "<p>$-1$</p>",
+      "boardTip": "Be consistent with point order in $\\frac{y_2 - y_1}{x_2 - x_1}$ so you do not flip the sign.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-imp2023-q06-triangle.png",
+          "placement": "question",
+          "alt": "Triangle with vertices P = (2, 3), B = (0, 2), and A = (2, 0), showing dashed altitude PC perpendicular to AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 6,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q012",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m09-t04"
+      ],
+      "question": "<p>Consider the triangle given in the following figure with $A = (2, 0)$ and $B = (0, 2)$. Write the equation of the line passing through $A$ and $B$.</p>",
+      "steps": [
+        "The line meets the $x$-axis at $A(2, 0)$ and the $y$-axis at $B(0, 2)$, so its intercepts are $a = 2$ and $b = 2$.",
+        "By intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$, we get $\\frac{x}{2} + \\frac{y}{2} = 1 \\implies x + y - 2 = 0$."
+      ],
+      "finalAnswer": "<p>$x + y - 2 = 0$</p>",
+      "boardTip": "When the given points lie on the two axes, intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$ gives the equation in one step.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-imp2023-q06-triangle.png",
+          "placement": "question",
+          "alt": "Triangle with vertices P = (2, 3), B = (0, 2), and A = (2, 0), showing dashed altitude PC perpendicular to AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 6,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q013",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>Consider the triangle given in the following figure with $P = (2, 3)$, $B = (0, 2)$, and $A = (2, 0)$. Find the equation of the line through $P$ and perpendicular to $AB$.</p>",
+      "steps": [
+        "The slope of $AB$ joining $A(2, 0)$ and $B(0, 2)$ is $m_{AB} = \\frac{2 - 0}{0 - 2} = -1$.",
+        "Hence the perpendicular line $PC$ has slope $m = -\\frac{1}{-1} = 1$.",
+        "Passing through $P(2, 3)$, its equation is $y - 3 = 1(x - 2) \\implies x - y + 1 = 0$."
+      ],
+      "finalAnswer": "<p>$x - y + 1 = 0$</p>",
+      "boardTip": "Note that the source paper printed part (iii) with a duplicate label “ii)”.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-imp2023-q06-triangle.png",
+          "placement": "question",
+          "alt": "Triangle with vertices P = (2, 3), B = (0, 2), and A = (2, 0), showing dashed altitude PC perpendicular to AB.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 6,
+        "part": "iii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q014",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of a line passing through the point $(-4, 3)$ with slope $\\frac{1}{2}$.</p>",
+      "steps": [
+        "Substitute $(x_1, y_1) = (-4, 3)$ and $m = \\frac{1}{2}$ into $y - y_1 = m(x - x_1)$.",
+        "$y - 3 = \\frac{1}{2}(x + 4) \\implies 2y - 6 = x + 4 \\implies x - 2y + 10 = 0$."
+      ],
+      "finalAnswer": "<p>$x - 2y + 10 = 0$</p>",
+      "boardTip": "Multiply through by the denominator $2$ right away to clear fractions cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2023,
+        "number": 7,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q015",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Write the equation of the line passing through the points $(1, -1)$ and $(3, 5)$.</p>",
+      "steps": [
+        "Find the slope: $m = \\frac{5 - (-1)}{3 - 1} = \\frac{6}{2} = 3$.",
+        "Use point-slope form through $(1, -1)$: $y - (-1) = 3(x - 1) \\implies y + 1 = 3x - 3 \\implies 3x - y - 4 = 0$."
+      ],
+      "finalAnswer": "<p>$3x - y - 4 = 0$</p>",
+      "boardTip": "Check with the second point $(3, 5)$: $3(3) - 5 - 4 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2023,
+        "number": 7,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q016",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Find the angle between the lines $x - 2y + 10 = 0$ (from part i) and $3x - y - 4 = 0$ (from part ii).</p>",
+      "steps": [
+        "The two slopes are $m_1 = \\frac{1}{2}$ and $m_2 = 3$.",
+        "Use $\\tan\\theta = \\left|\\frac{m_2 - m_1}{1 + m_1 m_2}\\right| = \\left|\\frac{3 - \\frac{1}{2}}{1 + \\frac{3}{2}}\\right| = \\left|\\frac{\\frac{5}{2}}{\\frac{5}{2}}\\right| = 1$.",
+        "Since $\\tan\\theta = 1$ and $\\theta$ is acute, $\\theta = 45^\\circ$ (or $\\frac{\\pi}{4}$)."
+      ],
+      "finalAnswer": "<p>$45^\\circ$ (or $\\frac{\\pi}{4}$ radians)</p>",
+      "boardTip": "The angle between two lines is always reported as the acute angle $\\theta \\in [0^\\circ, 90^\\circ]$ using the modulus.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2023,
+        "number": 7,
+        "part": "iii",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q017",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>A straight line makes an angle $45^\\circ$ with the positive direction of the $x$-axis and passes through the point $(1, 2)$. Write the slope of the line.</p>",
+      "steps": [
+        "The slope of a line with inclination $\\theta$ is $m = \\tan\\theta$.",
+        "Here $\\theta = 45^\\circ$, so $m = \\tan 45^\\circ = 1$."
+      ],
+      "finalAnswer": "<p>$m = 1$</p>",
+      "boardTip": "Remember standard tangent values: $\\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, $\\tan 45^\\circ = 1$, $\\tan 60^\\circ = \\sqrt{3}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 8,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q018",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>A straight line makes an angle $45^\\circ$ with the positive direction of the $x$-axis and passes through $(1, 2)$. Write the equation of the straight line.</p>",
+      "steps": [
+        "From part (a), the slope is $m = \\tan 45^\\circ = 1$ and the point is $(1, 2)$.",
+        "Using $y - y_1 = m(x - x_1)$: $y - 2 = 1(x - 1) \\implies x - y + 1 = 0$."
+      ],
+      "finalAnswer": "<p>$x - y + 1 = 0$</p>",
+      "boardTip": "Keep the equation in standard $Ax + By + C = 0$ form with positive $A$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 8,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q019",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Given the equation of a line is $x - 2y + 3 = 0$, find the $x$-intercept and slope of the line.</p>",
+      "steps": [
+        "To find the $x$-intercept, put $y = 0$: $x + 3 = 0 \\implies x = -3$.",
+        "Rewrite in slope-intercept form $y = mx + c$: $2y = x + 3 \\implies y = \\frac{1}{2}x + \\frac{3}{2}$, so the slope is $m = \\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$x$-intercept $= -3$, slope $= \\frac{1}{2}$</p>",
+      "boardTip": "In $Ax + By + C = 0$, slope is $-\\frac{A}{B}$ and $x$-intercept is $-\\frac{C}{A}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 9,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q020",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "m09-t08"
+      ],
+      "question": "<p>Find the distance of the point $(1, 3)$ from the line $x - 2y + 3 = 0$.</p>",
+      "steps": [
+        "Here $A = 1$, $B = -2$, $C = 3$ and $(x_1, y_1) = (1, 3)$.",
+        "$d = \\frac{|1(1) - 2(3) + 3|}{\\sqrt{1^2 + (-2)^2}} = \\frac{|1 - 6 + 3|}{\\sqrt{1 + 4}} = \\frac{|-2|}{\\sqrt{5}} = \\frac{2}{\\sqrt{5}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{2}{\\sqrt{5}}$ (or $\\frac{2\\sqrt{5}}{5}$) units</p>",
+      "boardTip": "Both $\\frac{2}{\\sqrt{5}}$ and rationalized $\\frac{2\\sqrt{5}}{5}$ are accepted; state the units clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 9,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q021",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Find the angle between the lines $y - \\sqrt{3}x - 5 = 0$ and $\\sqrt{3}y - x + 6 = 0$.</p>",
+      "steps": [
+        "Rewrite both lines in $y = mx + c$ form to read their slopes: $y = \\sqrt{3}x + 5 \\implies m_1 = \\sqrt{3}$, and $y = \\frac{1}{\\sqrt{3}}x - 2\\sqrt{3} \\implies m_2 = \\frac{1}{\\sqrt{3}}$.",
+        "Apply the angle formula: $\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right| = \\left|\\frac{\\sqrt{3} - \\frac{1}{\\sqrt{3}}}{1 + \\sqrt{3}\\cdot\\frac{1}{\\sqrt{3}}}\\right| = \\frac{\\frac{2}{\\sqrt{3}}}{2} = \\frac{1}{\\sqrt{3}}$.",
+        "Therefore, the acute angle is $\\theta = 30^\\circ$ (or $\\frac{\\pi}{6}$); the obtuse angle is $150^\\circ$."
+      ],
+      "finalAnswer": "<p>$30^\\circ$ (or $\\frac{\\pi}{6}$ radians)</p>",
+      "boardTip": "Notice the inclinations are $60^\\circ$ and $30^\\circ$, so their difference is immediately $30^\\circ$!",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2022,
+        "number": 10,
+        "part": "",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q022",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Find the slope of the line $x - 7y + 5 = 0$.</p>",
+      "steps": [
+        "Compare $x - 7y + 5 = 0$ with $Ax + By + C = 0$, giving $A = 1$ and $B = -7$.",
+        "The slope is $m = -\\frac{A}{B} = -\\frac{1}{-7} = \\frac{1}{7}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{7}$</p>",
+      "boardTip": "Watch the double negative in $-\\frac{1}{-7} = +\\frac{1}{7}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2022,
+        "number": 11,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q023",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line perpendicular to $x - 7y + 5 = 0$ having $x$-intercept $3$.</p>",
+      "steps": [
+        "The slope of $x - 7y + 5 = 0$ is $m_1 = \\frac{1}{7}$, so the perpendicular line has slope $m_2 = -7$.",
+        "Since its $x$-intercept is $3$, the line passes through $(3, 0)$.",
+        "Using point-slope form: $y - 0 = -7(x - 3) \\implies 7x + y - 21 = 0$."
+      ],
+      "finalAnswer": "<p>$7x + y - 21 = 0$</p>",
+      "boardTip": "An $x$-intercept of $3$ means the point $(3, 0)$ lies on the line — do not confuse it with $(0, 3)$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2022,
+        "number": 11,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q024",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Find the $x$ and $y$ intercepts of the line $3x - 4y + 10 = 0$.</p>",
+      "steps": [
+        "For the $x$-intercept, set $y = 0$: $3x + 10 = 0 \\implies x = -\\frac{10}{3}$.",
+        "For the $y$-intercept, set $x = 0$: $-4y + 10 = 0 \\implies y = \\frac{10}{4} = \\frac{5}{2}$."
+      ],
+      "finalAnswer": "<p>$x$-intercept $= -\\frac{10}{3}$, $y$-intercept $= \\frac{5}{2}$</p>",
+      "boardTip": "Always reduce fractions like $\\frac{10}{4}$ to lowest terms ($\\frac{5}{2}$).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 12,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q025",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m09-t04"
+      ],
+      "question": "<p>Express the line $3x - 4y + 10 = 0$ in intercept form.</p>",
+      "steps": [
+        "Move the constant to the right-hand side: $3x - 4y = -10$.",
+        "Divide every term by $-10$: $\\frac{3x}{-10} + \\frac{-4y}{-10} = 1 \\implies \\frac{x}{-\\frac{10}{3}} + \\frac{y}{\\frac{5}{2}} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x}{-\\frac{10}{3}} + \\frac{y}{\\frac{5}{2}} = 1$</p>",
+      "boardTip": "Intercept form requires a $+$ sign between the two fractions and $+1$ on the right-hand side.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 12,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q026",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Find the value of $x$ for which the points $(x, -1)$, $(2, 1)$ and $(4, 5)$ are collinear.</p>",
+      "steps": [
+        "Three points $A(x, -1)$, $B(2, 1)$, and $C(4, 5)$ are collinear if the slope of $AB$ equals the slope of $BC$.",
+        "Compute $m_{BC} = \\frac{5 - 1}{4 - 2} = \\frac{4}{2} = 2$ and $m_{AB} = \\frac{1 - (-1)}{2 - x} = \\frac{2}{2 - x}$.",
+        "Equate the slopes: $\\frac{2}{2 - x} = 2 \\implies 2 - x = 1 \\implies x = 1$."
+      ],
+      "finalAnswer": "<p>$x = 1$</p>",
+      "boardTip": "Check collinearity quickly: $(1, -1) \\to (2, 1) \\to (4, 5)$ all satisfy $y = 2x - 3$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 13,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q027",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through the point $(-2, 3)$ with slope $-4$.</p>",
+      "steps": [
+        "Use point-slope form $y - y_1 = m(x - x_1)$ with $(x_1, y_1) = (-2, 3)$ and $m = -4$.",
+        "$y - 3 = -4(x + 2) \\implies y - 3 = -4x - 8 \\implies 4x + y + 5 = 0$."
+      ],
+      "finalAnswer": "<p>$4x + y + 5 = 0$</p>",
+      "boardTip": "Double-check by substituting $(-2, 3)$: $4(-2) + 3 + 5 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 13,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q028",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Consider the line $2x + 3y - 6 = 0$. Find its slope.</p>",
+      "steps": [
+        "Rewrite $2x + 3y - 6 = 0$ in slope-intercept form: $3y = -2x + 6 \\implies y = -\\frac{2}{3}x + 2$.",
+        "Comparing with $y = mx + c$, the slope is $m = -\\frac{2}{3}$."
+      ],
+      "finalAnswer": "<p>$m = -\\frac{2}{3}$</p>",
+      "boardTip": "Remember to divide every term by the coefficient of $y$ when isolating $y$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2021,
+        "number": 14,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q029",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Consider the line $2x + 3y - 6 = 0$. Find its $y$-intercept.</p>",
+      "steps": [
+        "Set $x = 0$ in $2x + 3y - 6 = 0$: $3y - 6 = 0$.",
+        "Solve for $y$: $y = 2$. Hence the $y$-intercept is $2$."
+      ],
+      "finalAnswer": "<p>$y$-intercept $= 2$</p>",
+      "boardTip": "From $y = -\\frac{2}{3}x + 2$, you can read both slope $-\\frac{2}{3}$ and $y$-intercept $2$ immediately.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2021,
+        "number": 14,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q030",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line perpendicular to the line $x - 7y + 5 = 0$ and passing through $(2, -3)$.</p>",
+      "steps": [
+        "The slope of $x - 7y + 5 = 0$ is $m_1 = \\frac{1}{7}$, so the perpendicular line has slope $m_2 = -7$.",
+        "Use point-slope form through $(2, -3)$: $y - (-3) = -7(x - 2) \\implies y + 3 = -7x + 14$.",
+        "Rearranging gives $7x + y - 11 = 0$."
+      ],
+      "finalAnswer": "<p>$7x + y - 11 = 0$</p>",
+      "boardTip": "Shortcut: a line perpendicular to $Ax + By + C = 0$ has the form $Bx - Ay + k = 0$, i.e. $7x + y + k = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2021,
+        "number": 15,
+        "part": "",
+        "page": 2,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q031",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "m09-t05"
+      ],
+      "question": "<p>Consider the circle $x^2 + y^2 = 1$ given in the figure. Let $OP$ make an angle $30^\\circ$ with the $x$-axis. Find the equation of the tangent line to the circle passing through the point $P$.</p>",
+      "steps": [
+        "Since the unit circle $x^2 + y^2 = 1$ has radius $1$ and $OP$ makes $30^\\circ$ with the positive $x$-axis, the tangent at $P$ is perpendicular to $OP$.",
+        "Thus the normal from the origin to the tangent line has length $p = 1$ and angle $\\omega = 30^\\circ$.",
+        "Using normal form $x\\cos\\omega + y\\sin\\omega = p$: $x\\cos 30^\\circ + y\\sin 30^\\circ = 1 \\implies \\frac{\\sqrt{3}}{2}x + \\frac{1}{2}y = 1 \\implies \\sqrt{3}x + y - 2 = 0$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{3}x + y - 2 = 0$</p>",
+      "boardTip": "Normal form $x\\cos\\omega + y\\sin\\omega = p$ gives the tangent to $x^2 + y^2 = r^2$ in one line because the radius is perpendicular to the tangent.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-imp2020-q16-circle.png",
+          "placement": "question",
+          "alt": "Unit circle centred at O with radius OP making 30 degrees with the positive x-axis and a tangent line at P.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 16,
+        "part": "i",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q032",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "m09-t04"
+      ],
+      "question": "<p>For the tangent line $\\sqrt{3}x + y - 2 = 0$ to the circle $x^2 + y^2 = 1$ at $P$ (making $30^\\circ$ with the $x$-axis), find the $x$-intercept and $y$-intercept made by the line.</p>",
+      "steps": [
+        "Put $y = 0$ in $\\sqrt{3}x + y = 2$: $\\sqrt{3}x = 2 \\implies x = \\frac{2}{\\sqrt{3}}$.",
+        "Put $x = 0$ in $\\sqrt{3}x + y = 2$: $y = 2$."
+      ],
+      "finalAnswer": "<p>$x$-intercept $= \\frac{2}{\\sqrt{3}}$, $y$-intercept $= 2$</p>",
+      "boardTip": "Notice $\\frac{x}{2/\\sqrt{3}} + \\frac{y}{2} = 1$ matches the first-quadrant tangent drawn in the figure.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-imp2020-q16-circle.png",
+          "placement": "question",
+          "alt": "Unit circle centred at O with radius OP making 30 degrees with the positive x-axis and a tangent line at P.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 16,
+        "part": "ii",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q033",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "m09-t05"
+      ],
+      "question": "<p>Consider the circle $x^2 + y^2 = 1$ with tangent $\\sqrt{3}x + y - 2 = 0$ at $P$. Find the equation of the other tangent to the circle parallel to the first one.</p>",
+      "steps": [
+        "The other parallel tangent lies at the diametrically opposite point $P'$ where the outward normal angle is $\\omega = 30^\\circ + 180^\\circ = 210^\\circ$ and $p = 1$ (equivalently, parallel line $\\sqrt{3}x + y = c$ at distance $1$ from the origin).",
+        "With $\\frac{|c|}{\\sqrt{(\\sqrt{3})^2 + 1^2}} = 1 \\implies |c| = 2$, taking the opposite sign $c = -2$ gives $\\sqrt{3}x + y + 2 = 0$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{3}x + y + 2 = 0$</p>",
+      "boardTip": "Parallel tangents to $x^2 + y^2 = r^2$ simply flip the sign of the constant term: $\\sqrt{3}x + y = \\pm 2$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-imp2020-q16-circle.png",
+          "placement": "question",
+          "alt": "Unit circle centred at O with radius OP making 30 degrees with the positive x-axis and a tangent line at P.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 16,
+        "part": "iii",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q034",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Consider the following diagram showing $A = (2, 3)$ and $B = (4, 1)$. Find the equation of a line passing through the midpoint of $AB$ and perpendicular to $AB$.</p>",
+      "steps": [
+        "Find the midpoint $M$ of $AB$: $M = \\left(\\frac{2 + 4}{2}, \\frac{3 + 1}{2}\\right) = (3, 2)$.",
+        "Find the slope of $AB$: $m_{AB} = \\frac{1 - 3}{4 - 2} = \\frac{-2}{2} = -1$, so the perpendicular slope is $m_{\\perp} = 1$.",
+        "Equation through $(3, 2)$ with slope $1$: $y - 2 = 1(x - 3) \\implies x - y - 1 = 0$."
+      ],
+      "finalAnswer": "<p>$x - y - 1 = 0$</p>",
+      "boardTip": "This line is the perpendicular bisector of segment $AB$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-march2020-q17-segment.png",
+          "placement": "question",
+          "alt": "First-quadrant XY plane showing line segment AB joining A = (2, 3) and B = (4, 1).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2020,
+        "number": 17,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q035",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>For $A = (2, 3)$ and $B = (4, 1)$ in the diagram, find a point $C$ on the $x$-axis which is equidistant from $A$ and $B$.</p>",
+      "steps": [
+        "Every point equidistant from $A$ and $B$ lies on the perpendicular bisector $x - y - 1 = 0$ (or equate $AC^2 = BC^2$ for $C(x, 0)$).",
+        "Since $C$ lies on the $x$-axis, put $y = 0$: $x - 0 - 1 = 0 \\implies x = 1$. Thus $C = (1, 0)$."
+      ],
+      "finalAnswer": "<p>$C = (1, 0)$</p>",
+      "boardTip": "Verify directly: $AC^2 = (2-1)^2 + (3-0)^2 = 10$ and $BC^2 = (4-1)^2 + (1-0)^2 = 10$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-march2020-q17-segment.png",
+          "placement": "question",
+          "alt": "First-quadrant XY plane showing line segment AB joining A = (2, 3) and B = (4, 1).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2020,
+        "number": 17,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q036",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>Using $A = (2, 3)$, $B = (4, 1)$, and $C = (1, 0)$ from the diagram, find the area of $\\Delta ABC$.</p>",
+      "steps": [
+        "Use the determinant / shoelace area formula $\\text{Area} = \\frac{1}{2}|x_1(y_2 - y_3) + x_2(y_3 - y_1) + x_3(y_1 - y_2)|$.",
+        "$\\text{Area} = \\frac{1}{2}|2(1 - 0) + 4(0 - 3) + 1(3 - 1)| = \\frac{1}{2}|2 - 12 + 2| = \\frac{8}{2} = 4$."
+      ],
+      "finalAnswer": "<p>$4$ square units</p>",
+      "boardTip": "Alternatively, base $AB = \\sqrt{(4-2)^2 + (1-3)^2} = 2\\sqrt{2}$ and altitude $CM = \\sqrt{(3-1)^2 + (2-0)^2} = 2\\sqrt{2}$, giving $\\frac{1}{2}(2\\sqrt{2})(2\\sqrt{2}) = 4$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-march2020-q17-segment.png",
+          "placement": "question",
+          "alt": "First-quadrant XY plane showing line segment AB joining A = (2, 3) and B = (4, 1).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2020,
+        "number": 17,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q037",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>The slope of the line through the points $(2, 5)$ and $(-3, 6)$ is ……….</p>",
+      "steps": [
+        "Apply the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$ to $(2, 5)$ and $(-3, 6)$.",
+        "$m = \\frac{6 - 5}{-3 - 2} = \\frac{1}{-5} = -\\frac{1}{5}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{5}$</p>",
+      "boardTip": "Keep the negative sign clean: $\\frac{1}{-5} = -\\frac{1}{5}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 18,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q038",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through the point $(-3, 5)$ and perpendicular to the line through the points $(2, 5)$ and $(-3, 6)$.</p>",
+      "steps": [
+        "From part (a), the slope of the line through $(2, 5)$ and $(-3, 6)$ is $m_1 = -\\frac{1}{5}$.",
+        "The perpendicular line has slope $m_2 = -\\frac{1}{m_1} = 5$.",
+        "Using point-slope form through $(-3, 5)$: $y - 5 = 5(x + 3) \\implies 5x - y + 20 = 0$."
+      ],
+      "finalAnswer": "<p>$5x - y + 20 = 0$</p>",
+      "boardTip": "Check $(-3, 5)$ in $5x - y + 20$: $5(-3) - 5 + 20 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 18,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q039",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>If $A, B, C$ are in arithmetic progression, then the straight line $Ax + By + C = 0$ always passes through the point</p><ul><li>i) $(1, -2)$</li><li>ii) $(2, -1)$</li><li>iii) $(0, 0)$</li><li>iv) $(1, 2)$</li></ul>",
+      "steps": [
+        "Since $A, B, C$ are in arithmetic progression, $2B = A + C$, which rearranges to $A(1) + B(-2) + C = 0$.",
+        "Comparing with $Ax + By + C = 0$, the point $(x, y) = (1, -2)$ always satisfies the line for every such $A, B, C$."
+      ],
+      "finalAnswer": "<p>i) $(1, -2)$</p>",
+      "boardTip": "Write the A.P. condition $A - 2B + C = 0$ directly beneath $Ax + By + C = 0$ to read off $(1, -2)$ at a glance.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 18,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q040",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Consider the straight line $3x - 4y - 16 = 0$. Find the slope of the line.</p>",
+      "steps": [
+        "Compare $3x - 4y - 16 = 0$ with $Ax + By + C = 0$: $A = 3$, $B = -4$.",
+        "The slope is $m = -\\frac{A}{B} = -\\frac{3}{-4} = \\frac{3}{4}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{4}$</p>",
+      "boardTip": "Alternatively, rewrite as $y = \\frac{3}{4}x - 4$ and read the coefficient of $x$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 19,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q041",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>The slope of a line which is perpendicular to $3x - 4y - 16 = 0$ is ……….</p>",
+      "steps": [
+        "From part (a), the slope of $3x - 4y - 16 = 0$ is $m_1 = \\frac{3}{4}$.",
+        "For perpendicular lines $m_1 m_2 = -1$, so $m_2 = -\\frac{1}{3/4} = -\\frac{4}{3}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{4}{3}$</p>",
+      "boardTip": "Negative reciprocal: flip numerator/denominator and negate the sign.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 19,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q042",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through $(-1, 3)$ and perpendicular to the line $3x - 4y - 16 = 0$.</p>",
+      "steps": [
+        "Using slope $m_2 = -\\frac{4}{3}$ and point $(-1, 3)$: $y - 3 = -\\frac{4}{3}(x + 1)$.",
+        "Multiply by $3$: $3y - 9 = -4x - 4 \\implies 4x + 3y - 5 = 0$."
+      ],
+      "finalAnswer": "<p>$4x + 3y - 5 = 0$</p>",
+      "boardTip": "Check: $4(-1) + 3(3) - 5 = -4 + 9 - 5 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 19,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q043",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m09-t07"
+      ],
+      "question": "<p>Find the coordinates of the foot of the perpendicular from the point $(-1, 3)$ to the line $3x - 4y - 16 = 0$.</p>",
+      "steps": [
+        "Using the foot-of-perpendicular formula $\\frac{x - x_0}{A} = \\frac{y - y_0}{B} = -\\frac{Ax_0 + By_0 + C}{A^2 + B^2}$ with $(x_0, y_0) = (-1, 3)$ and $3x - 4y - 16 = 0$:",
+        "$\\frac{x + 1}{3} = \\frac{y - 3}{-4} = -\\frac{3(-1) - 4(3) - 16}{3^2 + (-4)^2} = -\\frac{-31}{25} = \\frac{31}{25}$.",
+        "Hence $x = -1 + \\frac{93}{25} = \\frac{68}{25}$ and $y = 3 - \\frac{124}{25} = -\\frac{49}{25}$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{68}{25}, -\\frac{49}{25}\\right)$</p>",
+      "boardTip": "Substitute the answer into $3x - 4y - 16$ to check: $\\frac{204 + 196}{25} - 16 = 16 - 16 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 20,
+        "part": "",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q044",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>The figure shows a unit circle and a line $L$ which makes $30^\\circ$ with the positive direction of the $x$-axis. Write the equation of the line $L$.</p>",
+      "steps": [
+        "From the figure, line $L$ passes through the origin $(0, 0)$ and has inclination $\\theta = 30^\\circ$.",
+        "Its slope is $m = \\tan 30^\\circ = \\frac{1}{\\sqrt{3}}$, so $y = \\frac{1}{\\sqrt{3}}x \\implies x - \\sqrt{3}y = 0$."
+      ],
+      "finalAnswer": "<p>$x - \\sqrt{3}y = 0$ (or $y = \\frac{1}{\\sqrt{3}}x$)</p>",
+      "boardTip": "Any line passing through the origin has constant term $C = 0$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-march2019-q21-circle.png",
+          "placement": "question",
+          "alt": "Unit circle centred at origin intersected by line L making 30 degrees with the positive x-axis at points A and B.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2019,
+        "number": 21,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q045",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m09-t05"
+      ],
+      "question": "<p>The figure shows a unit circle and a line $L$ making $30^\\circ$ with the positive $x$-axis, meeting the circle at $A$ and $B$. Write the coordinates of the points $A$ and $B$.</p>",
+      "steps": [
+        "On the unit circle $x^2 + y^2 = 1$, a point at angle $30^\\circ$ in Quadrant I is $A = (\\cos 30^\\circ, \\sin 30^\\circ) = \\left(\\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right)$.",
+        "The diametrically opposite point $B$ in Quadrant III (at angle $210^\\circ$, or $-A$ by symmetry) is $B = \\left(-\\frac{\\sqrt{3}}{2}, -\\frac{1}{2}\\right)$."
+      ],
+      "finalAnswer": "<p>$A = \\left(\\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right)$, $B = \\left(-\\frac{\\sqrt{3}}{2}, -\\frac{1}{2}\\right)$</p>",
+      "boardTip": "Substituting $x = \\sqrt{3}y$ into $x^2 + y^2 = 1$ gives $4y^2 = 1 \\implies y = \\pm \\frac{1}{2}$, which confirms both points.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-march2019-q21-circle.png",
+          "placement": "question",
+          "alt": "Unit circle centred at origin intersected by line L making 30 degrees with the positive x-axis at points A and B.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2019,
+        "number": 21,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q046",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m09-t05"
+      ],
+      "question": "<p>Using the unit circle and line $L$ at $30^\\circ$ in the figure, find the equation of the tangent line to the circle at $A$.</p>",
+      "steps": [
+        "The radius $OA$ lies along line $L$ at $\\omega = 30^\\circ$ with length $p = 1$, and the tangent at $A$ is perpendicular to $OA$.",
+        "By normal form $x\\cos 30^\\circ + y\\sin 30^\\circ = 1$, we get $\\frac{\\sqrt{3}}{2}x + \\frac{1}{2}y = 1 \\implies \\sqrt{3}x + y - 2 = 0$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{3}x + y - 2 = 0$</p>",
+      "boardTip": "You can also use slope $-\\sqrt{3}$ (perpendicular to $\\frac{1}{\\sqrt{3}}$) through $A\\left(\\frac{\\sqrt{3}}{2}, \\frac{1}{2}\\right)$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch09-march2019-q21-circle.png",
+          "placement": "question",
+          "alt": "Unit circle centred at origin intersected by line L making 30 degrees with the positive x-axis at points A and B.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2019,
+        "number": 21,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q047",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Consider two lines $L_1: 2x + y = 4$ and $L_2: 2x - y = 2$. Find the angle between $L_1$ and $L_2$.</p>",
+      "steps": [
+        "Find the slopes: from $y = -2x + 4$, $m_1 = -2$; from $y = 2x - 2$, $m_2 = 2$.",
+        "Use $\\tan\\theta = \\left|\\frac{m_2 - m_1}{1 + m_1 m_2}\\right| = \\left|\\frac{2 - (-2)}{1 + (-2)(2)}\\right| = \\left|\\frac{4}{-3}\\right| = \\frac{4}{3}$.",
+        "Hence the acute angle between $L_1$ and $L_2$ is $\\theta = \\tan^{-1}\\left(\\frac{4}{3}\\right)$."
+      ],
+      "finalAnswer": "<p>$\\tan^{-1}\\left(\\frac{4}{3}\\right)$</p>",
+      "boardTip": "When $\\tan\\theta$ is not a standard special angle, leave the answer exact as $\\tan^{-1}\\left(\\frac{4}{3}\\right)$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2019,
+        "number": 22,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q048",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the perpendicular bisector of the line joining the points $(0, 0)$ and $(-3, 4)$.</p>",
+      "steps": [
+        "Midpoint of $(0, 0)$ and $(-3, 4)$ is $M = \\left(-\\frac{3}{2}, 2\\right)$.",
+        "Slope of the segment is $m_1 = \\frac{4 - 0}{-3 - 0} = -\\frac{4}{3}$, so the perpendicular bisector has slope $m_2 = \\frac{3}{4}$.",
+        "Point-slope form through $\\left(-\\frac{3}{2}, 2\\right)$: $y - 2 = \\frac{3}{4}\\left(x + \\frac{3}{2}\\right) \\implies 8y - 16 = 6x + 9 \\implies 6x - 8y + 25 = 0$."
+      ],
+      "finalAnswer": "<p>$6x - 8y + 25 = 0$</p>",
+      "boardTip": "Check by equating distances $x^2 + y^2 = (x + 3)^2 + (y - 4)^2 \\implies 6x - 8y + 25 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 23,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q049",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>Find the coordinates of the point on the line $y = 3x + 2$ that is equidistant from $(0, 0)$ and $(-3, 4)$.</p>",
+      "steps": [
+        "A point equidistant from $(0, 0)$ and $(-3, 4)$ must lie on their perpendicular bisector $6x - 8y + 25 = 0$.",
+        "Substitute $y = 3x + 2$: $6x - 8(3x + 2) + 25 = 0 \\implies -18x + 9 = 0 \\implies x = \\frac{1}{2}$.",
+        "Then $y = 3\\left(\\frac{1}{2}\\right) + 2 = \\frac{7}{2}$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{1}{2}, \\frac{7}{2}\\right)$</p>",
+      "boardTip": "Verify both distances: $d_1^2 = \\frac{1}{4} + \\frac{49}{4} = \\frac{50}{4}$ and $d_2^2 = \\left(\\frac{7}{2}\\right)^2 + \\left(-\\frac{1}{2}\\right)^2 = \\frac{50}{4}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 23,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q050",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Reduce the equation $x - y = 4$ into normal form.</p>",
+      "steps": [
+        "Keep the constant positive on the RHS: $x - y = 4$ has $A = 1$, $B = -1$, and $C' = 4 > 0$.",
+        "Divide by $\\sqrt{A^2 + B^2} = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$: $\\frac{1}{\\sqrt{2}}x - \\frac{1}{\\sqrt{2}}y = 2\\sqrt{2}$.",
+        "Since $\\cos\\omega = \\frac{1}{\\sqrt{2}} > 0$ and $\\sin\\omega = -\\frac{1}{\\sqrt{2}} < 0$, $\\omega$ lies in Quadrant IV: $\\omega = 315^\\circ$ (or $\\frac{7\\pi}{4}$)."
+      ],
+      "finalAnswer": "<p>$x\\cos 315^\\circ + y\\sin 315^\\circ = 2\\sqrt{2}$ (or $x\\cos\\frac{7\\pi}{4} + y\\sin\\frac{7\\pi}{4} = 2\\sqrt{2}$)</p>",
+      "boardTip": "Check the signs of $(\\cos\\omega, \\sin\\omega)$ carefully to pick the right quadrant for $\\omega$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 24,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q051",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m09-t05"
+      ],
+      "question": "<p>Write the distance of the line $x - y = 4$ from the origin.</p>",
+      "steps": [
+        "From the normal form $x\\cos 315^\\circ + y\\sin 315^\\circ = 2\\sqrt{2}$ (or using $\\frac{|-4|}{\\sqrt{1^2 + (-1)^2}}$), read the perpendicular distance $p$.",
+        "$p = \\frac{4}{\\sqrt{2}} = 2\\sqrt{2}$."
+      ],
+      "finalAnswer": "<p>$2\\sqrt{2}$ units</p>",
+      "boardTip": "In normal form $x\\cos\\omega + y\\sin\\omega = p$, the RHS $p$ is always the positive distance from the origin.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 24,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q052",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Slope of the line $2x + 3y - 6 = 0$ is ……….</p><ul><li>i) $\\frac{-2}{3}$</li><li>ii) $\\frac{-3}{2}$</li><li>iii) $2$</li><li>iv) $3$</li></ul>",
+      "steps": [
+        "Rewrite $2x + 3y - 6 = 0$ as $y = -\\frac{2}{3}x + 2$ (or use $m = -\\frac{A}{B}$).",
+        "Thus $m = -\\frac{2}{3}$."
+      ],
+      "finalAnswer": "<p>i) $\\frac{-2}{3}$</p>",
+      "boardTip": "Do not forget the minus sign in $m = -\\frac{A}{B}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 25,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q053",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line perpendicular to $2x + 3y - 6 = 0$ and passing through $(-1, 1)$.</p>",
+      "steps": [
+        "The slope of $2x + 3y - 6 = 0$ is $m_1 = -\\frac{2}{3}$, so the perpendicular line has slope $m_2 = \\frac{3}{2}$.",
+        "Using point-slope form through $(-1, 1)$: $y - 1 = \\frac{3}{2}(x + 1) \\implies 2y - 2 = 3x + 3 \\implies 3x - 2y + 5 = 0$."
+      ],
+      "finalAnswer": "<p>$3x - 2y + 5 = 0$</p>",
+      "boardTip": "Verify: $3(-1) - 2(1) + 5 = 0$ and $m_1 m_2 = (-\\frac{2}{3})(\\frac{3}{2}) = -1$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 25,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q054",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m09-t07"
+      ],
+      "question": "<p>Find the foot of the perpendicular from $(-1, 1)$ to the line $2x + 3y - 6 = 0$.</p>",
+      "steps": [
+        "Apply $\\frac{x - x_0}{A} = \\frac{y - y_0}{B} = -\\frac{Ax_0 + By_0 + C}{A^2 + B^2}$ with $(x_0, y_0) = (-1, 1)$ and $2x + 3y - 6 = 0$:",
+        "$\\frac{x + 1}{2} = \\frac{y - 1}{3} = -\\frac{2(-1) + 3(1) - 6}{2^2 + 3^2} = -\\frac{-5}{13} = \\frac{5}{13}$.",
+        "Therefore, $x = -1 + \\frac{10}{13} = -\\frac{3}{13}$ and $y = 1 + \\frac{15}{13} = \\frac{28}{13}$."
+      ],
+      "finalAnswer": "<p>$\\left(-\\frac{3}{13}, \\frac{28}{13}\\right)$</p>",
+      "boardTip": "Equivalently, solve $2x + 3y - 6 = 0$ simultaneously with the perpendicular line $3x - 2y + 5 = 0$ from part (b).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 25,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q055",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Slope of a line making an angle of $120^\\circ$ with the positive direction of the $X$-axis is ……….</p><ul><li>i) $\\frac{-1}{2}$</li><li>ii) $\\frac{\\sqrt{3}}{2}$</li><li>iii) $-\\sqrt{3}$</li><li>iv) $-\\frac{1}{\\sqrt{3}}$</li></ul>",
+      "steps": [
+        "Compute $m = \\tan 120^\\circ = \\tan(180^\\circ - 60^\\circ) = -\\tan 60^\\circ$.",
+        "Since $\\tan 60^\\circ = \\sqrt{3}$, $m = -\\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>iii) $-\\sqrt{3}$</p>",
+      "boardTip": "Any obtuse inclination between $90^\\circ$ and $180^\\circ$ gives a negative slope.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 25,
+        "part": "a-or",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q056",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Find the $x$ and $y$ intercepts of the line $3x - 4y + 10 = 0$.</p>",
+      "steps": [
+        "Put $y = 0$: $3x + 10 = 0 \\implies x = -\\frac{10}{3}$ ($x$-intercept).",
+        "Put $x = 0$: $-4y + 10 = 0 \\implies y = \\frac{10}{4} = \\frac{5}{2}$ ($y$-intercept)."
+      ],
+      "finalAnswer": "<p>$x$-intercept $= -\\frac{10}{3}$, $y$-intercept $= \\frac{5}{2}$</p>",
+      "boardTip": "Check by writing the intercept form $\\frac{x}{-10/3} + \\frac{y}{5/2} = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 25,
+        "part": "b-or",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q057",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Find the angle between the lines $y = \\sqrt{3}x + 5$ and $\\sqrt{3}y + x + 6 = 0$.</p>",
+      "steps": [
+        "Find the slopes of both lines: $m_1 = \\sqrt{3}$, and from $y = -\\frac{1}{\\sqrt{3}}x - 2\\sqrt{3}$, $m_2 = -\\frac{1}{\\sqrt{3}}$.",
+        "Compute the product $m_1 m_2 = (\\sqrt{3})\\left(-\\frac{1}{\\sqrt{3}}\\right) = -1$.",
+        "Since $m_1 m_2 = -1$, the two lines are perpendicular, so the angle between them is $90^\\circ$ (or $\\frac{\\pi}{2}$)."
+      ],
+      "finalAnswer": "<p>$90^\\circ$ (or $\\frac{\\pi}{2}$ radians)</p>",
+      "boardTip": "Always check $m_1 m_2 = -1$ first! Notice $\\sqrt{3}y + x + 6 = 0$ has $+x$, unlike $\\sqrt{3}y - x + 6 = 0$ in March 2022.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 25,
+        "part": "c-or",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q058",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>The slope of the line passing through the points $(3, -2)$ and $(7, -2)$ is ……….</p><ul><li>i) $-1$</li><li>ii) $2$</li><li>iii) $0$</li><li>iv) $1$</li></ul>",
+      "steps": [
+        "Apply $m = \\frac{y_2 - y_1}{x_2 - x_1}$ to $(3, -2)$ and $(7, -2)$.",
+        "$m = \\frac{-2 - (-2)}{7 - 3} = \\frac{0}{4} = 0$."
+      ],
+      "finalAnswer": "<p>iii) $0$</p>",
+      "boardTip": "When two points share the same $y$-coordinate ($y = -2$), the line is horizontal and its slope is $0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2017,
+        "number": 26,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q059",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Reduce the equation $6x + 3y - 5 = 0$ into slope-intercept form and hence find its slope and $y$-intercept.</p>",
+      "steps": [
+        "Isolate $y$: $3y = -6x + 5 \\implies y = -2x + \\frac{5}{3}$.",
+        "Comparing with $y = mx + c$, the slope is $m = -2$ and the $y$-intercept is $c = \\frac{5}{3}$."
+      ],
+      "finalAnswer": "<p>$y = -2x + \\frac{5}{3}$; slope $= -2$, $y$-intercept $= \\frac{5}{3}$</p>",
+      "boardTip": "Divide every term, including the constant $-5$, by $3$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2017,
+        "number": 26,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q060",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find a point on the $x$-axis which is equidistant from the points $(7, 6)$ and $(3, 4)$.</p>",
+      "steps": [
+        "Let the required point on the $x$-axis be $P(x, 0)$.",
+        "Equate squared distances $PA^2 = PB^2$: $(x - 7)^2 + (0 - 6)^2 = (x - 3)^2 + (0 - 4)^2$.",
+        "Expand and simplify: $x^2 - 14x + 49 + 36 = x^2 - 6x + 9 + 16 \\implies -14x + 85 = -6x + 25 \\implies 8x = 60 \\implies x = \\frac{15}{2}$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{15}{2}, 0\\right)$</p>",
+      "boardTip": "Squaring both distances removes the square roots and cancels $x^2$ cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2017,
+        "number": 26,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q061",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Which is the slope of the line perpendicular to the line with slope $-\\frac{3}{2}$?</p><ul><li>i) $\\frac{-3}{2}$</li><li>ii) $\\frac{-2}{3}$</li><li>iii) $\\frac{3}{2}$</li><li>iv) $\\frac{2}{3}$</li></ul>",
+      "steps": [
+        "For perpendicular lines, $m_1 m_2 = -1$.",
+        "With $m_1 = -\\frac{3}{2}$, $m_2 = -\\frac{1}{-3/2} = \\frac{2}{3}$."
+      ],
+      "finalAnswer": "<p>iv) $\\frac{2}{3}$</p>",
+      "boardTip": "Check: $\\left(-\\frac{3}{2}\\right)\\left(\\frac{2}{3}\\right) = -1$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 27,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q062",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line intersecting the $x$-axis at a distance of $3$ units to the left of origin with slope $-2$.</p>",
+      "steps": [
+        "A point $3$ units to the left of the origin on the $x$-axis is $(-3, 0)$ (so $x$-intercept $d = -3$).",
+        "Using $y = m(x - d)$ with $m = -2$ and $d = -3$: $y = -2(x + 3) \\implies 2x + y + 6 = 0$."
+      ],
+      "finalAnswer": "<p>$2x + y + 6 = 0$</p>",
+      "boardTip": "“To the left of origin” means a negative $x$-intercept ($d = -3$), not $+3$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 27,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q063",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m09-t07"
+      ],
+      "question": "<p>Assume that straight lines work as the plane mirror for a point, find the image of the point $(1, 2)$ in the line $x - 3y + 4 = 0$.</p>",
+      "steps": [
+        "Let $(h, k)$ be the image of $(x_0, y_0) = (1, 2)$ in $x - 3y + 4 = 0$ ($A = 1, B = -3, C = 4$).",
+        "Use the image formula $\\frac{h - x_0}{A} = \\frac{k - y_0}{B} = -\\frac{2(Ax_0 + By_0 + C)}{A^2 + B^2}$:",
+        "$\\frac{h - 1}{1} = \\frac{k - 2}{-3} = -\\frac{2(1 - 6 + 4)}{1^2 + (-3)^2} = -\\frac{-2}{10} = \\frac{1}{5}$.",
+        "Thus $h = 1 + \\frac{1}{5} = \\frac{6}{5}$ and $k = 2 - \\frac{3}{5} = \\frac{7}{5}$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{6}{5}, \\frac{7}{5}\\right)$</p>",
+      "boardTip": "Notice the factor of $2$ in the image formula (vs $1$ in the foot-of-perpendicular formula); verify the midpoint $\\left(\\frac{11}{10}, \\frac{17}{10}\\right)$ satisfies $x - 3y + 4 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 27,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q064",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Which one of the following pairs of straight lines are parallel?</p><ul><li>i) $x - 2y - 4 = 0;\\ 2x - 3y - 4 = 0$</li><li>ii) $x - 2y - 4 = 0;\\ x - 2y - 5 = 0$</li><li>iii) $2x - 3y - 8 = 0;\\ 3x - 3y - 8 = 0$</li><li>iv) $2x - 3y - 8 = 0;\\ 3x - 2y - 8 = 0$</li></ul>",
+      "steps": [
+        "Two lines $A_1 x + B_1 y + C_1 = 0$ and $A_2 x + B_2 y + C_2 = 0$ are parallel if they have equal slopes, i.e. $\\frac{A_1}{A_2} = \\frac{B_1}{B_2}$.",
+        "In option (ii), both $x - 2y - 4 = 0$ and $x - 2y - 5 = 0$ have slope $\\frac{1}{2}$ (and distinct constants $-4 \\neq -5$), so they are parallel."
+      ],
+      "finalAnswer": "<p>ii) $x - 2y - 4 = 0;\\ x - 2y - 5 = 0$</p>",
+      "boardTip": "Parallel lines always share proportional $(A, B)$ coefficients.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2016,
+        "number": 28,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q065",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Equation of a straight line is $3x - 4y + 10 = 0$. Convert it into the intercept form and write the $x$-intercept and $y$-intercept.</p>",
+      "steps": [
+        "Rewrite as $3x - 4y = -10$ and divide by $-10$: $\\frac{x}{-\\frac{10}{3}} + \\frac{y}{\\frac{5}{2}} = 1$.",
+        "Compare with $\\frac{x}{a} + \\frac{y}{b} = 1$: $x$-intercept $a = -\\frac{10}{3}$ and $y$-intercept $b = \\frac{5}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{x}{-\\frac{10}{3}} + \\frac{y}{\\frac{5}{2}} = 1$; $x$-intercept $= -\\frac{10}{3}$, $y$-intercept $= \\frac{5}{2}$</p>",
+      "boardTip": "Rewrite $-\\frac{4y}{-10}$ as $+\\frac{y}{5/2}$ so the sign between the terms is $+$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2016,
+        "number": 28,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q066",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line perpendicular to the line $x - 7y + 5 = 0$ and having $x$-intercept $3$.</p>",
+      "steps": [
+        "The slope of $x - 7y + 5 = 0$ is $m_1 = \\frac{1}{7}$, so the perpendicular line has slope $m_2 = -7$.",
+        "Because its $x$-intercept is $3$, it passes through $(3, 0)$.",
+        "Using $y - 0 = -7(x - 3)$ gives $7x + y - 21 = 0$."
+      ],
+      "finalAnswer": "<p>$7x + y - 21 = 0$</p>",
+      "boardTip": "Check that $(3, 0)$ satisfies $7(3) + 0 - 21 = 0$ and the slope is $-7$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2016,
+        "number": 28,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q067",
+      "marks": "1",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Slope of a line $L_1$ making an angle $135^\\circ$ with the positive direction of the $x$-axis is ……….</p><ul><li>i) $1$</li><li>ii) $-1$</li><li>iii) $\\sqrt{3}$</li><li>iv) $-\\sqrt{3}$</li></ul>",
+      "steps": [
+        "The slope is $m = \\tan 135^\\circ = \\tan(180^\\circ - 45^\\circ) = -\\tan 45^\\circ$.",
+        "Therefore $m = -1$."
+      ],
+      "finalAnswer": "<p>ii) $-1$</p>",
+      "boardTip": "Remember $\\tan 135^\\circ = -1$, a very common +1 MCQ.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "september",
+        "year": 2015,
+        "number": 29,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q068",
+      "marks": "2",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line $L_2$ perpendicular to $L_1$ (slope $-1$ from part a) and passing through the point $(-2, 3)$.</p>",
+      "steps": [
+        "Since $L_1$ has slope $m_1 = -1$, the perpendicular line $L_2$ has slope $m_2 = -\\frac{1}{-1} = 1$.",
+        "Using point-slope form through $(-2, 3)$: $y - 3 = 1(x + 2) \\implies x - y + 5 = 0$."
+      ],
+      "finalAnswer": "<p>$x - y + 5 = 0$</p>",
+      "boardTip": "Check $(-2, 3)$ in $x - y + 5$: $-2 - 3 + 5 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "september",
+        "year": 2015,
+        "number": 29,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q069",
+      "marks": "1",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Slope of the line $L: 2x + 3y + 5 = 0$ is ……….</p><ul><li>i) $-\\frac{2}{3}$</li><li>ii) $\\frac{2}{3}$</li><li>iii) $-\\frac{3}{2}$</li><li>iv) $\\frac{3}{2}$</li></ul>",
+      "steps": [
+        "For $Ax + By + C = 0$ with $A = 2$ and $B = 3$, the slope is $m = -\\frac{A}{B}$.",
+        "Thus $m = -\\frac{2}{3}$."
+      ],
+      "finalAnswer": "<p>i) $-\\frac{2}{3}$</p>",
+      "boardTip": "Write $3y = -2x - 5 \\implies y = -\\frac{2}{3}x - \\frac{5}{3}$ if you want a quick check.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "september",
+        "year": 2015,
+        "number": 29,
+        "part": "a-or",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q070",
+      "marks": "2",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line $L'$ parallel to $L: 2x + 3y + 5 = 0$ and passing through $(2, 2)$.</p>",
+      "steps": [
+        "Any line parallel to $2x + 3y + 5 = 0$ has the form $2x + 3y + k = 0$.",
+        "Substitute $(2, 2)$: $2(2) + 3(2) + k = 0 \\implies 4 + 6 + k = 0 \\implies k = -10$.",
+        "Hence $L'$ is $2x + 3y - 10 = 0$."
+      ],
+      "finalAnswer": "<p>$2x + 3y - 10 = 0$</p>",
+      "boardTip": "Verify $(2, 2)$: $2(2) + 3(2) - 10 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "september",
+        "year": 2015,
+        "number": 29,
+        "part": "b-or",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q071",
+      "marks": "3",
+      "examTags": [
+        "September 2015"
+      ],
+      "topicIds": [
+        "m09-t09"
+      ],
+      "question": "<p>Find the distance of the lines $L: 2x + 3y + 5 = 0$ and $L': 2x + 3y - 10 = 0$ from the origin. Also find the distance between the lines $L$ and $L'$.</p>",
+      "steps": [
+        "Distance of $L: 2x + 3y + 5 = 0$ from $(0, 0)$ is $d_1 = \\frac{|5|}{\\sqrt{2^2 + 3^2}} = \\frac{5}{\\sqrt{13}}$.",
+        "Distance of $L': 2x + 3y - 10 = 0$ from $(0, 0)$ is $d_2 = \\frac{|-10|}{\\sqrt{2^2 + 3^2}} = \\frac{10}{\\sqrt{13}}$.",
+        "Distance between the parallel lines $L$ and $L'$ is $d = \\frac{|5 - (-10)|}{\\sqrt{2^2 + 3^2}} = \\frac{15}{\\sqrt{13}}$ (note $L$ and $L'$ lie on opposite sides of the origin, so $d = d_1 + d_2$)."
+      ],
+      "finalAnswer": "<p>Distance of $L$ from origin $= \\frac{5}{\\sqrt{13}}$, distance of $L'$ from origin $= \\frac{10}{\\sqrt{13}}$, distance between $L$ and $L' = \\frac{15}{\\sqrt{13}}$</p>",
+      "boardTip": "Because $C_1 = +5$ and $C_2 = -10$ have opposite signs, the origin lies between $L$ and $L'$, so the distance between them is $d_1 + d_2$, not $|d_2 - d_1|$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "september",
+        "year": 2015,
+        "number": 29,
+        "part": "c-or",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q072",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through the points $(3, -2)$ and $(-1, 4)$.</p>",
+      "steps": [
+        "Find the slope: $m = \\frac{4 - (-2)}{-1 - 3} = \\frac{6}{-4} = -\\frac{3}{2}$.",
+        "Use point-slope form through $(3, -2)$: $y - (-2) = -\\frac{3}{2}(x - 3) \\implies 2y + 4 = -3x + 9 \\implies 3x + 2y - 5 = 0$."
+      ],
+      "finalAnswer": "<p>$3x + 2y - 5 = 0$</p>",
+      "boardTip": "Check both points: $3(3) + 2(-2) - 5 = 0$ and $3(-1) + 2(4) - 5 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2015,
+        "number": 30,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q073",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Reduce the equation $\\sqrt{3}x + y - 8 = 0$ into normal form.</p>",
+      "steps": [
+        "Move the constant to the right with a positive sign: $\\sqrt{3}x + y = 8$.",
+        "Divide by $\\sqrt{(\\sqrt{3})^2 + 1^2} = \\sqrt{3 + 1} = 2$: $\\frac{\\sqrt{3}}{2}x + \\frac{1}{2}y = 4$.",
+        "Since $\\cos 30^\\circ = \\frac{\\sqrt{3}}{2}$ and $\\sin 30^\\circ = \\frac{1}{2}$, the normal form is $x\\cos 30^\\circ + y\\sin 30^\\circ = 4$."
+      ],
+      "finalAnswer": "<p>$x\\cos 30^\\circ + y\\sin 30^\\circ = 4$ (or $x\\cos\\frac{\\pi}{6} + y\\sin\\frac{\\pi}{6} = 4$)</p>",
+      "boardTip": "Notice $\\omega = 30^\\circ$ is in Quadrant I since both $\\cos\\omega$ and $\\sin\\omega$ are positive.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2015,
+        "number": 30,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q074",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>If the angle between two lines is $\\frac{\\pi}{4}$ and the slope of one of the lines is $\\frac{1}{2}$, find the slope of the other line.</p>",
+      "steps": [
+        "Let the slope of the other line be $m$. Using $\\tan\\left(\\frac{\\pi}{4}\\right) = \\left|\\frac{m - \\frac{1}{2}}{1 + \\frac{1}{2}m}\\right| = 1$, we get $\\frac{2m - 1}{2 + m} = \\pm 1$.",
+        "Case 1 ($+1$): $2m - 1 = 2 + m \\implies m = 3$.",
+        "Case 2 ($-1$): $2m - 1 = -2 - m \\implies 3m = -1 \\implies m = -\\frac{1}{3}$."
+      ],
+      "finalAnswer": "<p>$3$ or $-\\frac{1}{3}$</p>",
+      "boardTip": "Always take both $+1$ and $-1$ from the modulus; there are two lines making $45^\\circ$ with a given line (and notice $3 \\times (-\\frac{1}{3}) = -1$, so they are perpendicular to each other!).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2015,
+        "number": 30,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q075",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through the two points $(1, -1)$ and $(3, 5)$.</p>",
+      "steps": [
+        "Compute the slope: $m = \\frac{5 - (-1)}{3 - 1} = \\frac{6}{2} = 3$.",
+        "Point-slope form through $(1, -1)$: $y + 1 = 3(x - 1) \\implies 3x - y - 4 = 0$."
+      ],
+      "finalAnswer": "<p>$3x - y - 4 = 0$</p>",
+      "boardTip": "Test $(3, 5)$ in $3x - y - 4 = 0$: $9 - 5 - 4 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 31,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q076",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Find the angle between the lines $y - \\sqrt{3}x - 5 = 0$ and $\\sqrt{3}y - x + 6 = 0$.</p>",
+      "steps": [
+        "Write each line in slope-intercept form: $y = \\sqrt{3}x + 5 \\implies m_1 = \\sqrt{3}$, and $y = \\frac{1}{\\sqrt{3}}x - 2\\sqrt{3} \\implies m_2 = \\frac{1}{\\sqrt{3}}$.",
+        "Substitute into $\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right|$: $\\tan\\theta = \\left|\\frac{\\sqrt{3} - \\frac{1}{\\sqrt{3}}}{1 + 1}\\right| = \\frac{2/\\sqrt{3}}{2} = \\frac{1}{\\sqrt{3}}$.",
+        "Hence the acute angle is $\\theta = 30^\\circ$ (or $\\frac{\\pi}{6}$) and the obtuse angle is $150^\\circ$."
+      ],
+      "finalAnswer": "<p>$30^\\circ$ (or $\\frac{\\pi}{6}$ radians)</p>",
+      "boardTip": "Stating both the acute angle $30^\\circ$ and the obtuse supplement $150^\\circ$ is great practice for $4$-mark questions.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 31,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Find the slope of the line passing through the points $(3, -2)$ and $(-1, 4)$.</p>",
+      "steps": [
+        "Use $m = \\frac{y_2 - y_1}{x_2 - x_1}$ with $(3, -2)$ and $(-1, 4)$.",
+        "$m = \\frac{4 - (-2)}{-1 - 3} = \\frac{6}{-4} = -\\frac{3}{2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{3}{2}$</p>",
+      "boardTip": "Simplify the fraction by dividing numerator and denominator by $2$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2014,
+        "number": 32,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q078",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m09-t08"
+      ],
+      "question": "<p>Find the distance of the point $(3, -5)$ from the line $3x - 4y - 26 = 0$.</p>",
+      "steps": [
+        "Substitute $A = 3$, $B = -4$, $C = -26$ and $(x_1, y_1) = (3, -5)$ into $d = \\frac{|Ax_1 + By_1 + C|}{\\sqrt{A^2 + B^2}}$.",
+        "$d = \\frac{|3(3) - 4(-5) - 26|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|9 + 20 - 26|}{5} = \\frac{3}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{5}$ units</p>",
+      "boardTip": "Watch the sign of $-4(-5) = +20$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2014,
+        "number": 32,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Consider the equation of the line $3x - 4y + 10 = 0$. Find its slope.</p>",
+      "steps": [
+        "Rewrite as $4y = 3x + 10 \\implies y = \\frac{3}{4}x + \\frac{5}{2}$ (or use $m = -\\frac{A}{B}$).",
+        "Thus the slope is $m = \\frac{3}{4}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{4}$</p>",
+      "boardTip": "Remember $m = -\\frac{3}{-4} = +\\frac{3}{4}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2014,
+        "number": 32,
+        "part": "c.i",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q080",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Consider the equation of the line $3x - 4y + 10 = 0$. Find its $x$ and $y$ intercepts.</p>",
+      "steps": [
+        "Set $y = 0$: $3x + 10 = 0 \\implies x = -\\frac{10}{3}$ ($x$-intercept).",
+        "Set $x = 0$: $-4y + 10 = 0 \\implies y = \\frac{10}{4} = \\frac{5}{2}$ ($y$-intercept)."
+      ],
+      "finalAnswer": "<p>$x$-intercept $= -\\frac{10}{3}$, $y$-intercept $= \\frac{5}{2}$</p>",
+      "boardTip": "Always check intercepts by testing $(-10/3, 0)$ and $(0, 5/2)$ back in $3x - 4y + 10 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2014,
+        "number": 32,
+        "part": "c.ii",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q081",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Consider the line joining the points $P(-4, 1)$ and $Q(0, 5)$. Write the coordinates of the midpoint of $PQ$.</p>",
+      "steps": [
+        "Apply the midpoint formula $\\left(\\frac{x_1 + x_2}{2}, \\frac{y_1 + y_2}{2}\\right)$ to $P(-4, 1)$ and $Q(0, 5)$.",
+        "$M = \\left(\\frac{-4 + 0}{2}, \\frac{1 + 5}{2}\\right) = (-2, 3)$."
+      ],
+      "finalAnswer": "<p>$(-2, 3)$</p>",
+      "boardTip": "Midpoint averages the $x$-coordinates and the $y$-coordinates separately.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 33,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q082",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through the midpoint $(-2, 3)$ of $PQ$ and parallel to the line $3x - 4y + 2 = 0$.</p>",
+      "steps": [
+        "Any line parallel to $3x - 4y + 2 = 0$ has the form $3x - 4y + k = 0$.",
+        "Substitute the midpoint $(-2, 3)$: $3(-2) - 4(3) + k = 0 \\implies -6 - 12 + k = 0 \\implies k = 18$.",
+        "So the equation is $3x - 4y + 18 = 0$."
+      ],
+      "finalAnswer": "<p>$3x - 4y + 18 = 0$</p>",
+      "boardTip": "Verify $(-2, 3)$: $3(-2) - 4(3) + 18 = -6 - 12 + 18 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 33,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q083",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Consider the line $x + 3y - 7 = 0$. The slope of the line is ……….</p>",
+      "steps": [
+        "Compare $x + 3y - 7 = 0$ with $Ax + By + C = 0$: $A = 1$, $B = 3$.",
+        "The slope is $m = -\\frac{A}{B} = -\\frac{1}{3}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{3}$</p>",
+      "boardTip": "Or write $y = -\\frac{1}{3}x + \\frac{7}{3}$ to read $m = -\\frac{1}{3}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 34,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q084",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m09-t07"
+      ],
+      "question": "<p>Find the image of the point $(3, 8)$ with respect to the line $x + 3y - 7 = 0$.</p>",
+      "steps": [
+        "Let $(h, k)$ be the image of $(3, 8)$ in $x + 3y - 7 = 0$ ($A = 1, B = 3, C = -7$).",
+        "Apply $\\frac{h - 3}{1} = \\frac{k - 8}{3} = -\\frac{2(1(3) + 3(8) - 7)}{1^2 + 3^2} = -\\frac{2(20)}{10} = -4$.",
+        "Hence $h = 3 - 4 = -1$ and $k = 8 + 3(-4) = -4$."
+      ],
+      "finalAnswer": "<p>$(-1, -4)$</p>",
+      "boardTip": "Check: midpoint of $(3, 8)$ and $(-1, -4)$ is $(1, 2)$, which lies on $x + 3y - 7 = 1 + 6 - 7 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 34,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q085",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Find the slope of the line joining the points $(2, 2)$ and $(5, 3)$.</p>",
+      "steps": [
+        "Apply the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+        "$m = \\frac{3 - 2}{5 - 2} = \\frac{1}{3}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{3}$</p>",
+      "boardTip": "Positive change in $y$ over positive change in $x$ gives a positive slope.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2013,
+        "number": 35,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q086",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line joining the points $(2, 2)$ and $(5, 3)$.</p>",
+      "steps": [
+        "From part (a), the slope is $m = \\frac{1}{3}$.",
+        "Using point-slope form through $(2, 2)$: $y - 2 = \\frac{1}{3}(x - 2) \\implies 3y - 6 = x - 2 \\implies x - 3y + 4 = 0$."
+      ],
+      "finalAnswer": "<p>$x - 3y + 4 = 0$</p>",
+      "boardTip": "Verify $(5, 3)$: $5 - 3(3) + 4 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2013,
+        "number": 35,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q087",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>If two lines are perpendicular, then the product of their slopes is ……….</p>",
+      "steps": [
+        "Two non-vertical lines with slopes $m_1$ and $m_2$ meet at $90^\\circ$ when $\\tan 90^\\circ$ is undefined in $\\tan\\theta = \\left|\\frac{m_2 - m_1}{1 + m_1 m_2}\\right|$, which happens when the denominator $1 + m_1 m_2 = 0$.",
+        "Therefore, the product of their slopes is $m_1 m_2 = -1$."
+      ],
+      "finalAnswer": "<p>$-1$</p>",
+      "boardTip": "Keep in mind the vertical/horizontal exception: $x = a$ and $y = b$ are perpendicular even though the vertical line's slope is undefined.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2013,
+        "number": 36,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q088",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of a line perpendicular to the line $x - 2y + 3 = 0$ (printed in the source PDF as $x - 2x + 3 = 0$) and passing through the point $(1, -2)$.</p>",
+      "steps": [
+        "Note on source misprint: the PDF prints $x - 2x + 3 = 0$ (literally the vertical line $x = 3$, whose perpendicular through $(1, -2)$ is $y = -2$). In the intended textbook question $x - 2y + 3 = 0$, the given line has slope $m_1 = \\frac{1}{2}$.",
+        "Thus a perpendicular line has slope $m_2 = -2$.",
+        "Using point-slope form through $(1, -2)$: $y - (-2) = -2(x - 1) \\implies y + 2 = -2x + 2 \\implies 2x + y = 0$."
+      ],
+      "finalAnswer": "<p>$2x + y = 0$ (for the intended $x - 2y + 3 = 0$; literally $y = -2$ for $x - 2x + 3 = 0$)</p>",
+      "boardTip": "Always check whether a printed equation in a board paper has a typo; if unsure in an exam, state the literal answer and briefly note the standard reading.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2013,
+        "number": 36,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q089",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>The vertices of $\\Delta ABC$ are $A(2, 1)$, $B(-3, 5)$ and $C(4, 5)$. Write the coordinates of the midpoint of $AC$.</p>",
+      "steps": [
+        "Apply the midpoint formula to $A(2, 1)$ and $C(4, 5)$.",
+        "$M = \\left(\\frac{2 + 4}{2}, \\frac{1 + 5}{2}\\right) = (3, 3)$."
+      ],
+      "finalAnswer": "<p>$(3, 3)$</p>",
+      "boardTip": "Double-check you paired $A$ and $C$ (not $A$ and $B$).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 37,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q090",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>The vertices of $\\Delta ABC$ are $A(2, 1)$, $B(-3, 5)$ and $C(4, 5)$. Find the equation of the median through the vertex $B$.</p>",
+      "steps": [
+        "The median through $B(-3, 5)$ passes through $B$ and the midpoint $M(3, 3)$ of $AC$.",
+        "Find the slope of $BM$: $m = \\frac{3 - 5}{3 - (-3)} = \\frac{-2}{6} = -\\frac{1}{3}$.",
+        "Point-slope form through $M(3, 3)$: $y - 3 = -\\frac{1}{3}(x - 3) \\implies 3y - 9 = -x + 3 \\implies x + 3y - 12 = 0$."
+      ],
+      "finalAnswer": "<p>$x + 3y - 12 = 0$</p>",
+      "boardTip": "Verify both $B(-3, 5)$ and $M(3, 3)$ satisfy $x + 3y - 12 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 37,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q091",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>The vertices of $\\Delta ABC$ are $A(-2, 3)$, $B(2, -3)$ and $C(4, 5)$. Find the slope of $BC$.</p>",
+      "steps": [
+        "Apply the slope formula to $B(2, -3)$ and $C(4, 5)$.",
+        "$m_{BC} = \\frac{5 - (-3)}{4 - 2} = \\frac{8}{2} = 4$."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "Watch the double minus in $5 - (-3) = 8$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2012,
+        "number": 38,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q092",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>The vertices of $\\Delta ABC$ are $A(-2, 3)$, $B(2, -3)$ and $C(4, 5)$. Find the equation of the altitude of $\\Delta ABC$ passing through $A$.</p>",
+      "steps": [
+        "The altitude through $A(-2, 3)$ is perpendicular to side $BC$, whose slope is $m_{BC} = 4$.",
+        "Hence the altitude has slope $m = -\\frac{1}{4}$.",
+        "Using point-slope form through $A(-2, 3)$: $y - 3 = -\\frac{1}{4}(x + 2) \\implies 4y - 12 = -x - 2 \\implies x + 4y - 10 = 0$."
+      ],
+      "finalAnswer": "<p>$x + 4y - 10 = 0$</p>",
+      "boardTip": "An altitude uses the perpendicular slope through $A$, whereas a median uses the midpoint of $BC$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2012,
+        "number": 38,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q093",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Consider the straight line $3x + 4y + 8 = 0$. What is the slope of a line which is perpendicular to the given line?</p>",
+      "steps": [
+        "The slope of $3x + 4y + 8 = 0$ is $m_1 = -\\frac{3}{4}$.",
+        "A perpendicular line has slope $m_2 = -\\frac{1}{m_1} = \\frac{4}{3}$."
+      ],
+      "finalAnswer": "<p>$\\frac{4}{3}$</p>",
+      "boardTip": "Check: $\\left(-\\frac{3}{4}\\right)\\left(\\frac{4}{3}\\right) = -1$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2011,
+        "number": 39,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q094",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>If the line perpendicular to $3x + 4y + 8 = 0$ passes through $(2, 3)$, form its equation.</p>",
+      "steps": [
+        "Using slope $m_2 = \\frac{4}{3}$ from part (a) and point $(2, 3)$: $y - 3 = \\frac{4}{3}(x - 2)$.",
+        "Multiply by $3$: $3y - 9 = 4x - 8 \\implies 4x - 3y + 1 = 0$."
+      ],
+      "finalAnswer": "<p>$4x - 3y + 1 = 0$</p>",
+      "boardTip": "Test $(2, 3)$: $4(2) - 3(3) + 1 = 8 - 9 + 1 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2011,
+        "number": 39,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q095",
+      "marks": "3",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m09-t07"
+      ],
+      "question": "<p>Find the foot of the perpendicular drawn from $(2, 3)$ to the line $3x + 4y + 8 = 0$.</p>",
+      "steps": [
+        "Use the foot-of-perpendicular formula $\\frac{x - x_0}{A} = \\frac{y - y_0}{B} = -\\frac{Ax_0 + By_0 + C}{A^2 + B^2}$ with $(x_0, y_0) = (2, 3)$ and $3x + 4y + 8 = 0$:",
+        "$\\frac{x - 2}{3} = \\frac{y - 3}{4} = -\\frac{3(2) + 4(3) + 8}{3^2 + 4^2} = -\\frac{26}{25}$.",
+        "Therefore $x = 2 - \\frac{78}{25} = -\\frac{28}{25}$ and $y = 3 - \\frac{104}{25} = -\\frac{29}{25}$."
+      ],
+      "finalAnswer": "<p>$\\left(-\\frac{28}{25}, -\\frac{29}{25}\\right)$</p>",
+      "boardTip": "Equivalently, intersect the given line $3x + 4y + 8 = 0$ with the perpendicular line $4x - 3y + 1 = 0$ from part (b).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2011,
+        "number": 39,
+        "part": "c",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q096",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m09-t04"
+      ],
+      "question": "<p>Find the slope of the line $\\frac{x}{a} + \\frac{y}{b} = 1$ (printed in the source PDF as $\\frac{x}{a} + \\frac{x}{b} = 1$).</p>",
+      "steps": [
+        "Note on source misprint: the PDF prints $\\frac{x}{a} + \\frac{x}{b} = 1$ (literally the vertical line $x = \\frac{ab}{a+b}$, whose slope is undefined). For the standard intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$:",
+        "Multiply through by $ab$: $bx + ay = ab \\implies y = -\\frac{b}{a}x + b$, so the slope is $-\\frac{b}{a}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{b}{a}$ (for the standard intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$; undefined for the literal misprint)</p>",
+      "boardTip": "In intercept form $\\frac{x}{a} + \\frac{y}{b} = 1$, the line passes through $(a, 0)$ and $(0, b)$, giving slope $\\frac{b - 0}{0 - a} = -\\frac{b}{a}$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 40,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q097",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>If the lines joining the points $(0, 0), (1, 1)$ and $(2, 2), (4, y)$ are perpendicular, find $y$.</p>",
+      "steps": [
+        "Slope of the first line: $m_1 = \\frac{1 - 0}{1 - 0} = 1$.",
+        "Slope of the second line: $m_2 = \\frac{y - 2}{4 - 2} = \\frac{y - 2}{2}$.",
+        "Since the lines are perpendicular, $m_1 m_2 = -1 \\implies 1 \\cdot \\frac{y - 2}{2} = -1 \\implies y - 2 = -2 \\implies y = 0$."
+      ],
+      "finalAnswer": "<p>$y = 0$</p>",
+      "boardTip": "Check: the line through $(2, 2)$ and $(4, 0)$ has slope $\\frac{0 - 2}{4 - 2} = -1$, perpendicular to $m_1 = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 40,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q098",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m09-t04"
+      ],
+      "question": "<p>Write the equation of the $y$-axis.</p>",
+      "steps": [
+        "Every point on the $y$-axis has $x$-coordinate equal to $0$.",
+        "Therefore, the equation of the $y$-axis is $x = 0$."
+      ],
+      "finalAnswer": "<p>$x = 0$</p>",
+      "boardTip": "Vertical lines have equation $x = k$; the $y$-axis is the special case $k = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 41,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q099",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m09-t09"
+      ],
+      "question": "<p>Find the distance between the lines $8x + 15y - 5 = 0$ and $8x + 15y + 12 = 0$.</p>",
+      "steps": [
+        "Both lines have $A = 8$, $B = 15$, with $C_1 = -5$ and $C_2 = 12$.",
+        "Apply $d = \\frac{|C_1 - C_2|}{\\sqrt{A^2 + B^2}} = \\frac{|-5 - 12|}{\\sqrt{8^2 + 15^2}} = \\frac{17}{\\sqrt{64 + 225}} = \\frac{17}{\\sqrt{289}} = \\frac{17}{17} = 1$."
+      ],
+      "finalAnswer": "<p>$1$ unit</p>",
+      "boardTip": "Recognize the Pythagorean triple $8$-$15$-$17$ ($8^2 + 15^2 = 17^2 = 289$).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 41,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q100",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Find the slope of the line joining $(-2, 6)$ and $(4, 8)$.</p>",
+      "steps": [
+        "Apply the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$.",
+        "$m = \\frac{8 - 6}{4 - (-2)} = \\frac{2}{6} = \\frac{1}{3}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{3}$</p>",
+      "boardTip": "Watch the sign in $4 - (-2) = 6$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2010,
+        "number": 42,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q101",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Find the value of $x$ if the line joining $(-2, 6)$ and $(4, 8)$ is perpendicular to the line joining $(8, 12)$ and $(x, 24)$.</p>",
+      "steps": [
+        "From part (i), the first line has slope $m_1 = \\frac{1}{3}$.",
+        "The slope of the second line is $m_2 = \\frac{24 - 12}{x - 8} = \\frac{12}{x - 8}$.",
+        "Perpendicularity requires $m_1 m_2 = -1 \\implies \\frac{1}{3} \\cdot \\frac{12}{x - 8} = -1 \\implies \\frac{4}{x - 8} = -1 \\implies x - 8 = -4 \\implies x = 4$."
+      ],
+      "finalAnswer": "<p>$x = 4$</p>",
+      "boardTip": "Check: $\\frac{24 - 12}{4 - 8} = \\frac{12}{-4} = -3$, and $\\frac{1}{3}(-3) = -1$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2010,
+        "number": 42,
+        "part": "ii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q102",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Reduce the equation $3x + 4y - 12 = 0$ into intercept form.</p>",
+      "steps": [
+        "Move the constant to the right-hand side: $3x + 4y = 12$.",
+        "Divide every term by $12$: $\\frac{x}{4} + \\frac{y}{3} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x}{4} + \\frac{y}{3} = 1$</p>",
+      "boardTip": "Here the $x$-intercept is $4$ and the $y$-intercept is $3$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2010,
+        "number": 43,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q103",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m09-t08"
+      ],
+      "question": "<p>Find the distance of the line $3x + 4y - 12 = 0$ from the origin.</p>",
+      "steps": [
+        "Apply the distance from origin formula $d = \\frac{|C|}{\\sqrt{A^2 + B^2}}$ to $3x + 4y - 12 = 0$.",
+        "$d = \\frac{|-12|}{\\sqrt{3^2 + 4^2}} = \\frac{12}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{12}{5}$ units</p>",
+      "boardTip": "Recognize the $3$-$4$-$5$ right triangle ($\\sqrt{3^2 + 4^2} = 5$).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2010,
+        "number": 43,
+        "part": "ii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q104",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m09-t09"
+      ],
+      "question": "<p>Find the distance of the line $3x + 4y - 12 = 0$ from the line $6x + 8y - 18 = 0$.</p>",
+      "steps": [
+        "Divide $6x + 8y - 18 = 0$ by $2$ so both parallel lines have identical $(A, B) = (3, 4)$: $3x + 4y - 9 = 0$.",
+        "Apply the parallel-line distance formula: $d = \\frac{|-12 - (-9)|}{\\sqrt{3^2 + 4^2}} = \\frac{3}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{5}$ units</p>",
+      "boardTip": "Never apply $|C_1 - C_2|/\\sqrt{A^2+B^2}$ until the coefficients of $x$ and $y$ in both lines are made equal!",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2010,
+        "number": 43,
+        "part": "iii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q105",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Consider the points $A(2, 2)$ and $B(5, 3)$. Find the slope of the line through the points $A$ and $B$.</p>",
+      "steps": [
+        "Use $m = \\frac{y_2 - y_1}{x_2 - x_1}$ for $A(2, 2)$ and $B(5, 3)$.",
+        "$m = \\frac{3 - 2}{5 - 2} = \\frac{1}{3}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{3}$</p>",
+      "boardTip": "Check that the coordinates are subtracted in the same order in numerator and denominator.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 44,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q106",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m09-t03"
+      ],
+      "question": "<p>Find the equation of the line passing through the points $A(2, 2)$ and $B(5, 3)$.</p>",
+      "steps": [
+        "With slope $m = \\frac{1}{3}$ through $A(2, 2)$: $y - 2 = \\frac{1}{3}(x - 2)$.",
+        "Multiply by $3$: $3y - 6 = x - 2 \\implies x - 3y + 4 = 0$."
+      ],
+      "finalAnswer": "<p>$x - 3y + 4 = 0$</p>",
+      "boardTip": "Check both points: $2 - 6 + 4 = 0$ and $5 - 9 + 4 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 44,
+        "part": "ii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q107",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m09-t07"
+      ],
+      "question": "<p>Find the image of the point $(1, 2)$ in the line through $A(2, 2)$ and $B(5, 3)$.</p>",
+      "steps": [
+        "From part (ii), the mirror line is $x - 3y + 4 = 0$ ($A = 1, B = -3, C = 4$).",
+        "Let $(h, k)$ be the image of $(1, 2)$. By the reflection formula: $\\frac{h - 1}{1} = \\frac{k - 2}{-3} = -\\frac{2(1 - 6 + 4)}{1^2 + (-3)^2} = \\frac{2}{10} = \\frac{1}{5}$.",
+        "Hence $h = 1 + \\frac{1}{5} = \\frac{6}{5}$ and $k = 2 - \\frac{3}{5} = \\frac{7}{5}$."
+      ],
+      "finalAnswer": "<p>$\\left(\\frac{6}{5}, \\frac{7}{5}\\right)$</p>",
+      "boardTip": "Check that the midpoint $\\left(\\frac{11}{10}, \\frac{17}{10}\\right)$ satisfies $x - 3y + 4 = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 44,
+        "part": "iii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q108",
+      "marks": "1",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Find the angle between the $x$-axis and the line joining $(2, -1)$ and $(4, -3)$.</p>",
+      "steps": [
+        "Compute the slope of the line: $m = \\frac{-3 - (-1)}{4 - 2} = \\frac{-2}{2} = -1$.",
+        "Since $\\tan\\theta = -1$, the inclination with the positive $x$-axis is $\\theta = 135^\\circ$ (and the acute angle with the $x$-axis is $45^\\circ$)."
+      ],
+      "finalAnswer": "<p>$135^\\circ$ (acute angle $45^\\circ$)</p>",
+      "boardTip": "State both $135^\\circ$ (standard inclination with the positive $x$-axis) and the acute angle $45^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2009,
+        "number": 45,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q109",
+      "marks": "1",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m09-t06"
+      ],
+      "question": "<p>Convert the equation of the line $2x - 3y + 6 = 0$ into intercept form.</p>",
+      "steps": [
+        "Move the constant to the right: $2x - 3y = -6$.",
+        "Divide by $-6$: $\\frac{x}{-3} + \\frac{y}{2} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{x}{-3} + \\frac{y}{2} = 1$</p>",
+      "boardTip": "The $x$-intercept is $-3$ and the $y$-intercept is $2$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2009,
+        "number": 45,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q110",
+      "marks": "1",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m09-t09"
+      ],
+      "question": "<p>Find the distance between the pair of lines $4x - 3y - 9 = 0$ and $8x - 6y - 21 = 0$.</p>",
+      "steps": [
+        "Divide $8x - 6y - 21 = 0$ by $2$ to match coefficients: $4x - 3y - \\frac{21}{2} = 0$.",
+        "Apply the parallel-line distance formula with $C_1 = -9$ and $C_2 = -\\frac{21}{2}$: $d = \\frac{\\left|-9 - \\left(-\\frac{21}{2}\\right)\\right|}{\\sqrt{4^2 + (-3)^2}} = \\frac{3/2}{5} = \\frac{3}{10}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{10}$ units</p>",
+      "boardTip": "Equalize $(A, B)$ first (or double the first line to $8x - 6y - 18 = 0$, giving $\\frac{|-18 - (-21)|}{\\sqrt{8^2 + 6^2}} = \\frac{3}{10}$).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2009,
+        "number": 46,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q111",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m09-t08"
+      ],
+      "question": "<p>Find the distance of the point $(3, -3)$ from the line $3x - 4y - 26 = 0$.</p>",
+      "steps": [
+        "Identify $A = 3$, $B = -4$, $C = -26$ and $(x_1, y_1) = (3, -3)$.",
+        "$d = \\frac{|3(3) - 4(-3) - 26|}{\\sqrt{3^2 + (-4)^2}} = \\frac{|9 + 12 - 26|}{5} = \\frac{|-5|}{5} = 1$."
+      ],
+      "finalAnswer": "<p>$1$ unit</p>",
+      "boardTip": "Compute $3(3) - 4(-3) = 9 + 12 = 21$ carefully before subtracting $26$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "march",
+        "year": 2009,
+        "number": 46,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q112",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2008"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Consider the points $A(6, 2)$, $B(3, -1)$ and $C(-2, 4)$. Find $AB$, $BC$ and $AC$.</p>",
+      "steps": [
+        "Use the distance formula $\\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}$ for each pair:",
+        "$AB = \\sqrt{(3 - 6)^2 + (-1 - 2)^2} = \\sqrt{9 + 9} = \\sqrt{18} = 3\\sqrt{2}$; $BC = \\sqrt{(-2 - 3)^2 + (4 - (-1))^2} = \\sqrt{25 + 25} = \\sqrt{50} = 5\\sqrt{2}$; $AC = \\sqrt{(-2 - 6)^2 + (4 - 2)^2} = \\sqrt{64 + 4} = \\sqrt{68} = 2\\sqrt{17}$."
+      ],
+      "finalAnswer": "<p>$AB = 3\\sqrt{2}$ (or $\\sqrt{18}$), $BC = 5\\sqrt{2}$ (or $\\sqrt{50}$), $AC = 2\\sqrt{17}$ (or $\\sqrt{68}$)</p>",
+      "boardTip": "Keep the squared forms $\\sqrt{18}, \\sqrt{50}, \\sqrt{68}$ handy because part (ii) checks $AB^2 + BC^2 = AC^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2008,
+        "number": 47,
+        "part": "i",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q113",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2008"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>Consider the points $A(6, 2)$, $B(3, -1)$ and $C(-2, 4)$ from part (i). Show that $\\Delta ABC$ is a right-angled triangle.</p>",
+      "steps": [
+        "From part (i), $AB^2 = 18$, $BC^2 = 50$, and $AC^2 = 68$.",
+        "Check Pythagoras' theorem: $AB^2 + BC^2 = 18 + 50 = 68 = AC^2$.",
+        "By the converse of Pythagoras' theorem (equivalently $m_{AB} \\cdot m_{BC} = 1 \\cdot (-1) = -1$), $\\Delta ABC$ is right-angled at $B$."
+      ],
+      "finalAnswer": "<p>$AB^2 + BC^2 = 18 + 50 = 68 = AC^2$, so $\\Delta ABC$ is right-angled at $B$. Proved.</p>",
+      "boardTip": "State which vertex holds the $90^\\circ$ angle ($B$, opposite the longest side $AC$).",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2008,
+        "number": 47,
+        "part": "ii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q114",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2008"
+      ],
+      "topicIds": [
+        "m09-t10"
+      ],
+      "question": "<p>The point of concurrence of the medians of a triangle is called ……….</p>",
+      "steps": [
+        "The three medians of a triangle always intersect at a single point.",
+        "This point of concurrence is called the centroid of the triangle."
+      ],
+      "finalAnswer": "<p>Centroid</p>",
+      "boardTip": "Recall the four triangle centres: medians $\\to$ centroid; altitudes $\\to$ orthocentre; perpendicular bisectors $\\to$ circumcentre; angle bisectors $\\to$ incentre.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2008,
+        "number": 48,
+        "part": "i",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q115",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2008"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Show that the points $(-1, -1)$, $(2, 3)$ and $(8, 11)$ are collinear.</p>",
+      "steps": [
+        "Let $P(-1, -1)$, $Q(2, 3)$, and $R(8, 11)$.",
+        "Find slopes $m_{PQ} = \\frac{3 - (-1)}{2 - (-1)} = \\frac{4}{3}$ and $m_{QR} = \\frac{11 - 3}{8 - 2} = \\frac{8}{6} = \\frac{4}{3}$.",
+        "Since $m_{PQ} = m_{QR}$ and $Q$ is a common point, $P, Q, R$ are collinear."
+      ],
+      "finalAnswer": "<p>Since slope of $PQ =$ slope of $QR = \\frac{4}{3}$, the points are collinear. Proved.</p>",
+      "boardTip": "Mentioning the common point $Q$ completes the slope-method proof of collinearity.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2008,
+        "number": 48,
+        "part": "ii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q116",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2008"
+      ],
+      "topicIds": [
+        "m09-t01"
+      ],
+      "question": "<p>Consider the straight line passing through $A(-2, 6)$ and $B(4, 8)$. Find the slope of the straight line passing through $A$ and $B$.</p>",
+      "steps": [
+        "Use the slope formula $m = \\frac{y_2 - y_1}{x_2 - x_1}$ for $A(-2, 6)$ and $B(4, 8)$.",
+        "$m_{AB} = \\frac{8 - 6}{4 - (-2)} = \\frac{2}{6} = \\frac{1}{3}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{3}$</p>",
+      "boardTip": "Remember $4 - (-2) = 6$, not $2$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2008,
+        "number": 49,
+        "part": "i",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m09-q117",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2008"
+      ],
+      "topicIds": [
+        "m09-t02"
+      ],
+      "question": "<p>Prove that the straight line $AB$ through $A(-2, 6)$ and $B(4, 8)$ is perpendicular to $y + 3x = 2$.</p>",
+      "steps": [
+        "From part (i), the slope of $AB$ is $m_1 = \\frac{1}{3}$.",
+        "Rewrite $y + 3x = 2$ as $y = -3x + 2$, so its slope is $m_2 = -3$.",
+        "Compute the product: $m_1 m_2 = \\frac{1}{3} \\times (-3) = -1$. Hence $AB$ is perpendicular to $y + 3x = 2$."
+      ],
+      "finalAnswer": "<p>$m_1 m_2 = \\frac{1}{3}(-3) = -1$, so the lines are perpendicular. Proved.</p>",
+      "boardTip": "Be careful reading $y + 3x = 2$: the $x$ term is written second, so the coefficient of $x$ is $+3$, giving slope $-3$.",
+      "figures": [],
+      "source": {
+        "chapter": 9,
+        "kind": "improvement",
+        "year": 2008,
+        "number": 49,
+        "part": "ii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    }
+  ]
+}

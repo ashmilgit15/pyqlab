@@ -1,0 +1,3611 @@
+{
+  "number": 2,
+  "title": "Structure of Atom",
+  "blurb": "Subatomic particles, Rutherford and Bohr models, photoelectric effect, hydrogen spectrum, de Broglie wavelength, Heisenberg's uncertainty principle, atomic orbitals, quantum numbers, and electronic configuration — 72 Kerala +1 board questions (130 sub-parts) from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "c02-q001",
+      "marks": "4",
+      "examTags": [
+        "March 2008"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Quantum numbers give the address of an electron. Explain all the four quantum numbers.</p>",
+      "steps": [
+        "Quantum numbers specify the size, shape, spatial orientation of an orbital, and the spin of an electron.",
+        "<strong>1. Principal quantum number ($n$):</strong> Gives the main shell, average distance of the electron from the nucleus, and energy of the electron in hydrogen-like species. Allowed values: $n = 1, 2, 3, 4, \\dots$",
+        "<strong>2. Azimuthal (subsidiary) quantum number ($l$):</strong> Gives the subshell (s, p, d, f), the three-dimensional shape of the orbital, and the orbital angular momentum. Allowed values for a given $n$: $l = 0, 1, 2, \\dots, (n - 1)$.",
+        "<strong>3. Magnetic quantum number ($m_l$ or $m$):</strong> Gives the spatial orientation of the orbital in a magnetic field. For a given $l$, there are $2l + 1$ allowed values: $m_l = -l, \\dots, 0, \\dots, +l$.",
+        "<strong>4. Spin quantum number ($m_s$ or $s$):</strong> Gives the spin orientation of the electron about its own axis. Allowed values are $+\\frac{1}{2}$ (clockwise/spin-up) and $-\\frac{1}{2}$ (anticlockwise/spin-down)."
+      ],
+      "finalAnswer": "<p>The four quantum numbers are Principal ($n = 1, 2, 3, \\dots$), Azimuthal ($l = 0$ to $n - 1$), Magnetic ($m_l = -l$ to $+l$), and Spin ($m_s = +\\frac{1}{2}$ or $-\\frac{1}{2}$).</p>",
+      "boardTip": "State both the physical significance and the allowed numerical values for each of the four quantum numbers to secure all 4 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2008,
+        "number": 1,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q002",
+      "marks": "3",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>Dual nature of matter was proposed by Louis-de-Broglie. Calculate the de Broglie wavelength associated with an electron with velocity 1.6 × 10<sup>6</sup> m s<sup>−1</sup>.</p>",
+      "steps": [
+        "Given: velocity of electron $v = 1.6 \\times 10^6\\text{ m s}^{-1}$, mass of electron $m = 9.1 \\times 10^{-31}\\text{ kg}$, Planck's constant $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "Apply de Broglie's equation: $\\lambda = \\frac{h}{mv} = \\frac{6.626 \\times 10^{-34}}{9.1 \\times 10^{-31} \\times 1.6 \\times 10^6}$.",
+        "Evaluate: $\\lambda = \\frac{6.626 \\times 10^{-34}}{14.56 \\times 10^{-25}} = 0.455 \\times 10^{-9}\\text{ m} = 0.455\\text{ nm}$."
+      ],
+      "finalAnswer": "<p>de Broglie wavelength, $\\lambda = 4.55 \\times 10^{-10}\\text{ m} = 0.455\\text{ nm}$.</p>",
+      "boardTip": "Remember the standard electron mass ($9.1 \\times 10^{-31}\\text{ kg}$) and $h$ ($6.626 \\times 10^{-34}\\text{ J s}$) when not printed in the question.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2009,
+        "number": 2,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Pauli's exclusion principle and Hund's rule of maximum multiplicity.</p>",
+      "steps": [
+        "<strong>Pauli's exclusion principle:</strong> No two electrons in the same atom can have the same set of all four quantum numbers ($n, l, m_l, m_s$). Equivalently, an orbital can accommodate at most two electrons, and they must have opposite spins.",
+        "<strong>Hund's rule of maximum multiplicity:</strong> Pairing of electrons in degenerate orbitals belonging to the same subshell (p, d, or f) does not take place until each orbital of that subshell is singly occupied with parallel spins."
+      ],
+      "finalAnswer": "<p><strong>Pauli's exclusion principle:</strong> No two electrons in an atom can have identical values for all four quantum numbers.<br><strong>Hund's rule:</strong> Electron pairing in degenerate orbitals begins only after each degenerate orbital has one electron with parallel spin.</p>",
+      "boardTip": "Mention 'opposite spin' for Pauli's principle and 'degenerate orbitals' for Hund's rule.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2009,
+        "number": 2,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q004",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Niels Bohr was the first to explain quantitatively the general features of hydrogen atom structure and its spectrum. Give the main postulates of Bohr's model of atom.</p>",
+      "steps": [
+        "<strong>Stationary orbits:</strong> The electron in the hydrogen atom revolves around the nucleus only in certain fixed circular paths of definite radius and energy called stationary states (orbits), without radiating energy.",
+        "<strong>Quantised energy and radius:</strong> The radius of the <i>n</i><sup>th</sup> orbit is $r_n = a_0 n^2$ ($a_0 = 52.9\\text{ pm}$) and its energy is $E_n = -R_H \\left(\\frac{1}{n^2}\\right)$ where $n = 1, 2, 3, \\dots$ and $R_H = 2.18 \\times 10^{-18}\\text{ J}$.",
+        "<strong>Frequency condition:</strong> Radiation is absorbed or emitted only when an electron jumps between two stationary states of energy difference $\\Delta E$, with frequency $\\nu = \\frac{\\Delta E}{h} = \\frac{E_2 - E_1}{h}$.",
+        "<strong>Quantisation of angular momentum:</strong> Only those orbits are permitted in which the angular momentum of the electron is an integral multiple of $\\frac{h}{2\\pi}$, i.e., $m_e v r = \\frac{nh}{2\\pi}$."
+      ],
+      "finalAnswer": "<p>Bohr's postulates cover: (i) fixed stationary circular orbits, (ii) quantised orbit energies $E_n = -R_H/n^2$, (iii) radiation frequency $\\nu = \\Delta E / h$ during transitions, and (iv) quantised angular momentum $m_e v r = \\frac{nh}{2\\pi}$.</p>",
+      "boardTip": "Include the angular momentum equation $m_e v r = \\frac{nh}{2\\pi}$ and the Bohr frequency rule $\\nu = \\Delta E / h$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q005",
+      "marks": "1½",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Find the maximum number of emission lines, when the excited electron of hydrogen atom in <i>n</i> = 6, drops to the ground state (<i>n</i> = 1).</p>",
+      "steps": [
+        "When an electron drops from level $n$ to the ground state ($n = 1$), the maximum number of spectral emission lines is given by $\\frac{n(n - 1)}{2}$.",
+        "Substitute $n = 6$: $\\frac{6(6 - 1)}{2} = \\frac{6 \\times 5}{2} = \\frac{30}{2} = 15$."
+      ],
+      "finalAnswer": "<p>Maximum number of emission lines = 15.</p>",
+      "boardTip": "For transitions down to $n_1 = 1$, use $\\frac{n(n-1)}{2}$; for transitions stopping at $n_1 > 1$, use $\\frac{(n_2 - n_1)(n_2 - n_1 + 1)}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q006",
+      "marks": "1½",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Calculate the wave number of radiation due to transition of an electron from 4<sup>th</sup> orbit to 2<sup>nd</sup> orbit (<i>R</i><sub>H</sub> = 109677 cm<sup>−1</sup>).</p>",
+      "steps": [
+        "Here $n_1 = 2$ and $n_2 = 4$, with $R_H = 109677\\text{ cm}^{-1}$.",
+        "Use the Rydberg formula: $\\bar{\\nu} = \\frac{1}{\\lambda} = R_H \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = 109677 \\left(\\frac{1}{2^2} - \\frac{1}{4^2}\\right)$.",
+        "Simplify: $\\bar{\\nu} = 109677 \\left(\\frac{1}{4} - \\frac{1}{16}\\right) = 109677 \\times \\frac{3}{16} = 20564.44\\text{ cm}^{-1}$."
+      ],
+      "finalAnswer": "<p>Wave number, $\\bar{\\nu} = 20564.4\\text{ cm}^{-1}$.</p>",
+      "boardTip": "Keep $n_1 < n_2$ in the Rydberg equation so that the calculated wave number is positive.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q007",
+      "marks": "1½",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>During Rutherford's α-ray scattering experiment, it was observed that most of the α-particles passed through the gold foil without any deflection, a small fraction deflected by small angles and very few bounced back. What are the main conclusions made by Rutherford?</p>",
+      "steps": [
+        "Since most α-particles passed straight through without deflection, most of the space inside the atom is empty.",
+        "Since a few positively charged α-particles were deflected or bounced back, the positive charge of the atom is concentrated in a very small region at the centre called the nucleus.",
+        "The volume occupied by the nucleus is negligibly small compared to the total volume of the atom."
+      ],
+      "finalAnswer": "<p>(i) Most space in the atom is empty.<br>(ii) The positive charge and almost all the mass are concentrated in a tiny central region called the nucleus.<br>(iii) The nuclear volume is negligible compared to the atomic volume.</p>",
+      "boardTip": "Pair each experimental observation directly with its physical conclusion.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2010,
+        "number": 4,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q008",
+      "marks": "1½",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Give the atom model proposed by Rutherford based on his α-ray scattering experiment.</p>",
+      "steps": [
+        "Rutherford proposed the nuclear model of the atom.",
+        "In this model, the positive charge and most of the mass of the atom are concentrated in an extremely small central region called the nucleus.",
+        "Electrons revolve around the nucleus at very high speeds in circular paths called orbits, held by electrostatic forces of attraction between the nucleus and electrons."
+      ],
+      "finalAnswer": "<p>Rutherford's nuclear model: positive charge and most mass reside in a tiny central nucleus, while electrons revolve around it in circular orbits held by electrostatic attraction.</p>",
+      "boardTip": "State at least two clear postulates when asked for Rutherford's nuclear model.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2010,
+        "number": 4,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q009",
+      "marks": "2",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>What are the main drawbacks of Rutherford's model and how Niels Bohr overcame these defects in his model?</p>",
+      "steps": [
+        "<strong>Drawbacks of Rutherford's model:</strong> (i) According to classical electromagnetic theory, an accelerating charged electron must continuously emit radiation, lose energy, and spiral into the nucleus; thus Rutherford's model cannot explain the stability of the atom. (ii) It cannot explain the electronic structure of the atom or the line spectra of elements.",
+        "<strong>How Bohr overcame them:</strong> Niels Bohr postulated that electrons revolve only in fixed stationary circular orbits without radiating energy, and emit or absorb radiation only when jumping between quantised energy levels."
+      ],
+      "finalAnswer": "<p><strong>Drawbacks:</strong> Cannot explain atomic stability or electronic structure/line spectra.<br><strong>Bohr's fix:</strong> Assigned fixed, quantised stationary circular orbits in which electrons do not radiate energy.</p>",
+      "boardTip": "Remember the two core failures: stability of the atom and electronic structure/line spectra.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2010,
+        "number": 4,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q010",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Based on his α-ray scattering experiment, Rutherford proposed the nuclear model of an atom. Give the main postulates of Rutherford's atom model.</p>",
+      "steps": [
+        "The positive charge and most of the mass of the atom are concentrated in an extremely small central region called the nucleus.",
+        "Electrons revolve around the nucleus at very high speed in circular paths called orbits.",
+        "The electrons and the nucleus are held together by electrostatic forces of attraction."
+      ],
+      "finalAnswer": "<p>1. Positive charge and most mass are concentrated in a tiny nucleus.<br>2. Electrons revolve around the nucleus in circular orbits at high speeds.<br>3. Nucleus and electrons are held together by electrostatic attraction.</p>",
+      "boardTip": "Write all three postulates clearly to cover both 2-mark and 3-mark variations.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q011",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write the important demerits of Rutherford model.</p>",
+      "steps": [
+        "An accelerating electron revolving around the nucleus should radiate energy and spiral into the nucleus, so the model fails to explain the stability of the atom.",
+        "It gives no information about the distribution and energies of electrons around the nucleus (electronic structure) and cannot explain atomic line spectra."
+      ],
+      "finalAnswer": "<p>(i) Rutherford's model cannot explain the stability of the atom.<br>(ii) It cannot explain the electronic structure of the atom.</p>",
+      "boardTip": "For a 1-mark question, stating both atomic stability and electronic structure concisely earns full credit.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q012",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>The threshold frequency, ν<sub>0</sub> for a metal is 6.2 × 10<sup>4</sup> s<sup>−1</sup>. Calculate the K.E. of an ejected electron when the radiation of frequency, ν = 8.7 × 10<sup>4</sup> s<sup>−1</sup> strikes the metal.</p>",
+      "steps": [
+        "Given: $\\nu_0 = 6.2 \\times 10^4\\text{ s}^{-1}$, $\\nu = 8.7 \\times 10^4\\text{ s}^{-1}$, and $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "From Einstein's photoelectric equation: $\\text{K.E.} = h\\nu - h\\nu_0 = h(\\nu - \\nu_0)$.",
+        "Substitute the given values: $\\text{K.E.} = 6.626 \\times 10^{-34} \\times (8.7 \\times 10^4 - 6.2 \\times 10^4) = 6.626 \\times 10^{-34} \\times 2.5 \\times 10^4 = 16.565 \\times 10^{-30}\\text{ J} = 1.6565 \\times 10^{-29}\\text{ J}$."
+      ],
+      "finalAnswer": "<p>Kinetic energy of the ejected electron = $1.6565 \\times 10^{-29}\\text{ J}$ ($16.565 \\times 10^{-30}\\text{ J}$).</p>",
+      "boardTip": "Use the exact printed frequencies ($10^4\\text{ s}^{-1}$) and factor out $h$ before subtracting $\\nu - \\nu_0$ to avoid arithmetic slips.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q013",
+      "marks": "2",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>The electrons in an atom are designated by a set of quantum numbers labeled as <i>n</i>, <i>l</i>, <i>m</i> and <i>s</i>. Give the values of <i>n</i>, <i>l</i>, <i>m</i> and <i>s</i> for the valence electron of sodium atom (Atomic number = 11).</p>",
+      "steps": [
+        "Write the electronic configuration of sodium (<sub>11</sub>Na): 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>1</sup>.",
+        "The valence (last) electron enters the 3s subshell.",
+        "For a 3s electron: $n = 3$, $l = 0$ (since it is an s orbital), $m = 0$ (only allowed value when $l = 0$), and $s = +\\frac{1}{2}$ or $-\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$n = 3$, $l = 0$, $m = 0$, and $s = +\\frac{1}{2}$ or $-\\frac{1}{2}$.</p>",
+      "boardTip": "Always write the electronic configuration first to identify the subshell of the valence electron.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2011,
+        "number": 6,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q014",
+      "marks": "2",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Which of the following set of quantum numbers are not allowed?</p><ul><li>i) <i>n</i> = 3, <i>l</i> = 3, <i>m</i> = −3, <i>s</i> = +½</li><li>ii) <i>n</i> = 2, <i>l</i> = 1, <i>m</i> = 0, <i>s</i> = −½</li><li>iii) <i>n</i> = 1, <i>l</i> = 0, <i>m</i> = 0, <i>s</i> = +½</li><li>iv) <i>n</i> = 0, <i>l</i> = 0, <i>m</i> = 0, <i>s</i> = +½</li></ul>",
+      "steps": [
+        "Check the allowed rules: $n \\ge 1$, $0 \\le l \\le n - 1$, $-l \\le m \\le +l$, and $s = \\pm \\frac{1}{2}$.",
+        "Set (i) has $n = 3, l = 3$: invalid because $l$ cannot equal $n$ (maximum $l = n - 1 = 2$).",
+        "Sets (ii) and (iii) satisfy all rules and are allowed. Set (iv) has $n = 0$: invalid because $n$ must be a positive integer ($1, 2, 3, \\dots$)."
+      ],
+      "finalAnswer": "<p>Sets (i) $n = 3, l = 3, m = -3, s = +\\frac{1}{2}$ and (iv) $n = 0, l = 0, m = 0, s = +\\frac{1}{2}$ are not allowed.</p>",
+      "boardTip": "Check three conditions in order: $n \\ge 1$, $l < n$, and $|m| \\le l$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2011,
+        "number": 6,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q015",
+      "marks": "1",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Pauli's exclusion principle.</p>",
+      "steps": [
+        "Pauli's exclusion principle restricts electron occupancy using the four quantum numbers.",
+        "It states that no two electrons in an atom can have the same set of four quantum numbers; equivalently, an orbital can hold at most two electrons with opposite spins."
+      ],
+      "finalAnswer": "<p>No two electrons in an atom can have the same set of four quantum numbers (an orbital can accommodate at most two electrons with opposite spin).</p>",
+      "boardTip": "Either the four-quantum-numbers statement or the two-electrons-with-opposite-spin formulation is accepted.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2011,
+        "number": 6,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q016",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>Heisenberg's uncertainty principle rules out the existence of definite paths for electrons and other similar particles. State Heisenberg's uncertainty principle.</p>",
+      "steps": [
+        "Heisenberg's uncertainty principle links uncertainties in position and momentum of a microscopic particle.",
+        "It states that it is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron (or moving microscopic particle)."
+      ],
+      "finalAnswer": "<p>It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron.</p>",
+      "boardTip": "Include the key word 'simultaneously' and specify 'exact position and exact momentum (or velocity)'.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q017",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>Calculate the uncertainty in the velocity of a cricket ball of mass 130 g, if the uncertainty in its position is of the order of 1.2 Å.</p>",
+      "steps": [
+        "Convert given quantities to SI units: $m = 130\\text{ g} = 130 \\times 10^{-3}\\text{ kg} = 0.130\\text{ kg}$, $\\Delta x = 1.2\\text{ Å} = 1.2 \\times 10^{-10}\\text{ m}$, and $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "From Heisenberg's uncertainty relation $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$, the minimum uncertainty in velocity is $\\Delta v = \\frac{h}{4\\pi m \\Delta x}$.",
+        "Substitute: $\\Delta v = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 0.130 \\times 1.2 \\times 10^{-10}} = \\frac{6.626 \\times 10^{-34}}{1.959 \\times 10^{-10}} = 3.38 \\times 10^{-24}\\text{ m s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Uncertainty in velocity, $\\Delta v = 3.38 \\times 10^{-24}\\text{ m s}^{-1}$.</p>",
+      "boardTip": "Convert grams to kilograms and ångströms ($1\\text{ Å} = 10^{-10}\\text{ m}$) before substituting; the tiny $\\Delta v$ shows uncertainty is negligible for macroscopic objects.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q018",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>The photon has a momentum as well as a wavelength. Which property of matter is revealed in the above statement?</p>",
+      "steps": [
+        "Momentum is a characteristic property of particles, whereas wavelength is a characteristic property of waves.",
+        "Possessing both momentum and wavelength demonstrates the dual behaviour (wave-particle duality) of matter and radiation."
+      ],
+      "finalAnswer": "<p>Dual behaviour of matter (wave-particle duality).</p>",
+      "boardTip": "Connect 'momentum' to particle nature and 'wavelength' to wave nature.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 8,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q019",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>A photon has a mass of 8.6 × 10<sup>−30</sup> kg. Calculate its wavelength. (Planck's constant = 6.626 × 10<sup>−34</sup> J s)</p>",
+      "steps": [
+        "For a photon, velocity $v = c = 3 \\times 10^8\\text{ m s}^{-1}$, mass $m = 8.6 \\times 10^{-30}\\text{ kg}$, and $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "Apply de Broglie's equation: $\\lambda = \\frac{h}{mv} = \\frac{6.626 \\times 10^{-34}}{8.6 \\times 10^{-30} \\times 3 \\times 10^8}$.",
+        "Calculate: $\\lambda = \\frac{6.626 \\times 10^{-34}}{2.58 \\times 10^{-21}} = 2.57 \\times 10^{-13}\\text{ m} = 0.257\\text{ pm}$."
+      ],
+      "finalAnswer": "<p>Wavelength of the photon, $\\lambda = 2.57 \\times 10^{-13}\\text{ m} = 0.257\\text{ pm}$.</p>",
+      "boardTip": "Since the particle is a photon, use the speed of light $c = 3 \\times 10^8\\text{ m s}^{-1}$ for velocity.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 8,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q020",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>In order to specify the size, energy, shape and orientation of orbitals and spin of the electrons, we need 4 quantum numbers. Write the 4 quantum numbers.</p>",
+      "steps": [
+        "Three quantum numbers ($n, l, m_l$) describe the orbital (size, shape, and orientation).",
+        "The fourth quantum number ($m_s$) describes the spin orientation of the electron."
+      ],
+      "finalAnswer": "<p>Principal quantum number ($n$), Azimuthal quantum number ($l$), Magnetic quantum number ($m_l$), and Spin quantum number ($m_s$).</p>",
+      "boardTip": "Include the symbol ($n, l, m_l, m_s$) alongside each quantum number's name.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "a-i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q021",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Represent the orbital with the following quantum numbers: <i>n</i> = 4 and <i>l</i> = 0.</p>",
+      "steps": [
+        "The principal quantum number $n = 4$ gives the shell number 4.",
+        "The azimuthal quantum number $l = 0$ corresponds to the s subshell. Combining them gives 4s."
+      ],
+      "finalAnswer": "<p>4s</p>",
+      "boardTip": "Map $l = 0, 1, 2, 3$ to s, p, d, f respectively.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "a-ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q022",
+      "marks": "3",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State the rules behind the electronic configuration in an atom.</p>",
+      "steps": [
+        "<strong>1. Aufbau principle:</strong> Orbitals are filled in the increasing order of their energies (lowest energy orbitals are filled first).",
+        "<strong>2. Pauli's exclusion principle:</strong> No two electrons in an atom can have the same set of four quantum numbers; an orbital can hold at most two electrons with opposite spin.",
+        "<strong>3. Hund's rule of maximum multiplicity:</strong> Electron pairing takes place in degenerate orbitals only after all such orbitals are singly occupied with parallel spins."
+      ],
+      "finalAnswer": "<p>The three rules are: (1) Aufbau principle (filling in order of increasing energy), (2) Pauli's exclusion principle (at most two electrons per orbital with opposite spins), and (3) Hund's rule of maximum multiplicity (pairing begins only after degenerate orbitals are singly filled).</p>",
+      "boardTip": "Whenever asked for 'the rules behind electronic configuration' for 3 marks, state all three: Aufbau, Pauli, and Hund (1 mark each).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q023",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>The dual behaviour of matter was proposed by French physicist de Broglie. State the dual behaviour of matter.</p>",
+      "steps": [
+        "Like electromagnetic radiation, microscopic material particles in motion do not exhibit purely particle behaviour.",
+        "Matter has both particle nature (momentum $p = mv$) and wave nature (wavelength $\\lambda = h/mv$); this is called the dual behaviour of matter."
+      ],
+      "finalAnswer": "<p>Matter possesses both particle nature and wave nature (dual behaviour of matter).</p>",
+      "boardTip": "State clearly that moving matter exhibits both particle-like and wave-like properties.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q024",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>A moving electron has a de Broglie wavelength of 7 × 10<sup>−7</sup> m. Calculate its kinetic energy. (Planck's constant = 6.626 × 10<sup>−34</sup> J s, mass of an electron = 9.1 × 10<sup>−31</sup> kg)</p>",
+      "steps": [
+        "From de Broglie's equation $\\lambda = \\frac{h}{mv}$, find the velocity: $v = \\frac{h}{m\\lambda} = \\frac{6.626 \\times 10^{-34}}{9.1 \\times 10^{-31} \\times 7 \\times 10^{-7}} = 1.04 \\times 10^3\\text{ m s}^{-1}$ ($0.104 \\times 10^4\\text{ m s}^{-1}$).",
+        "Calculate the kinetic energy: $\\text{K.E.} = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 9.1 \\times 10^{-31} \\times (1.04 \\times 10^3)^2$.",
+        "Evaluate: $\\text{K.E.} = 4.55 \\times 10^{-31} \\times 1.0816 \\times 10^6 = 4.92 \\times 10^{-25}\\text{ J}$ ($0.0492 \\times 10^{-23}\\text{ J}$)."
+      ],
+      "finalAnswer": "<p>Kinetic energy of the electron = $4.92 \\times 10^{-25}\\text{ J}$ ($0.0492 \\times 10^{-23}\\text{ J}$).</p>",
+      "boardTip": "Check the units of $\\frac{1}{2}mv^2$: with $m$ in $\\text{kg}$ and $v$ in $\\text{m s}^{-1}$, the energy unit is Joules ($\\text{J}$), not $\\text{kJ mol}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q025",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>The general features of the structure of a hydrogen atom and hydrogen-like species were quantitatively explained by Niels Bohr. Write any postulate of the Bohr's model of hydrogen atom.</p>",
+      "steps": [
+        "An electron in a hydrogen atom revolves around the nucleus in certain fixed circular paths of fixed radius and energy called stationary orbits without radiating energy.",
+        "Alternatively, the angular momentum of the electron is quantised: $m_e v r = \\frac{nh}{2\\pi}$ ($n = 1, 2, 3, \\dots$)."
+      ],
+      "finalAnswer": "<p>The electron in a hydrogen atom moves around the nucleus in fixed circular paths of fixed radius and energy called stationary states (orbits) without losing energy.</p>",
+      "boardTip": "For a 1-mark question asking for 'any postulate', one complete, accurate postulate is sufficient.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 11,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q026",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Calculate the radius of the second orbit of Li<sup>2+</sup>. (Express answer in nm).</p>",
+      "steps": [
+        "For a hydrogen-like species of atomic number $Z$, the radius of the <i>n</i><sup>th</sup> Bohr orbit is $r_n = \\frac{a_0 n^2}{Z}$, where $a_0 = 52.9\\text{ pm}$.",
+        "For Li<sup>2+</sup>, $Z = 3$, and for the second orbit, $n = 2$.",
+        "Calculate $r_2 = \\frac{52.9 \\times 2^2}{3} = \\frac{52.9 \\times 4}{3} = 70.53\\text{ pm}$.",
+        "Convert picometres to nanometres ($1\\text{ pm} = 10^{-3}\\text{ nm}$): $r_2 = 70.53 \\times 10^{-3}\\text{ nm} = 0.07053\\text{ nm}$."
+      ],
+      "finalAnswer": "<p>Radius of the second orbit of Li<sup>2+</sup> = $0.07053\\text{ nm}$ ($70.53\\text{ pm}$).</p>",
+      "boardTip": "Read unit instructions carefully: $r_n = 52.9\\,n^2/Z$ gives picometres, so divide by $1000$ to express the final answer in nanometres.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 11,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q027",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>Photoelectric effect was first observed by Hertz. The number of electrons ejected in the photoelectric effect is proportional to ………… of light used. (frequency, intensity)</p>",
+      "steps": [
+        "In the photoelectric effect, each incident photon of frequency above $\\nu_0$ ejects at most one electron.",
+        "Higher light intensity means more photons strike the metal surface per second, so the number of ejected electrons is proportional to the intensity of light."
+      ],
+      "finalAnswer": "<p>intensity</p>",
+      "boardTip": "Intensity controls the number of photoelectrons ejected; frequency controls their maximum kinetic energy.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 12,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q028",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>Select the correct statement related to the photoelectric effect:</p><ul><li>i) Threshold frequency is the maximum frequency required to photoelectric emission from a particular metal.</li><li>ii) The kinetic energy of the photoelectrons is directly proportional to the frequency of incident light.</li><li>iii) Work function is same for all metals.</li></ul>",
+      "steps": [
+        "Statement (i) is false because threshold frequency ($\\nu_0$) is the <em>minimum</em> frequency required for photoemission.",
+        "Statement (iii) is false because work function ($h\\nu_0$) is characteristic of each metal and differs from metal to metal.",
+        "By elimination, statement (ii) is the intended correct option (reflecting that photoelectron kinetic energy increases with incident frequency above $\\nu_0$)."
+      ],
+      "finalAnswer": "<p>ii) The kinetic energy of the photoelectrons is directly proportional to the frequency of incident light.</p>",
+      "boardTip": "Remember $\\nu_0$ is a minimum (not maximum) threshold and work function depends on the metal.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 12,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q029",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>A large number of orbitals are possible in an atom. Using s, p, d or f notations describe the orbital with the following quantum numbers: i) <i>n</i> = 4, <i>l</i> = 0 &nbsp;&nbsp; ii) <i>n</i> = 3, <i>l</i> = 2</p>",
+      "steps": [
+        "For i) $n = 4$ and $l = 0$: $l = 0$ corresponds to the s subshell, so the orbital is 4s.",
+        "For ii) $n = 3$ and $l = 2$: $l = 2$ corresponds to the d subshell, so the orbital is 3d."
+      ],
+      "finalAnswer": "<p>i) 4s &nbsp;&nbsp; ii) 3d</p>",
+      "boardTip": "Write the principal quantum number $n$ followed by the subshell letter ($0 \\to s$, $1 \\to p$, $2 \\to d$, $3 \\to f$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2013,
+        "number": 13,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q030",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>The Balmer series of lines in the hydrogen spectrum appear in the visible region of the electromagnetic spectrum. Calculate the wave number of the second line in the Balmer series. (Rydberg constant for Hydrogen is 109677 cm<sup>−1</sup>)</p>",
+      "steps": [
+        "For the Balmer series, $n_1 = 2$. The first line corresponds to $n_2 = 3$, and the second line corresponds to $n_2 = 4$.",
+        "Use the Rydberg equation: $\\bar{\\nu} = \\frac{1}{\\lambda} = R_H \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = 109677 \\left(\\frac{1}{2^2} - \\frac{1}{4^2}\\right)$.",
+        "Evaluate: $\\bar{\\nu} = 109677 \\times \\frac{3}{16} = 20564.44\\text{ cm}^{-1}$."
+      ],
+      "finalAnswer": "<p>Wave number, $\\bar{\\nu} = 20564.4\\text{ cm}^{-1}$.</p>",
+      "boardTip": "In the Balmer series ($n_1 = 2$), the <i>k</i><sup>th</sup> line has $n_2 = 2 + k$, so the second line has $n_2 = 4$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2013,
+        "number": 13,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q031",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Bohr model of hydrogen atom contradicts dual behaviour of matter and Heisenberg's uncertainty principle. Justify.</p>",
+      "steps": [
+        "Bohr's model treats the electron purely as a charged particle moving in a well-defined circular path of fixed radius and velocity, ignoring the wave character (dual nature) of matter.",
+        "Defining an exact circular orbit requires specifying both the exact position and the exact velocity of the electron simultaneously, which directly contradicts Heisenberg's uncertainty principle."
+      ],
+      "finalAnswer": "<p>Bohr's model ignores the wave nature of the electron and assumes fixed orbits where both position and velocity are simultaneously known, contradicting both de Broglie's dual behaviour and Heisenberg's uncertainty principle.</p>",
+      "boardTip": "Make one clear point for each: wave character (de Broglie) and simultaneous position/velocity (Heisenberg).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2013,
+        "number": 13,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q032",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c02-t01"
+      ],
+      "question": "<p>The number of electrons, protons and neutrons in a species are equal to 18, 16 and 16 respectively. Assign the proper symbol to the species.</p>",
+      "steps": [
+        "Atomic number $Z = \\text{number of protons} = 16$ (sulfur, S), and mass number $A = \\text{protons} + \\text{neutrons} = 16 + 16 = 32$.",
+        "Net charge $= \\text{protons} - \\text{electrons} = 16 - 18 = -2$, so the species is <sup>32</sup><sub>16</sub>S<sup>2−</sup> (denoted <sup>32</sup><sub>16</sub>X<sup>2−</sup> in general form)."
+      ],
+      "finalAnswer": "<p><sup>32</sup><sub>16</sub>S<sup>2−</sup> (or <sup>32</sup><sub>16</sub>X<sup>2−</sup>)</p>",
+      "boardTip": "Compute atomic number from protons, mass number from protons + neutrons, and net charge from protons − electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2014,
+        "number": 14,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q033",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write any two drawbacks of the Rutherford model of atom.</p>",
+      "steps": [
+        "An accelerating revolving electron should continuously lose energy by emitting radiation and fall into the nucleus; thus Rutherford's model cannot explain the stability of the atom.",
+        "It does not explain the electronic structure (arrangement and energies of electrons) or atomic line spectra."
+      ],
+      "finalAnswer": "<p>(i) Cannot explain the stability of the atom.<br>(ii) Cannot explain the electronic structure of the atom.</p>",
+      "boardTip": "State two distinct points clearly for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2014,
+        "number": 14,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q034",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>Among the following electronic configurations, which one is correct? Substantiate your answer.</p>",
+      "steps": [
+        "All three orbital box diagrams represent 7 electrons (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>, nitrogen).",
+        "Diagram (i) places one electron in each 2p orbital, but the middle electron has opposite spin; diagram (ii) pairs two electrons in the first 2p orbital while leaving the third 2p orbital empty.",
+        "Diagram (iii) is correct because, according to Hund's rule of maximum multiplicity, degenerate orbitals are first singly occupied with parallel spins before pairing begins."
+      ],
+      "finalAnswer": "<p>Configuration (iii) is correct, because by Hund's rule of maximum multiplicity degenerate orbitals are singly occupied with parallel spins before any pairing occurs.</p>",
+      "boardTip": "Check both conditions of Hund's rule: single occupancy of all degenerate orbitals AND parallel spins.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q014-f1.png",
+          "placement": "question",
+          "alt": "Three orbital box diagrams labelled (i), (ii), and (iii) showing 1s, 2s, and 2p electron spins for nitrogen: (i) has unpaired 2p electrons with mixed spins, (ii) has paired electrons in the first 2p orbital leaving one 2p orbital empty, and (iii) has three parallel-spin unpaired electrons across the three 2p orbitals.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2014,
+        "number": 14,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q035",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>Write the subshell-wise electronic configurations of the following elements: i) Cu (<i>Z</i> = 29), ii) Cr (<i>Z</i> = 24). Give reason for the extra stability of these atoms.</p>",
+      "steps": [
+        "Write the configurations: i) <sub>29</sub>Cu: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup> (or [Ar] 3d<sup>10</sup> 4s<sup>1</sup>). ii) <sub>24</sub>Cr: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup> (or [Ar] 3d<sup>5</sup> 4s<sup>1</sup>).",
+        "Reason for extra stability: completely filled (d<sup>10</sup>) and half-filled (d<sup>5</sup>) subshells have symmetrical electron distribution and large exchange energy, conferring extra stability."
+      ],
+      "finalAnswer": "<p>i) <sub>29</sub>Cu: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup> ([Ar] 3d<sup>10</sup> 4s<sup>1</sup>)<br>ii) <sub>24</sub>Cr: 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup> ([Ar] 3d<sup>5</sup> 4s<sup>1</sup>)<br>Reason: Half-filled (3d<sup>5</sup>) and completely filled (3d<sup>10</sup>) configurations have extra stability due to symmetry and higher exchange energy.</p>",
+      "boardTip": "Remember Cr is 3d<sup>5</sup> 4s<sup>1</sup> (not 3d<sup>4</sup> 4s<sup>2</sup>) and Cu is 3d<sup>10</sup> 4s<sup>1</sup> (not 3d<sup>9</sup> 4s<sup>2</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "august",
+        "year": 2014,
+        "number": 15,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q036",
+      "marks": "1",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c02-t01"
+      ],
+      "question": "<p>Canal rays were discovered by discharge tube experiments conducted in a modified cathode ray tube. Give any two characteristics of canal rays.</p>",
+      "steps": [
+        "Unlike cathode rays, the charge-to-mass ratio and nature of canal rays depend on the nature of the gas present in the discharge tube.",
+        "Canal rays consist of positively charged gaseous ions; they are invisible and can be observed using fluorescent or phosphorescent materials."
+      ],
+      "finalAnswer": "<p>(i) The nature of canal rays depends on the nature of the gas present in the cathode ray tube (they are positively charged gaseous ions).<br>(ii) They are invisible and are detected using fluorescent or phosphorescent materials.</p>",
+      "boardTip": "Contrast canal rays with cathode rays: canal rays depend on the residual gas, whereas cathode rays do not.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "august",
+        "year": 2014,
+        "number": 15,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q037",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>A microscope with suitable photons is employed to locate an electron in an atom within a distance of 0.4 Å. What is the uncertainty involved in the measurement of its velocity?</p>",
+      "steps": [
+        "Given: $\\Delta x = 0.4\\text{ Å} = 0.4 \\times 10^{-10}\\text{ m}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$, $m = 9.1 \\times 10^{-31}\\text{ kg}$.",
+        "From Heisenberg's uncertainty principle, $\\Delta x \\cdot m\\Delta v = \\frac{h}{4\\pi}$, so $\\Delta v = \\frac{h}{4\\pi m \\Delta x}$.",
+        "Calculate: $\\Delta v = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 0.4 \\times 10^{-10}} = 1.45 \\times 10^6\\text{ m s}^{-1}$ ($0.145 \\times 10^7\\text{ m s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>Uncertainty in velocity, $\\Delta v = 1.45 \\times 10^6\\text{ m s}^{-1}$ ($0.145 \\times 10^7\\text{ m s}^{-1}$).</p>",
+      "boardTip": "Convert $0.4\\text{ Å}$ to $0.4 \\times 10^{-10}\\text{ m}$ before substituting into $\\frac{h}{4\\pi m \\Delta x}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "august",
+        "year": 2014,
+        "number": 15,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q038",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c02-t01"
+      ],
+      "question": "<p>The number of protons, electrons and neutrons in a species are equal to 17, 18 and 18 respectively. Which of the following will be the proper symbol of this species?</p><ul><li>(A) <sup>35</sup><sub>17</sub>Cl</li><li>(B) <sup>35</sup><sub>17</sub>Cl<sup>−</sup></li><li>(C) <sup>36</sup><sub>17</sub>Cl</li><li>(D) <sup>36</sup><sub>17</sub>Cl<sup>−</sup></li></ul>",
+      "steps": [
+        "Atomic number $Z = 17$ (Cl) and mass number $A = \\text{protons} + \\text{neutrons} = 17 + 18 = 35$.",
+        "Charge $= 17 - 18 = -1$, so the species is <sup>35</sup><sub>17</sub>Cl<sup>−</sup>."
+      ],
+      "finalAnswer": "<p>(B) <sup>35</sup><sub>17</sub>Cl<sup>−</sup></p>",
+      "boardTip": "Be careful not to add electrons to neutrons when finding mass number $A = p + n$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q039",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Give any 2 postulates of Rutherford's nuclear model of an atom.</p>",
+      "steps": [
+        "All the positive charge and most of the mass of the atom are concentrated in an extremely small central region called the nucleus.",
+        "Electrons revolve around the nucleus at very high speeds in circular orbits, held by electrostatic forces of attraction."
+      ],
+      "finalAnswer": "<p>1. All the positive charge and most of the mass are concentrated in a tiny nucleus.<br>2. Electrons revolve around the nucleus at high speed in circular orbits (held by electrostatic attraction).</p>",
+      "boardTip": "Keep postulates (the proposed structure) distinct from experimental observations and conclusions.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "b-i",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q040",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write the two main drawbacks of Rutherford's atomic model.</p>",
+      "steps": [
+        "According to Maxwell's electromagnetic theory, an accelerating charged electron should lose energy by radiation and spiral into the nucleus; hence the model cannot explain atomic stability.",
+        "It cannot explain the electronic structure of the atom or line spectra."
+      ],
+      "finalAnswer": "<p>(i) Rutherford's model cannot explain the stability of the atom.<br>(ii) It cannot explain the electronic structure of the atom.</p>",
+      "boardTip": "Stability and electronic structure are the two standard board-key points.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "b-ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q041",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Representation of the orbital with quantum numbers <i>n</i> = 3, <i>l</i> = 1 is …………</p><ul><li>i) 3s</li><li>ii) 3d</li><li>iii) 3p</li><li>iv) 1s</li></ul>",
+      "steps": [
+        "The principal quantum number $n = 3$ indicates the third shell.",
+        "The azimuthal quantum number $l = 1$ denotes the p subshell, giving 3p."
+      ],
+      "finalAnswer": "<p>iii) 3p</p>",
+      "boardTip": "Remember $l = 0 \\to s$, $l = 1 \\to p$, $l = 2 \\to d$, $l = 3 \\to f$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 17,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q042",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Which of the following sets of quantum numbers are NOT possible?</p><ul><li>1) <i>n</i> = 2, <i>l</i> = 2, <i>m</i><sub>l</sub> = 0, <i>m</i><sub>s</sub> = +½</li><li>2) <i>n</i> = 1, <i>l</i> = 0, <i>m</i><sub>l</sub> = 0, <i>m</i><sub>s</sub> = −½</li><li>3) <i>n</i> = 3, <i>l</i> = 2, <i>m</i><sub>l</sub> = −3, <i>m</i><sub>s</sub> = +½</li><li>4) <i>n</i> = 2, <i>l</i> = 1, <i>m</i><sub>l</sub> = 1, <i>m</i><sub>s</sub> = +½</li></ul>",
+      "steps": [
+        "Verify the constraints $0 \\le l \\le n - 1$ and $-l \\le m_l \\le +l$ for each set.",
+        "Set 1 violates $l < n$ ($n = 2, l = 2$), and set 3 violates $|m_l| \\le l$ ($l = 2, m_l = -3$); sets 2 and 4 are valid."
+      ],
+      "finalAnswer": "<p>Sets 1 ($n = 2, l = 2, m_l = 0, m_s = +\\frac{1}{2}$) and 3 ($n = 3, l = 2, m_l = -3, m_s = +\\frac{1}{2}$) are NOT possible.</p>",
+      "boardTip": "Check every quantum number in sequence ($n$, then $l$, then $m_l$, then $m_s$) so you do not miss a second invalid set.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 17,
+        "part": "b-i",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q043",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Justify why the invalid sets of quantum numbers in Q17(b)(i) (1: <i>n</i> = 2, <i>l</i> = 2, <i>m</i><sub>l</sub> = 0, <i>m</i><sub>s</sub> = +½; and 3: <i>n</i> = 3, <i>l</i> = 2, <i>m</i><sub>l</sub> = −3, <i>m</i><sub>s</sub> = +½) are not possible.</p>",
+      "steps": [
+        "For a given principal quantum number $n$, the azimuthal quantum number $l$ can take values from $0$ to $n - 1$. Thus when $n = 2$, $l$ can only be $0$ or $1$ and cannot be $2$.",
+        "For a given azimuthal quantum number $l$, the magnetic quantum number $m_l$ can take values from $-l$ to $+l$. Thus when $l = 2$, $m_l$ can only be $-2, -1, 0, +1, +2$ and cannot be $-3$."
+      ],
+      "finalAnswer": "<p>When $n = 2$, $l$ can only be $0$ or $1$ (so $l = 2$ is impossible). When $l = 2$, $m_l$ ranges from $-2$ to $+2$ (so $m_l = -3$ is impossible).</p>",
+      "boardTip": "List the exact allowed range of values in your justification for full marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 17,
+        "part": "b-ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q044",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>The quantum numbers provide valuable information regarding electrons in an atom. Which one of the following statements is CORRECT about quantum numbers?</p><ul><li>i) The principal quantum number can have fractional values.</li><li>ii) The azimuthal quantum number defines the three dimensional shape of the orbital.</li><li>iii) The magnetic quantum number determines the size of the orbital.</li><li>iv) Spin quantum number gives information about the spatial orientation of the orbital with respect to standard set coordinate axes.</li></ul>",
+      "steps": [
+        "Check each statement: (i) is false ($n$ takes positive integer values $1, 2, 3, \\dots$); (iii) is false (size is determined by $n$, while $m_l$ gives orientation); (iv) is false (spatial orientation is given by $m_l$, not $m_s$).",
+        "Statement (ii) is correct: the azimuthal quantum number $l$ defines the three-dimensional shape of the orbital."
+      ],
+      "finalAnswer": "<p>(ii) The azimuthal quantum number defines the three dimensional shape of the orbital.</p>",
+      "boardTip": "Keep the four roles distinct: $n \\to$ size/energy, $l \\to$ shape, $m_l \\to$ spatial orientation, $m_s \\to$ electron spin.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2015,
+        "number": 18,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q045",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>A photon has a wavelength of 3.5 Å. Calculate its mass. (Given <i>h</i> = 6.626 × 10<sup>−34</sup> J s, velocity of light = 3 × 10<sup>8</sup> m s<sup>−1</sup>)</p>",
+      "steps": [
+        "Given: $\\lambda = 3.5\\text{ Å} = 3.5 \\times 10^{-10}\\text{ m}$, $v = 3 \\times 10^8\\text{ m s}^{-1}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "From de Broglie's equation $\\lambda = \\frac{h}{mv}$, solve for $m$: $m = \\frac{h}{v\\lambda} = \\frac{6.626 \\times 10^{-34}}{3 \\times 10^8 \\times 3.5 \\times 10^{-10}}$.",
+        "Evaluate: $m = \\frac{6.626 \\times 10^{-34}}{1.05 \\times 10^{-1}} = 6.31 \\times 10^{-33}\\text{ kg}$."
+      ],
+      "finalAnswer": "<p>Mass of the photon, $m = 6.31 \\times 10^{-33}\\text{ kg}$.</p>",
+      "boardTip": "Remember $1\\text{ Å} = 10^{-10}\\text{ m}$ when converting wavelength to SI units.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2015,
+        "number": 18,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q046",
+      "marks": "1",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>The uncertainty principle contributed significantly in the formulation of the quantum mechanical model of atom. Which one of the following statements is CORRECT about the uncertainty principle?</p><ul><li>i) The exact position and the exact momentum of an electron in an atom can be determined simultaneously.</li><li>ii) It is a consequence of the dual behavior of matter and radiation.</li><li>iii) It is significant only for motion of microscopic objects and is negligible for that of macroscopic objects.</li><li>iv) It supports the existence of definite paths or trajectories of electrons and other similar particles.</li></ul>",
+      "steps": [
+        "Statements (i) and (iv) directly contradict Heisenberg's uncertainty principle.",
+        "In the official answer key, statement (iii) is selected: because $h$ is extremely small ($6.626 \\times 10^{-34}\\text{ J s}$), the uncertainty principle is significant only for microscopic objects and negligible for macroscopic objects. (Note: statement (ii) is also physically true in NCERT, as uncertainty arises from wave-particle duality.)"
+      ],
+      "finalAnswer": "<p>(iii) It is significant only for motion of microscopic objects and is negligible for that of macroscopic objects.</p>",
+      "boardTip": "Follow the NCERT key point highlighted in board keys: uncertainty is significant only for microscopic particles because $h$ is tiny.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2015,
+        "number": 19,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q047",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>An electron is moving with a velocity of 2.5 × 10<sup>6</sup> m s<sup>−1</sup>. If the uncertainty in its velocity is 0.1%, calculate the uncertainty in its position. (Planck's constant, <i>h</i> = 6.626 × 10<sup>−34</sup> J s, mass of the electron = 9.1 × 10<sup>−31</sup> kg)</p>",
+      "steps": [
+        "Compute the uncertainty in velocity: $\\Delta v = 0.1\\%\\text{ of } 2.5 \\times 10^6 = \\frac{0.1}{100} \\times 2.5 \\times 10^6 = 2.5 \\times 10^3\\text{ m s}^{-1}$.",
+        "Use Heisenberg's uncertainty relation: $\\Delta x = \\frac{h}{4\\pi m \\Delta v} = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 2.5 \\times 10^3}$.",
+        "Evaluate: $\\Delta x = \\frac{6.626 \\times 10^{-34}}{2.8574 \\times 10^{-26}} = 2.32 \\times 10^{-8}\\text{ m}$ ($0.023 \\times 10^{-6}\\text{ m}$)."
+      ],
+      "finalAnswer": "<p>Uncertainty in position, $\\Delta x = 2.32 \\times 10^{-8}\\text{ m}$ ($0.023 \\times 10^{-6}\\text{ m}$).</p>",
+      "boardTip": "A $0.1\\%$ percentage error means multiplying $v$ by $0.001$ (or $10^{-3}$), not $0.1$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2015,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q048",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Atomic orbitals are precisely distinguished by what are known as Quantum numbers. Name the four quantum numbers.</p>",
+      "steps": [
+        "Three quantum numbers ($n, l, m$) specify the atomic orbital.",
+        "Together with the spin quantum number ($s$), the four quantum numbers are Principal ($n$), Azimuthal ($l$), Magnetic ($m$), and Spin ($s$)."
+      ],
+      "finalAnswer": "<p>Principal quantum number ($n$), Azimuthal quantum number ($l$), Magnetic quantum number ($m$), and Spin quantum number ($s$).</p>",
+      "boardTip": "Give both the full names and standard symbols ($n, l, m, s$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q049",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Represent the orbitals given below: i) <i>n</i> = 1, <i>l</i> = 0 &nbsp;&nbsp; ii) <i>n</i> = 2, <i>l</i> = 1</p>",
+      "steps": [
+        "For i) $n = 1$ and $l = 0$: $l = 0$ corresponds to the s subshell, so the orbital is 1s.",
+        "For ii) $n = 2$ and $l = 1$: $l = 1$ corresponds to the p subshell, so the orbital is 2p."
+      ],
+      "finalAnswer": "<p>(i) 1s &nbsp;&nbsp; (ii) 2p</p>",
+      "boardTip": "Always check that $l < n$ before assigning the orbital symbol.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q050",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>The number of unpaired electrons present in Ni is ………… (Atomic number of Ni = 28)</p><ul><li>i) 2</li><li>ii) 0</li><li>iii) 1</li><li>iv) 3</li></ul>",
+      "steps": [
+        "Write the ground-state electronic configuration of nickel ($Z = 28$): [Ar] 3d<sup>8</sup> 4s<sup>2</sup>.",
+        "Distributing 8 electrons among the five degenerate 3d orbitals by Hund's rule gives three doubly occupied orbitals and two singly occupied orbitals, so there are 2 unpaired electrons."
+      ],
+      "finalAnswer": "<p>i) 2</p>",
+      "boardTip": "In a d<sup>8</sup> configuration, 3 orbitals are paired (6 electrons) and 2 orbitals remain singly occupied (2 unpaired electrons).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q051",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Bohr was the first to explain the structure of hydrogen atom and spectrum. Give the main postulates of Bohr model of atom.</p>",
+      "steps": [
+        "Electrons revolve around the nucleus in fixed circular stationary orbits of definite radius ($r_n = a_0 n^2$) and energy ($E_n = -R_H/n^2$) without radiating energy.",
+        "Radiation of frequency $\\nu = \\frac{\\Delta E}{h}$ is absorbed or emitted only during transitions between stationary orbits, and angular momentum is quantised as $m_e v r = \\frac{nh}{2\\pi}$."
+      ],
+      "finalAnswer": "<p>1. Electrons move in fixed circular stationary orbits without radiating energy.<br>2. Orbit energies are quantised: $E_n = -R_H(1/n^2)$.<br>3. Frequency of absorbed/emitted radiation is $\\nu = \\Delta E / h$.<br>4. Angular momentum is quantised: $m_e v r = \\frac{nh}{2\\pi}$.</p>",
+      "boardTip": "Include all four key ideas clearly in concise bullet points.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2016,
+        "number": 21,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q052",
+      "marks": "3",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Calculate the wavelength of the first line in Lyman series of the hydrogen spectrum (<i>R</i> = 109677 cm<sup>−1</sup>).</p>",
+      "steps": [
+        "For the first line in the Lyman series, $n_1 = 1$ and $n_2 = 2$.",
+        "Find the wave number using the Rydberg formula: $\\bar{\\nu} = \\frac{1}{\\lambda} = 109677 \\left(\\frac{1}{1^2} - \\frac{1}{2^2}\\right) = 109677 \\times \\frac{3}{4} = 82257.75\\text{ cm}^{-1}$.",
+        "Take the reciprocal to obtain wavelength: $\\lambda = \\frac{1}{\\bar{\\nu}} = \\frac{1}{82257.75} = 1.216 \\times 10^{-5}\\text{ cm} = 121.6\\text{ nm}$ (printed key truncates to $1.21 \\times 10^{-5}\\text{ cm} = 121\\text{ nm}$)."
+      ],
+      "finalAnswer": "<p>Wavelength, $\\lambda = 1.216 \\times 10^{-5}\\text{ cm} = 121.6\\text{ nm}$ (≈ $121\\text{ nm}$).</p>",
+      "boardTip": "Do not stop after finding wave number $\\bar{\\nu}$; take $\\lambda = 1/\\bar{\\nu}$ and convert $1\\text{ cm} = 10^7\\text{ nm}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2016,
+        "number": 21,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q053",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>There are some rules governing the filling of electrons in orbitals. State and explain Hund's rule of maximum multiplicity.</p>",
+      "steps": [
+        "<strong>Statement:</strong> Electron pairing takes place in degenerate orbitals (orbitals of equal energy in a subshell) only after all such orbitals are singly occupied with parallel spins.",
+        "<strong>Example:</strong> For nitrogen ($Z = 7$), the electronic configuration is 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>1</sup> 2p<sub>y</sub><sup>1</sup> 2p<sub>z</sub><sup>1</sup> (three unpaired electrons with parallel spins across the three 2p orbitals), rather than 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>2</sup> 2p<sub>y</sub><sup>1</sup>."
+      ],
+      "finalAnswer": "<p>Hund's rule states that pairing of electrons in degenerate orbitals occurs only after each degenerate orbital is singly occupied with parallel spins. For example, nitrogen (<i>Z</i> = 7) has 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>1</sup> 2p<sub>y</sub><sup>1</sup> 2p<sub>z</sub><sup>1</sup> rather than 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>2</sup> 2p<sub>y</sub><sup>1</sup>.</p>",
+      "boardTip": "When asked to 'state and explain', always illustrate the rule with the nitrogen (2p<sup>3</sup>) configuration.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2016,
+        "number": 22,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q054",
+      "marks": "3",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Quantum number gives the address of electrons. Explain the quantum number which determines:</p><ul><li>i) Distance of electron from nucleus.</li><li>ii) The orbital angular momentum of electron.</li></ul>",
+      "steps": [
+        "<strong>i) Principal quantum number ($n$):</strong> Determines the main shell, energy, and average distance of the electron from the nucleus. Allowed values are positive integers $n = 1, 2, 3, \\dots$; as $n$ increases, the distance from the nucleus increases.",
+        "<strong>ii) Azimuthal (or subsidiary) quantum number ($l$):</strong> Determines the subshell, orbital shape, and orbital angular momentum of the electron ($\\sqrt{l(l + 1)}\\,\\frac{h}{2\\pi}$). Allowed values are $l = 0, 1, 2, \\dots, (n - 1)$."
+      ],
+      "finalAnswer": "<p>i) <strong>Principal quantum number ($n$)</strong> determines the distance of the electron from the nucleus ($n = 1, 2, 3, \\dots$).<br>ii) <strong>Azimuthal (subsidiary) quantum number ($l$)</strong> determines the orbital angular momentum ($l = 0, 1, \\dots, n - 1$).</p>",
+      "boardTip": "Since this carries 3 marks and says 'Explain', state both the name/symbol and the allowed values/meaning of each.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2016,
+        "number": 22,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q055",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>Write the electronic configuration of chromium (<i>Z</i> = 24).</p>",
+      "steps": [
+        "Total electrons in chromium = 24. Expected Aufbau filling 3d<sup>4</sup> 4s<sup>2</sup> rearranges by promoting one 4s electron into 3d.",
+        "This yields a half-filled 3d<sup>5</sup> subshell with extra stability: [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (or 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup>)."
+      ],
+      "finalAnswer": "<p><sub>24</sub>Cr: [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (or 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup>)</p>",
+      "boardTip": "Never write 3d<sup>4</sup> 4s<sup>2</sup> for Cr; half-filled 3d<sup>5</sup> 4s<sup>1</sup> is one of the most repeated 1-mark questions.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "a-i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q056",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Find the number of electrons in the subshell with azimuthal quantum number <i>l</i> = 2.</p>",
+      "steps": [
+        "Azimuthal quantum number $l = 2$ corresponds to the d subshell, which has $2l + 1 = 5$ degenerate orbitals ($m_l = -2, -1, 0, +1, +2$).",
+        "Since each orbital accommodates at most 2 electrons, the d subshell can hold a maximum of $5 \\times 2 = 10$ electrons."
+      ],
+      "finalAnswer": "<p>10 electrons (the $l = 2$ subshell is the d subshell, which accommodates a maximum of 10 electrons).</p>",
+      "boardTip": "Use $2(2l + 1)$ to find the maximum capacity of any subshell ($l = 2 \\implies 2(5) = 10$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "a-ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q057",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Represent the orbital with quantum numbers <i>n</i> = 1 and <i>l</i> = 0.</p>",
+      "steps": [
+        "$n = 1$ gives the first shell.",
+        "$l = 0$ corresponds to the s subshell, so the orbital is 1s."
+      ],
+      "finalAnswer": "<p>1s</p>",
+      "boardTip": "Write the digit for $n$ immediately followed by the subshell letter (s, p, d, f).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "a-iii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q058",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>Give the mathematical representation of Heisenberg's uncertainty principle and its one important significance.</p>",
+      "steps": [
+        "<strong>Mathematical representation:</strong> $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ (or $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$), where $\\Delta x$ is uncertainty in position and $\\Delta p$ is uncertainty in momentum.",
+        "<strong>Significance:</strong> It rules out the existence of definite paths or trajectories for electrons and other microscopic particles."
+      ],
+      "finalAnswer": "<p><strong>Mathematical expression:</strong> $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ (or $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$)<br><strong>Significance:</strong> It rules out the existence of definite paths (orbits/trajectories) for electrons.</p>",
+      "boardTip": "Use $\\ge$ (not just $=$) in the uncertainty inequality, and mention ruling out definite trajectories.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q059",
+      "marks": "2",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c02-t01"
+      ],
+      "question": "<p>Cathode rays are rays moving from cathode to anode. Give any two properties of cathode rays.</p>",
+      "steps": [
+        "Cathode rays start from the cathode and travel towards the anode in straight lines in the absence of electric or magnetic fields.",
+        "They are invisible themselves, but their behaviour can be observed with the help of fluorescent or phosphorescent materials (e.g., zinc sulphide coating). They consist of negatively charged particles (electrons) whose characteristics do not depend on the gas or electrode material."
+      ],
+      "finalAnswer": "<p>(i) Cathode rays start from the cathode and move towards the anode.<br>(ii) They are invisible, but their behaviour can be observed with fluorescent or phosphorescent materials.</p>",
+      "boardTip": "Any two standard NCERT properties (straight-line travel, deflection in fields, fluorescence, or independence of gas) earn full marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "july",
+        "year": 2017,
+        "number": 24,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q060",
+      "marks": "1",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>Write the electronic configuration of Cr.</p>",
+      "steps": [
+        "Chromium has atomic number $Z = 24$.",
+        "Because half-filled 3d<sup>5</sup> is extra stable, its configuration is [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (or 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup>)."
+      ],
+      "finalAnswer": "<p><sub>24</sub>Cr: [Ar] 3d<sup>5</sup> 4s<sup>1</sup> (or 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>1</sup>)</p>",
+      "boardTip": "Remember Cr ($Z = 24$) has one 4s electron and five 3d electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "july",
+        "year": 2017,
+        "number": 24,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q061",
+      "marks": "2",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>Draw the shapes of s and p orbitals.</p>",
+      "steps": [
+        "An s orbital ($l = 0$) is spherically symmetrical around the nucleus (centred at the origin).",
+        "A p orbital ($l = 1$) is dumbbell-shaped with two lobes of opposite sign lying along a coordinate axis ($x, y,$ or $z$) separated by a nodal plane passing through the nucleus."
+      ],
+      "finalAnswer": "<p>An s orbital is spherical in shape, whereas a p orbital is dumbbell-shaped (oriented along the $x$, $y$, or $z$ axis), as shown in the diagrams.</p>",
+      "boardTip": "Always label the x, y, z coordinate axes and name each orbital diagram clearly.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q024-f1.png",
+          "placement": "answer",
+          "alt": "3D boundary surface diagrams of a spherical s orbital centred at the origin and a dumbbell-shaped p orbital oriented along the z-axis.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "july",
+        "year": 2017,
+        "number": 24,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q062",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>How many angular nodes are present in a 5f-orbital?</p>",
+      "steps": [
+        "The number of angular nodes (nodal planes) in an orbital equals its azimuthal quantum number $l$.",
+        "For an f orbital (such as 5f), $l = 3$, so there are 3 angular nodes."
+      ],
+      "finalAnswer": "<p>3</p>",
+      "boardTip": "Distinguish the two formulas: angular nodes $= l$, radial (spherical) nodes $= n - l - 1$, total nodes $= n - 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 25,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>Represent graphically, the variation of probability density (ψ<sup>2</sup>(<i>r</i>)) as a function of distance (<i>r</i>) of the electron from the nucleus for 1s and 2s orbitals.</p>",
+      "steps": [
+        "For the 1s orbital ($n = 1, l = 0$), radial nodes $= 1 - 0 - 1 = 0$, so $\\psi^2(r)$ is maximum at $r = 0$ and decreases monotonically to zero as $r \\to \\infty$.",
+        "For the 2s orbital ($n = 2, l = 0$), radial nodes $= 2 - 0 - 1 = 1$, so $\\psi^2(r)$ starts high at $r = 0$, drops sharply to zero at one radial node, rises to a smaller secondary maximum, and then decays to zero."
+      ],
+      "finalAnswer": "<p>The 1s plot of $\\psi^2(r)$ vs $r$ decays monotonically with no node, while the 2s plot drops to zero at one radial node before rising to a smaller second peak, as shown.</p>",
+      "boardTip": "Label the axes ($\\psi^2(r)$ on y-axis, $r$ in nm on x-axis) and make sure the 2s curve clearly touches zero once (1 radial node).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q026-f1.png",
+          "placement": "answer",
+          "alt": "Side-by-side plots of probability density ψ²(r) versus radial distance r (nm) from the nucleus: the 1s orbital decays monotonically from its peak at r = 0, while the 2s orbital falls to zero at a radial node before rising to a smaller secondary maximum.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 26,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q064",
+      "marks": "4",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Give the postulates of Bohr model of hydrogen atom. Also write two merits and two limitations of this model.</p>",
+      "steps": [
+        "<strong>Postulates:</strong> (i) Electrons move in fixed circular stationary orbits ($r_n = a_0 n^2$, $E_n = -R_H/n^2$) without radiating energy; (ii) radiation of frequency $\\nu = \\Delta E / h$ is emitted/absorbed only during transitions between orbits; (iii) angular momentum is quantised: $m_e v r = \\frac{nh}{2\\pi}$.",
+        "<strong>Merits:</strong> (i) It explained the stability of the atom; (ii) it explained the line spectra of hydrogen and hydrogen-like ions quantitatively.",
+        "<strong>Limitations:</strong> (i) It could not explain the fine spectrum (splitting of lines) of hydrogen; (ii) it could not explain the spectra of multi-electron atoms (atoms other than hydrogen)."
+      ],
+      "finalAnswer": "<p><strong>Postulates:</strong> Fixed stationary orbits with $E_n = -R_H/n^2$, transition frequency $\\nu = \\Delta E/h$, and quantised angular momentum $m_e v r = \\frac{nh}{2\\pi}$.<br><strong>Merits:</strong> Explains atomic stability and line spectra of H/H-like ions.<br><strong>Limitations:</strong> Cannot explain fine spectrum of H or spectra of multi-electron atoms.</p>",
+      "boardTip": "Organise 4-mark Bohr questions under clear headings: Postulates, Merits, and Limitations.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 27,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q065",
+      "marks": "1",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Name the quantum number which gives the spatial orientation of an orbital with respect to standard set of co-ordinate axes.</p>",
+      "steps": [
+        "Principal ($n$) gives size/energy, azimuthal ($l$) gives shape, and spin ($m_s$) gives electron spin.",
+        "The magnetic quantum number ($m_l$) gives the spatial orientation of the orbital with respect to coordinate axes."
+      ],
+      "finalAnswer": "<p>Magnetic quantum number ($m_l$)</p>",
+      "boardTip": "Match 'spatial orientation' directly to the magnetic quantum number.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "august",
+        "year": 2018,
+        "number": 28,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q066",
+      "marks": "2",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>Write two important results observed during photoelectric effect.</p>",
+      "steps": [
+        "Electrons are ejected from the metal surface instantaneously as soon as light of suitable frequency strikes it (no time lag).",
+        "The number of ejected electrons is proportional to the intensity (brightness) of light.",
+        "For each metal, there exists a characteristic minimum frequency called threshold frequency ($\\nu_0$) below which no photoelectric effect occurs; above $\\nu_0$, the kinetic energy of ejected electrons increases linearly with the frequency of incident light."
+      ],
+      "finalAnswer": "<p>1. Electrons are ejected as soon as the beam of light strikes the metal surface.<br>2. Number of ejected electrons is proportional to the intensity of light.<br>3. There is a minimum threshold frequency $\\nu_0$ below which photoemission does not occur, and photoelectron K.E. increases with incident frequency. (Any 2)</p>",
+      "boardTip": "State two crisp observations (e.g., threshold frequency and intensity dependence) for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "august",
+        "year": 2018,
+        "number": 29,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q067",
+      "marks": "4",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Explain how the different series of lines are formed in the hydrogen spectrum. Derive an equation to find the wave number of a line in the hydrogen spectrum.</p>",
+      "steps": [
+        "According to Bohr's atom model, a line spectrum is formed when an electron undergoes excitation or de-excitation between stationary energy levels. When an electron jumps from a higher orbit $n_2$ to a lower orbit $n_1$, a photon of energy $\\Delta E = E_2 - E_1$ is emitted, producing distinct spectral series for each $n_1$ (Lyman $n_1=1$, Balmer $n_1=2$, etc.).",
+        "Using $E_1 = -\\frac{R_H}{n_1^2}$ and $E_2 = -\\frac{R_H}{n_2^2}$, the energy gap is $\\Delta E = R_H \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = 2.18 \\times 10^{-18} \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ J}$.",
+        "The frequency of the emitted photon is $\\nu = \\frac{\\Delta E}{h} = \\frac{R_H}{h} \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = \\frac{2.18 \\times 10^{-18}}{6.626 \\times 10^{-34}} \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = 3.29 \\times 10^{15} \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ s}^{-1}$.",
+        "Dividing by the speed of light $c = 3 \\times 10^8\\text{ m s}^{-1}$ gives the wave number: $\\bar{\\nu} = \\frac{1}{\\lambda} = \\frac{\\nu}{c} = \\frac{R_H}{hc} \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right) = 1.09677 \\times 10^7 \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ m}^{-1} = 109677 \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ cm}^{-1}$."
+      ],
+      "finalAnswer": "<p>Spectral series arise from electronic transitions from higher energy levels ($n_2$) to a fixed lower level ($n_1$). The derived Rydberg equation for wave number is:</p>$$\\bar{\\nu} = \\frac{1}{\\lambda} = 109677 \\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)\\text{ cm}^{-1}$$",
+      "boardTip": "Show the step-by-step path $\\Delta E \\to \\nu = \\Delta E/h \\to \\bar{\\nu} = \\nu/c$ and convert $\\text{m}^{-1}$ to $\\text{cm}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "august",
+        "year": 2018,
+        "number": 30,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q068",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>The minimum value for the product of uncertainties in position and momentum of a moving microscopic particle is equal to …………</p>",
+      "steps": [
+        "Heisenberg's uncertainty principle states $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$.",
+        "Therefore, the minimum possible value of the product $\\Delta x \\cdot \\Delta p$ is $\\frac{h}{4\\pi}$."
+      ],
+      "finalAnswer": "<p>$\\frac{h}{4\\pi}$</p>",
+      "boardTip": "Do not confuse $\\frac{h}{4\\pi}$ (Heisenberg) with $\\frac{h}{2\\pi}$ (Bohr angular momentum).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2019,
+        "number": 31,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q069",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>Mention two observations which could not be explained by wave nature of electromagnetic radiations.</p>",
+      "steps": [
+        "Classical wave theory could not explain black-body radiation (the distribution of energy with wavelength from an ideal radiator) or the photoelectric effect.",
+        "It also failed to explain the variation of heat capacity of solids with temperature and atomic line spectra (such as hydrogen's spectrum)."
+      ],
+      "finalAnswer": "<p>Black-body radiation and the photoelectric effect (also variation of heat capacity of solids with temperature and atomic line spectra).</p>",
+      "boardTip": "Black-body radiation and the photoelectric effect are the two classic failures leading to Planck's quantum theory.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2019,
+        "number": 32,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q070",
+      "marks": "4",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Explain quantum numbers. Give the importance of quantum numbers in Pauli's Exclusion Principle.</p>",
+      "steps": [
+        "<strong>1. Principal quantum number ($n$):</strong> Gives shell, energy, and average distance from nucleus; $n = 1, 2, 3, \\dots$",
+        "<strong>2. Azimuthal quantum number ($l$):</strong> Gives subshell, 3D orbital shape, and orbital angular momentum; $l = 0, 1, 2, \\dots, (n - 1)$.",
+        "<strong>3. Magnetic quantum number ($m_l$):</strong> Gives spatial orientation of the orbital; $m_l = -l, \\dots, 0, \\dots, +l$ ($2l + 1$ values).",
+        "<strong>4. Spin quantum number ($m_s$):</strong> Gives spin orientation of the electron; $m_s = +\\frac{1}{2}$ or $-\\frac{1}{2}$.",
+        "<strong>Importance in Pauli's exclusion principle:</strong> According to Pauli's exclusion principle, no two electrons in an atom can have the same set of all four quantum numbers; hence an orbital can hold at most two electrons with opposite spins."
+      ],
+      "finalAnswer": "<p>The four quantum numbers are Principal ($n$), Azimuthal ($l$), Magnetic ($m_l$), and Spin ($m_s$). In Pauli's exclusion principle, they uniquely identify each electron in an atom so that no two electrons share all four quantum numbers (limiting each orbital to two electrons of opposite spin).</p>",
+      "boardTip": "Explain all four quantum numbers with their allowed values (3 marks) and explicitly state Pauli's principle (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2019,
+        "number": 33,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q071",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Represent the orbital with quantum numbers <i>n</i> = 5 and <i>l</i> = 3.</p>",
+      "steps": [
+        "The principal quantum number $n = 5$ indicates the 5th shell.",
+        "The azimuthal quantum number $l = 3$ corresponds to the f subshell, giving 5f."
+      ],
+      "finalAnswer": "<p>5f</p>",
+      "boardTip": "Remember $l = 3$ always denotes an f orbital.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "july",
+        "year": 2019,
+        "number": 34,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q072",
+      "marks": "2",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>The threshold frequency for a metal is 7.0 × 10<sup>14</sup> s<sup>−1</sup>. Calculate the kinetic energy of an emitted electron when radiation of frequency (ν) 1.0 × 10<sup>15</sup> s<sup>−1</sup> hits the metal.</p>",
+      "steps": [
+        "Given: $\\nu_0 = 7.0 \\times 10^{14}\\text{ s}^{-1}$, $\\nu = 1.0 \\times 10^{15}\\text{ s}^{-1} = 10.0 \\times 10^{14}\\text{ s}^{-1}$, and $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "Use Einstein's photoelectric equation: $\\text{K.E.} = h\\nu - h\\nu_0 = h(\\nu - \\nu_0)$.",
+        "Substitute: $\\text{K.E.} = 6.626 \\times 10^{-34} \\times (1.0 \\times 10^{15} - 7.0 \\times 10^{14}) = 6.626 \\times 10^{-34} \\times 3.0 \\times 10^{14} = 1.9878 \\times 10^{-19}\\text{ J}$ ($19.878 \\times 10^{-20}\\text{ J}$)."
+      ],
+      "finalAnswer": "<p>Kinetic energy of the emitted electron = $1.9878 \\times 10^{-19}\\text{ J}$ ($19.878 \\times 10^{-20}\\text{ J}$).</p>",
+      "boardTip": "Rewrite $1.0 \\times 10^{15}$ as $10.0 \\times 10^{14}$ before subtracting $7.0 \\times 10^{14}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "july",
+        "year": 2019,
+        "number": 35,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q073",
+      "marks": "4",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>What are the important observations and conclusions made by Rutherford from his alpha ray scattering experiment? Give any two limitations of Rutherford's nuclear model of atom.</p>",
+      "steps": [
+        "<strong>Observations:</strong> (i) Most α-particles passed through the gold foil without deflection; (ii) a small fraction deflected by small angles; (iii) very few bounced back (deflected by nearly 180°).",
+        "<strong>Conclusions:</strong> (i) Most space in the atom is empty; (ii) positive charge is concentrated in a very small central region called the nucleus; (iii) the nuclear volume is negligibly small compared to the atomic volume.",
+        "<strong>Limitations:</strong> (i) Rutherford's model cannot explain the stability of the atom; (ii) it cannot explain the electronic structure of the atom."
+      ],
+      "finalAnswer": "<p><strong>Observations:</strong> Most α-particles passed undeflected, a small fraction deflected by small angles, very few deflected by ~180°.<br><strong>Conclusions:</strong> Most space is empty; positive charge is concentrated in a tiny central nucleus of negligible volume.<br><strong>Limitations:</strong> Cannot explain atomic stability or electronic structure.</p>",
+      "boardTip": "Address all three sections requested (observations, conclusions, and two limitations) under clear headings.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "july",
+        "year": 2019,
+        "number": 36,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q074",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>The number of radial nodes of 4p orbital is …………</p><ul><li>(a) 1</li><li>(b) 2</li><li>(c) 3</li><li>(d) 4</li></ul>",
+      "steps": [
+        "For a 4p orbital, $n = 4$ and $l = 1$.",
+        "Number of radial nodes $= n - l - 1 = 4 - 1 - 1 = 2$."
+      ],
+      "finalAnswer": "<p>(b) 2</p>",
+      "boardTip": "Radial nodes $= n - l - 1$, whereas angular nodes $= l$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 37,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q075",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c02-t01"
+      ],
+      "question": "<p>Write any two characteristic properties of canal rays.</p>",
+      "steps": [
+        "Unlike cathode rays, the mass and $e/m$ ratio of canal rays depend on the nature of the gas present in the discharge tube.",
+        "They are positively charged gaseous ions; they are invisible and can be observed using fluorescent or phosphorescent materials."
+      ],
+      "finalAnswer": "<p>(i) Their nature depends on the gas present in the discharge tube (positively charged gaseous ions).<br>(ii) They are invisible and are observed using fluorescent or phosphorescent materials.</p>",
+      "boardTip": "Two clear points about charge/gas dependence and detection earn full marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 38,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q076",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Write the <i>n</i> and <i>l</i> values of a 4d electron.</p>",
+      "steps": [
+        "In 4d, the leading number 4 gives the principal quantum number $n = 4$.",
+        "The letter d corresponds to the azimuthal quantum number $l = 2$."
+      ],
+      "finalAnswer": "<p>For a 4d electron, $n = 4$ and $l = 2$.</p>",
+      "boardTip": "Remember the letter mapping: $s \\to 0$, $p \\to 1$, $d \\to 2$, $f \\to 3$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 39,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q077",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Give the names of series of spectral lines of atomic hydrogen and their region in the electromagnetic spectrum.</p>",
+      "steps": [
+        "Atomic hydrogen has five principal spectral series corresponding to transitions ending at $n_1 = 1, 2, 3, 4,$ and $5$.",
+        "Lyman ($n_1 = 1$) lies in the ultraviolet region, Balmer ($n_1 = 2$) in the visible region, and Paschen ($n_1 = 3$), Brackett ($n_1 = 4$), and Pfund ($n_1 = 5$) lie in the infrared region."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Series</th><th>Spectral region</th></tr></thead><tbody><tr><td>Lyman</td><td>Ultraviolet</td></tr><tr><td>Balmer</td><td>Visible</td></tr><tr><td>Paschen</td><td>Infrared</td></tr><tr><td>Brackett</td><td>Infrared</td></tr><tr><td>Pfund</td><td>Infrared</td></tr></tbody></table>",
+      "boardTip": "Memorise the order Lyman, Balmer, Paschen, Brackett, Pfund ($n_1 = 1, 2, 3, 4, 5$): UV, Visible, and three Infrared series.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 39,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q078",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Hund's rule of maximum multiplicity.</p>",
+      "steps": [
+        "Hund's rule governs the filling of orbitals of equal energy (degenerate orbitals) within the same subshell.",
+        "It states that electron pairing takes place only after partially filling (singly occupying) all the degenerate orbitals with parallel spins."
+      ],
+      "finalAnswer": "<p>Electron pairing takes place in degenerate orbitals only after partially filling all such orbitals with parallel spins.</p>",
+      "boardTip": "Include 'degenerate orbitals' in your statement.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 39,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q079",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>The quantum number which gives the energy of an electron in an atom is ………</p><ul><li>(a) Principal quantum number</li><li>(b) Azimuthal quantum number</li><li>(c) Magnetic quantum number</li><li>(d) Spin quantum number</li></ul>",
+      "steps": [
+        "The principal quantum number ($n$) specifies the main shell and determines the size and energy of an orbital (and of an electron in hydrogen-like atoms).",
+        "Therefore option (a) is correct."
+      ],
+      "finalAnswer": "<p>(a) Principal quantum number</p>",
+      "boardTip": "In single-electron atoms, energy depends solely on $n$; in multi-electron atoms, it depends on $(n + l)$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2020,
+        "number": 40,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q080",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>What is photoelectric effect?</p>",
+      "steps": [
+        "When a beam of light of suitable frequency (greater than or equal to the threshold frequency $\\nu_0$) strikes a clean metal surface, electrons are ejected from the surface.",
+        "This phenomenon of ejection of electrons from the surface of certain metals when light of suitable frequency is incident on them is called the photoelectric effect."
+      ],
+      "finalAnswer": "<p>The photoelectric effect is the phenomenon of ejection of electrons from the surface of certain metals when light of suitable frequency (at least the threshold frequency) is incident on them.</p>",
+      "boardTip": "Include the phrase 'light of suitable frequency' (or frequency $\\ge \\nu_0$) in the definition.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2020,
+        "number": 41,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q081",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>Sketch the shape of 2s orbital.</p>",
+      "steps": [
+        "A 2s orbital ($n = 2, l = 0$) is spherically symmetrical and has $2 - 0 - 1 = 1$ spherical (radial) node.",
+        "Sketch two concentric spherical probability regions centred at the origin along the $x, y, z$ axes, separated by a spherical nodal surface where electron density is zero."
+      ],
+      "finalAnswer": "<p>A 2s orbital consists of two concentric spherical electron-density shells separated by one spherical node, as shown in the diagram.</p>",
+      "boardTip": "When sketching a 2s orbital (unlike 1s), always draw and label the concentric spherical node between the inner and outer shells.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q042-f1.png",
+          "placement": "answer",
+          "alt": "Cross-sectional diagram of a 2s orbital along x, y, and z axes showing two concentric spherical electron-density regions separated by a spherical node.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q082",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Pauli's exclusion principle.</p>",
+      "steps": [
+        "Each electron in an atom is uniquely described by four quantum numbers ($n, l, m_l, m_s$).",
+        "Pauli's exclusion principle states that no two electrons in an atom can have the same set of four quantum numbers."
+      ],
+      "finalAnswer": "<p>No two electrons in an atom can have the same set of four quantum numbers.</p>",
+      "boardTip": "Note: the Questions PDF misprinted this sub-part as a duplicate (a); the Answer Key labels it (b).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q083",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Write the values of all quantum numbers for the last electron in sodium atom.</p>",
+      "steps": [
+        "Write the electronic configuration of sodium (<sub>11</sub>Na): 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>1</sup>.",
+        "The last electron resides in the 3s subshell, giving $n = 3$, $l = 0$, $m = 0$, and $s = +\\frac{1}{2}$ or $-\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>For the last electron (3s<sup>1</sup>) of sodium: $n = 3$, $l = 0$, $m = 0$, and $s = +\\frac{1}{2}$ or $-\\frac{1}{2}$.</p>",
+      "boardTip": "Note: labeled (b) in the Questions PDF and (c) in the Answer Key. Always write $s = +\\frac{1}{2}$ or $-\\frac{1}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2020,
+        "number": 42,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q084",
+      "marks": "1",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Write the orbital representation for the following quantum numbers:</p><ul><li>(a) <i>n</i> = 3, <i>l</i> = 1</li><li>(b) <i>n</i> = 5, <i>l</i> = 0</li></ul>",
+      "steps": [
+        "For (a) $n = 3, l = 1$: $l = 1$ denotes a p subshell in the 3rd shell, so the orbital is 3p.",
+        "For (b) $n = 5, l = 0$: $l = 0$ denotes an s subshell in the 5th shell, so the orbital is 5s."
+      ],
+      "finalAnswer": "<p>(a) 3p &nbsp;&nbsp; (b) 5s</p>",
+      "boardTip": "Questions PDF prints (1) mark while the Answer Key prints (2); convert $l = 0 \\to s$ and $l = 1 \\to p$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 43,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q085",
+      "marks": "Unprinted",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>Identify the correct electronic configuration of Cu (<i>Z</i> = 29) from the following and give reason for your answer.</p><ul><li>(a) Cu – 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup></li><li>(b) Cu – 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>9</sup> 4s<sup>2</sup></li></ul>",
+      "steps": [
+        "Copper ($Z = 29$) promotes one 4s electron to the 3d subshell to achieve a completely filled 3d<sup>10</sup> configuration.",
+        "Hence (a) 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup> is correct because of the extra stability of the completely filled d<sup>10</sup> configuration (symmetrical distribution and higher exchange energy)."
+      ],
+      "finalAnswer": "<p>(a) 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>10</sup> 4s<sup>1</sup> is correct, due to the extra stability of the completely filled d<sup>10</sup> configuration.</p>",
+      "boardTip": "Both symmetry and exchange energy stabilise completely filled (d<sup>10</sup>) and half-filled (d<sup>5</sup>) subshells.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 44,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q086",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>State Heisenberg uncertainty principle.</p>",
+      "steps": [
+        "State the principle: it is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a moving microscopic particle like an electron.",
+        "Write the mathematical expression: $\\Delta x \\cdot \\Delta v \\ge \\frac{h}{4\\pi m}$ (or $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$)."
+      ],
+      "finalAnswer": "<p>It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a moving microscopic particle like an electron. Mathematically, $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ (or $\\Delta x \\cdot \\Delta v \\ge \\frac{h}{4\\pi m}$).</p>",
+      "boardTip": "For a 2-mark question, include the mathematical formula even if only the statement is asked.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 45,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q087",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Name any four spectral lines of hydrogen atom.</p>",
+      "steps": [
+        "The atomic emission spectrum of hydrogen consists of discrete series of spectral lines named after their discoverers.",
+        "The five series are Lyman series, Balmer series, Paschen series, Brackett series, and Pfund series (name any four)."
+      ],
+      "finalAnswer": "<p>Lyman series, Balmer series, Paschen series, Brackett series (and Pfund series — any 4).</p>",
+      "boardTip": "Check the spelling of Brackett and Pfund.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 45,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q088",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write the conclusions of Rutherford alpha-ray scattering experiment.</p>",
+      "steps": [
+        "Most of the space in an atom is empty (since most α-particles passed through undeflected).",
+        "The positive charge of the atom is concentrated in a very small volume at the centre called the nucleus, whose volume is negligibly small compared to the total volume of the atom."
+      ],
+      "finalAnswer": "<p>(i) Most space in the atom is empty.<br>(ii) The positive charge is concentrated in a very small central region called the nucleus.<br>(iii) The volume of the nucleus is negligibly small compared to the total atomic volume.</p>",
+      "boardTip": "Keep conclusions distinct from experimental observations.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 46,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q089",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write two demerits of Rutherford atom model.</p>",
+      "steps": [
+        "An accelerating electron revolving around the nucleus should emit radiation and spiral into the nucleus, so Rutherford's model cannot explain the stability of the atom.",
+        "It cannot explain the electronic structure (arrangement of electrons) or atomic line spectra."
+      ],
+      "finalAnswer": "<p>(i) Rutherford's model cannot explain the stability of the atom.<br>(ii) It cannot explain the electronic structure of the atom.</p>",
+      "boardTip": "State both stability and electronic structure clearly for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 46,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q090",
+      "marks": "Unprinted",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>Write any two important results observed during photoelectric effect.</p>",
+      "steps": [
+        "Electrons are ejected from the metal surface as soon as a beam of light of suitable frequency strikes it (no time lag).",
+        "The number of electrons ejected is proportional to the intensity of light; there is a threshold frequency $\\nu_0$ below which photoemission does not occur, and photoelectron kinetic energy is proportional to incident frequency above $\\nu_0$."
+      ],
+      "finalAnswer": "<p>(i) Electrons are ejected instantaneously when light of suitable frequency strikes the metal.<br>(ii) Number of ejected electrons is proportional to light intensity (or: below threshold frequency $\\nu_0$, no electrons are ejected). (Any 2)</p>",
+      "boardTip": "State two distinct observations cleanly (instantaneous ejection, intensity vs count, or threshold frequency).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 47,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q091",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Represent the orbital with the quantum numbers: <i>n</i> = 2, <i>l</i> = 1.</p>",
+      "steps": [
+        "The principal quantum number $n = 2$ denotes the second shell.",
+        "The azimuthal quantum number $l = 1$ denotes the p subshell, so the orbital is 2p."
+      ],
+      "finalAnswer": "<p>2p</p>",
+      "boardTip": "$n = 2, l = 1$ represents the 2p orbital.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 48,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q092",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Represent the orbital with the quantum numbers: <i>n</i> = 5, <i>l</i> = 0.</p>",
+      "steps": [
+        "The principal quantum number $n = 5$ denotes the fifth shell.",
+        "The azimuthal quantum number $l = 0$ denotes the s subshell, so the orbital is 5s."
+      ],
+      "finalAnswer": "<p>5s</p>",
+      "boardTip": "$l = 0$ always denotes an s orbital.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 48,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q093",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write the important observations made by Rutherford in his α-particle scattering experiment.</p>",
+      "steps": [
+        "Most of the α-particles passed through the gold foil without any deflection.",
+        "A small fraction of the α-particles was deflected by small angles, while a very few α-particles (about 1 in 20,000) bounced back (deflected by nearly 180°)."
+      ],
+      "finalAnswer": "<p>(i) Most of the α-particles passed through the gold foil without deflection.<br>(ii) A small fraction was deflected by small angles.<br>(iii) Very few α-particles bounced back (deflected by nearly 180°).</p>",
+      "boardTip": "Do not write conclusions when the question asks specifically for observations.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 49,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q094",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>What are the important postulates of Rutherford's nuclear model of atom?</p>",
+      "steps": [
+        "All the positive charge and most of the mass of the atom are concentrated in an extremely small central region called the nucleus.",
+        "Electrons revolve around the nucleus at high speed in circular orbits, held together with the nucleus by electrostatic forces of attraction."
+      ],
+      "finalAnswer": "<p>1. Positive charge and most mass are concentrated in a tiny central nucleus.<br>2. Electrons revolve around the nucleus in circular paths (orbits) at high speed.<br>3. Electrons and nucleus are held together by electrostatic attraction.</p>",
+      "boardTip": "Mention both the central nucleus and high-speed circular orbits of electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 49,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q095",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>State Heisenberg's Uncertainty Principle. Give its mathematical expression.</p>",
+      "steps": [
+        "<strong>Statement:</strong> It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a moving microscopic particle like an electron.",
+        "<strong>Mathematical expression:</strong> $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ or $\\Delta x \\cdot \\Delta v \\ge \\frac{h}{4\\pi m}$."
+      ],
+      "finalAnswer": "<p>It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a moving microscopic particle like an electron. Mathematically, $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ (or $\\Delta x \\cdot \\Delta v \\ge \\frac{h}{4\\pi m}$).</p>",
+      "boardTip": "Write both the verbal statement and the mathematical inequality.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 50,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q096",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>What will be the wavelength of a ball of mass 0.1 kg moving with a velocity of 10 m s<sup>−1</sup>? (<i>h</i> = 6.626 × 10<sup>−34</sup> J s)</p>",
+      "steps": [
+        "Given: $m = 0.1\\text{ kg}$, $v = 10\\text{ m s}^{-1}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "Apply de Broglie's equation: $\\lambda = \\frac{h}{mv} = \\frac{6.626 \\times 10^{-34}}{0.1 \\times 10} = \\frac{6.626 \\times 10^{-34}}{1} = 6.626 \\times 10^{-34}\\text{ m}$."
+      ],
+      "finalAnswer": "<p>Wavelength, $\\lambda = 6.626 \\times 10^{-34}\\text{ m}$.</p>",
+      "boardTip": "Notice how $0.1 \\times 10 = 1$, leaving $\\lambda$ numerically equal to $h$ in metres — showing why macroscopic matter waves are undetectable.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "december",
+        "year": 2021,
+        "number": 50,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q097",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Choose the correct set of quantum numbers from the following:</p><ul><li>(A) <i>n</i> = 1, <i>l</i> = 0, <i>m</i> = 0, <i>s</i> = +½</li><li>(B) <i>n</i> = 2, <i>l</i> = 2, <i>m</i> = −2, <i>s</i> = +½</li><li>(C) <i>n</i> = 3, <i>l</i> = 1, <i>m</i> = −2, <i>s</i> = 1</li><li>(D) <i>n</i> = 1, <i>l</i> = 1, <i>m</i> = −1, <i>s</i> = −½</li></ul>",
+      "steps": [
+        "Check each option against $0 \\le l \\le n - 1$, $-l \\le m \\le +l$, and $s = \\pm \\frac{1}{2}$: (B) and (D) fail $l < n$, while (C) fails both $|m| \\le l$ and $s = \\pm \\frac{1}{2}$.",
+        "Only (A) $n = 1, l = 0, m = 0, s = +\\frac{1}{2}$ satisfies all quantum-number rules (representing a 1s electron)."
+      ],
+      "finalAnswer": "<p>(A) $n = 1, l = 0, m = 0, s = +\\frac{1}{2}$</p>",
+      "boardTip": "Check $s = \\pm\\frac{1}{2}$ too — option (C) fails twice ($m = -2$ for $l = 1$ and $s = 1$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 51,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q098",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>Sketch the shape of 2s orbital.</p>",
+      "steps": [
+        "A 2s orbital ($n = 2, l = 0$) is spherical in shape with $n - l - 1 = 1$ radial node.",
+        "Draw two concentric spherical regions centred on the $x, y, z$ origin, separated by a spherical nodal surface."
+      ],
+      "finalAnswer": "<p>A 2s orbital consists of two concentric spherical regions separated by one spherical node, as shown in the diagram.</p>",
+      "boardTip": "Always label the radial/spherical node in a 2s orbital sketch.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q051-f1.png",
+          "placement": "answer",
+          "alt": "Cross-sectional diagram of a 2s orbital along x, y, and z axes showing two concentric spherical electron-density regions separated by a spherical node.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 51,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q099",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>Calculate the wavelength of an electron moving with a velocity of 10 m s<sup>−1</sup>. (mass of electron = 9.1 × 10<sup>−31</sup> kg)</p>",
+      "steps": [
+        "Given: $m = 9.1 \\times 10^{-31}\\text{ kg}$, $v = 10\\text{ m s}^{-1}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "Apply de Broglie's equation: $\\lambda = \\frac{h}{mv} = \\frac{6.626 \\times 10^{-34}}{9.1 \\times 10^{-31} \\times 10}$.",
+        "Evaluate: $\\lambda = \\frac{6.626}{9.1} \\times 10^{-4} = 7.281 \\times 10^{-5}\\text{ m}$."
+      ],
+      "finalAnswer": "<p>Wavelength of the electron, $\\lambda = 7.281 \\times 10^{-5}\\text{ m}$.</p>",
+      "boardTip": "Supply Planck's constant $h = 6.626 \\times 10^{-34}\\text{ J s}$ and handle the powers of 10 carefully ($10^{-34}/10^{-30} = 10^{-4}$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 52,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q100",
+      "marks": "4",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Write the postulates of Bohr's model for Hydrogen atom. Mention any two demerits of the model.</p>",
+      "steps": [
+        "<strong>Postulates:</strong> (i) Electrons revolve in fixed circular stationary orbits ($r_n = a_0 n^2$, $E_n = -R_H/n^2$) without radiating energy; (ii) radiation of frequency $\\nu = \\frac{\\Delta E}{h}$ is absorbed or emitted only when an electron transitions between stationary states; (iii) angular momentum is quantised: $m_e v r = \\frac{nh}{2\\pi}$.",
+        "<strong>Demerits:</strong> (i) It could not explain the fine spectrum of hydrogen; (ii) it could not explain the spectra of atoms other than hydrogen (also failed to explain Stark/Zeeman effects and chemical bonding)."
+      ],
+      "finalAnswer": "<p><strong>Postulates:</strong> Fixed stationary circular orbits, quantised energy $E_n = -R_H/n^2$, transition frequency $\\nu = \\Delta E / h$, and quantised angular momentum $m_e v r = \\frac{nh}{2\\pi}$.<br><strong>Demerits:</strong> Could not explain fine spectrum of hydrogen or spectra of multi-electron atoms (any 2).</p>",
+      "boardTip": "Write all four Bohr postulates plus two clear demerits for full 4 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 53,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q101",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Give any two salient features of Rutherford's nuclear model of atom.</p>",
+      "steps": [
+        "All the positive charge and most of the mass of the atom are concentrated in an extremely small central region called the nucleus.",
+        "Electrons revolve around the nucleus at very high speed in circular paths called orbits, held together with the nucleus by electrostatic forces of attraction."
+      ],
+      "finalAnswer": "<p>1. Positive charge and most mass are concentrated in a tiny central nucleus.<br>2. Electrons revolve around the nucleus at high speed in circular orbits (held by electrostatic attraction).</p>",
+      "boardTip": "'Salient features' of Rutherford's nuclear model refers to its main postulates.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 54,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q102",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Pauli's exclusion principle and Hund's rule of maximum multiplicity.</p>",
+      "steps": [
+        "<strong>Pauli's exclusion principle:</strong> No two electrons in an atom can have the same set of four quantum numbers (an orbital can hold at most two electrons with opposite spin).",
+        "<strong>Hund's rule of maximum multiplicity:</strong> Electron pairing takes place in degenerate orbitals only after partially filling all such orbitals with parallel spins."
+      ],
+      "finalAnswer": "<p><strong>Pauli's exclusion principle:</strong> No two electrons in an atom can have the same set of four quantum numbers.<br><strong>Hund's rule:</strong> Electron pairing in degenerate orbitals takes place only after singly occupying all such orbitals with parallel spins.</p>",
+      "boardTip": "Give one clean, textbook statement for each rule (1 mark each).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 55,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q103",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>State Heisenberg's uncertainty principle and give its mathematical expression.</p>",
+      "steps": [
+        "<strong>Statement:</strong> It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron.",
+        "<strong>Mathematical expression:</strong> $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ or $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$."
+      ],
+      "finalAnswer": "<p>It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron. Mathematically, $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$.</p>",
+      "boardTip": "Always include the inequality $\\ge \\frac{h}{4\\pi}$ alongside the statement.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 56,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q104",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Complete the following table:</p><table class=\"data-table\"><thead><tr><th>Principal Quantum number (<i>n</i>)</th><th>Azimuthal Quantum number (<i>l</i>)</th><th>Subshell notation</th></tr></thead><tbody><tr><td>1</td><td>0</td><td></td></tr><tr><td>2</td><td>1</td><td></td></tr><tr><td>3</td><td>2</td><td></td></tr></tbody></table>",
+      "steps": [
+        "Combine each shell number $n$ with the subshell letter corresponding to $l$ ($0 \\to s$, $1 \\to p$, $2 \\to d$).",
+        "Row 1 ($n=1, l=0$) gives 1s; Row 2 ($n=2, l=1$) gives 2p; Row 3 ($n=3, l=2$) gives 3d."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Principal Quantum number (<i>n</i>)</th><th>Azimuthal Quantum number (<i>l</i>)</th><th>Subshell notation</th></tr></thead><tbody><tr><td>1</td><td>0</td><td>1s</td></tr><tr><td>2</td><td>1</td><td>2p</td></tr><tr><td>3</td><td>2</td><td>3d</td></tr></tbody></table>",
+      "boardTip": "Note that the source PDF had a print typo '(i)' for Azimuthal quantum number (<i>l</i>); $l = 0, 1, 2$ map to s, p, d.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 56,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q105",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>Write the de Broglie equation and explain the terms.</p>",
+      "steps": [
+        "Write the de Broglie relation linking wavelength to momentum: $\\lambda = \\frac{h}{p} = \\frac{h}{mv}$.",
+        "Define each symbol: $\\lambda$ is the de Broglie wavelength, $h$ is Planck's constant, $m$ is the mass of the particle, $v$ is its velocity, and $p = mv$ is its momentum."
+      ],
+      "finalAnswer": "<p>de Broglie's equation: $\\lambda = \\frac{h}{p} = \\frac{h}{mv}$, where $\\lambda$ = wavelength, $h$ = Planck's constant, $m$ = mass of the particle, $v$ = velocity, and $p$ = momentum.</p>",
+      "boardTip": "Do not forget to define $h$ (Planck's constant) along with $\\lambda, m, v$, and $p$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 57,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q106",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Write the <i>n</i> and <i>l</i> values of a 3s electron.</p>",
+      "steps": [
+        "The shell number 3 gives the principal quantum number $n = 3$.",
+        "The subshell letter s corresponds to the azimuthal quantum number $l = 0$."
+      ],
+      "finalAnswer": "<p>$n = 3$ and $l = 0$</p>",
+      "boardTip": "Any s orbital has $l = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 58,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q107",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>Which among the following is the correct electronic configuration of Nitrogen (<i>Z</i> = 7)? Name the rule that forms the basis of your answer.</p><ul><li>(a) 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>2</sup> 2p<sub>y</sub><sup>1</sup> 2p<sub>z</sub><sup>0</sup></li><li>(b) 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>1</sup> 2p<sub>y</sub><sup>1</sup> 2p<sub>z</sub><sup>1</sup></li></ul>",
+      "steps": [
+        "The three 2p orbitals (2p<sub>x</sub>, 2p<sub>y</sub>, 2p<sub>z</sub>) are degenerate (equal in energy).",
+        "By Hund's rule of maximum multiplicity, each 2p orbital must be singly occupied before any pairing occurs, so (b) 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>1</sup> 2p<sub>y</sub><sup>1</sup> 2p<sub>z</sub><sup>1</sup> is correct."
+      ],
+      "finalAnswer": "<p>(b) 1s<sup>2</sup> 2s<sup>2</sup> 2p<sub>x</sub><sup>1</sup> 2p<sub>y</sub><sup>1</sup> 2p<sub>z</sub><sup>1</sup> is correct. The rule behind this is Hund's rule of maximum multiplicity.</p>",
+      "boardTip": "Answer both parts of the 1-mark question: pick (b) AND name Hund's rule.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 58,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q108",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write the observations and conclusions of Rutherford's α-ray scattering experiment.</p>",
+      "steps": [
+        "<strong>1.</strong> Most α-particles passed through the gold foil without any deflection → Most space in the atom is empty.",
+        "<strong>2.</strong> A small fraction of α-particles was deflected by small angles → The positive charge of the atom is concentrated in a very small volume at the centre called the nucleus.",
+        "<strong>3.</strong> Very few α-particles (about 1 in 20,000) bounced back (deflected by nearly 180°) → The volume occupied by the nucleus is negligibly small compared to the total volume of the atom (atomic radius ~10<sup>−10</sup> m, nuclear radius ~10<sup>−15</sup> m)."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Observations</th><th>Conclusions</th></tr></thead><tbody><tr><td>1. Most of the α-particles passed through the gold foil without any deflection.</td><td>1. Most space in the atom is empty.</td></tr><tr><td>2. A small fraction of the α-particles was deflected by small angles.</td><td>2. The positive charge of the atom is concentrated in a very small volume at the centre called the nucleus.</td></tr><tr><td>3. A very few α-particles (approximately 1 out of 20,000) bounced back (deflected by nearly 180°).</td><td>3. The volume occupied by the nucleus is negligibly small compared to the total volume of the atom (atomic radius ~10<sup>−10</sup> m, nuclear radius ~10<sup>−15</sup> m).</td></tr></tbody></table>",
+      "boardTip": "Presenting observations and conclusions side-by-side in a table makes each observation-conclusion link unmistakable.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 59,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q109",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Write the name of any four series of spectral lines in the atomic spectrum of Hydrogen.</p>",
+      "steps": [
+        "The hydrogen atomic spectrum is grouped into five named series based on the lower energy level $n_1$.",
+        "They are the Lyman ($n_1 = 1$), Balmer ($n_1 = 2$), Paschen ($n_1 = 3$), Brackett ($n_1 = 4$), and Pfund ($n_1 = 5$) series (any 4 required)."
+      ],
+      "finalAnswer": "<p>Lyman series, Balmer series, Paschen series, Brackett series (and Pfund series — any 4).</p>",
+      "boardTip": "Write four distinct series names clearly (½ mark each).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 60,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q110",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>What are the limitations of Bohr's model of atom?</p>",
+      "steps": [
+        "It could not explain the fine spectrum (closely spaced doublets/multiplets) of the hydrogen atom or the spectra of multi-electron atoms.",
+        "It failed to explain the splitting of spectral lines in electric fields (Stark effect) and magnetic fields (Zeeman effect), the ability of atoms to form molecules by chemical bonds, and ignored the wave character of matter and Heisenberg's uncertainty principle."
+      ],
+      "finalAnswer": "<p>1. Could not explain the fine spectrum of hydrogen.<br>2. Could not explain the spectra of atoms other than hydrogen.<br>3. Unable to explain Stark effect and Zeeman effect.<br>4. Could not explain chemical bonding or account for dual nature and Heisenberg's uncertainty principle.</p>",
+      "boardTip": "List at least four points cleanly for a 2-mark limitations question.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 60,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q111",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t05"
+      ],
+      "question": "<p>Name any four spectral lines of Hydrogen atom.</p>",
+      "steps": [
+        "Atomic hydrogen emission lines fall into five named spectral series.",
+        "Any four of Lyman series, Balmer series, Paschen series, Brackett series, and Pfund series are correct."
+      ],
+      "finalAnswer": "<p>Lyman series, Balmer series, Paschen series, Brackett series (and Pfund series — any 4).</p>",
+      "boardTip": "Here 'spectral lines' refers to the spectral series of hydrogen.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 61,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q112",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Write the <i>n</i> and <i>l</i> values of 4p electron.</p>",
+      "steps": [
+        "The number 4 indicates the principal quantum number $n = 4$.",
+        "The letter p corresponds to the azimuthal quantum number $l = 1$."
+      ],
+      "finalAnswer": "<p>$n = 4$ and $l = 1$</p>",
+      "boardTip": "Always double-check $l$: $s = 0, p = 1, d = 2, f = 3$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 62,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q113",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Aufbau principle.</p>",
+      "steps": [
+        "Aufbau ('building up') describes the ground-state filling order of atomic orbitals.",
+        "It states that in the ground state of atoms, orbitals are filled in the increasing order of their energies (or increasing $(n + l)$ values)."
+      ],
+      "finalAnswer": "<p>Orbitals are filled in the increasing order of their energies (or $(n + l)$ values).</p>",
+      "boardTip": "Mentioning 'increasing order of energies (or $(n + l)$ values)' makes the statement complete.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 62,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q114",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t01"
+      ],
+      "question": "<p>Write any 2 characteristic properties of cathode rays.</p>",
+      "steps": [
+        "Cathode rays start from the cathode and move towards the anode in straight lines.",
+        "They are invisible, but their behaviour can be observed with fluorescent or phosphorescent materials (and they consist of negatively charged particles independent of the gas)."
+      ],
+      "finalAnswer": "<p>(i) Cathode rays start from cathode and move towards the anode.<br>(ii) They are invisible, but their behaviour can be observed with fluorescent or phosphorescent materials.</p>",
+      "boardTip": "Two brief, distinct points earn 1 full mark.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 63,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q115",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>What is photoelectric effect? What are its characteristics?</p>",
+      "steps": [
+        "<strong>Definition:</strong> Photoelectric effect is the ejection of electrons from the surface of certain metals when light of suitable frequency strikes them.",
+        "<strong>Characteristics:</strong> (i) Electrons are ejected instantaneously with no time lag; (ii) the number of ejected electrons is proportional to light intensity; (iii) each metal has a minimum threshold frequency $\\nu_0$ below which emission does not occur; (iv) the kinetic energy of ejected electrons increases linearly with incident frequency above $\\nu_0$."
+      ],
+      "finalAnswer": "<p><strong>Photoelectric effect:</strong> Ejection of electrons from a metal surface when light of suitable frequency strikes it.<br><strong>Characteristics:</strong> Instantaneous ejection; number of electrons proportional to intensity; minimum threshold frequency $\\nu_0$ required; kinetic energy increases with incident frequency.</p>",
+      "boardTip": "Include both the definition (1 mark) and at least 2–3 characteristics (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 63,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q116",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write any two postulates put forward by Rutherford in his nuclear model of atom.</p>",
+      "steps": [
+        "All the positive charge and most of the mass of the atom are concentrated in an extremely small region at the centre called the nucleus.",
+        "Electrons revolve around the nucleus at very high speed in circular paths called orbits, held by electrostatic forces of attraction."
+      ],
+      "finalAnswer": "<p>1. Positive charge and most mass are concentrated in an extremely small central nucleus.<br>2. Electrons revolve around the nucleus in circular orbits at very high speed (held by electrostatic attraction).</p>",
+      "boardTip": "Write complete sentences for the two postulates.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 64,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q117",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>State Heisenberg uncertainty principle. Write mathematical equation for it.</p>",
+      "steps": [
+        "<strong>Statement:</strong> It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a moving microscopic particle like an electron.",
+        "<strong>Mathematical equation:</strong> $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ (or $\\Delta x \\cdot \\Delta v \\ge \\frac{h}{4\\pi m}$)."
+      ],
+      "finalAnswer": "<p>It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of a moving microscopic particle like an electron. Mathematically, $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$.</p>",
+      "boardTip": "Include both the statement and the equation $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2023,
+        "number": 64,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q118",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t06"
+      ],
+      "question": "<p>Dual nature of matter was proposed by Louis de Broglie. Calculate the de Broglie wavelength associated with an electron with velocity 1.6 × 10<sup>6</sup> m s<sup>−1</sup>.</p>",
+      "steps": [
+        "Given: $v = 1.6 \\times 10^6\\text{ m s}^{-1}$, $m = 9.1 \\times 10^{-31}\\text{ kg}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "Use de Broglie's equation: $\\lambda = \\frac{h}{mv} = \\frac{6.626 \\times 10^{-34}}{9.1 \\times 10^{-31} \\times 1.6 \\times 10^6} = 0.455 \\times 10^{-9}\\text{ m} = 0.455\\text{ nm}$."
+      ],
+      "finalAnswer": "<p>de Broglie wavelength, $\\lambda = 4.55 \\times 10^{-10}\\text{ m} = 0.455\\text{ nm}$.</p>",
+      "boardTip": "Same standard calculation as March 2009 Q2(a); express in both m and nm.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 65,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q119",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>Heisenberg's uncertainty principle rules out the existence of definite path for electrons. State Heisenberg's uncertainty principle with equation.</p>",
+      "steps": [
+        "<strong>Statement:</strong> It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron.",
+        "<strong>Equation:</strong> $\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi}$ or $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$."
+      ],
+      "finalAnswer": "<p>It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron. Mathematically, $\\Delta x \\cdot m\\Delta v \\ge \\frac{h}{4\\pi}$.</p>",
+      "boardTip": "Specify what $\\Delta x$, $\\Delta p$ (or $\\Delta v$), $m$, and $h$ represent if space permits.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 66,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q120",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Write the names of four quantum numbers.</p>",
+      "steps": [
+        "Three quantum numbers describe an atomic orbital ($n, l, m_l$) and one describes electron spin ($m_s$).",
+        "They are Principal quantum number ($n$), Azimuthal quantum number ($l$), Magnetic quantum number ($m$), and Spin quantum number ($s$)."
+      ],
+      "finalAnswer": "<p>Principal quantum number ($n$), Azimuthal quantum number ($l$), Magnetic quantum number ($m$), and Spin quantum number ($s$).</p>",
+      "boardTip": "Write all four names cleanly with their symbols (½ mark each).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 67,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q121",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t10"
+      ],
+      "question": "<p>State Pauli's exclusion principle.</p>",
+      "steps": [
+        "Pauli's exclusion principle limits the quantum-number set of electrons in an atom.",
+        "No two electrons in an atom can have the same set of four quantum numbers (an orbital holds at most two electrons with opposite spins)."
+      ],
+      "finalAnswer": "<p>No two electrons in an atom can have the same set of four quantum numbers.</p>",
+      "boardTip": "A concise single-sentence statement earns the full 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 67,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q122",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t04"
+      ],
+      "question": "<p>Explain Bohr model of Hydrogen atom.</p>",
+      "steps": [
+        "The electron moves around the nucleus in fixed circular stationary orbits ($r_n = a_0 n^2$, $E_n = -R_H/n^2$) without radiating energy.",
+        "Radiation of frequency $\\nu = \\frac{\\Delta E}{h}$ is absorbed or emitted only during transitions between stationary orbits, and angular momentum is quantised as $m_e v r = \\frac{nh}{2\\pi}$."
+      ],
+      "finalAnswer": "<p>In Bohr's model, electrons revolve in fixed circular stationary orbits of quantised energy ($E_n = -R_H/n^2$) and quantised angular momentum ($m_e v r = \\frac{nh}{2\\pi}$), emitting or absorbing radiation of frequency $\\nu = \\Delta E / h$ only when transitioning between orbits.</p>",
+      "boardTip": "Include the stationary-orbit idea, energy/frequency formula, and $m_e v r = \\frac{nh}{2\\pi}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 68,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q123",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t02"
+      ],
+      "question": "<p>Write any two drawbacks of Rutherford model of atom.</p>",
+      "steps": [
+        "Rutherford's model cannot explain the stability of the atom because an accelerating orbiting electron should radiate energy and collapse into the nucleus.",
+        "It cannot explain the electronic structure of the atom."
+      ],
+      "finalAnswer": "<p>(i) Rutherford's model could not explain the stability of the atom.<br>(ii) It could not explain the electronic structure of the atom.</p>",
+      "boardTip": "Two concise points suffice for 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 68,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q124",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>What is photoelectric effect?</p>",
+      "steps": [
+        "When light of sufficient frequency strikes certain clean metal surfaces, electrons are emitted.",
+        "This process of ejection of electrons from a metal surface when light of suitable frequency is incident on it is called the photoelectric effect."
+      ],
+      "finalAnswer": "<p>It is the process of ejection of electrons from the surface of certain metals when light of suitable frequency is incident on them.</p>",
+      "boardTip": "Include 'light of suitable frequency' so the threshold requirement is reflected.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 68,
+        "part": "iii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q125",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c02-t03"
+      ],
+      "question": "<p>Define wavelength and find out the wavelength of electromagnetic wave shown below:</p>",
+      "steps": [
+        "<strong>Definition:</strong> Wavelength ($\\lambda$) is the distance between two adjacent crests or two adjacent troughs in a wave.",
+        "From the wave diagram, the horizontal distance from a crest to the adjacent node (mean position) is one-quarter of a wavelength ($\\lambda / 4 = 2.16\\text{ pm}$).",
+        "Multiply by 4: $\\lambda = 4 \\times 2.16\\text{ pm} = 8.64\\text{ pm}$."
+      ],
+      "finalAnswer": "<p><strong>Wavelength:</strong> Distance between two adjacent crests or troughs in a wave.<br><strong>Calculated wavelength:</strong> $\\lambda = 4 \\times 2.16\\text{ pm} = 8.64\\text{ pm}$.</p>",
+      "boardTip": "Notice carefully in the figure that $2.16\\text{ pm}$ spans from crest to node (quarter-wave, $\\lambda/4$), not crest to trough ($\\lambda/2$).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q069-f1.png",
+          "placement": "question",
+          "alt": "Sinusoidal electromagnetic wave diagram marking the horizontal distance from a crest to the adjacent node (one-quarter wavelength) as 2.16 pm.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 69,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q126",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c02-t08"
+      ],
+      "question": "<p>Draw the boundary surface diagram of s and p orbitals.</p>",
+      "steps": [
+        "An s orbital ($l = 0$) is spherically symmetrical around the nucleus and has no directional preference.",
+        "A p orbital ($l = 1$) consists of two dumbbell-shaped lobes on opposite sides of the nucleus along one coordinate axis (e.g., p<sub>x</sub> along the x-axis)."
+      ],
+      "finalAnswer": "<p>Boundary surface diagrams of an s orbital (spherical) and a p orbital (dumbbell-shaped along an axis) are shown.</p>",
+      "boardTip": "Draw coordinate axes on the p orbital so its directional orientation (p<sub>x</sub>, p<sub>y</sub>, or p<sub>z</sub>) is unambiguous.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c02-q070-f1.png",
+          "placement": "answer",
+          "alt": "Spherical boundary surface diagram of an s atomic orbital.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c02-q070-f2.png",
+          "placement": "answer",
+          "alt": "Dumbbell-shaped boundary surface diagram of a p atomic orbital oriented along the x-axis with x, y, and z coordinate axes.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 70,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q127",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>An atomic orbital has <i>n</i> = 2. What are the possible values of <i>l</i> and <i>m</i><sub>l</sub>?</p>",
+      "steps": [
+        "For $n = 2$, the azimuthal quantum number $l$ ranges from $0$ to $n - 1$, giving $l = 0, 1$.",
+        "When $l = 0$, $m_l = 0$. When $l = 1$, $m_l = -1, 0, +1$."
+      ],
+      "finalAnswer": "<p>$l = 0, 1$. When $l = 0$, $m_l = 0$; when $l = 1$, $m_l = -1, 0, +1$.</p>",
+      "boardTip": "List the $m_l$ values separately for each $l$ value rather than pooling them.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 71,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q128",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c02-t09"
+      ],
+      "question": "<p>Which of the following orbitals are possible? 2s, 2p, 2d and 3f</p>",
+      "steps": [
+        "An orbital is possible only when $l < n$.",
+        "For $n = 2$, only $l = 0$ (2s) and $l = 1$ (2p) are allowed, so 2d ($n = 2, l = 2$) is impossible; for $n = 3$, $l$ reaches at most $2$ (3d), so 3f ($n = 3, l = 3$) is also impossible."
+      ],
+      "finalAnswer": "<p>2s and 2p are possible.</p>",
+      "boardTip": "Quick rule: d orbitals start from $n = 3$ (3d), and f orbitals start from $n = 4$ (4f).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 71,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q129",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>Write the statement and significance of Heisenberg's uncertainty principle.</p>",
+      "steps": [
+        "<strong>Statement:</strong> It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron.",
+        "<strong>Significance:</strong> It rules out the existence of definite paths or trajectories (orbits) for electrons and other similar microscopic particles; we can only speak of the probability of finding an electron at a given point."
+      ],
+      "finalAnswer": "<p><strong>Statement:</strong> It is impossible to determine simultaneously the exact position and exact momentum (or velocity) of an electron.<br><strong>Significance:</strong> It rules out definite paths/trajectories for electrons; only probability of finding an electron can be determined.</p>",
+      "boardTip": "Give both the exact statement (1 mark) and the significance for Bohr orbits/probability (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 72,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c02-q130",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c02-t07"
+      ],
+      "question": "<p>An electron in an atom can be located within a distance of 0.1 Å. What is the uncertainty involved in the measurement of its velocity? (Mass of electron = 9.1 × 10<sup>−31</sup> kg)</p>",
+      "steps": [
+        "Given: $\\Delta x = 0.1\\text{ Å} = 0.1 \\times 10^{-10}\\text{ m}$, $m = 9.1 \\times 10^{-31}\\text{ kg}$, $h = 6.626 \\times 10^{-34}\\text{ J s}$.",
+        "From $\\Delta x \\cdot m\\Delta v = \\frac{h}{4\\pi}$, solve for $\\Delta v$: $\\Delta v = \\frac{h}{4\\pi m \\Delta x} = \\frac{6.626 \\times 10^{-34}}{4 \\times 3.14 \\times 9.1 \\times 10^{-31} \\times 0.1 \\times 10^{-10}}$.",
+        "Evaluate: $\\Delta v = \\frac{6.626 \\times 10^{-34}}{1.14296 \\times 10^{-40}} = 5.80 \\times 10^6\\text{ m s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Uncertainty in velocity, $\\Delta v = 5.8 \\times 10^6\\text{ m s}^{-1}$.</p>",
+      "boardTip": "Convert $0.1\\text{ Å} = 0.1 \\times 10^{-10}\\text{ m} = 10^{-11}\\text{ m}$ and check the exponent carefully ($10^{-34}/10^{-41} = 10^7$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 72,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

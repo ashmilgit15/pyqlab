@@ -1,0 +1,105 @@
+﻿=== CH 9: 12 topics, 19 raw questions ===
+
+-- TOPICS --
+ch09-t01 | HIGH   | marks 1–4   | years [2018, 2019, 2022, 2023]
+    Bernoulli's principle: state and prove; speed of efflux; Torricelli's law.
+ch09-t02 | HIGH   | marks 1–2½  | years [2019, 2020, 2022, 2023]
+    Viscosity and terminal velocity: definition, expression, numerical, raindrops.
+ch09-t03 | MEDIUM | marks 1–3   | years [2018, 2022, 2023]
+    Surface tension: excess pressure inside a drop, spherical drops, effect of temperature.
+ch09-t04 | MEDIUM | marks 1–3   | years [2020, 2022, 2025]
+    State Pascal's law; hydraulic lift and mechanical advantage.
+ch09-t05 | MEDIUM | marks 1–3   | years [2020, 2023]
+    Derive an expression for the rise of a liquid in a capillary tube.
+ch09-t06 | SINGLE | marks 2     | years [2019]
+    What is the difference between streamline flow and turbulent flow?
+ch09-t07 | SINGLE | marks 1     | years [2023]
+    Due to capillary action water rises inside a glass tube. The angle of contact is (Acute / Obtuse / 90 deg / Zero)
+ch09-t08 | SINGLE | marks 1     | years [2025]
+    Three vessels A, B, C of different shapes with liquid up to the same height. This phenomenon is an illustration of _____.
+ch09-t09 | SINGLE | marks 1     | years [2025]
+    Excess pressure at depth below the surface of a liquid open to the atmosphere is called _____.
+ch09-t10 | NUMERICAL | marks 2     | years [2019]
+    Terminal velocity of a copper ball of radius 2 mm falling through a tank of oil at 20 C is 6.5 cm/s. Compute the viscosity of the oil. Density of oil 1.5x10^3, copper 8.9x10^3 kg/m^3.
+ch09-t11 | NUMERICAL | marks 2     | years [2020]
+    A car of mass 1350 kg is placed in a hydraulic lift. Small piston radius 5 cm, large piston radius 15 cm. Calculate the force on the small piston to lift the car (g = 9.8).
+ch09-t12 | NUMERICAL | marks 2     | years [2025]
+    Calculate the pressure on a swimmer 10 m below the surface of a lake.
+
+-- RAW QUESTIONS --
+#1 [March 2025] page 35
+  Q: Three vessels A,B and C contain different amounts of liquid are shown in figure. All up to the same height. This phenomenon is an illustration of _________________ (MARCH 2025)
+  A: Ans: Hydraustatic paradox
+
+#2 [March 2025] page 35
+  Q: (a) The pressure at depth below the surface of a liquid open to atmosphere is greater than atmospheric pressure. Excess pressure at depth is called ________________ (b)Calculate the pressure on a swimmer 10m below the surface of a lake. (MARCH 2025)
+  A: Ans: a) Gauge pressure b) P = Pa + hρg P = (1.013 × 105) + (10 × 103 × 9.8) P = 1.993 × 105Pa
+
+#3 [March 2025, March 2021] page 35
+  Q: Hydraulic lift and Hydraulic brakes are applications of a famous law. (a)Name and state the law. (b) Draw the schematic diagram illustrating the principle behind the hydraulic lift and obtain the equation for mechanical advantage. (MARCH 2025) , (MARCH 2021)
+  A: Ans: a) Pascal’s law Statement: For a continuous incompressible fluid in equilibrium, the pressure applied at any point is equally transmitted in all directions and in the same amount. b) Pressure on first piston = Pressure on second piston piston 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎 Mechanical advantage 𝐴 𝑎= 𝐹2 𝐹1
+
+#4 [March 2024] page 36
+  Q: The excess pressure inside a soap bubble in air is a) 0 b) 𝑆 𝑅 c) 2𝑆 𝑅 d) 4𝑆 𝑅 ( MARCH 2024)
+  A: Ans: 4𝑆 𝑅
+
+#5 [March 2024] page 36
+  Q: Explain the working of hydraulic lift. ( MARCH 2024)
+  A: Ans: The pressure on smaller piston = 𝐹1 𝐴1 This pressure is transmitted equally to larger cylinder with a larger piston of larger area A2 producing large upward force F2. The pressure on larger piston = 𝐹2 𝐴2 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎 Thus the applied force has been increased by a factor of 𝐴 𝑎 which is called mechanical advantage of a device.
+
+#6 [March 2024] page 36
+  Q: (a) What is strreamline flow? (b) State Bernoulli’s principle. (c) What is viscous force and explain coefficient of viscosity ( MARCH 2024)
+  A: Ans: (a) The flow of fluid is said to be steady, if at any given point, the velocity of each passing fluid particle remains constant in time. (b) Bernoulli’s principle states that, as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume and potential energy per unit volume, remains constant through out its flow. (c) The internal frictional force acts when there is a relative motion between the layers of liquid and this opposing force is called viscous force. F = 6πrηv Coeffiicient of viscosity defined as the ratio of shearing stress to strain rate. η = 𝐹𝑙 𝑣𝐴
+
+#7 [March 2023] page 36
+  Q: (a) A drop of liquid under no external force is always spherical in shape. Why? (b) When a painting brush dipped in water, its hairs cling together. Why? (MARCH 2023)
+  A: Ans: (a)Due to surface tension, liquid appers spherical in shape because out of different shapes with constant volume, spherical shape has least surface area. (b) Due to the presence of the free liquid surface and surface tension comes in to play.
+
+#8 [March 2023] page 37
+  Q: (a)When a water flowing in a broader pipe enters in to a narrow pipe, its pressure decreases. Do you agree with this statement? Explain? (b) Define coefficient of viscosity. (MARCH 2023)
+  A: Ans: (a)Yes. When a water flowing in a broader pipe enters in to a narrow pipe, its velocity increases and pressure decreases. According to Bernoulli’s principle, when velocity of flow increases, pressure decreases. (b) Coeffiicient of viscosity for a fluid is defined as the ratio of shearing stress to strain rate. η = 𝐹𝑙 𝑣𝐴
+
+#9 [March 2023] page 37
+  Q: Due to capillary action, water will rise inside ta glass tube. a) The angle of contact in this case is __________________ (i) Acute (ii) Obtuse (iii) 900 (iv) Zero b)Obtain an expression for rise of the liquid in the tube. c) Water rises to different heights in glass tubes of different radii. Give reason. (MARCH 2023)
+  A: Ans: (a) (i) Acute (For pure water and glass(with out grease), angle of contact is zero) (b) Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent. (c) capillary ascent h α 1 𝑟 As radius of capillary tube increases, capillary rise decreases.
+
+#10 [Improvement 2023] page 38
+  Q: The excess pressure inside a liquid drop is_______________ (IMROVEMENT 2023)
+  A: Ans: 2𝑆 𝑅
+
+#11 [Improvement 2023] page 38
+  Q: State Bernoulli’s principle. (IMROVEMENT 2023)
+  A: Ans: Bernoulli’s principle states that, as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume and potential energy per unit volume, remains constant through out its flow.
+
+#12 [Improvement 2023] page 38
+  Q: When a narrow tube is dipped in water, water rises in the tube to a height ‘h’. (a) Name the phenomenon. (b) Arrive at an expression for capillary rise ‘h’ in the tube. (c) Will the water overflow, if the tube is cut at level ‘A’? Justify your answer ( IMROVEMENT 2023)
+  A: Ans:(a) Capillary rise/ Capillarity (b) Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent. c) Water will not overflow. The radius of the liquid surface increases (flattens) to balance the pressure, and the liquid remains at the top of the cut edge. The product of radius of the liquid meniscus and the height of the liquid remains a constant.
+
+#13 [March 2022] page 39
+  Q: When temperature of a liquid increases, its surface tension_______________ (increases, decreases, remains the same) ( MARCH 2022)
+  A: Ans: decreases
+
+#14 [March 2022] page 39
+  Q: a) State Pascal’s Law. b) The schematic diagram of a hydraulic lift is shown in figure. Using pascal’s law, find the value of F2 in terms of A1 and A2.(A1 and A2 are area of pistons) ( MARCH 2022)
+  A: Ans: (a) For a continuous incompressible fluid in equilibrium, the pressure applied at any point is equally transmitted in all directions and in the same amount. (b)The pressure on smaller piston P = 𝐹1 𝐴1 The pressure on larger piston P = 𝐹2 𝐴2 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎
+
+#15 [March 2022] page 39
+  Q: A solid sphere of radius r and density ρ is falling through a viscous medium of density σ and coefficient of viscosity η. (a) What are the different forces acting on the body. (b) Derive an expression for terminal velocity? ( MARCH 2022)
+  A: Ans: (a) i) gravitational force mg = Vρg acting downwards ii) Buoyant force(upthrust) mg = Vσg acting upwards iii) Viscous force F = 6πrηV acting upwards (b) gravitational force = Buoyant force +Viscous force F mg = Vσg + 6πrηVt Vρg = Vσg + 6πrηVt Vt = 𝑉𝜌𝑔−𝑉𝜎𝑔 6𝜋𝑟𝜂 = (4 3)𝜋𝑟3(𝜌−𝜎)𝑔 6𝜋𝑟𝜂 Vt = 2 9𝜂𝑟2(𝜌−𝜎)𝑔 This is the equation for terminal velocity.
+
+#16 [March 2021, March 2022, Improvement 2022] page 40
+  Q: The flow of an ideal fluid in a pipe of varying area of cross section is shown below. (a) State and prove Bernoulli’s principle. (IMPROVEMENT 2022), (MARCH 2021) (b) Write any characteristics of a fluid that obey Bernoulli’s principle. ( MARCH 2022)
+  A: Ans: (a) Statement: Bernoulli’s principle states that, as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume and potential energy per unit volume, remains constant through out its flow. 𝑃+ 1 2 𝜌𝑣2 + 𝜌𝑔ℎ= constant Proof: Consider the flow of an ideal fluid in a pipe of varying cross section from region 1 to region 2, as shown in figure. The fluid in two regions is displaced a length of V1 Δt and V2 Δt in time Δt. Work done on the fluid at left end BC = P1 ΔV Work done on the fluid at end DE = - P2 ΔV The total work done on the fluid is W = W1 + W2 = P1 ΔV - P2 ΔV A part of this work goes into change in kinetic energy of fluid and a part goes in to change in gravitational potential energy. W1 + W2 = ΔK.E + ΔP.E 𝑃1𝛥𝑉−𝑃2𝛥𝑉= ( 1 2 𝑚𝑣2 2 − 1 2 𝑚𝑣1 2) + (𝑚𝑔ℎ2 −𝑚𝑔ℎ1) Divide each term by ΔV, 𝑃1 −𝑃2 = ( 1 2 𝜌𝑣2 2 − 1 2 𝜌𝑣1 2) + (𝜌𝑔ℎ2 −𝜌𝑔ℎ1) (m = ρ ΔV) 𝑃1 −𝑃2 = 1 2 𝜌𝑣2 2 − 1 2 𝜌𝑣1 2 + 𝜌𝑔ℎ2 −𝜌𝑔ℎ1 𝑃1 + 1 2 𝜌𝑣1 2 + 𝜌𝑔ℎ1 = 𝑃2 + 1 2 𝜌𝑣2 2 + 𝜌𝑔ℎ2 𝑃+ 1 2 𝜌𝑣2 + 𝜌𝑔ℎ= constant . This is Bernoulli’s principle. (b) (i)Non – viscous fluid. (ii) Incompressible fluid. (iii) Steady flow/ Streamline flow
+
+#17 [Improvement 2022] page 41
+  Q: Principle of Hydraulic lift is ____________ (IMPROVEMENT 2022)
+  A: Ans: Pascal’s law
+
+#18 [Improvement 2022] page 41
+  Q: Define angle of contact?
+  A: Ans: Angle of contact (θ) is the angle between tangent to the liquid surface at the point of contact and solid surface inside the liquid. (IMPROVEMENT 2022)
+
+#19 [Improvement 2022] page 41
+  Q: Derive the expression for capillary height. (IMPROVEMENT 2022)
+  A: Ans: Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent.
+

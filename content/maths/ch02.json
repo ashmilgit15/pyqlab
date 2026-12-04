@@ -1,0 +1,2038 @@
+{
+  "number": 2,
+  "title": "Relations and Functions",
+  "blurb": "Ordered pairs and Cartesian products, relations, domain, codomain, and range, identifying functions, real functions and their graphs, modulus, signum, and greatest integer functions, and algebra of functions — 122 board questions from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "m02-q001",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Define a relation $R$ on the set $\\mathbb{N}$ of natural numbers by $R = \\{(x, y) : y = x + 5,\\ x \\text{ is a natural number less than } 4,\\ x, y \\in \\mathbb{N}\\}$. Write $R$ in roster form.</p>",
+      "steps": [
+        "List all natural numbers $x$ less than $4$: $x \\in \\{1, 2, 3\\}$.",
+        "Compute $y = x + 5$ for each $x$: for $x = 1$, $y = 6$; for $x = 2$, $y = 7$; for $x = 3$, $y = 8$. All values belong to $\\mathbb{N}$, so $R = \\{(1, 6), (2, 7), (3, 8)\\}$."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 6), (2, 7), (3, 8)\\}$</p>",
+      "boardTip": "Natural numbers start at $1$ (not $0$), and “less than $4$” excludes $4$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2026, "number": 1, "part": "a-i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q002",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R$ on $\\mathbb{N}$ defined by $R = \\{(x, y) : y = x + 5,\\ x \\text{ is a natural number less than } 4,\\ x, y \\in \\mathbb{N}\\}$, write the domain and range.</p>",
+      "steps": [
+        "From the roster form $R = \\{(1, 6), (2, 7), (3, 8)\\}$, the domain is the set of all first coordinates: $\\{1, 2, 3\\}$.",
+        "The range is the set of all second coordinates: $\\{6, 7, 8\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3\\}$, Range $= \\{6, 7, 8\\}$</p>",
+      "boardTip": "Write the roster pairs first (or mentally verify them) so you never mix up domain and codomain.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2026, "number": 1, "part": "a-ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q003",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m02-t04"],
+      "question": "<p>If</p>$$g(x) = \\begin{cases} x^2, & 0 \\le x \\le 2 \\\\ 3x, & 2 \\le x \\le 10 \\end{cases}$$<p>then show that $g$ is not a function in $\\mathbb{R}$.</p>",
+      "steps": [
+        "Check the boundary value $x = 2$, which lies in both intervals $0 \\le x \\le 2$ and $2 \\le x \\le 10$.",
+        "Using the first rule gives $g(2) = 2^2 = 4$, while using the second rule gives $g(2) = 3(2) = 6$.",
+        "Since the element $x = 2$ has two distinct images ($4$ and $6$), $g$ is not a function."
+      ],
+      "finalAnswer": "<p>At $x = 2$, $g$ gives two distinct values ($2^2 = 4$ and $3(2) = 6$), so $g$ is not a function.</p>",
+      "boardTip": "Whenever a piecewise rule has overlapping endpoints (here $2$ appears in both $\\le$ conditions), evaluate both pieces at that overlap point.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2026, "number": 1, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q004",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $(x - 1, y + 2) = (2, 1)$, then the values of $x$ and $y$ are ……….</p>",
+      "steps": [
+        "Two ordered pairs are equal if and only if their corresponding components are equal.",
+        "Equate first components: $x - 1 = 2 \\implies x = 3$. Equate second components: $y + 2 = 1 \\implies y = -1$."
+      ],
+      "finalAnswer": "<p>$x = 3$, $y = -1$</p>",
+      "boardTip": "Watch the sign when transposing $+2$ in $y + 2 = 1$: $y = 1 - 2 = -1$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2025, "number": 2, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q005",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $A = \\{0, 1\\}$, write $A \\times A \\times A$.</p>",
+      "steps": [
+        "First form $A \\times A = \\{(0, 0), (0, 1), (1, 0), (1, 1)\\}$.",
+        "Pair each element of $A \\times A$ with $0$ and $1$ from $A$ to get all $2^3 = 8$ ordered triples: $\\{(0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times A \\times A = \\{(0, 0, 0), (0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)\\}$</p>",
+      "boardTip": "Always count $n(A)^3 = 2^3 = 8$ triples at the end so none are accidentally skipped.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2025, "number": 2, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q006",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = |x - 2|$.</p>",
+      "steps": [
+        "Write the piecewise definition around $x = 2$: $f(x) = x - 2$ for $x \\ge 2$ and $f(x) = 2 - x$ for $x < 2$.",
+        "Plot key points around the vertex $(2, 0)$: $(0, 2)$, $(1, 1)$, $(2, 0)$, $(3, 1)$, and $(4, 2)$, and join them with two rays forming a V-shape opening upward."
+      ],
+      "finalAnswer": "<p>A V-shaped graph with vertex at $(2, 0)$, passing through $(0, 2)$, $(1, 1)$, $(3, 1)$, and $(4, 2)$.</p>",
+      "boardTip": "Set the expression inside the modulus to zero ($x - 2 = 0 \\implies x = 2$) to locate the vertex immediately.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x-minus-2.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x - 2|, a V-shaped curve with vertex at (2, 0) passing through (0, 2), (1, 1), (3, 1), and (4, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2025, "number": 3, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q007",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Find the domain and range of $f(x) = \\frac{x - 3}{x - 4}$.</p>",
+      "steps": [
+        "For $f(x)$ to be real and defined, the denominator must be non-zero: $x - 4 \\neq 0 \\implies x \\neq 4$. Hence $\\text{Domain} = \\mathbb{R} - \\{4\\}$.",
+        "Let $y = \\frac{x - 3}{x - 4}$. Cross-multiplying gives $y(x - 4) = x - 3 \\implies x(y - 1) = 4y - 3 \\implies x = \\frac{4y - 3}{y - 1}$.",
+        "This expression gives a valid real $x \\neq 4$ for every $y \\neq 1$ (since $y = 1$ yields $0 = 1$, impossible). Hence $\\text{Range} = \\mathbb{R} - \\{1\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R} - \\{4\\}$, Range $= \\mathbb{R} - \\{1\\}$</p>",
+      "boardTip": "Solve $y = f(x)$ for $x$ in terms of $y$ to find the range of a linear rational function; the excluded $y$-value is the ratio of the $x$-coefficients ($1/1 = 1$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2025, "number": 3, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q008",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>If $A = \\{1, 2, 3\\}$ and $B = \\{1, 4\\}$, then the number of subsets of $A \\times B$ is</p><ul><li>a) $5^2$</li><li>b) $6^2$</li><li>c) $2^5$</li><li>d) $2^6$</li></ul>",
+      "steps": [
+        "Here $n(A) = 3$ and $n(B) = 2$, so $n(A \\times B) = 3 \\times 2 = 6$.",
+        "A set with $k$ elements has $2^k$ subsets, so $A \\times B$ has $2^6$ subsets."
+      ],
+      "finalAnswer": "<p>d) $2^6$</p>",
+      "boardTip": "Do not confuse $n(A) + n(B) = 5$ with $n(A \\times B) = n(A) \\cdot n(B) = 6$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2024, "number": 4, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q009",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $\\left(\\frac{x}{3} + 1,\\ y - \\frac{2}{3}\\right) = \\left(-\\frac{2}{3},\\ \\frac{2}{3}\\right)$, then find the values of $x$ and $y$.</p>",
+      "steps": [
+        "Equate the first coordinates: $\\frac{x}{3} + 1 = -\\frac{2}{3} \\implies x + 3 = -2 \\implies x = -5$.",
+        "Equate the second coordinates: $y - \\frac{2}{3} = \\frac{2}{3} \\implies y = \\frac{2}{3} + \\frac{2}{3} = \\frac{4}{3}$."
+      ],
+      "finalAnswer": "<p>$x = -5$, $y = \\frac{4}{3}$</p>",
+      "boardTip": "Multiply the first equation through by $3$ before transposing to avoid fraction sign errors.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2024, "number": 4, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q010",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Draw the graph of the function $f : \\mathbb{R} - \\{0\\} \\to \\mathbb{R}$ defined by $f(x) = \\frac{1}{x}$.</p>",
+      "steps": [
+        "Make a table of values for $x > 0$ (e.g. $(1/2, 2)$, $(1, 1)$, $(2, 1/2)$) and for $x < 0$ (e.g. $(-1/2, -2)$, $(-1, -1)$, $(-2, -1/2)$).",
+        "Plot smooth branches in Quadrant I ($x > 0$) and Quadrant III ($x < 0$) approaching both coordinate axes asymptotically without touching them."
+      ],
+      "finalAnswer": "<p>A rectangular hyperbola in Quadrants I and III passing through $(1, 1)$ and $(-1, -1)$ with both axes as asymptotes.</p>",
+      "boardTip": "Clearly show that neither branch touches the $x$-axis or $y$-axis ($x \\neq 0$ and $y \\neq 0$).",
+      "figures": [
+        {
+          "src": "assets/maths/graph-reciprocal.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = 1/x for x != 0, showing a rectangular hyperbola in quadrants I and III passing through (1, 1) and (-1, -1).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2024, "number": 5, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q011",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Find the domain and range of the function $f(x) = \\sqrt{9 - x^2}$.</p>",
+      "steps": [
+        "For $f(x)$ to be real, the expression under the square root must be non-negative: $9 - x^2 \\ge 0 \\implies x^2 \\le 9 \\implies -3 \\le x \\le 3$. Thus $\\text{Domain} = [-3, 3]$.",
+        "As $x$ varies over $[-3, 3]$, $x^2$ ranges from $0$ to $9$, so $9 - x^2$ ranges from $0$ to $9$, and $\\sqrt{9 - x^2}$ ranges from $0$ to $3$. Thus $\\text{Range} = [0, 3]$."
+      ],
+      "finalAnswer": "<p>Domain $= [-3, 3]$, Range $= [0, 3]$</p>",
+      "boardTip": "The square root symbol $\\sqrt{\\cdot}$ denotes the non-negative root only, so the range is $[0, 3]$, not $[-3, 3]$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2024, "number": 5, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q012",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $\\left(\\frac{x}{2} + 1,\\ y - \\frac{1}{3}\\right) = \\left(\\frac{5}{2},\\ \\frac{8}{3}\\right)$, then find the values of $x$ and $y$.</p><ul><li>a) $x = 2, y = 2$</li><li>b) $x = 3, y = 2$</li><li>c) $x = 2, y = 3$</li><li>d) $x = 3, y = 3$</li></ul>",
+      "steps": [
+        "Equate the first coordinates: $\\frac{x}{2} + 1 = \\frac{5}{2} \\implies \\frac{x}{2} = \\frac{3}{2} \\implies x = 3$.",
+        "Equate the second coordinates: $y - \\frac{1}{3} = \\frac{8}{3} \\implies y = \\frac{9}{3} = 3$."
+      ],
+      "finalAnswer": "<p>d) $x = 3, y = 3$</p>",
+      "boardTip": "Substitute $x = 3$ and $y = 3$ back into $\\left(\\frac{x}{2} + 1, y - \\frac{1}{3}\\right)$ to verify $\\left(\\frac{5}{2}, \\frac{8}{3}\\right)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2023, "number": 6, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q013",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $A = \\{-1, 1\\}$, find $A \\times A \\times A$.</p>",
+      "steps": [
+        "First write $A \\times A = \\{(-1, -1), (-1, 1), (1, -1), (1, 1)\\}$.",
+        "Take the Cartesian product with $A = \\{-1, 1\\}$ to list all $2^3 = 8$ triples: $\\{(-1, -1, -1), (-1, -1, 1), (-1, 1, -1), (-1, 1, 1), (1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times A \\times A = \\{(-1, -1, -1), (-1, -1, 1), (-1, 1, -1), (-1, 1, 1), (1, -1, -1), (1, -1, 1), (1, 1, -1), (1, 1, 1)\\}$</p>",
+      "boardTip": "This is a standard NCERT textbook problem — check that all $8$ ordered triples are distinct.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2023, "number": 6, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q014",
+      "marks": "3",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>The function $f$ is defined by</p>$$f(x) = \\begin{cases} 1 + x, & \\text{if } x < 0 \\\\ 1, & \\text{if } x = 0 \\\\ 1 - x, & \\text{if } x > 0 \\end{cases}$$<p><em>(Note: source paper prints $x < 10$ as a typographical error for $x < 0$.)</em> Draw the graph of $f(x)$.</p>",
+      "steps": [
+        "For $x < 0$, $f(x) = 1 + x$ is a straight-line ray passing through $(-3, -2)$, $(-2, -1)$, $(-1, 0)$ and approaching $(0, 1)$.",
+        "At $x = 0$, $f(0) = 1$, which joins both rays continuously at the peak $(0, 1)$.",
+        "For $x > 0$, $f(x) = 1 - x$ is a straight-line ray from $(0, 1)$ downward through $(1, 0)$, $(2, -1)$, and $(3, -2)$, forming an inverted V-shape (equivalently $f(x) = 1 - |x|$)."
+      ],
+      "finalAnswer": "<p>An inverted V-shaped graph with peak at $(0, 1)$, passing through $(-2, -1)$ and $(-1, 0)$ for $x < 0$, and $(1, 0)$ and $(2, -1)$ for $x > 0$.</p>",
+      "boardTip": "Test sample points on both sides of $0$: $f(-1) = 1 + (-1) = 0$ and $f(1) = 1 - 1 = 0$, confirming both rays slope downward from $(0, 1)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2023, "number": 7, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q015",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Write the range of the function</p>$$f(x) = \\begin{cases} 1 + x, & \\text{if } x < 0 \\\\ 1, & \\text{if } x = 0 \\\\ 1 - x, & \\text{if } x > 0 \\end{cases}$$<p><em>(Note: source paper prints $x < 10$ for $x < 0$.)</em></p>",
+      "steps": [
+        "Notice that $f(x) = 1 - |x|$ for all $x \\in \\mathbb{R}$.",
+        "Since $|x| \\ge 0$ takes all values in $[0, \\infty)$, $f(x) = 1 - |x|$ attains a maximum of $1$ at $x = 0$ and takes all real values less than or equal to $1$."
+      ],
+      "finalAnswer": "<p>Range $= (-\\infty, 1]$</p>",
+      "boardTip": "Read the range directly from the $y$-values covered by the inverted V-graph: the highest point is $y = 1$ and both rays extend down to $-\\infty$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2023, "number": 7, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q016",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $(x + 1, y - 4) = (3, 7)$, then find the values of $x$ and $y$.</p>",
+      "steps": [
+        "Equating the first coordinates: $x + 1 = 3 \\implies x = 2$.",
+        "Equating the second coordinates: $y - 4 = 7 \\implies y = 11$."
+      ],
+      "finalAnswer": "<p>$x = 2$, $y = 11$</p>",
+      "boardTip": "Always match first coordinate to first coordinate and second to second.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2023, "number": 8, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q017",
+      "marks": "2",
+      "examTags": ["March 2023"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>The Cartesian product $A \\times A$ has $9$ elements among which $2$ elements are $(-a, 0)$ and $(0, a)$. Write $A$. Also find $A \\times A$.</p>",
+      "steps": [
+        "Since $n(A \\times A) = 9 = 3^2$, we have $n(A) = 3$.",
+        "From $(-a, 0) \\in A \\times A$ and $(0, a) \\in A \\times A$, all coordinates belong to $A$, so $-a, 0, a \\in A$, giving $A = \\{-a, 0, a\\}$.",
+        "Form all $9$ ordered pairs of $A \\times A$: $\\{(-a, -a), (-a, 0), (-a, a), (0, -a), (0, 0), (0, a), (a, -a), (a, 0), (a, a)\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{-a, 0, a\\}$; $A \\times A = \\{(-a, -a), (-a, 0), (-a, a), (0, -a), (0, 0), (0, a), (a, -a), (a, 0), (a, a)\\}$</p>",
+      "boardTip": "Check that you list all $9$ pairs symmetrically, including $(a, -a)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2023, "number": 8, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q018",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m02-t09"],
+      "question": "<p>Let $f : \\mathbb{R} \\to \\mathbb{R}$, $g : \\mathbb{R} \\to \\mathbb{R}$ be defined by $f(x) = x + 1$, $g(x) = 2x - 3$. Find $(f + g)(x)$ and $(f \\cdot g)(x)$.</p>",
+      "steps": [
+        "Add the functions pointwise: $(f + g)(x) = f(x) + g(x) = (x + 1) + (2x - 3) = 3x - 2$.",
+        "Multiply the functions pointwise: $(f \\cdot g)(x) = f(x)g(x) = (x + 1)(2x - 3) = 2x^2 - 3x + 2x - 3 = 2x^2 - x - 3$."
+      ],
+      "finalAnswer": "<p>$(f + g)(x) = 3x - 2$, $(f \\cdot g)(x) = 2x^2 - x - 3$</p>",
+      "boardTip": "Expand $(x + 1)(2x - 3)$ carefully and combine the $x$-terms ($-3x + 2x = -x$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2023, "number": 9, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q019",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>The function $h : \\mathbb{R} \\to \\mathbb{R}$ is defined by $h(x) = |x|$. Draw the graph of $h(x)$. Also write its domain and range.</p>",
+      "steps": [
+        "Write $h(x) = |x|$ piecewise: $h(x) = x$ for $x \\ge 0$ and $h(x) = -x$ for $x < 0$.",
+        "Plot points $(-2, 2)$, $(-1, 1)$, $(0, 0)$, $(1, 1)$, $(2, 2)$ and join them into a V-shape with vertex at the origin.",
+        "Since $|x|$ is defined for every real number and $|x| \\ge 0$, $\\text{Domain} = \\mathbb{R}$ and $\\text{Range} = [0, \\infty)$."
+      ],
+      "finalAnswer": "<p>V-shaped graph with vertex at $(0, 0)$ passing through $(-1, 1)$ and $(1, 1)$; Domain $= \\mathbb{R}$, Range $= [0, \\infty)$.</p>",
+      "boardTip": "Include $0$ in the range with a square bracket $[0, \\infty)$ because $h(0) = 0$.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2023, "number": 9, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q020",
+      "marks": "1",
+      "examTags": ["October 2022"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a prime number } < 6\\}$, $B = \\{5, 6\\}$. Write $A \\times B$.</p>",
+      "steps": [
+        "List the prime numbers strictly less than $6$: $A = \\{2, 3, 5\\}$.",
+        "Form all ordered pairs $(a, b)$ with $a \\in A$ and $b \\in B$: $A \\times B = \\{(2, 5), (2, 6), (3, 5), (3, 6), (5, 5), (5, 6)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times B = \\{(2, 5), (2, 6), (3, 5), (3, 6), (5, 5), (5, 6)\\}$</p>",
+      "boardTip": "Remember $1$ is not prime and $6$ is not prime, so $A$ has $3$ elements giving $3 \\times 2 = 6$ pairs.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "october", "year": 2022, "number": 10, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q021",
+      "marks": "1",
+      "examTags": ["October 2022"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a prime number } < 6\\}$, $B = \\{5, 6\\}$. Write the number of possible relations from $A$ to $B$.</p>",
+      "steps": [
+        "Since $A = \\{2, 3, 5\\}$ and $B = \\{5, 6\\}$, we have $n(A) = 3$ and $n(B) = 2$, so $n(A \\times B) = 3 \\times 2 = 6$.",
+        "Every subset of $A \\times B$ is a relation from $A$ to $B$, so the number of possible relations is $2^6 = 64$."
+      ],
+      "finalAnswer": "<p>$2^6 = 64$</p>",
+      "boardTip": "Formula: total relations from $A$ to $B$ is $2^{n(A) \\cdot n(B)}$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "october", "year": 2022, "number": 10, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q022",
+      "marks": "2",
+      "examTags": ["October 2022"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Let</p>$$f(x) = \\begin{cases} 2, & x > 0 \\\\ 0, & x = 0 \\\\ -3, & x < 0 \\end{cases}$$<p>Draw the graph of the function.</p>",
+      "steps": [
+        "For $x > 0$, draw the horizontal ray $y = 2$ starting with an open circle at $(0, 2)$ and extending right.",
+        "Plot a filled dot at $(0, 0)$ for $f(0) = 0$.",
+        "For $x < 0$, draw the horizontal ray $y = -3$ starting with an open circle at $(0, -3)$ and extending left."
+      ],
+      "finalAnswer": "<p>Three pieces: horizontal ray $y = 2$ for $x > 0$ (open circle at $(0, 2)$), isolated point $(0, 0)$, and horizontal ray $y = -3$ for $x < 0$ (open circle at $(0, -3)$).</p>",
+      "boardTip": "Always mark open circles at $(0, 2)$ and $(0, -3)$ and a filled dot at $(0, 0)$ so the graph passes the vertical line test at $x = 0$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "october", "year": 2022, "number": 11, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q023",
+      "marks": "2",
+      "examTags": ["October 2022"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Write the domain and range of the function</p>$$f(x) = \\begin{cases} 2, & x > 0 \\\\ 0, & x = 0 \\\\ -3, & x < 0 \\end{cases}$$",
+      "steps": [
+        "The function gives a unique output for every $x < 0$, $x = 0$, and $x > 0$, so its domain is all real numbers $\\mathbb{R}$.",
+        "The only possible output values are $-3$, $0$, and $2$, so the range is the finite set $\\{-3, 0, 2\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R}$, Range $= \\{-3, 0, 2\\}$</p>",
+      "boardTip": "Use curly braces $\\{-3, 0, 2\\}$ (a discrete 3-element set), not interval brackets.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "october", "year": 2022, "number": 11, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q024",
+      "marks": "1",
+      "examTags": ["June 2022"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Which one of the following is equal to $\\{x : x \\in \\mathbb{R},\\ -4 < x \\le 5\\}$?</p><ul><li>a) $(-4, 5]$</li><li>b) $(-4, 5)$</li><li>c) $[-4, 5]$</li><li>d) $[-4, 5)$</li></ul>",
+      "steps": [
+        "The strict inequality $-4 < x$ excludes $-4$, which corresponds to an open parenthesis $($ on the left.",
+        "The inequality $x \\le 5$ includes $5$, which corresponds to a closed bracket $]$ on the right, giving $(-4, 5]$."
+      ],
+      "finalAnswer": "<p>a) $(-4, 5]$</p>",
+      "boardTip": "Strict $<$ or $>$ uses round brackets $($ or $)$; inclusive $\\le$ or $\\ge$ uses square brackets $[$ or $]$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "june", "year": 2022, "number": 12, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q025",
+      "marks": "2",
+      "examTags": ["June 2022"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$. A relation $R$ from $A$ to $A$ is defined by $R = \\{(x, y) : 2x - y = 0 \\text{ where } x, y \\in A\\}$. Write down its domain and range.</p>",
+      "steps": [
+        "Rewrite $2x - y = 0$ as $y = 2x$ and test $x \\in A$: $(1, 2)$, $(2, 4)$, $(3, 6)$, $(4, 8)$ lie in $A \\times A$, whereas $x \\ge 5$ gives $y \\ge 10 \\notin A$.",
+        "Thus $R = \\{(1, 2), (2, 4), (3, 6), (4, 8)\\}$, so $\\text{Domain} = \\{1, 2, 3, 4\\}$ and $\\text{Range} = \\{2, 4, 6, 8\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4\\}$, Range $= \\{2, 4, 6, 8\\}$</p>",
+      "boardTip": "Check that $y = 2x$ stays inside $A = \\{1, \\dots, 8\\}$; stop as soon as $2x > 8$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "june", "year": 2022, "number": 13, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q026",
+      "marks": "2",
+      "examTags": ["June 2022"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = |x| + 1$.</p>",
+      "steps": [
+        "Shift the graph of $y = |x|$ vertically upward by $1$ unit.",
+        "Plot key points $(-2, 3)$, $(-1, 2)$, $(0, 1)$, $(1, 2)$, and $(2, 3)$, and draw two rays meeting at the vertex $(0, 1)$."
+      ],
+      "finalAnswer": "<p>A V-shaped graph with vertex at $(0, 1)$ passing through $(-2, 3)$, $(-1, 2)$, $(1, 2)$, and $(2, 3)$.</p>",
+      "boardTip": "Adding $+1$ outside $|x|$ shifts the vertex up to $(0, 1)$, unlike $|x + 1|$ which shifts it left to $(-1, 0)$.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x-plus-1.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x| + 1, a V-shaped curve with vertex at (0, 1) passing through (-2, 3), (-1, 2), (1, 2), and (2, 3).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "june", "year": 2022, "number": 13, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q027",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $G = \\{7, 8\\}$ and $H = \\{5, 2, 4\\}$, find $G \\times H$ and $H \\times G$.</p>",
+      "steps": [
+        "Pair each element of $G$ with each element of $H$: $G \\times H = \\{(7, 5), (7, 2), (7, 4), (8, 5), (8, 2), (8, 4)\\}$.",
+        "Pair each element of $H$ with each element of $G$: $H \\times G = \\{(5, 7), (5, 8), (2, 7), (2, 8), (4, 7), (4, 8)\\}$."
+      ],
+      "finalAnswer": "<p>$G \\times H = \\{(7, 5), (7, 2), (7, 4), (8, 5), (8, 2), (8, 4)\\}$; $H \\times G = \\{(5, 7), (5, 8), (2, 7), (2, 8), (4, 7), (4, 8)\\}$</p>",
+      "boardTip": "Verify both sets have $2 \\times 3 = 6$ pairs and note $G \\times H \\neq H \\times G$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "january", "year": 2022, "number": 14, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q028",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $(x + 1, y - 2) = (3, 1)$, find the value of $x$ and $y$.</p>",
+      "steps": [
+        "By equality of ordered pairs, $x + 1 = 3 \\implies x = 3 - 1 = 2$.",
+        "Similarly, $y - 2 = 1 \\implies y = 1 + 2 = 3$."
+      ],
+      "finalAnswer": "<p>$x = 2$, $y = 3$</p>",
+      "boardTip": "Write out both component equations explicitly to secure full 2 marks.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "january", "year": 2022, "number": 14, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q029",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m02-t04"],
+      "question": "<p>Let $R$ be a relation defined by $R = \\{(1, 3), (1, 5), (2, 5)\\}$. State whether $R$ is a function or not. Justify your answer.</p>",
+      "steps": [
+        "Inspect the first coordinates of the ordered pairs in $R$: $1$ appears twice, in $(1, 3)$ and $(1, 5)$.",
+        "Since the element $1$ has two distinct images ($3$ and $5$), $R$ violates the unique-image condition and is not a function."
+      ],
+      "finalAnswer": "<p>No, $R$ is not a function because $1$ has two different images ($3$ and $5$).</p>",
+      "boardTip": "To justify “not a function”, always name the specific domain element ($1$) and its two distinct images ($3$ and $5$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "january", "year": 2022, "number": 15, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q030",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = |x|$.</p>",
+      "steps": [
+        "Use $f(x) = x$ for $x \\ge 0$ and $f(x) = -x$ for $x < 0$.",
+        "Plot $(-2, 2)$, $(-1, 1)$, $(0, 0)$, $(1, 1)$, and $(2, 2)$ and draw two rays meeting at $(0, 0)$."
+      ],
+      "finalAnswer": "<p>A V-shaped graph with vertex at $(0, 0)$ passing through $(-2, 2)$, $(-1, 1)$, $(1, 1)$, and $(2, 2)$.</p>",
+      "boardTip": "Label the axes, origin $(0, 0)$, and at least two points on each ray.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "january", "year": 2022, "number": 15, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q031",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $R$ be a relation on $A = \\{1, 2, 3, 4, 5, 6\\}$ defined by $R = \\{(x, y) : y = x + 1\\}$. Express $R$ in roster form.</p>",
+      "steps": [
+        "Since $R$ is a relation on $A$, both $x \\in A$ and $y = x + 1 \\in A$.",
+        "Substitute $x = 1, 2, 3, 4, 5$: we get $(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)$. For $x = 6$, $y = 7 \\notin A$, so $(6, 7)$ is excluded."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$</p>",
+      "boardTip": "Do not include $(6, 1)$ or $(6, 7)$ — for $x = 6$, $y = 6 + 1 = 7 \\notin A$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "january", "year": 2022, "number": 15, "part": "c", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q032",
+      "marks": "2",
+      "examTags": ["September 2021"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $(x + 1, y - 2) = (3, 1)$, find the values of $x$ and $y$.</p>",
+      "steps": [
+        "Equating corresponding coordinates gives $x + 1 = 3 \\implies x = 2$.",
+        "And $y - 2 = 1 \\implies y = 3$."
+      ],
+      "finalAnswer": "<p>$x = 2$, $y = 3$</p>",
+      "boardTip": "Check $(2 + 1, 3 - 2) = (3, 1)$ mentally after solving.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "september", "year": 2021, "number": 16, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q033",
+      "marks": "2",
+      "examTags": ["September 2021"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>Let $A = \\{1, 2, 3\\}$ and $B = \\{3, 4\\}$. Find $A \\times B$.</p>",
+      "steps": [
+        "Take each element $a \\in A$ as the first coordinate and each $b \\in B$ as the second coordinate.",
+        "This yields $3 \\times 2 = 6$ pairs: $A \\times B = \\{(1, 3), (1, 4), (2, 3), (2, 4), (3, 3), (3, 4)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times B = \\{(1, 3), (1, 4), (2, 3), (2, 4), (3, 3), (3, 4)\\}$</p>",
+      "boardTip": "Keep $(3, 3)$ in $A \\times B$ — overlapping elements like $3$ pair with themselves.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "september", "year": 2021, "number": 16, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q034",
+      "marks": "3",
+      "examTags": ["September 2021"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = |x|$.</p>",
+      "steps": [
+        "Write $f(x) = x$ for $x \\ge 0$ and $f(x) = -x$ for $x < 0$.",
+        "Plot $(-2, 2), (-1, 1), (0, 0), (1, 1), (2, 2)$ and join them into a symmetric V-shaped curve opening upward from $(0, 0)$."
+      ],
+      "finalAnswer": "<p>V-shaped graph with vertex at $(0, 0)$ passing through $(-2, 2), (-1, 1), (1, 1), (2, 2)$.</p>",
+      "boardTip": "For 3 marks, include a small table of $(x, f(x))$ values alongside the labelled graph.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "september", "year": 2021, "number": 17, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q035",
+      "marks": "2",
+      "examTags": ["September 2021"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5, 6\\}$ and $R$ is a relation defined from $A$ to $A$ by $R = \\{(x, y) : y = x + 1\\}$. Depict this relation using an arrow diagram.</p>",
+      "steps": [
+        "Find the ordered pairs in $R \\subseteq A \\times A$: $R = \\{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$ ($6$ has no image since $7 \\notin A$).",
+        "Draw two ovals both labelled $A = \\{1, 2, 3, 4, 5, 6\\}$ and draw directed arrows $1 \\to 2$, $2 \\to 3$, $3 \\to 4$, $4 \\to 5$, and $5 \\to 6$."
+      ],
+      "finalAnswer": "<p>Arrow diagram from $A$ to $A$ with arrows $1 \\to 2$, $2 \\to 3$, $3 \\to 4$, $4 \\to 5$, and $5 \\to 6$ (leaving $6$ in the domain and $1$ in the codomain unlinked).</p>",
+      "boardTip": "Remember to list all $6$ elements inside both ovals even though $6$ has no outgoing arrow and $1$ has no incoming arrow.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "september", "year": 2021, "number": 18, "part": "ii-a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q036",
+      "marks": "1",
+      "examTags": ["September 2021"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5, 6\\}$ and $R$ is a relation defined from $A$ to $A$ by $R = \\{(x, y) : y = x + 1\\}$. Write the domain of $R$.</p>",
+      "steps": [
+        "From $R = \\{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$, the first coordinates are $1, 2, 3, 4, 5$.",
+        "Element $6$ is not in the domain because $6 + 1 = 7 \\notin A$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4, 5\\}$</p>",
+      "boardTip": "Do not confuse the set $A = \\{1, 2, 3, 4, 5, 6\\}$ with the domain of $R$ — only elements with an image in $A$ belong to the domain.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "september", "year": 2021, "number": 18, "part": "ii-b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q037",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $A = \\{a, b, c\\}$, $B = \\{x, y\\}$, then write $A \\times B$.</p>",
+      "steps": [
+        "Pair each element of $A$ with each element of $B$ in order $(a', b')$ with $a' \\in A, b' \\in B$.",
+        "This gives $3 \\times 2 = 6$ pairs: $A \\times B = \\{(a, x), (a, y), (b, x), (b, y), (c, x), (c, y)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times B = \\{(a, x), (a, y), (b, x), (b, y), (c, x), (c, y)\\}$</p>",
+      "boardTip": "Count $n(A) \\cdot n(B) = 3 \\times 2 = 6$ pairs to make sure none are missed.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "december", "year": 2020, "number": 19, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q038",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Graph of the function $f : \\mathbb{R} \\to \\mathbb{R}$ is given below. Write the value of $f(2)$.</p>",
+      "steps": [
+        "Locate $x = 2$ on the horizontal axis and move vertically up to the graph.",
+        "The point on the curve at $x = 2$ has $y$-coordinate $3$, so $f(2) = 3$."
+      ],
+      "finalAnswer": "<p>$f(2) = 3$</p>",
+      "boardTip": "Follow the grid line straight up from $x = 2$ to read the corresponding $y$-value.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x-plus-1.svg",
+          "placement": "question",
+          "alt": "Graph of f(x) = |x| + 1, a V-shaped curve with vertex at (0, 1) passing through (-2, 3), (-1, 2), (1, 2), and (2, 3).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "december", "year": 2020, "number": 19, "part": "ii-a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q039",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>From the given graph of $f : \\mathbb{R} \\to \\mathbb{R}$, write the range of $f(x)$.</p>",
+      "steps": [
+        "Observe that the lowest point (vertex) of the V-shaped graph is at $(0, 1)$, so $y = 1$ is the minimum value.",
+        "Both rays extend upward without bound, so the range is $[1, \\infty)$."
+      ],
+      "finalAnswer": "<p>Range $= [1, \\infty)$</p>",
+      "boardTip": "Include $1$ with a square bracket $[1, \\infty)$ since $(0, 1)$ lies on the graph.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x-plus-1.svg",
+          "placement": "question",
+          "alt": "Graph of f(x) = |x| + 1, a V-shaped curve with vertex at (0, 1) passing through (-2, 3), (-1, 2), (1, 2), and (2, 3).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "december", "year": 2020, "number": 19, "part": "ii-b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q040",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Identify the function shown in the graph and choose the correct answer.</p><ul><li>(a) $f(x) = |x + 1|$</li><li>(b) $f(x) = |x - 1|$</li><li>(c) $f(x) = |x| + 1$</li><li>(d) $f(x) = |x| - 1$</li></ul>",
+      "steps": [
+        "Check the vertex of the graph: it is at $(0, 1)$, where $x = 0$ gives $f(0) = 1$.",
+        "Test $x = 0$ in the options: only $f(x) = |x| + 1$ satisfies $f(0) = 1$ and $f(2) = 3$."
+      ],
+      "finalAnswer": "<p>(c) $f(x) = |x| + 1$</p>",
+      "boardTip": "Check the vertex coordinates $(0, 1)$: vertical shifts are $|x| + c$, whereas horizontal shifts $|x + c|$ move the vertex along the $x$-axis.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x-plus-1.svg",
+          "placement": "question",
+          "alt": "Graph of f(x) = |x| + 1, a V-shaped curve with vertex at (0, 1) passing through (-2, 3), (-1, 2), (1, 2), and (2, 3).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "december", "year": 2020, "number": 19, "part": "ii-c", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q041",
+      "marks": "4",
+      "examTags": ["March 2020"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Match the four graphs in column (A) with the corresponding function definitions in column (B).</p>",
+      "steps": [
+        "Graph (a) is an odd S-shaped curve passing through $(0, 0)$ and $(1, 1)$ growing steeply — this is the cubic function $f(x) = x^3$, which matches (ii).",
+        "Graph (b) has horizontal rays $y = 1$ for $x > 0$ and $y = -1$ for $x < 0$ with open circles on the $y$-axis — this is the signum function, which matches (iv).",
+        "Graph (c) is the straight line through $(0, 0)$, $(1, 1)$, $(-1, -1)$ — this is the identity function $f(x) = x$, which matches (iii).",
+        "Graph (d) is a hyperbola in Quadrants I and III — this is the reciprocal function $f(x) = \\frac{1}{x},\\ x \\neq 0$, which matches (i). (Definition (v) $f(x) = |x|$ is an extra distractor.)"
+      ],
+      "finalAnswer": "<p>(a) – (ii), (b) – (iv), (c) – (iii), (d) – (i)</p>",
+      "boardTip": "Notice column (B) has $5$ options for $4$ graphs — do not expect $f(x) = |x|$ to be used.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2020-q20a-match.png",
+          "placement": "question",
+          "alt": "Matching table pairing four function graphs (a) cubic y = x^3, (b) signum function, (c) identity line y = x, and (d) reciprocal hyperbola y = 1/x with five algebraic definitions.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2020, "number": 20, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q042",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>If $f$ is a signum function, then find $f(100)$.</p>",
+      "steps": [
+        "By definition, the signum function is $f(x) = 1$ for all $x > 0$, $0$ for $x = 0$, and $-1$ for $x < 0$.",
+        "Since $100 > 0$, we have $f(100) = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "The signum function outputs only $-1, 0,$ or $1$ depending solely on the sign of the input.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2019, "number": 21, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q043",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m02-t06"],
+      "question": "<p>Let $f = \\{(1, 1), (2, 3), (0, -1), (-1, -3)\\}$ be a function from $\\mathbb{Z}$ to $\\mathbb{Z}$ defined by $f(x) = ax + b$, for some integers $a$ and $b$. Determine $a$ and $b$.</p>",
+      "steps": [
+        "Using $(0, -1) \\in f$, substitute $x = 0$: $f(0) = a(0) + b = -1 \\implies b = -1$.",
+        "Using $(1, 1) \\in f$, substitute $x = 1$: $f(1) = a(1) + (-1) = 1 \\implies a = 2$.",
+        "Verify with the remaining pairs: $f(2) = 2(2) - 1 = 3$ and $f(-1) = 2(-1) - 1 = -3$, both matching $f$."
+      ],
+      "finalAnswer": "<p>$a = 2$, $b = -1$</p>",
+      "boardTip": "Start with the pair containing $x = 0$ whenever available, because $f(0) = b$ gives $b$ immediately.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2019, "number": 21, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q044",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m02-t06"],
+      "question": "<p>Let $g(x) = 2 - 3x,\\ x \\in \\mathbb{R},\\ x > 0$ and $h(x) = x^2 - 3x + 2,\\ x \\in \\mathbb{R}$ be two functions. Find the range of $g(x)$.</p>",
+      "steps": [
+        "Given $x > 0$, multiplying by $-3$ reverses the inequality: $-3x < 0$.",
+        "Adding $2$ to both sides gives $2 - 3x < 2$, so $g(x) < 2$. Thus $\\text{Range} = (-\\infty, 2)$."
+      ],
+      "finalAnswer": "<p>Range of $g(x) = (-\\infty, 2)$</p>",
+      "boardTip": "Notice $x > 0$ is strict, so $2$ is excluded — use open interval $(-\\infty, 2)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2019, "number": 21, "part": "c-i", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q045",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m02-t09"],
+      "question": "<p>Let $g(x) = 2 - 3x,\\ x \\in \\mathbb{R},\\ x > 0$ and $h(x) = x^2 - 3x + 2,\\ x \\in \\mathbb{R}$ be two functions. Find the domain of $\\frac{g(x)}{h(x)}$.</p>",
+      "steps": [
+        "By definition, $\\text{Dom}\\left(\\frac{g}{h}\\right) = \\text{Dom}(g) \\cap \\text{Dom}(h) - \\{x : h(x) = 0\\}$.",
+        "Here $\\text{Dom}(g) = (0, \\infty)$ and $\\text{Dom}(h) = \\mathbb{R}$, so $\\text{Dom}(g) \\cap \\text{Dom}(h) = (0, \\infty)$.",
+        "Solve $h(x) = x^2 - 3x + 2 = (x - 1)(x - 2) = 0 \\implies x = 1, 2$ (both in $(0, \\infty)$). Removing these gives $(0, \\infty) - \\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= (0, \\infty) - \\{1, 2\\}$</p>",
+      "boardTip": "Do not forget the restriction $x > 0$ in the domain of $g$: $\\text{Dom}(g/h)$ must intersect $\\text{Dom}(g)$ and $\\text{Dom}(h)$, not just exclude zeros of $h(x)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2019, "number": 21, "part": "c-ii", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q046",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Consider the graph of the function $f(x)$. Identify the function $f(x) = \\dots$</p><ul><li>i. $f(x) = \\sin x$</li><li>ii. $f(x) = \\cos x$</li><li>iii. $f(x) = \\tan x$</li><li>iv. $f(x) = \\operatorname{cosec} x$</li></ul>",
+      "steps": [
+        "The curve passes through $(0, 0)$, reaches $+1$ at $x = \\frac{\\pi}{2}$, returns to $0$ at $x = \\pi$, and reaches $-1$ at $x = -\\frac{\\pi}{2}$ and $\\frac{3\\pi}{2}$.",
+        "This smooth periodic wave bounded in $[-1, 1]$ with $f(0) = 0$ is $f(x) = \\sin x$."
+      ],
+      "finalAnswer": "<p>i. $f(x) = \\sin x$</p>",
+      "boardTip": "Check the value at $x = 0$: $\\sin 0 = 0$ whereas $\\cos 0 = 1$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q22-trig.png",
+          "placement": "question",
+          "alt": "Graph of the sine function y = sin x on [-3pi, 3pi], oscillating between -1 and 1 and passing through the origin (0, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2019, "number": 22, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q047",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Using the function $f(x)$ from the graph, find $\\lim_{x \\to \\frac{\\pi}{2}} \\frac{f(x) - f\\left(\\frac{\\pi}{2}\\right)}{x - \\frac{\\pi}{2}}$.</p>",
+      "steps": [
+        "From part (a), $f(x) = \\sin x$, so $f\\left(\\frac{\\pi}{2}\\right) = \\sin \\frac{\\pi}{2} = 1$.",
+        "Substitute $x = \\frac{\\pi}{2} + h$ so that $h \\to 0$ as $x \\to \\frac{\\pi}{2}$: $\\lim_{h \\to 0} \\frac{\\sin\\left(\\frac{\\pi}{2} + h\\right) - 1}{h} = \\lim_{h \\to 0} \\frac{\\cos h - 1}{h}$.",
+        "Using the standard limit $\\lim_{h \\to 0} \\frac{1 - \\cos h}{h} = 0$, we obtain $-0 = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Geometrically, this limit is the derivative $f'(\\pi/2) = \\cos(\\pi/2) = 0$, matching the horizontal tangent at the peak $( \\pi/2, 1 )$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q22-trig.png",
+          "placement": "question",
+          "alt": "Graph of the sine function y = sin x on [-3pi, 3pi], oscillating between -1 and 1 and passing through the origin (0, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2019, "number": 22, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q048",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>The figure shows the graph of the function $f(x)$. Write the domain and range of $f(x)$.</p>",
+      "steps": [
+        "The graph covers all $x < 0$ (along the line $y = x$) and all $x \\ge 0$ (along the constant line $y = 1$ with a filled dot at $(0, 1)$), so $\\text{Domain} = \\mathbb{R}$.",
+        "For $x < 0$, $y = x$ takes all negative real values $(-\\infty, 0)$ (open circle at $(0, 0)$). For $x \\ge 0$, $y$ takes only the value $1$. Hence $\\text{Range} = (-\\infty, 0) \\cup \\{1\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R}$, Range $= (-\\infty, 0) \\cup \\{1\\}$</p>",
+      "boardTip": "Check the open circle at $(0, 0)$ — $0$ is NOT in the range, while $1$ is an isolated single value $\\{1\\}$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q23-piecewise.png",
+          "placement": "question",
+          "alt": "Graph of a piecewise function f(x) with ray y = x for x < 0 (open circle at (0, 0)) and constant ray y = 1 for x >= 0 (closed dot at (0, 1)).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2019, "number": 23, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q049",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>From the given graph of $f(x)$, find $f(0)$ and $f(-0.01)$.</p>",
+      "steps": [
+        "At $x = 0$, read the filled dot at $(0, 1)$ (rather than the open circle at $(0, 0)$), so $f(0) = 1$.",
+        "Since $-0.01 < 0$, it lies on the ray $y = x$, giving $f(-0.01) = -0.01$."
+      ],
+      "finalAnswer": "<p>$f(0) = 1$, $f(-0.01) = -0.01$</p>",
+      "boardTip": "A filled dot indicates the actual function value at a jump; an open circle is excluded.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q23-piecewise.png",
+          "placement": "question",
+          "alt": "Graph of a piecewise function f(x) with ray y = x for x < 0 (open circle at (0, 0)) and constant ray y = 1 for x >= 0 (closed dot at (0, 1)).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2019, "number": 23, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q050",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Using the given graph of $f(x)$, check the existence of $\\lim_{x \\to 0} f(x)$.</p>",
+      "steps": [
+        "Left-hand limit: as $x \\to 0^-$, $f(x) = x \\to 0$.",
+        "Right-hand limit: as $x \\to 0^+$, $f(x) = 1 \\to 1$.",
+        "Since $\\text{LHL} = 0 \\neq 1 = \\text{RHL}$, $\\lim_{x \\to 0} f(x)$ does not exist."
+      ],
+      "finalAnswer": "<p>$\\lim_{x \\to 0} f(x)$ does not exist because $\\text{LHL} = 0 \\neq 1 = \\text{RHL}$.</p>",
+      "boardTip": "Always write both $\\lim_{x \\to 0^-} f(x)$ and $\\lim_{x \\to 0^+} f(x)$ explicitly before concluding non-existence.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q23-piecewise.png",
+          "placement": "question",
+          "alt": "Graph of a piecewise function f(x) with ray y = x for x < 0 (open circle at (0, 0)) and constant ray y = 1 for x >= 0 (closed dot at (0, 1)).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2019, "number": 23, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q051",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Consider a real valued function $f(x) = \\frac{x - 3}{x^2 - x - 6}$. Find the domain of $f(x)$.</p>",
+      "steps": [
+        "Set the denominator equal to zero to find excluded points: $x^2 - x - 6 = (x - 3)(x + 2) = 0$.",
+        "Thus $x = 3$ or $x = -2$. Even though $(x - 3)$ appears in the numerator, $f(3)$ is undefined because the original denominator is zero at $x = 3$.",
+        "Therefore $\\text{Domain} = \\mathbb{R} - \\{-2, 3\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R} - \\{-2, 3\\}$</p>",
+      "boardTip": "Never cancel $(x - 3)$ before finding the domain — $x = 3$ makes the denominator $0$, so it must be excluded.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2018, "number": 24, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q052",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>For the real valued function $f(x) = \\frac{x - 3}{x^2 - x - 6}$, evaluate $\\lim_{x \\to 3} f(x)$.</p>",
+      "steps": [
+        "Factorise the denominator: $\\lim_{x \\to 3} \\frac{x - 3}{(x - 3)(x + 2)}$.",
+        "Since $x \\neq 3$ in the limit, cancel $(x - 3)$ and substitute $x = 3$: $\\lim_{x \\to 3} \\frac{1}{x + 2} = \\frac{1}{3 + 2} = \\frac{1}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{5}$</p>",
+      "boardTip": "Cancelling $(x - 3)$ is valid in a limit because $x \\to 3$ implies $x \\neq 3$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2018, "number": 24, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q053",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $\\left(\\frac{x + 3}{2},\\ \\frac{y - 1}{3}\\right) = (4, 2)$, find the value of $x$ and $y$.</p>",
+      "steps": [
+        "Equate the first coordinates: $\\frac{x + 3}{2} = 4 \\implies x + 3 = 8 \\implies x = 5$.",
+        "Equate the second coordinates: $\\frac{y - 1}{3} = 2 \\implies y - 1 = 6 \\implies y = 7$."
+      ],
+      "finalAnswer": "<p>$x = 5$, $y = 7$</p>",
+      "boardTip": "Clear the denominators first by multiplying by $2$ and $3$ respectively.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2018, "number": 25, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q054",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Consider the function $f(x) = |x| - 3$. Draw the graph of $f(x)$.</p>",
+      "steps": [
+        "Shift the standard V-shaped graph of $y = |x|$ downward by $3$ units so the vertex moves to $(0, -3)$.",
+        "Plot points $(-3, 0)$, $(-1, -2)$, $(0, -3)$, $(1, -2)$, and $(3, 0)$ and draw two upward rays meeting at $(0, -3)$."
+      ],
+      "finalAnswer": "<p>A V-shaped graph with vertex at $(0, -3)$, crossing the $x$-axis at $(-3, 0)$ and $(3, 0)$.</p>",
+      "boardTip": "Find the $x$-intercepts by solving $|x| - 3 = 0 \\implies x = \\pm 3$ before sketching.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2018, "number": 25, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q055",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Consider the function $f(x) = |x| - 3$. Write the domain and range of $f(x)$.</p>",
+      "steps": [
+        "Since $|x| - 3$ is defined for every real number $x$, $\\text{Domain} = \\mathbb{R}$.",
+        "Since $|x| \\ge 0$ for all $x \\in \\mathbb{R}$, we have $|x| - 3 \\ge -3$, so $\\text{Range} = [-3, \\infty)$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R}$, Range $= [-3, \\infty)$</p>",
+      "boardTip": "Start from the known inequality $|x| \\ge 0$ and subtract $3$ from both sides.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2018, "number": 25, "part": "c", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q056",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m02-t04"],
+      "question": "<p>Consider the following graphs. Which graph does not represent a function?</p>",
+      "steps": [
+        "Apply the vertical line test: a graph represents a function if and only if no vertical line intersects it at more than one point.",
+        "In graph (c), any vertical line $x = k$ with $k > 0$ cuts the parabola twice (yielding two $y$-values for one $x$). Hence graph (c) does not represent a function."
+      ],
+      "finalAnswer": "<p>Graph (c)</p>",
+      "boardTip": "Vertical line test: if a vertical line hits the curve twice, one $x$ has two images, so it is not a function.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2018-q26-graphs.png",
+          "placement": "question",
+          "alt": "Three side-by-side graphs: (a) hyperbola y = 1/x through (1, 1) and (-1, -1), (b) greatest integer step function, and (c) rightward parabola failing the vertical line test.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2018, "number": 26, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q057",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Identify the function $f(x) = \\frac{1}{x}$ from the given graphs.</p>",
+      "steps": [
+        "The reciprocal function $f(x) = \\frac{1}{x}$ passes through $(1, 1)$ and $(-1, -1)$ and has hyperbolic branches in Quadrants I and III.",
+        "This matches graph (a) (whereas (b) is the greatest integer step function and (c) is a rightward parabola)."
+      ],
+      "finalAnswer": "<p>Graph (a)</p>",
+      "boardTip": "Verify the labelled points $(1, 1)$ and $(-1, -1)$ on graph (a) — both satisfy $y = 1/x$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2018-q26-graphs.png",
+          "placement": "question",
+          "alt": "Three side-by-side graphs: (a) hyperbola y = 1/x through (1, 1) and (-1, -1), (b) greatest integer step function, and (c) rightward parabola failing the vertical line test.",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2018, "number": 26, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q058",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m02-t06"],
+      "question": "<p>Draw the graph of the function $f(x) = (x - 1)^2$.</p>",
+      "steps": [
+        "The graph is an upward-opening parabola with vertex at $(1, 0)$ and axis of symmetry $x = 1$.",
+        "Plot points $(-1, 4)$, $(0, 1)$, $(1, 0)$, $(2, 1)$, and $(3, 4)$ and join them with a smooth U-shaped curve."
+      ],
+      "finalAnswer": "<p>An upward-opening parabola with vertex at $(1, 0)$, passing through $(-1, 4)$, $(0, 1)$, $(2, 1)$, and $(3, 4)$.</p>",
+      "boardTip": "Replacing $x$ by $x - 1$ shifts the standard parabola $y = x^2$ one unit to the right.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2018, "number": 26, "part": "c", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q059",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>The figure shows the graph of a function $f(x)$ which is a semi-circle centred at origin. Write the domain and range of $f(x)$.</p>",
+      "steps": [
+        "Project the curve onto the $x$-axis: it extends from $x = -4$ to $x = 4$ (both endpoints included), so $\\text{Domain} = [-4, 4]$.",
+        "Project the curve onto the $y$-axis: $y$ varies from $0$ (at $(-4, 0)$ and $(4, 0)$) up to $4$ (at $(0, 4)$), so $\\text{Range} = [0, 4]$."
+      ],
+      "finalAnswer": "<p>Domain $= [-4, 4]$, Range $= [0, 4]$</p>",
+      "boardTip": "Domain comes from the horizontal span ($x$-axis); range comes from the vertical span ($y$-axis).",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2018-q27-semicircle.png",
+          "placement": "question",
+          "alt": "Upper semicircle centred at the origin (0, 0) passing through (-4, 0), (0, 4), and (4, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2018, "number": 27, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q060",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>The figure shows the graph of a function $f(x)$ which is a semi-circle centred at origin. Define the function $f(x)$.</p>",
+      "steps": [
+        "The circle centred at $(0, 0)$ of radius $r = 4$ has equation $x^2 + y^2 = 4^2 = 16$.",
+        "Solving for $y$ gives $y = \\pm \\sqrt{16 - x^2}$. Because the graph lies in the upper half-plane ($y \\ge 0$), we take the non-negative root: $f(x) = \\sqrt{16 - x^2}$ for $x \\in [-4, 4]$."
+      ],
+      "finalAnswer": "<p>$f(x) = \\sqrt{16 - x^2}$, $x \\in [-4, 4]$</p>",
+      "boardTip": "State the domain $x \\in [-4, 4]$ or $f : [-4, 4] \\to \\mathbb{R}$ when defining the function.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2018-q27-semicircle.png",
+          "placement": "question",
+          "alt": "Upper semicircle centred at the origin (0, 0) passing through (-4, 0), (0, 4), and (4, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2018, "number": 27, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q061",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>$A = \\{2, 3\\}$, $B = \\{1, 3, 5\\}$, then the number of relations from $A$ to $B$ is ……</p><ul><li>i) $2$</li><li>ii) $32$</li><li>iii) $64$</li><li>iv) $62$</li></ul>",
+      "steps": [
+        "Here $n(A) = 2$ and $n(B) = 3$, so $n(A \\times B) = 2 \\times 3 = 6$.",
+        "The number of relations from $A$ to $B$ equals the number of subsets of $A \\times B$, which is $2^6 = 64$."
+      ],
+      "finalAnswer": "<p>iii) $64$</p>",
+      "boardTip": "Shared elements like $3$ do not reduce $n(A \\times B)$ — always multiply $n(A) \\cdot n(B)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2017, "number": 28, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q062",
+      "marks": "3",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>$R$ is a relation defined on the set $A = \\{1, 2, 3, \\dots, 14\\}$ by $R = \\{(x, y) : 3x - y = 0,\\ x, y \\in A\\}$. Write the domain, co-domain and the range.</p>",
+      "steps": [
+        "Rewrite $3x - y = 0$ as $y = 3x$. Testing $x \\in A$ with $y \\in A$ gives $R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$ (for $x \\ge 5$, $3x \\ge 15 \\notin A$).",
+        "The domain is the set of first coordinates: $\\{1, 2, 3, 4\\}$.",
+        "The range is the set of second coordinates: $\\{3, 6, 9, 12\\}$, and the codomain is the whole target set $A = \\{1, 2, 3, \\dots, 14\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4\\}$, Codomain $= A = \\{1, 2, 3, \\dots, 14\\}$, Range $= \\{3, 6, 9, 12\\}$</p>",
+      "boardTip": "For a relation on $A$, the codomain is always the full set $A$, whereas the range contains only the elements actually hit.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2017, "number": 28, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q063",
+      "marks": "2",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m02-t09"],
+      "question": "<p>Let $f(x) = x^2$ and $g(x) = 2x + 1$ be two real functions. Find $(f \\cdot g)(x)$ and $(f + g)(x)$.</p>",
+      "steps": [
+        "Multiply: $(f \\cdot g)(x) = f(x)g(x) = x^2(2x + 1) = 2x^3 + x^2$.",
+        "Add: $(f + g)(x) = f(x) + g(x) = x^2 + 2x + 1 = (x + 1)^2$."
+      ],
+      "finalAnswer": "<p>$(f \\cdot g)(x) = 2x^3 + x^2$, $(f + g)(x) = x^2 + 2x + 1$</p>",
+      "boardTip": "Both $f$ and $g$ have domain $\\mathbb{R}$, so $f \\cdot g$ and $f + g$ also have domain $\\mathbb{R}$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2017, "number": 28, "part": "c", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q064",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>The domain of the function $f(x) = \\frac{1}{x - 1}$ is …………</p><ul><li>i) $\\{1\\}$</li><li>ii) $\\mathbb{R}$</li><li>iii) $\\mathbb{R} - \\{1\\}$</li><li>iv) $\\mathbb{R} - \\{0\\}$</li></ul>",
+      "steps": [
+        "A rational function is defined whenever its denominator is non-zero.",
+        "Here $x - 1 = 0 \\implies x = 1$, so $1$ must be excluded from $\\mathbb{R}$, giving $\\text{Domain} = \\mathbb{R} - \\{1\\}$."
+      ],
+      "finalAnswer": "<p>iii) $\\mathbb{R} - \\{1\\}$</p>",
+      "boardTip": "Do not pick $\\{1\\}$ — $1$ is the excluded value, so subtract it from $\\mathbb{R}$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2017, "number": 29, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q065",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>A relation $R$ on the set of natural numbers is defined by $R = \\{(x, y) : y = x;\\ x \\text{ is a natural number less than } 4,\\ x, y \\in \\mathbb{N}\\}$. Write the relation in Roster form.</p>",
+      "steps": [
+        "Natural numbers less than $4$ are $x \\in \\{1, 2, 3\\}$.",
+        "Using $y = x$, we get $R = \\{(1, 1), (2, 2), (3, 3)\\}$."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 1), (2, 2), (3, 3)\\}$</p>",
+      "boardTip": "Read the rule carefully: here it is $y = x$ (not $y = x + 5$!).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2017, "number": 29, "part": "b-i", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q066",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R = \\{(x, y) : y = x;\\ x \\text{ is a natural number less than } 4,\\ x, y \\in \\mathbb{N}\\}$, write the domain and range of the relation.</p>",
+      "steps": [
+        "From $R = \\{(1, 1), (2, 2), (3, 3)\\}$, the set of first coordinates is $\\{1, 2, 3\\}$.",
+        "The set of second coordinates is also $\\{1, 2, 3\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3\\}$, Range $= \\{1, 2, 3\\}$</p>",
+      "boardTip": "State both Domain and Range explicitly as sets.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2017, "number": 29, "part": "b-ii", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q067",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $f(x) = |x|,\\ x \\in \\mathbb{R}$.</p>",
+      "steps": [
+        "Express $|x|$ piecewise: $f(x) = x$ for $x \\ge 0$ and $f(x) = -x$ for $x < 0$.",
+        "Plot $(-2, 2), (-1, 1), (0, 0), (1, 1), (2, 2)$ and join them into a V-shape at $(0, 0)$."
+      ],
+      "finalAnswer": "<p>V-shaped graph with vertex at $(0, 0)$ passing through $(-2, 2), (-1, 1), (1, 1), (2, 2)$.</p>",
+      "boardTip": "Mark coordinates clearly on both axes.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2017, "number": 29, "part": "c", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q068",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $P = \\{m, n\\}$, $Q = \\{n, m\\}$, state whether the following is TRUE or FALSE: $P \\times Q = \\{(m, n), (n, m)\\}$.</p>",
+      "steps": [
+        "Since $n(P) = 2$ and $n(Q) = 2$, $P \\times Q$ must contain $2 \\times 2 = 4$ ordered pairs: $\\{(m, n), (m, m), (n, n), (n, m)\\}$.",
+        "The given set has only $2$ ordered pairs, omitting $(m, m)$ and $(n, n)$, so the statement is false."
+      ],
+      "finalAnswer": "<p>FALSE</p>",
+      "boardTip": "Never drop pairs like $(m, m)$ and $(n, n)$ when forming a Cartesian product.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2016, "number": 30, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q069",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Write the relation $R = \\{(x, x^3) : x \\text{ is a prime number } < 10\\}$ in roster form.</p>",
+      "steps": [
+        "List all prime numbers less than $10$: $2, 3, 5, 7$.",
+        "Cube each prime: $2^3 = 8$, $3^3 = 27$, $5^3 = 125$, $7^3 = 343$. Thus $R = \\{(2, 8), (3, 27), (5, 125), (7, 343)\\}$."
+      ],
+      "finalAnswer": "<p>$R = \\{(2, 8), (3, 27), (5, 125), (7, 343)\\}$</p>",
+      "boardTip": "Do not include $1$ (not prime) or $9$ (composite).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2016, "number": 30, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q070",
+      "marks": "3",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m02-t04"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4\\}$, $B = \\{1, 5, 9, 11, 15, 16\\}$ and $f = \\{(1, 5), (2, 9), (3, 1), (4, 5), (2, 1)\\}$. State with the reason, whether $f$ is a relation or a function.</p>",
+      "steps": [
+        "Every first coordinate in $f$ belongs to $A$ and every second coordinate belongs to $B$, so $f \\subseteq A \\times B$; hence $f$ is a relation from $A$ to $B$.",
+        "Inspect the pairs with first coordinate $2$: both $(2, 9)$ and $(2, 1)$ belong to $f$.",
+        "Because $2 \\in A$ has two distinct images ($9$ and $1$), $f$ is not a function."
+      ],
+      "finalAnswer": "<p>$f$ is a relation from $A$ to $B$, but not a function (because $2$ has two images, $9$ and $1$).</p>",
+      "boardTip": "Answer both halves of “whether $f$ is a relation or a function”: confirm $f \\subseteq A \\times B$ first, then show why it fails to be a function.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2016, "number": 30, "part": "c", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q071",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $(x + 1, y - 2) = (3, 1)$, write the values of $x$ and $y$.</p>",
+      "steps": [
+        "Equate first coordinates: $x + 1 = 3 \\implies x = 2$.",
+        "Equate second coordinates: $y - 2 = 1 \\implies y = 3$."
+      ],
+      "finalAnswer": "<p>$x = 2$, $y = 3$</p>",
+      "boardTip": "Quick 1-mark check: $(2 + 1, 3 - 2) = (3, 1)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2016, "number": 31, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q072",
+      "marks": "2",
+      "examTags": ["March 2016"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{4, 6, 9\\}$ be two sets. Define a relation $R$ from $A$ to $B$ by $R = \\{(x, y) : x - y \\text{ is a positive integer}\\}$ and write $R$ in roster form. <em>(Note: source PDF accidentally inserts “find $(x + 1, y - 2) = (3, 1)$,” from part (a).)</em></p>",
+      "steps": [
+        "Test pairs $(x, y) \\in A \\times B$ for $x - y > 0$ (which requires $x > y$).",
+        "Since the smallest element of $B$ is $4$ and the largest element of $A$ is $5$, only $(5, 4)$ gives a positive difference ($5 - 4 = 1$). All other pairs have $x - y \\le 0$.",
+        "Hence $R = \\{(5, 4)\\}$. (Note: solving the erroneously inserted clause $(x + 1, y - 2) = (3, 1)$ gives $x = 2, y = 3 \\notin B$.)"
+      ],
+      "finalAnswer": "<p>$R = \\{(5, 4)\\}$</p>",
+      "boardTip": "“Positive integer” means strictly greater than $0$ ($1, 2, \\dots$), so $4 - 4 = 0$ is excluded.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2016, "number": 31, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q073",
+      "marks": "2",
+      "examTags": ["March 2016"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Define the modulus function. What is its domain? Draw a rough sketch.</p>",
+      "steps": [
+        "The modulus function $f : \\mathbb{R} \\to \\mathbb{R}$ is defined by $f(x) = |x| = x$ for $x \\ge 0$ and $f(x) = -x$ for $x < 0$.",
+        "Its domain is the set of all real numbers $\\mathbb{R}$ (and its range is $[0, \\infty)$).",
+        "Sketch a V-shaped curve with vertex at $(0, 0)$ passing through $(-2, 2), (-1, 1), (1, 1), (2, 2)$."
+      ],
+      "finalAnswer": "<p>$f : \\mathbb{R} \\to \\mathbb{R}$ given by $f(x) = |x| = \\begin{cases} x, & x \\ge 0 \\\\ -x, & x < 0 \\end{cases}$; Domain $= \\mathbb{R}$.</p>",
+      "boardTip": "Give the two-branch piecewise formula when asked to “define” the modulus function.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2016, "number": 31, "part": "c", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q074",
+      "marks": "3",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Match the following three graphs with the corresponding function definitions:</p><ol type=\"i\"><li>A straight line through the origin at $45^\\circ$ labelled $y = x$.</li><li>A V-shaped graph with vertex at the origin opening upward in Quadrants I and II.</li><li>Two horizontal rays: $y = 1$ for $x > 0$ with an open circle at $(0, 1)$, and $y = -1$ for $x < 0$ with an open circle at $(0, -1)$.</li></ol><p>Definitions: 1) Modulus function: $f : \\mathbb{R} \\to \\mathbb{R}$ by $f(x) = |x|$; 2) Signum function: $f : \\mathbb{R} \\to \\mathbb{R}$ by $f(x) = \\frac{|x|}{x}$ ($x \\neq 0$), $0$ ($x = 0$); 3) Identity function: $f : \\mathbb{R} \\to \\mathbb{R}$ by $f(x) = x$; 4) Greatest integer function: $f : \\mathbb{R} \\to \\mathbb{R}$ by $f(x) = [x]$.</p>",
+      "steps": [
+        "Graph (i) shows the straight line $y = x$ through $(0, 0)$, which is the Identity function — definition 3).",
+        "Graph (ii) shows the V-shaped curve symmetric about the $y$-axis, which is the Modulus function $f(x) = |x|$ — definition 1).",
+        "Graph (iii) shows the jump between $y = 1$ ($x > 0$) and $y = -1$ ($x < 0$), which is the Signum function — definition 2). (Definition 4 is unused.)"
+      ],
+      "finalAnswer": "<p>(i) – 3) Identity function; (ii) – 1) Modulus function; (iii) – 2) Signum function</p>",
+      "boardTip": "Read the Roman numeral labels (i), (ii), (iii) for the graphs separately from the Arabic labels 1), 2), 3), 4) for the definitions.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2015, "number": 32, "part": "a", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q075",
+      "marks": "3",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>$A = \\{1, 2, 3, \\dots, 14\\}$. $R$ is a relation from $A$ to $A$ defined by $R = \\{(x, y) : 3x - y = 0;\\ x, y \\in A\\}$. Write the domain, range and co-domain of $R$.</p>",
+      "steps": [
+        "From $y = 3x$ with $x, y \\in \\{1, 2, \\dots, 14\\}$, the valid ordered pairs are $R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$.",
+        "The domain is $\\{1, 2, 3, 4\\}$, the range is $\\{3, 6, 9, 12\\}$, and the codomain is $A = \\{1, 2, 3, \\dots, 14\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4\\}$, Range $= \\{3, 6, 9, 12\\}$, Codomain $= A = \\{1, 2, 3, \\dots, 14\\}$</p>",
+      "boardTip": "List $R$ in roster form first even if not asked directly — it secures method marks and prevents mistakes.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2015, "number": 32, "part": "b", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q076",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Find the domain and range of the function $f(x) = \\frac{x^2 + 3x + 5}{x^2 - 5x + 4}$.</p>",
+      "steps": [
+        "Set the denominator to zero: $x^2 - 5x + 4 = (x - 1)(x - 4) = 0 \\implies x = 1, 4$. Thus $\\text{Domain} = \\mathbb{R} - \\{1, 4\\}$.",
+        "Let $y = \\frac{x^2 + 3x + 5}{x^2 - 5x + 4}$, giving $(y - 1)x^2 - (5y + 3)x + (4y - 5) = 0$. Note $y = 1$ gives $-8x + 9 = 0 \\implies x = \\frac{9}{8} \\notin \\{1, 4\\}$, so $1$ is in the range.",
+        "For $y \\neq 1$, real $x$ exists iff discriminant $\\Delta = (5y + 3)^2 - 4(y - 1)(4y - 5) = 9y^2 + 66y - 11 \\ge 0$.",
+        "The roots of $9y^2 + 66y - 11 = 0$ are $y = \\frac{-66 \\pm \\sqrt{4752}}{18} = \\frac{-11 \\pm 2\\sqrt{33}}{3}$, so $y \\le \\frac{-11 - 2\\sqrt{33}}{3}$ or $y \\ge \\frac{-11 + 2\\sqrt{33}}{3}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R} - \\{1, 4\\}$; Range $= \\left(-\\infty, \\frac{-11 - 2\\sqrt{33}}{3}\\right] \\cup \\left[\\frac{-11 + 2\\sqrt{33}}{3}, \\infty\\right)$</p>",
+      "boardTip": "After finding $\\Delta \\ge 0$, always check $y = 1$ (where the $x^2$ coefficient vanishes) and verify that neither $x = 1$ nor $x = 4$ makes the numerator zero.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2015, "number": 33, "part": "a", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q077",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Sketch the graph of the function $f(x) = |x + 1|$.</p>",
+      "steps": [
+        "Set $x + 1 = 0$ to find the vertex at $(-1, 0)$.",
+        "Plot $(-3, 2)$, $(-2, 1)$, $(-1, 0)$, $(0, 1)$, and $(1, 2)$, and draw two upward rays forming a V-shape with vertex $(-1, 0)$."
+      ],
+      "finalAnswer": "<p>A V-shaped graph with vertex at $(-1, 0)$, crossing the $y$-axis at $(0, 1)$ and passing through $(-3, 2)$, $(-2, 1)$, and $(1, 2)$.</p>",
+      "boardTip": "$|x + 1|$ shifts $|x|$ to the LEFT by $1$ unit, placing the vertex at $(-1, 0)$ (not $(1, 0)$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2015, "number": 33, "part": "b", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q078",
+      "marks": "3",
+      "examTags": ["March 2015"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>Consider $A = \\{1, 2, 3, 5\\}$ and $B = \\{4, 6, 9\\}$. Define a relation $R : A \\to B$ by $R = \\{(x, y) : x - y \\text{ is odd},\\ x \\in A,\\ y \\in B\\}$. Write $R$ in roster form and find the range of $R$.</p>",
+      "steps": [
+        "Recall that $x - y$ is odd whenever $x$ and $y$ have opposite parity (one odd, one even).",
+        "Odd elements of $A$ ($1, 3, 5$) pair with even elements of $B$ ($4, 6$), giving $(1, 4), (1, 6), (3, 4), (3, 6), (5, 4), (5, 6)$.",
+        "The even element of $A$ ($2$) pairs with the odd element of $B$ ($9$), giving $(2, 9)$. Thus $R = \\{(1, 4), (1, 6), (2, 9), (3, 4), (3, 6), (5, 4), (5, 6)\\}$ and $\\text{Range} = \\{4, 6, 9\\}$."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 4), (1, 6), (2, 9), (3, 4), (3, 6), (5, 4), (5, 6)\\}$; Range $= \\{4, 6, 9\\}$</p>",
+      "boardTip": "Negative odd differences like $1 - 4 = -3$ are still odd integers — parity ignores the sign.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2015, "number": 33, "part": "c", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q079",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5, 6\\}$ be a set. Define a relation $R$ from $A$ to $A$ by $R = \\{(x, y) : y = x + 1\\}$. Express $R$ in roster form.</p>",
+      "steps": [
+        "Evaluate $y = x + 1$ for $x \\in A$ keeping only pairs with $y \\in A$.",
+        "This yields $R = \\{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$ (for $x = 6$, $y = 7 \\notin A$)."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$</p>",
+      "boardTip": "Stop at $x = 5$ because $y = 6 + 1 = 7$ is outside $A$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2014, "number": 34, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q080",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>For the relation $R = \\{(x, y) : y = x + 1\\}$ on $A = \\{1, 2, 3, 4, 5, 6\\}$, represent the relation $R$ using an arrow diagram.</p>",
+      "steps": [
+        "Draw two ovals representing the domain set $A$ and codomain set $A$, listing $1, 2, 3, 4, 5, 6$ in each.",
+        "Draw arrows from $1 \\to 2$, $2 \\to 3$, $3 \\to 4$, $4 \\to 5$, and $5 \\to 6$."
+      ],
+      "finalAnswer": "<p>Arrow diagram between two copies of $A$ with arrows $1 \\to 2$, $2 \\to 3$, $3 \\to 4$, $4 \\to 5$, and $5 \\to 6$.</p>",
+      "boardTip": "Label both ovals $A$ and put arrowheads pointing from $x$ to $y$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2014, "number": 34, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q081",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R = \\{(x, y) : y = x + 1\\}$ on $A = \\{1, 2, 3, 4, 5, 6\\}$, write the domain and range of $R$.</p>",
+      "steps": [
+        "From $R = \\{(1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$, read the first coordinates: $\\text{Domain} = \\{1, 2, 3, 4, 5\\}$.",
+        "Read the second coordinates: $\\text{Range} = \\{2, 3, 4, 5, 6\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4, 5\\}$, Range $= \\{2, 3, 4, 5, 6\\}$</p>",
+      "boardTip": "Notice $6$ is in the range (as the image of $5$) but not in the domain.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2014, "number": 34, "part": "c", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q082",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m02-t04"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4\\}$, $B = \\{1, 5, 9, 11, 15, 16\\}$ and $f = \\{(1, 5), (2, 9), (3, 1), (4, 5), (2, 11)\\}$. Is $f$ a function from $A$ to $B$? Why?</p>",
+      "steps": [
+        "Inspect the first coordinates of $f$: element $2 \\in A$ appears in both $(2, 9)$ and $(2, 11)$.",
+        "Since $2$ has two distinct images ($9$ and $11$) in $B$, $f$ is not a function from $A$ to $B$."
+      ],
+      "finalAnswer": "<p>No, because the element $2 \\in A$ has two distinct images ($9$ and $11$) in $B$.</p>",
+      "boardTip": "Having two elements share the same output (like $(1, 5)$ and $(4, 5)$) is allowed for a function, but one input having two outputs (like $2 \\to 9, 11$) is not.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2014, "number": 35, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q083",
+      "marks": "2",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $y = |x|$.</p>",
+      "steps": [
+        "Write $y = x$ for $x \\ge 0$ and $y = -x$ for $x < 0$.",
+        "Plot $(-2, 2), (-1, 1), (0, 0), (1, 1), (2, 2)$ and join them into a V-shape with vertex at $(0, 0)$."
+      ],
+      "finalAnswer": "<p>V-shaped graph with vertex at $(0, 0)$ passing through $(-2, 2), (-1, 1), (1, 1), (2, 2)$.</p>",
+      "boardTip": "Make sure the two rays meet sharply at $(0, 0)$ at a $90^\\circ$ angle.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2014, "number": 35, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q084",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>Let $P = \\{1, 2\\}$. Find $P \\times P \\times P$.</p>",
+      "steps": [
+        "First compute $P \\times P = \\{(1, 1), (1, 2), (2, 1), (2, 2)\\}$.",
+        "Pair each pair with $1$ and $2$ to get all $2^3 = 8$ triples: $\\{(1, 1, 1), (1, 1, 2), (1, 2, 1), (1, 2, 2), (2, 1, 1), (2, 1, 2), (2, 2, 1), (2, 2, 2)\\}$."
+      ],
+      "finalAnswer": "<p>$P \\times P \\times P = \\{(1, 1, 1), (1, 1, 2), (1, 2, 1), (1, 2, 2), (2, 1, 1), (2, 1, 2), (2, 2, 1), (2, 2, 2)\\}$</p>",
+      "boardTip": "Check that there are $2^3 = 8$ ordered triples (do not drop $(2, 1, 2)$ or $(2, 2, 1)$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2014, "number": 36, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q085",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, \\dots, 13, 14\\}$. $R$ is a relation on $A$ defined by $R = \\{(x, y) : 3x - y = 0;\\ x, y \\in A\\}$. Write $R$ in roster form.</p>",
+      "steps": [
+        "Solve $3x - y = 0$ for $y$: $y = 3x$.",
+        "Substitute $x \\in A$ such that $y \\in A$: $x = 1 \\implies y = 3$; $x = 2 \\implies y = 6$; $x = 3 \\implies y = 9$; $x = 4 \\implies y = 12$. For $x \\ge 5$, $y \\ge 15 \\notin A$."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$</p>",
+      "boardTip": "Stop at $x = 4$ because $3(5) = 15$ exceeds $14$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2014, "number": 36, "part": "b-i", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q086",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R = \\{(x, y) : 3x - y = 0;\\ x, y \\in A\\}$ on $A = \\{1, 2, 3, \\dots, 13, 14\\}$, find the domain and range of $R$.</p>",
+      "steps": [
+        "From $R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$, the domain is the set of first coordinates: $\\{1, 2, 3, 4\\}$.",
+        "The range is the set of second coordinates: $\\{3, 6, 9, 12\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4\\}$, Range $= \\{3, 6, 9, 12\\}$</p>",
+      "boardTip": "The domain is $\\{1, 2, 3, 4\\}$, not the full set $A$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2014, "number": 36, "part": "b-ii", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q087",
+      "marks": "3",
+      "examTags": ["March 2014"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function</p>$$f(x) = \\begin{cases} 1, & \\text{if } x > 0 \\\\ 0, & \\text{if } x = 0 \\\\ -1, & \\text{if } x < 0 \\end{cases}$$",
+      "steps": [
+        "For $x > 0$, draw the horizontal ray $y = 1$ with an open circle at $(0, 1)$.",
+        "Plot a filled dot at the origin $(0, 0)$ for $f(0) = 0$.",
+        "For $x < 0$, draw the horizontal ray $y = -1$ with an open circle at $(0, -1)$."
+      ],
+      "finalAnswer": "<p>Signum graph: horizontal ray $y = 1$ for $x > 0$ (open circle at $(0, 1)$), dot at $(0, 0)$, and horizontal ray $y = -1$ for $x < 0$ (open circle at $(0, -1)$).</p>",
+      "boardTip": "Open circles at $(0, 1)$ and $(0, -1)$ are mandatory so $f(0)$ is unambiguously $0$.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-signum.svg",
+          "placement": "answer",
+          "alt": "Graph of the signum function: horizontal ray y = 1 for x > 0 with open circle at (0, 1), point (0, 0), and horizontal ray y = -1 for x < 0 with open circle at (0, -1).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2014, "number": 37, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q088",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Write the range of the function</p>$$f(x) = \\begin{cases} 1, & \\text{if } x > 0 \\\\ 0, & \\text{if } x = 0 \\\\ -1, & \\text{if } x < 0 \\end{cases}$$",
+      "steps": [
+        "The function takes only three distinct values across its entire domain $\\mathbb{R}$: $-1$, $0$, and $1$.",
+        "Hence the range is the discrete three-element set $\\{-1, 0, 1\\}$."
+      ],
+      "finalAnswer": "<p>Range $= \\{-1, 0, 1\\}$</p>",
+      "boardTip": "Do not repeat $-1$ and do not write $[-1, 1]$ — only the three integers $-1, 0, 1$ are attained.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2014, "number": 37, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q089",
+      "marks": "2",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Consider the function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = -|x|$. Find the domain and range of $f$.</p>",
+      "steps": [
+        "Since $-|x|$ is defined for every real number $x$, $\\text{Domain} = \\mathbb{R}$.",
+        "Since $|x| \\ge 0$ for all $x \\in \\mathbb{R}$, multiplying by $-1$ gives $-|x| \\le 0$, so $\\text{Range} = (-\\infty, 0]$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R}$, Range $= (-\\infty, 0]$</p>",
+      "boardTip": "Always use an open parenthesis $($ at $-\\infty$: write $(-\\infty, 0]$, never $[-\\infty, 0]$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2013, "number": 38, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q090",
+      "marks": "2",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Consider the function $f : \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = -|x|$. Draw the graph of $f$.</p>",
+      "steps": [
+        "Reflect the graph of $y = |x|$ across the $x$-axis: $f(x) = -x$ for $x \\ge 0$ and $f(x) = x$ for $x < 0$.",
+        "Plot $(-2, -2), (-1, -1), (0, 0), (1, -1), (2, -2)$ and join them into a V-shape opening downward from $(0, 0)$."
+      ],
+      "finalAnswer": "<p>An inverted V-shaped graph with vertex at $(0, 0)$ passing through $(-2, -2), (-1, -1), (1, -1), (2, -2)$.</p>",
+      "boardTip": "The minus sign in $-|x|$ flips the V upside down below the $x$-axis.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2013, "number": 38, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q091",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>Let $A = \\{7, 8\\}$ and $B = \\{5, 4, 2\\}$. Find $A \\times B$.</p>",
+      "steps": [
+        "Pair each element of $A$ as the first coordinate with each element of $B$ as the second coordinate.",
+        "This yields $2 \\times 3 = 6$ ordered pairs: $A \\times B = \\{(7, 5), (7, 4), (7, 2), (8, 5), (8, 4), (8, 2)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times B = \\{(7, 5), (7, 4), (7, 2), (8, 5), (8, 4), (8, 2)\\}$</p>",
+      "boardTip": "Keep $A$'s elements first in every pair: $(7, 5)$, not $(5, 7)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2013, "number": 39, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q092",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>Determine the domain and range of the relation $R$ defined by $R = \\{(x, y) : y = x + 1,\\ x \\in \\{0, 1, 2, 3, 4, 5\\}\\}$.</p>",
+      "steps": [
+        "Compute $y = x + 1$ for each $x \\in \\{0, 1, 2, 3, 4, 5\\}$: $R = \\{(0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6)\\}$.",
+        "Thus $\\text{Domain} = \\{0, 1, 2, 3, 4, 5\\}$ and $\\text{Range} = \\{1, 2, 3, 4, 5, 6\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{0, 1, 2, 3, 4, 5\\}$, Range $= \\{1, 2, 3, 4, 5, 6\\}$</p>",
+      "boardTip": "Notice $x$ starts at $0$ here (not $1$), and $y = x + 1$ is not restricted to $\\{0, \\dots, 5\\}$ so $(5, 6)$ is included.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2013, "number": 39, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q093",
+      "marks": "3",
+      "examTags": ["March 2013"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Draw the graph of the function $f(x) = |x| + 1,\\ x \\in \\mathbb{R}$.</p>",
+      "steps": [
+        "Write $f(x) = x + 1$ for $x \\ge 0$ and $f(x) = -x + 1$ for $x < 0$.",
+        "Plot $(-2, 3), (-1, 2), (0, 1), (1, 2), (2, 3)$ and join them into a V-shape with vertex at $(0, 1)$."
+      ],
+      "finalAnswer": "<p>V-shaped graph with vertex at $(0, 1)$ passing through $(-2, 3), (-1, 2), (1, 2), (2, 3)$.</p>",
+      "boardTip": "For 3 marks, show a value table for $x = -2, -1, 0, 1, 2$ along with the labelled sketch.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-abs-x-plus-1.svg",
+          "placement": "answer",
+          "alt": "Graph of f(x) = |x| + 1, a V-shaped curve with vertex at (0, 1) passing through (-2, 3), (-1, 2), (1, 2), and (2, 3).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2013, "number": 40, "part": "", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q094",
+      "marks": "1",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>If $\\left(\\frac{2x}{5} + 1,\\ y - \\frac{3}{4}\\right) = \\left(\\frac{1}{5},\\ \\frac{1}{4}\\right)$, find $x$ and $y$.</p>",
+      "steps": [
+        "Equate first coordinates: $\\frac{2x}{5} + 1 = \\frac{1}{5} \\implies 2x + 5 = 1 \\implies 2x = -4 \\implies x = -2$.",
+        "Equate second coordinates: $y - \\frac{3}{4} = \\frac{1}{4} \\implies y = \\frac{1}{4} + \\frac{3}{4} = 1$."
+      ],
+      "finalAnswer": "<p>$x = -2$, $y = 1$</p>",
+      "boardTip": "Multiply the first equation by $5$ to clear the fraction cleanly.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2012, "number": 41, "part": "i", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q095",
+      "marks": "1",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>If $f = \\{(2, 5), (3, 1), (5, 2), (8, 5), (10, 2), (11, 5)\\}$ is a function, write its range.</p>",
+      "steps": [
+        "The range of a function is the set of all second coordinates (images) of its ordered pairs.",
+        "Collect the second coordinates $5, 1, 2, 5, 2, 5$ without repetition: $\\text{Range} = \\{1, 2, 5\\}$."
+      ],
+      "finalAnswer": "<p>Range $= \\{1, 2, 5\\}$</p>",
+      "boardTip": "List each distinct output value only once inside curly braces.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2012, "number": 41, "part": "ii", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q096",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5\\}$ and $R$ be a relation on $A$ defined by $R = \\{(a, b) : b = a^2\\}$. Write $R$ in the roster form.</p>",
+      "steps": [
+        "Since $R$ is a relation on $A$, both $a \\in A$ and $b = a^2 \\in A$.",
+        "Check $a \\in \\{1, 2, 3, 4, 5\\}$: $a = 1 \\implies b = 1 \\in A$; $a = 2 \\implies b = 4 \\in A$; for $a = 3, 4, 5$, $a^2 = 9, 16, 25 \\notin A$. Hence $R = \\{(1, 1), (2, 4)\\}$. (Note: if $b$ is not restricted to $A$, the published key lists $\\{(1, 1), (2, 4), (3, 9), (4, 16), (5, 25)\\}$.)"
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 1), (2, 4)\\}$</p>",
+      "boardTip": "For a relation “on $A$” ($R \\subseteq A \\times A$), both coordinates must belong to $A$, so $9, 16, 25$ are excluded.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2012, "number": 42, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q097",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 5\\}$ and $R$ be a relation on $A$ defined by $R = \\{(a, b) : b = a^2\\}$. Find the range of $R$.</p>",
+      "steps": [
+        "From $R = \\{(1, 1), (2, 4)\\} \\subseteq A \\times A$, take the set of second coordinates.",
+        "Thus $\\text{Range} = \\{1, 4\\}$. (Note: if $b$ were unrestricted in $\\mathbb{N}$, as assumed by the published key, the range would be $\\{1, 4, 9, 16, 25\\}$.)"
+      ],
+      "finalAnswer": "<p>Range $= \\{1, 4\\}$</p>",
+      "boardTip": "Read the range directly from the valid ordered pairs in $R \\subseteq A \\times A$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2012, "number": 42, "part": "b", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q098",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Consider the real function $f(x) = \\frac{x + 2}{x - 2}$. Find the domain and range of the function.</p>",
+      "steps": [
+        "The denominator $x - 2 = 0$ at $x = 2$, so $\\text{Domain} = \\mathbb{R} - \\{2\\}$.",
+        "Let $y = \\frac{x + 2}{x - 2} \\implies yx - 2y = x + 2 \\implies x(y - 1) = 2y + 2 \\implies x = \\frac{2y + 2}{y - 1}$.",
+        "This gives a real $x \\neq 2$ for every $y \\neq 1$, so $\\text{Range} = \\mathbb{R} - \\{1\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R} - \\{2\\}$, Range $= \\mathbb{R} - \\{1\\}$</p>",
+      "boardTip": "Remember that $x = 2$ is excluded from the domain and $y = 1$ is excluded from the range.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2012, "number": 43, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q099",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["m02-t09"],
+      "question": "<p>Consider the real function $f(x) = \\frac{x + 2}{x - 2}$. Prove that $f(x) \\cdot f(-x) + f(0) = 0$.</p>",
+      "steps": [
+        "Compute $f(-x) = \\frac{-x + 2}{-x - 2} = \\frac{-(x - 2)}{-(x + 2)} = \\frac{x - 2}{x + 2}$ (for $x \\neq \\pm 2$).",
+        "Multiply: $f(x) \\cdot f(-x) = \\frac{x + 2}{x - 2} \\cdot \\frac{x - 2}{x + 2} = 1$.",
+        "Evaluate $f(0) = \\frac{0 + 2}{0 - 2} = -1$. Therefore $f(x) \\cdot f(-x) + f(0) = 1 + (-1) = 0$."
+      ],
+      "finalAnswer": "<p>$f(x) \\cdot f(-x) + f(0) = 1 - 1 = 0$. Proved.</p>",
+      "boardTip": "Factor $-1$ out of both numerator and denominator of $f(-x)$ so the cancellation with $f(x)$ is obvious.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2012, "number": 43, "part": "b", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q100",
+      "marks": "1",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3\\}$, $B = \\{a, b\\}$ be two sets. Write the universal relation from $A$ to $B$.</p>",
+      "steps": [
+        "The universal relation from $A$ to $B$ is the entire Cartesian product $A \\times B$.",
+        "Listing all $3 \\times 2 = 6$ pairs gives $R = A \\times B = \\{(1, a), (1, b), (2, a), (2, b), (3, a), (3, b)\\}$."
+      ],
+      "finalAnswer": "<p>$R = A \\times B = \\{(1, a), (1, b), (2, a), (2, b), (3, a), (3, b)\\}$</p>",
+      "boardTip": "“Universal relation” means every element of $A$ is related to every element of $B$, i.e. $A \\times B$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2011, "number": 44, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q101",
+      "marks": "1",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3\\}$, $B = \\{a, b\\}$ be two sets. What is the number of non-empty relations from $A$ to $B$?</p>",
+      "steps": [
+        "Total number of relations from $A$ to $B$ is $2^{n(A) \\cdot n(B)} = 2^{3 \\times 2} = 2^6 = 64$.",
+        "Excluding the single empty relation $\\emptyset$, the number of non-empty relations is $64 - 1 = 63$."
+      ],
+      "finalAnswer": "<p>$63$</p>",
+      "boardTip": "Watch for the word “non-empty” — subtract $1$ (for $\\emptyset$) from $2^{mn}$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2011, "number": 44, "part": "b", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q102",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>Find the range of the function $f(x) = [2x],\\ -\\frac{1}{3} \\le x \\le \\frac{8}{3}$.</p>",
+      "steps": [
+        "Multiply the interval $-\\frac{1}{3} \\le x \\le \\frac{8}{3}$ by $2$: $-\\frac{2}{3} \\le 2x \\le \\frac{16}{3} = 5\\frac{1}{3}$.",
+        "The greatest integer function $[2x]$ returns the largest integer $\\le 2x$: at $2x = -\\frac{2}{3}$, $[2x] = -1$; at $2x = \\frac{16}{3}$, $[2x] = 5$.",
+        "Thus $f(x)$ takes every integer from $-1$ up to $5$: $\\text{Range} = \\{-1, 0, 1, 2, 3, 4, 5\\}$."
+      ],
+      "finalAnswer": "<p>Range $= \\{-1, 0, 1, 2, 3, 4, 5\\}$</p>",
+      "boardTip": "Remember $[-2/3] = -1$ (the greatest integer $\\le -0.67$ is $-1$, not $0$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2011, "number": 45, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q103",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m02-t08"],
+      "question": "<p>Draw the graph of the function:</p>$$f(x) = \\begin{cases} 1 + x, & -1 \\le x \\le 0 \\\\ 1 - x, & 0 < x \\le 1 \\end{cases}$$",
+      "steps": [
+        "For $-1 \\le x \\le 0$, $f(x) = 1 + x$ is the closed line segment joining $(-1, 0)$ to $(0, 1)$.",
+        "For $0 < x \\le 1$, $f(x) = 1 - x$ is the segment from $(0, 1)$ down to $(1, 0)$ (closed at $(1, 0)$). Together they form a finite inverted V on $[-1, 1]$."
+      ],
+      "finalAnswer": "<p>Line segments joining $(-1, 0)$ to $(0, 1)$ and $(0, 1)$ to $(1, 0)$ over the restricted domain $[-1, 1]$.</p>",
+      "boardTip": "Do not extend the lines beyond $x = -1$ and $x = 1$ — the domain is restricted to $[-1, 1]$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2011, "number": 45, "part": "b", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q104",
+      "marks": "1",
+      "examTags": ["March 2011"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, 4, 6\\}$ and $R$ be a relation on $A$ defined by $R = \\{(a, b) : a, b \\in A;\\ b \\text{ is exactly divisible by } a\\}$. Write $R$ in the roster form.</p>",
+      "steps": [
+        "For each $a \\in A$, find all $b \\in A$ such that $a \\mid b$:",
+        "$a = 1$: $(1, 1), (1, 2), (1, 3), (1, 4), (1, 6)$; $a = 2$: $(2, 2), (2, 4), (2, 6)$; $a = 3$: $(3, 3), (3, 6)$; $a = 4$: $(4, 4)$; $a = 6$: $(6, 6)$."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 1), (1, 2), (1, 3), (1, 4), (1, 6), (2, 2), (2, 4), (2, 6), (3, 3), (3, 6), (4, 4), (6, 6)\\}$</p>",
+      "boardTip": "Every number divides itself, so do not forget the diagonal pairs $(1, 1), (2, 2), (3, 3), (4, 4), (6, 6)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2011, "number": 46, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q105",
+      "marks": "1",
+      "examTags": ["March 2011"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R = \\{(a, b) : a, b \\in A;\\ b \\text{ is exactly divisible by } a\\}$ on $A = \\{1, 2, 3, 4, 6\\}$, find the domain and range of $R$.</p>",
+      "steps": [
+        "Since every element $x \\in A$ divides at least itself ($(x, x) \\in R$), every element appears as both a first coordinate and a second coordinate.",
+        "Therefore $\\text{Domain} = \\{1, 2, 3, 4, 6\\}$ and $\\text{Range} = \\{1, 2, 3, 4, 6\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4, 6\\}$, Range $= \\{1, 2, 3, 4, 6\\}$</p>",
+      "boardTip": "Because $(x, x) \\in R$ for all $x \\in A$, both domain and range equal the full set $A$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2011, "number": 46, "part": "b", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q106",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m02-t06"],
+      "question": "<p>Consider the real function $f(x) = \\frac{x^2 + 2x + 3}{x^2 - 8x + 12}$. Find the value of $x$ if $f(x) = 1$.</p>",
+      "steps": [
+        "Set $\\frac{x^2 + 2x + 3}{x^2 - 8x + 12} = 1$, assuming $x^2 - 8x + 12 \\neq 0$.",
+        "Cross-multiplying gives $x^2 + 2x + 3 = x^2 - 8x + 12 \\implies 10x = 9 \\implies x = \\frac{9}{10}$. (Since $\\frac{9}{10} \\neq 2, 6$, the denominator is non-zero.)"
+      ],
+      "finalAnswer": "<p>$x = \\frac{9}{10}$</p>",
+      "boardTip": "Cancel $x^2$ from both sides and always verify that your solution does not make the denominator zero.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2011, "number": 47, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q107",
+      "marks": "1",
+      "examTags": ["March 2011"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Consider the real function $f(x) = \\frac{x^2 + 2x + 3}{x^2 - 8x + 12}$. Find the domain of $f$.</p>",
+      "steps": [
+        "Factorise the denominator: $x^2 - 8x + 12 = (x - 2)(x - 6)$.",
+        "Setting $(x - 2)(x - 6) = 0$ gives $x = 2$ or $x = 6$, which must be excluded: $\\text{Domain} = \\mathbb{R} - \\{2, 6\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\mathbb{R} - \\{2, 6\\}$</p>",
+      "boardTip": "Look for two numbers whose sum is $-8$ and product is $+12$: $-2$ and $-6$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2011, "number": 47, "part": "b", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q108",
+      "marks": "2",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m02-t01"],
+      "question": "<p>The Cartesian product $P \\times P$ has $9$ elements among which are found $(-a, 0)$ and $(0, a)$. A relation from $P$ to $P$ is defined as $R = \\{(x, y) : x + y = 0\\}$. Find $P$.</p>",
+      "steps": [
+        "Since $n(P \\times P) = 9 = 3^2$, the set $P$ has $3$ elements.",
+        "From $(-a, 0) \\in P \\times P$ and $(0, a) \\in P \\times P$, the coordinates $-a, 0, a$ all belong to $P$, so $P = \\{-a, 0, a\\}$."
+      ],
+      "finalAnswer": "<p>$P = \\{-a, 0, a\\}$</p>",
+      "boardTip": "Any element appearing in the first or second slot of a pair in $P \\times P$ must belong to $P$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2010, "number": 48, "part": "a", "page": 10, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q109",
+      "marks": "2",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>For $P = \\{-a, 0, a\\}$ and the relation $R = \\{(x, y) : x + y = 0\\}$ from $P$ to $P$, depict the relation using an arrow diagram.</p>",
+      "steps": [
+        "Find all pairs $(x, y) \\in P \\times P$ satisfying $y = -x$: $R = \\{(-a, a), (0, 0), (a, -a)\\}$.",
+        "Draw two ovals labelled $P = \\{-a, 0, a\\}$ and draw arrows $-a \\to a$, $0 \\to 0$, and $a \\to -a$."
+      ],
+      "finalAnswer": "<p>Arrow diagram from $P$ to $P$ with arrows $-a \\to a$, $0 \\to 0$, and $a \\to -a$.</p>",
+      "boardTip": "Write out $R = \\{(-a, a), (0, 0), (a, -a)\\}$ before drawing the arrows.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2010, "number": 48, "part": "b", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q110",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R = \\{(x, y) : x + y = 0\\}$ on $P = \\{-a, 0, a\\}$, write down the domain and range of $R$.</p>",
+      "steps": [
+        "From $R = \\{(-a, a), (0, 0), (a, -a)\\}$, the first coordinates give $\\text{Domain} = \\{-a, 0, a\\}$.",
+        "The second coordinates give $\\text{Range} = \\{-a, 0, a\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{-a, 0, a\\}$, Range $= \\{-a, 0, a\\}$</p>",
+      "boardTip": "Since $-(-a) = a$ and $-a$ are both in $P$, every element of $P$ appears in both the domain and range.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2010, "number": 48, "part": "c", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q111",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>For $P = \\{-a, 0, a\\}$, how many relations are possible from $P$ to $P$?</p>",
+      "steps": [
+        "Since $n(P) = 3$, the Cartesian product $P \\times P$ has $3 \\times 3 = 9$ elements.",
+        "Every subset of $P \\times P$ is a relation from $P$ to $P$, so there are $2^9 = 512$ possible relations."
+      ],
+      "finalAnswer": "<p>$2^9 = 512$</p>",
+      "boardTip": "Remember $2^9 = 512$, not $9^2 = 81$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2010, "number": 48, "part": "d", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q112",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Consider the functions $f(x) = \\sqrt{x - 2}$ and $g(x) = \\frac{x + 1}{x^2 - 2x + 1}$. Find the domain of $f$.</p>",
+      "steps": [
+        "For $\\sqrt{x - 2}$ to be a real number, the radicand must satisfy $x - 2 \\ge 0$.",
+        "Solving gives $x \\ge 2$, so $\\text{Domain}(f) = [2, \\infty)$."
+      ],
+      "finalAnswer": "<p>Domain of $f = [2, \\infty)$</p>",
+      "boardTip": "At $x = 2$, $\\sqrt{2 - 2} = 0$ is real, so $2$ is included ($[2, \\infty)$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2010, "number": 49, "part": "a", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q113",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["m02-t05"],
+      "question": "<p>Consider the functions $f(x) = \\sqrt{x - 2}$ and $g(x) = \\frac{x + 1}{x^2 - 2x + 1}$. Find the domain of $g$.</p>",
+      "steps": [
+        "Set the denominator to zero: $x^2 - 2x + 1 = (x - 1)^2 = 0 \\implies x = 1$.",
+        "Excluding $x = 1$ gives $\\text{Domain}(g) = \\mathbb{R} - \\{1\\}$."
+      ],
+      "finalAnswer": "<p>Domain of $g = \\mathbb{R} - \\{1\\}$</p>",
+      "boardTip": "Recognise $x^2 - 2x + 1 = (x - 1)^2$ as a perfect square.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2010, "number": 49, "part": "b", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q114",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["m02-t09"],
+      "question": "<p>Consider the functions $f(x) = \\sqrt{x - 2}$ and $g(x) = \\frac{x + 1}{x^2 - 2x + 1}$. Find $(f + g)(x)$.</p>",
+      "steps": [
+        "The common domain is $\\text{Dom}(f) \\cap \\text{Dom}(g) = [2, \\infty) \\cap (\\mathbb{R} - \\{1\\}) = [2, \\infty)$.",
+        "Add the formulas: $(f + g)(x) = f(x) + g(x) = \\sqrt{x - 2} + \\frac{x + 1}{x^2 - 2x + 1}$ for $x \\ge 2$."
+      ],
+      "finalAnswer": "<p>$(f + g)(x) = \\sqrt{x - 2} + \\frac{x + 1}{x^2 - 2x + 1}$, $x \\in [2, \\infty)$</p>",
+      "boardTip": "Note that $x = 1$ already lies outside $[2, \\infty)$, so the combined domain is simply $[2, \\infty)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2010, "number": 49, "part": "c", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q115",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["m02-t09"],
+      "question": "<p>Consider the functions $f(x) = \\sqrt{x - 2}$ and $g(x) = \\frac{x + 1}{x^2 - 2x + 1}$. Find $(fg)(x)$.</p>",
+      "steps": [
+        "On the common domain $[2, \\infty)$, multiply $f(x)$ and $g(x)$.",
+        "$(fg)(x) = f(x)g(x) = \\sqrt{x - 2} \\cdot \\frac{x + 1}{x^2 - 2x + 1} = \\frac{(x + 1)\\sqrt{x - 2}}{(x - 1)^2}$ for $x \\ge 2$."
+      ],
+      "finalAnswer": "<p>$(fg)(x) = \\frac{(x + 1)\\sqrt{x - 2}}{x^2 - 2x + 1}$, $x \\in [2, \\infty)$</p>",
+      "boardTip": "Writing $x^2 - 2x + 1$ as $(x - 1)^2$ makes it easy to check that the denominator never vanishes on $[2, \\infty)$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2010, "number": 49, "part": "d", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q116",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3, \\dots, 14\\}$. $R$ is a relation on $A$ defined by $R = \\{(x, y) : 3x - y = 0,\\ x, y \\in A\\}$. Write $R$ in tabular form.</p>",
+      "steps": [
+        "Rewrite $3x - y = 0$ as $y = 3x$.",
+        "Testing $x \\in A$ with $y \\in A$ gives $R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$."
+      ],
+      "finalAnswer": "<p>$R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$</p>",
+      "boardTip": "“Tabular form” is another name for roster form.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2009, "number": 50, "part": "a", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q117",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>For the relation $R = \\{(x, y) : 3x - y = 0,\\ x, y \\in A\\}$ on $A = \\{1, 2, 3, \\dots, 14\\}$, find the domain and range of $R$.</p>",
+      "steps": [
+        "From $R = \\{(1, 3), (2, 6), (3, 9), (4, 12)\\}$, take the first coordinates for the domain: $\\{1, 2, 3, 4\\}$.",
+        "Take the second coordinates for the range: $\\{3, 6, 9, 12\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{1, 2, 3, 4\\}$, Range $= \\{3, 6, 9, 12\\}$</p>",
+      "boardTip": "Do not forget to exclude $5, \\dots, 14$ from the domain since their triples exceed $14$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2009, "number": 50, "part": "b", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q118",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m02-t06"],
+      "question": "<p>Consider the function $f(x) = 2 - 3x,\\ x \\in \\mathbb{R},\\ x \\ge 0$. Find its range.</p>",
+      "steps": [
+        "Starting from $x \\ge 0$, multiply by $-3$ (reversing the inequality): $-3x \\le 0$.",
+        "Add $2$ to both sides: $2 - 3x \\le 2$, so $f(x) \\le 2$. Hence $\\text{Range} = (-\\infty, 2]$."
+      ],
+      "finalAnswer": "<p>Range $= (-\\infty, 2]$</p>",
+      "boardTip": "Because $x \\ge 0$ includes $x = 0$, $f(0) = 2$ is included in the range: $(-\\infty, 2]$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2009, "number": 51, "part": "a", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q119",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m02-t06"],
+      "question": "<p>Consider the function $f(x) = 2 - 3x,\\ x \\in \\mathbb{R},\\ x \\ge 0$. Draw its graph in the given domain.</p>",
+      "steps": [
+        "Find points on the line for $x \\ge 0$: $(0, 2)$, $(1, -1)$, $(2, -4)$.",
+        "Because $x = 0$ is included ($x \\ge 0$), mark a filled dot at $(0, 2)$ and draw the straight ray downward to the right through $(1, -1)$ and $(2, -4)$ (with nothing drawn for $x < 0$)."
+      ],
+      "finalAnswer": "<p>A ray starting at the closed endpoint $(0, 2)$ and extending through $(1, -1)$ and $(2, -4)$ for $x \\ge 0$.</p>",
+      "boardTip": "Since the given condition is $x \\ge 0$ (not $x > 0$), $(0, 2)$ must be a solid dot, not an open circle, and no segment should appear for $x < 0$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "improvement", "year": 2009, "number": 51, "part": "b", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q120",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["m02-t03"],
+      "question": "<p>Let $A = \\{1, 2\\}$, $B = \\{3, 4\\}$. Choose the number of relations from $A$ to $B$ from the bracket: $(4, 16, 32, 64)$.</p>",
+      "steps": [
+        "Here $n(A) = 2$ and $n(B) = 2$, so $n(A \\times B) = 2 \\times 2 = 4$.",
+        "The total number of relations from $A$ to $B$ is $2^{n(A \\times B)} = 2^4 = 16$."
+      ],
+      "finalAnswer": "<p>$16$</p>",
+      "boardTip": "Count subsets of $A \\times B$: $2^{2 \\times 2} = 16$.",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2009, "number": 52, "part": "a", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q121",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m02-t02"],
+      "question": "<p>Determine the domain and range of the relation $R$, where $R = \\{(x, x^3) : x \\text{ is a prime number less than } 15\\}$.</p>",
+      "steps": [
+        "List all prime numbers less than $15$: $2, 3, 5, 7, 11, 13$.",
+        "Compute the cubes: $2^3 = 8$, $3^3 = 27$, $5^3 = 125$, $7^3 = 343$, $11^3 = 1331$, $13^3 = 2197$, giving $R = \\{(2, 8), (3, 27), (5, 125), (7, 343), (11, 1331), (13, 2197)\\}$.",
+        "Read the first and second coordinates: $\\text{Domain} = \\{2, 3, 5, 7, 11, 13\\}$ and $\\text{Range} = \\{8, 27, 125, 343, 1331, 2197\\}$."
+      ],
+      "finalAnswer": "<p>Domain $= \\{2, 3, 5, 7, 11, 13\\}$, Range $= \\{8, 27, 125, 343, 1331, 2197\\}$</p>",
+      "boardTip": "Remember both $11$ and $13$ are primes less than $15$, and $11^3 = 1331$ (not $11^2 = 121$).",
+      "figures": [],
+      "source": {"chapter": 2, "kind": "march", "year": 2009, "number": 52, "part": "b", "page": 11, "keyStatus": "key"}
+    },
+    {
+      "id": "m02-q122",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m02-t07"],
+      "question": "<p>From the below graph, write the name and equation of the function.</p>",
+      "steps": [
+        "The graph shows a constant value $y = 1$ for $x > 0$ (open circle at $(0, 1)$), $y = 0$ at $x = 0$, and $y = -1$ for $x < 0$ (open circle at $(0, -1)$).",
+        "This is the signum function, defined by $f(x) = 1$ for $x > 0$, $0$ for $x = 0$, and $-1$ for $x < 0$ (equivalently $f(x) = \\frac{|x|}{x}$ for $x \\neq 0$ and $0$ for $x = 0$)."
+      ],
+      "finalAnswer": "<p>Name: Signum function; Equation:</p>$$f(x) = \\begin{cases} 1, & \\text{if } x > 0 \\\\ 0, & \\text{if } x = 0 \\\\ -1, & \\text{if } x < 0 \\end{cases}$$",
+      "boardTip": "State both the name (“Signum function”) and all three branches ($x > 0, x = 0, x < 0$) for full 2 marks.",
+      "figures": [
+        {
+          "src": "assets/maths/graph-signum.svg",
+          "placement": "question",
+          "alt": "Graph of the signum function: horizontal ray y = 1 for x > 0 with open circle at (0, 1), point (0, 0), and horizontal ray y = -1 for x < 0 with open circle at (0, -1).",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 2, "kind": "march", "year": 2009, "number": 52, "part": "c", "page": 11, "keyStatus": "key"}
+    }
+  ]
+}

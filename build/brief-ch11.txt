@@ -1,0 +1,77 @@
+﻿=== CH 11: 10 topics, 13 raw questions ===
+
+-- TOPICS --
+ch11-t01 | HIGH   | marks 1–2   | years [2018, 2019, 2020, 2025]
+    Carnot cycle: name the four processes / draw the P-V diagram.
+ch11-t02 | MEDIUM | marks 1     | years [2018, 2020, 2022]
+    Efficiency of a Carnot / heat engine: expression and problems.
+ch11-t03 | MEDIUM | marks 1–3   | years [2020, 2022, 2023]
+    Derive an expression for the work done in an isothermal process.
+ch11-t04 | MEDIUM | marks 1–2   | years [2018, 2022]
+    Refrigerator / heat engine: block diagram and coefficient of performance.
+ch11-t05 | SINGLE | marks 2     | years [2019]
+    Derive the relation Cp - Cv = R where Cp and Cv are molar specific heat capacities at constant pressure and volume.
+ch11-t06 | SINGLE | marks 1     | years [2019]
+    Can a Carnot engine work if its sink and source are interchanged? Explain.
+ch11-t07 | SINGLE | marks 1     | years [2020]
+    What is the work done in an isochoric process?
+ch11-t08 | SINGLE | marks 1     | years [2023]
+    State First law of thermodynamics.
+ch11-t09 | SINGLE | marks 2     | years [2025]
+    Match: isothermal - temperature constant; adiabatic - no heat transfer; isochoric - volume constant; isobaric - pressure constant. (1/2 each)
+ch11-t10 | NUMERICAL | marks 1–2   | years [2018, 2022]
+    Efficiency of a Carnot / heat engine: expression and problems.
+
+-- RAW QUESTIONS --
+#1 [] page 46
+  Q: Match the columns A & B (2)
+  A: Ans: A B 1 Isothermal process Temperature constant 2 Adiabatic process No heat transfer 3 Isochoric process Volume constant 4 Isobaric process Pressure constant
+
+#2 [2024 March] page 46
+  Q: Sadi Carnot, the scientist arrived at a cycle of processes to be adopted to achieve the maximum efficiency of a heat engine. (a) Name the processes in the Carnot cycle. (b) Draw P-V diagram of Carnot cycle for a heat engine with an ideal gas as the work (2+1)
+  A: Ans:(a) Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression (b) 2024 MARCH EXAM
+
+#3 [] page 46
+  Q: ”The heat given to a system is used to increase the internal energy and doing external work”. This is (a) Zeroth law in thermodynamics (b) First law in thermodynamics A B 1 Isothermal process Volume constant 2 Adiabatic process Temperature constant 3 Isochoric process No heat transfer 4 Isobaric process Pressure constant (c) Second law in thermodynamics (d) Newton’s third in motion (1)
+  A: Ans: First law in thermodynamics
+
+#4 [2023 March] page 47
+  Q: (a) What are isothermal and adiabatic processes ? (b) Derive the expression for work done in an isothermal process (2+2)
+  A: Ans: (a) A process in which the temperature of the system is kept fixed throughout is called an isothermal process (PV = a constant). A process in which there is no transfer of heat between the system and surroundings is called an isothermal process (ΔQ = 0 or P𝑉ɣ = a constant) (b) 𝑊= ∫ 𝑉2 𝑉1 𝑃𝑑𝑉 Substitute 𝑃= 𝜇𝑅𝑇 𝑉 Hence 𝑊= ∫ 𝑉2 𝑉1 𝜇𝑅𝑇 𝑉𝑑𝑉= 𝜇𝑅𝑇∫ 𝑉2 𝑉1 1 𝑉𝑑𝑉= 𝜇𝑅𝑇[𝑙𝑛 𝑉]𝑉1 𝑉2 = 𝜇𝑅𝑇 𝑙𝑛 [ 𝑉2 𝑉1] 2023 MARCH EXAM
+
+#5 [2023 Improvement] page 47
+  Q: (a) State first law of thermodynamics. (b) One mole of an ideal gas expands from volume 𝑉1 to 𝑉2 at a constant temperature T. Derive an expression for the work done. (1+2)
+  A: Ans: (a) The heat absorbed by the gas is equal to the sum of change in internal energy and the work on the environment (ΔQ = ΔU+ΔW). (b) Refer Question-4(b). 2023 IMPROVEMENT EXAM
+
+#6 [] page 47
+  Q: Thermodynamic variable whose value is equal for two systems in thermal equilibrium is called (1)
+  A: Ans: Temperature
+
+#7 [2022 June] page 47
+  Q: Thermodynamic state variables are of two kinds, extensive and intensive : (a)Which of the following is extensive ? (i) Pressure (ii) Temperature (iii) Density (iv) Mass (b) Explain Carnot cycle. (c) What is the difference between isothermal and adiabatic processes? (1+2+1)
+  A: Ans: (a) Mass (b) Carnot cycle consist of four operations- Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression Or Draw figure of question No-2(b) (c) Refer Question-4(a). 2022 JUNE EXAM
+
+#8 [2022 Improvement] page 48
+  Q: Write the equation of an isothermal process. (1+3+1) (b) Obtain an expression for work done in an isothermal process. (c) A carnot engine operates between the temperature 398 K and 293 K. Find its efficiency.
+  A: Ans: (a) PV = a constant or PV = μRT (b) Refer Question-4(b). (c) 𝜂= 1 − 𝑇2 𝑇1 = 1 − 293 398 = 0.264 𝑜𝑟 26.4% 2022 IMPROVEMENT EXAM
+
+#9 [2021 September] page 48
+  Q: Carnot engine is an ideal heat engine. Explain Carnot cycle. (4)
+  A: Ans: Carnot cycle consist of four operations- Isothermal expansion, Adiabatic expansion, Isothermal compression, Adiabatic compression Draw figure of Question-4(b) with above four operations 2021 SEPTEMBER EXAM
+
+#10 [] page 48
+  Q: What is the difference between isobaric process and isochoric process? (1+1)
+  A: Ans: Isobaric process - Pressure is constant during a thermodynamic process or W = P∆V ≠ 0 Isochoric process - Volume is constant during a thermodynamic process or W = P∆V = 0
+
+#11 [2021 Improvement] page 48
+  Q: State first law of thermodynamics. (2)
+  A: Ans:Refer Question-5(a). 2021 IMPROVEMENT EXAM
+
+#12 [] page 48
+  Q: Derive an equation for the work done in an isothermal process. (2)
+  A: Ans: Refer Question-4(b).
+
+#13 [] page 48
+  Q: Draw the schematic diagram of a heat engine. (2)
+  A: Ans:
+

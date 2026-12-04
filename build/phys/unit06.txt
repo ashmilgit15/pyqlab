@@ -1,0 +1,125 @@
+UNIT 06: System of Particles and Rotational Motion
+===================================================
+Aneesh G (2009-2020): 39 Qs
+Saju K John (2009-2016 cross-ref): 20 Qs (unmatched vs Aneesh: 0)
+Kamil PYQ (2020-2026): 22 Qs (+ 6 Do-Yourself/Additional Qs)
+APT Kozhikode (solved 2021-2025): 16 Qs
+March 2021-2024 QP mapped to Unit 6: 10 Qs
+Solution Banks: HSPTA=75 Qs, APT Numerical=14 Qs
+
+--- ANEESH G (2009-2020) ---
+  aneesh-u06-ch07-q1 p39 [Improvement 2020] (2m) | Fill in the blanks :
+  aneesh-u06-ch07-q2 p39 [Improvement 2020] (1m) | SOL:hspta-u06-024(1.0) | In pure rotational motion every particle of the body has the same angular velocity at any instant of time. Sta
+  aneesh-u06-ch07-q3 p39 [Improvement 2020] (2+1+1m) | SOL:apt-u06-q04(0.522) | (a) Show that⃗τ=d⃗L dt for rotational motion. (b) State the law of conservation of angular momentum. (c) Write
+  aneesh-u06-ch07-q4 p39 [March 2020] (1m) | SOL:hspta-u06-023(0.667) | The rotational analogue of force is ............ (a) energy (b) work (c) inertia (d) torque
+  aneesh-u06-ch07-q5 p39 [March 2020] (2m) | SOL:hspta-u06-056(0.984) | A cord of negligible mass is wound round the rim of a flywheel mounted on a horizontal axle as shown in figure
+  aneesh-u06-ch07-q6 p40 [March 2020] (4m) | State theorem of perpendicular axes on moment of inertia. Derive an expression to find the moment of inertia o
+  aneesh-u06-ch07-q7 p40 [Improvement 2019] (1m) | SOL:hspta-u06-025(1.0) | The rotational analogue of mass is called............
+  aneesh-u06-ch07-q8 p40 [Improvement 2019] (2m) | SOL:hspta-u06-060(0.953) | The moment of inertia of a thin rod of mass M and length l about an axis perpendicular to the rod at its midpo
+  aneesh-u06-ch07-q9 p40 [Improvement 2019] (3m) | SOL:aptnum-u06-q04-04(0.969) | A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad. s -l . The radius of the cyl
+  aneesh-u06-ch07-q10 p40 [March 2019] (1+2+1m) | SOL:hspta-u06-026(0.649) | Starting from rest, a solid sphere rolls down an inclined plane of vertical height h without slipping. a) If M
+  aneesh-u06-ch07-q11 p40 [March 2019] (2m) | Match the following
+  aneesh-u06-ch07-q12 p41 [Improvement 2018] (2+1m) | A solid sphere of mass m and radius, R starts from rest and rolls down along an inclined plane of height h wit
+  aneesh-u06-ch07-q13 p41 [Improvement 2018] (1+2m) | A girl rotates on a swivel chair as shown below. a. What happens to her angular speed when she stretches her a
+  aneesh-u06-ch07-q14 p41 [March 2018] (1m) | SOL:hspta-u06-063(1.0) | State the theorem of parallel axes on a moment of inertia
+  aneesh-u06-ch07-q15 p41 [March 2018] (1+2+2m) | a. Write the equation connecting torque with force. b. A meter stick is balanced at its centre 50 cm). When tw
+  aneesh-u06-ch07-q16 p41 [Improvement 2017] (2+2+1m) | SOL:hspta-u06-055(0.566) | A ring of mass M and radius R rolls over a horizontal surface. a) Find the moment of inertia of the ring about
+  aneesh-u06-ch07-q17 p42 [March 2017] (1m) | SOL:hspta-u06-028(1.0) | The demonstration of conservation of angular momentum is schematically shown in the figures. Identify the figu
+  aneesh-u06-ch07-q18 p42 [March 2017] (1+4m) | SOL:apt-u06-q02(0.538) | The angular momentum of a particle is the rotational analogue of its linear momentum. a. The equation connecti
+  aneesh-u06-ch07-q19 p42 [March 2017] (1+4m) | SOL:hspta-u06-031(0.583) | Moment of inertia in rotational motion is analogous to mass in linear motion. a. The moment of inertia of a ci
+  aneesh-u06-ch07-q20 p43 [Improvement 2016] (1+3+1m) | SOL:hspta-u06-032(0.63) | a) Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by t
+  aneesh-u06-ch07-q21 p43 [Improvement 2016] (1+3+1m) | SOL:hspta-u06-071(0.992) | Moment of inertia about a diameter of a ring is I0 = MR 2 2 a) Name the theorem that helps to find the moment 
+  aneesh-u06-ch07-q22 p43 [March 2016] (1+3+1m) | SOL:hspta-u06-072(1.0) | The rotational analogue of force is moment of force, also called torque. a) The turning effect of force is max
+  aneesh-u06-ch07-q23 p43 [Improvement 2015] (4+1m) | SOL:hspta-u06-033(0.617) | a) State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diamet
+  aneesh-u06-ch07-q24 p43 [Improvement 2015] (4+1m) | SOL:hspta-u06-034(0.744) | a) Derive the mathematical relation between angular momentum and torque. State the law of conservation of angu
+  aneesh-u06-ch07-q25 p44 [March 2015] (1+1+2m) | SOL:apt-u06-q10(0.564) | Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the moment of i
+  aneesh-u06-ch07-q26 p44 [Improvement 2014] (1+2m) | Moments of inertia of a ring about an axis passing through the centre is MR 2 . The moment of inertia about a 
+  aneesh-u06-ch07-q27 p44 [March 2014] (1+2+2m) | SOL:hspta-u06-073(1.0) | Moment of inertia is the analogue of mass in rotational motion. But unlike mass; it is not a fixed quantity. a
+  aneesh-u06-ch07-q28 p44 [Improvement 2013] (1+2+2m) | A thin circular ring is rotating about an axis. a) State the theorem which will help you to find the moment of
+  aneesh-u06-ch07-q29 p44 [March 2013] (Unprinted) | SOL:hspta-u06-074(1.0) | In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one ha
+  aneesh-u06-ch07-q30 p45 [Improvement 2012] (Unprinted) | SOL:hspta-u06-050(0.592) | A solid sphere of mass 'm' and radius 'r' starts from rest and rolls down along an inclined plane as shown. a)
+  aneesh-u06-ch07-q31 p45 [March 2012] (Unprinted) | Rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. 
+  aneesh-u06-ch07-q32 p45 [Improvement 2011] (Unprinted) | Moment of inertia plays the same roll in rotational motion as mass in linear motion. The moment of inertia of 
+  aneesh-u06-ch07-q33 p46 [March 2011] (Unprinted) | SOL:hspta-u06-075(0.709) | a) A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E. Show
+  aneesh-u06-ch07-q34 p46 [Improvement 2010] (Unprinted) | SOL:hspta-u06-026(0.514) | The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is MR 2 4 where M is 
+  aneesh-u06-ch07-q35 p46 [March 2010] (Unprinted) | In a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long chain. A sportsman gives t
+  aneesh-u06-ch07-q36 p46 [March 2010] (Unprinted) | Remya stands at the centre of a turn- table with her two arms outstretched. The table with an angular speed of
+  aneesh-u06-ch07-q37 p47 [Improvement 2009] (Unprinted) | a) Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system w
+  aneesh-u06-ch07-q38 p47 [Improvement 2009] (Unprinted) | a) Explain the term radius of gyration of a body. b) If the acceleration of a rolling body through an inclined
+  aneesh-u06-ch07-q39 p47 [March 2009] (Unprinted) | A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipp
+
+--- SAJU K JOHN (2009-2016 CROSS-REF) ---
+  saju-u06-ch07-q1A p18 [NoTag] [MATCH:aneesh-u06-ch07-q20(0.994)] | a) Classical dancers bring their hands closer to their body to rotate faster. Name the principle emp
+  saju-u06-ch07-q1B p18 [September 2016] [MATCH:aneesh-u06-ch07-q21(0.973)] | Moment of inertia about a diameter of a ring is 2 0 . 2 MR I = a) Name the theorem that helps to fin
+  saju-u06-ch07-q2 p18 [March 2016] [MATCH:aneesh-u06-ch07-q22(1.0)] | The rotational analogue of force is moment of force, also called torque. a) The turning effect of fo
+  saju-u06-ch07-q3A p18 [NoTag] [MATCH:aneesh-u06-ch07-q23(1.0)] | a) State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about 
+  saju-u06-ch07-q3B p18 [Improvement 2015] [MATCH:aneesh-u06-ch07-q24(1.0)] | a) Derive the mathematical relation between angular momentum and torque. State the law of conservati
+  saju-u06-ch07-q4 p18 [March 2015] [MATCH:aneesh-u06-ch07-q25(1.0)] | Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the m
+  saju-u06-ch07-q5 p18 [Improvement 2014] [MATCH:aneesh-u06-ch07-q26(0.996)] | Moments of inertia of a ring about an axis passing through the centre is MR2. The moment of inertia 
+  saju-u06-ch07-q6 p19 [March 2014] [MATCH:aneesh-u06-ch07-q27(1.0)] | Moment of inertia is the analogue of mass in rotational motion. But unlike mass; it is not a fixed q
+  saju-u06-ch07-q7 p19 [Improvement 2013] [MATCH:aneesh-u06-ch07-q28(1.0)] | A thin circular ring is rotating about an axis. a) State the theorem which will help you to find the
+  saju-u06-ch07-q8 p19 [March 2013] [MATCH:aneesh-u06-ch07-q29(1.0)] | In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings
+  saju-u06-ch07-q9 p19 [Improvement 2012] [MATCH:aneesh-u06-ch07-q30(1.0)] | A solid sphere of mass 'm' and radius 'r' starts from rest and rolls down along an inclined plane as
+  saju-u06-ch07-q10 p20 [March 2012] [MATCH:aneesh-u06-ch07-q31(1.0)] | Rotational inertia is the tendency of a rotating body to resist any change in its state of rotationa
+  saju-u06-ch07-q11 p20 [Improvement 2011] [MATCH:aneesh-u06-ch07-q32(1.0)] | Moment of inertia plays the same roll in rotational motion as mass in linear motion. The moment of i
+  saju-u06-ch07-q12 p20 [March 2011] [MATCH:aneesh-u06-ch07-q33(1.0)] | a) A body rolls over a horizontal, smooth surface without slipping with a translational kinetic ener
+  saju-u06-ch07-q13 p20 [Improvement 2010] [MATCH:aneesh-u06-ch07-q34(1.0)] | The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is 2 4 MR w
+  saju-u06-ch07-q14A p20 [NoTag] [MATCH:aneesh-u06-ch07-q35(1.0)] | In a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long chain. A sportsm
+  saju-u06-ch07-q14B p21 [March 2010] [MATCH:aneesh-u06-ch07-q36(1.0)] | Remya stands at the centre of a turn- table with her two arms outstretched. The table with an angula
+  saju-u06-ch07-q15A p21 [NoTag] [MATCH:aneesh-u06-ch07-q37(1.0)] | a) Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of 
+  saju-u06-ch07-q15B p21 [Improvement 2009] [MATCH:aneesh-u06-ch07-q38(0.938)] | a) Explain the term radius of gyration of a body. b) If the acceleration of a rolling body through a
+  saju-u06-ch07-q16 p21 [March 2009] [MATCH:aneesh-u06-ch07-q39(0.981)] | A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane wit
+
+--- KAMIL PYQ (2020-2026) ---
+  kamil-u06-pyq-q01-01 p08 [March 2020] (1m) | The rotational analogue of force is (a) energy (b) work (c) inertia (d) torque
+  kamil-u06-pyq-q02-02 p08 [March 2020] (Unprinted) | A cord of negligible mass is round the rim of a fly wheel mounted on a horizontal axle as shown in figure Calc
+  kamil-u06-pyq-q03-03 p08 [Improvement 2020] (1m) | In pure rotational motion every particle of the body has the same angular velocity at any instant of time. Sta
+  kamil-u06-pyq-q04-04 p08 [Improvement 2020] (2m) | Body Axis Moment of inertia Circular disc radius R Perpendicular to disc at centre .................... Thin c
+  kamil-u06-pyq-q05-05 p08 [Improvement 2020] (2+1+1m) | (a) Show that⃗ τ=d⃗L dt for rotational motion (b) State the law of conservation of momentum (c) Write an examp
+  kamil-u06-pyq-q06-06 p08 [Improvement 2021] (1m) | What is the analogue of mass in rotational motion ?
+  kamil-u06-pyq-q07-07 p08 [Improvement 2021] (2m) | Define angular velocity. Write the equation showing its relation with linear velocity.
+  kamil-u06-pyq-q08-08 p08 [Improvement 2021] (2m) | What are the factors on which the moment of inertia of a rigid body depends ?
+  kamil-u06-pyq-q09-09 p08 [March 2022] (2m) | The angular speed of a rotating body changes from ω1to ω2 without applying an external torque but due to chang
+  kamil-u06-pyq-q10-10 p08 [March 2022] (2m) | Calculate the duration of a day when Earth shrinks to 1/8 of its initial volume. (sub qn)
+  kamil-u06-pyq-q11-11 p08 [March 2022] (3m) | Angular momentum of a rotating body is⃗ L=⃗r X⃗P .Using this relation arrive d⃗L dt =⃗τ
+  kamil-u06-pyq-q12-12 p08 [Improvement 2022] (2+3m) | (a) What are the analogue of mass and force in rotational motion ? (b) Derive an expression for the kinetic en
+  kamil-u06-pyq-q13-13 p08 [Improvement 2023] (2m) | What are the factors affecting moment of inertia of an object ?
+  kamil-u06-pyq-q14-14 p09 [March 2023] (1+2+2m) | (a) State the law of conservation of angular momentum. (b) Based on law of conservation of angular momentum, h
+  kamil-u06-pyq-q15-15 p09 [March 2024] (1m) | The moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane (a) M 
+  kamil-u06-pyq-q16-16 p09 [March 2024] (Unprinted) | (a) State and explain : (i) Torque (ii) Angular momentum (b) Write the relation between torque and angular mom
+  kamil-u06-pyq-q17-17 p09 [March 2025] (Unprinted) | (a) In rotation of a rigid body about a fixed axis, every particle of the body has same (linear velocity / ang
+  kamil-u06-pyq-q18-18 p09 [March 2025] (Unprinted) | (a) Write the expression for the kinetic energy of a rotating body. (b) A solid cylinder of mass 20 kg rotates
+  kamil-u06-pyq-q19-19 p09 [March 2026] (Unprinted) | For which of the following shapes, the centre of mass does not lie on the body : (a)Pencil (b)Dice (c)Shotput 
+  kamil-u06-pyq-q20-20 p09 [March 2026] (Unprinted) | What is moment of inertia of a body? Name the factors on which moment of inertia of a body depend.
+  kamil-u06-pyq-q21-21 p09 [March 2026] (Unprinted) | (a)State and prove law of conservation of angular momentum. (b)What happens when the spinning ice skater (i)st
+  kamil-u06-pyq-q22-22 p09 [March 2026] (Unprinted) | (a)Define acceleration due to gravity at a place. (b)Obtain the value of acceleration due to gravity near the 
+
+--- APT KOZHIKODE SOLVED (2021-2025) ---
+  apt-u06-q01 p22 [Model 2026] (Unprinted) | Q: a) Define moment of inertia b) State any two factors on which the moment of inertia of a r
+  apt-u06-q02 p22 [NoTag] (Unprinted) | Q: a) The rotational analogue of mass in linear motion is ..... b) Derive the relation betwee
+  apt-u06-q03 p22 [Model 2025] (Unprinted) | Q: a) Define moment of inertia b) what are the factors on which the moment of inertia of a ri
+  apt-u06-q04 p22 [Model 2025] (Unprinted) | Q: a)State the law of conservation of angular Momentum b) The angular momentum of a rotating 
+  apt-u06-q05 p23 [NoTag] (Unprinted) | Q: a) In rotation of a rigid body about a fixed axis ,every particle of the body has same....
+  apt-u06-q06 p23 [NoTag] (Unprinted) | Q: a) Write the expression for kinetic energy of a rotating body b) A solid cylinder of mass 
+  apt-u06-q07 p23 [Model 2024] (Unprinted) | Q: a) Define moment of inertia of a body b) Which physical quantity is represented by the pro
+  apt-u06-q08 p23 [NoTag] (Unprinted) | Q: a) The rotational analogue of mass in linear motion is... b) The angular momentum of a rot
+  apt-u06-q10 p24 [March 2024] (Unprinted) | Q: The moment of inertia of a disc about an axis passing through The centre and perpendicular
+  apt-u06-q11 p24 [Model 2023] (Unprinted) | Q: a) What is moment of force? b) Under what conditions, the torque due to an applied force i
+  apt-u06-q12 p25 [NoTag] (Unprinted) | Q: a) State law of conservation of angular momentum b) What is the torque of the force F = (2
+  apt-u06-q13 p25 [NoTag] (Unprinted) | Q: The point at which the whole mass of the body is supposed to be concentrated is called....
+  apt-u06-q14 p25 [NoTag] (Unprinted) | Q: What are the factors affecting moment of inertia of an object
+  apt-u06-q15 p25 [NoTag] (Unprinted) | Q: a) State law of conservation of angular momentum b) Based on law of conservation of angula
+  apt-u06-q16 p25 [NoTag] (Unprinted) | Q: The angular momentum of a rotating body is , l = r x p Using this relation arrive at the e
+  apt-u06-q19 p26 [NoTag] (Unprinted) | Q: a) τ is the torque and L is the angular momentum of rotating rigid body show that dL⃗ dt =
+
+--- MARCH 2021-2024 QP ITEMS MAPPED HERE ---
+  march2021-q04 (September 2021) p02 sec=1m parts=[] [KAMIL:kamil-u06-pyq-q06-06 | APT:apt-u06-q14] | What is the analogue of mass in rotational motion ?
+  march2021-q22 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u06-pyq-q08-08 | APT:apt-u06-q03] | What are the factors on which the moment of inertia of a rigid body depends ?
+  march2021-q39 (September 2021) p14 sec=5m parts=[] [KAMIL:kamil-u06-pyq-q20-20 | APT:apt-u06-q03] | State theorem of perpendicular axes. Using this theorem derive moment of inertia of the given d
+  march2022-q14 (June 2022) p06 sec=2m parts=[] [KAMIL:kamil-u06-pyq-q09-09 | NO-APT] | The angular speed of a rotating body changes from ω1 to ω2 without applying an external torque 
+  march2022-q25 (June 2022) p10 sec=4m parts=['2', '2'] [KAMIL:kamil-u06-pyq-q10-10 | APT:apt-u06-q19] | (a) 'τ' is the torque and 'L' is the angular momentum of rotating rigid body, show that τ = dt 
+  march2023-q04 (March 2023) p02 sec=1m parts=[] [KAMIL:kamil-u06-pyq-q19-19 | APT:apt-u06-q13] | The point at which the whole mass of the body is supposed to be concentrated is called ________
+  march2023-q11 (March 2023) p04 sec=2m parts=[] [KAMIL:kamil-u06-pyq-q13-13 | APT:apt-u06-q14] | What are the factors affecting moment of inertia of an object ?
+  march2023-q27 (March 2023) p12 sec=5m parts=['1', '2', '2'] [KAMIL:kamil-u06-pyq-q14-14 | APT:apt-u06-q15] | (a) State the law of conservation of angular momentum. (b) Based on law of conservation of angu
+  march2024-q02 (March 2024) p02 sec=1m parts=[] [KAMIL:kamil-u06-pyq-q15-15 | APT:apt-u06-q10] | The moment of inertia of a disc about an axis passing through the centre and perpendicular to i
+  march2024-q23 (March 2024) p04 sec=4m parts=['1'] [KAMIL:kamil-u06-pyq-q16-16 | APT:apt-u06-q02] | (a) State and explain : (i) Torque (ii) Angular momentum (1½ + 1½ = 3) (b) Write the relation b

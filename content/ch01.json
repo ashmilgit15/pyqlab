@@ -1,0 +1,2757 @@
+{
+  "number": 1,
+  "title": "Units and Measurements",
+  "blurb": "SI base and supplementary units, practical length scales, dimensional formulae, principle of homogeneity, deriving physical relations, significant figures, error propagation, and parallax — 100 board sub-parts from March 2009 to March 2026.",
+  "questions": [
+    {
+      "id": "ch01-q001",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>What is meant by unit of a physical quantity?</p>",
+      "steps": [
+        "Measurement of a physical quantity requires comparing it with an internationally accepted reference standard of the same kind.",
+        "This chosen reference standard is called the unit of that physical quantity (for example, the metre for length or the second for time)."
+      ],
+      "finalAnswer": "<p>The <strong>unit</strong> of a physical quantity is the chosen reference standard used to measure physical quantities of the same kind.</p>",
+      "boardTip": "State clearly that the standard must be of the same kind as the quantity being measured; you may add one brief example such as metre for length.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2026,
+        "number": 15,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q002",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Distance moved by a body is expressed as $x = a + bt + ct^2$, where $x$ is in metre and $t$ is in seconds. What is the unit of $c$?</p>",
+      "steps": [
+        "By the principle of homogeneity of dimensions, every added term on the right-hand side must have the same dimensions (and unit) as $x$.",
+        "Therefore $[ct^2] = [x] = [L]$, which gives $[c] = \\frac{[L]}{[T^2]} = [LT^{-2}]$.",
+        "Since $x$ is in metre ($\\mathrm{m}$) and $t$ is in second ($\\mathrm{s}$), the unit of $c$ is $\\frac{\\mathrm{m}}{\\mathrm{s}^2} = \\mathrm{m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "<p>The unit of $c$ is $\\mathrm{m}\\,\\mathrm{s}^{-2}$ (dimensions $[LT^{-2}]$).</p>",
+      "boardTip": "Equate the unit of the whole term $ct^2$ to the unit of $x$ ($\\mathrm{m}$), then divide by $\\mathrm{s}^2$; do not forget the negative exponent in $\\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2026,
+        "number": 15,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q003",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Find out the fundamental quantity from among the physical quantities given below:</p><ul><li>(a) velocity</li><li>(b) temperature</li><li>(c) force</li><li>(d) density</li></ul>",
+      "steps": [
+        "The seven SI fundamental (base) quantities are length, mass, time, electric current, thermodynamic temperature, amount of substance, and luminous intensity.",
+        "Velocity ($\\text{length}/\\text{time}$), force ($\\text{mass} \\times \\text{acceleration}$), and density ($\\text{mass}/\\text{volume}$) are derived quantities; temperature is a fundamental quantity."
+      ],
+      "finalAnswer": "<p>(b) temperature</p>",
+      "boardTip": "Check each option against the seven SI base quantities; any quantity defined as a combination of others is derived.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2025,
+        "number": 1,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>State the principle of homogeneity of dimensions.</p>",
+      "steps": [
+        "Only physical quantities having identical dimensions can be added, subtracted, or equated.",
+        "Hence, in any dimensionally correct physical equation, the dimensions of every term on the left-hand side must equal the dimensions of every term on the right-hand side."
+      ],
+      "finalAnswer": "<p>According to the <strong>principle of homogeneity of dimensions</strong>, only quantities of the same dimensions can be added, subtracted, or equated, so every term in a valid physical equation has the same dimensions.</p>",
+      "boardTip": "Include both ideas—adding/subtracting only same-dimension quantities and matching LHS and RHS dimensions—to secure the full mark.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2025,
+        "number": 22,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q005",
+      "marks": "3",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch01-t02"
+      ],
+      "question": "<p>Consider a simple pendulum, having a bob attached to a string, that oscillates under the action of the force of gravity. Suppose that the period of oscillation of the simple pendulum depends on its length ($l$), mass of the bob ($m$) and acceleration due to gravity ($g$). Derive the expression for its time period using method of dimensions.</p>",
+      "steps": [
+        "Assume $T \\propto l^a m^b g^c$, so $T = k\\, l^a m^b g^c$, where $k$ is a dimensionless constant.",
+        "Substitute dimensions: $[M^0 L^0 T^1] = [L]^a [M]^b [LT^{-2}]^c = [M^b L^{a+c} T^{-2c}]$.",
+        "Equate powers of $M$, $L$, and $T$: $b = 0$, $a + c = 0$, and $-2c = 1 \\Rightarrow c = -\\frac{1}{2}$, so $a = \\frac{1}{2}$.",
+        "Substitute $a, b, c$ back: $T = k\\, l^{1/2} m^0 g^{-1/2} = k\\sqrt{\\frac{l}{g}}$ (experiment gives $k = 2\\pi$)."
+      ],
+      "finalAnswer": "<p>With $a = \\frac{1}{2}, b = 0, c = -\\frac{1}{2}$:</p>$$T = k\\sqrt{\\frac{l}{g}}$$",
+      "boardTip": "Write $[M^0 L^0 T^1]$ explicitly on the left-hand side so that setting $b = 0$ (independence of bob mass) is immediately clear.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2025,
+        "number": 22,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q006",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>The dimensional formula for gravitational constant</p><ul><li>(a) $MLT^{-2}$</li><li>(b) $ML^2T^{-2}$</li><li>(c) $M^{-1}L^3T^{-2}$</li><li>(d) $M^{-1}L^2T^{-2}$</li></ul>",
+      "steps": [
+        "From Newton's law of gravitation, $F = \\frac{Gm_1 m_2}{r^2}$, rearrange for $G$: $G = \\frac{Fr^2}{m_1 m_2}$.",
+        "Substitute dimensions: $[G] = \\frac{[MLT^{-2}][L^2]}{[M][M]} = [M^{-1}L^3T^{-2}]$."
+      ],
+      "finalAnswer": "<p>(c) $M^{-1}L^3T^{-2}$</p>",
+      "boardTip": "Derive $[G]$ quickly from $F = Gm_1 m_2 / r^2$ instead of guessing the sign on $M$ and power of $L$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2024,
+        "number": 1,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q007",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Write two uses of dimensional analysis.</p>",
+      "steps": [
+        "1. To check the dimensional correctness (consistency) of a given physical equation using the principle of homogeneity.",
+        "2. To deduce (derive) the relation among physical quantities when their dependence is known (and to convert units from one system to another)."
+      ],
+      "finalAnswer": "<p>(i) To check the dimensional correctness of physical equations.<br>(ii) To derive relations connecting different physical quantities (also to convert units between systems).</p>",
+      "boardTip": "The March 2024 key awards $1 + 1$ marks for any two distinct uses; write them as two crisp numbered points.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2024,
+        "number": 8,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q008",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>State the number of significant figures in (i) $6.320\\ \\mathrm{J}$ (ii) $2370\\ \\mathrm{g}\\,\\mathrm{cm}^{-3}$.</p>",
+      "steps": [
+        "(i) In $6.320\\ \\mathrm{J}$, all non-zero digits ($6, 3, 2$) are significant and the trailing zero after the decimal point is also significant, giving $4$ significant figures.",
+        "(ii) In $2370\\ \\mathrm{g}\\,\\mathrm{cm}^{-3}$, there is no decimal point, so the trailing zero is not significant; only $2, 3, 7$ are significant, giving $3$ significant figures."
+      ],
+      "finalAnswer": "<p>(i) $4$ significant figures; (ii) $3$ significant figures.</p>",
+      "boardTip": "Remember the contrast: a trailing zero <em>after</em> a decimal point is significant, whereas a trailing zero in an integer without a decimal point is not.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2024,
+        "number": 9,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q009",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Which of the following is a fundamental quantity?</p><ul><li>(a) Volume</li><li>(b) Mass</li><li>(c) Density</li><li>(d) Pressure</li></ul>",
+      "steps": [
+        "Fundamental quantities are independent base quantities in the SI system; derived quantities are expressed in terms of base quantities.",
+        "Volume ($L^3$), density ($M/L^3$), and pressure ($F/A$) are derived, whereas mass is one of the seven SI base quantities."
+      ],
+      "finalAnswer": "<p>(b) Mass</p>",
+      "boardTip": "Identify mass immediately as one of the seven SI base quantities (kilogram).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 12,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q010",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Using the principle of homogeneity of dimensions check whether the equation $\\frac{1}{2}mv^2 = mgh$ is dimensionally correct.</p>",
+      "steps": [
+        "Dimensions of LHS: $\\left[\\frac{1}{2}mv^2\\right] = [M][LT^{-1}]^2 = [ML^2T^{-2}]$ (the numerical factor $\\frac{1}{2}$ is dimensionless).",
+        "Dimensions of RHS: $[mgh] = [M][LT^{-2}][L] = [ML^2T^{-2}]$.",
+        "Since $[\\text{LHS}] = [\\text{RHS}]$, the equation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Both sides have dimensions $[ML^2T^{-2}]$, so the equation is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "Show the dimensions of both LHS and RHS separately before concluding $[\\text{LHS}] = [\\text{RHS}]$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 13,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q011",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>There is a famous relation in physics which relates moving mass $m$ with rest mass $m_0$ and velocity $v$. A boy recalls the relation almost correctly as $m = \\frac{m_0}{(1 - v^2)^{1/2}}$ but forgets to put the velocity of light $c$ in the equation. Where is the correct position of $c$ in the above equation?</p>",
+      "steps": [
+        "By the principle of homogeneity, $m$ and $m_0$ have the same dimensions $[M]$, so the denominator $(1 - v^2)^{1/2}$ must be dimensionless.",
+        "In $(1 - v^2)$, $1$ is dimensionless while $v^2$ has dimensions $[L^2T^{-2}]$; they cannot be subtracted unless $v^2$ is divided by a quantity with dimensions $[L^2T^{-2}]$, namely $c^2$.",
+        "Placing $c^2$ beneath $v^2$ gives $\\frac{v^2}{c^2}$, which is dimensionless, restoring the exact relativistic mass equation."
+      ],
+      "finalAnswer": "<p>$c^2$ must divide $v^2$ in the denominator:</p>$$m = \\frac{m_0}{\\left(1 - \\frac{v^2}{c^2}\\right)^{1/2}}$$",
+      "boardTip": "A pure number like $1$ can only be combined with a dimensionless ratio, so $v^2$ must become $v^2/c^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 13,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q012",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>$1\\ \\text{Å}\\ (\\text{angstrom}) = \\text{________}$.</p><ul><li>(i) $10^{10}\\ \\mathrm{m}$</li><li>(ii) $10^{-15}\\ \\mathrm{m}$</li><li>(iii) $10^{15}\\ \\mathrm{m}$</li><li>(iv) $10^{-10}\\ \\mathrm{m}$</li></ul>",
+      "steps": [
+        "The angstrom ($\\text{Å}$) is a practical unit of small length used for atomic radii and optical wavelengths.",
+        "By definition, $1\\ \\text{Å} = 10^{-10}\\ \\mathrm{m}$ (whereas $1\\ \\text{fermi} = 10^{-15}\\ \\mathrm{m}$)."
+      ],
+      "finalAnswer": "<p>(iv) $10^{-10}\\ \\mathrm{m}$</p>",
+      "boardTip": "Do not confuse $1\\ \\text{Å} = 10^{-10}\\ \\mathrm{m}$ with $1\\ \\text{fm} = 10^{-15}\\ \\mathrm{m}$ or $1\\ \\mathrm{nm} = 10^{-9}\\ \\mathrm{m}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2023,
+        "number": 1,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q013",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>What do you mean by principle of homogeneity of dimensions?</p>",
+      "steps": [
+        "Physical quantities of different dimensions cannot be added, subtracted, or equated.",
+        "Therefore, every term appearing on both sides of a valid physical equation must possess the same dimensions ($[\\text{LHS}] = [\\text{RHS}]$)."
+      ],
+      "finalAnswer": "<p>The <strong>principle of homogeneity of dimensions</strong> states that only quantities with the same dimensions can be added, subtracted, or equated; every term in a correct physical equation has the same dimensions.</p>",
+      "boardTip": "Writing the dimensional condition $[\\text{LHS}] = [\\text{RHS}]$ alongside the verbal statement covers both marking schemes in the 2023 key.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2023,
+        "number": 22,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q014",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Using the principle of homogeneity of dimensions, check whether the following equation is dimensionally correct:</p>$$\\frac{1}{2}mv^2 = mgh$$",
+      "steps": [
+        "Write the dimensions of each quantity: $[m] = [M]$, $[v] = [LT^{-1}]$, $[g] = [LT^{-2}]$, $[h] = [L]$.",
+        "Left-hand side: $\\left[\\frac{1}{2}mv^2\\right] = [M][LT^{-1}]^2 = [ML^2T^{-2}]$.",
+        "Right-hand side: $[mgh] = [M][LT^{-2}][L] = [ML^2T^{-2}]$. Since $[\\text{LHS}] = [\\text{RHS}]$, the equation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Both sides have dimensions $[ML^2T^{-2}]$, so the equation is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "The 2023 key awards $\\frac{1}{2}$ mark each for the dimensions of $m, v, g, h$ or $1$ mark for matching $[ML^2T^{-2}]$ on both sides; show all four individually.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2023,
+        "number": 22,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q015",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>State the number of significant figures in the following:</p><ul><li>(i) $0.060607\\ \\mathrm{m}^2$</li><li>(ii) $6.0320\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$</li></ul>",
+      "steps": [
+        "(i) In $0.060607\\ \\mathrm{m}^2$, the leading zeros ($0.0$) are not significant, while the non-zero digits and zeros between them ($6, 0, 6, 0, 7$) are significant: $5$ significant figures.",
+        "(ii) In $6.0320\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$, the zeros between non-zero digits and the trailing zero after the decimal point are all significant ($6, 0, 3, 2, 0$): $5$ significant figures."
+      ],
+      "finalAnswer": "<p>(i) $5$; (ii) $5$.</p>",
+      "boardTip": "Leading zeros in numbers less than $1$ never count; trailing zeros after a decimal point always count.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2023,
+        "number": 22,
+        "part": "c",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q016",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>$1\\ \\text{Å} = \\text{________}\\ \\mathrm{m}$</p>",
+      "steps": [
+        "The angstrom ($\\text{Å}$) is a standard sub-nanometre unit of length used to express atomic dimensions and wavelengths of light.",
+        "One angstrom equals $10^{-10}\\ \\mathrm{m}$ ($= 0.1\\ \\mathrm{nm}$)."
+      ],
+      "finalAnswer": "<p>$1\\ \\text{Å} = 10^{-10}\\ \\mathrm{m}$</p>",
+      "boardTip": "Memorise the trio: $1\\ \\mu\\mathrm{m} = 10^{-6}\\ \\mathrm{m}$, $1\\ \\text{Å} = 10^{-10}\\ \\mathrm{m}$, and $1\\ \\text{fm} = 10^{-15}\\ \\mathrm{m}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 10,
+        "part": "",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q017",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>The restoring force developed in a spring extended by a length $x$ is $F = -kx$. The dimensional formula of $k$ is?</p>",
+      "steps": [
+        "Rearranging magnitude-wise gives $k = \\frac{F}{x}$.",
+        "Substitute $[F] = [MLT^{-2}]$ and $[x] = [L]$: $[k] = \\frac{[MLT^{-2}]}{[L]} = [MT^{-2}]$ (or $[M^1 L^0 T^{-2}]$)."
+      ],
+      "finalAnswer": "<p>$[MT^{-2}]$ (or $[M^1 L^0 T^{-2}]$)</p>",
+      "boardTip": "The minus sign shows direction only and has no dimensions; divide force by length.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2022,
+        "number": 2,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q018",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Check the dimensional correctness of the relation:</p>$$v = \\sqrt{\\frac{GM}{R}}$$<p>where $v$ is orbital velocity, $G$ is gravitational constant, $M$ is mass of Earth and $R$ is radius of Earth.</p>",
+      "steps": [
+        "Dimensions of LHS: $[v] = [LT^{-1}]$.",
+        "Using $[G] = [M^{-1}L^3T^{-2}]$, $[M] = [M]$, and $[R] = [L]$, find the RHS: $\\left[\\sqrt{\\frac{GM}{R}}\\right] = \\sqrt{\\frac{[M^{-1}L^3T^{-2}][M]}{[L]}} = \\sqrt{[L^2T^{-2}]} = [LT^{-1}]$.",
+        "Since $[\\text{LHS}] = [\\text{RHS}] = [LT^{-1}]$, the relation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Both sides have dimensions $[LT^{-1}]$, so the relation is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "State $[\\text{LHS}]$, $[\\text{RHS}]$, and the concluding comparison $[\\text{LHS}] = [\\text{RHS}]$ as three clean steps matching the $1+1+1$ marking scheme.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2022,
+        "number": 15,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q019",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Fill in the blanks in the table below:</p><table class=\"data-table\"><thead><tr><th>Quantity</th><th>SI Unit</th><th>Symbol of SI unit</th></tr></thead><tbody><tr><td>Time</td><td>second</td><td>…………</td></tr><tr><td>Electric current</td><td>…………</td><td>A</td></tr><tr><td>…………</td><td>steradian</td><td>sr</td></tr><tr><td>…………</td><td>mole</td><td>mol</td></tr></tbody></table>",
+      "steps": [
+        "Time has SI unit second, with symbol $\\mathrm{s}$.",
+        "Electric current has SI unit ampere, with symbol $\\mathrm{A}$.",
+        "Steradian ($\\mathrm{sr}$) is the supplementary SI unit of solid angle, and mole ($\\mathrm{mol}$) is the SI base unit of amount of substance."
+      ],
+      "finalAnswer": "<p>Time — second — <strong>s</strong>; Electric current — <strong>ampere</strong> — A; <strong>Solid angle</strong> — steradian — sr; <strong>Amount of substance</strong> — mole — mol.</p>",
+      "boardTip": "Distinguish the two supplementary SI units: plane angle is measured in radian ($\\mathrm{rad}$) and solid angle in steradian ($\\mathrm{sr}$).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 5,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q020",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch01-t02"
+      ],
+      "question": "<p>Centripetal force ($F$) depends on mass ($m$) of the object, its velocity ($v$) and radius ($R$) of the circle. Using the method of dimensions derive an equation for centripetal force.</p>",
+      "steps": [
+        "Let $F \\propto m^a v^b R^c$, i.e., $F = k\\, m^a v^b R^c$ where $k$ is a dimensionless constant.",
+        "Substitute dimensions: $[MLT^{-2}] = [M]^a [LT^{-1}]^b [L]^c = [M^a L^{b+c} T^{-b}]$.",
+        "Equate powers of $M$, $L$, and $T$: $a = 1$, $-b = -2 \\Rightarrow b = 2$, and $b + c = 1 \\Rightarrow c = 1 - 2 = -1$.",
+        "Hence $F = k\\, m^1 v^2 R^{-1} = k\\frac{mv^2}{R}$ (experimentally $k = 1$, so $F = \\frac{mv^2}{R}$)."
+      ],
+      "finalAnswer": "<p>$$F = k\\frac{mv^2}{R} \\quad (\\text{with } k = 1,\\ F = \\frac{mv^2}{R})$$</p>",
+      "boardTip": "Solve for $b$ from the $T$ exponent first before solving $b + c = 1$ so the sign $c = -1$ comes out cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 6,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q021",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Define plane angle.</p>",
+      "steps": [
+        "Consider an arc of length $\\mathrm{d}s$ (or $s$) on a circle of radius $r$.",
+        "Plane angle $\\mathrm{d}\\theta$ (or $\\theta$) is defined as the ratio of the length of the arc to the radius of the circle: $\\theta = \\frac{s}{r}$."
+      ],
+      "finalAnswer": "<p><strong>Plane angle</strong> is the ratio of the length of an arc of a circle to its radius ($\\theta = \\frac{s}{r}$); its SI unit is the radian ($\\mathrm{rad}$) and it is dimensionless.</p>",
+      "boardTip": "Write the ratio definition $\\theta = s/r$, state its SI unit radian ($\\mathrm{rad}$), and optionally sketch the arc-radius angle.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2021,
+        "number": 6,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q022",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Write the SI unit and dimensional formula of energy.</p>",
+      "steps": [
+        "Energy has the same unit and dimensions as work: $W = F \\cdot s$.",
+        "Its SI unit is the joule ($\\mathrm{J}$), equivalent to $\\mathrm{N}\\,\\mathrm{m}$ or $\\mathrm{kg}\\,\\mathrm{m}^2\\,\\mathrm{s}^{-2}$.",
+        "Its dimensional formula is $[E] = [MLT^{-2}][L] = [ML^2T^{-2}]$."
+      ],
+      "finalAnswer": "<p>SI unit: <strong>joule</strong> ($\\mathrm{J}$, or $\\mathrm{kg}\\,\\mathrm{m}^2\\,\\mathrm{s}^{-2}$); Dimensional formula: $[ML^2T^{-2}]$.</p>",
+      "boardTip": "Give both the SI unit ($1$ mark) and the dimensional formula ($1$ mark) clearly on separate lines.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2021,
+        "number": 11,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q023",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Fill in the blanks.</p><table class=\"data-table\"><thead><tr><th>Name of base quantity</th><th>Name of SI unit</th></tr></thead><tbody><tr><td>Length</td><td>metre</td></tr><tr><td>Mass</td><td>………</td></tr><tr><td>………</td><td>second</td></tr><tr><td>Electric current</td><td>………</td></tr><tr><td>Thermodynamic temperature</td><td>………</td></tr><tr><td>………</td><td>mole</td></tr><tr><td>………</td><td>candela</td></tr></tbody></table>",
+      "steps": [
+        "Recall the seven SI base quantities and their base units ($\\frac{1}{2}$ mark each for the six blanks).",
+        "Mass $\\to$ kilogram; Time $\\to$ second; Electric current $\\to$ ampere.",
+        "Thermodynamic temperature $\\to$ kelvin; Amount of substance $\\to$ mole; Luminous intensity $\\to$ candela."
+      ],
+      "finalAnswer": "<p>Mass — <strong>kilogram</strong>; <strong>Time</strong> — second; Electric current — <strong>ampere</strong>; Thermodynamic temperature — <strong>kelvin</strong>; <strong>Amount of substance</strong> — mole; <strong>Luminous intensity</strong> — candela.</p>",
+      "boardTip": "Write the full unit names in lowercase (kilogram, ampere, kelvin) as asked under “Name of SI unit”, not just symbols.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2021,
+        "number": 17,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q024",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>State the principle of Homogeneity of dimensions.</p>",
+      "steps": [
+        "Only physical quantities having the same dimensions can be added to or subtracted from one another.",
+        "Consequently, the dimensions of all terms on the left-hand side and right-hand side of a physically correct equation must be identical."
+      ],
+      "finalAnswer": "<p>The <strong>principle of homogeneity of dimensions</strong> states that only quantities with the same dimensions can be added, subtracted, or equated; every term in a physical relation has the same dimensions.</p>",
+      "boardTip": "State both the addition/subtraction rule and the equality of LHS and RHS dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2021,
+        "number": 36,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q025",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch01-t02"
+      ],
+      "question": "<p>A planet moves around the Sun in nearly circular orbits. Its period depends on radius ($r$) of the orbit, mass of the Sun ($M$) and gravitation constant ($G$). Derive the expression for its time period of the planet using method of dimensions.</p>",
+      "steps": [
+        "Assume $T = k\\, r^a M^b G^c$, where $k$ is a dimensionless constant.",
+        "Write dimensions using $[G] = [M^{-1}L^3T^{-2}]$: $[M^0 L^0 T^1] = [L]^a [M]^b [M^{-1}L^3T^{-2}]^c = [M^{b-c} L^{a+3c} T^{-2c}]$.",
+        "Equate powers: $-2c = 1 \\Rightarrow c = -\\frac{1}{2}$; $b - c = 0 \\Rightarrow b = c = -\\frac{1}{2}$; $a + 3c = 0 \\Rightarrow a = \\frac{3}{2}$.",
+        "Substitute into $T$: $T = k\\, r^{3/2} M^{-1/2} G^{-1/2} = k\\sqrt{\\frac{r^3}{GM}}$ (which is Kepler's third law, $k = 2\\pi$)."
+      ],
+      "finalAnswer": "<p>$$T = k\\sqrt{\\frac{r^3}{GM}}$$</p>",
+      "boardTip": "Check that $b - c = 0$ gives $b = c = -\\frac{1}{2}$ (negative half power of $M$, since $T^2 = \\frac{4\\pi^2 r^3}{GM}$).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2021,
+        "number": 36,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q026",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Write the unit and dimensional formula of gravitational constant.</p>",
+      "steps": [
+        "From Newton's law of universal gravitation, $F = \\frac{Gm_1 m_2}{r^2} \\Rightarrow G = \\frac{Fr^2}{m_1 m_2}$.",
+        "Substituting SI units gives $\\frac{\\mathrm{N}\\cdot\\mathrm{m}^2}{\\mathrm{kg}^2} = \\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$.",
+        "Substituting dimensions gives $[G] = \\frac{[MLT^{-2}][L^2]}{[M^2]} = [M^{-1}L^3T^{-2}]$."
+      ],
+      "finalAnswer": "<p>SI unit: $\\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$; Dimensional formula: $[M^{-1}L^3T^{-2}]$.</p>",
+      "boardTip": "Watch the negative exponent in $\\mathrm{kg}^{-2}$ because mass appears squared in the denominator.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2021,
+        "number": 40,
+        "part": "a",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q027",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>Light year is the unit of _______.</p><ul><li>(a) time</li><li>(b) distance</li><li>(c) velocity</li></ul>",
+      "steps": [
+        "A light year is defined as the distance travelled by light in vacuum in one year.",
+        "$1\\text{ light year} = c \\times 1\\text{ year} = (3 \\times 10^8\\ \\mathrm{m}\\,\\mathrm{s}^{-1}) \\times (3.156 \\times 10^7\\ \\mathrm{s}) \\approx 9.46 \\times 10^{15}\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>(b) distance ($1\\text{ ly} \\approx 9.46 \\times 10^{15}\\ \\mathrm{m}$)</p>",
+      "boardTip": "Despite the word “year”, a light year always measures astronomical distance, not time.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "curated",
+        "year": 0,
+        "number": 9,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q028",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Unit</th><th>Value / Description</th></tr></thead><tbody><tr><td>Light year</td><td>Average distance of the sun from the earth</td></tr><tr><td>Angstrom</td><td>$10^{-15}\\ \\mathrm{m}$</td></tr><tr><td>Astronomical unit</td><td>Distance travelled by light in one year with a velocity $3 \\times 10^8\\ \\mathrm{m/s}$</td></tr><tr><td>Fermi</td><td>Average distance of the moon from the earth</td></tr><tr><td></td><td>$10^{-10}\\ \\mathrm{m}$</td></tr></tbody></table>",
+      "steps": [
+        "Light year is the distance travelled by light in one year with a velocity $3 \\times 10^8\\ \\mathrm{m/s}$ ($\\approx 9.46 \\times 10^{15}\\ \\mathrm{m}$).",
+        "Angstrom ($1\\ \\text{Å}$) equals $10^{-10}\\ \\mathrm{m}$.",
+        "Astronomical unit ($1\\ \\text{AU}$) is the average distance of the sun from the earth ($\\approx 1.496 \\times 10^{11}\\ \\mathrm{m}$).",
+        "Fermi ($1\\ \\text{fm}$) equals $10^{-15}\\ \\mathrm{m}$ (the distractor “Average distance of the moon from the earth” is left unmatched)."
+      ],
+      "finalAnswer": "<p>Light year $\\to$ Distance travelled by light in one year with a velocity $3 \\times 10^8\\ \\mathrm{m/s}$; Angstrom $\\to 10^{-10}\\ \\mathrm{m}$; Astronomical unit $\\to$ Average distance of the sun from the earth; Fermi $\\to 10^{-15}\\ \\mathrm{m}$.</p>",
+      "boardTip": "Notice there are five entries in the right column for four units—ignore the moon-distance distractor.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q029",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>The correctness of an equation can be checked using the principle of homogeneity in dimensions. State the principle of homogeneity.</p>",
+      "steps": [
+        "Only physical quantities having the same dimensions can be added, subtracted, or equated.",
+        "Hence, every term on both sides of a dimensionally correct equation must have the same dimensions."
+      ],
+      "finalAnswer": "<p>The <strong>principle of homogeneity of dimensions</strong> states that only quantities of the same dimensions can be added, subtracted, or equated; every term in a valid equation has identical dimensions.</p>",
+      "boardTip": "Keep the statement concise and include the keyword “same dimensions”.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q030",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Using the principle of homogeneity in dimensions, check whether the equation $x = ut + \\frac{1}{2}at^2$ is dimensionally correct.</p>",
+      "steps": [
+        "Find the dimensions of each term separately: $[x] = [L]$.",
+        "Second term: $[ut] = [LT^{-1}][T] = [L]$.",
+        "Third term: $\\left[\\frac{1}{2}at^2\\right] = [LT^{-2}][T^2] = [L]$. Since every term has dimensions $[L]$, the equation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Each term ($x$, $ut$, and $\\frac{1}{2}at^2$) has dimensions $[L]$, so the equation is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "Evaluate all three terms separately rather than only LHS and one RHS term.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q031",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>The volume of water flowing out through a pipe in a given time is $V = KA^2ut$, where $A$ is the area of cross-section of the pipe, $u$ is the speed of flow, $t$ is the time and $K$ is a dimensionless constant. Name the principle that can be used to check the dimensional correctness of this equation.</p>",
+      "steps": [
+        "Testing whether the dimensions of both sides of a physical equation match relies on comparing the dimensions of every term.",
+        "This principle is the principle of homogeneity of dimensions."
+      ],
+      "finalAnswer": "<p>Principle of homogeneity of dimensions.</p>",
+      "boardTip": "When a question asks only to “Name the principle”, writing the exact name earns the full $1$ mark.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q032",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>The volume of water flowing out through a pipe in a given time is $V = KA^2ut$, where $A$ is the area of cross-section of the pipe, $u$ is the speed of flow, $t$ is the time and $K$ is a dimensionless constant. Check the correctness of the equation.</p>",
+      "steps": [
+        "Dimensions of LHS (volume): $[V] = [L^3]$.",
+        "Dimensions of RHS: $[KA^2ut] = [L^2]^2 [LT^{-1}][T] = [L^4][L] = [L^5]$ (since $K$ is dimensionless).",
+        "Since $[\\text{LHS}] = [L^3] \\neq [L^5] = [\\text{RHS}]$, the equation is dimensionally incorrect."
+      ],
+      "finalAnswer": "<p>$[\\text{LHS}] = [L^3]$ while $[\\text{RHS}] = [L^5]$; since $[\\text{LHS}] \\neq [\\text{RHS}]$, the equation is <strong>not correct</strong>.</p>",
+      "boardTip": "List the dimensions of $V$, $A$, $u$, and $t$ explicitly before multiplying; the correct formula has $A$ (not $A^2$), i.e., $V = Aut$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q033",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>The centripetal force on a body of mass $m$ and velocity $v$ moving in a circular orbit of radius $r$ is given by $\\frac{mv^2}{r}$. Write the dimensional formula of force.</p>",
+      "steps": [
+        "Force is mass times acceleration (or from $\\frac{mv^2}{r}$): $[F] = \\frac{[M][LT^{-1}]^2}{[L]}$.",
+        "Simplifying powers gives $[F] = [MLT^{-2}]$."
+      ],
+      "finalAnswer": "<p>$[MLT^{-2}]$ (or $[M^1 L^1 T^{-2}]$)</p>",
+      "boardTip": "Either $F = ma$ or $mv^2/r$ immediately yields $[MLT^{-2}]$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q034",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>The centripetal force on a body of mass $m$ and velocity $v$ moving in a circular orbit of radius $r$ is given by $F = \\frac{mv^2}{r}$. Using the formula of centripetal force write an equation to find percentage error in centripetal force.</p>",
+      "steps": [
+        "For a product/quotient $F = m^1 v^2 r^{-1}$, maximum fractional error is the sum of relative errors weighted by the absolute values of their exponents: $\\frac{\\Delta F}{F} = \\frac{\\Delta m}{m} + 2\\frac{\\Delta v}{v} + \\frac{\\Delta r}{r}$.",
+        "Multiply throughout by $100\\%$ to express the equation in percentage error form."
+      ],
+      "finalAnswer": "<p>$$\\frac{\\Delta F}{F} \\times 100\\% = \\left(\\frac{\\Delta m}{m} + 2\\frac{\\Delta v}{v} + \\frac{\\Delta r}{r}\\right) \\times 100\\%$$</p>",
+      "boardTip": "Errors always add even for quantities in the denominator—never subtract $\\frac{\\Delta r}{r}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q035",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>The correctness of equation can be checked using the principle of homogeneity in dimensions. State the principle of homogeneity.</p>",
+      "steps": [
+        "Only physical quantities with the same dimensions can be added, subtracted, or equated.",
+        "Hence, every term in a dimensionally valid physical equation must have the same dimensions."
+      ],
+      "finalAnswer": "<p>If a physical equation is correct, every term on both sides must have the same dimensions.</p>",
+      "boardTip": "Mention that quantities of different dimensions cannot be added or subtracted.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q036",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Using the principle of homogeneity in dimensions, check whether the equation $f = 2\\pi\\sqrt{\\frac{l}{g}}$ is dimensionally correct, where $f$ is frequency, $l$ is length and $g$ is acceleration due to gravity.</p>",
+      "steps": [
+        "Dimensions of LHS (frequency): $[f] = [T^{-1}]$.",
+        "Dimensions of RHS: $\\left[2\\pi\\sqrt{\\frac{l}{g}}\\right] = \\sqrt{\\frac{[L]}{[LT^{-2}]}} = \\sqrt{[T^2]} = [T^1]$.",
+        "Since $[\\text{LHS}] = [T^{-1}] \\neq [T^1] = [\\text{RHS}]$, the given equation is dimensionally incorrect."
+      ],
+      "finalAnswer": "<p>$[\\text{LHS}] = [T^{-1}]$ while $[\\text{RHS}] = [T]$, so the equation is <strong>dimensionally wrong</strong>.</p>",
+      "boardTip": "Do not confuse frequency $f$ ($[T^{-1}]$) with time period $T$ ($[T]$); the correct formula for frequency is $f = \\frac{1}{2\\pi}\\sqrt{g/l}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q037",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>The velocity $V$ of a particle depends on time $t$ as $V = At^2 + Bt$. Find the dimensions and units of $A$ and $B$.</p>",
+      "steps": [
+        "By the principle of homogeneity, $[At^2] = [V] = [LT^{-1}]$ and $[Bt] = [V] = [LT^{-1}]$.",
+        "For $A$: $[A] = \\frac{[LT^{-1}]}{[T^2]} = [LT^{-3}]$, so its SI unit is $\\mathrm{m}\\,\\mathrm{s}^{-3}$.",
+        "For $B$: $[B] = \\frac{[LT^{-1}]}{[T]} = [LT^{-2}]$, so its SI unit is $\\mathrm{m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "<p>For $A$: dimensions $[LT^{-3}]$, SI unit $\\mathrm{m}\\,\\mathrm{s}^{-3}$.<br>For $B$: dimensions $[LT^{-2}]$, SI unit $\\mathrm{m}\\,\\mathrm{s}^{-2}$.</p>",
+      "boardTip": "Notice the question asks for both dimensions and units of each constant—state both clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q038",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>The lengths of two bodies measured by a meter scale are $l_1 = (20 \\pm 0.5)\\ \\mathrm{cm}$ and $l_2 = (15 \\pm 0.2)\\ \\mathrm{cm}$. Calculate the sum of these lengths.</p>",
+      "steps": [
+        "Add the mean values: $l = l_1 + l_2 = 20 + 15 = 35\\ \\mathrm{cm}$.",
+        "Add the absolute errors: $\\Delta l = \\Delta l_1 + \\Delta l_2 = 0.5 + 0.2 = 0.7\\ \\mathrm{cm}$."
+      ],
+      "finalAnswer": "<p>Sum $= (35 \\pm 0.7)\\ \\mathrm{cm}$</p>",
+      "boardTip": "In addition, both the nominal values and the absolute errors are added directly.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2019,
+        "number": 6,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q039",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>The lengths of two bodies measured by a meter scale are $l_1 = (20 \\pm 0.5)\\ \\mathrm{cm}$ and $l_2 = (15 \\pm 0.2)\\ \\mathrm{cm}$. Calculate the difference between the lengths.</p>",
+      "steps": [
+        "Subtract the mean values: $l = l_1 - l_2 = 20 - 15 = 5\\ \\mathrm{cm}$.",
+        "For maximum absolute error in a difference, absolute errors always add: $\\Delta l = \\Delta l_1 + \\Delta l_2 = 0.5 + 0.2 = 0.7\\ \\mathrm{cm}$."
+      ],
+      "finalAnswer": "<p>Difference $= (5 \\pm 0.7)\\ \\mathrm{cm}$</p>",
+      "boardTip": "Never subtract the errors when subtracting two measurements; $\\Delta(l_1 - l_2) = \\Delta l_1 + \\Delta l_2 = 0.7\\ \\mathrm{cm}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2019,
+        "number": 6,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q040",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>“Velocity cannot be added to temperature.” This is in accordance with which law of physics?</p>",
+      "steps": [
+        "Velocity has dimensions $[LT^{-1}]$ while temperature has dimension $[\\Theta]$ (or $[K]$).",
+        "Because their dimensions differ, they cannot be added; this follows from the principle of homogeneity of dimensions."
+      ],
+      "finalAnswer": "<p>Principle of homogeneity of dimensions.</p>",
+      "boardTip": "Any statement saying unlike physical quantities cannot be added or subtracted maps directly to the principle of homogeneity of dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q041",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Check the dimensional correctness of the equation $PV = F \\cdot x$, where $P$ is the pressure, $V$ is volume, $F$ is force and $x$ is displacement.</p>",
+      "steps": [
+        "Dimensions of LHS: $[PV] = \\frac{[F]}{[A]}[V] = [ML^{-1}T^{-2}][L^3] = [ML^2T^{-2}]$.",
+        "Dimensions of RHS: $[F \\cdot x] = [MLT^{-2}][L] = [ML^2T^{-2}]$.",
+        "Since $[\\text{LHS}] = [\\text{RHS}]$, the equation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Both $[PV]$ and $[Fx]$ equal $[ML^2T^{-2}]$, so the equation is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "Show $[PV] = [ML^2T^{-2}]$ and $[Fx] = [ML^2T^{-2}]$ explicitly to earn full method marks.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q042",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch01-t02"
+      ],
+      "question": "<p>The centripetal force depends on the mass of the body, velocity, and radius of a circular path. Find the expression for the centripetal force acting on the body using the principle of dimensional analysis. (Take constant $k = 1$)</p>",
+      "steps": [
+        "Write $F = k\\, m^a v^b r^c$, with $k = 1$.",
+        "Substitute dimensions: $[MLT^{-2}] = [M]^a [LT^{-1}]^b [L]^c = [M^a L^{b+c} T^{-b}]$.",
+        "Compare exponents: $a = 1$, $-b = -2 \\Rightarrow b = 2$, and $b + c = 1 \\Rightarrow c = -1$.",
+        "Substitute $a, b, c$ and $k = 1$: $F = m^1 v^2 r^{-1} = \\frac{mv^2}{r}$."
+      ],
+      "finalAnswer": "<p>$$F = \\frac{mv^2}{r}$$</p>",
+      "boardTip": "Since the prompt explicitly specifies $k = 1$, substitute $k = 1$ at the end so the final formula reads $F = mv^2/r$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 8,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q043",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch01-t09"
+      ],
+      "question": "<p>When the planet Jupiter is at a distance of $824.7\\text{ million kilometres}$ from the Earth, its angular diameter is measured to be $35.72''$ of an arc. Calculate the diameter of Jupiter.</p>",
+      "steps": [
+        "Convert distance to metres: $D = 824.7 \\times 10^6\\ \\mathrm{km} = 8.247 \\times 10^{11}\\ \\mathrm{m}$.",
+        "Convert angular diameter from arcseconds to radians: $\\theta = 35.72'' = 35.72 \\times \\frac{\\pi}{180 \\times 3600}\\ \\mathrm{rad} = 1.7318 \\times 10^{-4}\\ \\mathrm{rad}$ (or using $1'' = 4.85 \\times 10^{-6}\\ \\mathrm{rad}$, $\\theta = 1.7324 \\times 10^{-4}\\ \\mathrm{rad}$).",
+        "Calculate diameter $d = D\\theta = (8.247 \\times 10^{11}\\ \\mathrm{m})(1.7318 \\times 10^{-4}\\ \\mathrm{rad}) = 1.428 \\times 10^8\\ \\mathrm{m} = 1.428 \\times 10^5\\ \\mathrm{km}$ (or $1.429 \\times 10^5\\ \\mathrm{km}$ with $4.85 \\times 10^{-6}\\ \\mathrm{rad/arcsec}$)."
+      ],
+      "finalAnswer": "<p>Diameter of Jupiter $d \\approx 1.428 \\times 10^8\\ \\mathrm{m} = 1.428 \\times 10^5\\ \\mathrm{km}$ ($1.429 \\times 10^5\\ \\mathrm{km}$ using $1'' = 4.85 \\times 10^{-6}\\ \\mathrm{rad}$).</p>",
+      "boardTip": "Always convert the angular diameter from arcseconds ($''$) to radians before applying $d = D\\theta$, and match the $4$ significant figures of the given data.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 8,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q044",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Select a TRUE statement from the following:</p><ul><li>(a) A year and light year have the same dimensions.</li><li>(b) The intensity of the gravitational field has the same dimensions as that of acceleration.</li><li>(c) One angstrom is the mean distance between sun and earth.</li><li>(d) Parsec is a unit of time.</li></ul>",
+      "steps": [
+        "Gravitational field intensity is gravitational force per unit mass ($g = F/m$), which has dimensions $\\frac{[MLT^{-2}]}{[M]} = [LT^{-2}]$—the same as acceleration.",
+        "Statements (a), (c), and (d) are false: a light year and a parsec are units of length (distance), while one astronomical unit—not one angstrom—is the mean Sun–Earth distance."
+      ],
+      "finalAnswer": "<p>(b) The intensity of the gravitational field has the same dimensions as that of acceleration.</p>",
+      "boardTip": "Recall that gravitational field intensity $E_g = F/m$ is numerically and dimensionally identical to acceleration due to gravity $g$ ($[LT^{-2}]$).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2018,
+        "number": 9,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q045",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>“The accuracy in measurement depends on the limit or the resolution of the measuring instrument”. State whether the above statement is TRUE or FALSE.</p>",
+      "steps": [
+        "In NCERT measurement theory, <strong>precision</strong> tells us to what resolution or limit the quantity is measured by the instrument, whereas <strong>accuracy</strong> measures how close the measured value is to the true value (which depends on systematic errors as well).",
+        "Strictly speaking the statement is <strong>FALSE</strong> (it describes precision), though a smaller limit of resolution also permits higher accuracy when systematic errors are absent (the March 2018 DHSE answer key accepted either True or False)."
+      ],
+      "finalAnswer": "<p><strong>FALSE</strong> (limit/resolution determines <em>precision</em>, whereas accuracy is closeness to the true value; note that the March 2018 key accepted either True or False).</p>",
+      "boardTip": "Distinguish accuracy (closeness to true value) from precision (instrument resolution/least count); for Kerala board exams, stating False with the precision explanation is the textbook-accurate answer.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2018,
+        "number": 10,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q046",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>A physical quantity $P$ is related to four observables $a$, $b$, $c$ and $d$ as $P = \\frac{a^3 b^2}{\\sqrt{cd}}$. The percentage errors in measurements of $a$, $b$, $c$, and $d$ are $1\\%$, $3\\%$, $2\\%$, and $3\\%$ respectively. What is the percentage error in the measurement of $P$?</p>",
+      "steps": [
+        "For $P = \\frac{a^3 b^2}{\\sqrt{cd}} = a^3 b^2 c^{-1/2} d^{-1/2}$ (with the radical spanning both $c$ and $d$), the percentage error is $\\frac{\\Delta P}{P} \\times 100\\% = 3\\frac{\\Delta a}{a}\\% + 2\\frac{\\Delta b}{b}\\% + \\frac{1}{2}\\frac{\\Delta c}{c}\\% + \\frac{1}{2}\\frac{\\Delta d}{d}\\%$.",
+        "Substitute the given percentage errors: $3(1\\%) + 2(3\\%) + \\frac{1}{2}(2\\%) + \\frac{1}{2}(3\\%) = 3\\% + 6\\% + 1\\% + 1.5\\% = 11.5\\%$.",
+        "(Note: In the original March 2018 question paper where the expression was $\\frac{a^3 b^2}{\\sqrt{c}\\,d}$ with $d$ outside the radical, the sum is $3(1\\%) + 2(3\\%) + \\frac{1}{2}(2\\%) + 1(3\\%) = 13\\%$; the March 2018 DHSE key awarded full $3$ marks for both $13\\%$ and $11.5\\%$.)"
+      ],
+      "finalAnswer": "<p>$11.5\\%$ for $P = \\frac{a^3 b^2}{\\sqrt{cd}}$ (or $13\\%$ for $P = \\frac{a^3 b^2}{\\sqrt{c}\\,d}$).</p>",
+      "boardTip": "Check carefully whether $d$ lies inside the square root ($\\frac{1}{2}$ power) or outside ($1$ power), and add all percentage contributions—never subtract denominator terms.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2018,
+        "number": 10,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q047",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>The nature of a physical quantity is described by its dimensions. Check the correctness of the equation $v = v_0 + at$, by the method of dimensional analysis.</p>",
+      "steps": [
+        "Write the dimensions of each term: LHS $[v] = [LT^{-1}]$.",
+        "On the RHS: $[v_0] = [LT^{-1}]$ and $[at] = [LT^{-2}][T] = [LT^{-1}]$.",
+        "Since every term has identical dimensions $[LT^{-1}]$, the equation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Every term has dimensions $[LT^{-1}]$, so $v = v_0 + at$ is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "Check both terms on the right ($v_0$ and $at$) individually against $v$ to satisfy the principle of homogeneity.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 11,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q048",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Besides the seven base units, there are two more units in SI. The unit of solid angle is ……</p><ul><li>(i) radian</li><li>(ii) steradian</li><li>(iii) degree</li><li>(iv) candela</li></ul>",
+      "steps": [
+        "The two supplementary units in the SI system are radian (for plane angle) and steradian (for solid angle).",
+        "Hence the unit of solid angle is steradian ($\\mathrm{sr}$)."
+      ],
+      "finalAnswer": "<p>(ii) steradian</p>",
+      "boardTip": "Pair the two supplementary units together: plane angle $\\to$ radian, solid angle $\\to$ steradian.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 11,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q049",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Which one of the following is a dimensional constant?</p><ul><li>(i) Relative error of a measurement</li><li>(ii) Relative density</li><li>(iii) Gravitational constant</li><li>(iv) Strain</li></ul>",
+      "steps": [
+        "A dimensional constant is a physical constant that has non-zero dimensions.",
+        "Relative error, relative density, and strain are pure ratios and therefore dimensionless, whereas the universal gravitational constant $G$ has dimensions $[M^{-1}L^3T^{-2}]$."
+      ],
+      "finalAnswer": "<p>(iii) Gravitational constant</p>",
+      "boardTip": "Any quantity starting with “relative” or “strain” is a dimensionless ratio of like quantities; universal constants like $G$, $h$, and $R$ carry dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 11,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q050",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch01-t09"
+      ],
+      "question": "<p>The figure below shows the ‘parallax method’ to measure the distance $D$ of a planet $S$ from the earth. Mark the parallax angle $\\theta$ in the figure. Explain how the distance $D$ can be measured.</p>",
+      "steps": [
+        "In the triangle $SAB$, the parallax angle (parallactic angle) $\\theta$ is the angle $\\angle ASB$ subtended at the planet $S$ by the baseline $AB = b$ on the Earth.",
+        "Since $b \\ll D$, the baseline $AB$ may be treated as a circular arc of radius $D$ centred at $S$, so $\\theta = \\frac{b}{D}$ (with $\\theta$ in radians).",
+        "Measuring the baseline $b$ and the parallax angle $\\theta$ simultaneously from $A$ and $B$ gives the distance $D = \\frac{b}{\\theta}$."
+      ],
+      "finalAnswer": "<p>The parallax angle $\\theta$ is $\\angle ASB$ at the vertex $S$, and the distance is given by $$D = \\frac{b}{\\theta}$$ (with $\\theta$ in radians).</p>",
+      "boardTip": "Redraw the triangle in the exam and clearly label $\\theta = \\angle ASB$ at the planet $S$ (not at $A$ or $B$) for the first mark, and state $D = b/\\theta$ for the second.",
+      "figures": [
+        {
+          "src": "assets/figures/ch01-imp2016-q12-parallax.png",
+          "placement": "question",
+          "alt": "Parallax triangle with planet S at apex, two Earth observation points A and B separated by baseline b, and distance D along sides SA and SB.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2017,
+        "number": 12,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q051",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Check whether the equation $mv^2 = mgh$ is dimensionally consistent. Based on the above equation, justify the following statement: “A dimensionally correct equation need not be actually an exact equation.”</p>",
+      "steps": [
+        "Dimensions of LHS: $[mv^2] = [M][LT^{-1}]^2 = [ML^2T^{-2}]$.",
+        "Dimensions of RHS: $[mgh] = [M][LT^{-2}][L] = [ML^2T^{-2}]$. Thus $[\\text{LHS}] = [\\text{RHS}]$, so $mv^2 = mgh$ is dimensionally consistent.",
+        "However, the physically exact energy-conservation equation is $\\frac{1}{2}mv^2 = mgh$. Because dimensional analysis cannot determine dimensionless numerical factors like $\\frac{1}{2}$, a dimensionally correct equation need not be physically exact."
+      ],
+      "finalAnswer": "<p>Both sides have dimensions $[ML^2T^{-2}]$, so $mv^2 = mgh$ is dimensionally consistent; yet it is physically inexact (missing the factor $\\frac{1}{2}$), proving that dimensional correctness does not guarantee an exact physical equation.</p>",
+      "boardTip": "Write the dimensions of $m, v, g, h$ first, show $[ML^2T^{-2}] = [ML^2T^{-2}]$, and explicitly cite the missing dimensionless factor $\\frac{1}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2017,
+        "number": 12,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q052",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>Length of a sheet is $17.3 \\pm 0.3\\ \\mathrm{cm}$ and breadth is $3.12 \\pm 0.08\\ \\mathrm{cm}$. Calculate the percentage error in the area.</p>",
+      "steps": [
+        "Area of the rectangular sheet is $A = l \\times b$, so the maximum fractional error is $\\frac{\\Delta A}{A} = \\frac{\\Delta l}{l} + \\frac{\\Delta b}{b}$.",
+        "Compute each percentage error: $\\frac{\\Delta l}{l} \\times 100\\% = \\frac{0.3}{17.3} \\times 100\\% \\approx 1.734\\%$, and $\\frac{\\Delta b}{b} \\times 100\\% = \\frac{0.08}{3.12} \\times 100\\% \\approx 2.564\\%$.",
+        "Add them: $\\frac{\\Delta A}{A} \\times 100\\% = 1.734\\% + 2.564\\% = 4.298\\% \\approx 4.3\\%$."
+      ],
+      "finalAnswer": "<p>Percentage error in area $\\approx 4.3\\%$ ($4.30\\%$).</p>",
+      "boardTip": "In multiplication ($A = lb$), add relative (fractional) errors—never add the raw absolute errors $0.3 + 0.08$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 13,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q053",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Using the principle of homogeneity of equations, check whether the equation is correct:</p>$$T = 2\\pi\\sqrt{\\frac{g}{l}}$$<p>where $T \\to \\text{time}$, $g \\to \\text{acceleration}$, $l \\to \\text{length}$.</p>",
+      "steps": [
+        "Dimensions of LHS: $[T] = [M^0 L^0 T^1]$.",
+        "Dimensions of RHS: $\\left[2\\pi\\sqrt{\\frac{g}{l}}\\right] = \\sqrt{\\frac{[LT^{-2}]}{[L]}} = \\sqrt{[T^{-2}]} = [T^{-1}]$.",
+        "Since $[\\text{LHS}] = [T] \\neq [T^{-1}] = [\\text{RHS}]$, the equation is dimensionally incorrect."
+      ],
+      "finalAnswer": "<p>$[\\text{LHS}] = [T]$ while $[\\text{RHS}] = [T^{-1}]$; hence the equation is <strong>incorrect</strong>.</p>",
+      "boardTip": "Notice that $g/l$ is inverted inside the square root; the correct pendulum formula is $T = 2\\pi\\sqrt{l/g}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 13,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q054",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>The error in the measurement of radius of a circle is $0.6\\%$. Find the percentage error in the calculation of the area of the circle.</p>",
+      "steps": [
+        "Area of a circle is $A = \\pi r^2$, where $\\pi$ is an exact constant.",
+        "The percentage error in $A$ is $\\frac{\\Delta A}{A} \\times 100\\% = 2\\left(\\frac{\\Delta r}{r} \\times 100\\%\\right)$.",
+        "Substitute $\\frac{\\Delta r}{r} \\times 100\\% = 0.6\\%$: percentage error in area $= 2 \\times 0.6\\% = 1.2\\%$."
+      ],
+      "finalAnswer": "<p>$1.2\\%$</p>",
+      "boardTip": "Bring down the power $2$ from $r^2$ as a multiplier: $2 \\times 0.6\\% = 1.2\\%$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2016,
+        "number": 14,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q055",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Name the principle used to check the correctness of an equation.</p>",
+      "steps": [
+        "Dimensional consistency of every term in a physical equation is tested by comparing their dimensions.",
+        "This rule is called the principle of homogeneity of dimensions."
+      ],
+      "finalAnswer": "<p>Principle of homogeneity of dimensions.</p>",
+      "boardTip": "State the full phrase “Principle of homogeneity of dimensions”.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2016,
+        "number": 14,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q056",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>What is the number of significant figures in $0.00820\\ \\mathrm{J}$?</p>",
+      "steps": [
+        "The three leading zeros ($0.00$) merely locate the decimal point and are not significant.",
+        "The non-zero digits $8, 2$ and the trailing zero after $2$ (after the decimal point) are significant: $3$ significant figures."
+      ],
+      "finalAnswer": "<p>$3$ significant figures.</p>",
+      "boardTip": "Leading zeros to the left of the first non-zero digit never count, while trailing zeros to the right of a non-zero digit after a decimal point always count.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2016,
+        "number": 14,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q057",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>The correctness of equations can be checked using the principle of homogeneity. State the principle of homogeneity.</p>",
+      "steps": [
+        "Only physical quantities with the same dimensions can be added, subtracted, or equated.",
+        "Therefore, every term on both sides of a valid physical equation has the same dimensions."
+      ],
+      "finalAnswer": "<p>Only quantities of the same dimensions can be added, subtracted, or equated; every term in a correct physical equation has identical dimensions.</p>",
+      "boardTip": "Keep the definition crisp and explicitly state that all terms in an equation share the same dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 15,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q058",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Using the principle of homogeneity, check whether the following equation is dimensionally correct:</p>$$\\frac{1}{2}mv^2 = mgh$$<p>where $m$ is the mass of the body, $v$ is its velocity, $g$ is the acceleration due to gravity and $h$ is the height.</p>",
+      "steps": [
+        "Dimensions of LHS: $\\left[\\frac{1}{2}mv^2\\right] = [M][LT^{-1}]^2 = [ML^2T^{-2}]$.",
+        "Dimensions of RHS: $[mgh] = [M][LT^{-2}][L] = [ML^2T^{-2}]$.",
+        "Since $[\\text{LHS}] = [\\text{RHS}]$, the equation is dimensionally correct."
+      ],
+      "finalAnswer": "<p>Both sides have dimensions $[ML^2T^{-2}]$, so the equation is <strong>dimensionally correct</strong>.</p>",
+      "boardTip": "Remember that the numerical coefficient $\\frac{1}{2}$ is dimensionless and does not enter the dimensional formula.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 15,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q059",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>If percentage errors of measurement in velocity and mass are $2\\%$ and $4\\%$ respectively, what is the percentage error in kinetic energy?</p>",
+      "steps": [
+        "Kinetic energy is $K = \\frac{1}{2}mv^2$, so $\\frac{\\Delta K}{K} \\times 100\\% = \\frac{\\Delta m}{m} \\times 100\\% + 2\\left(\\frac{\\Delta v}{v} \\times 100\\%\\right)$.",
+        "Carefully match each quantity to its given error: $\\frac{\\Delta v}{v}\\% = 2\\%$ and $\\frac{\\Delta m}{m}\\% = 4\\%$.",
+        "Hence percentage error in $K = 4\\% + 2(2\\%) = 4\\% + 4\\% = 8\\%$."
+      ],
+      "finalAnswer": "<p>$8\\%$</p>",
+      "boardTip": "Read the order carefully: the question lists <em>velocity</em> ($2\\%$) first and <em>mass</em> ($4\\%$) second—do not swap them into $2 + 2(4) = 10\\%$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 15,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q060",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch01-t09"
+      ],
+      "question": "<p>Suggest a method to measure the diameter of the Moon.</p>",
+      "steps": [
+        "The diameter of a distant astronomical body such as the Moon is measured by the <strong>parallax method</strong> (specifically, the angular-diameter method).",
+        "By measuring the angular diameter $\\theta$ (in radians) subtended by the Moon at the observer and knowing the Earth–Moon distance $D$, the diameter is $d = D\\theta$."
+      ],
+      "finalAnswer": "<p><strong>Parallax method</strong> (angular diameter method, using $d = D\\theta$).</p>",
+      "boardTip": "Naming “Parallax method” (and optionally writing $d = D\\theta$) gives the full $1$ mark.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q061",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>Length, breadth and thickness of a block is measured using Vernier callipers. The percentage errors in the measurements are $2\\%$, $1\\%$ and $3\\%$ respectively. Estimate the percentage error in its volume.</p>",
+      "steps": [
+        "Volume of the rectangular block is $V = l \\times b \\times t$.",
+        "The maximum percentage error is the sum of the individual percentage errors: $\\frac{\\Delta V}{V} \\times 100\\% = 2\\% + 1\\% + 3\\% = 6\\%$."
+      ],
+      "finalAnswer": "<p>$6\\%$</p>",
+      "boardTip": "Since all three dimensions have exponent $1$ in $V = lbt$, simply add the three percentage errors.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q062",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>A physical quantity is given by $h = \\frac{Fv^2}{L}$, where $F$ is the force, $v$ is the velocity and $L$ is the angular momentum. Find the dimensions of $h$.</p>",
+      "steps": [
+        "Write dimensions of each quantity: $[F] = [MLT^{-2}]$, $[v] = [LT^{-1}]$, and angular momentum $[L] = [rp] = [L][MLT^{-1}] = [ML^2T^{-1}]$.",
+        "Substitute into $h = \\frac{Fv^2}{L}$: $[h] = \\frac{[MLT^{-2}][LT^{-1}]^2}{[ML^2T^{-1}]} = \\frac{[ML^3T^{-4}]}{[ML^2T^{-1}]}$.",
+        "Cancel powers of $M$, $L$, and $T$: $[h] = [M^{1-1} L^{3-2} T^{-4-(-1)}] = [M^0 L^1 T^{-3}]$ (or $[LT^{-3}]$)."
+      ],
+      "finalAnswer": "<p>$[h] = [M^0 L^1 T^{-3}]$ (or $[LT^{-3}]$)</p>",
+      "boardTip": "Do not confuse angular momentum $L$ ($[ML^2T^{-1}]$) with length $[L]$; derive $[L] = [r][mv]$ if unsure.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q063",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Dimensional method helps in converting the units from one system to another. Name the principle used for the above purpose.</p>",
+      "steps": [
+        "The magnitude $Q$ of a physical quantity remains the same regardless of the system of units used: $Q = n_1 u_1 = n_2 u_2$, where $n$ is the numerical value and $u$ is the unit.",
+        "This invariance (along with the principle of homogeneity of dimensions, which preserves the dimensional formula $[M^a L^b T^c]$ across unit systems) enables unit conversion."
+      ],
+      "finalAnswer": "<p>The magnitude of a physical quantity remains constant across systems of units ($n_1 u_1 = n_2 u_2$), based on the <strong>principle of homogeneity of dimensions</strong>.</p>",
+      "boardTip": "Mention both $n_1 u_1 = n_2 u_2$ (invariance of magnitude) and the principle of homogeneity of dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 17,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q064",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Using dimensions, prove $1\\ \\text{Newton} = 10^5\\ \\text{dyne}$.</p>",
+      "steps": [
+        "Force has dimensional formula $[MLT^{-2}]$ ($a = 1, b = 1, c = -2$). Using $n_1 u_1 = n_2 u_2$, we have $n_2 = n_1 \\left(\\frac{M_1}{M_2}\\right)^1 \\left(\\frac{L_1}{L_2}\\right)^1 \\left(\\frac{T_1}{T_2}\\right)^{-2}$.",
+        "Here SI is system $1$ ($n_1 = 1$, $M_1 = 1\\ \\mathrm{kg} = 10^3\\ \\mathrm{g}$, $L_1 = 1\\ \\mathrm{m} = 10^2\\ \\mathrm{cm}$, $T_1 = 1\\ \\mathrm{s}$) and CGS is system $2$ ($M_2 = 1\\ \\mathrm{g}$, $L_2 = 1\\ \\mathrm{cm}$, $T_2 = 1\\ \\mathrm{s}$).",
+        "Substitute: $n_2 = 1 \\left(\\frac{10^3\\ \\mathrm{g}}{1\\ \\mathrm{g}}\\right)^1 \\left(\\frac{10^2\\ \\mathrm{cm}}{1\\ \\mathrm{cm}}\\right)^1 \\left(\\frac{1\\ \\mathrm{s}}{1\\ \\mathrm{s}}\\right)^{-2} = 10^3 \\times 10^2 \\times 1 = 10^5$. Thus $1\\ \\mathrm{N} = 10^5\\ \\mathrm{dyne}$."
+      ],
+      "finalAnswer": "<p>$$n_2 = 1 \\times (10^3)^1 (10^2)^1 (1)^{-2} = 10^5 \\implies 1\\ \\mathrm{N} = 10^5\\ \\mathrm{dyne}$$</p>",
+      "boardTip": "Always write the general conversion formula $n_2 = n_1 (M_1/M_2)^a (L_1/L_2)^b (T_1/T_2)^c$ before plugging in $10^3$ and $10^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 17,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q065",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>The centripetal force on a body in circular motion is given by $F = \\frac{mv^2}{r}$. Write the dimension of force.</p>",
+      "steps": [
+        "Using $F = \\frac{mv^2}{r}$, substitute $[m] = [M]$, $[v] = [LT^{-1}]$, and $[r] = [L]$.",
+        "This gives $[F] = \\frac{[M][LT^{-1}]^2}{[L]} = [MLT^{-2}]$."
+      ],
+      "finalAnswer": "<p>$[MLT^{-2}]$ (or $[M^1 L^1 T^{-2}]$)</p>",
+      "boardTip": "Show $[M][L^2T^{-2}]/[L] = [MLT^{-2}]$ in one line if space permits.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2014,
+        "number": 18,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q066",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>The centripetal force on a body in circular motion is given by $F = \\frac{mv^2}{r}$. Using the above formula, write an equation to find $\\%$ error in centripetal force.</p>",
+      "steps": [
+        "Taking maximum relative error of $F = m v^2 r^{-1}$ gives $\\frac{\\Delta F}{F} = \\frac{\\Delta m}{m} + 2\\frac{\\Delta v}{v} + \\frac{\\Delta r}{r}$.",
+        "Multiply by $100\\%$ to get the percentage error equation."
+      ],
+      "finalAnswer": "<p>$$\\frac{\\Delta F}{F} \\times 100\\% = \\left(\\frac{\\Delta m}{m} + 2\\frac{\\Delta v}{v} + \\frac{\\Delta r}{r}\\right) \\times 100\\%$$</p>",
+      "boardTip": "Double the error of $v$ because $v$ is squared, and keep $+$ signs on all three terms.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2014,
+        "number": 18,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q067",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>What is the number of significant figures in $0.050\\ \\mathrm{N}$?</p>",
+      "steps": [
+        "The leading zeros ($0.0$) before the digit $5$ are not significant.",
+        "The digit $5$ and the trailing zero after the decimal point are significant, giving $2$ significant figures."
+      ],
+      "finalAnswer": "<p>$2$ significant figures.</p>",
+      "boardTip": "Do not drop the trailing zero after $5$—in $0.050\\ \\mathrm{N}$, that final $0$ is significant.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2014,
+        "number": 18,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q068",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>The correctness of an equation is checked using the principle of homogeneity. For an equation, $x = a + bt + ct^2$, where $x$ is in metre and $t$ in second. What will be the dimension of $b$?</p>",
+      "steps": [
+        "By the principle of homogeneity, every term on the right-hand side must have the same dimensions as $x$, so $[bt] = [x] = [L]$.",
+        "Therefore $[b] = \\frac{[x]}{[t]} = \\frac{[L]}{[T]} = [LT^{-1}]$ (or $[M^0 L^1 T^{-1}]$)."
+      ],
+      "finalAnswer": "<p>$[b] = [LT^{-1}]$ (or $[M^0 L^1 T^{-1}]$)</p>",
+      "boardTip": "Check which constant is asked ($b$, not $a$ or $c$): $[b] = [LT^{-1}]$ (velocity), whereas $[a] = [L]$ and $[c] = [LT^{-2}]$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 19,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q069",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>Significant figures determine the accuracy of the measurement of a physical quantity. The radius of a sphere is given by $R = 1.03\\ \\mathrm{m}$. How many significant figures are there in it?</p>",
+      "steps": [
+        "All non-zero digits ($1$ and $3$) are significant.",
+        "Any zero appearing between two non-zero digits is also significant, so $1, 0, 3$ gives $3$ significant figures."
+      ],
+      "finalAnswer": "<p>$3$ significant figures.</p>",
+      "boardTip": "A zero trapped between two non-zero digits is always significant.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 20,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q070",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>If the percentage error in calculating the radius of a sphere is $2\\%$, what will be the percentage error in calculating the volume?</p>",
+      "steps": [
+        "Volume of a sphere is $V = \\frac{4}{3}\\pi R^3$.",
+        "Thus $\\frac{\\Delta V}{V} \\times 100\\% = 3\\left(\\frac{\\Delta R}{R} \\times 100\\%\\right) = 3 \\times 2\\% = 6\\%$."
+      ],
+      "finalAnswer": "<p>$6\\%$</p>",
+      "boardTip": "The numerical constant $\\frac{4}{3}\\pi$ contributes no error; multiply the radius error by the power $3$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 20,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q071",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Pick out the fundamental unit from the following:</p><p>Second, $\\mathrm{m/s}$, Newton, Joule</p>",
+      "steps": [
+        "Second ($\\mathrm{s}$) is the SI base (fundamental) unit of time.",
+        "$\\mathrm{m/s}$ (velocity), newton (force), and joule (energy) are derived units."
+      ],
+      "finalAnswer": "<p>Second</p>",
+      "boardTip": "Verify against the seven base units: metre, kilogram, second, ampere, kelvin, mole, candela.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2013,
+        "number": 21,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q072",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Velocity of sound depends on density $\\rho$ and modulus of elasticity $E$ (the dimensional formula of $E$ is $[ML^{-1}T^{-2}]$). State the principle of homogeneity.</p>",
+      "steps": [
+        "Only physical quantities having the same dimensions can be added, subtracted, or equated.",
+        "Hence, every term on both sides of a correct physical equation must have identical dimensions."
+      ],
+      "finalAnswer": "<p>The <strong>principle of homogeneity</strong> states that only quantities having the same dimensions can be added, subtracted, or equated, so every term in a valid equation has identical dimensions.</p>",
+      "boardTip": "State the principle cleanly in one or two sentences before moving to the derivation in part (b).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q073",
+      "marks": "3",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch01-t02"
+      ],
+      "question": "<p>Velocity of sound depends on density $\\rho$ and modulus of elasticity $E$ (the dimensional formula of $E$ is $[ML^{-1}T^{-2}]$). Using the principle of homogeneity, arrive at an expression for the velocity of sound. (Take $K = 1$).</p>",
+      "steps": [
+        "Let $v = K\\, E^a \\rho^b$, with $K = 1$.",
+        "Write dimensions: $[M^0 L^1 T^{-1}] = [ML^{-1}T^{-2}]^a [ML^{-3}]^b = [M^{a+b} L^{-a-3b} T^{-2a}]$.",
+        "Equate powers: $-2a = -1 \\Rightarrow a = \\frac{1}{2}$; $a + b = 0 \\Rightarrow b = -\\frac{1}{2}$ (check $L$: $-\\frac{1}{2} - 3(-\\frac{1}{2}) = 1$, consistent).",
+        "Substitute $a, b$ and $K = 1$: $v = E^{1/2} \\rho^{-1/2} = \\sqrt{\\frac{E}{\\rho}}$."
+      ],
+      "finalAnswer": "<p>$$v = \\sqrt{\\frac{E}{\\rho}}$$</p>",
+      "boardTip": "Substitute $K = 1$ explicitly as instructed, and check the third exponent equation ($-a - 3b = 1$) to verify your algebra.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q074",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>Which measurement is most precise?</p><ul><li>(i) Vernier Calipers having $5$ divisions on sliding scale.</li><li>(ii) Vernier Calipers having $10$ divisions on sliding scale.</li><li>(iii) Vernier Calipers having $20$ divisions on sliding scale.</li></ul>",
+      "steps": [
+        "Precision of a measuring instrument increases as its least count (smallest measurable division) decreases.",
+        "For a Vernier calipers with main-scale division $\\text{MSD}$ and $N$ vernier divisions, $\\text{Least Count} = \\frac{1\\ \\text{MSD}}{N}$; thus $N = 20$ gives the smallest least count and therefore the highest precision."
+      ],
+      "finalAnswer": "<p>(iii) Vernier Calipers having $20$ divisions on the sliding scale.</p>",
+      "boardTip": "Remember: more divisions on the Vernier scale means a smaller least count and higher precision.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 23,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q075",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>What happens to the accuracy when the least count is decreased?</p>",
+      "steps": [
+        "The least count represents the limit of resolution (and maximum permissible reading uncertainty) of the instrument.",
+        "When the least count is decreased, the resolution error shrinks, so the precision increases and the accuracy improves (closer agreement with the true value, provided systematic errors are absent)."
+      ],
+      "finalAnswer": "<p>Accuracy (and precision) <strong>increases</strong> as the reading error decreases when the least count is decreased.</p>",
+      "boardTip": "Mention both that the uncertainty/error decreases and that precision/accuracy increases.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 23,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q076",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>A boy recalls the relativistic mass wrongly as $m = \\frac{m_0}{\\sqrt{1 - v^2}}$. Using dimensional method put the missing $c$ at the proper place.</p>",
+      "steps": [
+        "Both $m$ and $m_0$ represent mass ($[M]$), so the denominator $\\sqrt{1 - v^2}$ must be dimensionless.",
+        "In $1 - v^2$, $1$ is a dimensionless number whereas $[v^2] = [L^2T^{-2}]$; by the principle of homogeneity, $v^2$ must be divided by $[c^2] = [L^2T^{-2}]$ to become dimensionless.",
+        "Putting $c^2$ under $v^2$ gives $\\frac{v^2}{c^2}$, making $\\sqrt{1 - \\frac{v^2}{c^2}}$ dimensionless and the equation dimensionally consistent."
+      ],
+      "finalAnswer": "<p>$$m = \\frac{m_0}{\\sqrt{1 - \\frac{v^2}{c^2}}}$$</p>",
+      "boardTip": "Show the dimensional cancellation $\\frac{[v^2]}{[c^2]} = \\frac{[LT^{-1}]^2}{[LT^{-1}]^2} = [M^0 L^0 T^0]$ explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q077",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Name and state the principle used in correcting the relativistic mass formula $m = \\frac{m_0}{\\sqrt{1 - v^2}}$ to $m = \\frac{m_0}{\\sqrt{1 - v^2/c^2}}$.</p>",
+      "steps": [
+        "Name of the principle: <strong>Principle of homogeneity of dimensions</strong>.",
+        "Statement: Only physical quantities of the same dimensions can be added, subtracted, or equated; every term in a correct physical equation must have the same dimensions."
+      ],
+      "finalAnswer": "<p><strong>Principle of homogeneity of dimensions:</strong> Only quantities having the same dimensions can be added, subtracted, or equated, so every term in a valid equation has identical dimensions.</p>",
+      "boardTip": "Because the question asks to “Name and state” for $2$ marks, give both the exact name ($1$ mark) and the complete statement ($1$ mark).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q078",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>Select the correct answer: Light year is the unit of ………</p><ul><li>(i) time</li><li>(ii) length</li><li>(iii) year</li><li>(iv) velocity</li></ul>",
+      "steps": [
+        "A light year is the distance travelled by light in vacuum in one year ($\\approx 9.46 \\times 10^{15}\\ \\mathrm{m}$).",
+        "Hence it is a unit of length (distance)."
+      ],
+      "finalAnswer": "<p>(ii) length</p>",
+      "boardTip": "Match the exact option label from the paper: “(ii) length”.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2012,
+        "number": 25,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Select the correct answer: kilowatt-hour is the unit of ………</p><ul><li>(i) energy</li><li>(ii) power</li><li>(iii) time</li><li>(iv) mass</li></ul>",
+      "steps": [
+        "Kilowatt ($\\mathrm{kW}$) is a unit of power and hour ($\\mathrm{h}$) is a unit of time.",
+        "Since $\\text{Energy} = \\text{Power} \\times \\text{Time}$, kilowatt-hour is a commercial unit of energy ($1\\ \\mathrm{kWh} = 3.6 \\times 10^6\\ \\mathrm{J}$)."
+      ],
+      "finalAnswer": "<p>(i) energy</p>",
+      "boardTip": "Do not confuse kilowatt (power) with kilowatt-hour (energy).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2012,
+        "number": 25,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q080",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>All physical quantities can be expressed in terms of dimension. Write the physical quantities of the following dimensions:</p><ul><li>(i) $[M^1 L^1 T^{-1}]$</li><li>(ii) $[M^1 L^2 T^{-2}]$</li></ul>",
+      "steps": [
+        "(i) $[M^1 L^1 T^{-1}] = [M][LT^{-1}]$ corresponds to mass $\\times$ velocity, which is <strong>linear momentum</strong> (or impulse, $F \\cdot t$).",
+        "(ii) $[M^1 L^2 T^{-2}] = [MLT^{-2}][L]$ corresponds to force $\\times$ distance, which is <strong>work</strong>, <strong>energy</strong>, or <strong>torque</strong>."
+      ],
+      "finalAnswer": "<p>(i) Linear momentum (or impulse); (ii) Work (or energy or torque).</p>",
+      "boardTip": "Giving one standard quantity per item is enough, and writing “or impulse / energy” shows full clarity.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2012,
+        "number": 26,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q081",
+      "marks": "3",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Check whether the equation $T = 2\\pi\\sqrt{\\frac{m}{g}}$ is dimensionally correct, where $T \\to \\text{Time period of a simple pendulum}$, $m \\to \\text{mass of the bob}$, $g \\to \\text{acceleration due to gravity}$.</p>",
+      "steps": [
+        "Dimensions of LHS: $[T] = [M^0 L^0 T^1]$.",
+        "Dimensions of RHS: $\\left[2\\pi\\sqrt{\\frac{m}{g}}\\right] = \\sqrt{\\frac{[M]}{[LT^{-2}]}} = [M^{1/2} L^{-1/2} T^1]$ (or squaring both sides, $[T^2] = [M^0L^0T^2]$ vs $[m/g] = [ML^{-1}T^2]$).",
+        "Since $[\\text{LHS}] \\neq [\\text{RHS}]$, the equation is dimensionally incorrect."
+      ],
+      "finalAnswer": "<p>$[\\text{LHS}] = [T]$ while $[\\text{RHS}] = [M^{1/2}L^{-1/2}T]$, so the equation is <strong>dimensionally incorrect</strong>.</p>",
+      "boardTip": "Squaring both sides ($T^2$ vs $m/g$) avoids fractional exponents if you prefer cleaner algebra.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2012,
+        "number": 26,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q082",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>To measure distance we use different units. Which of the following is the largest unit of length?</p><ul><li>(a) Kilometre</li><li>(b) Astronomical unit</li><li>(c) Light year</li><li>(d) Parsec</li></ul>",
+      "steps": [
+        "Compare the sizes in metres: $1\\ \\mathrm{km} = 10^3\\ \\mathrm{m}$, $1\\ \\text{AU} \\approx 1.496 \\times 10^{11}\\ \\mathrm{m}$, $1\\ \\text{ly} \\approx 9.46 \\times 10^{15}\\ \\mathrm{m}$, and $1\\ \\text{parsec} \\approx 3.08 \\times 10^{16}\\ \\mathrm{m}$ ($\\approx 3.26\\ \\text{ly}$).",
+        "Thus parsec is the largest among the given units."
+      ],
+      "finalAnswer": "<p>(d) Parsec</p>",
+      "boardTip": "Remember the astronomical order: $1\\ \\text{AU} < 1\\ \\text{ly} < 1\\ \\text{parsec}$ ($1\\ \\text{parsec} \\approx 3.26\\ \\text{ly}$).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 27,
+        "part": "",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q083",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>Which of the following measurement is more accurate? Why?</p><ul><li>(i) $500.00\\ \\mathrm{kg}$</li><li>(ii) $0.0005\\ \\mathrm{kg}$</li><li>(iii) $6.00\\ \\mathrm{kg}$</li></ul>",
+      "steps": [
+        "Count significant figures and relative uncertainty: (i) $500.00\\ \\mathrm{kg}$ has $5$ significant figures (relative error $\\sim \\frac{0.01}{500} = 0.002\\%$); (ii) $0.0005\\ \\mathrm{kg}$ has only $1$ significant figure (relative error $\\sim \\frac{0.0001}{0.0005} = 20\\%$); (iii) $6.00\\ \\mathrm{kg}$ has $3$ significant figures (relative error $\\sim \\frac{0.01}{6.00} \\approx 0.17\\%$).",
+        "Greater number of significant figures means a smaller relative (percentage) error, so (i) $500.00\\ \\mathrm{kg}$ is the most accurate measurement."
+      ],
+      "finalAnswer": "<p>(i) $500.00\\ \\mathrm{kg}$ is more accurate because it has the highest number of significant figures ($5$) and hence the smallest relative error ($\\sim 0.002\\%$).</p>",
+      "boardTip": "Do not mistake $0.0005\\ \\mathrm{kg}$ for being more accurate just because it has more decimal places—it has only $1$ significant figure ($20\\%$ relative error).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 28,
+        "part": "",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q084",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Pick out the odd one in the given pairs.</p><ul><li>(i) Angular velocity and frequency.</li><li>(ii) Work and energy.</li><li>(iii) Angle and strain.</li><li>(iv) Impulse and momentum.</li></ul>",
+      "steps": [
+        "Pairs (i), (ii), and (iv) are dimensional quantities sharing identical dimensions and units within each pair: $[T^{-1}]$ for angular velocity/frequency, $[ML^2T^{-2}]$ for work/energy, and $[MLT^{-1}]$ for impulse/momentum.",
+        "Pair (iii) <strong>Angle and strain</strong> is the odd one out: both quantities are dimensionless ($[M^0L^0T^0]$), and unlike the other pairs, they do not share a unit (angle has SI unit radian, whereas strain is unitless)."
+      ],
+      "finalAnswer": "<p>(iii) Angle and strain</p>",
+      "boardTip": "Angle and strain stand out on two counts: they are the only dimensionless pair, and the only pair whose members differ in unit (radian vs unitless).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2011,
+        "number": 29,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q085",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>$1\\text{ light year} = \\text{………}\\ \\mathrm{m}$</p>",
+      "steps": [
+        "A light year is the distance travelled by light in vacuum in $1$ year ($365.25\\text{ days} \\approx 3.156 \\times 10^7\\ \\mathrm{s}$).",
+        "$1\\text{ light year} = (3 \\times 10^8\\ \\mathrm{m}\\,\\mathrm{s}^{-1})(3.156 \\times 10^7\\ \\mathrm{s}) \\approx 9.46 \\times 10^{15}\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$9.46 \\times 10^{15}\\ \\mathrm{m}$</p>",
+      "boardTip": "Memorise $1\\text{ ly} = 9.46 \\times 10^{15}\\ \\mathrm{m}$ (often rounded to $10^{16}\\ \\mathrm{m}$ for order of magnitude).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2011,
+        "number": 29,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q086",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>A student was asked to write the equation for displacement at any instant in a simple harmonic motion of amplitude $a$. He wrote the equation as $y = a\\sin\\frac{2\\pi v}{k}t$, where $v$ is the velocity at instant $t$. For the equation to be dimensionally correct, what should be the dimensions of $k$?</p>",
+      "steps": [
+        "The argument of a trigonometric function like $\\sin(\\dots)$ must be dimensionless: $\\left[\\frac{2\\pi v t}{k}\\right] = [M^0 L^0 T^0]$.",
+        "Since $2\\pi$ is dimensionless, $[k] = [vt] = [LT^{-1}][T] = [L]$ (or $[M^0 L^1 T^0]$)."
+      ],
+      "finalAnswer": "<p>$[k] = [L]$ (or $[M^0 L^1 T^0]$)</p>",
+      "boardTip": "Arguments of $\\sin$, $\\cos$, $\\exp$, and $\\log$ are always dimensionless angles/numbers.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2011,
+        "number": 30,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q087",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch01-t05"
+      ],
+      "question": "<p>What is the area of a square of side $1.4\\ \\mathrm{cm}$ in proper significant figures?</p>",
+      "steps": [
+        "Compute the raw area: $A = \\text{side}^2 = (1.4\\ \\mathrm{cm})^2 = 1.96\\ \\mathrm{cm}^2$.",
+        "In multiplication, the result must retain only as many significant figures as the least precise measurement ($1.4$ has $2$ significant figures).",
+        "Rounding $1.96\\ \\mathrm{cm}^2$ to $2$ significant figures gives $2.0\\ \\mathrm{cm}^2$."
+      ],
+      "finalAnswer": "<p>$2.0\\ \\mathrm{cm}^2$</p>",
+      "boardTip": "Write $2.0\\ \\mathrm{cm}^2$ (with the trailing zero) rather than $2\\ \\mathrm{cm}^2$ so the result displays $2$ significant figures.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2011,
+        "number": 30,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q088",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Give an example for a dimensionless, unitless physical quantity.</p>",
+      "steps": [
+        "A ratio of two quantities having the exact same dimensions and units cancels both dimensions and units.",
+        "Examples include <strong>strain</strong> ($\\Delta L / L$), <strong>relative density</strong> (ratio of densities), and <strong>coefficient of friction</strong> ($f / N$)."
+      ],
+      "finalAnswer": "<p><strong>Strain</strong> (or relative density, or refractive index, or coefficient of friction).</p>",
+      "boardTip": "Strain or relative density is the safest textbook example—avoid plane angle here since it has a unit ($\\mathrm{rad}$).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 31,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q089",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Give an example for a dimensionless physical quantity having a unit in SI system.</p>",
+      "steps": [
+        "Plane angle is the ratio of arc length to radius ($\\theta = s/r$), so $[\\theta] = [L]/[L] = [M^0 L^0 T^0]$ (dimensionless), yet it has the SI supplementary unit <strong>radian</strong> ($\\mathrm{rad}$).",
+        "Similarly, solid angle ($\\Omega = A/r^2$) is dimensionless with SI unit <strong>steradian</strong> ($\\mathrm{sr}$)."
+      ],
+      "finalAnswer": "<p><strong>Plane angle</strong> (SI unit: radian) or <strong>solid angle</strong> (SI unit: steradian).</p>",
+      "boardTip": "State the unit (radian for plane angle) alongside the quantity to show why it satisfies “having unit in SI system”.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 31,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q090",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Give an example of two physical quantities which have the same dimensions.</p>",
+      "steps": [
+        "Work ($F \\cdot s$) and energy (both $[ML^2T^{-2}]$), or torque ($r \\times F$) and work ($[ML^2T^{-2}]$), share the same dimensional formula.",
+        "Another standard pair is linear momentum ($mv$) and impulse ($F \\Delta t$), both having dimensions $[MLT^{-1}]$."
+      ],
+      "finalAnswer": "<p><strong>Work and energy</strong> (both $[ML^2T^{-2}]$), or <strong>momentum and impulse</strong> (both $[MLT^{-1}]$).</p>",
+      "boardTip": "Work and torque (or momentum and impulse) are classic pairs because they represent genuinely different physical concepts with identical dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 31,
+        "part": "c",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q091",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>A company manufacturing PVC pipes claims in an advertisement that the volume of water flowing out through the pipe in a given time is as per the equation $V = KA^2ut$, where $A$ is the area of cross section of the pipe, $u$ is the speed of flow, $t$ is the time and $K$ is a dimensionless constant. Name the principle that can be used to check the dimensional correctness of this equation.</p>",
+      "steps": [
+        "Checking whether the dimensions on both sides of a physical formula agree uses the principle of homogeneity of dimensions.",
+        "Every term in a valid equation must carry the same dimensions."
+      ],
+      "finalAnswer": "<p>Principle of homogeneity of dimensions.</p>",
+      "boardTip": "Write the full name “Principle of homogeneity of dimensions”.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 32,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q092",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>A company manufacturing PVC pipes claims in an advertisement that the volume of water flowing out through the pipe in a given time is as per the equation $V = KA^2ut$, where $A$ is the area of cross section of the pipe, $u$ is the speed of flow, $t$ is the time and $K$ is a dimensionless constant. Check the equation and state whether the claim can be correct.</p>",
+      "steps": [
+        "Dimensions of LHS: $[V] = [L^3]$.",
+        "Dimensions of RHS: $[KA^2ut] = [L^2]^2 [LT^{-1}][T] = [L^5]$ (since $K$ is dimensionless).",
+        "Since $[\\text{LHS}] = [L^3] \\neq [L^5] = [\\text{RHS}]$, the equation is dimensionally incorrect, so the company's claim cannot be correct."
+      ],
+      "finalAnswer": "<p>$[\\text{LHS}] = [L^3] \\neq [L^5] = [\\text{RHS}]$; the equation is dimensionally wrong, so the claim <strong>cannot be correct</strong>.</p>",
+      "boardTip": "Because dimensional correctness is a necessary condition for any physical law, a dimensionally wrong claim is automatically false.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 32,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q093",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Mechanical power is represented by $P = Fv + Av^3\\rho$, where $F$ is the force, $v$ is the velocity, $A$ is the area and $\\rho$ is the density. The dimensional formula of power is ………</p>",
+      "steps": [
+        "Power is work done per unit time: $P = \\frac{W}{t}$.",
+        "Substitute $[W] = [ML^2T^{-2}]$ and $[t] = [T]$: $[P] = \\frac{[ML^2T^{-2}]}{[T]} = [ML^2T^{-3}]$."
+      ],
+      "finalAnswer": "<p>$[ML^2T^{-3}]$ (or $[M^1 L^2 T^{-3}]$)</p>",
+      "boardTip": "Notice $P = Fv = [MLT^{-2}][LT^{-1}] = [ML^2T^{-3}]$ gives the same result in one step.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2010,
+        "number": 33,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q094",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>Mechanical power is represented by $P = Fv + Av^3\\rho$, where $F$ is the force, $v$ is the velocity, $A$ is the area and $\\rho$ is the density. Check the dimensional validity of the above equation.</p>",
+      "steps": [
+        "Dimensions of LHS: $[P] = [ML^2T^{-3}]$.",
+        "First term on RHS: $[Fv] = [MLT^{-2}][LT^{-1}] = [ML^2T^{-3}]$.",
+        "Second term on RHS: $[Av^3\\rho] = [L^2][LT^{-1}]^3[ML^{-3}] = [L^2 \\cdot L^3 T^{-3} \\cdot ML^{-3}] = [ML^2T^{-3}]$. All three terms have the same dimensions, so the equation is dimensionally valid."
+      ],
+      "finalAnswer": "<p>All terms ($P$, $Fv$, and $Av^3\\rho$) have dimensions $[ML^2T^{-3}]$, so the equation is <strong>dimensionally valid</strong>.</p>",
+      "boardTip": "Check every added term individually; a sum is valid only if all terms match the LHS.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2010,
+        "number": 33,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q095",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch01-t01"
+      ],
+      "question": "<p>Which of the following equations can't be obtained by the dimensional method?</p><ul><li>(i) $T = K\\sqrt{\\frac{l}{g}}$</li><li>(ii) $E = kmv^2$</li><li>(iii) $P = h\\rho g$</li><li>(iv) $N = N_0 e^{-\\lambda t}$</li></ul>",
+      "steps": [
+        "Dimensional analysis can derive relations that are simple products of powers of physical quantities (up to a dimensionless constant), such as (i), (ii), and (iii).",
+        "It fails for equations containing exponential, logarithmic, or trigonometric functions; hence $N = N_0 e^{-\\lambda t}$ cannot be obtained by the dimensional method."
+      ],
+      "finalAnswer": "<p>(iv) $N = N_0 e^{-\\lambda t}$</p>",
+      "boardTip": "Look out for $e^{-\\lambda t}$, $\\sin(\\omega t)$, or $\\ln(\\dots)$—transcendental functions are a standard limitation of dimensional analysis.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2010,
+        "number": 33,
+        "part": "c",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q096",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch01-t03"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th></th><th>Quantity</th><th>Formula</th><th>Dimensional formula</th></tr></thead><tbody><tr><td>a</td><td>Coefficient of viscosity</td><td>$\\frac{\\text{Force}/\\text{area}}{\\text{number}}$</td><td>$ML^{-1}T^{-2}$</td></tr><tr><td>b</td><td>Gravitational constant</td><td>$\\frac{\\text{Force}/\\text{area}}{\\text{velocity gradient}}$</td><td>$M^{-1}L^3T^{-2}$</td></tr><tr><td>c</td><td>Modulus of elasticity</td><td>$\\frac{\\text{Force} \\times (\\text{distance})^2}{(\\text{mass})^2}$</td><td>$ML^{-1}T^{-1}$</td></tr></tbody></table>",
+      "steps": [
+        "Coefficient of viscosity ($\\eta$): from Newton's viscous drag law, $\\eta = \\frac{\\text{Force}/\\text{area}}{\\text{velocity gradient}}$, giving $[\\eta] = \\frac{[ML^{-1}T^{-2}]}{[T^{-1}]} = [ML^{-1}T^{-1}]$.",
+        "Gravitational constant ($G$): from $F = Gm_1 m_2 / r^2$, $G = \\frac{\\text{Force} \\times (\\text{distance})^2}{(\\text{mass})^2}$, giving $[G] = [M^{-1}L^3T^{-2}]$.",
+        "Modulus of elasticity: $\\text{Stress}/\\text{Strain} = \\frac{\\text{Force}/\\text{area}}{\\text{number}}$, giving dimensions $[ML^{-1}T^{-2}]$."
+      ],
+      "finalAnswer": "<p><strong>a. Coefficient of viscosity</strong> $\\leftrightarrow \\frac{\\text{Force}/\\text{area}}{\\text{velocity gradient}} \\leftrightarrow [ML^{-1}T^{-1}]$<br><strong>b. Gravitational constant</strong> $\\leftrightarrow \\frac{\\text{Force} \\times (\\text{distance})^2}{(\\text{mass})^2} \\leftrightarrow [M^{-1}L^3T^{-2}]$<br><strong>c. Modulus of elasticity</strong> $\\leftrightarrow \\frac{\\text{Force}/\\text{area}}{\\text{number}} \\leftrightarrow [ML^{-1}T^{-2}]$</p>",
+      "boardTip": "Since strain is a dimensionless pure number, modulus of elasticity simplifies to $\\frac{\\text{Force}/\\text{area}}{\\text{number}}$ with the same dimensions as pressure ($[ML^{-1}T^{-2}]$).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 34,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q097",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch01-t04"
+      ],
+      "question": "<p>Fill in the blank: $1\\text{ micron} = \\text{………}\\ \\mathrm{m}$.</p>",
+      "steps": [
+        "One micron (micrometre, $1\\ \\mu\\mathrm{m}$) uses the SI prefix micro ($\\mu$), which stands for $10^{-6}$.",
+        "Therefore $1\\text{ micron} = 10^{-6}\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$10^{-6}\\ \\mathrm{m}$</p>",
+      "boardTip": "Recall micro ($\\mu$) $= 10^{-6}$, nano ($\\mathrm{n}$) $= 10^{-9}$, and angstrom ($\\text{Å}$) $= 10^{-10}$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2009,
+        "number": 35,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q098",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch01-t06"
+      ],
+      "question": "<p>Fill in the blank: Hertz is the unit of ………</p>",
+      "steps": [
+        "Hertz ($\\mathrm{Hz}$) is defined as one cycle per second ($1\\ \\mathrm{Hz} = 1\\ \\mathrm{s}^{-1}$).",
+        "Hence hertz is the SI derived unit of frequency."
+      ],
+      "finalAnswer": "<p>Frequency</p>",
+      "boardTip": "Remember $1\\ \\mathrm{Hz} = 1\\ \\mathrm{s}^{-1}$, matching dimension $[T^{-1}]$.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2009,
+        "number": 35,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch01-q099",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch01-t07"
+      ],
+      "question": "<p>A student writes the equation for the relativistic variation of mass with velocity as $m = \\frac{m_0}{\\sqrt{1 - \\frac{x^2}{c^2}}}$, where $m_0$ is the rest mass and $c$ is the speed of light. What is the dimensional formula for $x$?</p>",
+      "steps": [
+        "Since $m$ and $m_0$ both have dimensions of mass $[M]$, the denominator $\\sqrt{1 - \\frac{x^2}{c^2}}$ must be dimensionless.",
+        "In $1 - \\frac{x^2}{c^2}$, the ratio $\\frac{x^2}{c^2}$ must be dimensionless (to match $1$), so $[x^2] = [c^2] \\Rightarrow [x] = [c]$.",
+        "Because $c$ is the speed of light, $[x] = [LT^{-1}]$ (or $[M^0 L^1 T^{-1}]$)."
+      ],
+      "finalAnswer": "<p>$[x] = [LT^{-1}]$ (or $[M^0 L^1 T^{-1}]$)</p>",
+      "boardTip": "Anything added to or subtracted from $1$ must be dimensionless; hence $x$ has the same dimensions as $c$ (velocity).",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2009,
+        "number": 36,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch01-q100",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch01-t08"
+      ],
+      "question": "<p>If the percentage error in the measurement of radius $R$ of a sphere is $2\\%$, then what is the percentage error in its volume?</p>",
+      "steps": [
+        "Volume of a sphere is $V = \\frac{4}{3}\\pi R^3$.",
+        "Taking the percentage error gives $\\frac{\\Delta V}{V} \\times 100\\% = 3\\left(\\frac{\\Delta R}{R} \\times 100\\%\\right) = 3 \\times 2\\% = 6\\%$."
+      ],
+      "finalAnswer": "<p>$6\\%$</p>",
+      "boardTip": "Multiply the percentage error in $R$ by the exponent $3$; the factor $\\frac{4}{3}\\pi$ is exact and introduces no error.",
+      "figures": [],
+      "source": {
+        "chapter": 1,
+        "kind": "march",
+        "year": 2009,
+        "number": 36,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    }
+  ]
+}

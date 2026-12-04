@@ -1,0 +1,162 @@
+PYQ Lab Physics — March 2021-2026 Question Papers Mapped by Unit (1-9)
+========================================================================
+Note: March 2021-2024 QPs are born-digital bilingual (English on even pages).
+      March 2025 QP (11 pp) & March 2026 QP (5 pp) are scanned (PNG-only).
+      All March 2017-2026 Answer Keys are scanned (PNG-only).
+
+Paper: march_2021_qp.pdf | Session: September 2021 | Pages: 16 (English pages: [2, 4, 6, 8, 10, 12, 14]) | Questions parsed: 40
+Paper: march_2022_qp.pdf | Session: June 2022 | Pages: 16 (English pages: [2, 4, 6, 8, 10, 12, 14]) | Questions parsed: 32
+Paper: march_2023_qp.pdf | Session: March 2023 | Pages: 16 (English pages: [2, 4, 6, 8, 10, 12, 14]) | Questions parsed: 29
+Paper: march_2024_qp.pdf | Session: March 2024 | Pages: 8 (English pages: [2, 4, 6, 8]) | Questions parsed: 29
+Paper: march_2025_qp.pdf | SCANNED PNG-ONLY (11 pp) -> build/phys/pages/march/2025_qp/
+Paper: march_2026_qp.pdf | SCANNED PNG-ONLY (5 pp) -> build/phys/pages/march/2026_qp/
+
+--- UNIT 01: Units and Measurements (12 questions in 2021-2024) ---
+  march2021-q06 (September 2021) p02 sec=2m parts=[] [KAMIL:kamil-u01-pyq-q04-04 | APT:apt-u01-q01] Define plane angle.
+  march2021-q11 (September 2021) p04 sec=2m parts=[] [KAMIL:kamil-u01-pyq-q05-05 | APT:apt-u01-q02] Write the SI unit and dimensional formula of energy.
+  march2021-q17 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u01-pyq-q06-06 | APT:apt-u01-q05] Fill in the blanks. Name of base quantity Name of SI unit Length metre Mass ......... ......... seco
+  march2021-q36 (September 2021) p12 sec=5m parts=[] [KAMIL:kamil-u01-pyq-q07-07 | APT:apt-u01-q04] (a) State the principle of Homogeneity of dimensions. (b) A planet moves around the Sun in nearly ci
+  march2021-q40 (September 2021) p14 sec=5m parts=[] [KAMIL:kamil-u01-pyq-q13-13 | APT:apt-u01-q14] (a) Write the unit and dimensional formula of gravitational constant. (b) Derive an expression for a
+  march2022-q02 (June 2022) p02 sec=1m parts=[] [KAMIL:kamil-u01-pyq-q08-08 | APT:apt-u01-q07] The restoring force developed in a spring extended by a length x is, F = -kx. The dimensional formul
+  march2022-q15 (June 2022) p06 sec=3m parts=[] [KAMIL:kamil-u01-pyq-q09-09 | APT:apt-u01-q08] Check the dimensional correctness of the relation : v = R GM where v is orbital velocity, G is gravi
+  march2023-q01 (March 2023) p02 sec=1m parts=[] [NO-KAMIL | APT:apt-u01-q10] 1 A° (angstrom) = ________. (i) 1010 m (ii) 10-15 m (iii) 1015 m (iv) 10-10 m
+  march2023-q22 (March 2023) p08 sec=4m parts=['1', '2', '1'] [KAMIL:kamil-u01-pyq-q12-12 | APT:apt-u01-q11] (a) What do you mean by principle of homogeneity of dimensions ? (b) Using this principle, check whe
+  march2024-q01 (March 2024) p02 sec=1m parts=[] [KAMIL:kamil-u01-pyq-q13-13 | APT:apt-u01-q14] The dimensional formula for gravitational constant (a) MLT-2 (b) ML2T-2 (c) M-1L3T-2 (d) M-1L2T-2
+  march2024-q08 (March 2024) p02 sec=2m parts=[] [KAMIL:kamil-u01-pyq-q15-15 | APT:apt-u01-q15] Write two uses of dimensional analysis.
+  march2024-q09 (March 2024) p02 sec=2m parts=[] [KAMIL:kamil-u01-pyq-q14-14 | APT:apt-u01-q16] State the number of significant figures in (i) 6.320 J (ii) 2370 g cm-3. 4
+
+--- UNIT 02: Motion in a Straight Line (9 questions in 2021-2024) ---
+  march2021-q07 (September 2021) p02 sec=2m parts=[] [KAMIL:kamil-u02-pyq-q11-11 | APT:apt-u02-q01] A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the 
+  march2021-q18 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u02-pyq-q05-05 | APT:apt-u02-q02] An astronaut in a space shuttle moves along a straight line. The data given below give the measured 
+  march2021-q37 (September 2021) p12 sec=5m parts=[] [KAMIL:kamil-u02-pyq-q06-06 | APT:apt-u02-q03] v-t curve for an object with uniform acceleration is given below. Using this graph derive the relati
+  march2022-q08 (June 2022) p04 sec=2m parts=[] [KAMIL:kamil-u02-pyq-q07-07 | APT:apt-u02-q07] The position - time graph of an object is shown below. Draw the velocity - time graph and find total
+  march2022-q23 (June 2022) p10 sec=4m parts=['2', '2'] [KAMIL:kamil-u02-pyq-q08-08 | APT:apt-u02-q08] A particle is moving along X-axis with uniform positive acceleration. (a) Obtain an expression for d
+  march2023-q08 (March 2023) p04 sec=2m parts=[] [KAMIL:kamil-u02-pyq-q11-11 | APT:apt-u02-q11] A ball is thrown vertically upwards with an initial velocity u. Calculate the time taken to reach ma
+  march2023-q15 (March 2023) p06 sec=3m parts=['1', '2'] [KAMIL:kamil-u02-pyq-q12-12 | APT:apt-u02-q12] (a) Give an example for a body possessing zero velocity which is accelerating. (b) Show that area un
+  march2024-q10 (March 2024) p04 sec=2m parts=[] [KAMIL:kamil-u02-pyq-q13-13 | APT:apt-u02-q14] Derive the relation v = u + at.
+  march2024-q26 (March 2024) p06 sec=5m parts=['1', '2', '2'] [KAMIL:kamil-u02-pyq-q14-14 | APT:apt-u02-q03] (a) Draw velocity-time graph for uniformly accelerated motion. (b) Write the significance of v-t gra
+
+--- UNIT 03: Motion in a Plane (13 questions in 2021-2024) ---
+  march2021-q03 (September 2021) p02 sec=1m parts=[] [KAMIL:kamil-u03-pyq-q13-13 | APT:apt-u03-q01] Momentum is a _______ quantity. (vector/scalar)
+  march2021-q08 (September 2021) p02 sec=2m parts=[] [KAMIL:kamil-u03-pyq-q06-06 | APT:apt-u03-q02] Two vectors A and B are given below. Redraw the figure and show the vector sum using parallelogram m
+  march2021-q09 (September 2021) p04 sec=2m parts=[] [KAMIL:kamil-u03-pyq-q07-07 | APT:apt-u03-q03] What are the conditions for equality of two vectors ?
+  march2021-q21 (September 2021) p06 sec=3m parts=[] [NO-KAMIL | NO-APT] Define angular velocity. Write the equation showing its relation with linear velocity.
+  march2021-q25 (September 2021) p08 sec=4m parts=[] [KAMIL:kamil-u03-pyq-q09-09 | APT:apt-u03-q08] Derive an expression for maximum height, H and horizontal range, R of a projectile using the given f
+  march2021-q26 (September 2021) p08 sec=4m parts=[] [KAMIL:kamil-u03-pyq-q08-08 | NO-APT] A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant spe
+  march2022-q03 (June 2022) p02 sec=1m parts=[] [KAMIL:kamil-u03-pyq-q10-10 | APT:apt-u03-q04] | → A + → B | = | → A - → B |. The angle between vectors → A and → B is ________.
+  march2022-q09 (June 2022) p04 sec=2m parts=[] [KAMIL:kamil-u03-pyq-q11-11 | APT:apt-u03-q05] A javeline is projected at an angle of 30º with an initial velocity of 5 ms-1 from the ground. What 
+  march2022-q16 (June 2022) p06 sec=3m parts=[] [KAMIL:kamil-u03-pyq-q12-12 | APT:apt-u03-q08] Obtain an expression for centripetal acceleration of a body in uniform circular motion. 8
+  march2023-q09 (March 2023) p04 sec=2m parts=[] [KAMIL:kamil-u03-pyq-q16-16 | APT:apt-u03-q09] What is a null (zero) vector ? Give any two properties.
+  march2023-q26 (March 2023) p10 sec=5m parts=['1', '2', '2'] [KAMIL:kamil-u03-pyq-q17-17 | APT:apt-u03-q10] A boy throws a cricket ball with velocity u at an angle ψ with the horizontal. (a) What is the traje
+  march2024-q15 (March 2024) p04 sec=3m parts=[] [NO-KAMIL | APT:apt-u03-q13] State and explain parallelogram law of vector addition.
+  march2024-q27 (March 2024) p06 sec=5m parts=['2', '2', '1'] [KAMIL:kamil-u03-pyq-q18-18 | APT:apt-u03-q14] (a) Figure shows the path of a projectile motion of a body. Derive the expression for maximum height
+
+--- UNIT 04: Laws of Motion (11 questions in 2021-2024) ---
+  march2021-q19 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u04-pyq-q07-07 | APT:apt-u04-q23] State Newton's second law of motion and write the equation of force.
+  march2021-q20 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u04-pyq-q08-08 | APT:apt-u04-q24] State the law of static friction.
+  march2021-q38 (September 2021) p12 sec=5m parts=[] [NO-KAMIL | APT:apt-u04-q25] Various forces acting on a car in circular motion through a banked road is shown. (a) Write the name
+  march2022-q10 (June 2022) p04 sec=2m parts=['½', '1½'] [KAMIL:kamil-u04-pyq-q09-09 | APT:apt-u04-q19] A person firing a bullet from a gun experiences a backward jerk : (a) Write the principle behind thi
+  march2022-q24 (June 2022) p10 sec=4m parts=['1', '1', '2'] [KAMIL:kamil-u04-pyq-q10-10 | APT:apt-u04-q20] A child of mass 30 kg is standing inside a lift. (a) What happens to the apparent weight of the chil
+  march2022-q28 (June 2022) p12 sec=5m parts=['2', '3'] [KAMIL:kamil-u04-pyq-q11-11 | APT:apt-u04-q21] Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. (a) Draw
+  march2023-q02 (March 2023) p02 sec=1m parts=[] [KAMIL:kamil-u04-pyq-q15-15 | APT:apt-u04-q08] _________ is the measure of inertia.
+  march2023-q16 (March 2023) p06 sec=3m parts=['1', '2'] [KAMIL:kamil-u04-pyq-q16-16 | APT:apt-u04-q09] While firing a bullet the gun recoils. (a) Which conservation law helps you to explain this phenomen
+  march2023-q23 (March 2023) p10 sec=4m parts=['2', '2'] [KAMIL:kamil-u04-pyq-q17-17 | APT:apt-u04-q10] (a) Sketch the schematic diagram of a vehicle on a banked road and mark various forces acting on it.
+  march2024-q16 (March 2024) p04 sec=3m parts=[] [KAMIL:kamil-u04-pyq-q18-18 | APT:apt-u04-q03] State Newton's 2nd law of motion and show F = ma.
+  march2024-q28 (March 2024) p06 sec=5m parts=['2', '2', '1'] [KAMIL:kamil-u04-pyq-q19-19 | APT:apt-u04-q04] (a) State and prove the law of conservation of linear momentum. (b) What is friction ? Mention its d
+
+--- UNIT 05: Work, Energy and Power (11 questions in 2021-2024) ---
+  march2021-q10 (September 2021) p04 sec=2m parts=[] [KAMIL:kamil-u05-pyq-q04-04 | APT:apt-u05-q11] Write whether the work done in the following cases is positive, negative or zero. (a) The work done 
+  march2021-q27 (September 2021) p08 sec=4m parts=[] [NO-KAMIL | APT:apt-u05-q13] What is the difference between elastic and inelastic collisions ? Derive an expression for loss in k
+  march2021-q28 (September 2021) p08 sec=4m parts=[] [NO-KAMIL | APT:apt-u05-q14] Prove that the mechanical energy of a ball of mass 'm' dropped from a height 'H' is conserved.
+  march2021-q29 (September 2021) p08 sec=4m parts=[] [NO-KAMIL | NO-APT] Calculate the energy used by a 100 watt bulb which is on for 10 hours. 10
+  march2022-q06 (June 2022) p02 sec=1m parts=[] [KAMIL:kamil-u05-pyq-q05-05 | APT:apt-u05-q08] A light body and a heavy body have equal momentum. Which one has greater kinetic energy ?
+  march2022-q11 (June 2022) p04 sec=2m parts=[] [KAMIL:kamil-u05-pyq-q06-06 | APT:apt-u05-q09] Draw the variation of kinetic energy and potential energy of a freely falling body, with height. 6
+  march2022-q17 (June 2022) p08 sec=3m parts=[] [KAMIL:kamil-u05-pyq-q06-06 | APT:apt-u05-q10] Show that the total mechanical energy of a freely falling body is constant.
+  march2023-q10 (March 2023) p04 sec=2m parts=['1', '1'] [KAMIL:kamil-u05-pyq-q08-08 | APT:apt-u05-q04] (a) Choose the correct option : The spring force is a conservative/non conservative force. (b) Draw 
+  march2023-q24 (March 2023) p10 sec=4m parts=['1', '3'] [KAMIL:kamil-u05-pyq-q09-09 | APT:apt-u05-q05] (a) A car and a lorry have equal kinetic energy, which one will have greater momentum ? Explain. (b)
+  march2024-q11 (March 2024) p04 sec=2m parts=[] [NO-KAMIL | APT:apt-u05-q02] Define power, write its unit and dimension.
+  march2024-q22 (March 2024) p04 sec=4m parts=['2', '2'] [KAMIL:kamil-u05-pyq-q10-10 | APT:apt-u05-q03] (a) State work-energy theorem. (b) What is a collision ? Explain its different types.
+
+--- UNIT 06: System of Particles and Rotational Motion (10 questions in 2021-2024) ---
+  march2021-q04 (September 2021) p02 sec=1m parts=[] [KAMIL:kamil-u06-pyq-q06-06 | APT:apt-u06-q14] What is the analogue of mass in rotational motion ?
+  march2021-q22 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u06-pyq-q08-08 | APT:apt-u06-q03] What are the factors on which the moment of inertia of a rigid body depends ?
+  march2021-q39 (September 2021) p14 sec=5m parts=[] [KAMIL:kamil-u06-pyq-q20-20 | APT:apt-u06-q03] State theorem of perpendicular axes. Using this theorem derive moment of inertia of the given disc a
+  march2022-q14 (June 2022) p06 sec=2m parts=[] [KAMIL:kamil-u06-pyq-q09-09 | NO-APT] The angular speed of a rotating body changes from ω1 to ω2 without applying an external torque but d
+  march2022-q25 (June 2022) p10 sec=4m parts=['2', '2'] [KAMIL:kamil-u06-pyq-q10-10 | APT:apt-u06-q19] (a) 'τ' is the torque and 'L' is the angular momentum of rotating rigid body, show that τ = dt dL (b
+  march2023-q04 (March 2023) p02 sec=1m parts=[] [KAMIL:kamil-u06-pyq-q19-19 | APT:apt-u06-q13] The point at which the whole mass of the body is supposed to be concentrated is called ________.
+  march2023-q11 (March 2023) p04 sec=2m parts=[] [KAMIL:kamil-u06-pyq-q13-13 | APT:apt-u06-q14] What are the factors affecting moment of inertia of an object ?
+  march2023-q27 (March 2023) p12 sec=5m parts=['1', '2', '2'] [KAMIL:kamil-u06-pyq-q14-14 | APT:apt-u06-q15] (a) State the law of conservation of angular momentum. (b) Based on law of conservation of angular m
+  march2024-q02 (March 2024) p02 sec=1m parts=[] [KAMIL:kamil-u06-pyq-q15-15 | APT:apt-u06-q10] The moment of inertia of a disc about an axis passing through the centre and perpendicular to its pl
+  march2024-q23 (March 2024) p04 sec=4m parts=['1'] [KAMIL:kamil-u06-pyq-q16-16 | APT:apt-u06-q02] (a) State and explain : (i) Torque (ii) Angular momentum (1½ + 1½ = 3) (b) Write the relation betwee
+
+--- UNIT 07: Gravitation (10 questions in 2021-2024) ---
+  march2021-q12 (September 2021) p04 sec=2m parts=[] [KAMIL:kamil-u07-pyq-q05-05 | APT:apt-u07-q03] State Newton's Universal Law of Gravitation.
+  march2021-q23 (September 2021) p06 sec=3m parts=[] [KAMIL:kamil-u07-pyq-q06-06 | APT:apt-u07-q14] Derive an expression for acceleration due to gravity at any point above the surface of earth. 8
+  march2021-q30 (September 2021) p10 sec=4m parts=[] [KAMIL:kamil-u07-pyq-q08-08 | APT:apt-u07-q07] Derive an expression for escape velocity of an object from the surface of earth.
+  march2022-q04 (June 2022) p02 sec=1m parts=[] [KAMIL:kamil-u07-pyq-q08-08 | APT:apt-u07-q07] Write the value of escape velocity of an object from the surface of moon.
+  march2022-q18 (June 2022) p08 sec=3m parts=['2', '1'] [KAMIL:kamil-u07-pyq-q07-07 | APT:apt-u07-q06] The value of acceleration due to gravity decreases with depth. (a) Derive an expression for accelera
+  march2022-q29 (June 2022) p12 sec=5m parts=['3', '2'] [KAMIL:kamil-u07-pyq-q10-10 | APT:apt-u07-q09] Assuming satellite orbits around a planet to be circular, (a) Obtain expressions for orbital velocit
+  march2023-q12 (March 2023) p04 sec=2m parts=['1', '1'] [KAMIL:kamil-u07-pyq-q12-12 | APT:apt-u07-q10] (a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. If t1 and t2 be 
+  march2023-q28 (March 2023) p12 sec=5m parts=['1', '3', '1'] [KAMIL:kamil-u07-pyq-q13-13 | APT:apt-u07-q11] Escape velocity from the earth for a body of mass m is 11 km/s. (a) If the body is projected at an a
+  march2024-q17 (March 2024) p04 sec=3m parts=[] [KAMIL:kamil-u07-pyq-q15-15 | APT:apt-u07-q13] State Kepler's laws of planetary motion.
+  march2024-q24 (March 2024) p06 sec=4m parts=['1', '3'] [KAMIL:kamil-u07-pyq-q16-16 | APT:apt-u07-q05] (a) What do you mean by escape speed ? (b) Derive the expression for escape speed of a body from the
+
+--- UNIT 08: Mechanical Properties of Solids (6 questions in 2021-2024) ---
+  march2021-q13 (September 2021) p04 sec=2m parts=[] [KAMIL:kamil-u08-pyq-q05-05 | APT:apt-u08-q11] State Hooke's Law.
+  march2021-q14 (September 2021) p04 sec=2m parts=[] [KAMIL:kamil-u08-pyq-q06-06 | APT:apt-u08-q08] A typical stress-strain curve for a metal is given below. What is denoted by the points A and B ?
+  march2022-q12 (June 2022) p06 sec=2m parts=[] [KAMIL:kamil-u08-pyq-q06-06 | APT:apt-u08-q06] Stress-Strain curve of steel wire is shown below. From the plot, identify the following : (a) A (b) 
+  march2023-q03 (March 2023) p02 sec=1m parts=[] [KAMIL:kamil-u08-pyq-q05-05 | APT:apt-u08-q04] True or False : Elastomers do not obey Hooke's law.
+  march2023-q17 (March 2023) p06 sec=3m parts=['1', '1', '1'] [KAMIL:kamil-u08-pyq-q07-07 | APT:apt-u08-q05] (a) Which type of elasticity is involved in stretching a wire ? (b) Steel is more elastic than rubbe
+  march2024-q18 (March 2024) p04 sec=3m parts=[] [KAMIL:kamil-u08-pyq-q08-08 | APT:apt-u08-q03] Explain Young's modulus, write its unit.
+
+--- UNIT 09: Mechanical Properties of Fluids (12 questions in 2021-2024) ---
+  march2021-q31 (September 2021) p10 sec=4m parts=[] [KAMIL:kamil-u09-pyq-q06-06 | APT:apt-u09-q05] State Pascal's law. Explain the working of a hydraulic lift by drawing figure.
+  march2021-q32 (September 2021) p10 sec=4m parts=[] [NO-KAMIL | NO-APT] With the help of given figure state and prove Bernoulli's theorem.
+  march2022-q05 (June 2022) p02 sec=1m parts=[] [KAMIL:kamil-u09-pyq-q07-07 | APT:apt-u09-q13] Pick the correct one : When the temperature of a liquid increases, its surface tension ________. (in
+  march2022-q19 (June 2022) p08 sec=3m parts=['1', '2'] [KAMIL:kamil-u09-pyq-q06-06 | APT:apt-u09-q14] (a) State Pascal's law. (b) The schematic diagram of a hydraulic lift is shown in figure. Using Pasc
+  march2022-q26 (June 2022) p12 sec=4m parts=['1½', '2½'] [KAMIL:kamil-u09-pyq-q08-08 | APT:apt-u09-q15] A solid sphere of radius 'r' and density 'ρ' is falling through a viscous medium of density σ and co
+  march2022-q30 (June 2022) p14 sec=5m parts=['4', '1'] [KAMIL:kamil-u09-pyq-q03-03 | APT:apt-u09-q16] The flow of an ideal fluid in a pipe of varying cross section is shown below : (a) State and prove B
+  march2023-q13 (March 2023) p06 sec=2m parts=['1', '1'] [KAMIL:kamil-u09-pyq-q14-11 | APT:apt-u09-q07] (a) A drop of liquid under no external force is always spherical in shape. Why ? (b) When a painting
+  march2023-q18 (March 2023) p08 sec=3m parts=['2', '1'] [KAMIL:kamil-u09-pyq-q15-12 | APT:apt-u09-q08] (a) 'When water flowing in a broader pipe enters into a narrow pipe, its pressure decreases." Do you
+  march2023-q29 (March 2023) p14 sec=5m parts=['1', '3', '1'] [KAMIL:kamil-u09-pyq-q16-13 | APT:apt-u09-q09] Due to capillary action, water will rise inside a glass tube. (a) The angle of contact in this case 
+  march2024-q03 (March 2024) p02 sec=1m parts=[] [KAMIL:kamil-u09-pyq-q17-14 | APT:apt-u09-q04] The excess pressure inside a soap bubble is (a) 0 (b) R S (c) R 2S (d) R 4S
+  march2024-q19 (March 2024) p04 sec=3m parts=[] [KAMIL:kamil-u09-pyq-q06-06 | APT:apt-u09-q05] Explain the working of a hydraulic lift.
+  march2024-q29 (March 2024) p06 sec=5m parts=['1', '2', '2'] [KAMIL:kamil-u09-pyq-q18-15 | APT:apt-u09-q06] (a) What is stream line flow ? (b) State Bernoulli's principle. (c) What is viscous force and explai
+
+--- OTHER UNITS (Ch 1 Physical World / Units 10-14 / Unclassified: 36) ---
+  march2021-q01 [PW] (September 2021) p02 sec=1m Identify the fundamental force in nature from the following : (i) Gravitational Force (ii) Elas
+  march2021-q02 [PW] (September 2021) p02 sec=1m Name the branch of Science which deals with the study of stars.
+  march2021-q05 [10-14] (September 2021) p02 sec=1m Write perfect gas equation.
+  march2021-q15 [10-14] (September 2021) p04 sec=2m State first law of thermodynamics.
+  march2021-q16 [10-14] (September 2021) p04 sec=2m What is the difference between isobaric process and isochoric process ? 6
+  march2021-q24 [10-14] (September 2021) p08 sec=3m Using kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is pr
+  march2021-q33 [10-14] (September 2021) p10 sec=4m (a) What is the difference between latent heat of fusion and latent heat of vaporization ? (b) 
+  march2021-q34 [10-14] (September 2021) p10 sec=4m Derive an expression for period of a simple pendulum.
+  march2021-q35 [10-14] (September 2021) p10 sec=4m A wave travelling along a string is described by, (1 + 1 + 2 = 4) y(x, t) = 0.005 sin (80.0 x -
+  march2022-q01 [PW] (June 2022) p02 sec=1m The branch of physics that deals with the study of light is; (Mechanics, Optics, Electrodynamic
+  march2022-q07 [10-14] (June 2022) p02 sec=1m In the case of stationary waves, the displacement of a particle at positions of node is _______
+  march2022-q13 [10-14] (June 2022) p06 sec=2m Draw the block diagram of a refrigerator and write an expression for its coefficient of perform
+  march2022-q20 [10-14] (June 2022) p08 sec=3m (a) Among the various modes of heat transfer, which one is the fastest ? (b) A pan filled with 
+  march2022-q21 [10-14] (June 2022) p08 sec=3m The pressure exerted by a gas is given by the equation : P = 3 1 nm 2 V n is the number density
+  march2022-q22 [10-14] (June 2022) p10 sec=3m The displacement of a particle executing SHM is, y = A sin ωt A → amplitude ω → angular frequen
+  march2022-q27 [10-14] (June 2022) p12 sec=4m (a) Draw the pattern of waveforms of the first two harmonics in a closed pipe. (b) Show that in
+  march2022-q31 [10-14] (June 2022) p14 sec=5m (a) Write the equation of an isothermal process. (b) Obtain an expression for work done in an i
+  march2022-q32 [10-14] (June 2022) p14 sec=5m (a) Show that the oscillations produced in a simple pendulum are simple harmonic. (b) Write an 
+  march2023-q05 [10-14] (March 2023) p02 sec=1m The change of state from liquid to solid is called _________.
+  march2023-q06 [10-14] (March 2023) p02 sec=1m Kinetic energy of a gas molecule is directly proportional to the ________ of the gas.
+  march2023-q07 [10-14] (March 2023) p02 sec=1m Most fundamental property of wave is (a) Temperature (b) Pressure (c) Frequency (d) Wavelength 
+  march2023-q14 [10-14] (March 2023) p06 sec=2m The modes of heat transfer is shown below. Identify A and B.
+  march2023-q19 [10-14] (March 2023) p08 sec=3m (a) State First law of thermodynamics. (b) One mole of an ideal gas expands from volume V1 to v
+  march2023-q20 [10-14] (March 2023) p08 sec=3m (a) State the law of equipartition of energy. (b) A box contains an equal number of molecules o
+  march2023-q21 [10-14] (March 2023) p08 sec=3m (a) Derive an expression for time period of oscillation of a Simple Pendulum. (b) Can a pendulu
+  march2023-q25 [10-14] (March 2023) p10 sec=4m (a) A string is stretched between two fixed supports and a note of sound is heard when it is pl
+  march2024-q04 [10-14] (March 2024) p02 sec=1m "The heat given to a system is used to increase the internal energy and doing external work". T
+  march2024-q05 [10-14] (March 2024) p02 sec=1m According to kinetic theory of gases "The collision between gas molecules are elastic". The sta
+  march2024-q06 [10-14] (March 2024) p02 sec=1m The condition for simple harmonic motion is ________.
+  march2024-q07 [10-14] (March 2024) p02 sec=1m What are beats ?
+  march2024-q12 [10-14] (March 2024) p04 sec=2m Explain anomalous behaviour of water related to thermal expansion.
+  march2024-q13 [10-14] (March 2024) p04 sec=2m State Newton's law of cooling.
+  march2024-q14 [10-14] (March 2024) p04 sec=2m Write the Cv and Cp values of one mole of diatomic gas.
+  march2024-q20 [10-14] (March 2024) p04 sec=3m Write the expression for kinetic energy and potential energy of a body executing SHM and draw t
+  march2024-q21 [10-14] (March 2024) p04 sec=3m Explain the speed of longitudinal wave and write the value of speed of sound at 0 ºC after Lapl
+  march2024-q25 [10-14] (March 2024) p06 sec=4m (a) What are isothermal and adiabatic process ? (b) Derive the expression for work done in an i

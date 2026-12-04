@@ -1,0 +1,403 @@
+covered 138 of 215
+
+## CH 1: 3 missing
+### ch01 pdf q1 tags=[]
+Q: Define plane angle.
+A: Ans: Plane angle is the ratio of the length of an arc to the radius of the circle in which the arc lies.
+
+### ch01 pdf q2 tags=[]
+Q: Write the SI unit and dimensional formula of energy.
+A: Ans: SI unit of energy is joule (J) Dimensional formula of energy is [ML 2T−2]
+
+### ch01 pdf q16 tags=['2024 March']
+Q: State number of significant figures in (i) 6.320 J ( ii) 2370 g cm-3
+A: Ans: i) 4 ii) 3 [2024 MARCH]
+
+
+## CH 2: 8 missing
+### ch02 pdf q2 tags=['September 2021']
+Q: An astronaut in a space shuttle moves along a straight line .The data given below shows the measured velocities starting from t=2s. Draw velocity –time graph from t=2s to t=16s (use of graph is not required) SEPTEMBER 2021
+A: Ans:
+
+### ch02 pdf q4 tags=['January 2022']
+Q: State whether the following statements are true or false: (i)The magnitude of displacement may or may not be equal to the path length traversed by an object. (ii)During motion magnitude of displacement may be zero but the corresponding path length is not zero JANUARY 2022
+A: Ans : (i) true (ii)true
+
+### ch02 pdf q9 tags=['October 2022']
+Q: Distinguish between average velocity and instantaneous velocity OCTOBER 2022
+A: Ans : average velocity = 𝑑𝑖𝑠𝑝𝑙𝑎𝑐𝑒𝑚𝑒𝑛𝑡 𝑡𝑖𝑚𝑒 𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙 = ∆𝑥 ∆𝑡 Instantaneous velocity ,v = lim ∆𝑡→0 ∆𝑥 ∆𝑡= 𝑑𝑥 𝑑𝑡
+
+### ch02 pdf q10 tags=['October 2022']
+Q: For uniformly accelerated body, prove that (a) x=𝑣0𝑡+ 1 2 𝑎𝑡2 (b) 𝑣2 = 𝑣02 + 2𝑎𝑥 OCTOBER 2022
+A: Ans: (a) x=( 𝑣+𝑣0 2 ) 𝑡 = ( 𝑣0+𝑎𝑡+𝑣0 2 ) 𝑡 x=𝑣0𝑡+ 1 2 𝑎𝑡2 (b) ax=( 𝑣−𝑣0 𝑎) ( 𝑣+𝑣0 2 ) 𝑡 𝑣2 = 𝑣02 + 2𝑎𝑥
+
+### ch02 pdf q14 tags=[]
+Q: Derive the relation v=u+at
+A: Ans : a = 𝑣−𝑢 𝑡 at=v-u v=u+at
+
+### ch02 pdf q17 tags=['March 2025']
+Q: A car moving along a straight highway with speed of 126 kmℎ𝑟−1 is brought to a stop within a distance of 200m.What is the retardation of the car (Assumed uniform) MARCH 2025
+A: Ans: 𝑣2 −𝑢2 = 2𝑎𝑠 a= 𝑣2−𝑢2 2𝑠 = 0−352 2×200 126 kmℎ𝑟−1 = 35𝑚𝑠−1 = - 3.06m𝑠−2
+
+### ch02 pdf q18 tags=['March 2025']
+Q: State true or false Magnitude of displacement is either less or equal to the pathlength of an object between two points MARCH 2025
+A: Ans: True
+
+### ch02 pdf q19 tags=['March 2025']
+Q: Draw the following graphs related to freely falling particle (a) Position -time graph (b) Velocity –time graph (c) Acceleration –time graph MARCH 2025
+A: Ans:
+
+
+## CH 3: 3 missing
+### ch03 pdf q1 tags=['March 2021']
+Q: Momentum is a _______ quantity. (vector/scalar) (1) (MARCH 2021)
+A: Ans: Vector
+
+### ch03 pdf q3 tags=['March 2021']
+Q: What are the conditions for equality of two vectors ? (1) (MARCH 2021)\
+A: Ans: Both magnitude and direction must be same
+
+### ch03 pdf q9 tags=['March 2023']
+Q: What is a null (zero) vector ? Give any two properties. (2) (MARCH 2023)
+A: Ans: Any vector with an arbitrary direction and zero magnitude . Whne it is added to a vector , nothing happens to that vector. Its magnitude is always zero.
+
+
+## CH 4: 11 missing
+### ch04 pdf q3 tags=['2024 March']
+Q: State Newton’s 2nd law of motion and show F=ma. 2024 MARCH
+A: Ans : Refer Q 1.
+
+### ch04 pdf q5 tags=['2024 March']
+Q: The optimum speed of a car on a banked road to avoid wear and tear on its tyre is given by (a) √Rg tanθ (b)√Rg Cot θ (c) √Rg Sin θ (d) √Rg Cos θ (1) 2024 MARCH
+A: Ans: a) √Rg tanθ
+
+### ch04 pdf q7 tags=[]
+Q: Static friction opposes impending motion : (a)Write the mathematical equation connecting the limiting value of static friction with normal reaction. (b)Derive expression for maximum safe speed on a level road. (c)A cyclist speeding at 18 km/h on a level road takes a sharp circular turn of radius 3 m without reducing the speed.The coefficient of static friction between the tyre and the road is 0.1.Will the cyclist slip while taking the turn.Why ?(1+2+2) SEP 2023
+A: Ans: a. Fs = μsN b. Refer Q 2 c. 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 𝑣𝑚𝑎𝑥= √0.1𝑥3 𝑥 9.8 = √2.94 = 1.71m/s Vcycle= 18 km/hr. = 5 m/s > 1.71 The cyclists will slip while turning
+
+### ch04 pdf q8 tags=['March 2023']
+Q: ---------- is the measure of inertia MARCH 2023
+A: Ans: Mass
+
+### ch04 pdf q11 tags=[]
+Q: State and prove Newton’s second law of motion .(3) OCT 2022
+A: Ans: Refer Q1
+
+### ch04 pdf q15 tags=[]
+Q: The various forces acting on a car (P) on a banked road are shown in the figure. JAN 2022 (a) Name the forces labelled N and f. (b) The sum of the forces ----------- and ------------ provides the necessary centripetal force for the car.(3)
+A: Ans a) N – Normal Reaction. f –force of friction b) N Sinθ and f Cosθ
+
+### ch04 pdf q18 tags=[]
+Q: A light and a heavy body have equal momentum.Which one has greater kinetic energy ?(1)
+A: Ans : lighter body JAN 2022
+
+### ch04 pdf q20 tags=['June 2022']
+Q: A child of mass 30 kg is standing inside a lift. (a)What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration ? (b)Write an expression for the apparent weight of the child. (c)Find the apparent weight of the child, if the lift is moving down with constant acceleration of 5 m/s2. ( 1 + 1 + 2 )
+A: Ans : JUNE 2022 a) apparent weight increases b) Apparent weight = mg +ma c) when the lift goes down with constant acceleration, Apparent weight = mg-ma = m (g-a) = 30 ( 9.8-5) = 144 N
+
+### ch04 pdf q21 tags=['June 2022']
+Q: Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. (a)Draw the schematic diagram of a vehicle on a banked road and mark the various force acting on it. JUNE 2022 (b)Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force( 2 + 3)
+A: Ans: Refer Q12
+
+### ch04 pdf q22 tags=[]
+Q: Momentum is a -------------- quantity. (vector/scalar) SEPT 2021
+A: Ans: vector
+
+### ch04 pdf q25 tags=[]
+Q: Various forces acting on a car in circular motion through a banked road is shown. (a)Write the name of forces A and B. (b)A cyclist travelling on a level road takes a sharp circular turn of radius 3 m without reducing the speed. The co-efficient of static friction between the tyres and the roads is 0.1.Calculate the maximum permissible speed to avoid slipping. ( 2 + 3 = 5 ) SEP 2021
+A: Ans : (a) A . normal reaction (N) B – centripetal force or N sinθ + f Cosθ b) 𝑣𝑚𝑎𝑥= √𝜇𝑠𝑅𝑔 = √0.1 𝑥 3𝑥9.8 = √2.94 = 1.715 m/s
+
+
+## CH 5: 4 missing
+### ch05 pdf q2 tags=[]
+Q: Define power.Write its unit and dimension (2)
+A: Ans: Power of a body is defined as the rate of doing work by the body. Unit: J/S= Watt (W) Dimension:M L² T ˉ³
+
+### ch05 pdf q6 tags=[]
+Q: State work- energy theorem for conservative force (2)
+A: Ans:According to this principle, the workdone by a force is equal to change in the kinetic energy of the body.
+
+### ch05 pdf q11 tags=[]
+Q: Write whether the work done in the following cases is positive,negative or zero (a).The work done by the frictional force during the motionof an object (b). The work done by the gravitational force during the motion of an object on a horizontal surface ( 2)
+A: Ans: (a) Negative (b) Zero
+
+### ch05 pdf q12 tags=[]
+Q: Write the SI Unit and dimensional formula of energy (2)
+A: Ans: Jule or Kgm2s-2 or Kwh or Nm [E] =ML2T-2
+
+
+## CH 6: 12 missing
+### ch06 pdf q1 tags=['Model 2026']
+Q: a) Define moment of inertia [MODEL 2026] b) State any two factors on which the moment of inertia of a rigid body depends
+A: Ans: a) ) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)i) mass of the body ii)position and orientation of body [MODEL 2026]
+
+### ch06 pdf q2 tags=[]
+Q: a) The rotational analogue of mass in linear motion is ….. b) Derive the relation between torque and angular momentum
+A: Ans: a) Moment of inertia b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏
+
+### ch06 pdf q5 tags=['March 2025']
+Q: a) In rotation of a rigid body about a fixed axis ,every particle of the body has same……(linear velocity/angular velocity) b) The quantity angular velocity is ……..(scalar/vector)
+A: Ans: a) Angular velocity b) vector [MARCH 2025]
+
+### ch06 pdf q7 tags=['Model 2024']
+Q: a) Define moment of inertia of a body [MODEL 2024] b) Which physical quantity is represented by the product of moment of inertia and angular velocity?
+A: Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)Angular momentum [MODEL 2024]
+
+### ch06 pdf q8 tags=['March 2024']
+Q: a) The rotational analogue of mass in linear motion is… b) The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+A: Ans: a) moment of inertia b) ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 9,a)state and explain [MARCH 2024] (i) Torque (ii) Angular momentum b) Write the relation between torque and angular momentum Ans: a) (i) When an external force acting on a body has a tendency to rotate the body about an axis ,then the force is said to exert a torque.it is measured as the product of magnitude of force and perpendicular distance between the line of action of the force and axis of rotation ie torque 𝜏 = 𝑟 x 𝐹 (ii) the moment of linear momentum of a particle about an axis is called angular momentum. it is measured as the product of magnitude of linear momentum and perpendicular distance of the particle from the axis of rotation ie angular momentum 𝑙 = 𝑟 x 𝑝 b) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏
+
+### ch06 pdf q10 tags=['March 2024']
+Q: The moment of inertia of a disc about an axis passing through The centre and perpendicular toits plane is… [MARCH 2024]
+A: Ans: I= 1 2 MR2
+
+### ch06 pdf q11 tags=['Model 2023']
+Q: a) What is moment of force? [MODEL 2023] b) Under what conditions, the torque due to an applied force is zero ?
+A: Ana: a) torque or rotating effect of force b) i) when force is applied on origin or axis of rotation ii) when angle between position vector and force is zero or 1800 [MODEL 2023]
+
+### ch06 pdf q12 tags=[]
+Q: a) State law of conservation of angular momentum b) What is the torque of the force 𝐹 = (2𝑖̂- 5𝑗̂ +4𝑘̂ ) acting at the point 𝑟 = (3𝑖̂-+3𝑗̂ +3𝑘̂) about the origin
+A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) 𝜏 = 𝑟 x 𝐹 = 𝑖̂ 𝑗̂ 𝑘̂ 3 3 3 2 -5 4 = 𝑖̂ (12- -15) - 𝑗̂(12-6) + 𝑘̂ (-15-6) = 27𝑖̂- 6𝑗̂ -21𝑘̂
+
+### ch06 pdf q13 tags=['March 2023']
+Q: The point at which the whole mass of the body is supposed to be concentrated is called……….
+A: Ans: centre of mass [MARCH 2023]
+
+### ch06 pdf q14 tags=['March 2023']
+Q: What are the factors affecting moment of inertia of an object
+A: Ans: i) mass of the body [MARCH 2023] ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis
+
+### ch06 pdf q15 tags=['Model 2022']
+Q: a) State law of conservation of angular momentum b) Based on law of conservation of angular momentum ,how does the speed of a ballet dancer vary when i) Outstretching her arms and legs ii) Folding her arms and legs
+A: Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b)L= I𝜔 i) on out stretching radius r increases therefor I increases, 𝜔 decreases ii) On folding radius r decreases therefor I decreases, 𝜔 increases [Model 2022]
+
+### ch06 pdf q16 tags=['June 2022', 'Model 2022']
+Q: The angular momentum of a rotating body is , 𝑙 = 𝑟 x 𝑝 Using this relation arrive at the equation 𝑑𝑙 𝑑𝑡 = 𝜏
+A: Ans: ) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 [MODEL 2022] 17 i) What are analogues of mass and force in rotational motion ii) Derive an expression for kinetic energy of a rotating body Ans: i) moment of inertia and torque ii) KE of a particle = 1 2mv2 but v= r𝜔 KE = 1 2mr2𝜔2 KE of whole body = ∑1 2 m𝑟2𝜔2= 1 2 𝜔2 ∑𝑚𝑟2 but ∑𝑚𝑟2 =I KE== 1 2I𝜔2 [JUNE 2022] 18 The angular speed of a rotating body changes from 1 to 2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases. Ans: I1𝜔1 = I2𝜔2 but I= MK2 M𝐾1 2 𝜔1 = M𝑘2 2𝜔2 𝐾1 𝐾2 =√ 𝜔2 𝜔1 [JUNE 2022] 19.a) 𝜏 is the torque and L is the angular momentum of rotating rigid body show that 𝑑𝐿⃗ 𝑑𝑡 = 𝜏 b) Calculate the duration of a day when earth shrinks to 1 8 𝑡ℎ of its initial volume Ans: a) 𝑙 = 𝑟 x 𝑝 𝑑𝑙 𝑑𝑡 = 𝑑 𝑑𝑡 (𝑟 x 𝑝 ) = 𝑑𝑟 𝑑𝑡 x 𝑝 + 𝑟 x 𝑑𝑝 𝑑𝑡 = 𝑣 × 𝑝 + 𝑟 × 𝐹 𝑑𝑙 𝑑𝑡 = 𝑣 × 𝑚 𝑣 + 𝜏 (but 𝑣 × 𝑣 = 0) ∴ 𝑑𝑙 𝑑𝑡 = 𝜏 b) I1𝜔1 = I2𝜔2 V2 = 1 8 V1 ∴ R2 = 𝑅1 2 For sphere I= 2 5 MR2 and 𝜔 = 2𝜋 𝑇 2 5 M𝑅1 2 × 1 𝑇1 = 2 5 M𝑅2 2 × 1 𝑇2 𝑅12 𝑇1 = 𝑅22 𝑇2 𝑅12 𝑇1 = (𝑅1 2 )2 𝑇2 T2 = 𝑇1 4 = 24 4 6hrs
+
+
+## CH 7: 5 missing
+### ch07 pdf q1 tags=['September 2021']
+Q: Identify the fundamental force in nature from the following; SEPTEMBER 2021 (i)Gravitational force (ii) Elastic force (iii) Restoring force (iv) Frictional force
+A: Ans : Gravitational force
+
+### ch07 pdf q2 tags=['September 2021']
+Q: Name the branch of Science which deals with the study of stars. SEPTEMBER 2021
+A: Ans :Astrophysics
+
+### ch07 pdf q14 tags=['March 2025']
+Q: Acceleration due to gravity is independent of ___ (mass of earth / mass of body) MARCH 2025
+A: Ans: mass of body
+
+### ch07 pdf q15 tags=['March 2025']
+Q: Potential energy is an energy relative to conservative force. MARCH 2025 ,IMPT2023 (a) Define gravitational Potential energy. (b) Derive the equation for gravitational potential energy of a particle on earth surface and hence derive gravitational potential (c) Is gravitational Potential energy positive or negative? Comment on it.
+A: Ans: (a) The gravitational potential energy of a a body at a point is defined as the amount of work done in bringing the body from infinity to that point against the gravitational force. (b) dW = Fdx = 𝐺𝑀𝑚 𝑥2 dx Work done in bringing the body from infinity to on earth surface. W = ∫𝑑𝑊 𝑅 ∞ = ∫ 𝐺𝑀𝑚 𝑥2 𝑅 ∞ dx = - 𝐺𝑀𝑚 𝑅 This work done is stored inside the body as its gravitational potential energy(U) U = - 𝐺𝑀𝑚 𝑅 Gravitational potential is the work done to bring unit mass from infinity to the point. Gravitational potential =- 𝐺𝑀 𝑅 (c ) Gravitational potential energy is negative. It shows that it is a bound system
+
+### ch07 pdf q17 tags=['Improvement 2023']
+Q: At what height the value of g will be half of that on the surface of earth. IMPT 2023
+A: Ans; g’ = g (1- 2ℎ 𝑅 ) 𝑔 2 = g (1- 2ℎ 𝑅 ) ∴ h= 𝑅 4
+
+
+## CH 8: 4 missing
+### ch08 pdf q1 tags=[]
+Q: State true or false : ‘The stretching of a coil determined by it’s shear modulus’ (1)
+A: Ans: True
+
+### ch08 pdf q6 tags=[]
+Q: Stress-strain curve of steel wire is shown below. From the plot, identify the following : (2) JAN 2022
+A: 
+
+### ch08 pdf q12 tags=[]
+Q: Two wires of diameter .25 cm one made of steel and the other made of brass are loaded as shown in the figure.The unloaded length of steel wire is 1.5 m and that of brass wire is 1 m .Compute the elongations of steel and brass wire (3)
+A: Ans: SAY 2021 A typical stress-strain curve for a metal is given below.
+
+### ch08 pdf q13 tags=[]
+Q: What is denoted by the points A and B. (2)
+A: Ans: A – Proportional limit B – Yield point
+
+
+## CH 9: 4 missing
+### ch09 pdf q1 tags=['March 2025']
+Q: Three vessels A,B and C contain different amounts of liquid are shown in figure. All up to the same height. This phenomenon is an illustration of _________________ (MARCH 2025)
+A: Ans: Hydraustatic paradox
+
+### ch09 pdf q2 tags=['March 2025']
+Q: (a) The pressure at depth below the surface of a liquid open to atmosphere is greater than atmospheric pressure. Excess pressure at depth is called ________________ (b)Calculate the pressure on a swimmer 10m below the surface of a lake. (MARCH 2025)
+A: Ans: a) Gauge pressure b) P = Pa + hρg P = (1.013 × 105) + (10 × 103 × 9.8) P = 1.993 × 105Pa
+
+### ch09 pdf q14 tags=['March 2022']
+Q: a) State Pascal’s Law. b) The schematic diagram of a hydraulic lift is shown in figure. Using pascal’s law, find the value of F2 in terms of A1 and A2.(A1 and A2 are area of pistons) ( MARCH 2022)
+A: Ans: (a) For a continuous incompressible fluid in equilibrium, the pressure applied at any point is equally transmitted in all directions and in the same amount. (b)The pressure on smaller piston P = 𝐹1 𝐴1 The pressure on larger piston P = 𝐹2 𝐴2 𝐹1 𝐴1 = 𝐹2 𝐴2 𝐹2 = 𝐹1 𝐴 𝑎
+
+### ch09 pdf q19 tags=['Improvement 2022']
+Q: Derive the expression for capillary height. (IMPROVEMENT 2022)
+A: Ans: Consider a vertical capillary tube of circular cross section(radius a) inserted in to an open vessel of water. The excess pressure on the concave meniscus, (Pi – Po ) = 2𝑆 𝑅 cos θ = 𝑎 𝑟 r = 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆 𝑎 𝑐𝑜𝑠𝜃 (Pi – Po ) = 2𝑆𝑐𝑜𝑠𝜃 𝑎 Consider two points A and B in same horizontal level. i.e, points are at same pressure. Pressure at A = Pi Pressure at B = P = Po + hρg Pi = Po + hρg (Pi – Po ) = hρg hρg = 2𝑆𝑐𝑜𝑠𝜃 𝑎 h = 2𝑆𝑐𝑜𝑠𝜃 𝑎𝜌𝑔 This is the expression for capillary ascent.
+
+
+## CH 10: 3 missing
+### ch10 pdf q1 tags=[]
+Q: Name the substance which has the highest specific heat capacity.(1)
+A: Ans:water
+
+### ch10 pdf q3 tags=[]
+Q: Explain anomalous behaviour of water related to thermal expansion.(2)
+A: Ans: Most substances expand when heated and contract when cooled. However, water behaves differently between 0°C and 4°C. When water is heated from 0°C to 4°C, it contracts instead of expanding, and When cooled from 4°C to 0°C, it expands instead of contracting. Thus water has maximum density at 4°C.
+
+### ch10 pdf q9 tags=[]
+Q: At what temperature does water have maximum density and minimum volume?(1)
+A: Ans: 4°C
+
+
+## CH 11: 3 missing
+### ch11 pdf q6 tags=[]
+Q: Thermodynamic variable whose value is equal for two systems in thermal equilibrium is called (1)
+A: Ans: Temperature
+
+### ch11 pdf q12 tags=[]
+Q: Derive an equation for the work done in an isothermal process. (2)
+A: Ans: Refer Question-4(b).
+
+### ch11 pdf q13 tags=[]
+Q: Draw the schematic diagram of a heat engine. (2)
+A: Ans:
+
+
+## CH 12: 3 missing
+### ch12 pdf q5 tags=['2022 March']
+Q: The pressure exerted by a gas is given by the equation P = 1 3 nm V2̅̅̅̅ N is the number density of molecules, m is mass of each molecule and V2̅̅̅̅ is the mean of squared speed. Find the average kinetic energy of a molecule.
+A: Ans: According to kinetic theory of an ideal gas of gas PV = 1 3 𝑀 𝑣2̅̅̅̅ By the ideal gas equation, 𝑃𝑉= 𝑁𝐾𝐵𝑇 So, 1 3 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 Or, 2 3 1 2 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 𝑁𝐾𝐵𝑇 𝐾𝐸̅̅̅̅ = 3 2 NKBT [2022 MARCH]
+
+### ch12 pdf q8 tags=['2023 March']
+Q: a) State the law of equipartition of energy. (b) A box contains an equal number of molecules of hydrogen and oxygen. If there is a fine hole on top of the box, which gas will leak rapidly ?Why ? (c) When gas is heated, its temperature increases. Explain it on the basis of kinetic theory of gases.
+A: Ans: (a) refer question 6 b) average kinetic energy of a molecule is , 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 KBT so, 𝑣2̅̅̅̅ = 3 𝐾𝐵𝑇 𝑀 𝑣𝑟𝑚𝑠 𝛼1 √𝑀 As molecular mass of hydrogen < molecular mass of oxygen Hydrogen will leak rapidly. c) According to the kinetic theory of gases, the temperature of a gas depends on the average kinetic energy of its molecules. When a gas is heated, its molecules gain kinetic energy and move faster. Therefore, the increase in molecular motion results in an increase in temperature. [2023 MARCH]
+
+### ch12 pdf q10 tags=[]
+Q: According to kinetic theory of gas “the collision between gas molecules are elastic” the statement is true/false
+A: Ans: True
+
+
+## CH 13: 6 missing
+### ch13 pdf q2 tags=['March 2024']
+Q: The condition for simple harmonic motion is --------------------------- (1) MARCH 2024
+A: Ans:acceleration is proportional to displacement and it is directed towards the mean position 𝑎∝−𝑥 or 𝐹∝−𝑥
+
+### ch13 pdf q4 tags=['March 2023']
+Q: (a) Derive an expression for time period of oscillation of a Simple Pendulum. (2) (b) Can a pendulum clock show correct time inside a spaceship ? Why ? (1) MARCH 2023
+A: Ans:a) 𝜏 = −L (mg sinθ ) --------------(1) Also τ = I α -----------------(2) From eqn (1) and (2) 𝐼𝛼= −𝐿𝑚𝑔 𝑠𝑖𝑛𝜃 𝛼= − 𝑚𝑔𝐿 𝐼 𝜃 ---------------(3) (since θ is very small, sinθ≈θ) Acceleration of SHM , 𝑎= −𝜔2𝑥 -------------------(4) Comparing eqns (3) and (4) 𝜔2 = 𝑚𝑔𝐿 𝐼 But 𝐼= 𝑚𝐿2 Therefore 𝜔2 = 𝑚𝑔𝐿 𝑚𝐿2 Or 𝜔= √ 𝑔 𝐿 2𝜋𝜈= √ 𝑔 𝐿 𝜈= 1 2𝜋√ 𝑔 𝐿 Or period of simple pendulum 𝑇= 2𝜋√ 𝐿 𝑔 (b) No, a pendulum clock cannot show the correct time inside a spaceship because it depends on gravity. In a satellite the body is in stateof weightlessness and g=0. So the pendulum does not work.
+
+### ch13 pdf q5 tags=['Improvement 2023']
+Q: (a) Define Simple Harmonic Motion(SHM) (1) (b) For a SHM time period is T=2s, if the displacement from the mean position is 10cm, calculate the instantaneous acceleration. (2) IMPROVEMENT 2023
+A: Ans: (a)A motion is said to be simple harmonic if the acceleration is proportional to displacement from mean position and it is directed towards the mean position. 𝑎∝−𝑥 (b) 𝜔= 2𝜋 𝑇= 2×3.14 2 = 3.14 𝑎= −𝜔2𝑥 = −3.142 × 10 × 10−2 = -0.986m/s2
+
+### ch13 pdf q8 tags=['Improvement 2022']
+Q: (a) Derive the expression for period of oscillation of a simple pendulum. (4) (b) What is the length of second pendulum ? (1) Improvement 2022
+A: Ans: (a) Refer answer 4(a) (b) Refer answer 7(c)
+
+### ch13 pdf q9 tags=['Hse 2021']
+Q: Derive an expression for period of a simple pendulum (4) HSE 2021
+A: Ans: Refer answer 4(a)
+
+### ch13 pdf q10 tags=['Improvement 2021']
+Q: (a) The displacement – time relation of a simple harmonic motion is shown below. Draw a graph showing the corresponding velocity – time relation. (2) (b) What is the length of a simple pendulum, which ticks seconds if value of acceleration due to gravity at the place is 9.8 ms–2 ? (2) IMPROVEMENT 2021
+A: Ans: (a) (b) T=2s 𝑇2 = 4𝜋2 𝑙 𝑔 𝑙= 𝑔𝑇2 4𝜋2 = 9.8×4 4×3.142 = 1𝑚
+
+
+## CH 14: 9 missing
+### ch14 pdf q2 tags=[]
+Q: What are beats ? 1
+A: Ans..The waxing and waning of intensity of sound due to the interference of two sound waves of close frequencies
+
+### ch14 pdf q3 tags=['2023 March']
+Q: Explain the speed of longitudinal wave and write the value of speed of sound at 00C After Laplace correction.
+A: Ans. 3 Speed of longitudinal wave is , V=√ 𝐸 𝜌 = √ 𝑌 𝜌 = √ 𝐵 𝜌 =√ 𝑟𝑃 𝜌 V = 331m𝑠−1 or 331.3m 𝑠−1 2023 MARCH
+
+### ch14 pdf q5 tags=[]
+Q: (a) A string is stretched between two fixed supports and a note of sound is heard when it is plucked at its middle point. (i) How standing waves are produced ? 1 (ii) Derive an expression for the frequency of sound produced by the first two modes of vibration. 2 (b) Where will a man hear a louder sound in the case of stationary wave (node or anti node) ?
+A: Ans : 1 (a) (i) Superposition of incident and its own reflected wave in the string produces standingwave (ii) First mode L = 𝜆 2 For First mode L = 𝜆 2 𝜆 = 2L 𝑣1= 𝑉 𝜆 = 𝑉 2𝐿 Second mode L = 2 𝜆 2 For Second mode L = 2 𝜆 2 𝜆= 2𝐿 2 𝑣2= 𝑉 𝜆 = 𝑉 2𝐿 2 = 2𝑉 2𝐿 = 2𝑣1 (b) Antinode 2023 (IMP)
+
+### ch14 pdf q6 tags=['2022 Improvement']
+Q: (a) A transverse harmonic wave is described by Y=3.0 Sin(0.018x+36t), where x and y are in cm. The amplitude of tis wave is…………………………………………………. 1 (b)The figure below Shows the fundamental mode or first harmonic in a stretched string when a standing wave is formed in the string Draw the figure that shows the second harmonic in the string. If L is the length of string and v is the speed of the wave in the string, what are the equations of first and second harmonic frequencies ?
+A: Ans : 3 (a) Amplitude = 3cm 1 L = 2 𝜆 2 For first harmonics, frequency 𝑣1 = 𝑉 2𝐿 (b )For second harmonics frequency 𝑣2 = 2 𝑣1 = 2( 𝑉 2𝐿) = 𝑉 𝐿 2022 IMPROVEMENT
+
+### ch14 pdf q7 tags=[]
+Q: Write the equation for a speed of a transverse wave on a stretched string.
+A: Ans : V = √ 𝑇 𝜇 T – Tension on string. 𝞵 - Leniar mass density 2
+
+### ch14 pdf q9 tags=[]
+Q: In the case of stationary waves, the displacement of a particle at positions of node is ________.
+A: Ans : Zero
+
+### ch14 pdf q10 tags=['2021 September']
+Q: (a) Draw the pattern of waveforms of the first two harmonics in a closed pipe. (b) Show that in a closed pipe, the frequencies of first two harmonics are in the ratio 1 : 3.
+A: Ans : (a) ( b) L = 𝜆 4 𝜆 = 4L L =3( 𝜆 4 ) , 𝜆= 3𝐿 3 𝑣 = 𝑉 𝜆 = 𝑉 4𝐿 = 𝑣1 𝑣2 = 𝑉 𝜆 = 𝑉 4𝐿 3 =3( 𝑉 4𝐿 )= 3 𝑣1 , fundamental frequency Ratio 𝑣1 : 𝑣2 =1:3 2021 SEPTEMBER
+
+### ch14 pdf q11 tags=[]
+Q: A wave travelling along a string is described by, y(x, t) = 0.005 sin (80.0 x – 3.0 t), in which the numerical constants are in SI units. Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave.
+A: Ans : Given y(x, t )=0.005 sin (80 x-3.0t ) We have Std eqn, y( x, t)= A sin( kx-𝜔 t) Comparing two equations, (a ) Amplitude, A=0.005m (b ) K=80, wavelength 𝜆= 2𝜋 𝐾 = 2𝜋 80 =0.0785m (c ) 𝜔 =3 , Period T = 2𝜋 𝑤 = 2𝜋 3 =2.09 sec Frequency f == 1 𝑇 = 3 2𝜋 = 1 2.09 =0.478Hz CREDITS: 1.SITARA V , Calicut Girls Hss 2.AFSAL KP,,Chakkalakkal Hss , Madavoor 3.SABIRA M, GHSS Beypore 4.ARCHANA N , Thiruvangoor Hss , Koyilandy 5.SHAMEEHA.K, GHSS Kottapuram 6.SEEMA PUTHUSSERI.,MM Hss Parappil 7.BINDU M, GHSS Kayanna 8.DR. SUJITH P, GHSS Vazhakkad 9.SABITHA EJDT Islam HSS , Kozhikode 10.SHINI C,GHSS Kakkodi. 11.DAYANA KURIAKOSE ,GHSS Narikkuni
+
+### ch14 pdf q12 tags=[]
+Q: SREESHAIJU, GVHSS Koyilandi 13 SUMITH P, S K Pottekkat Memorial Govt. Vocational & Higher Secondary School .
+A: 
+
+
+## topic counts
+ch01-t01: 2
+ch01-t02: 3
+ch01-t03: 2
+ch01-t04: 2
+ch01-t06: 4
+ch01-t07: 2
+ch02-t01: 3
+ch02-t02: 4
+ch02-t04: 2
+ch02-t09: 2
+ch03-t01: 4
+ch03-t02: 2
+ch03-t03: 4
+ch03-t06: 2
+ch04-t01: 4
+ch04-t03: 3
+ch04-t04: 3
+ch04-t08: 2
+ch04-t11: 2
+ch05-t01: 2
+ch05-t02: 2
+ch05-t03: 2
+ch05-t04: 2
+ch05-t05: 2
+ch06-t01: 1
+ch06-t02: 1
+ch06-t03: 1
+ch06-t05: 1
+ch06-t09: 1
+ch06-t10: 1
+ch07-t01: 3
+ch07-t02: 2
+ch07-t04: 4
+ch07-t05: 2
+ch08-t01: 3
+ch08-t02: 2
+ch08-t03: 2
+ch08-t08: 2
+ch09-t01: 3
+ch09-t02: 2
+ch09-t03: 4
+ch09-t04: 3
+ch09-t05: 3
+ch10-t01: 3
+ch10-t02: 3
+ch10-t07: 4
+ch11-t01: 3
+ch11-t03: 3
+ch11-t08: 2
+ch11-t09: 2
+ch12-t01: 4
+ch12-t02: 4
+ch12-t04: 2
+ch13-t01: 1
+ch13-t02: 2
+ch13-t04: 1
+ch13-t05: 1
+ch14-t01: 1
+ch14-t02: 1
+ch14-t03: 1

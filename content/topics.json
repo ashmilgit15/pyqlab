@@ -1,0 +1,1010 @@
+[
+  {
+    "id": "ch01-t01",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Principle of homogeneity and unit conversion",
+    "scope": "Principle of homogeneity of dimensions, converting physical quantities between systems of units, and uses and limitations of dimensional analysis."
+  },
+  {
+    "id": "ch01-t02",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Deriving relations by dimensional analysis",
+    "scope": "Deriving expressions for physical quantities (time period of simple pendulum, centripetal force, orbital/wave speed) from dimensional dependence."
+  },
+  {
+    "id": "ch01-t03",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Dimensional formulae and unknown constants",
+    "scope": "Writing dimensional formulae and SI units of physical quantities and constants (G, k, η), and finding dimensions of constants in equations like x = a + bt + ct²."
+  },
+  {
+    "id": "ch01-t04",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Practical units of length and SI prefixes",
+    "scope": "Large and small units of length (light year, astronomical unit, parsec, angstrom, fermi, micron), order of magnitude, and unit matching."
+  },
+  {
+    "id": "ch01-t05",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Significant figures and rounding off",
+    "scope": "Counting significant figures in measurements, rounding off, and significant-figure rules in arithmetic operations."
+  },
+  {
+    "id": "ch01-t06",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Fundamental quantities and SI units",
+    "scope": "Fundamental and derived physical quantities, seven SI base units and symbols, supplementary units (radian for plane angle, steradian for solid angle), and dimensionless quantities."
+  },
+  {
+    "id": "ch01-t07",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Checking dimensional correctness of equations",
+    "scope": "Testing dimensional validity of physical equations using the principle of homogeneity and identifying missing factors (such as c in relativistic relations)."
+  },
+  {
+    "id": "ch01-t08",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Errors, accuracy, precision, and error combination",
+    "scope": "Accuracy vs precision, least count and instrument resolution (Vernier calipers), absolute, relative, and percentage errors, and propagation of errors in sums, differences, products, and powers."
+  },
+  {
+    "id": "ch01-t09",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Parallax method for indirect distances",
+    "scope": "Measuring large astronomical distances and planetary/lunar diameters using the parallax angle and baseline method."
+  },
+  {
+    "id": "ch01-t10",
+    "chapter": 1,
+    "chapterTitle": "UNITS AND MEASUREMENTS",
+    "text": "Scope of physics and fundamental forces",
+    "scope": "Pre-2023 Physical World concepts: branches of physics, four fundamental forces in nature (gravitational, electromagnetic, strong and weak nuclear) and their relative strengths, and conservation laws."
+  },
+  {
+    "id": "ch02-t01",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Position–time graphs and velocity",
+    "scope": "Interpreting position–time (x–t) graphs: slope as velocity, comparing velocities of objects, finding meeting times, and sketching v–t from x–t."
+  },
+  {
+    "id": "ch02-t02",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Velocity–time and acceleration–time graphs",
+    "scope": "Slope of v–t as acceleration, area under v–t as displacement, area under a–t as change in velocity, deriving kinematic equations graphically, and impossible 1D graphs."
+  },
+  {
+    "id": "ch02-t03",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Uniform motion, average and instantaneous speed",
+    "scope": "Uniform vs non-uniform motion, average speed and average velocity, instantaneous velocity, and tabular velocity–time data analysis."
+  },
+  {
+    "id": "ch02-t04",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Path length, displacement, and acceleration",
+    "scope": "Frames of reference (inertial and non-inertial), 1D/2D/3D motion, distance vs displacement inequalities, and zero velocity with non-zero acceleration."
+  },
+  {
+    "id": "ch02-t05",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Kinematic equations for uniform acceleration",
+    "scope": "Algebraic derivations and applications of v = u + at, x = v₀t + ½at², and v² = v₀² + 2ax, including equal-time distance/velocity ratios."
+  },
+  {
+    "id": "ch02-t06",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Stopping distance and uniform retardation",
+    "scope": "Stopping distance of vehicles under uniform deceleration, braking retardation numericals, and driver reaction time."
+  },
+  {
+    "id": "ch02-t07",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Relative velocity in one dimension",
+    "scope": "Relative velocity of bodies moving along the same or opposite directions on parallel tracks (trains, overtaking, motion on a moving frame)."
+  },
+  {
+    "id": "ch02-t08",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Free-fall motion and graphical profiles",
+    "scope": "Position–time, velocity–time, and acceleration–time graphs for a freely falling body, Galileo's law of odd numbers, and motion under constant gravity."
+  },
+  {
+    "id": "ch02-t09",
+    "chapter": 2,
+    "chapterTitle": "MOTION IN A STRAIGHT LINE",
+    "text": "Vertical projection under gravity",
+    "scope": "Balls thrown vertically upward or dropped from a height/tower: time to maximum height, total time in air, maximum height, and impact velocity."
+  },
+  {
+    "id": "ch03-t01",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Projectile motion, trajectory, and components",
+    "scope": "Galileo's independence of horizontal and vertical motions, parabolic trajectory equation, velocity components at any instant, and horizontal projection from a height."
+  },
+  {
+    "id": "ch03-t02",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Uniform circular motion and centripetal force",
+    "scope": "Characteristics of uniform circular motion and deriving the expression for centripetal acceleration a = v²/r = ω²r."
+  },
+  {
+    "id": "ch03-t03",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Vector addition and parallelogram law",
+    "scope": "Triangle and parallelogram laws of vector addition, deriving resultant magnitude and direction, and finding the angle between two vectors."
+  },
+  {
+    "id": "ch03-t04",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Scalars, vectors, equality, and null vectors",
+    "scope": "Distinguishing scalar and vector quantities, conditions for equality of vectors, position and displacement vectors, unit vectors, and null (zero) vector properties."
+  },
+  {
+    "id": "ch03-t05",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Vector resolution, dot and cross products",
+    "scope": "Resolving a vector into rectangular components, orthogonal unit vectors (i, j, k), scalar (dot) product, angle between vectors, and vector (cross) product."
+  },
+  {
+    "id": "ch03-t06",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Projectile range, height, and time of flight",
+    "scope": "Deriving time of flight, maximum height, and horizontal range of an oblique projectile, angle for maximum range (45°), complementary angles, and numericals."
+  },
+  {
+    "id": "ch03-t07",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Relative velocity in two dimensions",
+    "scope": "Relative velocity in a plane, rain–umbrella problems, and velocity of one moving object relative to another in 2D."
+  },
+  {
+    "id": "ch03-t08",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Angular velocity and circular motion numericals",
+    "scope": "Angular displacement, angular velocity, relation v = rω, revolution frequency/period, and numericals on stone/insect in circular motion."
+  },
+  {
+    "id": "ch03-t09",
+    "chapter": 3,
+    "chapterTitle": "MOTION IN A PLANE",
+    "text": "Motion in a plane with constant acceleration",
+    "scope": "2D kinematic equations in vector form: position and velocity vectors as functions of time under constant acceleration."
+  },
+  {
+    "id": "ch04-t01",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Circular motion of a vehicle on a level road",
+    "scope": "Forces acting on a car taking a turn on a flat circular road and deriving maximum safe speed v = √(μₛRg) due to static friction."
+  },
+  {
+    "id": "ch04-t02",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Inertia and Newton's first law of motion",
+    "scope": "Aristotle's fallacy, inertia of rest/motion/direction, mass as the measure of inertia, and qualitative applications of Newton's first law."
+  },
+  {
+    "id": "ch04-t03",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Momentum and Newton's second law of motion",
+    "scope": "Linear momentum (vector nature), stating Newton's second law, deriving F = ma, defining 1 N, and external force on a system."
+  },
+  {
+    "id": "ch04-t04",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Conservation of linear momentum and recoil",
+    "scope": "Stating and proving the law of conservation of linear momentum, recoil of a gun, bullet–gun numericals, and motion on frictionless surfaces."
+  },
+  {
+    "id": "ch04-t05",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Newton's third law of motion",
+    "scope": "Action and reaction forces, why they do not cancel each other, and everyday applications of Newton's third law."
+  },
+  {
+    "id": "ch04-t06",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Equilibrium of concurrent forces and tension",
+    "scope": "Equilibrium condition ΣF = 0 for concurrent forces, tension in suspended masses/strings, and connected-body problems."
+  },
+  {
+    "id": "ch04-t07",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Kinetic and rolling friction, reducing friction",
+    "scope": "Kinetic (sliding) friction vs rolling friction, advantages/disadvantages of friction, and methods of reducing friction (lubricants, ball bearings)."
+  },
+  {
+    "id": "ch04-t08",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Static and limiting friction, laws of friction",
+    "scope": "Self-adjusting static friction, laws of limiting friction (f_max = μₛN), independence of contact area, and friction–normal reaction relation."
+  },
+  {
+    "id": "ch04-t09",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Angle of repose and friction numericals",
+    "scope": "Angle of friction, angle of repose on an inclined plane (μₛ = tan θ), and maximum acceleration without slipping (train–box problems)."
+  },
+  {
+    "id": "ch04-t11",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Impulse, impulsive force, and F–t graphs",
+    "scope": "Definition and SI unit of impulse, impulse–momentum theorem, area under force–time graph, and collision impulse numericals (cricket/billiard balls)."
+  },
+  {
+    "id": "ch04-t13",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Banking of roads and maximum safe speed",
+    "scope": "Free-body force diagram on a banked curve, optimum speed without friction v₀ = √(Rg tan θ), maximum safe speed with friction, and numericals."
+  },
+  {
+    "id": "ch04-t15",
+    "chapter": 4,
+    "chapterTitle": "LAWS OF MOTION",
+    "text": "Apparent weight in a lift and spring balance",
+    "scope": "Apparent weight of a person in a lift accelerating upward/downward or in free fall, and spring balance vs beam balance measurements."
+  },
+  {
+    "id": "ch05-t01",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Kinetic energy and momentum–energy relations",
+    "scope": "Kinetic energy K = ½mv² = p²/(2m), comparing KE when momenta are equal or momentum when KE are equal, and units/dimensions of energy."
+  },
+  {
+    "id": "ch05-t02",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Conservation of mechanical energy in free fall",
+    "scope": "Law of conservation of mechanical energy, proving total mechanical energy E = K + U remains constant at different heights during free fall."
+  },
+  {
+    "id": "ch05-t03",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Conservative and non-conservative forces",
+    "scope": "Properties of conservative and non-conservative forces, zero work in a closed path, relation between conservative force and potential energy, and examples (gravity, spring, friction)."
+  },
+  {
+    "id": "ch05-t04",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Elastic and inelastic collisions",
+    "scope": "Distinguishing elastic, inelastic, and completely inelastic collisions, deriving final velocities in 1D elastic collision, and KE loss in completely inelastic collision."
+  },
+  {
+    "id": "ch05-t05",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Spring potential energy and energy graphs",
+    "scope": "Potential energy of a compressed/stretched spring (U = ½kx²) and graphs of KE, PE, and total mechanical energy for a spring or freely falling body."
+  },
+  {
+    "id": "ch05-t06",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Work done by constant and variable forces",
+    "scope": "Work as dot product W = F·s = Fs cos θ, identifying positive, negative, and zero work situations, and work from area under force–displacement graphs."
+  },
+  {
+    "id": "ch05-t07",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Work–energy theorem and its proofs",
+    "scope": "Stating and proving the work–energy theorem (W = ΔK) for both constant and variable forces."
+  },
+  {
+    "id": "ch05-t08",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Power and commercial unit of energy",
+    "scope": "Average and instantaneous power (P = F·v), SI unit (watt) and dimensions, commercial unit (kWh), and elevator/pump/appliance numericals."
+  },
+  {
+    "id": "ch05-t09",
+    "chapter": 5,
+    "chapterTitle": "WORK, ENERGY AND POWER",
+    "text": "Potential energy and mechanical energy numericals",
+    "scope": "Gravitational potential energy (U = mgh), forms of energy and energy conversions, and numerical problems on work, KE, and PE."
+  },
+  {
+    "id": "ch06-t01",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Moment of inertia and radius of gyration",
+    "scope": "Moment of inertia as rotational analogue of mass, factors affecting MI, radius of gyration, and standard MI formulae for rod, ring, disc, cylinder, and sphere."
+  },
+  {
+    "id": "ch06-t02",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Conservation of angular momentum applications",
+    "scope": "Law of conservation of angular momentum (statement and proof) and qualitative applications (ballet dancer, ice skater, swivel chair, diver)."
+  },
+  {
+    "id": "ch06-t03",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Torque, angular momentum, and τ = dL/dt",
+    "scope": "Definitions of torque (τ = r × F) and angular momentum (L = r × p), deriving τ = dL/dt, and conditions for zero torque."
+  },
+  {
+    "id": "ch06-t04",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Kinematics of rotational motion",
+    "scope": "Angular displacement, angular velocity (same for all particles of a rigid body), angular acceleration, v = rω, and rotational kinematic equations."
+  },
+  {
+    "id": "ch06-t05",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Rotational kinetic energy and dynamics",
+    "scope": "Rotational kinetic energy K = ½Iω², work and power in rotational motion, τ = Iα, and numericals on rotating cylinders/flywheels."
+  },
+  {
+    "id": "ch06-t06",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Parallel and perpendicular axes theorems",
+    "scope": "Statements of parallel axes and perpendicular axes theorems and applying them to find MI of rings, discs, and rods about diameters or tangents."
+  },
+  {
+    "id": "ch06-t07",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Centre of mass and particle systems",
+    "scope": "Definition and position of centre of mass (including bodies where CM lies outside), velocity/acceleration of CM, and external vs internal forces."
+  },
+  {
+    "id": "ch06-t08",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Rolling motion on level and inclined planes",
+    "scope": "Rolling without slipping, total KE of a rolling body, acceleration down an inclined plane, and comparing ring, disc, and sphere rolling times."
+  },
+  {
+    "id": "ch06-t09",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Equilibrium of rigid bodies and moments",
+    "scope": "Translational and rotational equilibrium, principle of moments (lever/balanced meter stick problems), and rotational analogues table."
+  },
+  {
+    "id": "ch06-t10",
+    "chapter": 6,
+    "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
+    "text": "Angular momentum conservation numericals",
+    "scope": "Quantitative problems on L = Iω conservation: shrinking Earth/star day-duration, rotating turntable, and changing radius/angular speed."
+  },
+  {
+    "id": "ch07-t01",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Escape speed and atmospheric retention",
+    "scope": "Definition and derivation of escape speed v_e = √(2GM/R) = √(2gR), values for Earth (11.2 km/s) and Moon (2.38 km/s), independence of mass/angle, and why Moon lacks atmosphere."
+  },
+  {
+    "id": "ch07-t02",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Kepler's laws of planetary motion",
+    "scope": "Statements of Kepler's three laws (orbits, areas, periods), law of areas from angular momentum conservation, and qualitative orbital applications."
+  },
+  {
+    "id": "ch07-t03",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Newton's universal law of gravitation",
+    "scope": "Universal law of gravitation, SI unit and dimensional formula of G, superposition of gravitational forces, and spherical shell properties."
+  },
+  {
+    "id": "ch07-t04",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Variation of g with altitude and depth",
+    "scope": "Acceleration due to gravity g = GM/R², independence of falling body's mass, and deriving variation of g with height h and depth d."
+  },
+  {
+    "id": "ch07-t05",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Earth satellites: orbital speed, period, and energy",
+    "scope": "Deriving orbital velocity v_o, time period T, kinetic, potential, and total energy of a satellite, and relation v_e = √2 v_o."
+  },
+  {
+    "id": "ch07-t06",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Variation of g with latitude and weightlessness",
+    "scope": "Variation of g from poles to equator due to Earth's rotation and shape, zero weight at Earth's centre, and weightlessness in artificial satellites."
+  },
+  {
+    "id": "ch07-t07",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Geostationary and polar satellites",
+    "scope": "Characteristics of geostationary satellites (24 h period, equatorial orbit, west-to-east, ~36000 km altitude) and polar satellites with their applications."
+  },
+  {
+    "id": "ch07-t08",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Gravitational potential and potential energy",
+    "scope": "Definitions and derivations of gravitational potential energy U = -GMm/r and potential V = -GM/r, negative sign significance, and work done lifting masses."
+  },
+  {
+    "id": "ch07-t09",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Kepler's laws numericals and orbit comparisons",
+    "scope": "Quantitative applications of Kepler's second and third laws (T² ∝ r³), planetary period/distance ratios (Saturn year), and elliptical speed comparisons."
+  },
+  {
+    "id": "ch07-t10",
+    "chapter": 7,
+    "chapterTitle": "GRAVITATION",
+    "text": "Gravitation numericals: g, force, and satellites",
+    "scope": "Numerical problems on equal g at height and depth, gravitational force between point masses, and satellite orbital/escape speeds."
+  },
+  {
+    "id": "ch08-t01",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Stress–strain curve and material properties",
+    "scope": "Typical stress–strain curve for a metal, identifying proportional limit, yield point, ultimate tensile strength, fracture point, and comparing ductile/brittle materials."
+  },
+  {
+    "id": "ch08-t02",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Hooke's law and elastic behaviour",
+    "scope": "Statement and validity of Hooke's law, proportionality of stress and strain, and non-Hookean behaviour of elastomers (rubber stress–strain curve)."
+  },
+  {
+    "id": "ch08-t03",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Young's modulus and elongation of wires",
+    "scope": "Definition, SI unit, and dimensions of Young's modulus, why steel is more elastic than rubber, and numericals on stretching loaded wires."
+  },
+  {
+    "id": "ch08-t04",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Elasticity, plasticity, stress, and strain",
+    "scope": "Elastic and plastic bodies, rigid bodies, definitions and types of stress (tensile, compressive, shearing, hydraulic) and corresponding strains."
+  },
+  {
+    "id": "ch08-t05",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Poisson's ratio and elastic potential energy",
+    "scope": "Poisson's ratio (lateral strain to longitudinal strain), theoretical/practical limits, and elastic potential energy stored per unit volume in a stretched wire."
+  },
+  {
+    "id": "ch08-t06",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Shear modulus and torsion of coils",
+    "scope": "Modulus of rigidity (shear modulus), SI unit, shear deformation of cubes/solids, and stretching of helical springs/coils governed by shear modulus."
+  },
+  {
+    "id": "ch08-t07",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Applications of elasticity in structural design",
+    "scope": "I-section beams/girders in bridges to prevent buckling, thickness of crane ropes, and estimating maximum height of mountains."
+  },
+  {
+    "id": "ch08-t08",
+    "chapter": 8,
+    "chapterTitle": "MECHANICAL PROPERTIES OF SOLIDS",
+    "text": "Bulk modulus and compressibility",
+    "scope": "Bulk modulus B, compressibility k = 1/B, comparing volume elasticity of solids, liquids, and gases, and pressure–volume numericals."
+  },
+  {
+    "id": "ch09-t01",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Bernoulli's principle: statement and proof",
+    "scope": "Stating and deriving Bernoulli's equation P + ½ρv² + ρgh = constant for streamline flow of an ideal, incompressible, non-viscous fluid."
+  },
+  {
+    "id": "ch09-t02",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Viscosity, Stokes' law, and terminal velocity",
+    "scope": "Viscous drag, coefficient of viscosity η, temperature effect on viscosity, Stokes' law, terminal velocity derivation, and falling-sphere/raindrop numericals."
+  },
+  {
+    "id": "ch09-t03",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Surface tension and excess pressure in drops",
+    "scope": "Surface tension definition and unit, spherical drops and coalescing paintbrush bristles, and excess pressure inside a liquid drop (2S/R) and soap bubble (4S/R)."
+  },
+  {
+    "id": "ch09-t04",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Pascal's law, hydraulic lift, and brakes",
+    "scope": "Statement of Pascal's law, principle and working of hydraulic lift and hydraulic brakes, mechanical advantage, and piston force numericals."
+  },
+  {
+    "id": "ch09-t05",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Angle of contact and capillary rise",
+    "scope": "Angle of contact (acute vs obtuse, wetting and waterproofing), capillarity, deriving capillary rise h = 2S cos θ / (ρgr), and capillary numericals."
+  },
+  {
+    "id": "ch09-t06",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Streamline flow and equation of continuity",
+    "scope": "Streamline vs turbulent flow, critical velocity and Reynolds number, and equation of continuity A₁v₁ = A₂v₂ from mass conservation."
+  },
+  {
+    "id": "ch09-t07",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Applications of Bernoulli's principle and efflux",
+    "scope": "Torricelli's law (speed of efflux), Venturimeter, atomizer/sprayer, aerofoil lift, Magnus effect, and pressure-drop phenomena (balls/discs in airflow)."
+  },
+  {
+    "id": "ch09-t08",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Fluid pressure, depth variation, and paradox",
+    "scope": "Scalar nature of fluid pressure, gauge pressure and P = P₀ + ρgh, hydrostatic paradox (equal height in varied vessels), and barometer/depth numericals."
+  },
+  {
+    "id": "ch09-t09",
+    "chapter": 9,
+    "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+    "text": "Surface energy, detergents, and temperature",
+    "scope": "Surface energy and its equivalence to surface tension, effect of temperature and impurities on surface tension, and cleansing action of detergents/antiseptics."
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "MEDIUM",
+    "text": "Newton's law of cooling: statement, graph, limitation; cooling-time problems.",
+    "marks": "1",
+    "years": [
+      2019,
+      2022,
+      2025
+    ],
+    "id": "ch10-t01"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "MEDIUM",
+    "text": "Modes of heat transfer: sea breeze, blackened vessels, fastest mode.",
+    "marks": "1–2",
+    "years": [
+      2020,
+      2022,
+      2023
+    ],
+    "id": "ch10-t02"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "MEDIUM",
+    "text": "Name the substance with the highest specific heat capacity.",
+    "marks": "1",
+    "years": [
+      2019,
+      2025
+    ],
+    "id": "ch10-t03"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "SINGLE",
+    "text": "Write the equation for coefficient of linear expansion.",
+    "marks": "1",
+    "years": [
+      2018
+    ],
+    "id": "ch10-t04"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "SINGLE",
+    "text": "Show that the coefficient of volume expansion is thrice its coefficient of linear expansion.",
+    "marks": "2",
+    "years": [
+      2018
+    ],
+    "id": "ch10-t05"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "SINGLE",
+    "text": "The absolute zero is ......... (-273.15 C, -273.15 K, -273.15 F, 0 C)",
+    "marks": "1",
+    "years": [
+      2018
+    ],
+    "id": "ch10-t06"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "SINGLE",
+    "text": "The change of state from liquid to solid is called _________.",
+    "marks": "1",
+    "years": [
+      2023
+    ],
+    "id": "ch10-t07"
+  },
+  {
+    "chapter": 10,
+    "chapterTitle": "THERMAL PROPERTIES OF MATTER",
+    "section": "NUMERICAL",
+    "text": "Newton's law of cooling: statement, graph, limitation; cooling-time problems.",
+    "marks": "2–3",
+    "years": [
+      2019,
+      2022
+    ],
+    "id": "ch10-t08"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "HIGH",
+    "text": "Carnot cycle: name the four processes / draw the P-V diagram.",
+    "marks": "1–2",
+    "years": [
+      2018,
+      2019,
+      2020,
+      2025
+    ],
+    "id": "ch11-t01"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "MEDIUM",
+    "text": "Efficiency of a Carnot / heat engine: expression and problems.",
+    "marks": "1",
+    "years": [
+      2018,
+      2020,
+      2022
+    ],
+    "id": "ch11-t02"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "MEDIUM",
+    "text": "Derive an expression for the work done in an isothermal process.",
+    "marks": "1–3",
+    "years": [
+      2020,
+      2022,
+      2023
+    ],
+    "id": "ch11-t03"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "MEDIUM",
+    "text": "Refrigerator / heat engine: block diagram and coefficient of performance.",
+    "marks": "1–2",
+    "years": [
+      2018,
+      2022
+    ],
+    "id": "ch11-t04"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "SINGLE",
+    "text": "Derive the relation Cp - Cv = R where Cp and Cv are molar specific heat capacities at constant pressure and volume.",
+    "marks": "2",
+    "years": [
+      2019
+    ],
+    "id": "ch11-t05"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "SINGLE",
+    "text": "Can a Carnot engine work if its sink and source are interchanged? Explain.",
+    "marks": "1",
+    "years": [
+      2019
+    ],
+    "id": "ch11-t06"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "SINGLE",
+    "text": "What is the work done in an isochoric process?",
+    "marks": "1",
+    "years": [
+      2020
+    ],
+    "id": "ch11-t07"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "SINGLE",
+    "text": "State First law of thermodynamics.",
+    "marks": "1",
+    "years": [
+      2023
+    ],
+    "id": "ch11-t08"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "SINGLE",
+    "text": "Match: isothermal - temperature constant; adiabatic - no heat transfer; isochoric - volume constant; isobaric - pressure constant. (1/2 each)",
+    "marks": "2",
+    "years": [
+      2025
+    ],
+    "id": "ch11-t09"
+  },
+  {
+    "chapter": 11,
+    "chapterTitle": "THERMODYNAMICS",
+    "section": "NUMERICAL",
+    "text": "Efficiency of a Carnot / heat engine: expression and problems.",
+    "marks": "1–2",
+    "years": [
+      2018,
+      2022
+    ],
+    "id": "ch11-t10"
+  },
+  {
+    "chapter": 12,
+    "chapterTitle": "KINETIC THEORY",
+    "section": "MEDIUM",
+    "text": "State the law of equipartition of energy.",
+    "marks": "1–2",
+    "years": [
+      2018,
+      2023,
+      2025
+    ],
+    "id": "ch12-t01"
+  },
+  {
+    "chapter": 12,
+    "chapterTitle": "KINETIC THEORY",
+    "section": "MEDIUM",
+    "text": "Average kinetic energy of a gas molecule and absolute temperature: expression and explanation.",
+    "marks": "1",
+    "years": [
+      2022,
+      2023,
+      2025
+    ],
+    "id": "ch12-t02"
+  },
+  {
+    "chapter": 12,
+    "chapterTitle": "KINETIC THEORY",
+    "section": "SINGLE",
+    "text": "What do you mean by mean free path? Give an equation for mean free path.",
+    "marks": "2",
+    "years": [
+      2019
+    ],
+    "id": "ch12-t03"
+  },
+  {
+    "chapter": 12,
+    "chapterTitle": "KINETIC THEORY",
+    "section": "SINGLE",
+    "text": "Derive an expression for the pressure exerted by an ideal gas based on kinetic theory.",
+    "marks": "3",
+    "years": [
+      2020
+    ],
+    "id": "ch12-t04"
+  },
+  {
+    "chapter": 12,
+    "chapterTitle": "KINETIC THEORY",
+    "section": "SINGLE",
+    "text": "A box contains equal numbers of hydrogen and oxygen molecules. If there is a fine hole on top, which gas will leak rapidly? Why?",
+    "marks": "1",
+    "years": [
+      2023
+    ],
+    "id": "ch12-t05"
+  },
+  {
+    "chapter": 12,
+    "chapterTitle": "KINETIC THEORY",
+    "section": "NUMERICAL",
+    "text": "P = (1/3) n m v^2 (mean square speed). Find the average kinetic energy of a molecule.",
+    "marks": "3",
+    "years": [
+      2022
+    ],
+    "id": "ch12-t06"
+  },
+  {
+    "chapter": 13,
+    "chapterTitle": "OSCILLATIONS",
+    "section": "HIGH",
+    "text": "Simple pendulum: derive the expression for time period; show the motion is SHM; seconds pendulum.",
+    "marks": "1–3",
+    "years": [
+      2018,
+      2020,
+      2022,
+      2023
+    ],
+    "id": "ch13-t01"
+  },
+  {
+    "chapter": 13,
+    "chapterTitle": "OSCILLATIONS",
+    "section": "HIGH",
+    "text": "Simple harmonic motion: velocity, acceleration, energy, numerical.",
+    "marks": "1–4",
+    "years": [
+      2018,
+      2019,
+      2022,
+      2025
+    ],
+    "id": "ch13-t02"
+  },
+  {
+    "chapter": 13,
+    "chapterTitle": "OSCILLATIONS",
+    "section": "MEDIUM",
+    "text": "Spring-mass system: derive the time period / show that the motion is SHM.",
+    "marks": "2–3",
+    "years": [
+      2019,
+      2020
+    ],
+    "id": "ch13-t03"
+  },
+  {
+    "chapter": 13,
+    "chapterTitle": "OSCILLATIONS",
+    "section": "NUMERICAL",
+    "text": "Simple harmonic motion: velocity, acceleration, energy, numerical.",
+    "marks": "2",
+    "years": [
+      2019,
+      2022
+    ],
+    "id": "ch13-t04"
+  },
+  {
+    "chapter": 13,
+    "chapterTitle": "OSCILLATIONS",
+    "section": "NUMERICAL",
+    "text": "What is seconds pendulum? Find the length of seconds pendulum.",
+    "marks": "2",
+    "years": [
+      2022
+    ],
+    "id": "ch13-t05"
+  },
+  {
+    "chapter": 14,
+    "chapterTitle": "WAVES",
+    "section": "MEDIUM",
+    "text": "Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.",
+    "marks": "1",
+    "years": [
+      2018,
+      2020,
+      2025
+    ],
+    "id": "ch14-t01"
+  },
+  {
+    "chapter": 14,
+    "chapterTitle": "WAVES",
+    "section": "MEDIUM",
+    "text": "Stationary waves: nodes, harmonics in strings and closed pipes, resonance column.",
+    "marks": "1–3",
+    "years": [
+      2019,
+      2022,
+      2023
+    ],
+    "id": "ch14-t02"
+  },
+  {
+    "chapter": 14,
+    "chapterTitle": "WAVES",
+    "section": "SINGLE",
+    "text": "Most fundamental property of wave is (Temperature / Pressure / Frequency / Wavelength)",
+    "marks": "1",
+    "years": [
+      2023
+    ],
+    "id": "ch14-t03"
+  },
+  {
+    "chapter": 14,
+    "chapterTitle": "WAVES",
+    "section": "NUMERICAL",
+    "text": "Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.",
+    "marks": "1–2",
+    "years": [
+      2018,
+      2025
+    ],
+    "id": "ch14-t04"
+  },
+  {
+    "chapter": 14,
+    "chapterTitle": "WAVES",
+    "section": "NUMERICAL",
+    "text": "A wire 0.72 m long has a mass of 5x10^-3 kg. If under tension of 60 N, what is the speed of transverse waves on the wire?",
+    "marks": "2",
+    "years": [
+      2020
+    ],
+    "id": "ch14-t05"
+  }
+]

@@ -1,0 +1,434 @@
+{
+  "number": 8,
+  "title": "Mechanical Properties of Solids",
+  "blurb": "Organised topic by topic: the stress-strain curve, Hooke's law, Young's modulus, bulk modulus and the true-or-false elasticity checks, with two to four questions on each topic the board keeps repeating.",
+  "questions": [
+    {
+      "id": "ch08-q10",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t06"
+      ],
+      "question": "<p>State true or false: the stretching of a coil is determined by its shear modulus.</p>",
+      "steps": [
+        "When a coil is stretched, its wire is twisted and its shape changes; the deformation is primarily a shear deformation.",
+        "The shear modulus measures the resistance of a material to a change of shape at constant volume.",
+        "Therefore the stretching of a coil is indeed determined mainly by its shear modulus."
+      ],
+      "finalAnswer": "<p>True.</p>",
+      "boardTip": "Explain that stretching a coil changes its shape (shear), whereas stretching a straight wire changes its length (Young's modulus).",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 1,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 1,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q01",
+      "marks": "1+2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>(a) Draw a typical stress&ndash;strain graph for a metal.</p><p>(b) Mark on it the (i) proportional limit and (ii) fracture point.</p>",
+      "steps": [
+        "(a) Plot stress on the vertical axis and strain on the horizontal axis.",
+        "From the origin O to P the graph is a straight line: stress is proportional to strain (Hooke's law region). Beyond P it bends and reaches the elastic limit E.",
+        "After E, a small increase in stress produces a large increase in strain; the material yields at Y.",
+        "The stress then rises to the ultimate tensile strength U, after which the specimen necks and finally breaks at F.",
+        "(b) Mark P (the end of the straight-line region) and F (the point where the curve ends at fracture), as shown."
+      ],
+      "finalAnswer": "<p>A linear region OP, then E, yield point Y, ultimate strength U, and fracture point F.</p>",
+      "boardTip": "Label both axes and mark P and F exactly. The straight region from the origin is the proportional-limit region; fracture is the end of the curve, not the peak.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-q02-stress-strain.svg",
+          "alt": "Stress-strain curve with proportional limit P, elastic limit E, yield point Y, ultimate strength U and fracture point F marked",
+          "caption": "Model answer: typical stress-strain curve with P and F marked.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2024,
+        "number": 2,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 2,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q06",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Explain Young's modulus and write its unit.</p>",
+      "steps": [
+        "When a wire is stretched along its length, the longitudinal stress is $F/A$ and the longitudinal strain is $\\Delta L/L$, where $A$ is the area of cross-section, $L$ the original length and $\\Delta L$ the elongation.",
+        "Young's modulus is the ratio of the longitudinal stress to the longitudinal strain, taken within the elastic limit.",
+        "$Y = \\frac{F/A}{\\Delta L/L} = \\frac{F L}{A\\,\\Delta L}$. For a wire of radius $r$ carrying a load $m$, $A = \\pi r^2$ and $F = mg$, so $Y = \\frac{m g L}{\\pi r^2 \\Delta L}$.",
+        "Its SI unit is N m$^{-2}$, also called the pascal (Pa); its dimensional formula is $[ML^{-1}T^{-2}]$."
+      ],
+      "finalAnswer": "<p>$Y = \\frac{\\text{longitudinal stress}}{\\text{longitudinal strain}} = \\frac{F L}{A\\,\\Delta L}$, unit N m$^{-2}$ (pascal).</p>",
+      "boardTip": "Write the ratio in words first, then substitute (F/A)/(ΔL/L) and simplify. The unit is newton per square metre, which is the pascal.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2023,
+        "number": 3,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 3,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q05",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t06"
+      ],
+      "question": "<p>State true or false: “Elastomers do not obey Hooke's law.”</p>",
+      "steps": [
+        "Elastomers are rubber-like materials that can be stretched to very large strains and still return to their original shape when the load is removed.",
+        "Their stress&ndash;strain graph is curved, not a straight line through the origin, so the stress is not proportional to the strain.",
+        "Hooke's law holds only up to the proportional limit, and elastomers have no such straight-line region over their working range, so the statement is true."
+      ],
+      "finalAnswer": "<p>True — elastomers do not obey Hooke's law.</p>",
+      "boardTip": "Elastomers are the standard exception to Hooke's law: rubber is elastic, but its stress–strain graph is not a straight line.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 4,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 4,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q09",
+      "marks": "1",
+      "examTags": [
+        "June 2022"
+      ],
+      "topicIds": [
+        "ch08-t08"
+      ],
+      "question": "<p>If the bulk modulus of water is $2 \\times 10^9$ N m$^{-2}$, find its compressibility.</p>",
+      "steps": [
+        "Compressibility is the reciprocal of the bulk modulus: $k = \\frac{1}{B}$.",
+        "Given $B = 2 \\times 10^9$ N m$^{-2}$.",
+        "$k = \\frac{1}{2 \\times 10^9} = 0.5 \\times 10^{-9} = 5 \\times 10^{-10}$ m$^2$ N$^{-1}$ (or Pa$^{-1}$)."
+      ],
+      "finalAnswer": "<p>$k = 5 \\times 10^{-10}$ m$^2$ N$^{-1}$ (or Pa$^{-1}$).</p>",
+      "boardTip": "Write one over two times ten to the power nine as five times ten to the power minus ten. Quote the unit, pascal inverse or square metre per newton.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "june",
+        "year": 2022,
+        "number": 5,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 5,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q11",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Draw a typical stress-strain curve for a steel wire and identify on it (i) the proportional limit, (ii) the yield point and (iii) the fracture point.</p>",
+      "steps": [
+        "The proportional limit is the point up to which stress is directly proportional to strain; the curve is a straight line from the origin to this point.",
+        "The yield point is the point at which the strain begins to increase rapidly without a proportional increase in stress; beyond it the material deforms plastically.",
+        "The fracture point is the end of the curve, where the wire breaks."
+      ],
+      "finalAnswer": "<p>Proportional limit: end of the straight-line region. Yield point: start of rapid plastic strain. Fracture point: end of the curve where the wire breaks.</p>",
+      "boardTip": "Mark the points on the curve, not just name them. The straight-line region ends at the proportional limit; the curve then bends towards the yield point.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 6,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 6,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q07",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Define the terms (i) tensile stress and (ii) longitudinal strain.</p>",
+      "steps": [
+        "When a wire is stretched by a force $F$ along its length, the restoring force set up per unit area of cross-section is the tensile (or longitudinal) stress.",
+        "This force acts normal to the cross-section, so tensile stress $= F/A$; its SI unit is N m$^{-2}$ (pascal).",
+        "Longitudinal strain is the change in length per unit original length, $\\Delta L/L$.",
+        "It is a ratio of two lengths, so it has no unit and no dimensions."
+      ],
+      "finalAnswer": "<p>(i) Tensile stress $= F/A$, the force per unit area normal to the cross-section. (ii) Longitudinal strain $= \\Delta L/L$, the fractional change in length (dimensionless).</p>",
+      "boardTip": "Say “force per unit area of cross-section” for stress, and make clear that strain is a ratio of two lengths, so it has no unit.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 7,
+        "page": 33
+      }
+    },
+    {
+      "id": "ch08-q02",
+      "marks": "2",
+      "examTags": [
+        "SAY 2023"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Draw a typical stress&ndash;strain curve for a metal and mark the proportional limit.</p>",
+      "steps": [
+        "Take stress along the vertical axis and strain along the horizontal axis, and start the curve at the origin O.",
+        "The first part OP is a straight line: here the stress is directly proportional to the strain, so the slope is the Young's modulus of the metal.",
+        "Beyond P the graph bends away from the straight line, so P is the proportional limit.",
+        "Mark P at the end of the linear portion and label the region OP as the region in which Hooke's law holds."
+      ],
+      "finalAnswer": "<p>A straight line from O up to the proportional limit P, then a curve that bends away; P is marked at the end of the linear part.</p>",
+      "boardTip": "The proportional limit is where the straight-line part ends, not the top of the curve. Draw the curve from the origin and label the point P clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "say",
+        "year": 2023,
+        "number": 8,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 8,
+        "page": 34
+      }
+    },
+    {
+      "id": "ch08-q08",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t08"
+      ],
+      "question": "<p>The reciprocal of bulk modulus is ______.</p>",
+      "steps": [
+        "Bulk modulus measures a body's resistance to a change of volume: $B = -\\frac{p}{\\Delta V/V}$, the minus sign being taken because the volume decreases as the pressure increases.",
+        "Its reciprocal is the compressibility $k = \\frac{1}{B} = -\\frac{\\Delta V/V}{p}$.",
+        "The SI unit of compressibility is m$^2$ N$^{-1}$ (Pa$^{-1}$), and a stiff material has a small compressibility."
+      ],
+      "finalAnswer": "<p>Compressibility, $k = 1/B$.</p>",
+      "boardTip": "Bulk modulus and compressibility are reciprocals: a large bulk modulus means a small compressibility, as for steel compared with air.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 9,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 9,
+        "page": 34
+      }
+    },
+    {
+      "id": "ch08-q03",
+      "marks": "1+1",
+      "examTags": [
+        "SAY 2022"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>The stress&ndash;strain graphs for two materials $A$ and $B$ are straight lines through the origin. For the same stress, the strain produced in $A$ is smaller than that produced in $B$.</p><p>(a) State the law which relates stress with strain.</p><p>(b) Which of the materials has the greater Young's modulus?</p>",
+      "steps": [
+        "(a) Within the elastic limit, the stress developed in a body is directly proportional to the strain produced: this is Hooke's law.",
+        "The straight-line stress&ndash;strain graph through the origin is exactly the statement of Hooke's law, so the constant slope is the modulus of elasticity.",
+        "(b) Young's modulus is the slope of the stress&ndash;strain graph: $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "For the same stress, material $A$ has the smaller strain, so the ratio stress/strain, and hence $Y$, is larger for $A$.",
+        "Therefore material $A$ has the greater Young's modulus."
+      ],
+      "finalAnswer": "<p>(a) Hooke's law: within the elastic limit, stress $\\propto$ strain. (b) Material $A$.</p>",
+      "boardTip": "State Hooke's law with its elastic-limit condition, then compare the slopes: the material that strains less for the same stress has the larger Young's modulus.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "say",
+        "year": 2022,
+        "number": 10,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 10,
+        "page": 34
+      }
+    },
+    {
+      "id": "ch08-q04",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>State Hooke's law.</p>",
+      "steps": [
+        "Hooke's law states that, within the elastic limit, the stress developed in a body is directly proportional to the strain produced.",
+        "In symbols, stress $\\propto$ strain, or stress $= E \\times$ strain, where $E$ is the modulus of elasticity.",
+        "The law is valid only up to the proportional limit."
+      ],
+      "finalAnswer": "<p>Within the elastic limit, stress $\\propto$ strain (stress $= E\\times$ strain).</p>",
+      "boardTip": "The phrase “within the elastic limit” is part of the law, not decoration. Without it the statement is incomplete and can lose the mark.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 11,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 11,
+        "page": 34
+      }
+    },
+    {
+      "id": "ch08-q12",
+      "marks": "3",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>A steel wire of unloaded length $1.5$ m hangs from a rigid support. A $4.0$ kg load is attached to its lower end, and a brass wire of unloaded length $1.0$ m hangs from this load with a further $6.0$ kg load at its lower end. Both wires have diameter $0.25$ cm. Compute the elongations of the steel and the brass wires.</p><p>Take $Y_s = 2.0 \\times 10^{11}$ Pa, $Y_b = 0.91 \\times 10^{11}$ Pa and $g = 9.8\\ \\text{m s}^{-2}$.</p>",
+      "steps": [
+        "The cross-sectional area of each wire is $A = \\frac{\\pi d^2}{4} = \\frac{\\pi(0.0025)^2}{4} = 4.91 \\times 10^{-6}\\ \\text{m}^2$.",
+        "The steel wire carries both loads: $F_s = (4.0 + 6.0) \\times 9.8 = 98$ N. The brass wire carries only the lower load: $F_b = 6.0 \\times 9.8 = 58.8$ N.",
+        "For steel: $\\Delta L_s = \\frac{F_s L_s}{A Y_s} = \\frac{98 \\times 1.5}{(4.91 \\times 10^{-6})(2.0 \\times 10^{11})} \\approx 1.50 \\times 10^{-4}$ m.",
+        "For brass: $\\Delta L_b = \\frac{F_b L_b}{A Y_b} = \\frac{58.8 \\times 1.0}{(4.91 \\times 10^{-6})(0.91 \\times 10^{11})} \\approx 1.32 \\times 10^{-4}$ m."
+      ],
+      "finalAnswer": "<p>$$\\Delta L_s \\approx 1.5 \\times 10^{-4}\\ \\text{m}, \\qquad \\Delta L_b \\approx 1.3 \\times 10^{-4}\\ \\text{m}$$</p>",
+      "boardTip": "The steel wire carries both loads, while the brass wire carries only the lower load. Convert the diameter to metres before finding the area.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 12,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 12,
+        "page": 34
+      }
+    },
+    {
+      "id": "ch08-q13",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>What is denoted by the points A and B on a stress-strain curve?</p>",
+      "steps": [
+        "Point A, at the end of the straight-line region, is the proportional limit: up to this point stress is proportional to strain (Hooke's law holds).",
+        "Point B is the yield point: beyond it the strain increases rapidly for little increase in stress, and the material shows plastic deformation."
+      ],
+      "finalAnswer": "<p>A: proportional limit; B: yield point.</p>",
+      "boardTip": "Link A to Hooke's law and B to plastic deformation. A one-line definition for each is enough.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "curated",
+        "year": 0,
+        "number": 13,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 8,
+        "question": 13,
+        "page": 34
+      }
+    }
+  ]
+}

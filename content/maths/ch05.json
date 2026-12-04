@@ -1,0 +1,656 @@
+{
+  "number": 5,
+  "title": "Linear Inequalities",
+  "blurb": "Linear and fractional inequalities in one variable, interval and number-line representations, integer solutions, word problems, and graphical systems — 38 board questions from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "m05-q001",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality $\\frac{x}{3} > \\frac{x}{2} + 1$; $x \\in \\mathbb{R}$, the real numbers.</p>",
+      "steps": [
+        "Move the $x$-terms to the left-hand side: $\\frac{x}{3} - \\frac{x}{2} > 1$.",
+        "Combine over the common denominator $6$: $\\frac{2x - 3x}{6} > 1 \\implies -\\frac{x}{6} > 1$.",
+        "Multiply both sides by $-6$ and reverse the inequality sign: $x < -6$."
+      ],
+      "finalAnswer": "<p>$x < -6$, i.e., $x \\in (-\\infty, -6)$.</p>",
+      "boardTip": "Multiplying or dividing an inequality by a negative number reverses the inequality sign ($>$ becomes $<$).",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2026, "number": 1, "part": "a", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q002",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m05-t05"],
+      "question": "<p>Hence, find the greatest integer value, $[x]$, obtained from the solution of $\\frac{x}{3} > \\frac{x}{2} + 1$ ($x \\in \\mathbb{R}$) in part (a).</p>",
+      "steps": [
+        "From part (a), the real solution set is $x < -6$, i.e., $x \\in (-\\infty, -6)$.",
+        "The integers strictly less than $-6$ are $\\{\\dots, -9, -8, -7\\}$, so the maximum possible integer value of $[x]$ is $-7$."
+      ],
+      "finalAnswer": "<p>$-7$</p>",
+      "boardTip": "Because the inequality $x < -6$ is strict, $-6$ itself is excluded and the largest integer satisfying it is $-7$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2026, "number": 1, "part": "b", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q003",
+      "marks": "3",
+      "examTags": ["March 2025"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality $\\frac{2x - 1}{3} \\le \\frac{3x - 2}{4}$.</p>",
+      "steps": [
+        "Multiply both sides by $\\text{LCM}(3, 4) = 12$ (positive, so the inequality sign is preserved): $4(2x - 1) \\le 3(3x - 2)$.",
+        "Expand both sides: $8x - 4 \\le 9x - 6$.",
+        "Subtract $8x$ and add $6$ to both sides: $2 \\le x$, i.e., $x \\ge 2$."
+      ],
+      "finalAnswer": "<p>$x \\ge 2$, i.e., $x \\in [2, \\infty)$.</p>",
+      "boardTip": "Keeping $x$ on the side with the larger coefficient ($9x - 8x = x$) avoids dividing by a negative number.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2025, "number": 2, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q004",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Represent the solution of $\\frac{2x - 1}{3} \\le \\frac{3x - 2}{4}$ on the real line.</p>",
+      "steps": [
+        "From part (i), the solution of $\\frac{2x - 1}{3} \\le \\frac{3x - 2}{4}$ is $x \\ge 2$, i.e., $[2, \\infty)$.",
+        "Mark a solid (filled) dot at $2$ on the real number line because $x = 2$ is included, and shade the ray extending to the right toward $+\\infty$."
+      ],
+      "finalAnswer": "<p>Closed dot at $2$ with the ray shaded to the right ($[2, \\infty)$).</p>",
+      "boardTip": "Use a filled circle for $\\le$ or $\\ge$ (endpoint included) and an open circle for $<$ or $>$ (endpoint excluded).",
+      "figures": [
+        {
+          "src": "assets/maths/numline-ge-2.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x >= 2 with a closed dot at 2 and shaded ray extending right toward +infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2025, "number": 2, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q005",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality $x + \\frac{x}{2} + \\frac{x}{3} \\le 10 + \\frac{x}{6}$.</p>",
+      "steps": [
+        "Multiply both sides by $\\text{LCM}(2, 3, 6) = 6 > 0$: $6x + 3x + 2x \\le 60 + x$.",
+        "Simplify the left-hand side: $11x \\le 60 + x$.",
+        "Subtract $x$ from both sides: $10x \\le 60 \\implies x \\le 6$."
+      ],
+      "finalAnswer": "<p>$x \\le 6$, i.e., $x \\in (-\\infty, 6]$.</p>",
+      "boardTip": "Multiply every term—including integers like $x$ and $10$—by the LCM $6$ before combining like terms.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2024, "number": 3, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q006",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Mark the solution of $x + \\frac{x}{2} + \\frac{x}{3} \\le 10 + \\frac{x}{6}$ on a number line.</p>",
+      "steps": [
+        "From the previous part, the inequality simplifies to $x \\le 6$, i.e., $(-\\infty, 6]$.",
+        "Plot a filled dot at $6$ (since $6$ is included) and shade the ray extending to the left toward $-\\infty$."
+      ],
+      "finalAnswer": "<p>Closed dot at $6$ with the ray shaded to the left $((-\\infty, 6])$.</p>",
+      "boardTip": "Always label the critical integer ($6$) clearly and distinguish a solid dot ($\\le$) from a hollow circle ($<$).",
+      "figures": [
+        {
+          "src": "assets/maths/numline-le-6.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x <= 6 with a closed dot at 6 and shaded ray extending left toward -infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2024, "number": 4, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q007",
+      "marks": "Unprinted",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>The solution of $5x - 3 < 3x + 1$, $x \\in \\mathbb{R}$ is</p><ul><li>A) $(2, +\\infty)$</li><li>B) $(-2, +\\infty)$</li><li>C) $(-\\infty, -2)$</li><li>D) $(-\\infty, 2)$</li></ul>",
+      "steps": [
+        "Collect $x$-terms on the left and constants on the right: $5x - 3x < 1 + 3 \\implies 2x < 4$.",
+        "Divide by $2 > 0$: $x < 2$, which in interval notation is $(-\\infty, 2)$ (option D)."
+      ],
+      "finalAnswer": "<p>D) $(-\\infty, 2)$</p>",
+      "boardTip": "Check the direction of the inequality and the sign of the boundary ($+2$, not $-2$) before picking the MCQ option.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2023, "number": 5, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q008",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve $\\frac{3(x - 2)}{5} \\ge \\frac{5(2 - x)}{3}$.</p>",
+      "steps": [
+        "Multiply both sides by $\\text{LCM}(5, 3) = 15 > 0$: $9(x - 2) \\ge 25(2 - x)$.",
+        "Expand both sides: $9x - 18 \\ge 50 - 25x$.",
+        "Add $25x + 18$ to both sides: $34x \\ge 68 \\implies x \\ge 2$."
+      ],
+      "finalAnswer": "<p>$x \\ge 2$, i.e., $x \\in [2, \\infty)$.</p>",
+      "boardTip": "Note that $(2 - x) = -(x - 2)$, so both sides vanish at $x = 2$ and you can quickly test $x = 2$ to confirm the boundary.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2023, "number": 5, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q009",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Solve: $3(1 - x) < 2(x + 4)$. Also represent the solutions on number line.</p>",
+      "steps": [
+        "Expand both brackets: $3 - 3x < 2x + 8$.",
+        "Rearrange terms: $3 - 8 < 2x + 3x \\implies -5 < 5x \\implies x > -1$.",
+        "In interval notation the solution is $(-1, \\infty)$. On the number line, place an open circle at $-1$ and shade the ray to the right."
+      ],
+      "finalAnswer": "<p>$x > -1$, i.e., $x \\in (-1, \\infty)$ (open circle at $-1$, shaded right).</p>",
+      "boardTip": "A strict inequality ($x > -1$) requires an open circle at $-1$ to show that $-1$ is not part of the solution set.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-gt-neg1.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x > -1 with an open circle at -1 and shaded ray extending right toward +infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2023, "number": 6, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q010",
+      "marks": "2",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve $4x + 3 < 6x + 7$.</p>",
+      "steps": [
+        "Subtract $4x$ and $7$ from both sides: $3 - 7 < 6x - 4x \\implies -4 < 2x$.",
+        "Divide by $2 > 0$: $-2 < x$, i.e., $x > -2$, or $x \\in (-2, \\infty)$."
+      ],
+      "finalAnswer": "<p>$x > -2$, i.e., $x \\in (-2, \\infty)$.</p>",
+      "boardTip": "Alternatively, $-2x < 4$ flips the sign to $x > -2$ when dividing by $-2$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2022, "number": 7, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q011",
+      "marks": "2",
+      "examTags": ["March 2022"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality $\\frac{3(x - 2)}{5} \\le \\frac{5(2 - x)}{3}$.</p>",
+      "steps": [
+        "Multiply both sides by $15 > 0$: $9(x - 2) \\le 25(2 - x)$.",
+        "Expand: $9x - 18 \\le 50 - 25x \\implies 34x \\le 68$.",
+        "Divide by $34 > 0$: $x \\le 2$, i.e., $x \\in (-\\infty, 2]$."
+      ],
+      "finalAnswer": "<p>$x \\le 2$, i.e., $x \\in (-\\infty, 2]$.</p>",
+      "boardTip": "Test $x = 0$ in the original inequality: $-\\frac{6}{5} \\le \\frac{10}{3}$ is true, confirming $x \\le 2$ rather than $x \\ge 2$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2022, "number": 8, "part": "i", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q012",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Represent the inequality $x > -3$ on a number line.</p>",
+      "steps": [
+        "The solution set of $x > -3$ is the open interval $(-3, \\infty)$.",
+        "Draw the real number line, place an open (unfilled) circle at $-3$ since the inequality is strict, and shade the ray extending to the right."
+      ],
+      "finalAnswer": "<p>Open circle at $-3$ with the ray shaded to the right $((-3, \\infty))$.</p>",
+      "boardTip": "Do not fill in the circle at $-3$: strict $>$ excludes the endpoint.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-gt-neg3.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x > -3 with an open circle at -3 and shaded ray extending right toward +infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2021, "number": 9, "part": "i", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q013",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve the inequality $2(2x + 3) - 10 < 6(x - 2)$.</p>",
+      "steps": [
+        "Expand both sides: $4x + 6 - 10 < 6x - 12 \\implies 4x - 4 < 6x - 12$.",
+        "Collect $x$-terms on the right and constants on the left: $-4 + 12 < 6x - 4x \\implies 8 < 2x$.",
+        "Divide by $2 > 0$: $x > 4$, i.e., $x \\in (4, \\infty)$."
+      ],
+      "finalAnswer": "<p>$x > 4$, i.e., $x \\in (4, \\infty)$.</p>",
+      "boardTip": "Simplify $6 - 10 = -4$ on the left before transposing terms to reduce arithmetic slips.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2021, "number": 9, "part": "ii", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q014",
+      "marks": "1",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Which of the following is the solution of the inequality $4x + 3 < 5x + 7$?</p><ul><li>a. $(-\\infty, -4]$</li><li>b. $(-\\infty, 4)$</li><li>c. $[-4, \\infty)$</li><li>d. $(-4, \\infty)$</li></ul>",
+      "steps": [
+        "Transpose terms: $3 - 7 < 5x - 4x \\implies -4 < x$, i.e., $x > -4$.",
+        "Since the inequality is strict, the interval is open at $-4$: $(-4, \\infty)$, which is option d."
+      ],
+      "finalAnswer": "<p>d. $(-4, \\infty)$</p>",
+      "boardTip": "Distinguish $[-4, \\infty)$ from $(-4, \\infty)$ by checking whether the inequality sign is $\\ge$ or $>$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2020, "number": 10, "part": "i", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q015",
+      "marks": "3",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m05-t06"],
+      "question": "<p>To receive A grade in a course, one must obtain an average of $90$ marks or more in five examinations. Sunita's marks in first $4$ examinations are $87, 92, 94$ and $95$, find minimum marks that Sunita must obtain in fifth examination to get grade ‘A’ in the course.</p>",
+      "steps": [
+        "Let $x$ be the marks Sunita must obtain in the fifth examination.",
+        "For an average of at least $90$ over $5$ examinations: $\\frac{87 + 92 + 94 + 95 + x}{5} \\ge 90$.",
+        "Sum the known marks: $87 + 92 + 94 + 95 = 368$, so $\\frac{368 + x}{5} \\ge 90 \\implies 368 + x \\ge 450 \\implies x \\ge 82$."
+      ],
+      "finalAnswer": "<p>Minimum marks required in the fifth examination $= 82$.</p>",
+      "boardTip": "Translate “$90$ marks or more” into $\\ge 90$, not $> 90$, and multiply $90$ by the total number of exams ($5$).",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2019, "number": 11, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q016",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve $\\frac{3(x - 2)}{5} \\le \\frac{5(2 - x)}{3}$.</p>",
+      "steps": [
+        "Multiply both sides by $15 > 0$: $9(x - 2) \\le 25(2 - x)$.",
+        "Expand and rearrange: $9x - 18 \\le 50 - 25x \\implies 34x \\le 68 \\implies x \\le 2$."
+      ],
+      "finalAnswer": "<p>$x \\le 2$, i.e., $x \\in (-\\infty, 2]$.</p>",
+      "boardTip": "Check the endpoint $x = 2$: both sides evaluate to $0$, confirming $2$ is included in the solution set.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2019, "number": 12, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q017",
+      "marks": "3",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality: $\\frac{x}{2} \\ge \\frac{5x - 2}{3} - \\frac{7x - 3}{5}$.</p>",
+      "steps": [
+        "Combine the right-hand side over the common denominator $15$: $\\frac{x}{2} \\ge \\frac{5(5x - 2) - 3(7x - 3)}{15} = \\frac{25x - 10 - 21x + 9}{15} = \\frac{4x - 1}{15}$.",
+        "Multiply both sides by $30 > 0$: $15x \\ge 2(4x - 1) \\implies 15x \\ge 8x - 2$.",
+        "Subtract $8x$: $7x \\ge -2 \\implies x \\ge -\\frac{2}{7}$."
+      ],
+      "finalAnswer": "<p>$x \\ge -\\frac{2}{7}$, i.e., $x \\in \\left[-\\frac{2}{7}, \\infty\\right)$.</p>",
+      "boardTip": "Be careful with the minus sign in $-3(7x - 3) = -21x + 9$; distributing $-3$ to $-3$ gives $+9$, not $-9$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2018, "number": 13, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q018",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality: $\\frac{2x - 1}{3} \\ge \\frac{3x - 2}{4} - \\frac{2 - x}{5}$.</p>",
+      "steps": [
+        "Combine the right-hand side over $20$: $\\frac{2x - 1}{3} \\ge \\frac{5(3x - 2) - 4(2 - x)}{20} = \\frac{15x - 10 - 8 + 4x}{20} = \\frac{19x - 18}{20}$.",
+        "Multiply both sides by $60 > 0$: $20(2x - 1) \\ge 3(19x - 18) \\implies 40x - 20 \\ge 57x - 54$.",
+        "Rearrange: $54 - 20 \\ge 57x - 40x \\implies 34 \\ge 17x \\implies x \\le 2$."
+      ],
+      "finalAnswer": "<p>$x \\le 2$, i.e., $x \\in (-\\infty, 2]$.</p>",
+      "boardTip": "Watch the double negative in $-4(2 - x) = -8 + 4x$; it is a frequent sign-error spot in 3-mark fraction problems.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2018, "number": 14, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q019",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Represent the solution of $\\frac{2x - 1}{3} \\ge \\frac{3x - 2}{4} - \\frac{2 - x}{5}$ on a number line.</p>",
+      "steps": [
+        "From part (a), the solution of the inequality is $x \\le 2$, i.e., $(-\\infty, 2]$.",
+        "Place a filled dot at $2$ on the real number line and shade the ray extending to the left toward $-\\infty$."
+      ],
+      "finalAnswer": "<p>Closed dot at $2$ with the ray shaded to the left $((-\\infty, 2])$.</p>",
+      "boardTip": "Because $x \\le 2$ includes $2$, use a solid dot at $2$ and draw an arrow pointing left.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-le-2.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x <= 2 with a closed dot at 2 and shaded ray extending left toward -infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2018, "number": 14, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q020",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve $4x + 3 < 5x + 7$.</p>",
+      "steps": [
+        "Subtract $4x$ and $7$ from both sides: $3 - 7 < 5x - 4x \\implies -4 < x$.",
+        "Write the solution in standard form: $x > -4$, i.e., $x \\in (-4, \\infty)$."
+      ],
+      "finalAnswer": "<p>$x > -4$, i.e., $x \\in (-4, \\infty)$.</p>",
+      "boardTip": "State both the inequality $x > -4$ and the interval $(-4, \\infty)$ for full clarity.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2017, "number": 15, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q021",
+      "marks": "4",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m05-t08"],
+      "question": "<p>Solve graphically the system of inequations: $x + 2y \\le 8$; $2x + y \\le 8$; $x \\ge 0$; $y \\ge 0$.</p>",
+      "steps": [
+        "The constraints $x \\ge 0$ and $y \\ge 0$ restrict the solution region to the first quadrant (including the non-negative $x$- and $y$-axes).",
+        "Draw the solid boundary line $L_1: x + 2y = 8$ passing through $(8, 0)$ and $(0, 4)$. Testing $(0, 0)$ gives $0 + 0 = 0 \\le 8$ (true), so shade the closed half-plane containing the origin.",
+        "Draw the solid boundary line $L_2: 2x + y = 8$ passing through $(4, 0)$ and $(0, 8)$. Testing $(0, 0)$ gives $0 + 0 = 0 \\le 8$ (true), so shade the closed half-plane containing the origin.",
+        "Find the intersection of $L_1$ and $L_2$: substituting $x = 8 - 2y$ into $2x + y = 8$ gives $16 - 3y = 8 \\implies y = \\frac{8}{3}$ and $x = \\frac{8}{3}$. The common feasible region is the closed convex quadrilateral in the first quadrant with vertices $(0, 0)$, $(4, 0)$, $\\left(\\frac{8}{3}, \\frac{8}{3}\\right)$, and $(0, 4)$."
+      ],
+      "finalAnswer": "<p>The bounded closed quadrilateral region in the first quadrant enclosed by the axes and the lines $x + 2y = 8$ and $2x + y = 8$, with vertices $(0, 0)$, $(4, 0)$, $\\left(\\frac{8}{3}, \\frac{8}{3}\\right)$, and $(0, 4)$.</p>",
+      "boardTip": "For a 4-mark graphical problem, show the intercept table for each line, test $(0, 0)$ explicitly, use solid lines for $\\le$, and shade only the common intersection region.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2017, "number": 15, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q022",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality: $\\frac{x}{3} > \\frac{x}{2} + 1$.</p>",
+      "steps": [
+        "Subtract $\\frac{x}{2}$ from both sides: $\\frac{x}{3} - \\frac{x}{2} > 1 \\implies -\\frac{x}{6} > 1$.",
+        "Multiply both sides by $-6$ and reverse the inequality sign: $x < -6$, i.e., $x \\in (-\\infty, -6)$."
+      ],
+      "finalAnswer": "<p>$x < -6$, i.e., $x \\in (-\\infty, -6)$.</p>",
+      "boardTip": "Verify with $x = -12$: $-4 > -6 + 1 = -5$ is true, whereas $x = 0$ gives $0 > 1$ (false).",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2017, "number": 16, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q023",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Which among the following inequality represents the interval $[2, \\infty)$?</p><ul><li>i) $x - 3 \\ge 5,\\ x \\in \\mathbb{R}$</li><li>ii) $3x - 3 \\ge 5,\\ x \\in \\mathbb{R}$</li><li>iii) $3x - 1 \\ge 3,\\ x \\in \\mathbb{R}$</li><li>iv) $3x - 1 \\ge 5,\\ x \\in \\mathbb{R}$</li></ul>",
+      "steps": [
+        "Solve each option: i) $x \\ge 8$; ii) $x \\ge \\frac{8}{3}$; iii) $x \\ge \\frac{4}{3}$; iv) $3x \\ge 6 \\implies x \\ge 2$.",
+        "Therefore option iv) $3x - 1 \\ge 5,\\ x \\in \\mathbb{R}$ corresponds to $[2, \\infty)$."
+      ],
+      "finalAnswer": "<p>iv) $3x - 1 \\ge 5,\\ x \\in \\mathbb{R}$</p>",
+      "boardTip": "Substitute $x = 2$ into each inequality to find which one reaches equality right at $2$: $3(2) - 1 = 5$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2016, "number": 17, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q024",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Which among the following is the interval corresponding to the inequality $-2 < x \\le 3$?</p><ul><li>i) $[-2, 3]$</li><li>ii) $[-2, 3)$</li><li>iii) $(-2, 3]$</li><li>iv) $(-2, 3)$</li></ul>",
+      "steps": [
+        "In $-2 < x \\le 3$, the lower bound $-2$ is strict (open parenthesis `(`) and the upper bound $3$ is inclusive (closed bracket `]`).",
+        "Hence the corresponding semi-open interval is $(-2, 3]$, which is option iii)."
+      ],
+      "finalAnswer": "<p>iii) $(-2, 3]$</p>",
+      "boardTip": "Match strict ($<, >$) with round brackets `( )` and inclusive ($\\le, \\ge$) with square brackets `[ ]`.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2016, "number": 18, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q025",
+      "marks": "2",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Solve $7x + 3 < 5x + 9$ and represent the solution on the number line.</p>",
+      "steps": [
+        "Subtract $5x$ and $3$ from both sides: $7x - 5x < 9 - 3 \\implies 2x < 6$.",
+        "Divide by $2 > 0$: $x < 3$, i.e., $x \\in (-\\infty, 3)$.",
+        "On the number line, place an open circle at $3$ and shade the ray to the left toward $-\\infty$."
+      ],
+      "finalAnswer": "<p>$x < 3$, i.e., $x \\in (-\\infty, 3)$ (open circle at $3$, shaded left).</p>",
+      "boardTip": "Use an open circle at $3$ because the inequality $x < 3$ is strict.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-lt-3.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x < 3 with an open circle at 3 and shaded ray extending left toward -infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2015, "number": 19, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q026",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>The interval representing the solution of the inequality $3x - 1 \\ge 5$, $x \\in \\mathbb{R}$ is ………</p>",
+      "steps": [
+        "Add $1$ to both sides: $3x \\ge 6$.",
+        "Divide by $3 > 0$: $x \\ge 2$, which in interval notation is $[2, \\infty)$."
+      ],
+      "finalAnswer": "<p>$[2, \\infty)$</p>",
+      "boardTip": "Always write an open parenthesis next to $\\infty$ or $-\\infty$: $[2, \\infty)$, never $[2, \\infty]$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2015, "number": 20, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q027",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Represent the inequality $x > -3$ on a number line.</p>",
+      "steps": [
+        "The inequality $x > -3$ represents the open interval $(-3, \\infty)$.",
+        "Draw a number line, place an open circle at $-3$, and shade the ray to the right toward $+\\infty$."
+      ],
+      "finalAnswer": "<p>Open circle at $-3$ with the ray shaded to the right $((-3, \\infty))$.</p>",
+      "boardTip": "Make sure $-3$ lies to the left of $0$ on the number line and carries an unfilled circle for strict $>$.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-gt-neg3.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x > -3 with an open circle at -3 and shaded ray extending right toward +infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2014, "number": 21, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q028",
+      "marks": "2",
+      "examTags": ["March 2014"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Solve $7x + 3 < 5x + 9$ and represent the solution on the number line.</p>",
+      "steps": [
+        "Rearrange terms: $7x - 5x < 9 - 3 \\implies 2x < 6 \\implies x < 3$.",
+        "In interval notation, $x \\in (-\\infty, 3)$. Place an open circle at $3$ and shade the ray extending to the left."
+      ],
+      "finalAnswer": "<p>$x < 3$, i.e., $x \\in (-\\infty, 3)$ (open circle at $3$, shaded left).</p>",
+      "boardTip": "Show both the algebraic solution $x < 3$ and the labelled number line to earn both marks.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-lt-3.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x < 3 with an open circle at 3 and shaded ray extending left toward -infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2014, "number": 22, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q029",
+      "marks": "2",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m05-t06"],
+      "question": "<p>Raju obtained $70$ and $60$ marks in first two examinations. Find the minimum marks he should get in the third examination to have an average of atleast $50$ marks.</p>",
+      "steps": [
+        "Let $x$ be the marks Raju obtains in the third examination.",
+        "Set up the average condition: $\\frac{70 + 60 + x}{3} \\ge 50 \\implies 130 + x \\ge 150 \\implies x \\ge 20$."
+      ],
+      "finalAnswer": "<p>Minimum marks in the third examination $= 20$.</p>",
+      "boardTip": "Check by substituting back: $\\frac{70 + 60 + 20}{3} = \\frac{150}{3} = 50$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2013, "number": 23, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q030",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["m05-t04"],
+      "question": "<p>Solve: $4x + 3 < 3x + 7$. Represent the solution on the real line.</p>",
+      "steps": [
+        "Subtract $3x$ and $3$ from both sides: $4x - 3x < 7 - 3 \\implies x < 4$.",
+        "Write as $(-\\infty, 4)$, place an open circle at $4$ on the real line, and shade the ray to the left."
+      ],
+      "finalAnswer": "<p>$x < 4$, i.e., $x \\in (-\\infty, 4)$ (open circle at $4$, shaded left).</p>",
+      "boardTip": "Verify with $x = 0$: $3 < 7$ is true, confirming the shaded ray lies to the left of $4$.",
+      "figures": [
+        {
+          "src": "assets/maths/numline-lt-4.svg",
+          "placement": "answer",
+          "alt": "Real number line showing x < 4 with an open circle at 4 and shaded ray extending left toward -infinity.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 5, "kind": "march", "year": 2013, "number": 24, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q031",
+      "marks": "2",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve $4x - 5y < 7$, when $x$ is a real number.</p>",
+      "steps": [
+        "Note on the printed question: the 2-mark weight and single-variable condition “when $x$ is a real number” indicate that $5y$ is a source-paper misprint for $5$ (i.e., $4x - 5 < 7$).",
+        "Solving the intended one-variable inequality $4x - 5 < 7$: add $5$ to get $4x < 12$, then divide by $4$ to obtain $x < 3$, i.e., $x \\in (-\\infty, 3)$.",
+        "If $y$ is instead retained literally as a real parameter, $4x < 5y + 7 \\implies x < \\frac{5y + 7}{4}$."
+      ],
+      "finalAnswer": "<p>$x < 3$, i.e., $x \\in (-\\infty, 3)$ (treating $5y$ as a source misprint for $5$; literally in terms of $y$, $x < \\frac{5y + 7}{4}$).</p>",
+      "boardTip": "When a printed exam paper contains an obvious extra letter ($y$ here) alongside “when $x$ is a real number”, solve the intended one-variable form and state the parametric form briefly as well.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2012, "number": 25, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q032",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve the inequality $3(2 - x) \\ge 2(1 - x)$.</p>",
+      "steps": [
+        "Expand both sides: $6 - 3x \\ge 2 - 2x$.",
+        "Collect constants on the left and $x$-terms on the right: $6 - 2 \\ge 3x - 2x \\implies 4 \\ge x$, i.e., $x \\le 4$."
+      ],
+      "finalAnswer": "<p>$x \\le 4$, i.e., $x \\in (-\\infty, 4]$.</p>",
+      "boardTip": "Notice $4 \\ge x$ reads from right to left as $x \\le 4$; do not accidentally reverse it to $x \\ge 4$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2012, "number": 26, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q033",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m05-t03"],
+      "question": "<p>Solve the inequality: $1 \\le \\frac{2x + 3}{5} \\le 4$.</p>",
+      "steps": [
+        "Multiply all three parts of the double inequality by $5 > 0$: $5 \\le 2x + 3 \\le 20$.",
+        "Subtract $3$ from all three parts: $2 \\le 2x \\le 17$.",
+        "Divide all three parts by $2 > 0$: $1 \\le x \\le \\frac{17}{2}$."
+      ],
+      "finalAnswer": "<p>$1 \\le x \\le \\frac{17}{2}$, i.e., $x \\in \\left[1, \\frac{17}{2}\\right]$.</p>",
+      "boardTip": "Apply every operation uniformly to the left, middle, and right expressions of a double inequality.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2011, "number": 27, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q034",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve the inequality: $2(2x + 3) - 10 < 6(x - 2)$.</p>",
+      "steps": [
+        "Expand and simplify: $4x + 6 - 10 < 6x - 12 \\implies 4x - 4 < 6x - 12$.",
+        "Transpose terms: $12 - 4 < 6x - 4x \\implies 8 < 2x \\implies x > 4$."
+      ],
+      "finalAnswer": "<p>$x > 4$, i.e., $x \\in (4, \\infty)$.</p>",
+      "boardTip": "Test $x = 5$: $2(13) - 10 = 16 < 6(3) = 18$ holds, while $x = 4$ gives $12 < 12$ (false).",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2011, "number": 28, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q035",
+      "marks": "2",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m05-t06"],
+      "question": "<p>Arathi took $3$ examinations in a year. The marks obtained by her in the second and third examinations are more than $5$ and $10$ respectively than in the first examination. If her average mark is at least $80$ find the minimum mark that she should get in the first examination?</p>",
+      "steps": [
+        "Let $x$ be Arathi's mark in the first examination. Then the marks in the second and third examinations are $x + 5$ and $x + 10$ respectively.",
+        "Since the average is at least $80$: $\\frac{x + (x + 5) + (x + 10)}{3} \\ge 80$.",
+        "Simplify: $\\frac{3x + 15}{3} \\ge 80 \\implies x + 5 \\ge 80 \\implies x \\ge 75$."
+      ],
+      "finalAnswer": "<p>Minimum mark in the first examination $= 75$.</p>",
+      "boardTip": "Divide $3x + 15$ by $3$ directly to get $x + 5 \\ge 80$, or cross-multiply $3 \\times 80 = 240$ first—both give $x \\ge 75$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2010, "number": 29, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q036",
+      "marks": "2",
+      "examTags": ["March 2010"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve the inequality: $3(x - 1) \\le 2(x - 3)$.</p>",
+      "steps": [
+        "Expand both sides: $3x - 3 \\le 2x - 6$.",
+        "Subtract $2x$ and add $3$ to both sides: $x \\le -3$, i.e., $x \\in (-\\infty, -3]$."
+      ],
+      "finalAnswer": "<p>$x \\le -3$, i.e., $x \\in (-\\infty, -3]$.</p>",
+      "boardTip": "Be careful with $-6 + 3 = -3$, not $-9$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2010, "number": 30, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q037",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m05-t02"],
+      "question": "<p>Solve the inequality: $\\frac{3x - 4}{2} \\ge \\frac{x + 1}{4} - 1$.</p>",
+      "steps": [
+        "Multiply both sides by $\\text{LCM}(2, 4) = 4 > 0$: $2(3x - 4) \\ge (x + 1) - 4$.",
+        "Expand and simplify: $6x - 8 \\ge x - 3 \\implies 5x \\ge 5 \\implies x \\ge 1$."
+      ],
+      "finalAnswer": "<p>$x \\ge 1$, i.e., $x \\in [1, \\infty)$.</p>",
+      "boardTip": "Remember to multiply the $-1$ on the right-hand side by $4$ as well when clearing denominators.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "improvement", "year": 2009, "number": 31, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m05-q038",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m05-t01"],
+      "question": "<p>Solve the inequality: $2(2x + 3) - 10 < 6(x - 2)$ when $x$ is a real number.</p>",
+      "steps": [
+        "Expand both sides: $4x + 6 - 10 < 6x - 12 \\implies 4x - 4 < 6x - 12$.",
+        "Collect like terms: $12 - 4 < 6x - 4x \\implies 8 < 2x \\implies x > 4$."
+      ],
+      "finalAnswer": "<p>$x > 4$, i.e., $x \\in (4, \\infty)$.</p>",
+      "boardTip": "When the condition states “$x$ is a real number”, express the answer as an open or closed interval on $\\mathbb{R}$.",
+      "figures": [],
+      "source": {"chapter": 5, "kind": "march", "year": 2009, "number": 32, "part": "", "page": 4, "keyStatus": "authored"}
+    }
+  ]
+}

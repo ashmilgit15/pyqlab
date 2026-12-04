@@ -1,0 +1,93 @@
+﻿=== CH 1: 8 topics, 18 raw questions ===
+
+-- TOPICS --
+ch01-t01 | HIGH   | marks 1     | years [2019, 2020, 2023, 2025]
+    State the principle of homogeneity of dimensions.
+ch01-t02 | MEDIUM | marks 3     | years [2018, 2025]
+    Derive the expression for a physical quantity using the method of dimensional analysis.
+ch01-t03 | MEDIUM | marks 1     | years [2019, 2022]
+    Find the dimensional formula (and units) of a constant / coefficient in the given relation.
+ch01-t04 | MEDIUM | marks 1–2   | years [2020, 2023]
+    Units of length: light year, angstrom, fermi, astronomical unit (values and matching).
+ch01-t05 | SINGLE | marks 1     | years [2023]
+    State the number of significant figures: (i) 0.060607 m^2 (ii) 6.0320 N/m^2
+ch01-t06 | SINGLE | marks 1     | years [2025]
+    Find out the fundamental quantity: velocity / temperature / force / density
+ch01-t07 | NUMERICAL | marks 2–3   | years [2019, 2020, 2022, 2023]
+    Check the dimensional correctness of the given equation using the principle of homogeneity.
+ch01-t08 | NUMERICAL | marks 2     | years [2019]
+    The velocity V of a particle depends on time t as V = At^2 + Bt. Find the dimensions and units of A and B.
+
+-- RAW QUESTIONS --
+#1 [] page 2
+  Q: Define plane angle.
+  A: Ans: Plane angle is the ratio of the length of an arc to the radius of the circle in which the arc lies.
+
+#2 [] page 2
+  Q: Write the SI unit and dimensional formula of energy.
+  A: Ans: SI unit of energy is joule (J) Dimensional formula of energy is [ML 2T−2]
+
+#3 [] page 2
+  Q: Fill in the blanks.
+  A: Ans: Mass – kilogram Time – second Electric current – ampere Thermodynamic temperature – kelvin Amount of substance – mole Luminous intensity -- candela
+
+#4 [2021 March] page 2
+  Q: (a) State the principle of Homogeneity of dimensions. (b) A planet moves around the Sun in nearly circular orbits. Its period depends on radius (r) of the orbit, mass of the Sun (M) and gravitation constant (G). Derive the expression for its time period of the planet using method of dimensions.
+  A: Ans: (a) Refer question 11.(a) (b) T α 𝑟𝑎 𝑀𝑏 𝐺𝑐 [T ]α [𝐿𝑎] [𝑀𝑏] [𝑔𝑐] [T ]α [𝐿𝑎] [𝑀𝑏] [M−1L3 T−2 ]𝑐 [T ]α [𝐿𝑎] [𝑀𝑏] [M−𝑐L3𝑐 T−2𝑐 ] [M0L0 T] α [𝐿𝑎+3𝑐] [𝑀𝑏−𝑐] [T−2𝑐 ] Equating the powers of M,L and T on both sides 𝑐= − 1 2 𝑏= − 1 2 𝑎= 3 2 So equation for time period T α 𝑟 3 2 𝑀−1 2 𝐺−1 2 Or T = k √𝑟3 𝐺𝑀 [2021 MARCH]
+
+#5 [] page 3
+  Q: Fill in the blanks in the table below: Quantity SI Unit Symbol of SI unit Time second ----------------- Electric current ----------------- A ----------------- steradian Sr ----------------- mole mol
+  A: Ans: Quantity SI Unit Symbol of SI unit Time second s Electric current ampere A Solid angle steradian Sr Amount of substance mole mol
+
+#6 [2021 Improvement] page 3
+  Q: Centripetal force (F) depends on mass (m) of the object, its velocity (v) and radius (R) of the circle. Using the method of dimensions derive an equation for centripetal force.
+  A: Ans: F α 𝑚𝑎 𝑣𝑏 𝑅𝑐 [F ]α [𝑚𝑎] [𝑣𝑏] [𝑅𝑐] [F ]α [𝑚𝑎] [𝑣𝑏] [𝑅𝑐] [ML T−2] α [M𝑎 ] [L T−1]]𝑏[𝐿𝑐]] [ML T−2] α [M𝑎 𝐿𝑏+𝑐 T−𝑐]] equating the powers of M,L and T on both sides a = 1 b= 2 c= -1 so centripetal force , F α mv2 𝑅 or, F = k mv2 𝑅 [2021 IMPROVEMENT]
+
+#7 [] page 3
+  Q: The restoring force developed in a spring extended by a length ‘x’ is , F= kx. The dimensional formula of ‘k’ is
+  A: Ans: [K] = [MT−2]
+
+#8 [2022 March] page 3
+  Q: Check the dimensional correctness of the relation: v = √G M R Where v is the orbital velocity, G is the gravitational constant and R is the radius of earth.
+  A: Ans: According to the principle of homogeneity if the given equation is dimensionally correct [v] = [LT−1] [√G M R ] = √[M−1L3 T−2] [M] [L] = √[L2 T−2] = [LT−1] Which means [LHS] = [LT−1] [RHS] = [LT−1] So the given relation is dimensionally correct [2022 MARCH]
+
+#9 [] page 3
+  Q: Light year is the unit of _______ (a) time (b) distance (c) velocity
+  A: Ans: distance
+
+#10 [] page 4
+  Q: 1 A (angstrom) = ________ (i) 1010 m (ii) 10–15 m (iii) 1015 m (iv) 10–10 m
+  A: Ans: (iv) 10–10 m
+
+#11 [2023 March] page 4
+  Q: (a) What do you mean by principle of homogeneity of dimensions ? (b) Using this principle, check whether the following equation is dimensionally correct : 1 2 mv2 = mgh (c) State the number of significant figures in the following : (i) 0.060607 m2 (ii) 6.0320 N m–2
+  A: Ans: (a) According to the principle of homogeneity only quantities of the same dimensions can be added, subtracted, or equated (b) by principle of homogeneity Above equation is dimensionally correct if [ 1 2 mv2] = [mgh] [ 1 2 mv2] = [ML 2T−2] [mgh] = [ML 2T−2] So this equation is dimensionally correct (c) i) 5 ii) 5 [2023 MARCH]
+
+#12 [] page 4
+  Q: Which of the following is a fundamental quantity ? (a) Volume (b) Mass (c) Density (d) Pressure
+  A: Ans: Mass
+
+#13 [2023 Improvement] page 4
+  Q: (a) Using the principle of homogeneity of dimensions check whether the equation 1 2 mv2 = mgh is dimensionally correct. (b) There is a famous relation in physics which relates moving mass ‘m’ with rest mass ‘m0’ and velocity ‘v’. A boy recalls the relation almost correctly as m = m0 (1 −v2) 1 2 but forget to put the velocity of light ‘c’ in the equation. Where is the correct position of ‘c’ in the above equation ?
+  A: Ans: a) Refer Question 11.(b) b) m = m0 (1 −v2 𝑐2) 1 2 [2023 IMPROVEMENT]
+
+#14 [] page 4
+  Q: The dimensional formula of gravitational constant a) [MLT-2] b) [ML2T-2] c) [M-1L3 T-2] d) [M-1L2 T-2]
+  A: Ans: [M-1L3 T-2]
+
+#15 [] page 4
+  Q: Write two uses of dimensional analysis
+  A: Ans: 1. To check the correctness of a physical equation 2.To derive the relation between physical quantities
+
+#16 [2024 March] page 5
+  Q: State number of significant figures in (i) 6.320 J ( ii) 2370 g cm-3
+  A: Ans: i) 4 ii) 3 [2024 MARCH]
+
+#17 [] page 5
+  Q: Find out the fundamental quantity from among the physical quantities given below: a) Velocity b) Temperature c) Force d) Density
+  A: Ans:b) Temperature
+
+#18 [2025 March] page 5
+  Q: (a) State the principle of homogeneity of dimensions. (b) Consider a simple pendulum, having a bob attached to a string that oscillates under the action of the force of gravity. Suppose that the period of oscillation of the simple pendulum depends on its length (l), mass of the bob (m) and acceleration due to gravity (g). Derive the expression for its time period using method of dimensions.
+  A: Ans: T α 𝑚𝑎 𝑙𝑏 𝑔𝑐 [T ]α [𝑚𝑎] [𝑙𝑏] [𝑔𝑐] [T ]α [𝑀𝑎] [𝐿𝑏] [ L 𝑐T−2𝑐] [M0L0 T] α [M𝑎 𝐿𝑏+𝑐 T−2𝑐]] Comparing the powers of M,L and T on both sides a = 0 b= 1 2 c= − 1 2 so time period of simple pendulum, T α 𝑙 1 2 𝑔−1 2 or, T = k √ 𝑙 𝑔 [2025 MARCH]
+

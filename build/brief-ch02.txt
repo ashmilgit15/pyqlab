@@ -1,0 +1,107 @@
+﻿=== CH 2: 13 topics, 19 raw questions ===
+
+-- TOPICS --
+ch02-t01 | HIGH   | marks 1–2   | years [2019, 2020, 2022, 2025]
+    Position-time graph: slope gives velocity; compare velocities / draw the velocity-time graph.
+ch02-t02 | HIGH   | marks 1–2   | years [2019, 2020, 2022, 2023]
+    Show that the area under the velocity-time graph gives displacement; derive x = v₀t + ½at² using the graph.
+ch02-t03 | SINGLE | marks 1     | years [2020]
+    Define uniform motion.
+ch02-t04 | SINGLE | marks 1     | years [2023]
+    Give an example for a body possessing zero velocity which is accelerating.
+ch02-t05 | SINGLE | marks 1     | years [2025]
+    Draw the position-time graph of a freely falling particle.
+ch02-t06 | SINGLE | marks 1     | years [2025]
+    Draw the velocity-time graph of a freely falling particle.
+ch02-t07 | SINGLE | marks 1     | years [2025]
+    Draw the acceleration-time graph of a freely falling particle.
+ch02-t08 | NUMERICAL | marks 2     | years [2018, 2025]
+    A vehicle moving with a given speed is brought to rest (uniform retardation): find the distance / retardation.
+ch02-t09 | NUMERICAL | marks 2     | years [2022, 2023]
+    A ball is thrown vertically upwards: find the time to reach maximum height / time in air.
+ch02-t10 | NUMERICAL | marks 1     | years [2018]
+    Train A moves north at 15 m/s, train B south at 25 m/s on parallel tracks. What is the velocity of B with respect to A?
+ch02-t11 | NUMERICAL | marks 1     | years [2018]
+    What is the velocity of ground with respect to B?
+ch02-t12 | NUMERICAL | marks 1     | years [2018]
+    Velocity of a monkey running on the roof of train A against its motion (5 m/s w.r.t. train A) as seen from the ground?
+ch02-t13 | NUMERICAL | marks 1     | years [2019]
+    Find the ratio of velocities of A and B.
+
+-- RAW QUESTIONS --
+#1 [September 2021] page 6
+  Q: A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the highest point of its motion? SEPTEMBER 2021
+  A: Ans: Velocity =0 Acceleration =-g
+
+#2 [September 2021] page 6
+  Q: An astronaut in a space shuttle moves along a straight line .The data given below shows the measured velocities starting from t=2s. Draw velocity –time graph from t=2s to t=16s (use of graph is not required) SEPTEMBER 2021
+  A: Ans:
+
+#3 [September 2021] page 6
+  Q: Velocity –time graph of an object with uniform acceleration is given below. Using this graph derive the relation x=𝑣0 𝑡+ 1 2 𝑎𝑡2 and 𝑣2 = 𝑣02 +2ax SEPTEMBER 2021
+  A: Ans: (a) Displacement =area of v-t graph = Area of triangle ABC+Area of rectangle OACD = 1 2 (𝑣−𝑣0)𝑡 +𝑣𝑜𝑡 = 1 2 𝑎𝑡2+𝑣0𝑡 = x Displacement = Area of trapezium OABCD = 1 2 × 𝑠𝑢𝑚 𝑜𝑓 𝑝𝑎𝑟𝑎𝑙𝑙𝑒𝑙 𝑠𝑖𝑑𝑒𝑠 × ℎ𝑒𝑖𝑔ℎ𝑡 x = 1 2 × (𝑂𝐴+ 𝐵𝐷) × 𝑂𝐷 = 1 2 × (𝑣0 + 𝑣) × 𝑡 = 1 2 × (𝑣0 + 𝑣) × (𝑣−𝑣0) 𝑎 2ax = 𝑣2 −𝑣02 𝑣2 = 𝑣02 +2ax
+
+#4 [January 2022] page 7
+  Q: State whether the following statements are true or false: (i)The magnitude of displacement may or may not be equal to the path length traversed by an object. (ii)During motion magnitude of displacement may be zero but the corresponding path length is not zero JANUARY 2022
+  A: Ans : (i) true (ii)true
+
+#5 [January 2022] page 7
+  Q: (a) Define average velocity (b)Draw position-time graph of an object moving with constant positive velocity JANUARY 2022
+  A: Ans: (a) Average velocity = 𝑑𝑖𝑠𝑝𝑙𝑎𝑐𝑒𝑚𝑒𝑛𝑡 𝑡𝑖𝑚𝑒 𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙 = ∆𝑥 ∆𝑡 (b)
+
+#6 [January 2022, March 2023, September 2023, March 2024] page 7
+  Q: An object is moving with uniform acceleration ‘a’. (a)Write the equation connecting the velocity of object with time. (b)Using suitable velocity –time graph ,derive the equation x=𝑣0 𝑡+ 1 2 𝑎𝑡2. January 2022,March 2023,September 2023,March 2024
+  A: Ans : (a) 𝑣𝑡= 𝑣0 + 𝑎𝑡 (b) Displacement =area under v-t graph = area of triangle + area of rectangle = 1 2 (𝑣𝑡−𝑣0)𝑡 +𝑣0𝑡 = 1 2 𝑎𝑡2 + 𝑣0𝑡 = x
+
+#7 [March 2022] page 7
+  Q: The position-time graph of an object is given below. Draw the velocity –time graph and find the total displacement. MARCH 2022
+  A: Ans : Displacement = area under v-t graph =(3× 2) + (2 × −3) =0
+
+#8 [] page 8
+  Q: A particle is moving along X-axis with uniform positive acceleration. (a) Obtain an expression for displacement by drawing velocity –time graph. (b) A ball is thrown vertically upwards with a velocity of 20m/s from the top of a tower of height 25m from ground. How long does it remains in air?(g=10m/𝑠2)
+  A: Ans: (a) Displacement =area under v-t graph = area of triangle + area of rectangle = 1 2 (𝑣𝑡−𝑣0)𝑡 +𝑣0𝑡 = 1 2 𝑎𝑡2 + 𝑣0𝑡 = x (b)Time taken to reach maximum height from the top of the tower v=u+at 0=20-10t t = 2s Maximum height reached above the ower 𝑣2 −𝑢2 = 2𝑎𝑠 0-400 = -2× 10 × 𝑠 s= 20m Total height from the ground =45m Time taken to fall from maximum height S=ut+ 1 2 𝑎𝑡2 -45= 0× 𝑡+ 1 2 × −10 × 𝑡2 t=3s total time the ball remains in air =5s
+
+#9 [October 2022] page 8
+  Q: Distinguish between average velocity and instantaneous velocity OCTOBER 2022
+  A: Ans : average velocity = 𝑑𝑖𝑠𝑝𝑙𝑎𝑐𝑒𝑚𝑒𝑛𝑡 𝑡𝑖𝑚𝑒 𝑖𝑛𝑡𝑒𝑟𝑣𝑎𝑙 = ∆𝑥 ∆𝑡 Instantaneous velocity ,v = lim ∆𝑡→0 ∆𝑥 ∆𝑡= 𝑑𝑥 𝑑𝑡
+
+#10 [October 2022] page 9
+  Q: For uniformly accelerated body, prove that (a) x=𝑣0𝑡+ 1 2 𝑎𝑡2 (b) 𝑣2 = 𝑣02 + 2𝑎𝑥 OCTOBER 2022
+  A: Ans: (a) x=( 𝑣+𝑣0 2 ) 𝑡 = ( 𝑣0+𝑎𝑡+𝑣0 2 ) 𝑡 x=𝑣0𝑡+ 1 2 𝑎𝑡2 (b) ax=( 𝑣−𝑣0 𝑎) ( 𝑣+𝑣0 2 ) 𝑡 𝑣2 = 𝑣02 + 2𝑎𝑥
+
+#11 [March 2023] page 9
+  Q: A ball is thrown vertically upwards with an initial velocity u.Calculate the time taken to reach maximum height. MARCH 2023
+  A: Ans: v=u+at v=0, a= -g t = 𝑣−𝑢 𝑎 = 𝑢 𝑔
+
+#12 [March 2023] page 9
+  Q: Give an example for a body processing zero velocity which is accelerating
+  A: Ans: A body at maximum height MARCH 2023
+
+#13 [September 2023] page 9
+  Q: Area under velocity –time graph gives……….. SEPTEMBER 2023
+  A: Ans:Displacement
+
+#14 [] page 9
+  Q: Derive the relation v=u+at
+  A: Ans : a = 𝑣−𝑢 𝑡 at=v-u v=u+at
+
+#15 [] page 9
+  Q: What is the significance of velocity-time graph of uniformly accelerated motion MARCH2024
+  A: Ans: area under velocity time graph=displacement Slope of velocity –time graph= acceleration
+
+#16 [March 2025] page 9
+  Q: A graph of position-time graph of an object is given. Choose the correct answer related to this graph (a)Velocity of object increases (b)Object is stationary (c)Object has constant velocity MARCH 2025
+  A: Ans: (c) Object has constant velocity
+
+#17 [March 2025] page 9
+  Q: A car moving along a straight highway with speed of 126 kmℎ𝑟−1 is brought to a stop within a distance of 200m.What is the retardation of the car (Assumed uniform) MARCH 2025
+  A: Ans: 𝑣2 −𝑢2 = 2𝑎𝑠 a= 𝑣2−𝑢2 2𝑠 = 0−352 2×200 126 kmℎ𝑟−1 = 35𝑚𝑠−1 = - 3.06m𝑠−2
+
+#18 [March 2025] page 10
+  Q: State true or false Magnitude of displacement is either less or equal to the pathlength of an object between two points MARCH 2025
+  A: Ans: True
+
+#19 [March 2025] page 10
+  Q: Draw the following graphs related to freely falling particle (a) Position -time graph (b) Velocity –time graph (c) Acceleration –time graph MARCH 2025
+  A: Ans:
+

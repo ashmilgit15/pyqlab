@@ -1,0 +1,600 @@
+{
+  "number": 7,
+  "title": "Binomial Theorem",
+  "blurb": "Binomial expansions for positive integer powers, number of terms, coefficient identities, numerical evaluations, specific terms, and divisibility proofs — 39 active board questions from 2008 to 2026.",
+  "questions": [
+    {
+      "id": "m07-q001",
+      "marks": "4",
+      "examTags": ["March 2026"],
+      "topicIds": ["m07-t05"],
+      "question": "<p>If $(1 + px)^n = 1 + 24x + 26x^2 + \\dots$, where $p$ is a constant, then find $p$ and $n$.</p>",
+      "steps": [
+        "Expand the first three terms by the binomial theorem: $(1 + px)^n = 1 + np x + \\frac{n(n - 1)}{2}p^2 x^2 + \\dots$.",
+        "Equate coefficients of $x$ and $x^2$: $np = 24$ and $\\frac{n(n - 1)}{2}p^2 = 26$.",
+        "Rewrite the $x^2$ equation using $np = 24$: $\\frac{np(np - p)}{2} = 26 \\implies \\frac{24(24 - p)}{2} = 26 \\implies 12(24 - p) = 26$.",
+        "Solving for the printed constant $26$ gives $24 - p = \\frac{13}{6} \\implies p = \\frac{131}{6}$ and $n = \\frac{24}{p} = \\frac{144}{131}$ (note: for $n \\in \\mathbb{N}$, the printed $26x^2$ is a source misprint for $264x^2$, which gives $12(24 - p) = 264 \\implies p = 2, n = 12$)."
+      ],
+      "finalAnswer": "<p>For the printed $26x^2$: $p = \\frac{131}{6},\\ n = \\frac{144}{131}$. (If $26x^2$ is corrected to $264x^2$ for integer $n \\in \\mathbb{N}$: $p = 2,\\ n = 12$.)</p>",
+      "boardTip": "Use $\\frac{n(n-1)}{2}p^2 = \\frac{np(np-p)}{2}$ to substitute $np$ directly and avoid quadratic fractions until the last step.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2026, "number": 1, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q002",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Number of terms in the expansion of $(a + b)^n$ is</p><ul><li>a) $n$</li><li>b) $2n$</li><li>c) $2^n$</li><li>d) $n + 1$</li></ul>",
+      "steps": [
+        "In $(a + b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r$, the index $r$ takes integer values $0, 1, 2, \\dots, n$.",
+        "Counting from $0$ to $n$ gives $n + 1$ distinct terms."
+      ],
+      "finalAnswer": "<p>d) $n + 1$</p>",
+      "boardTip": "Always add $1$ to the exponent $n$ for the number of terms in $(a + b)^n$ ($n \\in \\mathbb{N}$).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2025, "number": 2, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q003",
+      "marks": "3",
+      "examTags": ["March 2025"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Expand $\\left(\\frac{x}{3} - \\frac{1}{x}\\right)^5$ using the Binomial theorem.</p>",
+      "steps": [
+        "Apply $(a - b)^5 = \\binom{5}{0}a^5 - \\binom{5}{1}a^4 b + \\binom{5}{2}a^3 b^2 - \\binom{5}{3}a^2 b^3 + \\binom{5}{4}a b^4 - \\binom{5}{5}b^5$ with $a = \\frac{x}{3}$ and $b = \\frac{1}{x}$.",
+        "Substitute binomial coefficients $1, 5, 10, 10, 5, 1$: $\\left(\\frac{x}{3}\\right)^5 - 5\\left(\\frac{x}{3}\\right)^4\\left(\\frac{1}{x}\\right) + 10\\left(\\frac{x}{3}\\right)^3\\left(\\frac{1}{x}\\right)^2 - 10\\left(\\frac{x}{3}\\right)^2\\left(\\frac{1}{x}\\right)^3 + 5\\left(\\frac{x}{3}\\right)\\left(\\frac{1}{x}\\right)^4 - \\left(\\frac{1}{x}\\right)^5$.",
+        "Simplify each power and fraction: $\\frac{x^5}{243} - \\frac{5x^3}{81} + \\frac{10x}{27} - \\frac{10}{9x} + \\frac{5}{3x^3} - \\frac{1}{x^5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^5}{243} - \\frac{5x^3}{81} + \\frac{10x}{27} - \\frac{10}{9x} + \\frac{5}{3x^3} - \\frac{1}{x^5}$</p>",
+      "boardTip": "Signs strictly alternate $+, -, +, -, +, -$ for $(a - b)^5$; check powers of $x$ decrease by $2$ at every step ($5, 3, 1, -1, -3, -5$).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2025, "number": 2, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q004",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Sum of all coefficients in the Binomial expansion of $(1 + x)^n$ is ……….</p>",
+      "steps": [
+        "Write $(1 + x)^n = \\binom{n}{0} + \\binom{n}{1}x + \\binom{n}{2}x^2 + \\dots + \\binom{n}{n}x^n$.",
+        "Put $x = 1$ on both sides: $(1 + 1)^n = \\binom{n}{0} + \\binom{n}{1} + \\dots + \\binom{n}{n} = 2^n$."
+      ],
+      "finalAnswer": "<p>$2^n$</p>",
+      "boardTip": "Substituting $x = 1$ in any polynomial identity immediately yields the sum of its coefficients.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2024, "number": 3, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q005",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Using Binomial theorem, expand $\\left(\\frac{x}{3} + \\frac{3}{x}\\right)^4$.</p>",
+      "steps": [
+        "Use coefficients $1, 4, 6, 4, 1$ for $n = 4$: $\\left(\\frac{x}{3}\\right)^4 + 4\\left(\\frac{x}{3}\\right)^3\\left(\\frac{3}{x}\\right) + 6\\left(\\frac{x}{3}\\right)^2\\left(\\frac{3}{x}\\right)^2 + 4\\left(\\frac{x}{3}\\right)\\left(\\frac{3}{x}\\right)^3 + \\left(\\frac{3}{x}\\right)^4$.",
+        "Simplify each term: $\\frac{x^4}{81} + 4\\cdot\\frac{x^3}{27}\\cdot\\frac{3}{x} + 6\\cdot\\frac{x^2}{9}\\cdot\\frac{9}{x^2} + 4\\cdot\\frac{x}{3}\\cdot\\frac{27}{x^3} + \\frac{81}{x^4} = \\frac{x^4}{81} + \\frac{4x^2}{9} + 6 + \\frac{36}{x^2} + \\frac{81}{x^4}$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^4}{81} + \\frac{4x^2}{9} + 6 + \\frac{36}{x^2} + \\frac{81}{x^4}$</p>",
+      "boardTip": "Notice the middle term ($6$) is independent of $x$ because $\\left(\\frac{x}{3}\\right)^2\\left(\\frac{3}{x}\\right)^2 = 1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2024, "number": 3, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q006",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Expand $(1 + x)^4$.</p>",
+      "steps": [
+        "Apply the binomial expansion for $n = 4$: $(1 + x)^4 = \\binom{4}{0} + \\binom{4}{1}x + \\binom{4}{2}x^2 + \\binom{4}{3}x^3 + \\binom{4}{4}x^4$.",
+        "Substitute the coefficients $1, 4, 6, 4, 1$: $1 + 4x + 6x^2 + 4x^3 + x^4$."
+      ],
+      "finalAnswer": "<p>$1 + 4x + 6x^2 + 4x^3 + x^4$</p>",
+      "boardTip": "Pascal's triangle row $4$ is $1,\\ 4,\\ 6,\\ 4,\\ 1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2023, "number": 4, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q007",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m07-t03"],
+      "question": "<p>Using $(1 + x)^4 = 1 + 4x + 6x^2 + 4x^3 + x^4$, find $(101)^4$.</p>",
+      "steps": [
+        "Write $101 = 1 + 100$ and substitute $x = 100$ into the expansion from part (i).",
+        "Compute: $1 + 4(100) + 6(100)^2 + 4(100)^3 + (100)^4 = 1 + 400 + 60{,}000 + 4{,}000{,}000 + 100{,}000{,}000 = 104{,}060{,}401$."
+      ],
+      "finalAnswer": "<p>$104060401$</p>",
+      "boardTip": "Reading digits in pairs from the right ($01,\\ 04,\\ 06,\\ 04,\\ 1$) matches the binomial coefficients $1, 4, 6, 4, 1$ directly!",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2023, "number": 4, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q008",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Number of terms in the expansion of $\\left(x - \\frac{1}{4}\\right)^4$ is ……….</p>",
+      "steps": [
+        "The expansion of $(a - b)^n$ has $n + 1$ terms.",
+        "With $n = 4$, the number of terms is $4 + 1 = 5$."
+      ],
+      "finalAnswer": "<p>$5$</p>",
+      "boardTip": "The minus sign does not change the number of terms; $(x - \\frac{1}{4})^4$ still has $4 + 1 = 5$ terms.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2023, "number": 5, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q009",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Write the expansion of $\\left(x - \\frac{1}{4}\\right)^4$.</p>",
+      "steps": [
+        "Expand using $(a - b)^4 = a^4 - 4a^3b + 6a^2b^2 - 4ab^3 + b^4$ with $a = x$ and $b = \\frac{1}{4}$.",
+        "Substitute: $x^4 - 4x^3\\left(\\frac{1}{4}\\right) + 6x^2\\left(\\frac{1}{16}\\right) - 4x\\left(\\frac{1}{64}\\right) + \\frac{1}{256}$.",
+        "Reduce each fraction: $x^4 - x^3 + \\frac{3}{8}x^2 - \\frac{1}{16}x + \\frac{1}{256}$."
+      ],
+      "finalAnswer": "<p>$x^4 - x^3 + \\frac{3}{8}x^2 - \\frac{1}{16}x + \\frac{1}{256}$</p>",
+      "boardTip": "Reduce $\\frac{6}{16} = \\frac{3}{8}$ and $\\frac{4}{64} = \\frac{1}{16}$ cleanly in the final line.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2023, "number": 5, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q010",
+      "marks": "1",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Number of terms in the expansion of $\\left(x^2 + \\frac{1}{x}\\right)^6$ is ……….</p>",
+      "steps": [
+        "Since the two terms $x^2$ and $\\frac{1}{x}$ have distinct powers of $x$, all terms in the expansion have distinct powers of $x$ and cannot combine.",
+        "With exponent $n = 6$, the number of terms is $6 + 1 = 7$."
+      ],
+      "finalAnswer": "<p>$7$</p>",
+      "boardTip": "For a binomial $(a + b)^n$ with distinct powers of $x$, the term count is always $n + 1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2022, "number": 6, "part": "a", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q011",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Consider the expansion of $(x + 9y)^{10}$. Find its number of terms.</p>",
+      "steps": [
+        "For any binomial $(a + b)^n$ where $n$ is a positive integer, there are $n + 1$ terms.",
+        "Here $n = 10$, so there are $10 + 1 = 11$ terms."
+      ],
+      "finalAnswer": "<p>$11$</p>",
+      "boardTip": "Do not get distracted by the coefficient $9$ inside $9y$; only the outer exponent $10$ determines the number of terms.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2022, "number": 7, "part": "a-i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q012",
+      "marks": "2",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Find $(a + b)^4 - (a - b)^4$.</p>",
+      "steps": [
+        "Write both expansions: $(a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$ and $(a - b)^4 = a^4 - 4a^3b + 6a^2b^2 - 4ab^3 + b^4$.",
+        "Subtract term by term: the even-indexed terms ($a^4, 6a^2b^2, b^4$) cancel, while the odd-power terms in $b$ double: $2(4a^3b + 4ab^3) = 8a^3b + 8ab^3 = 8ab(a^2 + b^2)$."
+      ],
+      "finalAnswer": "<p>$8ab(a^2 + b^2)$ (or $8a^3b + 8ab^3$)</p>",
+      "boardTip": "Factoring out $8ab$ to get $8ab(a^2 + b^2)$ makes the numerical substitution in part (b) effortless.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2022, "number": 8, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q013",
+      "marks": "1",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m07-t03"],
+      "question": "<p>Hence evaluate $(\\sqrt{3} + \\sqrt{2})^4 - (\\sqrt{3} - \\sqrt{2})^4$.</p>",
+      "steps": [
+        "Substitute $a = \\sqrt{3}$ and $b = \\sqrt{2}$ into $(a + b)^4 - (a - b)^4 = 8ab(a^2 + b^2)$.",
+        "Compute: $8(\\sqrt{3})(\\sqrt{2})\\left((\\sqrt{3})^2 + (\\sqrt{2})^2\\right) = 8\\sqrt{6}(3 + 2) = 40\\sqrt{6}$."
+      ],
+      "finalAnswer": "<p>$40\\sqrt{6}$</p>",
+      "boardTip": "Always reuse the simplified identity $8ab(a^2 + b^2)$ from part (a) instead of expanding from scratch.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2022, "number": 8, "part": "b", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q014",
+      "marks": "3",
+      "examTags": ["March 2021"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Using binomial theorem, expand $(2x + 3)^5$.</p>",
+      "steps": [
+        "Apply $(a + b)^5$ with $a = 2x$ and $b = 3$: $(2x)^5 + 5(2x)^4(3) + 10(2x)^3(3)^2 + 10(2x)^2(3)^3 + 5(2x)(3)^4 + 3^5$.",
+        "Evaluate powers and products: $32x^5 + 5(16x^4)(3) + 10(8x^3)(9) + 10(4x^2)(27) + 5(2x)(81) + 243$.",
+        "Simplify: $32x^5 + 240x^4 + 720x^3 + 1080x^2 + 810x + 243$."
+      ],
+      "finalAnswer": "<p>$32x^5 + 240x^4 + 720x^3 + 1080x^2 + 810x + 243$</p>",
+      "boardTip": "Verify at $x = 1$: $(2+3)^5 = 5^5 = 3125$, and $32 + 240 + 720 + 1080 + 810 + 243 = 3125$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2021, "number": 9, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q015",
+      "marks": "1",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>$\\binom{n}{0} - \\binom{n}{1} + \\binom{n}{2} - \\binom{n}{3} + \\dots + (-1)^n \\binom{n}{n} = \\dots$</p><ul><li>a) $2^n$</li><li>b) $0$</li><li>c) $2^{n-1}$</li><li>d) $2$</li></ul>",
+      "steps": [
+        "Write $(1 + x)^n = \\binom{n}{0} + \\binom{n}{1}x + \\binom{n}{2}x^2 + \\dots + \\binom{n}{n}x^n$.",
+        "Substitute $x = -1$: $(1 - 1)^n = \\binom{n}{0} - \\binom{n}{1} + \\binom{n}{2} - \\dots + (-1)^n \\binom{n}{n} = 0^n = 0$ ($n \\ge 1$)."
+      ],
+      "finalAnswer": "<p>b) $0$</p>",
+      "boardTip": "Putting $x = -1$ in $(1+x)^n$ shows the sum of even-indexed binomial coefficients equals the sum of odd-indexed ones (each $2^{n-1}$), so their difference is $0$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2020, "number": 10, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q016",
+      "marks": "2",
+      "examTags": ["March 2020"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Expand $\\left(x + \\frac{1}{x}\\right)^6$.</p>",
+      "steps": [
+        "Use Pascal's triangle row $6$ ($1, 6, 15, 20, 15, 6, 1$): $x^6 + 6x^5\\left(\\frac{1}{x}\\right) + 15x^4\\left(\\frac{1}{x^2}\\right) + 20x^3\\left(\\frac{1}{x^3}\\right) + 15x^2\\left(\\frac{1}{x^4}\\right) + 6x\\left(\\frac{1}{x^5}\\right) + \\frac{1}{x^6}$.",
+        "Simplify powers of $x$: $x^6 + 6x^4 + 15x^2 + 20 + \\frac{15}{x^2} + \\frac{6}{x^4} + \\frac{1}{x^6}$."
+      ],
+      "finalAnswer": "<p>$x^6 + 6x^4 + 15x^2 + 20 + \\frac{15}{x^2} + \\frac{6}{x^4} + \\frac{1}{x^6}$</p>",
+      "boardTip": "Check symmetry of coefficients ($1, 6, 15, 20, 15, 6, 1$) and sum at $x = 1$: $2^6 = 64$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2020, "number": 11, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q017",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Number of terms in the expansion of $(x^2 - 2x + 1)^{20} = \\dots$</p>",
+      "steps": [
+        "Factorise the trinomial inside the bracket: $x^2 - 2x + 1 = (x - 1)^2$.",
+        "Thus $(x^2 - 2x + 1)^{20} = \\left[(x - 1)^2\\right]^{20} = (x - 1)^{40}$, which has $40 + 1 = 41$ terms."
+      ],
+      "finalAnswer": "<p>$41$</p>",
+      "boardTip": "Whenever a trinomial appears inside a power, check if it is a perfect square $(x \\pm a)^2$ before counting terms!",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2019, "number": 12, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q018",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>In the expansion of $(1 + x)^n$, find the value of $\\binom{n}{0} + \\binom{n}{1} + \\binom{n}{2} + \\dots + \\binom{n}{n}$.</p>",
+      "steps": [
+        "Write $(1 + x)^n = \\binom{n}{0} + \\binom{n}{1}x + \\binom{n}{2}x^2 + \\dots + \\binom{n}{n}x^n$.",
+        "Set $x = 1$: $\\binom{n}{0} + \\binom{n}{1} + \\binom{n}{2} + \\dots + \\binom{n}{n} = (1 + 1)^n = 2^n$."
+      ],
+      "finalAnswer": "<p>$2^n$</p>",
+      "boardTip": "This equals the total number of subsets of an $n$-element set.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2019, "number": 12, "part": "b", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q019",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Find $(a + b)^4 - (a - b)^4$.</p>",
+      "steps": [
+        "Expand $(a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$ and $(a - b)^4 = a^4 - 4a^3b + 6a^2b^2 - 4ab^3 + b^4$.",
+        "Subtract: $(a + b)^4 - (a - b)^4 = 2(4a^3b + 4ab^3) = 8ab(a^2 + b^2)$."
+      ],
+      "finalAnswer": "<p>$8ab(a^2 + b^2)$</p>",
+      "boardTip": "Keep the factored form $8ab(a^2 + b^2)$ ready for part (b).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2019, "number": 13, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q020",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m07-t03"],
+      "question": "<p>Hence evaluate $(\\sqrt{3} + \\sqrt{2})^4 - (\\sqrt{3} - \\sqrt{2})^4$.</p>",
+      "steps": [
+        "Put $a = \\sqrt{3}$ and $b = \\sqrt{2}$ in $8ab(a^2 + b^2)$.",
+        "Evaluate: $8(\\sqrt{3})(\\sqrt{2})(3 + 2) = 8\\sqrt{6} \\times 5 = 40\\sqrt{6}$."
+      ],
+      "finalAnswer": "<p>$40\\sqrt{6}$</p>",
+      "boardTip": "Remember $(\\sqrt{3})^2 + (\\sqrt{2})^2 = 3 + 2 = 5$, and $\\sqrt{3}\\sqrt{2} = \\sqrt{6}$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2019, "number": 13, "part": "b", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q021",
+      "marks": "3",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m07-t08"],
+      "question": "<p>Show that $9^{n+1} - 8n - 9$ is divisible by $64$.</p>",
+      "steps": [
+        "Write $9 = 1 + 8$ and expand $(1 + 8)^{n+1}$ by the binomial theorem: $9^{n+1} = \\binom{n+1}{0} + \\binom{n+1}{1}8 + \\binom{n+1}{2}8^2 + \\binom{n+1}{3}8^3 + \\dots + \\binom{n+1}{n+1}8^{n+1}$.",
+        "Evaluate the first two terms: $1 + 8(n + 1) = 8n + 9$, so $9^{n+1} = 8n + 9 + 8^2\\left[\\binom{n+1}{2} + \\binom{n+1}{3}8 + \\dots + 8^{n-1}\\right]$.",
+        "Subtract $8n + 9$ from both sides: $9^{n+1} - 8n - 9 = 64k$, where $k$ is an integer ($k = 0$ when $n = 0$, $k \\in \\mathbb{N}$ for $n \\ge 1$). Hence $9^{n+1} - 8n - 9$ is divisible by $64$."
+      ],
+      "finalAnswer": "<p>$9^{n+1} - 8n - 9 = 64k$ ($k \\in \\mathbb{Z}$), hence divisible by $64$.</p>",
+      "boardTip": "Split $9 = 1 + 8$ so that $8^2 = 64$ factors cleanly out of every term from $r = 2$ onwards.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2018, "number": 14, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q022",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Write the expansion of $\\left(x^2 + \\frac{3}{x}\\right)^4$.</p>",
+      "steps": [
+        "Use coefficients $1, 4, 6, 4, 1$: $(x^2)^4 + 4(x^2)^3\\left(\\frac{3}{x}\\right) + 6(x^2)^2\\left(\\frac{3}{x}\\right)^2 + 4(x^2)\\left(\\frac{3}{x}\\right)^3 + \\left(\\frac{3}{x}\\right)^4$.",
+        "Simplify powers and constants: $x^8 + 12x^5 + 54x^2 + \\frac{108}{x} + \\frac{81}{x^4}$."
+      ],
+      "finalAnswer": "<p>$x^8 + 12x^5 + 54x^2 + \\frac{108}{x} + \\frac{81}{x^4}$</p>",
+      "boardTip": "Check at $x = 1$: $(1 + 3)^4 = 256$ and $1 + 12 + 54 + 108 + 81 = 256$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2018, "number": 15, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q023",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>The number of terms in the expansion of $(x + a)^9 = \\dots$</p><ul><li>i) $9$</li><li>ii) $10$</li><li>iii) $8$</li><li>iv) $5$</li></ul>",
+      "steps": [
+        "The expansion of $(x + a)^n$ contains $n + 1$ terms.",
+        "With $n = 9$, the number of terms is $9 + 1 = 10$."
+      ],
+      "finalAnswer": "<p>ii) $10$</p>",
+      "boardTip": "Always $n + 1$ terms for $(x + a)^n$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2017, "number": 16, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q024",
+      "marks": "2",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Find $(a + b)^4 - (a - b)^4$.</p>",
+      "steps": [
+        "Expand $(a + b)^4 = a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$ and $(a - b)^4 = a^4 - 4a^3b + 6a^2b^2 - 4ab^3 + b^4$.",
+        "Subtracting eliminates the even powers of $b$: $(a + b)^4 - (a - b)^4 = 8a^3b + 8ab^3 = 8ab(a^2 + b^2)$."
+      ],
+      "finalAnswer": "<p>$8ab(a^2 + b^2)$</p>",
+      "boardTip": "Show both expansions before subtracting to secure full 2 marks.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2017, "number": 16, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q025",
+      "marks": "2",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m07-t03"],
+      "question": "<p>Hence evaluate $(\\sqrt{3} + \\sqrt{2})^4 - (\\sqrt{3} - \\sqrt{2})^4$.</p>",
+      "steps": [
+        "Substitute $a = \\sqrt{3}$ and $b = \\sqrt{2}$ into $8ab(a^2 + b^2)$.",
+        "Compute $8(\\sqrt{3}\\sqrt{2})(3 + 2) = 8\\sqrt{6}(5) = 40\\sqrt{6}$."
+      ],
+      "finalAnswer": "<p>$40\\sqrt{6}$</p>",
+      "boardTip": "Substitute into the factored form from part (b) to avoid expanding surds four times.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2017, "number": 16, "part": "c", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q026",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Consider the expansion of $\\left(x + \\frac{1}{x}\\right)^{10}$. The number of terms in the expansion is ……….</p><ul><li>i) $10$</li><li>ii) $9$</li><li>iii) $11$</li><li>iv) $12$</li></ul>",
+      "steps": [
+        "The expansion of $(a + b)^n$ has $n + 1$ terms when no powers of $x$ repeat.",
+        "For $n = 10$, the number of terms is $10 + 1 = 11$."
+      ],
+      "finalAnswer": "<p>iii) $11$</p>",
+      "boardTip": "Exponents of $x$ run from $10$ down to $-10$ in steps of $2$, giving $11$ distinct terms.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2017, "number": 17, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q027",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Write the expansion of $(a + b)^4$.</p>",
+      "steps": [
+        "Apply $(a + b)^4 = \\binom{4}{0}a^4 + \\binom{4}{1}a^3b + \\binom{4}{2}a^2b^2 + \\binom{4}{3}ab^3 + \\binom{4}{4}b^4$.",
+        "Substitute the binomial coefficients $1, 4, 6, 4, 1$: $a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$."
+      ],
+      "finalAnswer": "<p>$a^4 + 4a^3b + 6a^2b^2 + 4ab^3 + b^4$</p>",
+      "boardTip": "Notice the sum of the exponents of $a$ and $b$ in every term is $4$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2016, "number": 18, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q028",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m07-t03"],
+      "question": "<p>Evaluate: $(\\sqrt{5} + \\sqrt{6})^4 + (\\sqrt{5} - \\sqrt{6})^4$.</p>",
+      "steps": [
+        "Add $(a + b)^4$ and $(a - b)^4$: odd powers of $b$ cancel, leaving $(a + b)^4 + (a - b)^4 = 2(a^4 + 6a^2b^2 + b^4)$.",
+        "Substitute $a = \\sqrt{5}$ and $b = \\sqrt{6}$: $a^4 = 25$, $a^2 b^2 = 5 \\times 6 = 30$, and $b^4 = 36$.",
+        "Compute: $2(25 + 6(30) + 36) = 2(25 + 180 + 36) = 2(241) = 482$."
+      ],
+      "finalAnswer": "<p>$482$</p>",
+      "boardTip": "Watch the $+$ sign between the two fourth powers: $(a+b)^4 + (a-b)^4$ keeps the even powers $2(a^4 + 6a^2b^2 + b^4)$, giving a rational integer.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2016, "number": 18, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q029",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m07-t04"],
+      "question": "<p>The $8^{\\text{th}}$ term in the expansion of $(\\sqrt{2} + \\sqrt{3})^7$ is ……….</p><ul><li>i) $27\\sqrt{2}$</li><li>ii) $27\\sqrt{3}$</li><li>iii) $72\\sqrt{2}$</li><li>iv) $27\\sqrt{3}$</li></ul>",
+      "steps": [
+        "Use the general term $T_{r+1} = \\binom{7}{r}(\\sqrt{2})^{7-r}(\\sqrt{3})^r$ with $r + 1 = 8 \\implies r = 7$.",
+        "Evaluate $T_8 = \\binom{7}{7}(\\sqrt{2})^0(\\sqrt{3})^7 = (\\sqrt{3})^6\\sqrt{3} = 3^3\\sqrt{3} = 27\\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>ii) $27\\sqrt{3}$ (note: option iv) repeats $27\\sqrt{3}$ in the paper)</p>",
+      "boardTip": "For the $k$-th term, set $r = k - 1$; here $8$-th term means $r = 7$ (the very last term).",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2016, "number": 19, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q030",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Number of terms in the expansion of $\\left(x + \\frac{1}{x}\\right)^{20}$ is ……….</p><ul><li>i) $19$</li><li>ii) $20$</li><li>iii) $21$</li><li>iv) $22$</li></ul>",
+      "steps": [
+        "With $n = 20$ and distinct powers of $x$ in every term, the number of terms is $n + 1$.",
+        "Thus $20 + 1 = 21$."
+      ],
+      "finalAnswer": "<p>iii) $21$</p>",
+      "boardTip": "Number of terms in $(a + b)^n$ is always $n + 1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2015, "number": 20, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q031",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>The number of terms in the expansion of $\\left(x - \\frac{1}{x}\\right)^{2n}$ is ……….</p><ul><li>i) $n + 1$</li><li>ii) $n$</li><li>iii) $2n + 1$</li><li>iv) $2n + 2$</li></ul>",
+      "steps": [
+        "Replace the general exponent in the $N + 1$ rule by $N = 2n$.",
+        "Hence the number of terms is $2n + 1$."
+      ],
+      "finalAnswer": "<p>iii) $2n + 1$</p>",
+      "boardTip": "Notice the exponent here is $2n$ (not $n$), so add $1$ to $2n$ to get $2n + 1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2015, "number": 21, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q032",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Write the expansion of $(a + b)^n$, where $n$ is any positive integer.</p>",
+      "steps": [
+        "By the binomial theorem, the powers of $a$ decrease from $n$ to $0$ while the powers of $b$ increase from $0$ to $n$.",
+        "Each term has binomial coefficient $\\binom{n}{r}$, giving $(a + b)^n = \\binom{n}{0}a^n + \\binom{n}{1}a^{n-1}b + \\binom{n}{2}a^{n-2}b^2 + \\dots + \\binom{n}{n}b^n$."
+      ],
+      "finalAnswer": "<p>$(a + b)^n = \\sum_{r=0}^{n} \\binom{n}{r} a^{n-r} b^r = \\binom{n}{0}a^n + \\binom{n}{1}a^{n-1}b + \\dots + \\binom{n}{n}b^n$</p>",
+      "boardTip": "Write out at least the first two terms and the final term (or the sigma sum) cleanly.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2014, "number": 22, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q033",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Write the number of terms in the expansion of $(a - b)^{2n}$.</p>",
+      "steps": [
+        "A binomial raised to a positive integer exponent $N$ has $N + 1$ terms.",
+        "Here $N = 2n$, so the number of terms is $2n + 1$."
+      ],
+      "finalAnswer": "<p>$2n + 1$</p>",
+      "boardTip": "The sign between $a$ and $b$ only alternates the signs of terms, not the count $2n + 1$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2014, "number": 23, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q034",
+      "marks": "1",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>The number of terms in the expansion of $\\left(\\frac{x}{3} + 9y\\right)^{10}$ is ……….</p>",
+      "steps": [
+        "Here the two variables $x$ and $y$ appear in separate terms, so no like terms combine.",
+        "With exponent $n = 10$, the number of terms is $10 + 1 = 11$."
+      ],
+      "finalAnswer": "<p>$11$</p>",
+      "boardTip": "Number of terms $= \\text{exponent} + 1 = 10 + 1 = 11$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2013, "number": 24, "part": "", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q035",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Find the number of terms in the expansion of $\\left(x - \\frac{1}{x}\\right)^{14}$.</p>",
+      "steps": [
+        "With exponent $n = 14$, the binomial expansion contains $n + 1$ terms.",
+        "Compute $14 + 1 = 15$."
+      ],
+      "finalAnswer": "<p>$15$</p>",
+      "boardTip": "Simple 1-mark check: add $1$ to $14$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2013, "number": 25, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q036",
+      "marks": "4",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m07-t03"],
+      "question": "<p>Find $(x + y)^4 - (x - y)^4$. Hence evaluate $(\\sqrt{5} + \\sqrt{6})^4 - (\\sqrt{5} - \\sqrt{6})^4$.</p>",
+      "steps": [
+        "Expand $(x + y)^4 = x^4 + 4x^3y + 6x^2y^2 + 4xy^3 + y^4$ and $(x - y)^4 = x^4 - 4x^3y + 6x^2y^2 - 4xy^3 + y^4$.",
+        "Subtract term by term: $(x + y)^4 - (x - y)^4 = 2(4x^3y + 4xy^3) = 8xy(x^2 + y^2)$.",
+        "Substitute $x = \\sqrt{5}$ and $y = \\sqrt{6}$: $8(\\sqrt{5})(\\sqrt{6})(5 + 6) = 8\\sqrt{30}(11) = 88\\sqrt{30}$."
+      ],
+      "finalAnswer": "<p>$(x + y)^4 - (x - y)^4 = 8xy(x^2 + y^2)$; $(\\sqrt{5} + \\sqrt{6})^4 - (\\sqrt{5} - \\sqrt{6})^4 = 88\\sqrt{30}$.</p>",
+      "boardTip": "Notice $(\\sqrt{5})^2 + (\\sqrt{6})^2 = 5 + 6 = 11$ and $\\sqrt{5}\\sqrt{6} = \\sqrt{30}$; write both parts clearly for the 4 marks.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "improvement", "year": 2012, "number": 26, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q037",
+      "marks": "1",
+      "examTags": ["March 2011"],
+      "topicIds": ["m07-t02"],
+      "question": "<p>Consider the expansion of $\\left(\\frac{x}{9} + 9y\\right)^{2n}$. The number of terms in the above expansion is ……….</p><ul><li>a) $2n$</li><li>b) $n + 1$</li><li>c) $2n + 1$</li><li>d) $2n - 1$</li></ul>",
+      "steps": [
+        "For a binomial $(a + b)^N$, the number of terms is $N + 1$.",
+        "With $N = 2n$, the expansion has $2n + 1$ terms."
+      ],
+      "finalAnswer": "<p>c) $2n + 1$</p>",
+      "boardTip": "Add $1$ to the full outer exponent $2n$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2011, "number": 27, "part": "", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q038",
+      "marks": "1",
+      "examTags": ["March 2008"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Using binomial theorem, find the expansion of $(1 + x)^a$ (for positive integer $a$).</p>",
+      "steps": [
+        "Apply the binomial expansion $(1 + x)^a = \\sum_{r=0}^{a} \\binom{a}{r} x^r$.",
+        "Write out the terms: $1 + \\binom{a}{1}x + \\binom{a}{2}x^2 + \\dots + \\binom{a}{a}x^a$."
+      ],
+      "finalAnswer": "<p>$(1 + x)^a = 1 + \\binom{a}{1}x + \\binom{a}{2}x^2 + \\dots + \\binom{a}{a}x^a$</p>",
+      "boardTip": "Note that $\\binom{a}{0} = 1$ and $\\binom{a}{1} = a$, so the first two terms are $1 + ax$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2008, "number": 28, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m07-q039",
+      "marks": "2",
+      "examTags": ["March 2008"],
+      "topicIds": ["m07-t01"],
+      "question": "<p>Obtain the expansion for $\\left(x^2 + \\frac{2}{x}\\right)^4$, where $x \\neq 0$.</p>",
+      "steps": [
+        "Apply Pascal's row $1, 4, 6, 4, 1$: $(x^2)^4 + 4(x^2)^3\\left(\\frac{2}{x}\\right) + 6(x^2)^2\\left(\\frac{2}{x}\\right)^2 + 4(x^2)\\left(\\frac{2}{x}\\right)^3 + \\left(\\frac{2}{x}\\right)^4$.",
+        "Simplify powers and numerical coefficients: $x^8 + 4(x^6)\\frac{2}{x} + 6(x^4)\\frac{4}{x^2} + 4(x^2)\\frac{8}{x^3} + \\frac{16}{x^4} = x^8 + 8x^5 + 24x^2 + \\frac{32}{x} + \\frac{16}{x^4}$."
+      ],
+      "finalAnswer": "<p>$x^8 + 8x^5 + 24x^2 + \\frac{32}{x} + \\frac{16}{x^4}$</p>",
+      "boardTip": "Quick check at $x = 1$: $(1 + 2)^4 = 81$, and $1 + 8 + 24 + 32 + 16 = 81$.",
+      "figures": [],
+      "source": {"chapter": 7, "kind": "march", "year": 2008, "number": 28, "part": "b", "page": 4, "keyStatus": "authored"}
+    }
+  ]
+}

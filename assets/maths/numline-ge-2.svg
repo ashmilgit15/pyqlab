@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 92" width="380" height="92" role="img" aria-label="Number line showing x greater than or equal to 2, closed dot at 2 and ray to the right">
+  <rect width="380" height="92" fill="#fff"/>
+  <line x1="24" y1="48" x2="356" y2="48" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="360,48 352,44 352,52" fill="#1e293b"/>
+  <polygon points="20,48 28,44 28,52" fill="#1e293b"/>
+  <line x1="44.0" y1="42" x2="44.0" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="44.0" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">-1</text>
+  <line x1="92.7" y1="42" x2="92.7" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="92.7" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">0</text>
+  <line x1="141.3" y1="42" x2="141.3" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="141.3" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">1</text>
+  <line x1="190.0" y1="42" x2="190.0" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="190.0" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">2</text>
+  <line x1="238.7" y1="42" x2="238.7" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="238.7" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">3</text>
+  <line x1="287.3" y1="42" x2="287.3" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="287.3" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">4</text>
+  <line x1="336.0" y1="42" x2="336.0" y2="54" stroke="#475569" stroke-width="1.4"/>
+  <text x="336.0" y="71" font-family="Georgia, serif" font-size="12" fill="#0f172a" text-anchor="middle">5</text>
+  <line x1="190.0" y1="48" x2="346" y2="48" stroke="#1d4ed8" stroke-width="4"/>
+  <polygon points="356,48 344,42 344,54" fill="#1d4ed8"/>
+  <circle cx="190.0" cy="48" r="5" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="2.4"/>
+  <text x="190.0" y="26" font-family="Georgia, serif" font-size="13" font-style="italic" font-weight="bold" fill="#1d4ed8" text-anchor="middle">x ≥ 2  ([2, ∞))</text>
+</svg>

@@ -1,0 +1,93 @@
+﻿=== CH 7: 12 topics, 16 raw questions ===
+
+-- TOPICS --
+ch07-t01 | HIGH   | marks 1–3   | years [2020, 2022, 2023, 2025]
+    Escape speed: define, derive the expression, value for earth / moon.
+ch07-t02 | MEDIUM | marks 1–2   | years [2019, 2020, 2023]
+    Kepler's laws of planetary motion.
+ch07-t03 | MEDIUM | marks 1     | years [2023, 2025]
+    The moon has no atmosphere. Why?
+ch07-t04 | MEDIUM | marks 2     | years [2019, 2022]
+    Derive the variation of acceleration due to gravity with height / depth.
+ch07-t05 | MEDIUM | marks 3     | years [2018, 2022]
+    Earth satellite: derive orbital velocity, time period and total energy.
+ch07-t06 | SINGLE | marks 1     | years [2022]
+    What is the weight of a body at the centre of Earth?
+ch07-t07 | SINGLE | marks 1     | years [2025]
+    Acceleration due to gravity is independent of _____. (mass of earth / mass of body)
+ch07-t08 | SINGLE | marks 1     | years [2025]
+    Define gravitational potential energy.
+ch07-t09 | SINGLE | marks 3     | years [2025]
+    Derive the equation for gravitational potential energy of a particle on earth surface.
+ch07-t10 | SINGLE | marks 1     | years [2025]
+    Is gravitational potential energy positive or negative? Comment on it.
+ch07-t11 | NUMERICAL | marks 1     | years [2018]
+    Three objects of mass 40 kg each are placed in a straight line 50 cm apart. What is the net gravitational force at the centre object due to the other two?
+ch07-t12 | NUMERICAL | marks 2     | years [2019]
+    A saturn year is 29.5 times the earth year. How far is the saturn from the sun if the earth is 1.5x10^9 km away from the sun?
+
+-- RAW QUESTIONS --
+#1 [September 2021] page 28
+  Q: Identify the fundamental force in nature from the following; SEPTEMBER 2021 (i)Gravitational force (ii) Elastic force (iii) Restoring force (iv) Frictional force
+  A: Ans : Gravitational force
+
+#2 [September 2021] page 28
+  Q: Name the branch of Science which deals with the study of stars. SEPTEMBER 2021
+  A: Ans :Astrophysics
+
+#3 [September 2021, Improvement 2022, Improvement 2023] page 28
+  Q: State Newton’s universal law of gravitation SEPTEMBER 2021
+  A: Ans ::Any two material bodies in the universe experiences a force of attraction which is directly proportional to the product of their masses and inversely proportional to the square of the distance between them. F = 𝐺𝑚1𝑚2 𝑟2 Derive the expression for acceleration due to gravity at any point above the surface of earth. September 2021, IMPT 2022,IMPT 2023
+
+#5 [September 2021, March 2023, March 2024] page 28
+  Q: Derive an expression for escape velocity of an object from the surface of earth. SEPTEMBER 2021 Or Derive an expression for the escape velocity of an object from the surface of earth MARCH 2023 Or What do you mean by escape speed? MARCH 2024, 2025,IMPT2022 Derive the expression for escape speed of a body from the surface of earth MARCH 2024,IMPT2022
+  A: Ans: Escape velocity (𝑣𝑒 ) is the minimum speed needed for an object to escape a planet’s gravitational pull At the surface KE = 1 2 𝑚𝑣𝑒2 and PE = - 𝐺𝑀𝑚 𝑅 At infinity both KE and PE are zero, According to the conservation of energy, 1 2 𝑚𝑣𝑒2 + -− 𝐺𝑀𝑚 𝑅 = 0 Solving, 𝑣𝑒 = √2𝐺𝑀 𝑅 = √2𝑅𝑔 The value of escape velocity from the surface of earth is 11.2 km/s
+
+#6 [September 2021, March 2022] page 29
+  Q: (a) Write unit and dimensional formula of gravitational constant. September 2021 Unit N𝑚2𝑘𝑔2 Dimension 𝑀−1𝐿3𝑇−2 (b) Derive an expression for acceleration due to gravity at a depth below the surface of earth OR The value of acceleration due to gravity decreases with depth. ,MARCH 2022,IMPT2022 (i) Derive an expression for acceleration due to gravity at a depth ‘d’ below the surface of earth (ii) What is the weight of a body at the centre of Earth?
+  A: Ans: On the surface of earth, g = 𝐺𝑀 𝑅2 = G 4 3 𝜋𝑅3 𝑅2 𝜌 At a depth ‘d’ from the surface of earth , g’ =G 4 3 𝜋(𝑅−𝑑)3 𝑅2 𝜌 𝑔′ 𝑔 = (𝑅−𝑑) 𝑅 g’ = g (𝑅−𝑑) 𝑅 g’ = g(1 - 𝑑 𝑅) Ans: (ii) g’ = g(1 - 𝑑 𝑅) At the centre of earth d = R g’ = 0 ∴ mg = 0 , the weight of the body at the centre of earth equal to zero
+
+#7 [March 2022] page 29
+  Q: Write the value of escape velocity of an object from the surface of moon MARCH 2022
+  A: Ans: 2.3 km/s
+
+#8 [March 2022] page 30
+  Q: Check the dimensional correctness of the relation: v = √𝐺𝑀 𝑅 MARCH 2022 where v is orbital velocity ,G is gravitational constant and R is radius of Earth.
+  A: Ans : [v] = L𝑇−1 [√𝐺𝑀 𝑅 ] = √𝑀−1𝐿3𝑇−2𝑀 𝐿 = L𝑇−1 [LHS] = [RHS] The given equation is dimensionally correct.
+
+#9 [March 2022] page 30
+  Q: Assuming satellite orbits around a planet to be circular, MARCH 2022 (i) Obtain expressions for orbital velocity and time period of a satellite around earth. (ii) Write one use each for geostationary and polar satellites.
+  A: Ans: (i) 𝑚𝑣02 (𝑟+ℎ) = 𝐺𝑀𝑚 (𝑅+ℎ)2 Orbital velocity , 𝑣𝑜= √ 𝐺𝑀 (𝑅+ℎ) Time period ,T = 2𝜋(𝑅+ℎ) 𝑣𝑜 = 2𝜋(𝑅+ℎ) √𝐺𝑀 (𝑅+ℎ) = 2𝜋(𝑅+ℎ) 3 2 √𝐺𝑀 (iii) Uses of geostationary satellites 1.Telecommunications and Broadcasting 2. Meteorology and Environmental monitoring 3.Defence , Intelligence Navigation Uses of polar satellites 1. Weather forecasting and Meteorology 2. Earth Observation and Remote Sensing 3. Environmental monitoring 4. Military Surveilliance 5. Scientific Research 6. Telecommunication
+
+#10 [March 2023] page 30
+  Q: (a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. If 𝑡1 𝑎𝑛𝑑 𝑡2 be the time taken by the planet to go from 𝑃1 𝑡𝑜 𝑃2 𝑎𝑛𝑑 𝑓𝑟𝑜𝑚 𝑃3 𝑡𝑜 𝑃4 respectively .The two shaded parts have equal area, then March 2023 (i) 𝑡1 < 𝑡2 (ii) 𝑡1=𝑡2 (iii) 𝑡1 > 𝑡2 (iv) 𝑡2 = −𝑡1
+  A: Ans: 𝑡1 = 𝑡2 (iii) State the law which explains the above case. Ans: Kepler’s second law. Or Law of area. Line joining the planet to the sun sweeps out equal areas in equal interval of time. .or Areal velocity is constant, 𝑑𝐴 𝑑𝑡 = constant
+
+#11 [March 2023, March 2025] page 30
+  Q: Escape velocity from the surface of earth for a body of mass m is 11 km/s. MARCH 2023 (a) If the body is projected at an angle of 450 with the vertical ,the escape velocity will be (i) 11 √2 ⁄ km/s (ii) 22√2 km/s (iii) 22 km/s (iv) 11 km/s
+  A: Ans : 11 km/s 12 The moon has no atmosphere . Why? MARCH 2023, MARCH 2025 Ans : Moon has no atmosphere .The escape speed of gases on the surface of moon is much less than the root mean square velocity of gases due to low gravity. Due to this, all the gases escape from the surface of moon.
+
+#13 [March 2024] page 31
+  Q: State Kepler’s laws of motion. March 2024
+  A: Ans: Kepler’s first law or law of orbit Orbit of a a planet is ellipse with sun at one of the foci Kepler’s second law. Or Law of area. Line joining the planet to the sun sweeps out equal areas in equal interval of time. .or Areal velocity is constant, 𝑑𝐴 𝑑𝑡 = constant Kepler’s third law or law of period. Square of time period of revolution of a a planet is directly proportional to cube of semi major axis 𝑇2 ∝𝑎3
+
+#14 [March 2025] page 31
+  Q: Acceleration due to gravity is independent of ___ (mass of earth / mass of body) MARCH 2025
+  A: Ans: mass of body
+
+#15 [March 2025] page 31
+  Q: Potential energy is an energy relative to conservative force. MARCH 2025 ,IMPT2023 (a) Define gravitational Potential energy. (b) Derive the equation for gravitational potential energy of a particle on earth surface and hence derive gravitational potential (c) Is gravitational Potential energy positive or negative? Comment on it.
+  A: Ans: (a) The gravitational potential energy of a a body at a point is defined as the amount of work done in bringing the body from infinity to that point against the gravitational force. (b) dW = Fdx = 𝐺𝑀𝑚 𝑥2 dx Work done in bringing the body from infinity to on earth surface. W = ∫𝑑𝑊 𝑅 ∞ = ∫ 𝐺𝑀𝑚 𝑥2 𝑅 ∞ dx = - 𝐺𝑀𝑚 𝑅 This work done is stored inside the body as its gravitational potential energy(U) U = - 𝐺𝑀𝑚 𝑅 Gravitational potential is the work done to bring unit mass from infinity to the point. Gravitational potential =- 𝐺𝑀 𝑅 (c ) Gravitational potential energy is negative. It shows that it is a bound system
+
+#16 [Improvement 2022] page 31
+  Q: At what height above the earth’s surface, the value of g is same as that in a mine 80km deep. IMPT 2022
+  A: Ans: 𝑔ℎ=𝑔𝑑 G(1- 2ℎ 𝑅) = g (1- 𝑑 𝑅 ) 2h = d h = 𝑑 2 = 80 2 = 40km
+
+#17 [Improvement 2023] page 31
+  Q: At what height the value of g will be half of that on the surface of earth. IMPT 2023
+  A: Ans; g’ = g (1- 2ℎ 𝑅 ) 𝑔 2 = g (1- 2ℎ 𝑅 ) ∴ h= 𝑅 4
+
+#18 [] page 32
+  Q: Acceleration due to gravity depends on mass and radius of the planet. IMPT2022 (a) Write an equation for Acceleration due to gravity in terms of mass and at radius of the planet (b) A body weighs 63 N on the surface of earth. What is the gravitational force on it due to the earth at a height equal to half the radius of the earth.
+  A: Ans : (a) g = 𝐺𝑀 𝑅2 (b) At a height equal to half the radius of the earth , h = 𝑅 2 g’ = 𝐺𝑀 (𝑅+ℎ)2 substituting for h we get g’= 4 9 g mg’= m 4 9 g = 4 9 mg = 4 9 × 63 = 28 N
+

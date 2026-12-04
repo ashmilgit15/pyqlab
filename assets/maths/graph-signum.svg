@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Graph of the signum function f(x): y = 1 for x > 0 with open circle at (0, 1), y = 0 at (0, 0) as a filled dot, and y = -1 for x < 0 with open circle at (0, -1)">
+  <rect width="320" height="200" fill="#fff"/>
+  <line x1="28" y1="100" x2="292" y2="100" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="160" y1="184" x2="160" y2="16" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="294,100 286,96 286,104" fill="#1e293b"/>
+  <polygon points="160,14 156,22 164,22" fill="#1e293b"/>
+  <text x="292" y="91" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#0f172a">x</text>
+  <text x="167" y="24" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#0f172a">y</text>
+  <text x="148" y="114" font-family="Georgia, serif" font-size="11" fill="#475569">0</text>
+  <text x="148" y="64" font-family="Georgia, serif" font-size="11" fill="#475569">1</text>
+  <text x="144" y="144" font-family="Georgia, serif" font-size="11" fill="#475569">-1</text>
+  <!-- y = 1 for x > 0 (y=60) -->
+  <line x1="164" y1="60" x2="278" y2="60" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="282,60 274,56 274,64" fill="#1d4ed8"/>
+  <circle cx="160" cy="60" r="4" fill="#fff" stroke="#1d4ed8" stroke-width="2"/>
+  <!-- y = 0 at (0,0) -->
+  <circle cx="160" cy="100" r="4" fill="#1d4ed8"/>
+  <!-- y = -1 for x < 0 (y=140) -->
+  <line x1="42" y1="140" x2="156" y2="140" stroke="#1d4ed8" stroke-width="2.5"/>
+  <polygon points="38,140 46,136 46,144" fill="#1d4ed8"/>
+  <circle cx="160" cy="140" r="4" fill="#fff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="210" y="48" font-family="Georgia, serif" font-size="12" font-style="italic" fill="#1d4ed8">f(x) = sgn(x)</text>
+</svg>

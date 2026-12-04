@@ -1,0 +1,63 @@
+﻿=== CH 14: 5 topics, 12 raw questions ===
+
+-- TOPICS --
+ch14-t01 | MEDIUM | marks 1     | years [2018, 2020, 2025]
+    Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.
+ch14-t02 | MEDIUM | marks 1–3   | years [2019, 2022, 2023]
+    Stationary waves: nodes, harmonics in strings and closed pipes, resonance column.
+ch14-t03 | SINGLE | marks 1     | years [2023]
+    Most fundamental property of wave is (Temperature / Pressure / Frequency / Wavelength)
+ch14-t04 | NUMERICAL | marks 1–2   | years [2018, 2025]
+    Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.
+ch14-t05 | NUMERICAL | marks 2     | years [2020]
+    A wire 0.72 m long has a mass of 5x10^-3 kg. If under tension of 60 N, what is the speed of transverse waves on the wire?
+
+-- RAW QUESTIONS --
+#1 [2024 March] page 54
+  Q: A transverse harmonic wave on a string is described by y(x,t) = 3.0sin(36t+0.018x+π/4) Where a and y are in cm and t in s. (a)Is this travelling wave or a stationary wave? (b)If it is travelling, what is it’s speed ? (c) what is it’s frequency ? (d) what is the initial phase at the origin ? (1+1+1+1)
+  A: Ans: (a) Travelling wave (b) General equations, y = A sin (𝜔t + kx + ɸ ) Comparing with Y(x,t) = 3 sin (36t + 0.018x + 𝜋 4 ) Speed of the wawe = 𝜔 𝐾 = 36 0.018 =2000cm/s=20m/s (c) 𝜔 = 2πf =36 Frequency, f = 𝜔 2𝜋= 36 2𝜋 =5.73Hz (d) ɸ = 𝜋 4 2024 MARCH
+
+#2 [] page 54
+  Q: What are beats ? 1
+  A: Ans..The waxing and waning of intensity of sound due to the interference of two sound waves of close frequencies
+
+#3 [2023 March] page 54
+  Q: Explain the speed of longitudinal wave and write the value of speed of sound at 00C After Laplace correction.
+  A: Ans. 3 Speed of longitudinal wave is , V=√ 𝐸 𝜌 = √ 𝑌 𝜌 = √ 𝐵 𝜌 =√ 𝑟𝑃 𝜌 V = 331m𝑠−1 or 331.3m 𝑠−1 2023 MARCH
+
+#4 [2023 March] page 54
+  Q: Most fundamental property of wave is (a) Temperature (b) Pressure (c ) Frequency (d) Wavelength 1
+  A: Ans : Frequency 2023 MARCH
+
+#5 [] page 55
+  Q: (a) A string is stretched between two fixed supports and a note of sound is heard when it is plucked at its middle point. (i) How standing waves are produced ? 1 (ii) Derive an expression for the frequency of sound produced by the first two modes of vibration. 2 (b) Where will a man hear a louder sound in the case of stationary wave (node or anti node) ?
+  A: Ans : 1 (a) (i) Superposition of incident and its own reflected wave in the string produces standingwave (ii) First mode L = 𝜆 2 For First mode L = 𝜆 2 𝜆 = 2L 𝑣1= 𝑉 𝜆 = 𝑉 2𝐿 Second mode L = 2 𝜆 2 For Second mode L = 2 𝜆 2 𝜆= 2𝐿 2 𝑣2= 𝑉 𝜆 = 𝑉 2𝐿 2 = 2𝑉 2𝐿 = 2𝑣1 (b) Antinode 2023 (IMP)
+
+#6 [2022 Improvement] page 55
+  Q: (a) A transverse harmonic wave is described by Y=3.0 Sin(0.018x+36t), where x and y are in cm. The amplitude of tis wave is…………………………………………………. 1 (b)The figure below Shows the fundamental mode or first harmonic in a stretched string when a standing wave is formed in the string Draw the figure that shows the second harmonic in the string. If L is the length of string and v is the speed of the wave in the string, what are the equations of first and second harmonic frequencies ?
+  A: Ans : 3 (a) Amplitude = 3cm 1 L = 2 𝜆 2 For first harmonics, frequency 𝑣1 = 𝑉 2𝐿 (b )For second harmonics frequency 𝑣2 = 2 𝑣1 = 2( 𝑉 2𝐿) = 𝑉 𝐿 2022 IMPROVEMENT
+
+#7 [] page 56
+  Q: Write the equation for a speed of a transverse wave on a stretched string.
+  A: Ans : V = √ 𝑇 𝜇 T – Tension on string. 𝞵 - Leniar mass density 2
+
+#8 [2022 June] page 56
+  Q: Find equations of the first, second and third harmonics of standing waves formed in an open pipe and show that 𝑣1 : 𝑣2 : 𝑣3 = 1 : 2 : 3. L = 𝜆 2 𝜆 = 2L 𝑣 = 𝑉 𝜆 = 𝑉 2𝐿 = 𝑣1, (fundamental frequency) L = 2𝜆 2 , 𝜆= 2𝐿 2 𝑣2 = 𝑉 𝜆 = 𝑉 2𝐿 2 = 2𝑉 2𝐿 = 2𝑣1 L = 3( 𝜆 2) , 𝜆= 2𝐿 3 𝑣3 = 𝑉 𝜆 = 𝑉 2𝐿 3 = 3( 𝑉 2𝐿) = 3 𝑣1 𝑣1: 𝑣2: 𝑣3=1:2:3 2022 JUNE
+  A: 
+
+#9 [] page 57
+  Q: In the case of stationary waves, the displacement of a particle at positions of node is ________.
+  A: Ans : Zero
+
+#10 [2021 September] page 57
+  Q: (a) Draw the pattern of waveforms of the first two harmonics in a closed pipe. (b) Show that in a closed pipe, the frequencies of first two harmonics are in the ratio 1 : 3.
+  A: Ans : (a) ( b) L = 𝜆 4 𝜆 = 4L L =3( 𝜆 4 ) , 𝜆= 3𝐿 3 𝑣 = 𝑉 𝜆 = 𝑉 4𝐿 = 𝑣1 𝑣2 = 𝑉 𝜆 = 𝑉 4𝐿 3 =3( 𝑉 4𝐿 )= 3 𝑣1 , fundamental frequency Ratio 𝑣1 : 𝑣2 =1:3 2021 SEPTEMBER
+
+#11 [] page 57
+  Q: A wave travelling along a string is described by, y(x, t) = 0.005 sin (80.0 x – 3.0 t), in which the numerical constants are in SI units. Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave.
+  A: Ans : Given y(x, t )=0.005 sin (80 x-3.0t ) We have Std eqn, y( x, t)= A sin( kx-𝜔 t) Comparing two equations, (a ) Amplitude, A=0.005m (b ) K=80, wavelength 𝜆= 2𝜋 𝐾 = 2𝜋 80 =0.0785m (c ) 𝜔 =3 , Period T = 2𝜋 𝑤 = 2𝜋 3 =2.09 sec Frequency f == 1 𝑇 = 3 2𝜋 = 1 2.09 =0.478Hz CREDITS: 1.SITARA V , Calicut Girls Hss 2.AFSAL KP,,Chakkalakkal Hss , Madavoor 3.SABIRA M, GHSS Beypore 4.ARCHANA N , Thiruvangoor Hss , Koyilandy 5.SHAMEEHA.K, GHSS Kottapuram 6.SEEMA PUTHUSSERI.,MM Hss Parappil 7.BINDU M, GHSS Kayanna 8.DR. SUJITH P, GHSS Vazhakkad 9.SABITHA EJDT Islam HSS , Kozhikode 10.SHINI C,GHSS Kakkodi. 11.DAYANA KURIAKOSE ,GHSS Narikkuni
+
+#12 [] page 58
+  Q: SREESHAIJU, GVHSS Koyilandi 13 SUMITH P, S K Pottekkat Memorial Govt. Vocational & Higher Secondary School .
+  A: 
+

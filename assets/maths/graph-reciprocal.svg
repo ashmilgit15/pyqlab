@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 240" width="320" height="240" role="img" aria-label="Graph of the reciprocal function f(x) = 1/x for x != 0, a rectangular hyperbola in quadrants I and III approaching both coordinate axes asymptotically">
+  <rect width="320" height="240" fill="#fff"/>
+  <g stroke="#e2e8f0" stroke-width="1">
+    <line x1="50" y1="20" x2="50" y2="220"/><line x1="85" y1="20" x2="85" y2="220"/>
+    <line x1="120" y1="20" x2="120" y2="220"/><line x1="195" y1="20" x2="195" y2="220"/>
+    <line x1="230" y1="20" x2="230" y2="220"/><line x1="265" y1="20" x2="265" y2="220"/>
+    <line x1="30" y1="50" x2="290" y2="50"/><line x1="30" y1="85" x2="290" y2="85"/>
+    <line x1="30" y1="155" x2="290" y2="155"/><line x1="30" y1="190" x2="290" y2="190"/>
+  </g>
+  <!-- Origin (160, 120), 35px per unit -->
+  <line x1="24" y1="120" x2="296" y2="120" stroke="#1e293b" stroke-width="1.8"/>
+  <line x1="160" y1="224" x2="160" y2="18" stroke="#1e293b" stroke-width="1.8"/>
+  <polygon points="298,120 290,116 290,124" fill="#1e293b"/>
+  <polygon points="160,16 156,24 164,24" fill="#1e293b"/>
+  <g font-family="Georgia, serif" font-size="11" fill="#475569" text-anchor="middle">
+    <text x="90" y="135">-2</text><text x="125" y="135">-1</text>
+    <text x="151" y="134">0</text><text x="195" y="135">1</text><text x="230" y="135">2</text>
+    <text x="148" y="89">1</text><text x="148" y="54">2</text>
+    <text x="146" y="159">-1</text><text x="146" y="194">-2</text>
+  </g>
+  <text x="294" y="112" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#0f172a">x</text>
+  <text x="167" y="25" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#0f172a">y</text>
+  <!-- Q1 branch: x from 0.35 to 3.4, y=1/x; scale 35px/unit -->
+  <path d="M 172.3 20 Q 176 62 195 85 Q 216 105 279 110" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+  <!-- Q3 branch -->
+  <path d="M 147.7 220 Q 144 178 125 155 Q 104 135 41 130" fill="none" stroke="#1d4ed8" stroke-width="2.4"/>
+  <circle cx="195" cy="85" r="2.8" fill="#1d4ed8"/>
+  <circle cx="125" cy="155" r="2.8" fill="#1d4ed8"/>
+  <text x="214" y="68" font-family="Georgia, serif" font-size="13" font-style="italic" fill="#1d4ed8">y = 1/x</text>
+</svg>

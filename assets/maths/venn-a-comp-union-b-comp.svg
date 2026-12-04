@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Venn diagram showing A' union B' = (A intersect B)', with the entire universal set shaded except the central overlap A intersect B">
+  <defs>
+    <clipPath id="clip-a-2">
+      <circle cx="124" cy="106" r="56"/>
+    </clipPath>
+  </defs>
+  <rect width="320" height="200" fill="#fff"/>
+  <rect x="16" y="16" width="288" height="168" rx="6" fill="#cbd5e1" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="196" cy="106" r="56" fill="#fff" clip-path="url(#clip-a-2)"/>
+  <circle cx="124" cy="106" r="56" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="196" cy="106" r="56" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="27" y="37" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#0f172a">U</text>
+  <text x="98" y="111" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0f172a">A</text>
+  <text x="210" y="111" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0f172a">B</text>
+</svg>

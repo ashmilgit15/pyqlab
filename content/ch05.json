@@ -1,0 +1,2953 @@
+{
+  "number": 5,
+  "title": "Work, Energy and Power",
+  "blurb": "Work by constant and variable forces, kinetic energy and momentum relations, work–energy theorem, conservative forces, conservation of mechanical energy, spring potential energy, collisions, and power — 101 board sub-parts from March 2009 to March 2026.",
+  "questions": [
+    {
+      "id": "ch05-q001",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Define power. Convert $1\\ \\mathrm{kWh}$ into joule.</p>",
+      "steps": [
+        "Power is defined as the rate of doing work (or the rate at which energy is transferred or consumed): $P = \\frac{W}{t}$.",
+        "Since $1\\ \\mathrm{kW} = 1000\\ \\mathrm{W} = 1000\\ \\mathrm{J}\\,\\mathrm{s}^{-1}$ and $1\\ \\mathrm{h} = 60 \\times 60 = 3600\\ \\mathrm{s}$:",
+        "$1\\ \\mathrm{kWh} = 1000\\ \\mathrm{W} \\times 3600\\ \\mathrm{s} = 3.6 \\times 10^6\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>Power is the rate of doing work ($P = \\frac{W}{t}$), and $1\\ \\mathrm{kWh} = 3.6 \\times 10^6\\ \\mathrm{J}$.</p>",
+      "boardTip": "Write the definition ($P = W/t$) clearly for 1 mark, and show $1000\\ \\mathrm{W} \\times 3600\\ \\mathrm{s} = 3.6 \\times 10^6\\ \\mathrm{J}$ explicitly for the second mark.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2026,
+        "number": 14,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q002",
+      "marks": "3",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>Differentiate between conservative and non-conservative forces. Give ONE example for each.</p>",
+      "steps": [
+        "<table class=\"data-table\"><thead><tr><th>Conservative force</th><th>Non-conservative force</th></tr></thead><tbody><tr><td>Work done depends only on the initial and final positions, not on the path followed.</td><td>Work done depends on the actual path followed between the initial and final positions.</td></tr><tr><td>Work done around any closed path is zero.</td><td>Work done around a closed path is generally non-zero (for example, negative for friction).</td></tr><tr><td>Total mechanical energy is conserved when only conservative forces act.</td><td>Mechanical energy is dissipated (e.g., as heat or sound) when non-conservative forces act.</td></tr></tbody></table>",
+        "Examples: <strong>Conservative force</strong> &mdash; gravitational force (or spring force, electrostatic force). <strong>Non-conservative force</strong> &mdash; frictional force (or viscous drag)."
+      ],
+      "finalAnswer": "<p>A conservative force does path-independent work (zero in a closed loop; e.g., gravitational force), whereas a non-conservative force does path-dependent work (non-zero in a closed loop; e.g., frictional force).</p>",
+      "boardTip": "Give at least two clear points of contrast (path independence and closed-path work) plus one explicit example of each to earn all 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2026,
+        "number": 20,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Differentiate between elastic and inelastic collision.</p>",
+      "steps": [
+        "<table class=\"data-table\"><thead><tr><th>Elastic collision</th><th>Inelastic collision</th></tr></thead><tbody><tr><td>Both total linear momentum and total kinetic energy are conserved.</td><td>Total linear momentum is conserved, but total kinetic energy is not conserved.</td></tr><tr><td>The forces involved are conservative; no mechanical energy is lost to heat or sound.</td><td>Non-conservative forces act during impact; part of the kinetic energy converts into heat, sound, or deformation.</td></tr><tr><td>Relative velocity of separation equals relative velocity of approach.</td><td>Bodies separate more slowly than they approach (or stick together in a completely inelastic collision).</td></tr></tbody></table>",
+        "Examples: collision between hard steel balls or ideal gas molecules (elastic); collision of a mud ball with a wall or a bullet embedding in a wooden block (inelastic)."
+      ],
+      "finalAnswer": "<p>In an elastic collision both linear momentum and kinetic energy are conserved, whereas in an inelastic collision linear momentum is conserved but kinetic energy is not conserved.</p>",
+      "boardTip": "State explicitly that linear momentum is conserved in <em>both</em> types of collision; only kinetic energy distinguishes elastic from inelastic.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 10,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q004",
+      "marks": "3",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Illustrate the conservation of mechanical energy for a ball of mass $m$ dropped from a height $H$.</p>",
+      "steps": [
+        "Consider a ball of mass $m$ released from rest at point $A$ at height $H$ (denoted $h$ in the diagram) above the ground $C$, taking the ground as zero potential energy.",
+        "At the top point $A$ ($v_A = 0$): $K_A = 0$ and $U_A = mgH$, so total mechanical energy $E_A = K_A + U_A = mgH$.",
+        "At an intermediate point $B$ after falling distance $x$ (height $H - x$ above ground): $v_B^2 = 2gx$, so $K_B = \\frac{1}{2}m(2gx) = mgx$ and $U_B = mg(H - x)$. Thus $E_B = mgx + mg(H - x) = mgH$.",
+        "At the ground $C$: $v_C^2 = 2gH$, so $K_C = \\frac{1}{2}m(2gH) = mgH$ and $U_C = 0$. Thus $E_C = mgH + 0 = mgH$.",
+        "Since $E_A = E_B = E_C = mgH$, the total mechanical energy remains constant throughout the free fall."
+      ],
+      "finalAnswer": "<p>At points $A$, $B$, and $C$, $K + U = mgH$, so total mechanical energy is conserved throughout the fall.</p>",
+      "boardTip": "Sketch the vertical line showing $A$, $B$, and $C$ with heights marked, and evaluate $K$, $U$, and $E = K + U$ at all three positions.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2025-q23-freefall-ans.png",
+          "alt": "Diagram of a ball of mass m dropped from height h showing top position A, intermediate position B at distance x below A and (h - x) above ground, and ground C.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 23,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q005",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>State true or false: &ldquo;The work done by any force in a closed path is zero.&rdquo;</p>",
+      "steps": [
+        "The statement is <strong>False</strong> because work done in a closed path is zero only for a <em>conservative</em> force (such as gravity or the spring force).",
+        "For a non-conservative force such as kinetic friction, the force opposes displacement along every segment of a closed loop, so the total work done is negative and non-zero."
+      ],
+      "finalAnswer": "<p>False</p>",
+      "boardTip": "Write <strong>False</strong> directly; the property holds only for conservative forces, not for any arbitrary force.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2025,
+        "number": 23,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Define power. Write its unit and dimension.</p>",
+      "steps": [
+        "<strong>Definition:</strong> Power is defined as the rate of doing work (or work done per unit time): $P = \\frac{W}{t}$ (or instantaneous power $P = \\frac{dW}{dt} = \\vec{F}\\cdot\\vec{v}$).",
+        "<strong>SI unit:</strong> watt ($\\mathrm{W}$), where $1\\ \\mathrm{W} = 1\\ \\mathrm{J}\\,\\mathrm{s}^{-1}$.",
+        "<strong>Dimensional formula:</strong> $[P] = \\frac{[W]}{[T]} = \\frac{[ML^2T^{-2}]}{[T]} = [ML^2T^{-3}]$."
+      ],
+      "finalAnswer": "<p>Power is the rate of doing work ($P = \\frac{W}{t}$); SI unit: watt ($\\mathrm{W}$ or $\\mathrm{J}\\,\\mathrm{s}^{-1}$); dimensional formula: $[ML^2T^{-3}]$.</p>",
+      "boardTip": "Value-point split is $1$ mark for definition/formula, $\\frac{1}{2}$ mark for unit, and $\\frac{1}{2}$ mark for dimensions.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 11,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q007",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State work&ndash;energy theorem.</p>",
+      "steps": [
+        "The work&ndash;energy theorem states that the work done by the net force acting on a body is equal to the change in its kinetic energy.",
+        "Mathematically, $W = \\Delta K = K_f - K_i = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$."
+      ],
+      "finalAnswer": "<p>The work done by the net force acting on a body equals the change in its kinetic energy:</p>$$W = K_f - K_i = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$$",
+      "boardTip": "Mention <em>net force</em> (not just any single force) and <em>change in kinetic energy</em> to secure full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 22,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q008",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>What is a collision? Explain its different types.</p>",
+      "steps": [
+        "A <strong>collision</strong> is a mutual interaction between two (or more) bodies over a very short interval of time during which strong internal forces act and change the momenta and energies of the colliding bodies.",
+        "<strong>Elastic collision:</strong> Both total linear momentum and total kinetic energy of the system are conserved (e.g., collision between gas molecules or hard steel spheres).",
+        "<strong>Inelastic collision:</strong> Total linear momentum is conserved, but total kinetic energy is not conserved (part of it converts into heat, sound, or deformation). In a <em>completely inelastic collision</em>, the bodies stick together and move with a common velocity."
+      ],
+      "finalAnswer": "<p>A collision is a short-duration mutual interaction changing the momenta and energies of bodies. <strong>Elastic:</strong> momentum and KE both conserved. <strong>Inelastic:</strong> momentum conserved, KE not conserved.</p>",
+      "boardTip": "Define collision first ($1$ mark value in key or split across elastic/inelastic explanations), and state conservation of momentum in both types.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2024,
+        "number": 22,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q009",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State work&ndash;energy theorem for a conservative force.</p>",
+      "steps": [
+        "By the work&ndash;energy theorem, the work done by the net force on a body equals the change in its kinetic energy: $W = \\Delta K = K_f - K_i$.",
+        "When the force doing work is <em>conservative</em>, its work equals the decrease in potential energy: $W = -\\Delta U = U_i - U_f$.",
+        "Equating the two expressions gives $\\Delta K = -\\Delta U$, or $\\Delta(K + U) = 0$, which means the total mechanical energy $K + U$ remains constant."
+      ],
+      "finalAnswer": "<p>$W = \\Delta K$; for a conservative force $W = -\\Delta U$, so $\\Delta K + \\Delta U = 0$ (total mechanical energy $K + U$ is constant).</p>",
+      "boardTip": "Do not stop at $W = \\Delta K$ alone; add the conservative-force step $W = -\\Delta U$ leading to conservation of mechanical energy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 6,
+        "part": "",
+        "page": 20,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q010",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>What is a conservative force?</p>",
+      "steps": [
+        "A force is said to be conservative if the work done by it in moving a body between two points depends only on the initial and final positions and is completely independent of the path followed.",
+        "Equivalently, the total work done by a conservative force around any closed path is zero (for example, gravitational force and spring force)."
+      ],
+      "finalAnswer": "<p>A force whose work depends only on the initial and final positions (path-independent) and is zero around any closed path.</p>",
+      "boardTip": "State both equivalent criteria—path independence and zero closed-loop work—for a crisp 1-mark definition.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "a",
+        "page": 20,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q011",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>Show that the total mechanical energy of a system is conserved if the forces doing work on it are conservative.</p>",
+      "steps": [
+        "Let a body undergo a small displacement $\\Delta x$ under the action of a conservative force $F(x)$.",
+        "By the work&ndash;energy theorem, the work done equals the change in kinetic energy: $\\Delta K = F(x)\\,\\Delta x$.",
+        "Since the force is conservative, the potential energy function $U(x)$ obeys $F(x)\\,\\Delta x = -\\Delta U$.",
+        "Therefore $\\Delta K = -\\Delta U$, which gives $\\Delta K + \\Delta U = \\Delta(K + U) = 0$.",
+        "Hence $K_i + U_i = K_f + U_f$: the sum of kinetic and potential energies (total mechanical energy) remains constant."
+      ],
+      "finalAnswer": "<p>Combining $\\Delta K = W$ and $W = -\\Delta U$ gives $\\Delta(K + U) = 0$, so $K + U$ is constant.</p>",
+      "boardTip": "Link the work&ndash;energy theorem ($W = \\Delta K$) with the definition of potential energy ($W = -\\Delta U$) to obtain $K_i + U_i = K_f + U_f$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "b",
+        "page": 21,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q012",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>Choose the correct option: The spring force is a conservative / non-conservative force.</p>",
+      "steps": [
+        "For an ideal spring obeying Hooke's law $F = -kx$, the work done between positions $x_i$ and $x_f$ is $W = \\frac{1}{2}kx_i^2 - \\frac{1}{2}kx_f^2$, which depends only on the end points.",
+        "Over any closed path ($x_f = x_i$), the work done is zero, so the spring force is a <strong>conservative</strong> force."
+      ],
+      "finalAnswer": "<p>Conservative force</p>",
+      "boardTip": "Remember that gravity, electrostatic force, and ideal spring force are conservative; friction and viscous drag are non-conservative.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 10,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q013",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Draw the variation of potential and kinetic energies of a spring with its displacement from the equilibrium position.</p>",
+      "steps": [
+        "The potential energy of a spring displaced by $x$ from equilibrium ($x = 0$) is $U = \\frac{1}{2}kx^2$, which is an upward-opening parabola with $U = 0$ at $x = 0$ and maximum $E = \\frac{1}{2}kx_m^2$ at the extremes $x = \\pm x_m$.",
+        "Since total energy $E = K + U = \\frac{1}{2}kx_m^2$ is constant, kinetic energy is $K = \\frac{1}{2}k(x_m^2 - x^2)$, an inverted parabola peaking at $E$ when $x = 0$ and falling to $0$ at $x = \\pm x_m$.",
+        "Plot smooth parabolic curves (not straight V-lines) symmetric about the energy axis between $-x_m$ and $+x_m$, with a horizontal line at height $E$ for total energy."
+      ],
+      "finalAnswer": "<p>Upward parabola $U = \\frac{1}{2}kx^2$ (minimum $0$ at $x = 0$), inverted parabola $K = E - \\frac{1}{2}kx^2$ (maximum $E$ at $x = 0$), and horizontal line $E = \\frac{1}{2}kx_m^2$.</p>",
+      "boardTip": "Draw curved parabolas (not straight lines), label $-x_m$, $0$, $+x_m$ on the displacement axis, and mark the PE and KE curves clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 10,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q014",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>A car and a lorry have equal kinetic energy, which one will have greater momentum? Explain.</p>",
+      "steps": [
+        "Kinetic energy and linear momentum are related by $K = \\frac{p^2}{2m}$, so $p = \\sqrt{2mK}$.",
+        "Since both vehicles have the same kinetic energy $K$, $p \\propto \\sqrt{m}$.",
+        "Because the lorry has a greater mass than the car ($m_{\\text{lorry}} > m_{\\text{car}}$), the <strong>lorry</strong> has greater momentum."
+      ],
+      "finalAnswer": "<p>The <strong>lorry</strong> has greater momentum because $p = \\sqrt{2mK} \\propto \\sqrt{m}$ for equal kinetic energy.</p>",
+      "boardTip": "Always write $p = \\sqrt{2mK}$ before concluding $p \\propto \\sqrt{m}$ so the explanation is mathematically complete.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 24,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q015",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State and prove work&ndash;energy theorem.</p>",
+      "steps": [
+        "<strong>Statement:</strong> The work done by the net force acting on a body is equal to the change in its kinetic energy ($W = \\Delta K$).",
+        "<strong>Proof (constant force):</strong> Consider a body of mass $m$ moving with initial speed $u$ accelerated uniformly to final speed $v$ over displacement $s$ under a net constant force $F = ma$.",
+        "From the third equation of motion, $v^2 - u^2 = 2as$, so $as = \\frac{v^2 - u^2}{2}$.",
+        "Multiplying both sides by $m$: $mas = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$. Since $F = ma$ and work $W = Fs = mas$, we obtain $W = K_f - K_i = \\Delta K$."
+      ],
+      "finalAnswer": "<p>Work done by the net force equals the change in kinetic energy:</p>$$W = Fs = mas = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = K_f - K_i$$",
+      "boardTip": "State the theorem first ($1$ mark), then derive $W = \\Delta K$ cleanly from $v^2 - u^2 = 2as$ (or by integrating $F\\,dx = mv\\,dv$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2023,
+        "number": 24,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q016",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>A light body and a heavy body have equal momentum. Which one has greater kinetic energy?</p>",
+      "steps": [
+        "Relate kinetic energy to momentum: $K = \\frac{1}{2}mv^2 = \\frac{(mv)^2}{2m} = \\frac{p^2}{2m}$.",
+        "Since momentum $p$ is the same for both bodies, $K \\propto \\frac{1}{m}$.",
+        "The <strong>light body</strong> has the smaller mass, so it has the greater kinetic energy."
+      ],
+      "finalAnswer": "<p>The light body</p>",
+      "boardTip": "For equal momentum $K = \\frac{p^2}{2m} \\propto \\frac{1}{m}$ (lighter body wins); for equal KE $p = \\sqrt{2mK} \\propto \\sqrt{m}$ (heavier body wins).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 6,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q017",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Draw the variation of kinetic energy and potential energy of a freely falling body, with height.</p>",
+      "steps": [
+        "For a body of mass $m$ released from rest at height $H$ (with ground $y = 0$ as zero PE), at height $y$: $U = mgy$ increases linearly from $0$ at $y = 0$ to $mgH$ at $y = H$.",
+        "Its kinetic energy is $K = mg(H - y)$, which decreases linearly from $mgH$ at $y = 0$ to $0$ at $y = H$.",
+        "Their sum $K + U = mgH$ is constant at every height, represented by a horizontal straight line."
+      ],
+      "finalAnswer": "<p>$U = mgy$ rises linearly from $0$ to $mgH$, $K = mg(H - y)$ falls linearly from $mgH$ to $0$, and total energy $E = mgH$ is a flat horizontal line.</p>",
+      "boardTip": "Label both axes (height on x-axis, energy on y-axis), mark $mgH$ and $H$, and include the constant total-energy line.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-q09-energy.svg",
+          "alt": "Graph with height on the x-axis: potential energy rising linearly from zero to mgH, kinetic energy falling linearly from mgH to zero, and total energy constant at mgH.",
+          "caption": "Energy variation with height for a freely falling body.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 11,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q018",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Show that the total mechanical energy of a freely falling body is constant.</p>",
+      "steps": [
+        "Consider a body of mass $m$ dropped from rest at point $A$ at height $h$ above the ground $C$, taking ground as zero potential energy.",
+        "At $A$: $v_A = 0 \\implies K_A = 0$, $U_A = mgh$, so $E_A = mgh$.",
+        "At an intermediate point $B$ after falling distance $x$ (height $h - x$ above ground): $v_B^2 = 2gx \\implies K_B = \\frac{1}{2}m(2gx) = mgx$ and $U_B = mg(h - x)$, so $E_B = mgx + mg(h - x) = mgh$.",
+        "At the ground $C$: $v_C^2 = 2gh \\implies K_C = \\frac{1}{2}m(2gh) = mgh$ and $U_C = 0$, so $E_C = mgh$.",
+        "Hence $E_A = E_B = E_C = mgh$: total mechanical energy is conserved."
+      ],
+      "finalAnswer": "<p>At $A$, $B$, and $C$, total mechanical energy $E = K + U = mgh$, proving it remains constant throughout the fall.</p>",
+      "boardTip": "Official key allocates $1$ mark per stage with the figure included; clearly define $x$ as distance fallen from the top.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2025-q23-freefall-ans.png",
+          "alt": "Diagram of a ball of mass m dropped from height h showing top position A, intermediate position B at distance x below A and (h - x) above ground, and ground C.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2022,
+        "number": 17,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q019",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>What is meant by work done by a force?</p>",
+      "steps": [
+        "Work done by a constant force is defined as the dot (scalar) product of the force vector and the displacement vector of the point of application.",
+        "Mathematically, $W = \\vec{F}\\cdot\\vec{s} = Fs\\cos\\theta$, where $\\theta$ is the angle between $\\vec{F}$ and $\\vec{s}$; its SI unit is the joule ($\\mathrm{J}$)."
+      ],
+      "finalAnswer": "<p>Work done is the scalar product of force and displacement: $W = \\vec{F}\\cdot\\vec{s} = Fs\\cos\\theta$.</p>",
+      "boardTip": "Include both the component-along-displacement idea and the formula $W = Fs\\cos\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q020",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Write down any two conditions in which work done is zero.</p>",
+      "steps": [
+        "From $W = Fs\\cos\\theta$, work done is zero when any one of the following holds:",
+        "1. The displacement of the body is zero ($s = 0$), e.g., pushing against a rigid stationary wall.",
+        "2. The force is perpendicular to the displacement ($\\theta = 90^\\circ$, so $\\cos 90^\\circ = 0$), e.g., work done by centripetal force in uniform circular motion or by gravity on a body moving on a level road."
+      ],
+      "finalAnswer": "<p>Work done is zero when (i) displacement $s = 0$, or (ii) force is perpendicular to displacement ($\\theta = 90^\\circ$), or (iii) force $F = 0$.</p>",
+      "boardTip": "Give two distinct conditions from $W = Fs\\cos\\theta$ ($s = 0$ and $\\theta = 90^\\circ$) with one brief example for each.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q021",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Write any example where work done is negative.</p>",
+      "steps": [
+        "Work done is negative when the force acts opposite to the direction of displacement ($90^\\circ < \\theta \\le 180^\\circ$, so $\\cos\\theta < 0$).",
+        "Example: Work done by frictional force on a body sliding on a rough surface ($\\theta = 180^\\circ$), or work done by gravity when an object is lifted vertically upward."
+      ],
+      "finalAnswer": "<p>Work done by friction on a sliding body (or work done by gravity on a body lifted upward).</p>",
+      "boardTip": "State one concrete physical example where the force opposes the displacement.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "c",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q022",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Write whether the work done in the following case is positive, negative or zero: The work done by the frictional force during the motion of an object.</p>",
+      "steps": [
+        "Kinetic (sliding) friction always acts in the direction opposite to the motion (displacement) of the sliding object, so the angle between friction and displacement is $\\theta = 180^\\circ$.",
+        "Therefore $W = Fs\\cos 180^\\circ = -Fs$, which is <strong>negative</strong>."
+      ],
+      "finalAnswer": "<p>Negative</p>",
+      "boardTip": "Use $W = Fs\\cos\\theta$ with $\\theta = 180^\\circ$ to justify why kinetic friction does negative work.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 10,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q023",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Write whether the work done in the following case is positive, negative or zero: The work done by the gravitational force during the motion of an object on a horizontal surface.</p>",
+      "steps": [
+        "Gravitational force acts vertically downward while the displacement is along the horizontal surface, so the angle between them is $\\theta = 90^\\circ$.",
+        "Therefore $W = Fs\\cos 90^\\circ = 0$, so the work done is <strong>zero</strong>."
+      ],
+      "finalAnswer": "<p>Zero</p>",
+      "boardTip": "Whenever force and displacement are perpendicular ($\\theta = 90^\\circ$), work done is zero.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 10,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q024",
+      "marks": "4",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>What is the difference between elastic and inelastic collisions? Derive an expression for loss in kinetic energy on completely inelastic collision of two bodies in one dimensional motion.</p>",
+      "steps": [
+        "<strong>Difference:</strong> In an elastic collision both linear momentum and kinetic energy are conserved, whereas in an inelastic collision linear momentum is conserved but kinetic energy is not conserved.",
+        "<strong>Derivation for completely inelastic collision ($u_2 = 0$):</strong> Let a body of mass $m_1$ moving with velocity $u_1$ strike a stationary body of mass $m_2$ ($u_2 = 0$), and let both stick together and move with common velocity $v$.",
+        "By conservation of linear momentum: $m_1 u_1 + 0 = (m_1 + m_2)v \\implies v = \\frac{m_1 u_1}{m_1 + m_2}$.",
+        "Initial kinetic energy: $K_i = \\frac{1}{2}m_1 u_1^2$. Final kinetic energy: $K_f = \\frac{1}{2}(m_1 + m_2)v^2 = \\frac{1}{2}(m_1 + m_2)\\frac{m_1^2 u_1^2}{(m_1 + m_2)^2} = \\frac{m_1^2 u_1^2}{2(m_1 + m_2)}$.",
+        "Loss in kinetic energy: $\\Delta K = K_i - K_f = \\frac{1}{2}m_1 u_1^2\\left(1 - \\frac{m_1}{m_1 + m_2}\\right) = \\frac{1}{2}\\frac{m_1 m_2}{m_1 + m_2}u_1^2$. (More generally, if $m_2$ initially moves with $u_2$, $\\Delta K = \\frac{1}{2}\\frac{m_1 m_2}{m_1 + m_2}(u_1 - u_2)^2$.)"
+      ],
+      "finalAnswer": "<p>Elastic: momentum and KE both conserved; inelastic: only momentum conserved. Loss in kinetic energy in a 1D completely inelastic collision (with target at rest):</p>$$\\Delta K = \\frac{1}{2}\\frac{m_1 m_2}{m_1 + m_2}u_1^2$$",
+      "boardTip": "Official 2021 key awards $1$ mark for the difference and $3$ marks for the derivation ($m_1 u_1 = (m_1 + m_2)v \\implies v \\implies K_i - K_f$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 27,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q025",
+      "marks": "4",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Prove that the mechanical energy of a ball of mass &lsquo;$m$&rsquo; dropped from a height &lsquo;$H$&rsquo; is conserved.</p>",
+      "steps": [
+        "Consider a ball of mass $m$ released from rest at height $H$ (denoted $h$ in the diagram) at point $A$, taking the ground $C$ as the zero of potential energy.",
+        "At $A$: $v_A = 0$, so $K_A = 0$ and $U_A = mgH$, giving $E_A = K_A + U_A = mgH$.",
+        "At an intermediate point $B$ after falling distance $x$ (height $H - x$ above ground): $v_B^2 = 2gx$, so $K_B = \\frac{1}{2}m(2gx) = mgx$ and $U_B = mg(H - x)$, giving $E_B = mgx + mg(H - x) = mgH$.",
+        "At the ground $C$: $v_C^2 = 2gH$, so $K_C = \\frac{1}{2}m(2gH) = mgH$ and $U_C = 0$, giving $E_C = mgH$.",
+        "Since $E_A = E_B = E_C = mgH$, total mechanical energy is conserved throughout the fall."
+      ],
+      "finalAnswer": "<p>At $A$, $B$, and $C$, total mechanical energy $E = K + U = mgH$, proving conservation of mechanical energy.</p>",
+      "boardTip": "Draw the vertical drop diagram showing $A$, $B$, and $C$, state the zero-PE reference at ground level, and show $E = mgH$ at all three points.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2025-q23-freefall-ans.png",
+          "alt": "Diagram of a ball of mass m dropped from height h showing top position A, intermediate position B at distance x below A and (h - x) above ground, and ground C.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 28,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q026",
+      "marks": "4",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Calculate the energy used by a $100\\ \\text{watt}$ bulb which is on for $10\\ \\text{hours}$.</p>",
+      "steps": [
+        "Given power $P = 100\\ \\mathrm{W}$ and time $t = 10\\ \\mathrm{h} = 10 \\times 3600\\ \\mathrm{s} = 36000\\ \\mathrm{s}$.",
+        "Using $E = P \\times t$: $E = 100\\ \\mathrm{W} \\times 36000\\ \\mathrm{s} = 3.6 \\times 10^6\\ \\mathrm{J}$.",
+        "In commercial units (kilowatt-hour): $E = 0.1\\ \\mathrm{kW} \\times 10\\ \\mathrm{h} = 1\\ \\mathrm{kWh} = 3.6 \\times 10^6\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$3.6 \\times 10^6\\ \\mathrm{J}$ (or $1\\ \\mathrm{kWh}$)</p>",
+      "boardTip": "Convert hours to seconds ($10 \\times 3600 = 36000\\ \\mathrm{s}$) to give the answer in joules ($3.6 \\times 10^6\\ \\mathrm{J}$), matching the 2021 official key.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2021,
+        "number": 29,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q027",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>An object is dropped from a height $H$ as shown below. Show that total energy is conserved at the points $A$, $B$ and $C$.</p>",
+      "steps": [
+        "From the given diagram, point $A$ is at height $H$ above ground level $C$, and point $B$ is at height $h$ above $C$ (so the object falls through distance $H - h$ from $A$ to $B$).",
+        "At point $A$ ($v_A = 0$): $K_A = 0$ and $U_A = mgH$, so $E_A = mgH$.",
+        "At point $B$: $v_B^2 = 2g(H - h)$, so $K_B = \\frac{1}{2}mv_B^2 = mg(H - h)$ and $U_B = mgh$. Thus $E_B = mg(H - h) + mgh = mgH$.",
+        "At ground point $C$: $v_C^2 = 2gH$, so $K_C = \\frac{1}{2}mv_C^2 = mgH$ and $U_C = 0$. Thus $E_C = mgH$.",
+        "Since $E_A = E_B = E_C = mgH$, total mechanical energy is conserved."
+      ],
+      "finalAnswer": "<p>$E_A = E_B = E_C = mgH$; hence total mechanical energy is conserved.</p>",
+      "boardTip": "Check the diagram labels carefully: here $h$ is the height of $B$ above ground $C$, so the distance fallen from $A$ to $B$ is $H - h$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-imp2020-q01-drop.png",
+          "alt": "Ball falling from point A at total height H through point B at height h above ground level C.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "",
+        "page": 32,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q028",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>Two bodies of masses $m_1$ and $m_2$ have the same linear momentum. What is the ratio of their kinetic energies?</p>",
+      "steps": [
+        "Kinetic energy in terms of linear momentum $p$ is $K = \\frac{1}{2}mv^2 = \\frac{p^2}{2m}$.",
+        "Since both bodies have equal momentum ($p_1 = p_2 = p$), $K_1 = \\frac{p^2}{2m_1}$ and $K_2 = \\frac{p^2}{2m_2}$.",
+        "Taking the ratio: $\\frac{K_1}{K_2} = \\frac{p^2/(2m_1)}{p^2/(2m_2)} = \\frac{m_2}{m_1}$."
+      ],
+      "finalAnswer": "<p>$\\frac{K_1}{K_2} = \\frac{m_2}{m_1}$ (i.e., $m_2 : m_1$)</p>",
+      "boardTip": "Note the inverse order: $K_1 : K_2 = m_2 : m_1$, not $m_1 : m_2$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q029",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Find out the sign of work done in the following cases:</p><p>(a) Work done by a man in lifting a bucket out of a well.</p><p>(b) Work done by friction on a body sliding down an inclined plane.</p><p>(c) Work done by an applied force on a body moving on a rough horizontal plane.</p><p>(d) Work done by the resistive force of air on a vibrating pendulum.</p>",
+      "steps": [
+        "Use $W = Fs\\cos\\theta$, where $\\theta$ is the angle between force and displacement:",
+        "(a) The man pulls upward and the bucket moves upward ($\\theta = 0^\\circ$), so work done <em>by the man</em> is <strong>positive</strong> (note: the 2020 key also accepts negative if framed as work done against gravity when pulling via a pulley, i.e., work by gravity).",
+        "(b) Friction acts up the incline opposite to the downward sliding motion ($\\theta = 180^\\circ$), so work done is <strong>negative</strong>.",
+        "(c) The applied force pulls in the direction of motion ($\\theta = 0^\\circ$), so work done is <strong>positive</strong>.",
+        "(d) Air resistance always opposes the instantaneous motion ($\\theta = 180^\\circ$), so work done is <strong>negative</strong>."
+      ],
+      "finalAnswer": "<p>(a) Positive, (b) Negative, (c) Positive, (d) Negative.</p>",
+      "boardTip": "Specify the force named in the prompt and compare its direction with the displacement ($\\cos 0^\\circ = +1$, $\\cos 180^\\circ = -1$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q030",
+      "marks": "1½",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Graphs of the potential energy, kinetic energy and total energy of an oscillating spring are shown in figure. Find out the potential energy, kinetic energy and total energy from the graph.</p>",
+      "steps": [
+        "Total mechanical energy $E = K + U$ of an undamped oscillating spring is constant at all displacements $x$, represented by the horizontal straight line <strong>$A$</strong>.",
+        "Spring potential energy $U = \\frac{1}{2}kx^2$ is zero at $x = 0$ and maximum at $\\pm x_m$, represented by the upward-opening parabola <strong>$B$</strong>.",
+        "Kinetic energy $K = \\frac{1}{2}k(x_m^2 - x^2)$ is maximum at $x = 0$ and zero at $\\pm x_m$, represented by the inverted parabola <strong>$C$</strong>."
+      ],
+      "finalAnswer": "<p>$A \\rightarrow$ Total energy; $B \\rightarrow$ Potential energy; $C \\rightarrow$ Kinetic energy.</p>",
+      "boardTip": "Check the intercept at $x = 0$: potential energy is zero at equilibrium ($B$), kinetic energy is maximum at equilibrium ($C$), and total energy is flat ($A$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2020-q04-spring-energy.png",
+          "alt": "Energy vs displacement graph between -x_m and +x_m showing upward parabola B, inverted parabola C, and constant horizontal line A.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "a",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q031",
+      "marks": "1½",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Derive an expression to find the potential energy of a spring.</p>",
+      "steps": [
+        "According to Hooke's law, when a spring of force constant $k$ is displaced by $x$ from its equilibrium position, the restoring force is $F_s = -kx$, so the external force required to stretch/compress it slowly is $F_{\\text{ext}} = kx$.",
+        "The small work done in increasing the displacement from $x'$ to $x' + dx'$ is $dW = F_{\\text{ext}}\\,dx' = kx'\\,dx'$.",
+        "Integrating from $x' = 0$ to $x' = x$: $W = \\int_0^x kx'\\,dx' = k\\left[\\frac{x'^2}{2}\\right]_0^x = \\frac{1}{2}kx^2$. (Equivalently, the area under the triangular $F$–$x$ graph is $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2}(x)(kx) = \\frac{1}{2}kx^2$.)",
+        "This work is stored as the elastic potential energy of the spring: $U = \\frac{1}{2}kx^2$."
+      ],
+      "finalAnswer": "$$U = \\frac{1}{2}kx^2$$",
+      "boardTip": "Official 2020 key notes both calculus integration and the triangular $F$&ndash;$x$ graph area method are accepted.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "b",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q032",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Several games such as billiards, marbles or carrom involve collision. What is meant by completely inelastic collision?</p>",
+      "steps": [
+        "A <strong>completely (perfectly) inelastic collision</strong> is a collision in which the colliding bodies stick together after impact and move together as a single combined body with a common velocity.",
+        "Linear momentum is conserved, while the loss of kinetic energy is the maximum possible for the given initial momenta."
+      ],
+      "finalAnswer": "<p>A collision in which the colliding bodies stick together after impact and move with a common velocity, resulting in maximum possible loss of kinetic energy.</p>",
+      "boardTip": "Include the key phrase: the bodies <em>stick together</em> and move with a <em>common velocity</em>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "a",
+        "page": 33,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q033",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Show that in a perfectly elastic collision in one dimension, the relative velocity after collision is numerically equal to relative velocity before collision.</p>",
+      "steps": [
+        "Consider two masses $m_1$ and $m_2$ moving along the same straight line with initial velocities $u_1$ and $u_2$ ($u_1 > u_2$) colliding elastically and separating with velocities $v_1$ and $v_2$.",
+        "By conservation of linear momentum: $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2 \\implies m_1(u_1 - v_1) = m_2(v_2 - u_2)$ &hellip; (1).",
+        "By conservation of kinetic energy: $\\frac{1}{2}m_1 u_1^2 + \\frac{1}{2}m_2 u_2^2 = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2 \\implies m_1(u_1^2 - v_1^2) = m_2(v_2^2 - u_2^2)$ &hellip; (2).",
+        "Dividing equation (2) by equation (1) (for $u_1 \\neq v_1$): $u_1 + v_1 = v_2 + u_2$.",
+        "Rearranging gives $u_1 - u_2 = v_2 - v_1 = -(v_1 - v_2)$, so the relative velocity of separation equals the relative velocity of approach."
+      ],
+      "finalAnswer": "<p>$u_1 - u_2 = v_2 - v_1 = -(v_1 - v_2)$, showing that relative velocity after collision equals relative velocity before collision in magnitude.</p>",
+      "boardTip": "Group $m_1$ terms on one side and $m_2$ terms on the other in both conservation laws before dividing $(u_1^2 - v_1^2)/(u_1 - v_1) = u_1 + v_1$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "b",
+        "page": 33,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q034",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>A light body and a heavy body have equal kinetic energies, which one has greater momentum?</p>",
+      "steps": [
+        "From $K = \\frac{p^2}{2m}$, we have $p = \\sqrt{2mK}$.",
+        "For equal kinetic energy $K$, $p \\propto \\sqrt{m}$; therefore the <strong>heavy body</strong> has greater momentum."
+      ],
+      "finalAnswer": "<p>The heavy body</p>",
+      "boardTip": "Use $p = \\sqrt{2mK}$ so the reason ($p \\propto \\sqrt{m}$) is immediate.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q035",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Power is the rate at which work is done. Express power in terms of force and velocity.</p>",
+      "steps": [
+        "For a small displacement $d\\vec{r}$ in time $dt$ under force $\\vec{F}$, the elementary work is $dW = \\vec{F}\\cdot d\\vec{r}$.",
+        "Dividing by $dt$: $P = \\frac{dW}{dt} = \\vec{F}\\cdot\\frac{d\\vec{r}}{dt} = \\vec{F}\\cdot\\vec{v}$ (or $P = Fv\\cos\\theta$, and $P = Fv$ when force and velocity are parallel)."
+      ],
+      "finalAnswer": "$$P = \\vec{F}\\cdot\\vec{v}$$",
+      "boardTip": "The vector dot-product form $P = \\vec{F}\\cdot\\vec{v}$ is standard; $P = Fv$ is also accepted in the 2019 key.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "a",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q036",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>An elevator carrying the maximum load of $1800\\ \\mathrm{kg}$ is moving up with a constant speed of $2\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$. The frictional force opposing the motion is $4000\\ \\mathrm{N}$. Determine the minimum power delivered by the motor to the elevator.</p>",
+      "steps": [
+        "Since the elevator moves upward at constant velocity ($a = 0$), the motor must balance both the downward weight $mg$ and the downward frictional force $f = 4000\\ \\mathrm{N}$: $F = mg + f$.",
+        "Taking $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$: $F = (1800 \\times 10) + 4000 = 22000\\ \\mathrm{N}$, so $P = Fv = 22000 \\times 2 = 44000\\ \\mathrm{W}$ ($44\\ \\mathrm{kW}$).",
+        "Taking $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ (NCERT): $F = (1800 \\times 9.8) + 4000 = 17640 + 4000 = 21640\\ \\mathrm{N}$, so $P = 21640 \\times 2 = 43280\\ \\mathrm{W}$ ($43.28\\ \\mathrm{kW}$)."
+      ],
+      "finalAnswer": "<p>$44000\\ \\mathrm{W}$ (taking $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$) or $43280\\ \\mathrm{W}$ (taking $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "Official 2019 key explicitly accepts both $44000\\ \\mathrm{W}$ ($g = 10$) and $43280\\ \\mathrm{W}$ ($g = 9.8$). Remember to add friction to $mg$, not subtract it.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "b",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q037",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Express your above answer (minimum motor power for the elevator) in horse power.</p>",
+      "steps": [
+        "Use the conversion $1\\ \\mathrm{hp} = 746\\ \\mathrm{W}$.",
+        "With $P = 44000\\ \\mathrm{W}$ ($g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$): $P = \\frac{44000}{746} \\approx 58.98\\ \\mathrm{hp}$ ($58.9\\ \\mathrm{hp}$ / $\\approx 59\\ \\mathrm{hp}$).",
+        "With $P = 43280\\ \\mathrm{W}$ ($g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$): $P = \\frac{43280}{746} \\approx 58.02\\ \\mathrm{hp}$."
+      ],
+      "finalAnswer": "<p>$58.98\\ \\mathrm{hp} \\approx 59\\ \\mathrm{hp}$ (for $44000\\ \\mathrm{W}$) or $58.02\\ \\mathrm{hp}$ (for $43280\\ \\mathrm{W}$).</p>",
+      "boardTip": "State $1\\ \\mathrm{hp} = 746\\ \\mathrm{W}$ explicitly before dividing; the 2019 key accepts $58.9\\ \\mathrm{hp}$ and $58.02\\ \\mathrm{hp}$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "c",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q038",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>Write any two properties of conservative force.</p>",
+      "steps": [
+        "1. The work done by a conservative force depends only on the initial and final positions of the body and is independent of the path taken.",
+        "2. The work done by a conservative force over any closed path is zero."
+      ],
+      "finalAnswer": "<p>(1) Work done depends only on end points (path-independent). (2) Work done around any closed path is zero.</p>",
+      "boardTip": "You can also note that a conservative force is derivable from a potential energy function ($F = -dU/dx$) and conserves mechanical energy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2019,
+        "number": 8,
+        "part": "",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q039",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch05-t03"
+      ],
+      "question": "<p>Select the CORRECT alternative: When a conservative force does positive work on a body, the potential energy of the body &hellip;&hellip;&hellip;&hellip;</p><ul><li>1. increases</li><li>2. decreases</li><li>3. remain unaltered</li></ul>",
+      "steps": [
+        "For a conservative force, the work done equals the negative of the change in potential energy: $W_c = -\\Delta U = -(U_f - U_i)$.",
+        "When $W_c > 0$, $\\Delta U < 0$, so $U_f < U_i$ — the potential energy <strong>decreases</strong>."
+      ],
+      "finalAnswer": "<p>2. decreases</p>",
+      "boardTip": "Check with gravity: as a stone falls, gravity does positive work and its gravitational potential energy $mgh$ decreases.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "a",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q040",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Select the CORRECT alternative: Work done by a body against friction always results in a loss of its &hellip;&hellip;&hellip;&hellip;</p><ul><li>1. kinetic energy</li><li>2. potential energy</li></ul>",
+      "steps": [
+        "Friction opposes relative motion between surfaces in contact, doing negative work on the moving body.",
+        "By the work&ndash;energy theorem ($W = \\Delta K$), this negative work reduces the body's speed and causes a loss of its <strong>kinetic energy</strong> (converted into heat)."
+      ],
+      "finalAnswer": "<p>1. kinetic energy</p>",
+      "boardTip": "Friction does not correspond to a potential energy function; it dissipates kinetic energy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "b",
+        "page": 33,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q041",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Select the CORRECT alternative: The quantity which is conserved in an inelastic collision of two bodies is &hellip;&hellip;&hellip;&hellip;</p><ul><li>1. total kinetic energy</li><li>2. total linear momentum</li></ul>",
+      "steps": [
+        "During any collision with no external impulsive force, internal action&ndash;reaction forces cancel in pairs, so <strong>total linear momentum</strong> is always conserved.",
+        "In an inelastic collision, part of the kinetic energy is lost to heat, sound, or deformation, so total kinetic energy is not conserved."
+      ],
+      "finalAnswer": "<p>2. total linear momentum</p>",
+      "boardTip": "Linear momentum is conserved in every collision (elastic or inelastic) when net external force is zero.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "c",
+        "page": 34,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q042",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>A car and a truck have the same kinetic energies at a certain instant while they are moving along two parallel roads. Which one will have greater momentum?</p>",
+      "steps": [
+        "Using $K = \\frac{p^2}{2m}$, we write $p = \\sqrt{2mK}$.",
+        "Since both have equal kinetic energy $K$, $p \\propto \\sqrt{m}$. Because the truck is heavier ($m_{\\text{truck}} > m_{\\text{car}}$), the <strong>truck</strong> has greater momentum."
+      ],
+      "finalAnswer": "<p>The truck</p>",
+      "boardTip": "Write $p = \\sqrt{2mK}$ and compare the masses: larger mass gives larger momentum at fixed kinetic energy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "a",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q043",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>A car and a truck have the same kinetic energies at a certain instant while they are moving along two parallel roads. If the mass of truck is $100$ times greater than that of the car, find the ratio of velocity of the truck to that of the car.</p>",
+      "steps": [
+        "Given $m_t = 100 m_c$ and equal kinetic energies: $\\frac{1}{2}m_t v_t^2 = \\frac{1}{2}m_c v_c^2$.",
+        "Rearranging for the velocity ratio: $\\frac{v_t^2}{v_c^2} = \\frac{m_c}{m_t} = \\frac{1}{100}$.",
+        "Taking the positive square root: $\\frac{v_t}{v_c} = \\sqrt{\\frac{1}{100}} = \\frac{1}{10}$."
+      ],
+      "finalAnswer": "<p>$\\frac{v_t}{v_c} = \\frac{1}{10}$ (or $1 : 10$)</p>",
+      "boardTip": "Check the order asked: velocity of the <em>truck</em> to velocity of the <em>car</em> ($1 : 10$, not $10 : 1$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "b",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q044",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Write the work done in each of the following cases as zero, positive or negative:</p><p>(a) Work done by centripetal force in circular motion.</p><p>(b) Work done by friction.</p><p>(c) Work done by the gravitational force on a freely falling object.</p><p>(d) Work done by the applied force in lifting an object.</p>",
+      "steps": [
+        "Use $W = Fs\\cos\\theta$:",
+        "(a) Centripetal force is always perpendicular to instantaneous tangential displacement ($\\theta = 90^\\circ$), so work done is <strong>zero</strong>.",
+        "(b) Kinetic friction opposes motion ($\\theta = 180^\\circ$), so work done is <strong>negative</strong> (note: the 2018 key also accepts zero for static friction without displacement).",
+        "(c) Gravity pulls downward in the direction of fall ($\\theta = 0^\\circ$), so work done is <strong>positive</strong>.",
+        "(d) Applied lifting force acts upward along the upward displacement ($\\theta = 0^\\circ$), so work done is <strong>positive</strong>."
+      ],
+      "finalAnswer": "<p>(a) Zero, (b) Negative (or zero for static friction), (c) Positive, (d) Positive.</p>",
+      "boardTip": "Official 2018 key awards $4 \\times \\frac{1}{2} = 2$ marks. Check the sign of $\\cos\\theta$ carefully for each force.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2018,
+        "number": 11,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q045",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>Derive a mathematical expression to explain work&ndash;energy theorem.</p>",
+      "steps": [
+        "Consider a body of mass $m$ moving along a straight line under a constant net force $F$, changing its velocity from $u$ to $v$ over displacement $s$.",
+        "From $v^2 - u^2 = 2as$, we have $a s = \\frac{v^2 - u^2}{2}$.",
+        "Work done by the net force is $W = F s = m a s = m\\left(\\frac{v^2 - u^2}{2}\\right) = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = K_f - K_i$.",
+        "For a variable force in 1D: $W = \\int_{x_i}^{x_f} F\\,dx = \\int_{x_i}^{x_f} m\\frac{dv}{dt}\\,dx = \\int_{u}^{v} mv\\,dv = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$."
+      ],
+      "finalAnswer": "$$W = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = K_f - K_i = \\Delta K$$",
+      "boardTip": "Show $F = ma$ combined with $v^2 - u^2 = 2as$ (or the integral $mv\\,dv$ for a variable force) clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 12,
+        "part": "a",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q046",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>A particle of mass $4m\\ \\mathrm{kg}$ which is at rest explodes into three fragments. Two of the fragments each of mass $m\\ \\mathrm{kg}$ are found to move in mutually perpendicular directions with speed $v\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ each. Find the energy released in the process of explosion.</p>",
+      "steps": [
+        "Mass of the third fragment: $m_3 = 4m - (m + m) = 2m$.",
+        "Since the particle is initially at rest, total initial momentum is zero: $\\vec{p}_1 + \\vec{p}_2 + \\vec{p}_3 = \\vec{0}$.",
+        "The first two fragments have equal momentum magnitudes $p_1 = p_2 = mv$ at $90^\\circ$ to each other, so the magnitude of the third fragment's momentum is $p_3 = |\\vec{p}_1 + \\vec{p}_2| = \\sqrt{(mv)^2 + (mv)^2} = \\sqrt{2}\\,mv$.",
+        "Kinetic energies after explosion: $K_1 = \\frac{1}{2}mv^2$, $K_2 = \\frac{1}{2}mv^2$, and $K_3 = \\frac{p_3^2}{2m_3} = \\frac{(\\sqrt{2}\\,mv)^2}{2(2m)} = \\frac{2m^2 v^2}{4m} = \\frac{1}{2}mv^2$.",
+        "Since initial kinetic energy is $0$, total energy released $= K_1 + K_2 + K_3 = \\frac{1}{2}mv^2 + \\frac{1}{2}mv^2 + \\frac{1}{2}mv^2 = \\frac{3}{2}mv^2\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>Energy released $= \\frac{3}{2}mv^2\\ \\mathrm{J}$.</p>",
+      "boardTip": "Find the third fragment's mass ($2m$) and momentum ($p_3 = \\sqrt{2}\\,mv$) first, then use $K_3 = \\frac{p_3^2}{2m_3}$ instead of guessing its speed.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 12,
+        "part": "b",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q047",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>&ldquo;Energy of a body is defined as its capacity of doing work&rdquo;. The energy possessed by a body by virtue of motion is known as &hellip;&hellip;&hellip;&hellip;</p>",
+      "steps": [
+        "Mechanical energy has two forms: kinetic energy (due to motion) and potential energy (due to position or configuration).",
+        "Hence the energy possessed by a body by virtue of its motion is <strong>kinetic energy</strong> ($K = \\frac{1}{2}mv^2$)."
+      ],
+      "finalAnswer": "<p>Kinetic energy</p>",
+      "boardTip": "Motion $\\rightarrow$ kinetic energy; position/configuration $\\rightarrow$ potential energy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2017,
+        "number": 13,
+        "part": "a",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q048",
+      "marks": "3",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>A body of mass $5\\ \\mathrm{kg}$ initially at rest is subjected to a horizontal force of $20\\ \\mathrm{N}$. What is the kinetic energy acquired by the body at the end of $10\\ \\mathrm{s}$?</p>",
+      "steps": [
+        "Given: mass $m = 5\\ \\mathrm{kg}$, initial velocity $u = 0$, force $F = 20\\ \\mathrm{N}$, time $t = 10\\ \\mathrm{s}$.",
+        "Acceleration: $a = \\frac{F}{m} = \\frac{20}{5} = 4\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "Final velocity at $t = 10\\ \\mathrm{s}$: $v = u + at = 0 + 4 \\times 10 = 40\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$.",
+        "Kinetic energy acquired: $K = \\frac{1}{2}mv^2 = \\frac{1}{2} \\times 5 \\times 40^2 = \\frac{1}{2} \\times 5 \\times 1600 = 4000\\ \\mathrm{J} = 4 \\times 10^3\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$4000\\ \\mathrm{J}$ (or $4 \\times 10^3\\ \\mathrm{J}$)</p>",
+      "boardTip": "Check via impulse/momentum too: $p = Ft = 20 \\times 10 = 200\\ \\mathrm{kg\\,m\\,s^{-1}}$, $K = \\frac{p^2}{2m} = \\frac{40000}{10} = 4000\\ \\mathrm{J}$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2017,
+        "number": 13,
+        "part": "b",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q049",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State whether the following statement is TRUE or FALSE: &ldquo;The change in kinetic energy of a particle is equal to the work done on it by the net force&rdquo;.</p>",
+      "steps": [
+        "This is the exact statement of the work&ndash;energy theorem: $\\Delta K = W_{\\text{net}}$.",
+        "Hence the statement is <strong>TRUE</strong>."
+      ],
+      "finalAnswer": "<p>True</p>",
+      "boardTip": "Notice the phrase <em>by the net force</em>—that makes the work&ndash;energy theorem universally true even when non-conservative forces act.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2017,
+        "number": 13,
+        "part": "c",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q050",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State the work&ndash;energy theorem.</p>",
+      "steps": [
+        "The work&ndash;energy theorem states that the work done by the net force acting on a body equals the change in its kinetic energy.",
+        "In equation form: $W_{\\text{net}} = K_f - K_i = \\Delta K$."
+      ],
+      "finalAnswer": "<p>The work done by the net force on a body equals the change in its kinetic energy ($W_{\\text{net}} = K_f - K_i$).</p>",
+      "boardTip": "Keep the statement concise and include $W = K_f - K_i$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 14,
+        "part": "a",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q051",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Show that the potential energy of a body is completely converted into kinetic energy during its free fall under gravity.</p>",
+      "steps": [
+        "Consider a body of mass $m$ released from rest ($u = 0$) at point $A$ at height $H$ above the ground $B$, taking the ground as zero potential energy.",
+        "At the top $A$: $K_A = 0$ and $U_A = mgH$ (purely potential energy).",
+        "On reaching the ground $B$ after falling through height $H$: $v^2 = u^2 + 2gH = 2gH$.",
+        "Therefore at $B$: $K_B = \\frac{1}{2}mv^2 = \\frac{1}{2}m(2gH) = mgH$ and $U_B = 0$. All of the initial potential energy $mgH$ has converted completely into kinetic energy $mgH$."
+      ],
+      "finalAnswer": "<p>At height $H$, $U_A = mgH$ and $K_A = 0$; at the ground, $v^2 = 2gH \\implies K_B = \\frac{1}{2}m(2gH) = mgH$ and $U_B = 0$.</p>",
+      "boardTip": "Compare $(K, U)$ at the release point and at ground level explicitly to show complete conversion.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 14,
+        "part": "b",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q052",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>A man carefully brings down a glass sheet from a height $2\\ \\mathrm{m}$ to the ground. The work done by him is &hellip;&hellip;&hellip;&hellip;</p><ul><li>(i) negative</li><li>(ii) zero</li><li>(iii) positive</li><li>(iv) unpredictable</li></ul>",
+      "steps": [
+        "To lower the glass sheet gently without letting it fall freely, the man applies an upward supporting force $\\vec{F}$ balancing its weight.",
+        "The displacement $\\vec{s}$ is vertically downward, so the angle between the man's upward force and downward displacement is $\\theta = 180^\\circ$, giving $W = Fs\\cos 180^\\circ = -Fs < 0$ (<strong>negative</strong>)."
+      ],
+      "finalAnswer": "<p>(i) negative</p>",
+      "boardTip": "Identify the direction of the <em>man's</em> force (upward, to support the glass) versus the displacement (downward).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 14,
+        "part": "c",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q053",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>Force is required to lift a body from the ground to a height $h$ and work is measured as the product of force and magnitude of displacement. Name the energy possessed by the body at maximum height. Write an equation for it.</p>",
+      "steps": [
+        "When a body is lifted to a height $h$ above the ground against gravity, the work done against the gravitational force is stored in it as <strong>gravitational potential energy</strong>.",
+        "Its magnitude is equal to the work done in lifting the mass $m$ slowly through height $h$: $U = mgh$ (taking ground as zero potential energy)."
+      ],
+      "finalAnswer": "<p>Gravitational potential energy; equation: $U = mgh$.</p>",
+      "boardTip": "Name <em>gravitational potential energy</em> (not just energy) and define every symbol in $U = mgh$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2016,
+        "number": 15,
+        "part": "a",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q054",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>A man of mass $60\\ \\mathrm{kg}$ carries a stone of mass $20\\ \\mathrm{kg}$ to the top of a multi-storeyed building of height $50\\ \\mathrm{m}$. Calculate the total energy spent by him. ($g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$)</p>",
+      "steps": [
+        "Total mass lifted against gravity: $M = m_{\\text{man}} + m_{\\text{stone}} = 60\\ \\mathrm{kg} + 20\\ \\mathrm{kg} = 80\\ \\mathrm{kg}$.",
+        "Height climbed: $h = 50\\ \\mathrm{m}$, acceleration due to gravity $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "Total energy spent (equal to total gain in gravitational potential energy): $W = Mgh = 80 \\times 9.8 \\times 50 = 39200\\ \\mathrm{J} = 3.92 \\times 10^4\\ \\mathrm{J}$ ($39.2\\ \\mathrm{kJ}$)."
+      ],
+      "finalAnswer": "<p>$39200\\ \\mathrm{J}$ (or $3.92 \\times 10^4\\ \\mathrm{J}$)</p>",
+      "boardTip": "The man lifts <em>both</em> his own body mass ($60\\ \\mathrm{kg}$) and the stone ($20\\ \\mathrm{kg}$), so use $M = 80\\ \\mathrm{kg}$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2016,
+        "number": 15,
+        "part": "b",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q055",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>The figure shows a body of mass $m$ placed at a height $h$. $A$, $B$ and $C$ are the three points on the trajectory of this body. Which is the type of energy possessed by this body at a height $h$?</p>",
+      "steps": [
+        "At the top position $A$ (height $h$ above the ground $C$), the body is at rest ($v = 0$), so its kinetic energy is zero.",
+        "Due to its elevated position in Earth's gravitational field, it possesses <strong>potential energy</strong> (gravitational potential energy, $U = mgh$)."
+      ],
+      "finalAnswer": "<p>Potential energy (gravitational potential energy, $U = mgh$).</p>",
+      "boardTip": "State gravitational potential energy clearly since the body is at rest at height $h$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2016-q16-abc.png",
+          "alt": "Vertical trajectory of a body of mass m over height h showing top point A, intermediate point B, and ground point C.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 16,
+        "part": "a",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q056",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>The figure shows a body of mass $m$ placed at a height $h$. $A$, $B$ and $C$ are the three points on the trajectory of this body. Prove that total mechanical energy is conserved at $B$ and $C$.</p>",
+      "steps": [
+        "Let the body of mass $m$ be dropped from rest at $A$ (height $h$ above ground $C$). Take $C$ as the zero of potential energy.",
+        "At intermediate point $B$ (at distance $AB$ below $A$, height $BC$ above $C$): $v_B^2 = 2g(h - BC)$, so $K_B = \\frac{1}{2}mv_B^2 = mg(h - BC)$ and $U_B = mg(BC)$. Hence $E_B = K_B + U_B = mg(h - BC) + mg(BC) = mgh$.",
+        "At the ground $C$: $v_C^2 = 2gh$, so $K_C = \\frac{1}{2}m(2gh) = mgh$ and $U_C = 0$. Hence $E_C = mgh + 0 = mgh$.",
+        "Thus $E_B = E_C = mgh$, proving total mechanical energy is conserved at $B$ and $C$."
+      ],
+      "finalAnswer": "<p>$E_B = mg(h - BC) + mg(BC) = mgh$ and $E_C = mgh + 0 = mgh$, so $E_B = E_C$.</p>",
+      "boardTip": "Notice the figure does not label $AB$ as $x$, so writing distances as $h - BC$ and $BC$ avoids introducing undefined symbols.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2016-q16-abc.png",
+          "alt": "Vertical trajectory of a body of mass m over height h showing top point A, intermediate point B, and ground point C.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 16,
+        "part": "b",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q057",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>A body of mass $5\\ \\mathrm{kg}$ is thrown vertically up with a kinetic energy of $490\\ \\mathrm{J}$. Find the height at which the kinetic energy of the body becomes half of the original value.</p>",
+      "steps": [
+        "At launch ($y = 0$), $K_i = 490\\ \\mathrm{J}$ and $U_i = 0$, so total mechanical energy is $E = 490\\ \\mathrm{J}$.",
+        "At the required height $h$, kinetic energy is $K = \\frac{1}{2}K_i = \\frac{490}{2} = 245\\ \\mathrm{J}$.",
+        "By conservation of mechanical energy, $K + U = E \\implies 245 + mgh = 490 \\implies mgh = 245\\ \\mathrm{J}$.",
+        "Substituting $m = 5\\ \\mathrm{kg}$ and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$: $5 \\times 9.8 \\times h = 245 \\implies 49h = 245 \\implies h = 5\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$h = 5\\ \\mathrm{m}$</p>",
+      "boardTip": "Using energy conservation ($\\Delta U = -\\Delta K = 245\\ \\mathrm{J}$) is shorter and less error-prone than finding $u$ and $v$ separately.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 16,
+        "part": "c",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q058",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>The scalar product of force and displacement gives work. It can be negative, zero or positive. The work done in sliding a load is &hellip;&hellip;&hellip;&hellip; with respect to frictional force.</p><ul><li>zero</li><li>positive</li><li>negative</li><li>infinity</li></ul>",
+      "steps": [
+        "During sliding, kinetic friction acts opposite to the direction of displacement of the load, so $\\theta = 180^\\circ$.",
+        "Therefore $W = f_k s\\cos 180^\\circ = -f_k s$, which is <strong>negative</strong>."
+      ],
+      "finalAnswer": "<p>negative</p>",
+      "boardTip": "Friction always opposes the relative sliding displacement, making its work negative.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 17,
+        "part": "a",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q059",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State and prove the work&ndash;energy theorem for constant force.</p>",
+      "steps": [
+        "<strong>Statement:</strong> The work done by the net force acting on a body equals the change in its kinetic energy ($W = K_f - K_i$).",
+        "<strong>Proof:</strong> Let a constant net force $F$ accelerate a body of mass $m$ from initial speed $u$ to final speed $v$ over displacement $s$.",
+        "Using $v^2 - u^2 = 2as \\implies as = \\frac{v^2 - u^2}{2}$, the work done is $W = Fs = mas = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = K_f - K_i$."
+      ],
+      "finalAnswer": "$$W = K_f - K_i = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$$",
+      "boardTip": "Remember to include the verbal statement as well as the algebraic derivation for full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 17,
+        "part": "b",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q060",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>A pump on the ground floor of a building can pump water to fill a tank of volume $30\\ \\mathrm{m}^3$ in $15\\ \\mathrm{minutes}$. If the tank is $40\\ \\mathrm{m}$ above the ground and the efficiency of the pump is $30\\%$, how much electric power is consumed by the pump?</p>",
+      "steps": [
+        "Mass of water pumped: $m = \\rho V = 1000\\ \\mathrm{kg}\\,\\mathrm{m}^{-3} \\times 30\\ \\mathrm{m}^3 = 3 \\times 10^4\\ \\mathrm{kg}$. Time: $t = 15\\ \\mathrm{min} = 15 \\times 60 = 900\\ \\mathrm{s}$; height $h = 40\\ \\mathrm{m}$.",
+        "Using $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$: useful output power $P_{\\text{out}} = \\frac{mgh}{t} = \\frac{3 \\times 10^4 \\times 9.8 \\times 40}{900} = 13066.67\\ \\mathrm{W} \\approx 13.07\\ \\mathrm{kW}$.",
+        "Since efficiency $\\eta = \\frac{P_{\\text{out}}}{P_{\\text{in}}} = 0.30$: $P_{\\text{in}} = \\frac{13066.67}{0.30} \\approx 43555.6\\ \\mathrm{W} \\approx 43.6\\ \\mathrm{kW}$.",
+        "(If $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ is used: $P_{\\text{out}} = 13333.3\\ \\mathrm{W}$ and $P_{\\text{in}} = \\frac{13333.3}{0.30} \\approx 44444\\ \\mathrm{W} \\approx 44.4\\ \\mathrm{kW}$.)"
+      ],
+      "finalAnswer": "<p>$43.6\\ \\mathrm{kW}$ (for $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$) or $44.4\\ \\mathrm{kW}$ (for $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "Convert minutes to seconds ($900\\ \\mathrm{s}$) and divide useful power by efficiency $\\eta = 0.30$ (do not multiply by $0.30$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 17,
+        "part": "c",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q061",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Several games such as billiards, marbles, or caroms involve collisions. When two objects collide, after collision they could move together, the collision is &hellip;&hellip;&hellip;&hellip;</p><ul><li>elastic</li><li>completely elastic</li><li>inelastic</li><li>completely inelastic</li></ul>",
+      "steps": [
+        "When colliding bodies stick together and move with a common velocity after impact, the kinetic energy loss is maximum.",
+        "Such a collision is called a <strong>completely inelastic</strong> collision."
+      ],
+      "finalAnswer": "<p>completely inelastic</p>",
+      "boardTip": "Move together after collision $\\rightarrow$ completely inelastic.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "a",
+        "page": 35,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q062",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Show that in a perfectly elastic collision in one dimension, relative velocity after collision is equal to relative velocity before collision.</p>",
+      "steps": [
+        "From conservation of linear momentum: $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2 \\implies m_1(u_1 - v_1) = m_2(v_2 - u_2)$ &hellip; (1).",
+        "From conservation of kinetic energy: $\\frac{1}{2}m_1 u_1^2 + \\frac{1}{2}m_2 u_2^2 = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2 \\implies m_1(u_1^2 - v_1^2) = m_2(v_2^2 - u_2^2)$ &hellip; (2).",
+        "Dividing (2) by (1) yields $u_1 + v_1 = v_2 + u_2 \\implies u_1 - u_2 = v_2 - v_1$, i.e., relative velocity of approach equals relative velocity of separation."
+      ],
+      "finalAnswer": "<p>$u_1 - u_2 = v_2 - v_1 = -(v_1 - v_2)$.</p>",
+      "boardTip": "Keep signs consistent: $u_1 - u_2$ is approach speed and $v_2 - v_1$ is separation speed.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "b",
+        "page": 35,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>A ball at rest is dropped from a height of $12\\ \\mathrm{m}$. It loses $25\\%$ of its kinetic energy on striking the ground. Find the height at which it bounces.</p>",
+      "steps": [
+        "Before hitting the ground, all initial gravitational potential energy converts into kinetic energy: $K_i = mgh$ with $h = 12\\ \\mathrm{m}$.",
+        "After losing $25\\%$ of its kinetic energy on impact, the remaining kinetic energy on rebound is $K_f = 0.75\\,K_i = 0.75\\,mgh$.",
+        "At maximum rebound height $h'$, this kinetic energy converts back to potential energy: $mgh' = 0.75\\,mgh \\implies h' = 0.75 \\times 12 = 9\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "<p>$h' = 9\\ \\mathrm{m}$</p>",
+      "boardTip": "Since $h' \\propto K$, losing $25\\%$ of kinetic energy leaves $75\\%$ of the original height: $0.75 \\times 12 = 9\\ \\mathrm{m}$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "c",
+        "page": 35,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q064",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Below figure represents two point masses, $m_1$ and $m_2$ approaching each other with speeds $u_1$ and $u_2$. Let them undergo one-dimensional elastic collision and separate with velocities $v_1$ and $v_2$. Show that $(u_1 - u_2) = -(v_1 - v_2)$, i.e. before and after collision, their relative velocities are equal.</p>",
+      "steps": [
+        "Take velocities to the right as positive (so in the approach picture, $u_1$ is positive and $u_2$ carries its signed algebraic value along the line).",
+        "Conservation of linear momentum gives $m_1 u_1 + m_2 u_2 = m_1 v_1 + m_2 v_2 \\implies m_1(u_1 - v_1) = m_2(v_2 - u_2)$ &hellip; (1).",
+        "Conservation of kinetic energy gives $\\frac{1}{2}m_1 u_1^2 + \\frac{1}{2}m_2 u_2^2 = \\frac{1}{2}m_1 v_1^2 + \\frac{1}{2}m_2 v_2^2 \\implies m_1(u_1^2 - v_1^2) = m_2(v_2^2 - u_2^2)$ &hellip; (2).",
+        "Dividing (2) by (1) (using $a^2 - b^2 = (a - b)(a + b)$): $u_1 + v_1 = v_2 + u_2$.",
+        "Rearranging gives $u_1 - u_2 = v_2 - v_1 = -(v_1 - v_2)$."
+      ],
+      "finalAnswer": "$$u_1 - u_2 = -(v_1 - v_2)$$",
+      "boardTip": "State both conservation equations explicitly before dividing; treat $u_1, u_2, v_1, v_2$ as signed 1D velocities along the line.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-imp2014-q19-collision.png",
+          "alt": "Two point masses m1 and m2 approaching each other with speeds u1 and u2 along a line before 1D elastic collision.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 19,
+        "part": "",
+        "page": 35,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q065",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>From the table given below, draw the force&ndash;displacement graph:</p><table class=\"data-table\"><thead><tr><th>Force ($\\mathrm{N}$)</th><th>2</th><th>4</th><th>6</th><th>8</th><th>10</th></tr></thead><tbody><tr><td><strong>Displacement ($\\mathrm{m}$)</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></tbody></table>",
+      "steps": [
+        "Plot displacement $x$ (in $\\mathrm{m}$) along the horizontal axis and force $F$ (in $\\mathrm{N}$) along the vertical axis.",
+        "Since $\\frac{F}{x} = 2\\ \\mathrm{N}\\,\\mathrm{m}^{-1}$ is constant for every data pair $(1, 2), (2, 4), (3, 6), (4, 8), (5, 10)$, the graph is a straight line passing through the origin $(0, 0)$ with slope $2\\ \\mathrm{N}\\,\\mathrm{m}^{-1}$."
+      ],
+      "finalAnswer": "<p>A straight line passing through the origin $(0,0)$ and $(1,2), (2,4), (3,6), (4,8), (5,10)$ with slope $2\\ \\mathrm{N}\\,\\mathrm{m}^{-1}$.</p>",
+      "boardTip": "Label both axes with units ($x$ in $\\mathrm{m}$, $F$ in $\\mathrm{N}$) and mark the plotted points clearly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-hspta-q05a-fx-ans.png",
+          "alt": "Force-displacement linear graph rising uniformly through the origin with slope 2 N/m (passing through (1, 2), (2, 4), (3, 6)).",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "a",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q066",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>For the force&ndash;displacement table below, how can you find the work done from the force&ndash;displacement graph?</p><table class=\"data-table\"><thead><tr><th>Force ($\\mathrm{N}$)</th><th>2</th><th>4</th><th>6</th><th>8</th><th>10</th></tr></thead><tbody><tr><td><strong>Displacement ($\\mathrm{m}$)</strong></td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></tbody></table>",
+      "steps": [
+        "Work done by a variable force along the $x$-axis is $W = \\int F\\,dx$, which geometrically equals the <strong>area enclosed between the force&ndash;displacement ($F$&ndash;$x$) graph and the displacement axis</strong>.",
+        "For the given table up to $x = 5\\ \\mathrm{m}$ ($F = 10\\ \\mathrm{N}$), the graph forms a right triangle of area $W = \\frac{1}{2} \\times 5\\ \\mathrm{m} \\times 10\\ \\mathrm{N} = 25\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>Work done equals the <strong>area under the force&ndash;displacement graph</strong> (specifically $\\frac{1}{2} \\times 5 \\times 10 = 25\\ \\mathrm{J}$ up to $x = 5\\ \\mathrm{m}$).</p>",
+      "boardTip": "State <em>area under the force&ndash;displacement graph</em> clearly; adding the numerical check ($25\\ \\mathrm{J}$) confirms understanding.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "b",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q067",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Suggest any two situations in which the work done by a force is zero.</p>",
+      "steps": [
+        "From $W = Fs\\cos\\theta$, work done is zero in any of these situations:",
+        "1. When displacement is zero ($s = 0$), e.g., a person pushing hard against a stationary concrete wall.",
+        "2. When force is perpendicular to displacement ($\\theta = 90^\\circ$), e.g., work done by gravity on a person walking on a level road, or work done by centripetal force in circular motion."
+      ],
+      "finalAnswer": "<p>(1) Displacement is zero (e.g., pushing a rigid wall). (2) Force is perpendicular to displacement ($\\theta = 90^\\circ$, e.g., centripetal force in circular motion).</p>",
+      "boardTip": "Give both the condition ($s = 0$ or $\\theta = 90^\\circ$) and a one-line physical example.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "c",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q068",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>A ball is pushed with a force of $3\\ \\mathrm{N}$ for $2\\ \\mathrm{s}$ along a frictionless track. The graph shows the velocity of the body against time. How much work is done by the force?</p>",
+      "steps": [
+        "From the velocity&ndash;time graph, the force acts for the first $2.0\\ \\mathrm{s}$ while the velocity rises linearly from $0$ to $0.50\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ (after $t = 2.0\\ \\mathrm{s}$, velocity stays constant so no force acts).",
+        "Displacement during $t = 0$ to $2.0\\ \\mathrm{s}$ equals the area of the triangle under the $v$&ndash;$t$ graph: $s = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 2.0\\ \\mathrm{s} \\times 0.50\\ \\mathrm{m}\\,\\mathrm{s}^{-1} = 0.50\\ \\mathrm{m}$.",
+        "Work done by the $3\\ \\mathrm{N}$ force: $W = F \\cdot s = 3\\ \\mathrm{N} \\times 0.50\\ \\mathrm{m} = 1.5\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$W = 1.5\\ \\mathrm{J}$</p>",
+      "boardTip": "Only use the $0$–$2.0\\ \\mathrm{s}$ triangle while the force is acting; the constant-velocity region ($2.0$–$7.0\\ \\mathrm{s}$) has $a = 0$, $F = 0$, and zero work.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2014-q20d-vt-track.png",
+          "alt": "Velocity-time graph rising linearly from 0 to 0.50 m/s in 2.0 s and remaining constant at 0.50 m/s until 7.0 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "d",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q069",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>A car is moving with a constant speed on a straight line. What is the net work done by the external force on the car?</p>",
+      "steps": [
+        "Because the car moves with constant speed along a straight line, its velocity is constant, so acceleration $a = 0$ and the net external force $F_{\\text{net}} = ma = 0$.",
+        "Equivalently, $\\Delta K = 0$, so by the work&ndash;energy theorem the net work done is <strong>zero</strong>."
+      ],
+      "finalAnswer": "<p>Zero</p>",
+      "boardTip": "Constant velocity means $\\Delta K = 0$ and $F_{\\text{net}} = 0$, both giving $W_{\\text{net}} = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 21,
+        "part": "a",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q070",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State work&ndash;energy theorem.</p>",
+      "steps": [
+        "The work&ndash;energy theorem states that the work done by the net force acting on a particle equals the change in its kinetic energy.",
+        "Mathematically, $W_{\\text{net}} = \\Delta K = K_f - K_i = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$."
+      ],
+      "finalAnswer": "<p>$W_{\\text{net}} = \\Delta K = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$</p>",
+      "boardTip": "Mention both the verbal statement and the equation $W = K_f - K_i$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 21,
+        "part": "b",
+        "page": 36,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q071",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>A bullet of mass $10\\ \\mathrm{g}$ and velocity $800\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$ is passed through a mud wall of thickness $1\\ \\mathrm{m}$. Its velocity reduces to $100\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$. Find the average resistance offered by the mud wall.</p>",
+      "steps": [
+        "Given: mass $m = 10\\ \\mathrm{g} = 10 \\times 10^{-3}\\ \\mathrm{kg} = 0.01\\ \\mathrm{kg}$, initial speed $u = 800\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, final speed $v = 100\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, thickness $s = 1\\ \\mathrm{m}$.",
+        "By the work&ndash;energy theorem, work done by the resistive force $F$ is $-Fs = \\frac{1}{2}m(v^2 - u^2)$.",
+        "Substitute values: $-F(1) = \\frac{1}{2}(0.01)(100^2 - 800^2) = 0.005(10000 - 640000) = 0.005(-630000) = -3150\\ \\mathrm{J}$.",
+        "Hence the average resistance offered by the mud wall is $F = 3150\\ \\mathrm{N}$."
+      ],
+      "finalAnswer": "<p>$3150\\ \\mathrm{N}$ (or $3.15 \\times 10^3\\ \\mathrm{N}$)</p>",
+      "boardTip": "Always convert $10\\ \\mathrm{g}$ to $0.01\\ \\mathrm{kg}$ first, and compute $100^2 - 800^2 = -630000$ (not $(100 - 800)^2$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 21,
+        "part": "c",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q072",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Fill in the blanks:</p><table class=\"data-table\"><thead><tr><th>Item</th><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>a)</td><td>&hellip;&hellip;&hellip;&hellip;</td><td>$\\vec{F}\\cdot\\vec{S}$</td><td>Scalar quantity</td></tr><tr><td>b)</td><td>Mass, $m$</td><td>Momentum, $p$</td><td>$\\text{KE} =$ &hellip;&hellip;&hellip;</td></tr><tr><td>c)</td><td>&hellip;&hellip;&hellip;&hellip; collision</td><td>Momentum conserved</td><td>Energy conserved</td></tr><tr><td>d)</td><td>Unit of power</td><td>&hellip;&hellip;&hellip;&hellip;</td><td>$746\\ \\mathrm{watt}$</td></tr><tr><td>e)</td><td>Body of mass, $m$</td><td>At a height, $h$</td><td>$\\text{PE} =$ &hellip;&hellip;&hellip;</td></tr><tr><td>f)</td><td>Power, $P$</td><td>$P =$ &hellip;&hellip;&hellip;</td><td>Scalar product</td></tr></tbody></table>",
+      "steps": [
+        "a) $\\vec{F}\\cdot\\vec{S}$ defines <strong>Work</strong>, which is a scalar quantity.",
+        "b) Kinetic energy in terms of mass $m$ and momentum $p$ is $\\text{KE} = \\frac{p^2}{2m}$.",
+        "c) Both momentum and kinetic energy are conserved in an <strong>Elastic</strong> collision.",
+        "d) $746\\ \\mathrm{watt}$ equals $1$ <strong>horsepower ($\\mathrm{hp}$)</strong>.",
+        "e) Gravitational potential energy of mass $m$ at height $h$ is $\\text{PE} = mgh$.",
+        "f) Power as a scalar product is $P = \\vec{F}\\cdot\\vec{v}$."
+      ],
+      "finalAnswer": "<p>a) Work; b) $\\frac{p^2}{2m}$; c) Elastic; d) $1$ horsepower ($\\mathrm{hp}$); e) $mgh$; f) $\\vec{F}\\cdot\\vec{v}$.</p>",
+      "boardTip": "Note that Aneesh/Saju misprint &ldquo;Momentum, m&rdquo; in row (b); the symbol for momentum is $p$ (or $P$, as corrected in HSPTA).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "",
+        "page": 36,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q073",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>State and explain the work done in the following situations:</p><p>(i) A person carrying a heavy load walks on a level road.</p><p>(ii) A man spending his energy by pushing on a concrete wall.</p>",
+      "steps": [
+        "(i) <strong>Zero:</strong> The person exerts a vertical upward force to support the load while walking horizontally, so force and displacement are perpendicular ($\\theta = 90^\\circ$) and $W = Fs\\cos 90^\\circ = 0$ (work done against gravity is also zero since height does not change).",
+        "(ii) <strong>Zero:</strong> Although the man exerts a force and feels tired biologically, the concrete wall does not move ($s = 0$), so mechanical work $W = Fs\\cos\\theta = 0$."
+      ],
+      "finalAnswer": "<p>(i) Zero (force is perpendicular to horizontal displacement, $\\theta = 90^\\circ$). (ii) Zero (displacement $s = 0$).</p>",
+      "boardTip": "Give the numerical answer (zero) AND the reason ($\\theta = 90^\\circ$ for (i), $s = 0$ for (ii)) because the prompt asks to <em>state and explain</em>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2013,
+        "number": 23,
+        "part": "a",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q074",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>A constant force of $200\\ \\mathrm{N}$ displaces a body through $5\\ \\mathrm{m}$ in the direction of the force. Find the work done on the body.</p>",
+      "steps": [
+        "Given: force $F = 200\\ \\mathrm{N}$, displacement $s = 5\\ \\mathrm{m}$, angle $\\theta = 0^\\circ$ (in the direction of the force).",
+        "Work done: $W = Fs\\cos\\theta = 200 \\times 5 \\times \\cos 0^\\circ = 1000\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$1000\\ \\mathrm{J}$ (or $1\\ \\mathrm{kJ}$)</p>",
+      "boardTip": "Remember to write the SI unit $\\mathrm{J}$ (joule) with the numerical result.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2013,
+        "number": 23,
+        "part": "b",
+        "page": 36,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q075",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>State and prove that the law of conservation of energy for a freely falling body.</p>",
+      "steps": [
+        "<strong>Law of conservation of mechanical energy:</strong> The total mechanical energy ($E = K + U$) of a system remains constant if the forces doing work on it are conservative.",
+        "<strong>Proof:</strong> Consider a body of mass $m$ dropped from rest at point $A$ at height $h$ above the ground $C$ (taken as zero PE). At $A$: $K_A = 0$, $U_A = mgh \\implies E_A = mgh$.",
+        "At an intermediate point $B$ a distance $x$ below $A$ (height $h - x$ above ground): $v_B^2 = 2gx \\implies K_B = mgx$ and $U_B = mg(h - x) \\implies E_B = mgx + mg(h - x) = mgh$.",
+        "At the ground $C$: $v_C^2 = 2gh \\implies K_C = mgh$ and $U_C = 0 \\implies E_C = mgh$. Thus $E_A = E_B = E_C = mgh$."
+      ],
+      "finalAnswer": "<p>$E_A = E_B = E_C = mgh$, so total mechanical energy is conserved during free fall.</p>",
+      "boardTip": "State the conservation law first before writing the three-point proof ($A$, $B$, and $C$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "a",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q076",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Draw graphically the variation of kinetic energy and potential energy with the height of a freely falling body.</p>",
+      "steps": [
+        "Taking ground ($h = 0$) as the zero-potential-energy level, potential energy $\\text{PE} = mgy$ rises linearly from $0$ at $y = 0$ to $E = mgh$ at the top $y = h$.",
+        "Kinetic energy $\\text{KE} = mg(h - y)$ falls linearly from $E = mgh$ at $y = 0$ to $0$ at $y = h$.",
+        "Their sum $\\text{KE} + \\text{PE} = E$ is a constant horizontal dashed line across all heights."
+      ],
+      "finalAnswer": "<p>Straight-line plots of $\\text{PE}$ rising from $0$ to $E$ and $\\text{KE}$ falling from $E$ to $0$ as height goes from $0$ to $h$, with constant total energy $E$.</p>",
+      "boardTip": "Mark the intercepts $E$ and $h$, label both curves ($\\text{PE}$ and $\\text{KE}$), and include the horizontal total-energy line.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-sep2021-energy-height-ans.png",
+          "alt": "Graph of energy versus height h showing potential energy rising linearly from 0 to E, kinetic energy falling linearly from E to 0, and constant total energy E.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "b",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q077",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>Fill in the blanks:</p><table class=\"data-table\"><thead><tr><th>Item</th><th>Situation / Given</th><th>Energy / Quantity</th><th>Expression / Value</th></tr></thead><tbody><tr><td>a)</td><td>Water stored in a dam</td><td>Potential energy</td><td>&hellip;&hellip;&hellip;&hellip;</td></tr><tr><td>b)</td><td>&hellip;&hellip;&hellip;&hellip;</td><td>Kinetic energy</td><td>$E = \\frac{1}{2}mv^2$</td></tr><tr><td>c)</td><td>Mass $= 10\\ \\mathrm{kg}$</td><td>Acceleration $= \\text{&hellip;&hellip;&hellip;}$</td><td>Force $= 10\\ \\mathrm{N}$</td></tr><tr><td>d)</td><td>Lift falls freely</td><td>$a = g$</td><td>$R = \\text{&hellip;&hellip;&hellip;}$</td></tr></tbody></table>",
+      "steps": [
+        "a) Gravitational potential energy of water at height $h$: $U = mgh$ (or $\\text{PE} = mgh$).",
+        "b) Any moving body possesses kinetic energy $E = \\frac{1}{2}mv^2$, e.g., <strong>moving vehicle / flowing water / bullet fired from a gun</strong>.",
+        "c) Using Newton's second law $F = ma$: $a = \\frac{F}{m} = \\frac{10\\ \\mathrm{N}}{10\\ \\mathrm{kg}} = 1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+        "d) For a lift falling freely downward with acceleration $a = g$, apparent weight is $R = m(g - a) = m(g - g) = 0$ (weightlessness)."
+      ],
+      "finalAnswer": "<p>a) $mgh$; b) A moving body (e.g., flowing water / moving car); c) $1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$; d) $0$.</p>",
+      "boardTip": "In row (c), Aneesh/Saju omit the blank marker after &ldquo;Acceleration&rdquo;; compute $a = F/m = 10/10 = 1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 25,
+        "part": "",
+        "page": 37,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q078",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>Work is required to lift a body through a height from the ground. Calculate the work done in lifting a body of mass $10\\ \\mathrm{kg}$ to a height of $10\\ \\mathrm{m}$ above the ground.</p>",
+      "steps": [
+        "Given: mass $m = 10\\ \\mathrm{kg}$, height $h = 10\\ \\mathrm{m}$.",
+        "Work done against gravity: $W = mgh$.",
+        "Using $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$: $W = 10 \\times 9.8 \\times 10 = 980\\ \\mathrm{J}$. (If $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ is taken: $W = 10 \\times 10 \\times 10 = 1000\\ \\mathrm{J}$.)"
+      ],
+      "finalAnswer": "<p>$980\\ \\mathrm{J}$ (for $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$) or $1000\\ \\mathrm{J}$ (for $g = 10\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "When $g$ is unstated, $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ is the standard choice ($980\\ \\mathrm{J}$); state your value of $g$ explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 26,
+        "part": "a",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q079",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>State and prove the law of conservation of energy of a freely falling body.</p>",
+      "steps": [
+        "<strong>Statement:</strong> Total mechanical energy ($E = K + U$) of an isolated system under conservative forces remains constant.",
+        "<strong>Proof:</strong> For a body of mass $m$ dropped from rest at height $h$ (point $A$), taking ground $C$ as zero PE: at $A$, $K_A = 0, U_A = mgh \\implies E_A = mgh$.",
+        "At intermediate point $B$ (distance $x$ below $A$): $v_B^2 = 2gx \\implies K_B = mgx$ and $U_B = mg(h - x) \\implies E_B = mgh$.",
+        "At the ground $C$: $v_C^2 = 2gh \\implies K_C = mgh$ and $U_C = 0 \\implies E_C = mgh$. Hence $E_A = E_B = E_C = mgh$."
+      ],
+      "finalAnswer": "<p>$E_A = E_B = E_C = mgh$; mechanical energy is conserved throughout free fall.</p>",
+      "boardTip": "Show the drop diagram with $A$, $B$, $C$ and evaluate $K + U$ at all three positions.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 26,
+        "part": "b",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q080",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Draw the variation of KE and PE with the height of a freely falling body.</p>",
+      "steps": [
+        "Potential energy $\\text{PE} = mgy$ increases linearly with height $y$ from $0$ at the ground ($y = 0$) to $E = mgh$ at height $h$.",
+        "Kinetic energy $\\text{KE} = mg(h - y)$ decreases linearly with height from $E = mgh$ at the ground to $0$ at height $h$.",
+        "Their sum $\\text{KE} + \\text{PE} = E$ stays constant as a horizontal line."
+      ],
+      "finalAnswer": "<p>Linear $\\text{PE}$ rising from $0$ to $E$, linear $\\text{KE}$ falling from $E$ to $0$, and horizontal total energy $E$.</p>",
+      "boardTip": "Label the intersection where $\\text{KE} = \\text{PE} = E/2$ at $y = h/2$, plus the horizontal total-energy line.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-sep2021-energy-height-ans.png",
+          "alt": "Graph of energy versus height h showing potential energy rising linearly from 0 to E, kinetic energy falling linearly from E to 0, and constant total energy E.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2012,
+        "number": 26,
+        "part": "c",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q081",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>A force is required to do work. The work done by a force is the product of displacement and the component of force in the direction of displacement. Prove this statement.</p>",
+      "steps": [
+        "Consider a constant force $\\vec{F}$ acting at an angle $\\theta$ to the direction of displacement $\\vec{d}$ of a block, as shown in the diagram.",
+        "Resolve $\\vec{F}$ into two rectangular components: $F\\cos\\theta$ along the direction of displacement and $F\\sin\\theta$ perpendicular to the displacement.",
+        "The perpendicular component $F\\sin\\theta$ produces no motion along the surface and does zero work. The component $F\\cos\\theta$ acts along $\\vec{d}$, so the work done is $W = (F\\cos\\theta)\\,d = Fd\\cos\\theta = \\vec{F}\\cdot\\vec{d}$."
+      ],
+      "finalAnswer": "<p>$W = (F\\cos\\theta)\\,d = \\vec{F}\\cdot\\vec{d}$, i.e., displacement times the component of force along the displacement.</p>",
+      "boardTip": "Sketch the force $\\vec{F}$ at angle $\\theta$ to displacement $\\vec{d}$ and show $F\\cos\\theta$ explicitly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-hspta-q09-work-angle.png",
+          "alt": "Block pulled through horizontal displacement d by a force F acting at angle theta with horizontal component F cos theta.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 27,
+        "part": "",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q082",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Consider a body falling freely through the atmosphere. Neglecting the air resistance, prove that the total mechanical energy of the body remains constant throughout the fall.</p>",
+      "steps": [
+        "With air resistance neglected, only the conservative gravitational force does work on the falling body of mass $m$ released from rest at height $h$ (point $A$).",
+        "At $A$: $v_A = 0 \\implies K_A = 0$, $U_A = mgh$, so $E_A = mgh$.",
+        "At any intermediate point $B$ at distance $x$ below $A$ (height $h - x$ above ground $C$): $v_B^2 = 2gx \\implies K_B = mgx$ and $U_B = mg(h - x)$, so $E_B = mgx + mg(h - x) = mgh$.",
+        "At ground $C$: $v_C^2 = 2gh \\implies K_C = mgh$ and $U_C = 0$, so $E_C = mgh$. Thus $E_A = E_B = E_C = mgh$."
+      ],
+      "finalAnswer": "<p>$E_A = E_B = E_C = mgh$, proving total mechanical energy remains constant throughout the fall.</p>",
+      "boardTip": "Note why air resistance must be neglected: only conservative forces preserve total mechanical energy.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-march2025-q23-freefall-ans.png",
+          "alt": "Diagram of a ball of mass m dropped from height h showing top position A, intermediate position B at distance x below A and (h - x) above ground, and ground C.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 28,
+        "part": "",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q083",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Ramesh lifts a body of mass &lsquo;$m$&rsquo; to a height &lsquo;$h$&rsquo; near the surface of the earth in a time &lsquo;$t$&rsquo;. Draw the force&ndash;displacement graph.</p>",
+      "steps": [
+        "Near the surface of the Earth, the gravitational force on mass $m$ is constant in magnitude: $F = mg$ (assuming $h \\ll R_E$).",
+        "To lift the body steadily, Ramesh applies a constant upward force $F = mg$ over displacement $s$ from $0$ to $h$.",
+        "Therefore the force&ndash;displacement ($F$&ndash;$s$) graph is a horizontal straight line parallel to the displacement axis at height $F = mg$ from $s = 0$ to $s = h$."
+      ],
+      "finalAnswer": "<p>A horizontal straight line at $F = mg$ parallel to the displacement axis from $s = 0$ to $s = h$.</p>",
+      "boardTip": "Mark $F = mg$ on the vertical axis and $s = h$ on the horizontal axis so the rectangular area $mg \\times h$ is visible.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 29,
+        "part": "a",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q084",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch05-t08"
+      ],
+      "question": "<p>Ramesh lifts a body of mass &lsquo;$m$&rsquo; to a height &lsquo;$h$&rsquo; near the surface of the earth in a time &lsquo;$t$&rsquo;. If &lsquo;$A$&rsquo; is the area of the force&ndash;displacement graph, what quantity does $\\frac{A}{t}$ indicate?</p>",
+      "steps": [
+        "The area $A$ under the force&ndash;displacement graph equals the work done in lifting the body: $A = F \\times h = mgh = W$.",
+        "Dividing by time $t$ gives $\\frac{A}{t} = \\frac{W}{t}$, which is the <strong>power</strong> (average power developed by Ramesh)."
+      ],
+      "finalAnswer": "<p>Power ($P = \\frac{W}{t} = \\frac{mgh}{t}$)</p>",
+      "boardTip": "Show the two steps explicitly: Area $A = \\text{Work done } (W)$, and $\\frac{W}{t} = \\text{Power}$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 29,
+        "part": "b",
+        "page": 37,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q085",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>According to the work&ndash;energy theorem, work done by a force on a body is equal to change in its kinetic energy. A lorry and a car moving with the same kinetic energy are stopped by applying brakes which provide the same retardation. Which of them will come to rest in a shorter distance? Explain.</p>",
+      "steps": [
+        "Let the lorry (mass $m_L$) and the car (mass $m_C$, with $m_L > m_C$) have equal initial kinetic energy $K = \\frac{1}{2}m u^2$, and let both experience the <strong>same retardation</strong> $a$ until $v = 0$.",
+        "From $v^2 = u^2 - 2as = 0$, the stopping distance is $s = \\frac{u^2}{2a} = \\frac{2K / m}{2a} = \\frac{K}{ma}$.",
+        "Alternatively, by the work&ndash;energy theorem, the retarding force is $F = ma$, so $F s = K \\implies s = \\frac{K}{ma}$.",
+        "Since $K$ and $a$ are identical for both vehicles, $s \\propto \\frac{1}{m}$. Because the <strong>lorry</strong> has the larger mass, it requires a larger retarding force ($m_L a > m_C a$) to produce the same deceleration and therefore stops in a <strong>shorter distance</strong>."
+      ],
+      "finalAnswer": "<p>The <strong>lorry</strong> stops in a shorter distance because for equal kinetic energy $K$ and equal retardation $a$, $s = \\frac{K}{ma} \\propto \\frac{1}{m}$.</p>",
+      "boardTip": "Read carefully: <em>same retardation</em> ($a$ constant) gives $s = K/(ma) \\propto 1/m$, so the heavier lorry stops sooner. (By contrast, if <em>same retarding force</em> $F$ were given, $s = K/F$ would be equal for both.)",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 30,
+        "part": "a",
+        "page": 37,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q086",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>If the kinetic energy of a body is doubled, what is the percentage change in its linear momentum?</p>",
+      "steps": [
+        "Linear momentum is related to kinetic energy by $p = \\sqrt{2mK}$.",
+        "When kinetic energy becomes $K' = 2K$ (for fixed mass $m$), the new momentum is $p' = \\sqrt{2m(2K)} = \\sqrt{2}\\,\\sqrt{2mK} = \\sqrt{2}\\,p \\approx 1.414\\,p$.",
+        "Percentage increase in momentum: $\\frac{p' - p}{p} \\times 100\\% = (\\sqrt{2} - 1) \\times 100\\% \\approx 41.4\\%$."
+      ],
+      "finalAnswer": "<p>Linear momentum increases by $(\\sqrt{2} - 1) \\times 100\\% \\approx 41.4\\%$.</p>",
+      "boardTip": "Do not confuse $K = p^2/(2m)$ with a linear relation: doubling $K$ multiplies $p$ by $\\sqrt{2} \\approx 1.414$, a $41.4\\%$ increase.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2011,
+        "number": 30,
+        "part": "b",
+        "page": 37,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q087",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>A ball moves along a circle under the influence of centripetal force. What is the work done by the centripetal force on the ball?</p>",
+      "steps": [
+        "In circular motion, the centripetal force is directed radially inward towards the centre, whereas the instantaneous displacement of the ball is along the tangent.",
+        "Thus the angle between force and displacement is always $\\theta = 90^\\circ$, so $dW = \\vec{F}\\cdot d\\vec{r} = F\\,dr\\cos 90^\\circ = 0$."
+      ],
+      "finalAnswer": "<p>Zero</p>",
+      "boardTip": "State explicitly that centripetal force is perpendicular to the tangential velocity/displacement ($\\theta = 90^\\circ$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 31,
+        "part": "a",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q088",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch05-t09"
+      ],
+      "question": "<p>An arrow shot from a bow has kinetic energy. How does it get this kinetic energy?</p>",
+      "steps": [
+        "When the archer pulls back the bowstring, the bow bends and work is done against its elastic restoring force.",
+        "This work is stored as <strong>elastic potential energy</strong> in the bent bow and stretched string; on release, that potential energy converts into the <strong>kinetic energy</strong> of the arrow."
+      ],
+      "finalAnswer": "<p>From the elastic potential energy stored in the stretched bow when the bowstring is pulled back.</p>",
+      "boardTip": "Name <em>elastic potential energy</em> of the bent bow/string converting into kinetic energy.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 31,
+        "part": "b",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q089",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Show that the total mechanical energy of a freely falling body is conserved.</p>",
+      "steps": [
+        "Consider a body of mass $m$ dropped from rest at point $A$ at height $h$ above the ground $C$ (taken as zero PE). At $A$: $K_A = 0, U_A = mgh \\implies E_A = mgh$.",
+        "At an intermediate point $B$ after falling distance $x$: $v_B^2 = 2gx \\implies K_B = mgx$ and $U_B = mg(h - x) \\implies E_B = mgx + mg(h - x) = mgh$.",
+        "At ground $C$: $v_C^2 = 2gh \\implies K_C = mgh$ and $U_C = 0 \\implies E_C = mgh$. Hence total mechanical energy $E = mgh$ is conserved."
+      ],
+      "finalAnswer": "<p>At every point ($A$, $B$, and $C$), $K + U = mgh$, so total mechanical energy is conserved.</p>",
+      "boardTip": "Evaluate $K + U$ at three positions (top, intermediate, ground) and state the zero-PE reference.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 31,
+        "part": "c",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q090",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>Collision between two particles need not be the physical contact of two particles as in the case of scattering of the $\\alpha$-particle by a nucleus. What is the quantity that remains conserved in all types of collisions?</p>",
+      "steps": [
+        "When no net external force acts on the colliding system, internal forces between the particles cancel in action&ndash;reaction pairs.",
+        "Therefore <strong>total linear momentum</strong> remains conserved in all types of collisions (elastic as well as inelastic)."
+      ],
+      "finalAnswer": "<p>Total linear momentum</p>",
+      "boardTip": "Write <em>total linear momentum</em> (kinetic energy is conserved only in elastic collisions, whereas total energy is always conserved).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 32,
+        "part": "a",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q091",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch05-t01"
+      ],
+      "question": "<p>Suppose an electron and a proton are projected with equal kinetic energy, what will be the ratio of their linear momenta if the proton is $1830$ times heavier than an electron?</p>",
+      "steps": [
+        "Using $K = \\frac{p^2}{2m}$, linear momentum is $p = \\sqrt{2mK}$.",
+        "Given $K_e = K_p = K$ and $m_p = 1830\\,m_e$:",
+        "$$\\frac{p_e}{p_p} = \\frac{\\sqrt{2m_e K}}{\\sqrt{2m_p K}} = \\sqrt{\\frac{m_e}{m_p}} = \\sqrt{\\frac{1}{1830}} = \\frac{1}{\\sqrt{1830}} \\approx \\frac{1}{42.78} \\approx 0.0234$$"
+      ],
+      "finalAnswer": "<p>$\\frac{p_e}{p_p} = \\frac{1}{\\sqrt{1830}} \\approx 1 : 42.8$ (or $p_p : p_e \\approx 42.8 : 1$).</p>",
+      "boardTip": "Keep the exact surd form $\\frac{1}{\\sqrt{1830}}$ as well as its decimal value ($1 : 42.78$), and match the order $p_e / p_p$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 32,
+        "part": "b",
+        "page": 38,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch05-q092",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>The bob of a pendulum released from $30^\\circ$ to the vertical hits on another bob of equal mass at rest. How high does the first bob rise after the collision? (Assume that the collision is elastic and the sizes of the bobs are negligible.)</p>",
+      "steps": [
+        "At the bottom of its swing, the first bob of mass $m$ collides head-on and elastically with the second bob of equal mass $m$ at rest ($u_2 = 0$).",
+        "In a 1D elastic collision between two equal masses ($m_1 = m_2$), the bodies exchange their velocities: $v_1 = u_2 = 0$ and $v_2 = u_1$.",
+        "Because the first bob comes completely to rest ($v_1 = 0$) and transfers all its kinetic energy to the second bob, the first bob <strong>does not rise at all</strong> (height $= 0$)."
+      ],
+      "finalAnswer": "<p>The first bob does not rise at all (height $= 0$); it comes to rest after transferring all its momentum and kinetic energy to the second bob.</p>",
+      "boardTip": "State the equal-mass 1D elastic collision result ($v_1 = 0, v_2 = u_1$): the colliding bob stops dead at the bottom.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 32,
+        "part": "c",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q093",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Work is related to force and displacement over which it acts. A man tries to pull a rigid wall for a long time but fails to displace it. What is the external work done by him?</p>",
+      "steps": [
+        "Mechanical work is defined as $W = \\vec{F}\\cdot\\vec{s} = Fs\\cos\\theta$.",
+        "Since the rigid wall does not move, displacement $s = 0$, so the external work done by the man is $W = F(0)\\cos\\theta = 0$."
+      ],
+      "finalAnswer": "<p>Zero</p>",
+      "boardTip": "State $s = 0$ explicitly; physiological fatigue does not count as mechanical work on the wall.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 33,
+        "part": "a",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q094",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch05-t06"
+      ],
+      "question": "<p>Suggest two conditions for the work done by a force to be zero.</p>",
+      "steps": [
+        "From $W = Fs\\cos\\theta$, work done by a force is zero when:",
+        "1. The displacement of the body is zero ($s = 0$).",
+        "2. The force acts perpendicular to the displacement ($\\theta = 90^\\circ$, since $\\cos 90^\\circ = 0$). (Also $W = 0$ if $F = 0$.)"
+      ],
+      "finalAnswer": "<p>(1) Displacement is zero ($s = 0$). (2) Force is perpendicular to displacement ($\\theta = 90^\\circ$).</p>",
+      "boardTip": "Quote $W = Fs\\cos\\theta$ and list two distinct zero-factor conditions ($s = 0$ and $\\theta = 90^\\circ$).",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 33,
+        "part": "b",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q095",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>A body of mass $1\\ \\mathrm{kg}$ travels in a straight line with a velocity $v = kx^{3/2}$ where $k = 5$ SI units. Calculate the work done by the net force to displace it from $x = 0$ to $x = 2\\ \\mathrm{m}$.</p>",
+      "steps": [
+        "Given: $m = 1\\ \\mathrm{kg}$, $v = kx^{3/2}$ with $k = 5\\ \\mathrm{m}^{-1/2}\\,\\mathrm{s}^{-1}$, initial position $x_i = 0$, final position $x_f = 2\\ \\mathrm{m}$.",
+        "Velocity at $x_i = 0$: $v_i = 5(0)^{3/2} = 0 \\implies K_i = 0$.",
+        "Velocity at $x_f = 2\\ \\mathrm{m}$: $v_f = 5(2)^{3/2} = 5\\sqrt{8}\\ \\mathrm{m}\\,\\mathrm{s}^{-1}$, so $v_f^2 = 25 \\times 8 = 200\\ \\mathrm{m}^2\\,\\mathrm{s}^{-2}$.",
+        "By the work&ndash;energy theorem: $W = K_f - K_i = \\frac{1}{2}m v_f^2 - 0 = \\frac{1}{2}(1)(200) = 100\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$W = 100\\ \\mathrm{J}$</p>",
+      "boardTip": "Using the work&ndash;energy theorem ($W = \\frac{1}{2}m(v_f^2 - v_i^2)$) gives $100\\ \\mathrm{J}$ immediately without differentiating to find $a = v\\,dv/dx$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2010,
+        "number": 33,
+        "part": "c",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q096",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>State work&ndash;energy theorem.</p>",
+      "steps": [
+        "The work&ndash;energy theorem states that the work done by the net force acting on a body is equal to the change in its kinetic energy.",
+        "Mathematically, $W = K_f - K_i = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$."
+      ],
+      "finalAnswer": "<p>Work done by the net force on a body equals the change in its kinetic energy ($W = K_f - K_i$).</p>",
+      "boardTip": "Be sure to mention <em>net force</em> and <em>change in kinetic energy</em>.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 34,
+        "part": "a",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q097",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>Prove work&ndash;energy principle for a particle moving with a constant acceleration along a straight line.</p>",
+      "steps": [
+        "Consider a particle of mass $m$ moving along a straight line with constant acceleration $a$ under a constant net force $F = ma$.",
+        "If its velocity changes from $u$ to $v$ over displacement $s$, then $v^2 - u^2 = 2as \\implies as = \\frac{v^2 - u^2}{2}$.",
+        "The work done by the net force is $W = Fs = mas = m\\left(\\frac{v^2 - u^2}{2}\\right) = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = K_f - K_i$."
+      ],
+      "finalAnswer": "$$W = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2 = K_f - K_i$$",
+      "boardTip": "Start from $v^2 - u^2 = 2as$ and multiply by $\\frac{1}{2}m$, then identify $ma = F$ and $Fs = W$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 34,
+        "part": "b",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q098",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch05-t04"
+      ],
+      "question": "<p>A bullet of mass $20\\ \\mathrm{g}$ pierces through a plate of mass $1\\ \\mathrm{kg}$ and then comes to rest inside a second plate of mass $2.98\\ \\mathrm{kg}$ as in figure. It is found that the two plates, initially at rest, now move with equal velocity. Find the percentage loss of the initial velocity of the bullet when it is between the plates.</p>",
+      "steps": [
+        "Given: bullet mass $m = 20\\ \\mathrm{g} = 0.02\\ \\mathrm{kg}$, first plate $M_1 = 1\\ \\mathrm{kg}$, second plate $M_2 = 2.98\\ \\mathrm{kg}$. Let $u$ be the bullet's initial speed, $v'$ its speed between the plates, and $v$ the equal final velocity of both plates (with bullet embedded in plate 2).",
+        "For the entire system (bullet + both plates), total linear momentum is conserved: $m u = M_1 v + (M_2 + m)v = (1 + 2.98 + 0.02)v = 4.00\\,v$.",
+        "Hence $0.02\\,u = 4\\,v \\implies v = \\frac{0.02}{4}u = 0.005\\,u$.",
+        "Now apply momentum conservation to the bullet + first plate alone as the bullet emerges between the plates: $m u = M_1 v + m v'$.",
+        "Substitute $m = 0.02\\ \\mathrm{kg}$, $M_1 = 1\\ \\mathrm{kg}$, and $v = 0.005\\,u$: $0.02\\,u = 1(0.005\\,u) + 0.02\\,v' \\implies 0.015\\,u = 0.02\\,v' \\implies v' = \\frac{0.015}{0.02}u = 0.75\\,u$.",
+        "Percentage loss of initial velocity between the plates: $\\frac{u - v'}{u} \\times 100\\% = (1 - 0.75) \\times 100\\% = 25\\%$."
+      ],
+      "finalAnswer": "<p>$25\\%$</p>",
+      "boardTip": "Apply momentum conservation twice: first to the whole system to find $v = 0.005\\,u$, then to the first plate alone to get $v' = 0.75\\,u$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-imp2009-q34c-bullet-plates.png",
+          "alt": "A bullet piercing sequentially through two parallel plates moving with equal velocity v.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 34,
+        "part": "c",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q099",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch05-t07"
+      ],
+      "question": "<p>Work is required to be done to lift a body from the ground. Let the body be dropped from the height &lsquo;$h$&rsquo;. State the work&ndash;energy theorem.</p>",
+      "steps": [
+        "The work&ndash;energy theorem states that the work done by the net force acting on a body is equal to the change in its kinetic energy.",
+        "Mathematically, $W = \\Delta K = K_f - K_i$."
+      ],
+      "finalAnswer": "<p>The work done by the net force on a body equals the change in its kinetic energy ($W = K_f - K_i$).</p>",
+      "boardTip": "Include the phrase <em>net force</em> and write $W = K_f - K_i$.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2009,
+        "number": 35,
+        "part": "a",
+        "page": 38,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q100",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch05-t05"
+      ],
+      "question": "<p>Let a body be dropped from the height &lsquo;$h$&rsquo;. Draw graphically the variation of K.E. and P.E. with the height of the body. Where do you find: (i) The maximum P.E.? (ii) The maximum K.E.?</p>",
+      "steps": [
+        "Taking ground ($y = 0$) as zero potential energy, $\\text{PE} = mgy$ increases linearly from $0$ at $y = 0$ to $E = mgh$ at $y = h$, while $\\text{KE} = mg(h - y)$ decreases linearly from $E$ at $y = 0$ to $0$ at $y = h$.",
+        "(i) <strong>Maximum P.E.:</strong> At the top position (height $y = h$), where $\\text{PE}_{\\max} = mgh$ and $\\text{KE} = 0$.",
+        "(ii) <strong>Maximum K.E.:</strong> At the ground level ($y = 0$, just before impact), where $\\text{KE}_{\\max} = mgh$ and $\\text{PE} = 0$."
+      ],
+      "finalAnswer": "<p>(i) Maximum P.E. is at the highest point ($y = h$). (ii) Maximum K.E. is at the ground level ($y = 0$).</p>",
+      "boardTip": "Draw the linear $\\text{PE}$ and $\\text{KE}$ lines plus the flat total-energy line $E$, and answer both (i) and (ii) explicitly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch05-sep2021-energy-height-ans.png",
+          "alt": "Graph of energy versus height h showing potential energy rising linearly from 0 to E, kinetic energy falling linearly from E to 0, and constant total energy E.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2009,
+        "number": 35,
+        "part": "b",
+        "page": 39,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch05-q101",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch05-t02"
+      ],
+      "question": "<p>Let a body of mass $m$ be dropped from height &lsquo;$h$&rsquo;. State and prove the law of conservation of energy in this case.</p>",
+      "steps": [
+        "<strong>Statement:</strong> Energy can neither be created nor destroyed; when only conservative forces act, the total mechanical energy $E = K + U$ remains constant.",
+        "<strong>Proof:</strong> At the release point $A$ (height $h$): $v_A = 0 \\implies K_A = 0, U_A = mgh \\implies E_A = mgh$.",
+        "At an intermediate point $B$ fallen through distance $x$ (height $h - x$): $v_B^2 = 2gx \\implies K_B = mgx, U_B = mg(h - x) \\implies E_B = mgx + mg(h - x) = mgh$.",
+        "At the ground $C$ ($y = 0$): $v_C^2 = 2gh \\implies K_C = mgh, U_C = 0 \\implies E_C = mgh$. Hence $E_A = E_B = E_C = mgh$."
+      ],
+      "finalAnswer": "<p>$E_A = E_B = E_C = mgh$; the total mechanical energy remains constant throughout the fall.</p>",
+      "boardTip": "State the conservation principle first, then verify $K + U = mgh$ at the top, an intermediate point, and the ground.",
+      "figures": [],
+      "source": {
+        "chapter": 5,
+        "kind": "march",
+        "year": 2009,
+        "number": 35,
+        "part": "c",
+        "page": 39,
+        "keyStatus": "authored"
+      }
+    }
+  ]
+}

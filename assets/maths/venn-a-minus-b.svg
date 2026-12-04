@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" role="img" aria-label="Venn diagram of two overlapping sets A and B inside universal set U with region A minus B shaded">
+  <defs>
+    <mask id="mask-a-minus-b">
+      <rect width="320" height="200" fill="#000"/>
+      <circle cx="124" cy="106" r="56" fill="#fff"/>
+      <circle cx="196" cy="106" r="56" fill="#000"/>
+    </mask>
+  </defs>
+  <rect width="320" height="200" fill="#fff"/>
+  <rect x="16" y="16" width="288" height="168" rx="6" fill="#fff" stroke="#1e293b" stroke-width="2"/>
+  <rect width="320" height="200" fill="#cbd5e1" mask="url(#mask-a-minus-b)"/>
+  <circle cx="124" cy="106" r="56" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="196" cy="106" r="56" fill="none" stroke="#1e293b" stroke-width="2"/>
+  <text x="27" y="37" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#0f172a">U</text>
+  <text x="84" y="46" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0f172a">A</text>
+  <text x="226" y="46" font-family="Georgia, serif" font-size="16" font-style="italic" font-weight="bold" fill="#0f172a">B</text>
+</svg>

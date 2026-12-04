@@ -1,0 +1,69 @@
+﻿=== CH 12: 6 topics, 13 raw questions ===
+
+-- TOPICS --
+ch12-t01 | MEDIUM | marks 1–2   | years [2018, 2023, 2025]
+    State the law of equipartition of energy.
+ch12-t02 | MEDIUM | marks 1     | years [2022, 2023, 2025]
+    Average kinetic energy of a gas molecule and absolute temperature: expression and explanation.
+ch12-t03 | SINGLE | marks 2     | years [2019]
+    What do you mean by mean free path? Give an equation for mean free path.
+ch12-t04 | SINGLE | marks 3     | years [2020]
+    Derive an expression for the pressure exerted by an ideal gas based on kinetic theory.
+ch12-t05 | SINGLE | marks 1     | years [2023]
+    A box contains equal numbers of hydrogen and oxygen molecules. If there is a fine hole on top, which gas will leak rapidly? Why?
+ch12-t06 | NUMERICAL | marks 3     | years [2022]
+    P = (1/3) n m v^2 (mean square speed). Find the average kinetic energy of a molecule.
+
+-- RAW QUESTIONS --
+#1 [] page 49
+  Q: Write perfect gas equation.
+  A: Ans: 𝑃𝑉= 𝑛𝑅𝑇
+
+#2 [2021 March] page 49
+  Q: Using kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is proportional to the absolute temperature of the gas.
+  A: Ans: Consider 1 mole of a gas having P,V,T and M as its pressure , volume , temperature and molecular mass respectively. According to kinetic theory of an ideal gas of gas PV = 1 3 𝑀 𝑣2̅̅̅̅ By the ideal gas equation, 𝑃𝑉= 𝑁𝐾𝐵𝑇 So, 1 3 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 Or, 2 3 1 2 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 𝑁𝐾𝐵𝑇 𝐾𝐸̅̅̅̅ = 3 2 NKBT So, 𝐾𝐸̅̅̅̅𝛼 T Thus the average kinetic energy of a molecule is proportional to the absolute temperature of the gas. [2021 MARCH]
+
+#3 [] page 49
+  Q: Equation for the pressure of an ideal gas based on kinetic theory of gas.
+  A: Ans: PV = 1 3 𝑀 𝑣2̅̅̅̅
+
+#4 [2021 Improvement] page 49
+  Q: Using kinetic theory of an ideal gas, prove that the average kinetic energy of a molecule is proportional to the absolute temperature of the gas.
+  A: Ans: refer question 2 [2021 IMPROVEMENT]
+
+#5 [2022 March] page 49
+  Q: The pressure exerted by a gas is given by the equation P = 1 3 nm V2̅̅̅̅ N is the number density of molecules, m is mass of each molecule and V2̅̅̅̅ is the mean of squared speed. Find the average kinetic energy of a molecule.
+  A: Ans: According to kinetic theory of an ideal gas of gas PV = 1 3 𝑀 𝑣2̅̅̅̅ By the ideal gas equation, 𝑃𝑉= 𝑁𝐾𝐵𝑇 So, 1 3 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 Or, 2 3 1 2 𝑀 𝑣2̅̅̅̅ = 𝑁𝐾𝐵𝑇 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 𝑁𝐾𝐵𝑇 𝐾𝐸̅̅̅̅ = 3 2 NKBT [2022 MARCH]
+
+#6 [2022 Improvement] page 49
+  Q: State law of equipartition of energy.
+  A: Ans: The law States that “In any dynamical system in thermal equilibrium, the total energy is equally distributed in all possible energy mode, with each mode having an average energy equal to 1 2 KBT”. [2022 Improvement]
+
+#7 [] page 49
+  Q: Kinetic energy of a gas molecule is directly proportional to the ________ of the gas.
+  A: Ans: Absolute temperature
+
+#8 [2023 March] page 49
+  Q: a) State the law of equipartition of energy. (b) A box contains an equal number of molecules of hydrogen and oxygen. If there is a fine hole on top of the box, which gas will leak rapidly ?Why ? (c) When gas is heated, its temperature increases. Explain it on the basis of kinetic theory of gases.
+  A: Ans: (a) refer question 6 b) average kinetic energy of a molecule is , 1 2 𝑀 𝑣2̅̅̅̅ = 3 2 KBT so, 𝑣2̅̅̅̅ = 3 𝐾𝐵𝑇 𝑀 𝑣𝑟𝑚𝑠 𝛼1 √𝑀 As molecular mass of hydrogen < molecular mass of oxygen Hydrogen will leak rapidly. c) According to the kinetic theory of gases, the temperature of a gas depends on the average kinetic energy of its molecules. When a gas is heated, its molecules gain kinetic energy and move faster. Therefore, the increase in molecular motion results in an increase in temperature. [2023 MARCH]
+
+#9 [2023 Improvement] page 50
+  Q: Write short notes on : (a) Law of Equipartition of energy (b) Mean free path
+  A: Ans: (a) refer question 6 b) Mean free path is the average distance travelled by a gas molecules between two successive collision. [2023 Improvement]
+
+#10 [] page 50
+  Q: According to kinetic theory of gas “the collision between gas molecules are elastic” the statement is true/false
+  A: Ans: True
+
+#11 [2024 March] page 50
+  Q: Write the cv and cp values of one mole of diatomic gas
+  A: Ans: CV = 5 2 𝑅 CP = 7 2 𝑅 [2024 MARCH]
+
+#12 [] page 50
+  Q: write the expression between average kinetic energy of molecule and absolute temperature of the gas
+  A: Ans: 𝐾𝐸̅̅̅̅ = 3 2 NKBT
+
+#13 [2025 March] page 50
+  Q: State law of equipartition of energy.
+  A: Ans: refer question 6 [2025 MARCH]
+

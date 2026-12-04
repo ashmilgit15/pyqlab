@@ -1,0 +1,4572 @@
+{
+  "unit": 4,
+  "title": "Laws of Motion",
+  "counts": {
+    "aneesh": 41,
+    "aneeshPhysicalWorld": 0,
+    "saju": 24,
+    "sajuUnmatchedInAneesh": 1,
+    "kamilPyq": 23,
+    "kamilExtra": 7,
+    "aptKozhikode": 25,
+    "hspta": 69,
+    "aptNumerical": 16,
+    "march2021_2024": 11
+  },
+  "pageRanges": {
+    "aneesh": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "saju": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "kamilPdf": "10_kamil_ch04.pdf",
+    "kamilPyqStartPage": 6,
+    "aptKozhikode": [
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "hspta": [
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "aptNumerical": [
+      20,
+      21,
+      22,
+      23
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u04-ch05-q1",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Using Newton's second law of motion, derive the equation ⃗F=m⃗a",
+      "solutionHint": {
+        "id": "hspta-u04-025",
+        "score": 0.992
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q2",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What are various forces acting on the vehicle ?",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression for maximum safe speed of the vehicle on a banked road.",
+          "page": 25
+        },
+        {
+          "label": "c",
+          "text": "A circular road of radius 300 m is banked at an angle of 15°. If the coefficient of friction between the wheels of a car and the road is 0.2, what is the optimum speed of the car ? (g = 9.8 m/s2)",
+          "page": 25
+        }
+      ],
+      "text": "A vehicle of mass m is moving on a banked road of radius r. (a) What are various forces acting on the vehicle ? (b) Obtain an expression for maximum safe speed of the vehicle on a banked road. (c) A circular road of radius 300 m is banked at an angle of 15°. If the coefficient of friction between the wheels of a car and the road is 0.2, what is the optimum speed of the car ? (g = 9.8 m/s2)",
+      "solutionHint": {
+        "id": "hspta-u04-062",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q3",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "When a moving bus suddenly stops passengers tends to fall forward. This is due to .....",
+      "solutionHint": {
+        "id": "hspta-u04-049",
+        "score": 0.514
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q4",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Newton's first law of motion describes the ........... (a) energy (b) work (c) inertia (d) momentum",
+      "solutionHint": {
+        "id": "hspta-u04-001",
+        "score": 0.813
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q5",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2+2+1"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the name of forces A, B, C, D in the figure.",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Write the equation which equate forces on the car along horizontal and vertical direction.",
+          "page": 25
+        },
+        {
+          "label": "c",
+          "text": "State the law of static friction.",
+          "page": 25
+        }
+      ],
+      "text": "Circular motion of a car on a banked road is shown in figure (a) Write the name of forces A, B, C, D in the figure. (b) Write the equation which equate forces on the car along horizontal and vertical direction. (c) State the law of static friction.",
+      "solutionHint": {
+        "id": "hspta-u04-061",
+        "score": 0.879
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q6",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "State the law of conservation of linear momentum.",
+      "solutionHint": {
+        "id": "hspta-u04-024",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q7",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the relation between static friction and normal reaction.",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction between the box and the train's floor is 0.15.",
+          "page": 25
+        },
+        {
+          "label": "c",
+          "text": "State the laws of limiting friction.",
+          "page": 25
+        }
+      ],
+      "text": "The static friction comes into play at the moment the force is applied. (a) Write the relation between static friction and normal reaction. (b) Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction between the box and the train's floor is 0.15. (c) State the laws of limiting friction.",
+      "solutionHint": {
+        "id": "hspta-u04-064",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q8",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the SI unit of impulse?",
+          "page": 25
+        },
+        {
+          "label": "b",
+          "text": "Two billiard balls each of mass 0.05 kg moving in opposite direction with speed 6 m/s collide and rebound with the same speed. What is the impulse imparted to each ball due to the other?",
+          "page": 25
+        }
+      ],
+      "text": "A large force acting for a short interval of time is called impulsive force. (a) What is the SI unit of impulse? (b) Two billiard balls each of mass 0.05 kg moving in opposite direction with speed 6 m/s collide and rebound with the same speed. What is the impulse imparted to each ball due to the other?",
+      "solutionHint": {
+        "id": "hspta-u04-026",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q9",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Choose the correct",
+          "page": 26
+        },
+        {
+          "label": "i",
+          "text": "Speed of the gun and the bullet are equal.",
+          "page": 26
+        },
+        {
+          "label": "ii",
+          "text": "Momenta of the bullet and gun are equal in magnitude and opposite in direction.",
+          "page": 26
+        },
+        {
+          "label": "iii",
+          "text": "Momenta of the gun and bullet are equal in magnitude and are in the same direction.",
+          "page": 26
+        },
+        {
+          "label": "iv",
+          "text": "Velocity of gun and bullet are equal.",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "By using a suitable conservation law in physics, prove your above answer.",
+          "page": 26
+        }
+      ],
+      "text": "A light bullet is fired from a heavy gun. a) Choose the correct i. Speed of the gun and the bullet are equal. ii. Momenta of the bullet and gun are equal in magnitude and opposite in direction. iii. Momenta of the gun and bullet are equal in magnitude and are in the same direction. iv. Velocity of gun and bullet are equal. b) By using a suitable conservation law in physics, prove your above answer.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q10",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+1+3"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the mathematical equation connecting the limiting value of static friction with normal reaction.",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Choose the correct statement",
+          "page": 26
+        },
+        {
+          "label": "i",
+          "text": "Both kinetic friction and static friction are independent of the area of contact.",
+          "page": 26
+        },
+        {
+          "label": "ii",
+          "text": "Kinetic friction depends on area of contact, but static friction do not.",
+          "page": 26
+        },
+        {
+          "label": "iii",
+          "text": "Static friction depends on area of contact but kinetic friction do not.",
+          "page": 26
+        },
+        {
+          "label": "iv",
+          "text": "Both kinetic friction and static friction depend of the area of contact.",
+          "page": 26
+        },
+        {
+          "label": "c",
+          "text": "A mass rests on a horizontal plane. The plane is gradually inclined until at an angle θ with the horizontal, the mass just begins to slide. Show that the coefficient of static friction between the block and the surface is equal to tan θ.",
+          "page": 26
+        }
+      ],
+      "text": "Static friction opposes impending motion. a) Write the mathematical equation connecting the limiting value of static friction with normal reaction. b) Choose the correct statement i) Both kinetic friction and static friction are independent of the area of contact. ii) Kinetic friction depends on area of contact, but static friction do not. iii) Static friction depends on area of contact but kinetic friction do not. iv) Both kinetic friction and static friction depend of the area of contact. c) A mass rests on a horizontal plane. The plane is gradually inclined until at an angle θ with the horizontal, the mass just begins to slide. Show that the coefficient of static friction between the block and the surface is equal to tan θ.",
+      "solutionHint": {
+        "id": "hspta-u04-063",
+        "score": 0.938
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q11",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "i",
+          "text": "external force",
+          "page": 26
+        },
+        {
+          "label": "ii",
+          "text": "a sum of the internal forces",
+          "page": 26
+        }
+      ],
+      "text": "The rate of change of total momentum of a system of many-particle systems is proportional to the ............... on the system. i. external force ii. a sum of the internal forces",
+      "solutionHint": {
+        "id": "hspta-u04-002",
+        "score": 0.977
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q12",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "This is due to.......",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Which Newton's law gives the above concept? State the law.",
+          "page": 26
+        },
+        {
+          "label": "c",
+          "text": "What is the net force acting on a book at rest on the table?",
+          "page": 26
+        }
+      ],
+      "text": "A man jumping out of a slow moving bus falls forward. a. This is due to....... b. Which Newton's law gives the above concept? State the law. c. What is the net force acting on a book at rest on the table?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q13",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 26,
+      "pageEnd": 26,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is meant by banking of roads?",
+          "page": 26
+        },
+        {
+          "label": "b",
+          "text": "Sketch the schematic diagram of a vehicle on a banked road with friction and mark the various forces.",
+          "page": 26
+        },
+        {
+          "label": "c",
+          "text": "Derive an expression for the maximum safe speed of a vehicle on a banked road with friction.",
+          "page": 26
+        }
+      ],
+      "text": "To reduce friction and accident by skidding the roads are banked at curves. a. What is meant by banking of roads? b. Sketch the schematic diagram of a vehicle on a banked road with friction and mark the various forces. c. Derive an expression for the maximum safe speed of a vehicle on a banked road with friction.",
+      "solutionHint": {
+        "id": "hspta-u04-057",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q14",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 27,
+      "pageEnd": 27,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Choose the correct statement.",
+          "page": 27
+        },
+        {
+          "label": "i",
+          "text": "The momentum of the gun is greater than that of the shot.",
+          "page": 27
+        },
+        {
+          "label": "ii",
+          "text": "The momentum acquired by the gun and shot have the same magnitude.",
+          "page": 27
+        },
+        {
+          "label": "iii",
+          "text": "Gun and shot acquire the same amount of kinetic energy.",
+          "page": 27
+        },
+        {
+          "label": "b",
+          "text": "A shell of mass 0.020 kg is fired by a gun of mass 100 kg. If the muzzle speed of the shell is 80 m/s, what is the recoil speed of the gun?",
+          "page": 27
+        }
+      ],
+      "text": "A gun moves backward when a shot is fired from it. a. Choose the correct statement. i. The momentum of the gun is greater than that of the shot. ii. The momentum acquired by the gun and shot have the same magnitude. iii. Gun and shot acquire the same amount of kinetic energy. b. A shell of mass 0.020 kg is fired by a gun of mass 100 kg. If the muzzle speed of the shell is 80 m/s, what is the recoil speed of the gun?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q15",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 27,
+      "pageEnd": 27,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the condition for the equilibrium of concurrent forces?",
+          "page": 27
+        },
+        {
+          "label": "b",
+          "text": "A mass of 6 kg is suspended by a rope of length 2m from the ceiling. A force of 50 N in the horizontal direction is applied at the midpoint P of the rope, as shown. What is the angle, the rope makes with the vertical in equilibrium? (Take g=10 ms 2 ). Neglect the mass of the rope.",
+          "page": 27
+        },
+        {
+          "label": "c",
+          "text": "What will be the angle made by the rope with the vertical if its length is doubled?",
+          "page": 27
+        }
+      ],
+      "text": "a. What is the condition for the equilibrium of concurrent forces? b. A mass of 6 kg is suspended by a rope of length 2m from the ceiling. A force of 50 N in the horizontal direction is applied at the midpoint P of the rope, as shown. What is the angle, the rope makes with the vertical in equilibrium? (Take g=10 ms 2 ). Neglect the mass of the rope. c. What will be the angle made by the rope with the vertical if its length is doubled?",
+      "solutionHint": {
+        "id": "hspta-u04-042",
+        "score": 0.643
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q16",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "1+2+3"
+      ],
+      "pageStart": 27,
+      "pageEnd": 28,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The law which relates the forces that two different bodies exert on each other is...........",
+          "page": 27
+        },
+        {
+          "label": "i",
+          "text": "Newton's first law",
+          "page": 27
+        },
+        {
+          "label": "ii",
+          "text": "Newton's second law",
+          "page": 27
+        },
+        {
+          "label": "iii",
+          "text": "Newton's third law",
+          "page": 27
+        },
+        {
+          "label": "iv",
+          "text": "Newton's law of cooling",
+          "page": 27
+        },
+        {
+          "label": "b",
+          "text": "'The man remains stationary'. Substantiate the statement based on the various forces acting on the man.",
+          "page": 28
+        },
+        {
+          "label": "c",
+          "text": "Explain, how the block moves even if the net force on the moving block is zero, though a net nonzero force is initially required.",
+          "page": 28
+        }
+      ],
+      "text": "A man pulls a rope of negligible mass attached to a block. The man wears shoes that does not slip on the floor. The block moves towards the stationary man. a) The law which relates the forces that two different bodies exert on each other is........... i) Newton's first law ii) Newton's second law iii) Newton's third law iv) Newton's law of cooling b) 'The man remains stationary'. Substantiate the statement based on the various forces acting on the man. c) Explain, how the block moves even if the net force on the moving block is zero, though a net nonzero force is initially required.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q17",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "4+1"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If the centripetal force is provided by the horizontal components of 'N' and 'F' arrive at an expression for maximum safe speed.",
+          "page": 28
+        },
+        {
+          "label": "b",
+          "text": "The optimum speed of a car on a banked road to avoid wear and tear on its tyres is given by ................ i. √Rgtanθ i. √Rgcotθ ii. √Rgsin θ iv. √Rgcosθ",
+          "page": 28
+        }
+      ],
+      "text": "The schematic diagram of the circular motion of a car on a banked road is shown in the figure. a. If the centripetal force is provided by the horizontal components of 'N' and 'F' arrive at an expression for maximum safe speed. b. The optimum speed of a car on a banked road to avoid wear and tear on its tyres is given by ................ i. √Rgtanθ i. √Rgcotθ ii. √Rgsin θ iv. √Rgcosθ",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q18",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "2",
+        "1"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive an expression for the maximum safe speed of the car.",
+          "page": 28
+        },
+        {
+          "label": "b",
+          "text": "Why do we give banking to curved roads?",
+          "page": 28
+        }
+      ],
+      "text": "A person drives a car along a circular track on a level ground. a) Derive an expression for the maximum safe speed of the car. b) Why do we give banking to curved roads?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q19",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name and state the law used to explain the above situation.",
+          "page": 28
+        },
+        {
+          "label": "b",
+          "text": "State the law of conservation of linear momentum and prove it on the basis of second law of motion.",
+          "page": 28
+        },
+        {
+          "label": "c",
+          "text": "State true or false. An iron ball and a wooden ball of the same radius are released from a height in vacuum; the iron ball will reach the ground first.",
+          "page": 28
+        }
+      ],
+      "text": "When a horse suddenly starts moving, the rider fails backward. a) Name and state the law used to explain the above situation. b) State the law of conservation of linear momentum and prove it on the basis of second law of motion. c) State true or false. An iron ball and a wooden ball of the same radius are released from a height in vacuum; the iron ball will reach the ground first.",
+      "solutionHint": {
+        "id": "hspta-u04-027",
+        "score": 0.547
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q20",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 28,
+      "pageEnd": 29,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Using the given graph, state whether the following statements are true or false.",
+          "page": 29
+        },
+        {
+          "label": "i",
+          "text": "The force acting on a body along AB is constant.",
+          "page": 29
+        },
+        {
+          "label": "ii",
+          "text": "The force acting on a body along CD is zero.",
+          "page": 29
+        },
+        {
+          "label": "b",
+          "text": "i) State the law of conservation of linear momentum.",
+          "page": 29
+        },
+        {
+          "label": "ii",
+          "text": "Find the region on the graph at which the body moves with constant momentum.",
+          "page": 29
+        },
+        {
+          "label": "iii",
+          "text": "Draw a momentum time graph for the given graph.",
+          "page": 29
+        }
+      ],
+      "text": "The given graph ABCD shows variation of force with time for a body placed on a smooth horizontal surface. a) Using the given graph, state whether the following statements are true or false. i) The force acting on a body along AB is constant. ii) The force acting on a body along CD is zero. b) i) State the law of conservation of linear momentum. ii) Find the region on the graph at which the body moves with constant momentum. iii) Draw a momentum time graph for the given graph.",
+      "solutionHint": {
+        "id": "hspta-u04-065",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q21",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 29,
+      "pageEnd": 29,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the following statements are True or False. Correct the statements if false.",
+          "page": 29
+        },
+        {
+          "label": "i",
+          "text": "A spring balance gives the mass of a body while a common balance gives its weight.",
+          "page": 29
+        },
+        {
+          "label": "ii",
+          "text": "If the same force is applied on two bodies of different masses for the same time, then the change in momentum of two bodies is the same.",
+          "page": 29
+        },
+        {
+          "label": "b",
+          "text": "State Newton's second law and arrive at the equation of force.",
+          "page": 29
+        },
+        {
+          "label": "c",
+          "text": "A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify.",
+          "page": 29
+        }
+      ],
+      "text": "a) State the following statements are True or False. Correct the statements if false. i. A spring balance gives the mass of a body while a common balance gives its weight. ii. If the same force is applied on two bodies of different masses for the same time, then the change in momentum of two bodies is the same. b) State Newton's second law and arrive at the equation of force. c) A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify.",
+      "solutionHint": {
+        "id": "hspta-u04-066",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q22",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 29,
+      "pageEnd": 29,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Give the significance of Newton's first law.",
+          "page": 29
+        },
+        {
+          "label": "b",
+          "text": "Action and reaction are equal and opposite, yet they do not cancel each other. Why?",
+          "page": 29
+        }
+      ],
+      "text": "Newton formulated the famous laws of motion. a) Give the significance of Newton's first law. b) Action and reaction are equal and opposite, yet they do not cancel each other. Why?",
+      "solutionHint": {
+        "id": "hspta-u04-053",
+        "score": 0.576
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q23",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "2+1+3"
+      ],
+      "pageStart": 29,
+      "pageEnd": 29,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Friction is a necessary evil. Explain.",
+          "page": 29
+        },
+        {
+          "label": "b",
+          "text": "What is meant by banking of roads?",
+          "page": 29
+        },
+        {
+          "label": "c",
+          "text": "Obtain an expression for maximum speed on a banked road without considering friction.",
+          "page": 29
+        }
+      ],
+      "text": "Friction is defined as the force which opposes the relative motion between two surfaces in contact. a) Friction is a necessary evil. Explain. b) What is meant by banking of roads? c) Obtain an expression for maximum speed on a banked road without considering friction.",
+      "solutionHint": {
+        "id": "hspta-u04-067",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q24",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 29,
+      "pageEnd": 29,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State Newton's second law of motion.",
+          "page": 29
+        },
+        {
+          "label": "b",
+          "text": "Using the above law, explain:",
+          "page": 29
+        },
+        {
+          "label": "i",
+          "text": "Impulse - momentum principle",
+          "page": 29
+        },
+        {
+          "label": "ii",
+          "text": "Law of conservation of linear momentum",
+          "page": 29
+        },
+        {
+          "label": "c",
+          "text": "A circular racetrack of radius 300 m is banked at an angle of 15 0 . The coefficient of friction between the wheels of a race car and the road is 0.2. Find:",
+          "page": 29
+        },
+        {
+          "label": "i",
+          "text": "The optimum speed of the race car to avoid wear and tear on its tyres.",
+          "page": 29
+        },
+        {
+          "label": "ii",
+          "text": "Maximum permissible speed to avoid slipping.",
+          "page": 29
+        }
+      ],
+      "text": "We are familiar with Newton's laws of motion. a) State Newton's second law of motion. b) Using the above law, explain: i. Impulse - momentum principle ii. Law of conservation of linear momentum c) A circular racetrack of radius 300 m is banked at an angle of 15 0 . The coefficient of friction between the wheels of a race car and the road is 0.2. Find: i. The optimum speed of the race car to avoid wear and tear on its tyres. ii. Maximum permissible speed to avoid slipping.",
+      "solutionHint": {
+        "id": "hspta-u04-068",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q25",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+3+2"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What do you call this type of construction of tracks?",
+          "page": 30
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression for the maximum permissible speed considering the force of friction.",
+          "page": 30
+        },
+        {
+          "label": "c",
+          "text": "Calculate the permissible speed of the car if the coefficient of friction is 0.2.",
+          "page": 30
+        }
+      ],
+      "text": "A circular track of radius 400m is kept with outer edge raised to make 5 degrees with the horizontal. a) What do you call this type of construction of tracks? b) Obtain an expression for the maximum permissible speed considering the force of friction. c) Calculate the permissible speed of the car if the coefficient of friction is 0.2.",
+      "solutionHint": {
+        "id": "hspta-u04-069",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q26",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following.",
+      "solutionHint": {
+        "id": "hspta-u04-028",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q27",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the law that helps to measure force.",
+          "page": 30
+        },
+        {
+          "label": "b",
+          "text": "Using the above law, deduce an expression for force.",
+          "page": 30
+        },
+        {
+          "label": "c",
+          "text": "A man jumping out of a moving bus falls with his head forward. What should he do in order to land safely.",
+          "page": 30
+        }
+      ],
+      "text": "According to Newton's law of motion, the force depends on the rate of change of momentum. a) Name the law that helps to measure force. b) Using the above law, deduce an expression for force. c) A man jumping out of a moving bus falls with his head forward. What should he do in order to land safely.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q28",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which force provides the necessary centric petal force for a car taking the circular track?",
+          "page": 30
+        },
+        {
+          "label": "b",
+          "text": "Name the process by which the outer side of a curved track is raised a little above the inner side.",
+          "page": 30
+        },
+        {
+          "label": "c",
+          "text": "Using the data provided in this case, determine the maximum permissible speed to avoid skidding (given μ s = 0.25 ).",
+          "page": 30
+        }
+      ],
+      "text": "The outer side of a circular track of radius 200 m is raised to make an angle of 15 0 with the horizontal. a) Which force provides the necessary centric petal force for a car taking the circular track? b) Name the process by which the outer side of a curved track is raised a little above the inner side. c) Using the data provided in this case, determine the maximum permissible speed to avoid skidding (given μ s = 0.25 ).",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q29",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Action and reaction are equal and opposite. Yet they do not cancel each other.",
+          "page": 30
+        },
+        {
+          "label": "b",
+          "text": "A cricketer moves his hands backwards while holding a catch.",
+          "page": 30
+        }
+      ],
+      "text": "Write the reason for the following: a) Action and reaction are equal and opposite. Yet they do not cancel each other. b) A cricketer moves his hands backwards while holding a catch.",
+      "solutionHint": {
+        "id": "hspta-u04-053",
+        "score": 0.554
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q30",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State whether the force is external or internal? Justify your answer.",
+          "page": 30
+        },
+        {
+          "label": "b",
+          "text": "What happens to the linear momentum when the force is absent?",
+          "page": 30
+        },
+        {
+          "label": "c",
+          "text": "The motion of a particle of mass m is described y = ut + 1 2 gt 2 . find the force acting on the particle.",
+          "page": 30
+        },
+        {
+          "label": "d",
+          "text": "Why is it more difficult to rotate a stone by tying it to a longer string than a shorter string?",
+          "page": 30
+        }
+      ],
+      "text": "According to Newton's law of motion, the force depends on the rate of change of momentum. a) State whether the force is external or internal? Justify your answer. b) What happens to the linear momentum when the force is absent? c) The motion of a particle of mass m is described y = ut + 1 2 gt 2 . find the force acting on the particle. d) Why is it more difficult to rotate a stone by tying it to a longer string than a shorter string?",
+      "solutionHint": {
+        "id": "hspta-u04-058",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q31",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A thief jumps from the top of a house with a box of weight 25kg.wt. on his head. What will be the weight of the box experienced by the thief during his downward fall? Justify your answer.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q32",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle behind it.",
+          "page": 31
+        },
+        {
+          "label": "b",
+          "text": "Prove the principle using Newton's second law of motion.",
+          "page": 31
+        }
+      ],
+      "text": "When a short is fired from a gun, the dun is moved in the backward direction. a) State the principle behind it. b) Prove the principle using Newton's second law of motion.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q33",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Friction is a force acting between two surfaces in contact; when there is a relative motion between them. Consider a car moving over a horizontal road. What will be the direction of frictional force acting between the road and tyre?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q34",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A stone breaks the window glass into pieces while a bullet almost pierces through the same. Give reason.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q35",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Sketch the schematic diagram of a vehicle on a banked road and mark the various forces acting on it.",
+          "page": 31
+        },
+        {
+          "label": "b",
+          "text": "Give the expression for the maximum allowed speed of a vehicle on a banked road with friction.",
+          "page": 31
+        }
+      ],
+      "text": "Banking of road helps to increase the centripetal force and there by increases the limit of maximum speed of a vehicle with it can take the curve. a) Sketch the schematic diagram of a vehicle on a banked road and mark the various forces acting on it. b) Give the expression for the maximum allowed speed of a vehicle on a banked road with friction.",
+      "solutionHint": {
+        "id": "apt-u04-q21",
+        "score": 0.551
+      }
+    },
+    {
+      "id": "aneesh-u04-ch05-q36",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 36,
+      "qLabel": "36",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The force is increased steadily?",
+          "page": 31
+        },
+        {
+          "label": "b",
+          "text": "The force is increased suddenly?",
+          "page": 31
+        }
+      ],
+      "text": "A block of mass 'M' is suspended by a light cord 'C' from the ceiling and another strong cord 'D' is attached to the bottom of the block as shown. The cord 'D' is pulled by a force 'F'. Which of these cords will break, if a) The force is increased steadily? b) The force is increased suddenly?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q37",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 37,
+      "qLabel": "37",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive an expression for the safe speed with which a car can negotiate a banked road by taking into account the friction between the tyres and the road.",
+          "page": 31
+        },
+        {
+          "label": "b",
+          "text": "A machine gun fires bullets of mass 40 g each with a speed of 1200 ms -1 . The person can hold the gun with a maximum force of 144 N. What is the maximum number of bullets that can be fired per second from the gun?",
+          "page": 31
+        }
+      ],
+      "text": "Raising the outer edge of a curved road a little above the inner edge is called banking of curves. a) Derive an expression for the safe speed with which a car can negotiate a banked road by taking into account the friction between the tyres and the road. b) A machine gun fires bullets of mass 40 g each with a speed of 1200 ms -1 . The person can hold the gun with a maximum force of 144 N. What is the maximum number of bullets that can be fired per second from the gun?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q38",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 38,
+      "qLabel": "38",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 32,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle/law involved in this.",
+          "page": 32
+        },
+        {
+          "label": "b",
+          "text": "A horse cannot pull a cart and run in empty space. Why?",
+          "page": 32
+        },
+        {
+          "label": "c",
+          "text": "With the help of a free body diagram represent the various forces acting on a vehicle moving on a banked road. Neglecting frictional force obtain the expression for the maximum safe speed of the vehicle on the banked road.",
+          "page": 32
+        }
+      ],
+      "text": "A man is standing at the centre of a large flat slab of ice. He can get himself to the edge of the slab by spitting or blowing air in the forward direction (assuming the ice to be frictionless) a) Name the principle/law involved in this. b) A horse cannot pull a cart and run in empty space. Why? c) With the help of a free body diagram represent the various forces acting on a vehicle moving on a banked road. Neglecting frictional force obtain the expression for the maximum safe speed of the vehicle on the banked road.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q39",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 39,
+      "qLabel": "39",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 32,
+      "pageEnd": 32,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Will the passenger experience decease or an increase in his weight. Explain?",
+          "page": 32
+        },
+        {
+          "label": "b",
+          "text": "What will be the effect if the cable is cut and the lift falls freely?",
+          "page": 32
+        }
+      ],
+      "text": "A passenger of mass 30 kg is standing in a lift which is moving vertically downwards with an acceleration of 1.8 m/s 2. a) Will the passenger experience decease or an increase in his weight. Explain? b) What will be the effect if the cable is cut and the lift falls freely?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q40",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 40,
+      "qLabel": "40",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 32,
+      "pageEnd": 32,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why can't a horse pull a cart in empty space?",
+          "page": 32
+        },
+        {
+          "label": "b",
+          "text": "Why are passengers thrown forward when a speeding bus stops suddenly?",
+          "page": 32
+        }
+      ],
+      "text": "There are different types of forces in nature. We learnt their effects and applications. Give the exact reasons for the following. a) Why can't a horse pull a cart in empty space? b) Why are passengers thrown forward when a speeding bus stops suddenly?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u04-ch05-q41",
+      "source": "aneesh",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 41,
+      "qLabel": "41",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 32,
+      "pageEnd": 32,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What will happen to the weight of the child if?",
+          "page": 32
+        },
+        {
+          "label": "i",
+          "text": "The lift moves up with a constant speed?",
+          "page": 32
+        },
+        {
+          "label": "ii",
+          "text": "The lift moves up with a constant acceleration?",
+          "page": 32
+        },
+        {
+          "label": "b",
+          "text": "Write down expressions for the apparent weight felt by the child when the lift is: i. Ascending. ii. Descending with a uniform acceleration.",
+          "page": 32
+        },
+        {
+          "label": "c",
+          "text": "If the child weighs 20kg and if the lift is moving down with a uniform acceleration of 5ms -2 , what will be the apparent weight of the child? (g = 10ms -2 ).",
+          "page": 32
+        }
+      ],
+      "text": "A child is sitting inside a lift in a multi- storeyed building. a) What will happen to the weight of the child if? i. The lift moves up with a constant speed? ii. The lift moves up with a constant acceleration? b) Write down expressions for the apparent weight felt by the child when the lift is: i. Ascending. ii. Descending with a uniform acceleration. c) If the child weighs 20kg and if the lift is moving down with a uniform acceleration of 5ms -2 , what will be the apparent weight of the child? (g = 10ms -2 ).",
+      "solutionHint": null
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u04-ch05-q1",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "2",
+        "1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive an expression for the maximum safe speed of the car.",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "Why do we give banking to curved roads?",
+          "page": 11
+        }
+      ],
+      "text": "A person drives a car along a circular track on a level ground. a) Derive an expression for the maximum safe speed of the car. b) Why do we give banking to curved roads?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q18",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q2",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name and state the law used to explain the above situation.",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "State the law of conservation of linear momentum and prove it on the basis of second law of motion.",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "State true or false. An iron ball and a wooden ball of the same radius are released from a height in vacuum; the iron ball will reach the ground first.",
+          "page": 11
+        }
+      ],
+      "text": "When a horse suddenly starts moving, the rider fails backward. a) Name and state the law used to explain the above situation. b) State the law of conservation of linear momentum and prove it on the basis of second law of motion. c) State true or false. An iron ball and a wooden ball of the same radius are released from a height in vacuum; the iron ball will reach the ground first.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q19",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q3",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+3+2"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What do you call this type of construction of tracks?",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression for the maximum permissible speed considering the force of friction.",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "Calculate the permissible speed of the car if the coefficient of friction is 0.2.",
+          "page": 11
+        }
+      ],
+      "text": "A circular track of radius 400m is kept with outer edge raised to make 5 degrees with the horizontal. a) What do you call this type of construction of tracks? b) Obtain an expression for the maximum permissible speed considering the force of friction. c) Calculate the permissible speed of the car if the coefficient of friction is 0.2.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q4",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 12,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Using the given graph, state whether the following statements are true or false.",
+          "page": 12
+        },
+        {
+          "label": "i",
+          "text": "The force acting on a body along AB is constant.",
+          "page": 12
+        },
+        {
+          "label": "ii",
+          "text": "The force acting on a body along CD is zero.",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "i) State the law of conservation of linear momentum.",
+          "page": 12
+        },
+        {
+          "label": "iii",
+          "text": "Find the region on the graph at which the body moves with constant momentum.",
+          "page": 12
+        },
+        {
+          "label": "iv",
+          "text": "Draw a momentum time graph for the given graph.",
+          "page": 12
+        }
+      ],
+      "text": "The given graph ABCD shows variation of force with time for a body placed on a smooth horizontal surface. a) Using the given graph, state whether the following statements are true or false. i) The force acting on a body along AB is constant. ii) The force acting on a body along CD is zero. b) i) State the law of conservation of linear momentum. iii) Find the region on the graph at which the body moves with constant momentum. iv) Draw a momentum time graph for the given graph.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q20",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q5",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the following statements are True or False. Correct the statements if false.",
+          "page": 12
+        },
+        {
+          "label": "i",
+          "text": "A spring balance gives the mass of a body while a common balance gives its weight.",
+          "page": 12
+        },
+        {
+          "label": "ii",
+          "text": "If the same force is applied on two bodies of different masses for the same time, then the change in momentum of two bodies is the same.",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "State Newton's second law and arrive at the equation of force.",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify.",
+          "page": 12
+        }
+      ],
+      "text": "a) State the following statements are True or False. Correct the statements if false. i. A spring balance gives the mass of a body while a common balance gives its weight. ii. If the same force is applied on two bodies of different masses for the same time, then the change in momentum of two bodies is the same. b) State Newton's second law and arrive at the equation of force. c) A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q21",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q6",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Give the significance of Newton's first law.",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "Action and reaction are equal and opposite, yet they do not cancel each other. Why?",
+          "page": 12
+        }
+      ],
+      "text": "Newton formulated the famous laws of motion. a) Give the significance of Newton's first law. b) Action and reaction are equal and opposite, yet they do not cancel each other. Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q22",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q7",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "2+1+3"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Friction is a necessary evil. Explain.",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "What is meant by banking of roads?",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "Obtain an expression for maximum speed on a banked road without considering friction.",
+          "page": 12
+        }
+      ],
+      "text": "Friction is defined as the force which opposes the relative motion between two surfaces in contact. a) Friction is a necessary evil. Explain. b) What is meant by banking of roads? c) Obtain an expression for maximum speed on a banked road without considering friction.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q8",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State Newton's second law of motion.",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "Using the above law, explain:",
+          "page": 12
+        },
+        {
+          "label": "i",
+          "text": "Impulse - momentum principle",
+          "page": 12
+        },
+        {
+          "label": "ii",
+          "text": "Law of conservation of linear momentum",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "A circular racetrack of radius 300 m is banked at an angle of 150. The coefficient of friction between the wheels of a race car and the road is 0.2. Find:",
+          "page": 12
+        },
+        {
+          "label": "i",
+          "text": "The optimum speed of the race car to avoid wear and tear on its tyres.",
+          "page": 12
+        },
+        {
+          "label": "ii",
+          "text": "Maximum permissible speed to avoid slipping.",
+          "page": 12
+        }
+      ],
+      "text": "We are familiar with Newton's laws of motion. a) State Newton's second law of motion. b) Using the above law, explain: i. Impulse - momentum principle ii. Law of conservation of linear momentum c) A circular racetrack of radius 300 m is banked at an angle of 150. The coefficient of friction between the wheels of a race car and the road is 0.2. Find: i. The optimum speed of the race car to avoid wear and tear on its tyres. ii. Maximum permissible speed to avoid slipping.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q24",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q9",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following. Sl No A B 1 Newton's first law Change in momentum 2 Conservation of linear momentum Action ↔ reaction 3 Newton's third law Law of inertia 4 Impulse Momentum before collision= Momentum after collision",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u04-ch05-q10A",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10A",
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 12,
+      "pageEnd": 13,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the law that helps to measure force.",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "Using the above law, deduce an expression for force.",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "A man jumping out of a moving bus falls with his head forward. What should he do in order to land safely.",
+          "page": 13
+        }
+      ],
+      "text": "According to Newton's law of motion the force depends on the rate of change of momentum. a) Name the law that helps to measure force. b) Using the above law, deduce an expression for force. c) A man jumping out of a moving bus falls with his head forward. What should he do in order to land safely.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q27",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q10B",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10B",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which force provides the necessary centric petal force for a car taking the circular track?",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "Name the process by which the outer side of a curved track is raised a little above the inner side.",
+          "page": 13
+        },
+        {
+          "label": "c",
+          "text": "Using the data provided in this case determine the maximum permissible speed to avoid skidding (given μ s = 0.25 ).",
+          "page": 13
+        }
+      ],
+      "text": "The outer side of a circular track of radius 200 m is raised to make an angle of 150 with the horizontal. a) Which force provides the necessary centric petal force for a car taking the circular track? b) Name the process by which the outer side of a curved track is raised a little above the inner side. c) Using the data provided in this case determine the maximum permissible speed to avoid skidding (given μ s = 0.25 ).",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q28",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q11",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Action and reaction are equal and opposite. Yet they do not cancel each other.",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "A cricketer moves his hands backwards while holding a catch.",
+          "page": 13
+        }
+      ],
+      "text": "Write the reason for the following: a) Action and reaction are equal and opposite. Yet they do not cancel each other. b) A cricketer moves his hands backwards while holding a catch.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q29",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q12",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State whether the force is external or internal? Justify your answer.",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "What happens to the linear momentum when the force is absent?",
+          "page": 13
+        },
+        {
+          "label": "c",
+          "text": "The motion of a particle of mass m is described y = 2 1 2 ut gt + . find the force acting on the particle.",
+          "page": 13
+        },
+        {
+          "label": "d",
+          "text": "Why is it more difficult to rotate a stone by tying it to a longer string than a shorter string?",
+          "page": 13
+        }
+      ],
+      "text": "According to Newton's law of motion, the force depends on the rate of change of momentum. a) State whether the force is external or internal? Justify your answer. b) What happens to the linear momentum when the force is absent? c) The motion of a particle of mass m is described y = 2 1 2 ut gt + . find the force acting on the particle. d) Why is it more difficult to rotate a stone by tying it to a longer string than a shorter string?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q30",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q13",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A thief jumps from the top of a house with a box of weight 25kg.wt. on his head. What will be the weight of the box experienced by the thief during his downward fall? Justify your answer.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q31",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q14",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle behind it.",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "Prove the principle using Newton's second law of motion.",
+          "page": 13
+        }
+      ],
+      "text": "When a short is fired from a gun, the dun is moved in the backward direction. a) State the principle behind it. b) Prove the principle using Newton's second law of motion.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q32",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q15",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Friction is a force acting between two surfaces in contact; when there is a relative motion between them. Consider a car moving over a horizontal road. What will be the direction of frictional force acting between the road and tyre?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q33",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q16",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A stone breaks the window glass into pieces while a bullet almost pierces through the same. Give reason.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q34",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q17",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Sketch the schematic diagram of a vehicle on a banked road and mark the various forces acting on it.",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "Give the expression for the maximum allowed speed of a vehicle on a banked road with friction.",
+          "page": 13
+        }
+      ],
+      "text": "Banking of road helps to increase the centripetal force and there by increases the limit of maximum speed of a vehicle w2ith it can take the curve. a) Sketch the schematic diagram of a vehicle on a banked road and mark the various forces acting on it. b) Give the expression for the maximum allowed speed of a vehicle on a banked road with friction.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q35",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q18",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The force is increased steadily?",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "The force is increased suddenly?",
+          "page": 13
+        }
+      ],
+      "text": "A block of mass 'M' is suspended by a light cord 'C' from the ceiling and another strong cord 'D' is attached to the bottom of the block as shown. The cord 'D' is pulled by a force 'F'. Which of these cords will break, if a) The force is increased steadily? b) The force is increased suddenly?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q36",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q19",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 13,
+      "pageEnd": 14,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive an expression for the safe speed with which a car can negotiate a banked road by taking into account the friction between the tyres and the road.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "A machine gun fires bullets of mass 40 g each with a speed of 1200 ms-1. The person can hold the gun with a maximum force of 144 N. What is the maximum number of bullets that can be fired per second from the gun?",
+          "page": 14
+        }
+      ],
+      "text": "Raising the outer edge of a curved road a little above the inner edge is called banking of curves. a) Derive an expression for the safe speed with which a car can negotiate a banked road by taking into account the friction between the tyres and the road. b) A machine gun fires bullets of mass 40 g each with a speed of 1200 ms-1. The person can hold the gun with a maximum force of 144 N. What is the maximum number of bullets that can be fired per second from the gun?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q37",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q20",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle/law involved in this.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "A horse cannot pull a cart and run in empty space. Why?",
+          "page": 14
+        },
+        {
+          "label": "c",
+          "text": "With the help of a free body diagram represent the various forces acting on a vehicle moving on a banked road. Neglecting frictional force obtain the expression for the maximum safe speed of the vehicle on the banked road.",
+          "page": 14
+        }
+      ],
+      "text": "A man is standing at the centre of a large flat slab of ice. He can get himself to the edge of the slab by spitting or blowing air in the forward direction (assuming the ice to be frictionless) a) Name the principle/law involved in this. b) A horse cannot pull a cart and run in empty space. Why? c) With the help of a free body diagram represent the various forces acting on a vehicle moving on a banked road. Neglecting frictional force obtain the expression for the maximum safe speed of the vehicle on the banked road.",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q38",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q21",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Will the passenger experience decease or an increase in his weight/ Explain?",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "What will be the effect if the cable is cut and the lift falls freely?",
+          "page": 14
+        }
+      ],
+      "text": "A passenger of mass 30 kg is standing in a lift which is moving vertically downwards with an acceleration of 1.8 m/s2 a) Will the passenger experience decease or an increase in his weight/ Explain? b) What will be the effect if the cable is cut and the lift falls freely?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q39",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q22",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why can't a horse pull a cart in empty space?",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "Why are passengers thrown forward when a speeding bus stops suddenly?",
+          "page": 14
+        }
+      ],
+      "text": "There are different types of forces in nature. We learnt their effects and applications. Give the exact reasons for the following. a) Why can't a horse pull a cart in empty space? b) Why are passengers thrown forward when a speeding bus stops suddenly?",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q40",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u04-ch05-q23",
+      "source": "saju",
+      "unit": 4,
+      "pre2023Chapter": 5,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What will happen to the weight of the child if?",
+          "page": 14
+        },
+        {
+          "label": "i",
+          "text": "The lift moves up with a constant speed?",
+          "page": 14
+        },
+        {
+          "label": "ii",
+          "text": "The lift moves up with a constant acceleration?",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "Write down expressions for the apparent weight felt by the child when the lift is:",
+          "page": 14
+        },
+        {
+          "label": "i",
+          "text": "ascending.",
+          "page": 14
+        },
+        {
+          "label": "ii",
+          "text": "Descending with a uniform acceleration. c)If the child weighs 20kg and if the lift is moving down with a uniform acceleration of 5ms -2, what will be the apparent weight of the child? (g = 10ms-2).",
+          "page": 14
+        }
+      ],
+      "text": "A child is sitting inside a lift in a multi- storeyed building. a) What will happen to the weight of the child if? i. The lift moves up with a constant speed? ii. The lift moves up with a constant acceleration? b) Write down expressions for the apparent weight felt by the child when the lift is: i. ascending. ii. Descending with a uniform acceleration. c)If the child weighs 20kg and if the lift is moving down with a uniform acceleration of 5ms -2, what will be the apparent weight of the child? (g = 10ms-2).",
+      "aneeshMatch": {
+        "id": "aneesh-u04-ch05-q41",
+        "score": 1.0
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "10_kamil_ch04.pdf",
+    "pyqStartPage": 6,
+    "pyq": [
+      {
+        "id": "kamil-u04-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Newton's first law of motion describes the ........... (a) energy (b) work (c) inertia (d) momentum 1",
+        "solutionHint": {
+          "id": "hspta-u04-001",
+          "score": 0.776
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "State the law of conservation of linear momentum. 2",
+        "solutionHint": {
+          "id": "hspta-u04-024",
+          "score": 0.98
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 3,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) c) Circular motion of a car on a banked road is shown in figure Write the name of forces A, B, C, D in the figure. Write the equation which equate forces on the car along horizontal and vertical direction. State the law of static friction. 2 2 1",
+        "solutionHint": {
+          "id": "hspta-u04-061",
+          "score": 0.829
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Using Newton's second law of motion , derive the equation F = ma 2",
+        "solutionHint": {
+          "id": "hspta-u04-025",
+          "score": 0.984
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 5,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) c) A vehicle of mass 'm' is moving on a banked road of radius 'r' What are the various forces acting on the vehicle Obtain an expression for the maximum safe speed of the vehicle on a banked road A circular road of radius 300 m is banked at an angle 150. If the coefficient of friction between the road and the tyre is 0.2, what is the optimum speed of the car? ( g= 9.8 m/s2) 1 3 1",
+        "solutionHint": {
+          "id": "hspta-u04-062",
+          "score": 0.912
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 6,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Momentum is a -----------quantity. (vector/scalar) 1",
+        "solutionHint": {
+          "id": "apt-u04-q22",
+          "score": 0.905
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 7,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "State Newton's second law of motion and write the equation of force. 1",
+        "solutionHint": {
+          "id": "apt-u04-q23",
+          "score": 0.914
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 8,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "State the law of static friction. 1",
+        "solutionHint": {
+          "id": "apt-u04-q24",
+          "score": 0.85
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 9,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 7,
+        "text": "a) b) A person firing a bullet from a gun experiences a backward jerk : Write the principle behind this. A bullet of mass 15 g fired with a 0.5 1.5 velocity of 100 ms -1 from a gun of mass 2 kg. Find the recoil speed of gun.",
+        "solutionHint": {
+          "id": "apt-u04-q19",
+          "score": 0.931
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 10,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) c) A child of mass 30 kg is standing inside a lift. What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration ? Write an expression for the apparent weight of the child. Find the apparent weight of the child if the lift is moving down with constant acceleration of 5 ms -2 . 1 1 2",
+        "solutionHint": {
+          "id": "apt-u04-q20",
+          "score": 0.919
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 11,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. Draw the schematic diagram of a vehicle on a banked road and mark the various forces acting on it. Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force 2 3",
+        "solutionHint": {
+          "id": "apt-u04-q21",
+          "score": 0.946
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 12,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "When a bus suddenly moves forward, a passenger gets thrown backward with a jerk. Name the law used to explain the above situation 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u04-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 13,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Show that impulse is equal to change in momentum 2",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u04-pyq-q14-14",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 14,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "A mass rests on a horizontal plane . The plane is gradually inclined with the horizontal until the mass just begins to slide. Find an equation of static friction(µs) between the block and the surface 3",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u04-pyq-q15-15",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 15,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "----------------is the measure of inertia. 2",
+        "solutionHint": {
+          "id": "hspta-u04-019",
+          "score": 0.962
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q16-16",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 16,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) While firing a bullet the gun recoils. Which conservation law helps you to explain this phenomenon ? \"In the firing process, the speed of the gun is very low compared to the speed of bullet\". Substantiate the above statement mathematically. 1 2",
+        "solutionHint": {
+          "id": "apt-u04-q09",
+          "score": 0.879
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q17-17",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 17,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Obtain an expression for maximum safe speed for a vehicle in the banked road. (Without considering friction) 2",
+        "solutionHint": {
+          "id": "apt-u04-q12",
+          "score": 0.725
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q18-18",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 18,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "State Newton's second law of motion and show F=ma",
+        "solutionHint": {
+          "id": "apt-u04-q03",
+          "score": 0.947
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q19-19",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 19,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) State and prove law of conservation 2 b) c) of linear momentum What is friction? Mention its different types At equilibrium the net force acting on the body is ................ 2 1",
+        "solutionHint": {
+          "id": "apt-u04-q04",
+          "score": 0.931
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q20-20",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 20,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) State Newton's second law of motion. Derive the equation of force using the above law. 1 2",
+        "solutionHint": {
+          "id": "apt-u04-q01",
+          "score": 0.956
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q21-21",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 21,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) c) A car is moving in a circular level road with uniform speed. Draw a diagram showing all forces acting on it. Obtain the equation for maximum velocity of the car. Comment on any method to increase the maximum safe velocity of car. 1.5 2.5 1",
+        "solutionHint": {
+          "id": "apt-u04-q02",
+          "score": 0.919
+        }
+      },
+      {
+        "id": "kamil-u04-pyq-q22-22",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 22,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "A graph is drawn with time along x axis and force along y axis. The area under the graph represents (a)Torque (b)impulse (c)momentum (d)couple 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u04-pyq-q23-23",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 4,
+        "number": 23,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) State newton's second law of motion and hence define 1N force. A lift is going up with an acceleration equal to 2g.A girl is inside the lift and her mass m.What will be the reaction of the floor on the girl ? 2 2",
+        "solutionHint": null
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u04-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "An object of mass 10 kg moving with a speed of 15 m/s hits the wall and comes to rest within a) 0.03 second b) 10 second . Calculate the impulse and average force acting on the object in both the cases. Ans) a) b)"
+      },
+      {
+        "id": "kamil-u04-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Consider a circular levelled road of radius 10 m having coefficient of static friction 0.81. Three cars (A, B and C) are travelling with speed 7 m/s 8 m/s and 10 m/s respectively. Which car will skid when it moves in the circular level road?(g =10 m/s2) Ans)"
+      },
+      {
+        "id": "kamil-u04-extra-q03-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 3,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "The outer side of a circular track of radius 200 m is raised to make an angle of 15 0 with the horizontal. a) Which force provides the necessary centripetal force for a car taking the circular track? b) Name the process by which the outer side of a curved track is raised a little above the inner side. c) Using the data provided in this case determine the maximum permissible speed to avoid skidding (given μs=0.25 ) Ans) a) b) c)"
+      },
+      {
+        "id": "kamil-u04-extra-q05-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 5,
+        "examTags": [
+          "March 2013"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Match the following. A B a Newton's first law Change in momentum b Conservation of linear momentum Action reaction pair B c Newton's third law Law of inertia d Impulse Momentum before collision= Momentum after collision Son) A B a b c d"
+      },
+      {
+        "id": "kamil-u04-extra-q06-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 6,
+        "examTags": [
+          "March 2015"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify."
+      },
+      {
+        "id": "kamil-u04-extra-q07-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 7,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A bike with a rider on it having a total mass of 63 kg brakes and reduces its velocity from"
+      },
+      {
+        "id": "kamil-u04-extra-q08-07",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 4,
+        "number": 8,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "5 m/s to 0 m/s in 3.0 second. What is the magnitude of the braking force?"
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u04-q01",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 1,
+      "examTags": [
+        "March 2025"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "qText": "(a)State Newton's second law of motion. (b)Derive the equation of force using the above law.",
+      "ansText": "Ans: (a)Newton's second law states that the rate of change of momentum of a body is directly proportional to the applied force and the change takes place in the direction of force. (b) F ∝ dP⃗ dt F ∝ d(mv)⃗⃗⃗⃗ dt F ∝m dv⃗ dt but a = dv⃗ dt F α ma F = kma if k=1, then F = ma"
+    },
+    {
+      "id": "apt-u04-q02",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 2,
+      "examTags": [
+        "March 2025"
+      ],
+      "marks": [
+        "1.5+2.5+1"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "qText": "A car is moving in a circular level road with uniform speed. (a)Draw a diagram showing all forces acting on it. (b)Obtain the equation for maximum velocity of the car. (c)Comment on any method to increase the maximum safe velocity of car.",
+      "ansText": "Ans: a) b) The force of friction provides the necessary centripetal force . fs= mv2 R μsN= mv2 R μsmg= mv2 R v2 = μsRg vmax= √μsRg c) Any one method i)Banking of roads ii) Increase the radius of the circular path iii) Increase the co efficient of friction"
+    },
+    {
+      "id": "apt-u04-q03",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 3,
+      "examTags": [
+        "March 2024"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "qText": "State Newton's 2nd law of motion and show F=ma.",
+      "ansText": "Ans : Refer Q 1."
+    },
+    {
+      "id": "apt-u04-q04",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 4,
+      "examTags": [
+        "March 2024"
+      ],
+      "marks": [
+        "2+2+1"
+      ],
+      "pageStart": 14,
+      "pageEnd": 15,
+      "qText": ".(a)State and prove the law of conservation of linear momentum. (b)What is friction? Mention its different types. (c)At equilibrium the net force acting on a body is ---------",
+      "ansText": "Ans: a) If there is no external force acting on a system of particles ,then their total momentum will remain constant. By Newton's second law, Fext= dP dt If Fext= 0 dP=0 ⸫ P = constant b)Friction is the force that opposes relative motion between two surfaces in contact. Types of friction -1) static friction 2) kinetic friction c) zero"
+    },
+    {
+      "id": "apt-u04-q05",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 5,
+      "examTags": [
+        "March 2024"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "qText": "The optimum speed of a car on a banked road to avoid wear and tear on its tyre is given by (a) √Rg tanθ (b)√Rg Cot θ (c) √Rg Sin θ (d) √Rg Cos θ",
+      "ansText": "Ans: a) √Rg tanθ"
+    },
+    {
+      "id": "apt-u04-q06",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "qText": ".A batsman hits back a ball straight into the direction of the bowler without changing its initial speed of 12 m/s. If the mass of the ball is 0.15kg, determine the impulse imparted to the ball.",
+      "ansText": "Ans: Impulse = change in momentum I = m(v - u) I = 0.15 x 12 - (0.15 x -12) = 3.6 Ns"
+    },
+    {
+      "id": "apt-u04-q07",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "qText": "Static friction opposes impending motion : (a)Write the mathematical equation connecting the limiting value of static friction with normal reaction. (b)Derive expression for maximum safe speed on a level road. (c)A cyclist speeding at 18 km/h on a level road takes a sharp circular turn of radius 3 m without reducing the speed.The coefficient of static friction between the tyre and the road is 0.1.Will the cyclist slip while taking the turn.Why ? SEP 2023",
+      "ansText": "Ans: a. Fs = μsN b. Refer Q 2 c. vmax= √μsRg vmax= √0.1x3 x 9.8 = √2.94 = 1.71m/s Vcycle= 18 km/hr. = 5 m/s > 1.71 The cyclists will slip while turning"
+    },
+    {
+      "id": "apt-u04-q08",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "qText": "---------- is the measure of inertia MARCH 2023",
+      "ansText": "Ans: Mass"
+    },
+    {
+      "id": "apt-u04-q09",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 9,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "qText": "While firing a bullet the gun recoils. (a)Which conservation law helps you to explain this phenomenon ? (b)\"In the firing process, the speed of the gun is very low compared to the speed of bullet\". Substantiate the above statement mathematically. MARCH 2023",
+      "ansText": "Ans : (a)Law of conservation of momentum. (b)Total momentum before firing = Total momentum after firing 0 = MV + mv V= -mv M M = mass of gun, m= mass of bullet V= velocity of gun. v = velocity of bullet V α 1 M M is very large . hence V is small"
+    },
+    {
+      "id": "apt-u04-q10",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 10,
+      "examTags": [],
+      "marks": [
+        "2+2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 16,
+      "qText": "(a)Sketch the schematic diagram of a vehicle on a banked road and mark various forces acting on it. (b)Obtain an expression for maximum safe speed for a vehicle in the banked road.(without considering friction) MARCH 2023",
+      "ansText": "Ans: a) b) mg= N Cosθ ----(1) mv2 R = N sin θ ---------(2) (2) / (1) mv2 R mg = Nsinθ Ncos θ V2 Rg= tan θ V= √Rgtan θ"
+    },
+    {
+      "id": "apt-u04-q11",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 11,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "qText": "State and prove Newton's second law of motion . OCT 2022",
+      "ansText": "Ans: Refer Q1"
+    },
+    {
+      "id": "apt-u04-q12",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 12,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 17,
+      "qText": "Derive the expression for maximum speed of a car on a banked road considering friction.(3) OCT 2022",
+      "ansText": "Ans : The vehicle is under the action of the following forces i) Its weight mg acting vertically downward ii) ii) the normal reaction N of the ground on the car acting aong the normal to the banked road. iii) the frictional force fs between the tyres and the road. The car does not have any vertical motion , therefore mg+ fssinθ= Ncos θ mg= Ncosθ-fssin θ mg= Ncosθ-μsNsinθ----(1) The forces Nsin θ and fscos θ together provide the necessary centripetal force mv2 R = Nsinθ+ fscos θ mv2 R = Nsinθ+ μsN cosθ ------(2) (2) (1) mv2 R mg= Nsin θ+ μsN cosθ Ncos θ-μsNsinθ V3 Rg= sinθ+ μs cos θ cos θ-μssinθ V2 Rg= tan θ+ μs 1 -μstan θ V2 = Rg(tanθ+μs) 1-μstanθ V = √ Rg(tanθ+μs) 1-μstan θ"
+    },
+    {
+      "id": "apt-u04-q13",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "qText": "The limiting value of static friction is JAN 2022 (i) proportional to area of contact (ii) inversely proportional to area of contact (iii) proportional to square of area of contact (iv) independent of area of contact Ans (iv) Independent of area of contact",
+      "ansText": ""
+    },
+    {
+      "id": "apt-u04-q14",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 14,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "qText": ".State Newton's second law of motion and derive the equation F = ma. JAN 2022 Ans -Refer Q1",
+      "ansText": ""
+    },
+    {
+      "id": "apt-u04-q15",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 15,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "qText": "The various forces acting on a car (P) on a banked road are shown in the figure. JAN 2022 (a) Name the forces labelled N and f. (b) The sum of the forces ----------- and ------------ provides the necessary centripetal force for the car. Ans a) N - Normal Reaction. f -force of friction b) N Sinθ and f Cosθ",
+      "ansText": ""
+    },
+    {
+      "id": "apt-u04-q16",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 16,
+      "examTags": [],
+      "marks": [
+        "4"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "qText": "(a)State Newton's third law of motion. (b) Two billiard balls each of mass 0.05 kg moving in opposite directions with speed 6 m/s collide and rebound with the same speed.What is the impulse imparted to each ball due to the other ? JAN 2022",
+      "ansText": "Ans: a) Newton's third law states that ,To every action there is an equal and opposite reaction. b) Impulse = change in momentum = mv - mu = m(v-u ) = 0.05 [ 6 - ( -6)] = 0.6 Ns"
+    },
+    {
+      "id": "apt-u04-q17",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 17,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "qText": ".A car of mass m is taking a circular turn of radius R on a horizontal road.The coefficient of static friction between the tyres and the road is μ (a)Derive an expression for the maximum possible safe speed of the car. (b)Let μ= 0.1 and R = 20m.If the car moves at a speed of 5 m/s, will the car slip while taking the turn ? JAN 2022",
+      "ansText": "Ans: a) Refer Q2 b) Vmax= √μRg Vmax= √0,1x 20 x 9.8 = 4.42m/s Since velocity of car = 5m/s > Vmax car will slip"
+    },
+    {
+      "id": "apt-u04-q18",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 18,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "qText": ".A light and a heavy body have equal momentum.Which one has greater kinetic energy ?",
+      "ansText": "Ans : lighter body JAN 2022"
+    },
+    {
+      "id": "apt-u04-q19",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 19,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 17,
+      "pageEnd": 18,
+      "qText": ".A person firing a bullet from a gun experiences a backward jerk : (a)Write the principle behind this. (b) A bullet of mass 15 g fired with a velocity of 100 m/s from a gun of mass 2 kg.Find the recoil speed of gun JUN 2022",
+      "ansText": "Ans: (a) Law of conservation of linear momentum Or Newton's third law (b) Recoil speed, |V| = mv M= 0.05 x100 2 = = 0.75m s"
+    },
+    {
+      "id": "apt-u04-q20",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 20,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "qText": "A child of mass 30 kg is standing inside a lift. (a)What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration ? (b)Write an expression for the apparent weight of the child. (c)Find the apparent weight of the child, if the lift is moving down with constant acceleration of 5 m/s2. ( 1 + 1 + 2 )",
+      "ansText": "Ans : JUNE 2022 a) apparent weight increases b) Apparent weight = mg +ma c) when the lift goes down with constant acceleration, Apparent weight = mg-ma = m (g-a) = 30 ( 9.8-5) = 144 N"
+    },
+    {
+      "id": "apt-u04-q21",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 21,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "qText": ".Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. (a)Draw the schematic diagram of a vehicle on a banked road and mark the various force acting on it. JUNE 2022 (b)Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force( 2 + 3)",
+      "ansText": "Ans: Refer Q12"
+    },
+    {
+      "id": "apt-u04-q22",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 22,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "qText": "Momentum is a -------------- quantity. (vector/scalar) SEPT 2021",
+      "ansText": "Ans: vector"
+    },
+    {
+      "id": "apt-u04-q23",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 23,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "qText": "23.State Newton's second law of motion and write the equation of force.(3) SEPT 2021",
+      "ansText": "Ans: Ref Q1"
+    },
+    {
+      "id": "apt-u04-q24",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 24,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "qText": "24.State the laws of static friction. SEPT 2021",
+      "ansText": "Ans: i).The limiting static friction is independent of the area of the surfaces in contact. ii).The limiting static friction fs is directly proportional to Normal reaction N. Fs = μsN"
+    },
+    {
+      "id": "apt-u04-q25",
+      "source": "apt_kozhikode",
+      "unit": 4,
+      "number": 25,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "qText": "Various forces acting on a car in circular motion through a banked road is shown. (a)Write the name of forces A and B. (b)A cyclist travelling on a level road takes a sharp circular turn of radius 3 m without reducing the speed. The co-efficient of static friction between the tyres and the roads is 0.1.Calculate the maximum permissible speed to avoid slipping. ( 2 + 3 = 5 ) SEP 2021",
+      "ansText": "Ans : (a) A . normal reaction (N) B - centripetal force or N sinθ + f Cosθ b) vmax= √μsRg = √0.1 x 3x9.8 = √2.94 = 1.715 m/s"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u04-001",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "Newton's first law of motion describes the.......................(Energy , Momentum , Inertia, work)",
+      "ansText": "Ans: Inertia."
+    },
+    {
+      "id": "hspta-u04-002",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "The rate of change of total momentum of a system of many-particles is proportional to the......................on the system. i. external force ii. a sum of the internal forces",
+      "ansText": "Ans:(i) external force."
+    },
+    {
+      "id": "hspta-u04-003",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 3,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "The optimum speed of a car on a banked road to avoid wear and tear on its tyres is given by ................ i. √ Rg tanθ ii. √ Rg cot θ iii. √ Rg sin θ iv. √ Rg cos θ",
+      "ansText": "Ans: (i) √ Rg tanθ"
+    },
+    {
+      "id": "hspta-u04-004",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "State true or false. An iron ball and a wooden ball of the same radius are released from a height in vacuum; the iron ball will reach the ground first.",
+      "ansText": "Ans: False."
+    },
+    {
+      "id": "hspta-u04-005",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "The mass of a body which is equal to the ratio of the force acting on a body to the acceleration produced in the body is (a) the gravitational mass (b) the electromagnetic mass (c) the internal mass (d) the inertial mass",
+      "ansText": "Ans:(d) the inertial mass."
+    },
+    {
+      "id": "hspta-u04-006",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "The force required to produce an acceleration of 2 m/s² on a mass of 2 kg is (a) 4 N (b) 10 N (c) 22 N (d) 18 N",
+      "ansText": "Ans:(a) 4N"
+    },
+    {
+      "id": "hspta-u04-007",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 55,
+      "qText": "A machine gun fires a bullet of mass 40 g with a velocity of 1200 ms-1. The man holding it can exert a maximum force of 144 N on the gun. How many bullets can he fire per second at the most? (a) one (b) four (c) two (d) three",
+      "ansText": "Ans:(d) three"
+    },
+    {
+      "id": "hspta-u04-008",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "A block of wood is placed on a surface. A force is applied parallel to the surface to move the body. The frictional force developed acts (a) normal to the surface upwards (b) normal to the surface downwards (c) along the direction of the applied force (d) opposite to the direction of the applied force",
+      "ansText": "Ans:(d) opposite to the direction of the applied force"
+    },
+    {
+      "id": "hspta-u04-009",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "A block of mass M is placed on a flat surface. A force is applied to move it parallel to the surface. The frictional force f developed is proportional to the (a) square of the mass of the body (b) mass of the body (c) reciprocal of the mass of the body (d) reciprocal of the square of the body",
+      "ansText": "Ans:(b) mass of the body"
+    },
+    {
+      "id": "hspta-u04-010",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "Two bodies of masses 4 kg and 5 kg are acted upon by the same force. If the acceleration of lighter body is 2 m/s², the acceleration of heavier body is (a) 1 m/s² (b) 1.2 m/s² (c) 1.6 m/s² (d) 1.8 m/s²",
+      "ansText": "Ans:(c) 1.6 m/s²"
+    },
+    {
+      "id": "hspta-u04-011",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "Newton's second law defines ------------------",
+      "ansText": "Ans: Force"
+    },
+    {
+      "id": "hspta-u04-012",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "A bullet of mass 25 g moving with a velocity of 200 cm/s is stopped within 5 cm of the target. The average resistance offered by the target is (a) 1 N (b) 2 N (c) 3 N (d) 4 N",
+      "ansText": "Ans:(a) 1N"
+    },
+    {
+      "id": "hspta-u04-013",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "A block is placed above a table. The frictional force acting on it is.... a) static friction. b) kinetic friction. c) Rolling friction. d)No friction.",
+      "ansText": "Ans: No friction"
+    },
+    {
+      "id": "hspta-u04-014",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "Rocket propulsion is based on the principle.........?",
+      "ansText": "Ans: Law of conservation of momentum."
+    },
+    {
+      "id": "hspta-u04-015",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "Maximum value of friction is called.......",
+      "ansText": "Ans: Limiting friction."
+    },
+    {
+      "id": "hspta-u04-016",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 16,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "The area under force time graph is.......",
+      "ansText": "Ans: Impulse or change in momentum"
+    },
+    {
+      "id": "hspta-u04-017",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 56,
+      "qText": "If two highly polished surfaces are placed in contact and tried to move one over the other. Does the friction........ (Increase/decrease)",
+      "ansText": "Ans: increase"
+    },
+    {
+      "id": "hspta-u04-018",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 57,
+      "qText": "What do you mean by Aristotle's fallacy? According to Aristotle an external force is required to keep a body in uniform motion.",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u04-019",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 57,
+      "qText": "_______ is the measure of inertia",
+      "ansText": "Ans: Mass"
+    },
+    {
+      "id": "hspta-u04-020",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 20,
+      "scoreSection": "One",
+      "page": 57,
+      "qText": "Newton's First law of motion is also called__________",
+      "ansText": "Ans: Law of Inertia"
+    },
+    {
+      "id": "hspta-u04-021",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 21,
+      "scoreSection": "One",
+      "page": 57,
+      "qText": "Mangos fall down from a tree when the branches are shaken , is an example for inertia of (Motion / Rest/Direction)",
+      "ansText": "Ans: Rest"
+    },
+    {
+      "id": "hspta-u04-022",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 22,
+      "scoreSection": "One",
+      "page": 57,
+      "qText": "State Newton's third law of motion",
+      "ansText": "Ans: Every action has an equal and opposite reaction"
+    },
+    {
+      "id": "hspta-u04-023",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 23,
+      "scoreSection": "One",
+      "page": 57,
+      "qText": "Newton's third law of motion is also called _______",
+      "ansText": "Ans: Law of action and reaction"
+    },
+    {
+      "id": "hspta-u04-024",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 57,
+      "qText": "State the law of conservation of Linear momentum",
+      "ansText": "Ans:The law of conservation of momentum states that \"The total momentum of an isolated system is conserved.\""
+    },
+    {
+      "id": "hspta-u04-025",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 57,
+      "qText": "Using Newton's second law of motion, derive the equation F = ma",
+      "ansText": "Ans:By Newton's second law, ⃗F=k d⃗P dt But ⃗P=m⃗v Therefore ⃗F=k d(m⃗v) dt ⃗F=k m d⃗v dt ⃗F=k m⃗a But k=1 Therefore ⃗F=m⃗a"
+    },
+    {
+      "id": "hspta-u04-026",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 57,
+      "qText": "A large force acting for a short interval of time is called impulsive force. (a)What is the SI unit of impulse ? (b)Two billiard balls each of mass 0.05 kg moving in opposite direction with speed 6 m/s collide and rebound with same speed. What is the impulse imparted to each ball due to other?",
+      "ansText": "Ans:(a)Ns or kg m/s. (b)Impulse = Change in momentum = 0.05 x (6-(-6))= 0.6 Ns."
+    },
+    {
+      "id": "hspta-u04-027",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 57,
+      "qText": "State the law of conservation of linear momentum and prove it on the basis of second law of motion.",
+      "ansText": "Ans:The law of conservation of momentum states that \"The total momentum of an isolated system is conserved.\" Consider two bodies A and B, with initial momenta PAand PB. And after collision the final momenta P'A and P'B respectively. By the Second Law which shows that the total final momentum of the isolated system equals its initial momentum."
+    },
+    {
+      "id": "hspta-u04-028",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 58,
+      "qText": "Match the following",
+      "ansText": "Ans: Sl.No A B 1 Newton's First law Law of inertia 2 Conservation of Linear momentum Momentum before collision = Momentum after collision 3 Newton's third law Action <-> Reaction 4 Impulse Change in momentum."
+    },
+    {
+      "id": "hspta-u04-029",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 58,
+      "qText": "A cricketer moves his hands backwards while holding a catch. Write the reason.",
+      "ansText": "Ans: To reduce the impact of momentum by increasing the time of contact."
+    },
+    {
+      "id": "hspta-u04-030",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 58,
+      "qText": "Friction is a necessary and evil, Justify.",
+      "ansText": "Ans: Frictional force causes a lot of losses in general upkeep and wear and tear of machinery. ... But almost all crucial tasks cannot be carried out without the presence of friction. Basic activities like walking and writing on a surface are possible due to friction. Hence it is considered as a necessary evil"
+    },
+    {
+      "id": "hspta-u04-031",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 58,
+      "qText": "Why long jump is done to loose land ?",
+      "ansText": "Ans: Athlete is made to land on the sand after long jump so as to increase the time of impact. This reduces the momentum and force by which he is landing on the ground. Thus, athlete is saved from getting injured."
+    },
+    {
+      "id": "hspta-u04-032",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "Brittle utensils are packed with straw or paper piece. Why?",
+      "ansText": "Ans: It is to increase the time, so that impulse can be minimised"
+    },
+    {
+      "id": "hspta-u04-033",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "The force acting on a particle with time is represented in the graph a. Area under this curve is called .............. b. Explain why easily breakable materials are wrapped in paper or straw pieces while packing ?",
+      "ansText": "Ans: a. Impulse b. In order to increase the time taken for change in momentum and hence decrease the impulsive force acting on it during a jerk."
+    },
+    {
+      "id": "hspta-u04-034",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "What are the ways to reduce friction between two surfaces?",
+      "ansText": "Ans: 1)Apply oil or lubricants. 2) Use ball bearings. 3) Streamlining"
+    },
+    {
+      "id": "hspta-u04-035",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "A man cycling towards east. The direction of friction acting on the front tyre is..... And that of rear wheel is........",
+      "ansText": "Ans: For front tyre friction is towards west. For rear tyre friction is towards east."
+    },
+    {
+      "id": "hspta-u04-036",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "Why train bogies are connected with buffers",
+      "ansText": "Ans: It is use to dump the unwanted vibration produce by running train. Its dump the vibration otherwise these vibration can damage train bogie. All the parts are made from iron , iron shape can be change by these powerful vibration and it will decrease the safety of train"
+    },
+    {
+      "id": "hspta-u04-037",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "Explain why a passenger standing in a moving bus tends to fall forward while the driver applies a sudden brake ?",
+      "ansText": "Ans: explanation based on Inertia of motion"
+    },
+    {
+      "id": "hspta-u04-038",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "A batsman hits back a ball straight in the direction of the bowler without changing its initial speed of 12m/s. a. Does it violate the conservation of momentum ? b. Calculate the impulse imparted to the ball and the force applied by the batsman , if the mass of ball is 0.15 kg and it is in contact with the bat for 1 ms",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u04-039",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "A man cycling towards east. The direction of friction acting on the front tyre is..... And that of rear wheel is........",
+      "ansText": "Ans: For front tyre friction is towards west. For rear tyre friction is towards east."
+    },
+    {
+      "id": "hspta-u04-040",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "Define 1N?",
+      "ansText": "Ans: It is the force acting on a mass of 1Kg produce an acceleration of 1m/s2."
+    },
+    {
+      "id": "hspta-u04-041",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 59,
+      "qText": "A shell at rest explodes into three equal masses. 2 fragment fly off at right angles to each other with a speed of 9 m/s and 12m/s ,calculate the Speed of third fragment",
+      "ansText": "Ans: Before explosion⃗ pi=0 After Explosion ⃗P=0 ⃗P1+⃗P2+⃗P3=0 ⃗P3=-(⃗P1+⃗P2) |⃗P3|=|⃗P1+⃗P2| mv3=√P1 2+P2 2 mv3=√(mv 1) 2+(mv2) 2 v3=√v1 2+v2 2 v3=√9 2+12 2 v3=√225 v3=15m/s"
+    },
+    {
+      "id": "hspta-u04-042",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 19,
+      "scoreSection": "Two",
+      "page": 60,
+      "qText": "See Fig. 5.8. A mass of 6 kg is suspended by a rope of length 2 m from the ceiling. A force of 50 N in the horizontal direction is applied at the midpoint P of the rope, as shown. What is the angle the rope makes with the vertical in equilibrium ? (Take g = 10 m s-2). Neglect the mass of the rope.",
+      "ansText": "Ans: Example 5.6 (NCERT Text book)"
+    },
+    {
+      "id": "hspta-u04-043",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 60,
+      "qText": "What do you mean by inertia?",
+      "ansText": "Ans: Inertia is the tendency of a body to continue in its state of rest or state of uniform motion along a straight line."
+    },
+    {
+      "id": "hspta-u04-044",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 21,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "State Law of Inertia",
+      "ansText": "Ans: Every body continues its state of rest or uniform motion along a straight line unless an external force is applied on it."
+    },
+    {
+      "id": "hspta-u04-045",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 22,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "A force is being applied on a body but it causes no acceleration. What possibilities may be considered to explain the observation?",
+      "ansText": "Ans: (1) If the force is deforming force then it does not produce acceleration. (2)If the force is internal force it cannot cause acceleration."
+    },
+    {
+      "id": "hspta-u04-046",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 23,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "If force is acting on a moving body perpendicular to the direction of motion, then what will be its effect on the speed and direction of the body?",
+      "ansText": "Ans: No change in speed, but there can be change in the direction of motion."
+    },
+    {
+      "id": "hspta-u04-047",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 24,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "The two ends of spring-balance are pulled each by a force of 10kg.wt. What will be the reading of the balance?",
+      "ansText": "Ans: The reading of the balance will be 10kgwt."
+    },
+    {
+      "id": "hspta-u04-048",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 25,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "Which are the three types of inertia?",
+      "ansText": "Ans: Inertia of rest, Inertia of motion, Inertia of direction"
+    },
+    {
+      "id": "hspta-u04-049",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 26,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "A passenger standing in a moving bus tends to fall forward, when the bus suddenly breaks. Explain why?",
+      "ansText": "Ans: Due to inertia of motion. When the speeding bus stops suddenly, lower part of the body in contact with the platform of bus comes to rest but the upper part of the body of the passengers tends to maintain its uniform motion. Hence the passengers are thrown forward. 26 A passenger standing in a bus tends to fall backward when the bus suddenly begins to move forward. Explain Why? Ans: Due to inertia of rest. When the bus suddenly begins to move forward, lower part of the body of the person moves forward but the upper part tends to maintain the same position. So the person tends to fall backward."
+    },
+    {
+      "id": "hspta-u04-050",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 27,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "An athlete runs over a certain distance before taking long jump. Why?",
+      "ansText": "Ans: An athlete runs over a certain distance before taking a long jump to gain inertia of motion. This enables the athlete to take a longer jump."
+    },
+    {
+      "id": "hspta-u04-051",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 28,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "The wheels of vehicles are provided with mudguards. Why?",
+      "ansText": "Ans: When the wheels of vehicle rotates at high speed, the mud sticking on it flies off tangentially due to inertia of direction. Hence mudguards are provided so that the mud will not get sprinkle over others."
+    },
+    {
+      "id": "hspta-u04-052",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 29,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "Dust is removed by beating the carpet. Explain.",
+      "ansText": "Ans: It is due to inertia of rest. When we beat the carpet it comes into to motion, but the dust particles continue the state of rest due to inertia of rest and get detached from the carpet."
+    },
+    {
+      "id": "hspta-u04-053",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 30,
+      "scoreSection": "Two",
+      "page": 61,
+      "qText": "Even though action and reaction are equal and opposite, they do not add up to zero. Why?",
+      "ansText": "Ans: Action and reaction do not balance each other because a force of action and reaction acts always on two different bodies."
+    },
+    {
+      "id": "hspta-u04-054",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 31,
+      "scoreSection": "Two",
+      "page": 62,
+      "qText": "Why does a swimmer push the water backwards?",
+      "ansText": "Ans: A swimmer pushes the water backwards because due to reaction of water he is able to swim in the forward direction"
+    },
+    {
+      "id": "hspta-u04-055",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 32,
+      "scoreSection": "Two",
+      "page": 62,
+      "qText": "What do you mean by concurrent forces?",
+      "ansText": "Ans: A number of forces acting at a single point are called concurrent forces."
+    },
+    {
+      "id": "hspta-u04-056",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 33,
+      "scoreSection": "Two",
+      "page": 62,
+      "qText": "Give the magnitude and direction of the net force acting on (a) A drop of rain falling down with constant speed. (b) A kite skill fully held stationary in the sky.",
+      "ansText": "Ans:(a)According to first law of motion F = 0 as a = 0 (particle moves with constant speed) (b)Since kite is stationary net force on the kite is also zero. 1 A light bullet is fired from a heavy gun. (a)Choose the correct (i) Speed of the gun and the bullet are equal. (ii)Momenta of the bullet and gun are equal in magnitude and opposite direction. (iii)Momenta of the bullet and gun are equal in magnitude and in the same direction. (iv)Velocity of gun and bullet are equal. (b)By using a suitable conservation law in Physics prove your above answer. Ans: (a) (ii)Momenta of the bullet and gun are equal in magnitude and opposite direction. (b) By the conservation of linear momentum, Momentum after firing = Momentum before firing MV +mv =0 MV = -mv That is the Momenta of the bullet and gun are equal in magnitude and opposite direction. 2 A gun moves backward when a shot is fired from it. (a) Choose the correct statement. (i)The momentum of the gun is greater than that of the shot. (ii)The momentum acquired by the gun and shot have the same magnitude. (iii)Gun and shot acquire the same amount of kinetic energy. (b)A shell of mass 0.020 kg is fired by a gun of mass 100 kg. If the muzzle speed of the shell is 80 m/s, what is the recoil speed of the gun? Ans:(a)(ii) The momentum acquired by the gun and shot have the same magnitude. (b) Recoil speed of the gun , V=-mv M 3 A person drives a car along a circular track on a level ground. (a)Derive an expression for the maximum safe speed of the car. (b) Why do we give banking to curved roads? Ans: (a) From the Diagram, to avoid skidding of the car, the maximum force of friction must be equal to or greater than centripetal force. ie μSN≥FC But N=mg and FC=mv 2 r Therefore μSmg≥mv 2 r v 2≤μsr g Thus the maximum safe speed is v=√μSr g (b)To avoid the risk of skidding as well as to reduce the wear and tear of the car tyres. 4 A machine gun fires bullets of mass 40 g each with a speed of 1200 ms -1.The person can hold the gun with a maximum force of 144 N. What is the maximum number of bullets that can be fired per second from the gun? Ans: By Newton's second law of motion F=dp dt =n(mv) dt Where 'n' is the number of bullets per second. Therefore 144=n(40 x10 -3x 1200) 1 n=144 48 =3 bullets. 5 A ball of mass 50g is moving with a velocity 20 m/s hit on a wall and bounce back with same speed. The time of contact between ball and wall is 0.1sec. Find the force due to hitting? F= m(v-u)/t F=m(v-u) t F=0.05(20--20) 0.1 F=0.05(40) 0.1 F=20N"
+    },
+    {
+      "id": "hspta-u04-057",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 1,
+      "scoreSection": "Four",
+      "page": 63,
+      "qText": "To reduce friction and accident by skidding the roads are banked at curves. (a)What is meant by banking of roads? (b)Sketch the schematic diagram of a vehicle on a banked road with friction and mark the various forces. (c) Derive an expression for maximum safe speed of a vehicle on a banked road with friction.",
+      "ansText": "Ans: (a) The process of raising the outer edge than the inner edge for a curved road is called Banking of road. The angle through which the outer edge is raised is called angle of banking. (b) (c) Let R--> radius of circular path θ--> angle of banking μS -->Coefficient of friction. From the diagram N cosθ=mg+f sinθ N cosθ=mg+μS N sin θ N cosθ-μS N sin θ=mg N (cosθ-μSsinθ)=mg Therefore N= mg cosθ-μSsin θ ------------------(1) Similarly mv 2 R =N sin θ+f cosθ mv 2 R =N sin θ+μS N cosθ mv 2 R =N(sin θ+μScosθ) ----------------(2) Substituting (1) in (2) mv 2 R = mg cosθ-μSsin θ (sin θ+μScosθ) v 2 R =g(sinθ+μScos θ) (cosθ-μSsinθ) v 2= Rg(sin θ+μScosθ) (cosθ-μSsin θ) Therefore v=√ Rg(sin θ+μScosθ) (cosθ-μSsin θ) Dividing by cos θ, v=√ Rg(tanθ+μS) (1-μStan θ) This is the safe velocity (maximum possible speed) for a vehicle on a banked road."
+    },
+    {
+      "id": "hspta-u04-058",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 2,
+      "scoreSection": "Four",
+      "page": 64,
+      "qText": "According to Newton's law of motion, the force depends on the rate of change of momentum. a)State whether the force is external or internal? Justify your answer. b)What happens to the linear momentum when the force is absent? c)The motion of a particle of mass m is described y = ut + 1⁄2 gt 2 . find the force acting on the particle.",
+      "ansText": "Ans: (a)External force. Because to change the state of body the force must be external. (b) Momentum becomes constant. (c) We have y=ut +1 2 gt 2 v=dy dt =u+gt a=dv dt =g Therefore F=ma =mg"
+    },
+    {
+      "id": "hspta-u04-059",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 3,
+      "scoreSection": "Four",
+      "page": 65,
+      "qText": "Friction is the force which opposes relative motion between two surfaces in contact with each other. (a)What do you mean by limiting static friction ? (b)Obtain the expression for optimum speed of a vehicle on a curved level road. (c)A cyclist speeding at 18 km/h on a level road takes a sharp circular turn of radius 3 m without reducing the speed. The coefficient of static friction between the tyres and the road is 0.1 . Will the cycle slip while taking the turn?",
+      "ansText": "Ans: (a). Definition (b). Derivation of V = √μrg (c). For not to slip , v2 ≤ µrg , v2 = 5 x 5 = 25 µrg = 0.1 x 3 x 9.8 = 2.94. The condition is not obeyed so he will slip."
+    },
+    {
+      "id": "hspta-u04-060",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 4,
+      "scoreSection": "Four",
+      "page": 65,
+      "qText": "Aristotle had an idea that constant force is required to produce a constant velocity. Hence he concluded that in the absence of forces bodies would come to rest. a. State Newton's first law of motion b. Why a horse cannot pull a cart and run in empty space ? c. The motion of a particle of mass 'm' is described by y = At + Bt2. Find the force acting on the particle",
+      "ansText": "Ans: a. Definition b. In empty space there will not be reaction required for the forward move c. Comparing the equation with s = ut + ½ at2 , we get a = 2B , so f = ma = 2mB"
+    },
+    {
+      "id": "hspta-u04-061",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 1,
+      "scoreSection": "Five",
+      "page": 65,
+      "qText": "Circular motion of a car on a banked road is shown in figure. (a) Write the names of the forces A,B,C and D in figure. (b) Write the equation which equate forces on the car along horizontal and vertical direction. (c) State the Laws of static friction.",
+      "ansText": "Ans:(a) A--> Normal Reaction (N). B--> Weight (mg). C--> Centripetal force ( mv 2 R ) D--> Frictional force.(fS) (b)On the Vertical direction Ncosθ=mg+f ssinθ and On the horizontal direction N sinθ+f scosθ=mv 2 R (c)The law of static friction may be written as f S⩽μS N"
+    },
+    {
+      "id": "hspta-u04-062",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 2,
+      "scoreSection": "Five",
+      "page": 66,
+      "qText": "A vehicle of mass m is moving on a banked road of radius r. (a) What are various forces acting on the vehicle ? (b) Obtain an expression for maximum safe speed of the vehicle on a banked road. (c) A circular road of radius 300 m is banked at an angle of 15°. If the coefficient of friction between the wheels of a car and the road is 0.2, what is the optimum speed of the car ? (g = 9.8 m/s 2 )",
+      "ansText": "Ans: (a) Normal Reaction (N). Weight (mg). Centripetal force ( mv 2 R ) Frictional force.(fS) (b) Let R--> radius of circular path θ--> angle of banking μS -->Coefficient of friction. From the diagram N cosθ=mg+f sinθ N cosθ=mg+μS N sin θ N cosθ-μS N sin θ=mg N (cosθ-μSsinθ)=mg Therefore N= mg cosθ-μSsin θ ------------------(1) Similarly mv 2 R =N sin θ+f cosθ mv 2 R =N sin θ+μS N cosθ mv 2 R =N(sin θ+μScosθ) ----------------(2) Substituting (1) in (2) mv 2 R = mg cosθ-μSsin θ (sin θ+μScosθ) v 2 R =g(sinθ+μScos θ) (cosθ-μSsinθ) v 2= Rg(sin θ+μScosθ) (cosθ-μSsin θ) Therefore v=√ Rg(sin θ+μScosθ) (cosθ-μSsin θ) Dividing by cos θ, v=√ Rg(tanθ+μS) (1-μStan θ) This is the safe velocity (maximum possible speed) for a vehicle on a banked road. (c) Optimum speed v=√Rg(tan θ) v=√300 x 9.8(tan15) =28.06 m/s"
+    },
+    {
+      "id": "hspta-u04-063",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 3,
+      "scoreSection": "Five",
+      "page": 67,
+      "qText": "Static friction opposes impending motion. (a)Write the mathematical equation connecting the limiting value of static friction with Normal reaction. (b)Choose the correct statement. (i) Both kinetic friction and static friction are independent of area of contact. (ii) Kinetic friction depends on area of contact but static friction do not. (iii) static friction depends on area of contact but kinetic friction do not. (iv) Both kinetic friction and static friction depends on area of contact (c) A mass rest s on a horizontal plane. The plane is gradually inclined until at an angle θ with the horizontal, the mass just begins to slide. Show that the coefficient of static friction between the block and surface is equal to tanθ.",
+      "ansText": "Ans:(a)The limiting static friction varies with the normal force(N) approximately as f S max=μS N Where μS is a constant and is called as coefficient of static friction. N is the normal reaction. (b) (i)Both kinetic friction and static friction are independent of area of contact. (c) From the diagram, fS =mg sinθ and N = mg cos θ μS N = mg sinθ ------(1) N = mg cos θ-------(2) Dividing (1) by (2) Coefficient of static friction, μS = tan θ."
+    },
+    {
+      "id": "hspta-u04-064",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 4,
+      "scoreSection": "Five",
+      "page": 68,
+      "qText": "The static friction comes into play at the moment the force is applied. (a) Write the relation between static friction and normal reaction. (b) Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction between the box and the train's floor is 0.15. (c)State the laws of limiting friction.",
+      "ansText": "Ans: (a)The limiting static friction varies with the normal force(N) approximately as f S max=μS N Where μS is a constant and is called as coefficient of static friction. N is the normal reaction. (b) To be stationary , f S max=μS N =ma μSmg=ma a=μS g=0.15x 10=1.5ms -2 (c)Law of Static Friction: The law of static friction may be written as f S⩽μS N"
+    },
+    {
+      "id": "hspta-u04-065",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 5,
+      "scoreSection": "Five",
+      "page": 68,
+      "qText": "The given graph ABCD shows variation of force with time for a body placed on a smooth horizontal surface. (a) Using the given graph, state whether the following statements are true or false. i) The force acting on a body along AB is constant. ii) The force acting on a body along CD is zero. (b) i) State the law of conservation of linear momentum. ii) Find the region on the graph at which the body moves with constant momentum. Iii) Draw a momentum time graph for the given graph.",
+      "ansText": "Ans:(a) (i)True (ii)True. (b) (i)The law of conservation of momentum states that \"The total momentum of an isolated system is conserved.\" (ii) CD (If Force is equal to zero , momentum remains constant). (iii) t B P A D C"
+    },
+    {
+      "id": "hspta-u04-066",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 6,
+      "scoreSection": "Five",
+      "page": 69,
+      "qText": "a) State the following statements are True or False. Correct the statements if false. i. A spring balance gives the mass of a body while a common balance gives its weight. ii. If the same force is applied on two bodies of different masses for the same time, then the change in momentum of two bodies is the same. b) State Newton's second law and arrive at the equation of force. c) A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify.",
+      "ansText": "Ans:(a) (i) False: Spring balance gives weight but common balance gives mass. (ii) True: Because F dt =dp. (b) It states that \"The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction of the applied force.\"⃗ Fα d⃗P dt OR ⃗F=k d⃗P dt Expression for Force: By Newton's second law,⃗ F=k d⃗P dt But ⃗P=m⃗v Therefore⃗ F=k d(m⃗v) dt⃗ F=k m d⃗v dt⃗ F=k m⃗a But k=1 Therefore ⃗F=m⃗a (c) We have KE= P 2 2m As momentum are equal KE α 1 m As mbus>m cycle we get KE cycle > KE bus"
+    },
+    {
+      "id": "hspta-u04-067",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 7,
+      "scoreSection": "Five",
+      "page": 69,
+      "qText": "Friction is defined as the force which opposes the relative motion between two surfaces in contact. a) Friction is a necessary evil. Explain. b) What is meant by banking of roads? c) Obtain an expression for maximum speed on a banked road without considering friction.",
+      "ansText": "Ans: (a)Frictional force causes a lot of losses in general upkeep and wear and tear of machinery. Hence it is considered as a evil.. Basic activities like walking and writing on a surface are possible due to friction. Hence it is considered as a necessary evil . (b)The process of raising the outer edge than the inner edge for a curved road is called Banking of road. The angle through which the outer edge is raised is called angle of banking. (c) From the diagram, mg=N cosθ ----------------(1) mv 2 r =N sin θ ---------------(2) Dividing (2) by (1) v 2 rg=tan θ v 2=rg tanθ Therefore v=√rgtanθ This is the expression for maximum speed on a banked road without considering friction"
+    },
+    {
+      "id": "hspta-u04-068",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 8,
+      "scoreSection": "Five",
+      "page": 70,
+      "qText": "We are familiar with Newton's laws of motion. a) State Newton's second law of motion. b) Using the above law, explain: i. Impulse - momentum principle ii. Law of conservation of linear momentum c) A circular racetrack of radius 300 m is banked at an angle of 15 0 . The coefficient of friction between the wheels of a race car and the road is 0.2. Find: i. The optimum speed of the race car to avoid wear and tear on its tyres. ii. Maximum permissible speed to avoid slipping.",
+      "ansText": "Ans: (a) It states that \"The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction of the applied force.\"⃗ Fα d⃗P dt OR ⃗F=k d⃗P dt (b) (i) By Newton's second law of motion, ⃗F=d⃗P dt Therefore Fdt =dp That is Impulse = Change in momentum. This is the impulse - momentum principle. (ii) The law of conservation of momentum states that \"The total momentum of an isolated system is conserved.\" By Newton's second law of motion, ⃗F=d⃗P dt If F=0, dP=0 that is the momentum remains constant. (c) (i) The optimum speed of the race car to avoid wear and tear on its tyres. v=√rgtanθ v=√300 x 9.8 x tan15=29m/s (ii) Maximum permissible speed to avoid slipping. v=√ Rg(tanθ+μS) (1-μStan θ) v=√ 300 x9.8(tan 15+0.2) (1-0.2 x tan15) =38.1 m/s"
+    },
+    {
+      "id": "hspta-u04-069",
+      "source": "hspta_malappuram",
+      "unit": 4,
+      "number": 9,
+      "scoreSection": "Five",
+      "page": 70,
+      "qText": "A circular track of radius 400m is kept with outer edge raised to make 5 degrees with the horizontal. a) What do you call this type of construction of tracks? b) Obtain an expression for the maximum permissible speed considering the force of friction. c) Calculate the permissible speed of the car if the coefficient of friction is 0.2.",
+      "ansText": "Ans: (a)Banking of roads. (b) Let R--> radius of circular path θ --> angle of banking μS -->Coefficient of friction. From the diagram N cosθ=mg+f sinθ N cosθ=mg+μS N sin θ N cosθ-μS N sin θ=mg N (cosθ-μSsinθ)=mg Therefore N= mg cosθ-μSsin θ ------------------(1) Similarly mv 2 R =N sin θ+f cosθ mv 2 R =N sin θ+μS N cosθ mv 2 R =N(sin θ+μScosθ) ----------------(2) Substituting (1) in (2) mv 2 R = mg cosθ-μSsin θ (sin θ+μScosθ) v 2 R =g(sinθ+μScos θ) (cosθ-μSsinθ) v 2= Rg(sin θ+μScosθ) (cosθ-μSsin θ) Therefore v=√ Rg(sin θ+μScosθ) (cosθ-μSsin θ) Dividing by cos θ, v=√ Rg(tanθ+μS) (1-μStan θ) This is the safe velocity (maximum possible speed) for a vehicle on a banked road. (c)Maximum permissible speed to avoid slipping. v=√ Rg(tanθ+μS) (1-μStan θ) v=√ 400 x 9.8(tan5+0.2) (1-0.2 x tan5) v=√ 400 x 9.8 x(0.287) (1-0.0174) =√ 1125.04 0.9826 =33.84m/s"
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u04-q24-01",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 24,
+      "page": 20,
+      "qText": "A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant speed. If the stone makes 14 revolutions in 25 seconds. what is its acceleration?",
+      "ansText": "Solution: r = 0.8m n= 14 25 a = ? Centripetal acceleration, a= rω2 = r(2πn)2 =4π2n2r = 9.894m/s2 , direction is towards the centre of circle. Chater 4 : LAWS OF MOTION"
+    },
+    {
+      "id": "aptnum-u04-q01-02",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 1,
+      "page": 20,
+      "qText": "A cricket ball of mass 0.2kg moving with a velocity of 20m/s is brought to rest in 0.4 second. Find the average force.",
+      "ansText": "Solution: mass of the cricket ball, m= 0.2kg Initial velocity of the ball,vo = 20m/s Final velocity of the ball,v = 0 Acceleration of the ball = v-v0 t = 0-20 0.4 = 50m/s2 If F is the average force to stop the ball, F=ma F= 0.2× 50 =10 N"
+    },
+    {
+      "id": "aptnum-u04-q02-03",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 2,
+      "page": 20,
+      "qText": "Give the magnitude and direction of the net force acting on a stone of mass 0.1 kg, (a) just after it is dropped from the window of a stationary train (b) just after it is dropped from a train running at constant velocity of 36km/h (c) just after it is dropped from the window of a train accelerated with 1m/s2 (d) lying on the floor of a train which is accelerating with 1 m/s2",
+      "ansText": "Solution: (a) 1N vertically downward. (as F=mg=0.1×10=1N) (b) 1N vertically downward (train with uniform velocity is an inertial frame). (c) In the train accelerated with 1m/s2,an additional pseudo force, Fo= mao =o.1×1=0.1N acts on the stone in the horizontal direction .But as soon as the stone is dropped F0 no longer acts on it and the net force acting on it isF= mg= 0.1×10=1N vertically downward (d) 0.1N along the horizontal"
+    },
+    {
+      "id": "aptnum-u04-q03-04",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 3,
+      "page": 20,
+      "qText": "A force acts for 10 second on a body of mass 10g , after which the force ceases to act and the body describes 50 cm in next 5second. Find the magnitude of the force",
+      "ansText": "Solution: The body describes 50cm after the force stops acing and assuming the velocity to be uniform , velocity = distance time = 50 5=10cm/s If a is the acceleration produced in the body , then from v=u+at a = v-u t = 10-0 10 = 1cm/s2 AN INITIATIVE BY APT KOZHIKODE F=ma= 10×10-3×1×10-2 = 1.0×10-4N"
+    },
+    {
+      "id": "aptnum-u04-q04-05",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 4,
+      "page": 21,
+      "qText": "A hunter has a machine gun that can fire 50g bullets with a velocity of 900m/s. A 40 kg tiger springs at him with a velocity of 10 m/s . How many bullets must the hunter fire into the tiger in order to stop him in his track",
+      "ansText": "Solution: Here ,mass of the bullet , m=50g = 0.05kg Mass of the tiger, M =40kg Velocity of the bullet ,v =900 m/s Velocity of the tiger, V= 10 m/s To stop the tiger in his track, let n bullets be fired into the tiger. Clearly, momentum of the tiger = momentum of n bullets Or, MV=nmv Or, n = MV mv = 40×10 0.05×900 = 9 Obviously 9 bullets are required to stop the tiger in his track."
+    },
+    {
+      "id": "aptnum-u04-q05-06",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 5,
+      "page": 21,
+      "qText": "A shell of mass 0.02kg is fired by a gun of mass 100 kg. If the muzzle speed of the shell is 80 m/s , what is the recoil speed of the gun.",
+      "ansText": "Solution: Mass of the shell, m= 0.02 kg Mass of the gun, M = 100 kg Speed of the shell, v = 80 m/s Let V be recoil speed of the gun Applying the law of conservation of momentum , i.e., mv +MV = 0 or V = -mv M = 0.02×80 100 m/s =- 0.016 m/s As is obvious , negative sign indicates that gun kicks backwards as the bullet moves forward."
+    },
+    {
+      "id": "aptnum-u04-q06-07",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 6,
+      "page": 21,
+      "qText": "A 40kg shell is flying at a speed of 72 km/h. It explodes into two pieces. One of the pieces of mass 15kg stops. Calculate the speed of the other.",
+      "ansText": "Solution: initial momentum of the shell = MV Velocity of the shell in m/s = 72× 5 18 =20 m/s Initial momentum of the shell =40 × 20 =800 kgm/s Final momentum =15×0 + 25×v =25v v = 800 25 =32 m/s."
+    },
+    {
+      "id": "aptnum-u04-q07-08",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 7,
+      "page": 21,
+      "qText": "Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction between the box and the train's floor is 0.2.",
+      "ansText": "Solution: Since the acceleration of the box is due to the static friction, ma = fs ≤ fsN = μsmg i.e., a ≤ μsg AN INITIATIVE BY APT KOZHIKODE So , amax = μsg = 0.2 × 10 =2.0 m/s2"
+    },
+    {
+      "id": "aptnum-u04-q08-09",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 8,
+      "page": 22,
+      "qText": "Eight five rupee coins are put on top of each other on a table. Each coin has a mass m. Give the magnitude and direction of (a) The force on the fifth coin ( counted from the bottom) due to all the coins on the top, (b) The reaction of the 4th coin on the 5th coin.",
+      "ansText": "Solution: (a) The force on the 5th coin is due to the weight of the three coins kept above it. Weight of one coin is (mg) . So ,the weight of the three coins are ( 3mg) . Force exerted on the fifth coin is 3 mg N and the force acts vertically downwards. (b) The 4th coin is under the weight of four coins above it and experiences a downward force due to the four coins. The total downward force on the 4th coin is 4 mg N. So according to the Newton's third law of motion , the 4th coin will exert a reaction force upwards . Therefore , the force exerted by the 4th coin on the 5th coin is equal to 4mg N and acts in the upward direction"
+    },
+    {
+      "id": "aptnum-u04-q09-10",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 9,
+      "page": 22,
+      "qText": "A bullet of mass 60g ,moving with a velocity of 500m/s, is brought to rest in 0.01 s .Find the impulse and the average force of blow.",
+      "ansText": "Solution: Impulse = change in momentum = final momentum-initial momentum = 60×10-3 × 500 - 0 = 30Ns. Impulse = impulsive force × time ∴ Impulsive force = impulse time = 30 0.01 = 3000 N"
+    },
+    {
+      "id": "aptnum-u04-q10-11",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 10,
+      "page": 22,
+      "qText": "A bullet of mass 0.04kg moving with a speed of 90m/s enters a heavy wooden block and is stopped after a distance of 60cm. What is the average resistive force exerted by the block on the bullet?",
+      "ansText": "Solution: From a = v2-v0 2 2s , a = 0-(90)2 2×0.6 = 6750 m s2 ⁄ Resistive force =ma = 0.04 × 6750= 270 N"
+    },
+    {
+      "id": "aptnum-u04-q11-12",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 11,
+      "page": 22,
+      "qText": "A cricket ball of mass 70 g moving with a velocity of 0.5 m/s is stopped by player in 0.5s. what is the force applied by player to stop the ball?",
+      "ansText": "Solution: F= m(v-u) t = 0.07(0-0.5) 0.5 = -0.07 N"
+    },
+    {
+      "id": "aptnum-u04-q12-13",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 12,
+      "page": 22,
+      "qText": "How much momentum will a basketball of mass 5kg transfer to the ground if it falls from a height of 50 cm and does not rebound? Take its downward acceleration to be 10m/s2",
+      "ansText": "Solution: final velocity V= √2gh = √2× 10× 0. 5 =3.16 m/s AN INITIATIVE BY APT KOZHIKODE Momentum transferred = mv = 5×3.16 = 15.8 kg m/s"
+    },
+    {
+      "id": "aptnum-u04-q13-14",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 13,
+      "page": 23,
+      "qText": "Which would require greater force : accelerating a 10 g mass at 5 m/s2 or 20 g mass at 2 m/s2 ?",
+      "ansText": "Solution: In the first case F1 = m1 a1 = 0.01×5 =0.05 N In the second case F2 =m2a2 = 0.02 × 2= 0. 04 N We find that more force is required to accelerate 10 g at 5m/s2 than accelerating 20 g at 2 m/s2"
+    },
+    {
+      "id": "aptnum-u04-q14-15",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 14,
+      "page": 23,
+      "qText": "A pebble of mass 0.05 kg is thrown vertically upwards. Give the direction and magnitude of the net force on the pebble (a) during its upwards motion (b) during its backward direction . (c) at the highest point where it is momentarily at rest",
+      "ansText": "Solution: (a) 0.5 N vertically downward (b) 0.5 N vertically downward (c) 0.5 N vertically downward"
+    },
+    {
+      "id": "aptnum-u04-q15-16",
+      "source": "apt_numerical",
+      "unit": 4,
+      "number": 15,
+      "page": 23,
+      "qText": "Find the distance travelled by a body before coming to rest , if it is moving with a speed of 10m/sand the coefficient of friction between the ground and the body is 0.4",
+      "ansText": "Solution: u= 10m/s , v = 0 Force due to kinetic friction fk =μkmg = ma ∴a = µ g = 0.4 × 10 =4 m/s2 Since the body is slowing down , it is retarded motion ∴ a = - 4 m/s2 From equations of motion , v2= u2 + 2as 0 = 102 - 2×4×s i.e.; s = 12.5 m AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q19",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 19,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 4,
+      "classifyNote": "hits=[\"newton's second law\"]",
+      "text": "State Newton's second law of motion and write the equation of force.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q07-07",
+        "score": 0.985
+      },
+      "aptMatch": {
+        "id": "apt-u04-q23",
+        "score": 0.899
+      }
+    },
+    {
+      "id": "march2021-q20",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 20,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 4,
+      "classifyNote": "hits=['law of static friction']",
+      "text": "State the law of static friction.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q08-08",
+        "score": 0.97
+      },
+      "aptMatch": {
+        "id": "apt-u04-q24",
+        "score": 0.821
+      }
+    },
+    {
+      "id": "march2021-q38",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 38,
+      "sectionMarks": "5",
+      "partMarks": [],
+      "pageStart": 12,
+      "pageEnd": 14,
+      "unitGuess": 4,
+      "classifyNote": "hits=['banked road', 'level road']",
+      "text": "Various forces acting on a car in circular motion through a banked road is shown. (a) Write the name of forces A and B. (b) A cyclist travelling on a level road takes a sharp circular turn of radius 3 m without reducing the speed. The co-efficient of static friction between the tyres and the roads is 0.1. Calculate the maximum permissible speed to avoid slipping. (2 + 3 = 5) 14",
+      "kamilMatch": null,
+      "aptMatch": {
+        "id": "apt-u04-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2022-q10",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 10,
+      "sectionMarks": "2",
+      "partMarks": [
+        "½",
+        "1½"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 4,
+      "classifyNote": "hits=['firing a bullet']",
+      "text": "A person firing a bullet from a gun experiences a backward jerk : (a) Write the principle behind this. (b) A bullet of mass 15 g fired with a velocity of 100 ms-1 from a gun of mass 2 kg. Find the recoil speed of gun.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q09-09",
+        "score": 0.962
+      },
+      "aptMatch": {
+        "id": "apt-u04-q19",
+        "score": 0.967
+      }
+    },
+    {
+      "id": "march2022-q24",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 24,
+      "sectionMarks": "4",
+      "partMarks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "unitGuess": 4,
+      "classifyNote": "hits=['inside a lift', 'apparent weight']",
+      "text": "A child of mass 30 kg is standing inside a lift. (a) What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration ? (b) Write an expression for the apparent weight of the child. (c) Find the apparent weight of the child, if the lift is moving down with constant acceleration of 5 ms-2.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q10-10",
+        "score": 0.971
+      },
+      "aptMatch": {
+        "id": "apt-u04-q20",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2022-q28",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 28,
+      "sectionMarks": "5",
+      "partMarks": [
+        "2",
+        "3"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "unitGuess": 4,
+      "classifyNote": "hits=['banked road']",
+      "text": "Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. (a) Draw the schematic diagram of a vehicle on a banked road and mark the various forces acting on it. (b) Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q11-11",
+        "score": 0.985
+      },
+      "aptMatch": {
+        "id": "apt-u04-q21",
+        "score": 0.962
+      }
+    },
+    {
+      "id": "march2023-q02",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 2,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 4,
+      "classifyNote": "hits=['measure of inertia']",
+      "text": "_________ is the measure of inertia.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q15-15",
+        "score": 0.962
+      },
+      "aptMatch": {
+        "id": "apt-u04-q08",
+        "score": 0.82
+      }
+    },
+    {
+      "id": "march2023-q16",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 16,
+      "sectionMarks": "3",
+      "partMarks": [
+        "1",
+        "2"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 4,
+      "classifyNote": "hits=['firing a bullet', 'gun recoils']",
+      "text": "While firing a bullet the gun recoils. (a) Which conservation law helps you to explain this phenomenon ? (b) \"In the firing process, the speed of the gun is very low compared to the speed of bullet\". Substantiate the above statement mathematically.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q16-16",
+        "score": 0.935
+      },
+      "aptMatch": {
+        "id": "apt-u04-q09",
+        "score": 0.977
+      }
+    },
+    {
+      "id": "march2023-q23",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 23,
+      "sectionMarks": "4",
+      "partMarks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "unitGuess": 4,
+      "classifyNote": "hits=['banked road']",
+      "text": "(a) Sketch the schematic diagram of a vehicle on a banked road and mark various forces acting on it. (b) Obtain an expression for maximum safe speed for a vehicle in the banked road. (Without considering friction)",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q17-17",
+        "score": 0.673
+      },
+      "aptMatch": {
+        "id": "apt-u04-q10",
+        "score": 0.974
+      }
+    },
+    {
+      "id": "march2024-q16",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 16,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 4,
+      "classifyNote": "hits=[\"newton's 2nd law\"]",
+      "text": "State Newton's 2nd law of motion and show F = ma.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q18-18",
+        "score": 0.947
+      },
+      "aptMatch": {
+        "id": "apt-u04-q03",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q28",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 28,
+      "sectionMarks": "5",
+      "partMarks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 4,
+      "classifyNote": "hits=['what is friction', 'law of conservation of linear momentum', 'net force acting on a body']",
+      "text": "(a) State and prove the law of conservation of linear momentum. (b) What is friction ? Mention its different types. (c) At equilibrium the net force acting on a body is ________.",
+      "kamilMatch": {
+        "id": "kamil-u04-pyq-q19-19",
+        "score": 0.931
+      },
+      "aptMatch": {
+        "id": "apt-u04-q04",
+        "score": 1.0
+      }
+    }
+  ]
+}

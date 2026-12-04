@@ -1,0 +1,11 @@
+build/
+content/
+tools/
+.vercel/
+.env*
+.gitignore
+*.md
+math_pyq_until_limits_and_derivatives/
+chem_until_redox/
+Chem_pyq_until_redox/
+phy_pyq_until_mech_properties_of_fluids/

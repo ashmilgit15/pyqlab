@@ -1,0 +1,4227 @@
+{
+  "unit": 7,
+  "title": "Gravitation",
+  "counts": {
+    "aneesh": 43,
+    "aneeshPhysicalWorld": 0,
+    "saju": 25,
+    "sajuUnmatchedInAneesh": 2,
+    "kamilPyq": 20,
+    "kamilExtra": 4,
+    "aptKozhikode": 17,
+    "hspta": 57,
+    "aptNumerical": 13,
+    "march2021_2024": 10
+  },
+  "pageRanges": {
+    "aneesh": [
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "saju": [
+      21,
+      22,
+      23,
+      24,
+      25
+    ],
+    "kamilPdf": "13_kamil_ch07.pdf",
+    "kamilPyqStartPage": 6,
+    "aptKozhikode": [
+      28,
+      29,
+      30,
+      31,
+      32
+    ],
+    "hspta": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113
+    ],
+    "aptNumerical": [
+      31,
+      32,
+      33
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u07-ch08-q1",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 47,
+      "pageEnd": 47,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "State Kepler's Law of orbits and Law of periods.",
+      "solutionHint": {
+        "id": "hspta-u07-052",
+        "score": 0.681
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q2",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "3+1+1"
+      ],
+      "pageStart": 47,
+      "pageEnd": 48,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Obtain an expression for escape speed from earth.",
+          "page": 48
+        },
+        {
+          "label": "b",
+          "text": "Show that escape speed is √2 times orbital speed.",
+          "page": 48
+        },
+        {
+          "label": "c",
+          "text": "Write one difference between geostationary and polar satellites.",
+          "page": 48
+        }
+      ],
+      "text": "The minimum speed with which an object is projected such that it permanently escapes from gravitational field of earth is called escape speed. (a) Obtain an expression for escape speed from earth. (b) Show that escape speed is √2 times orbital speed. (c) Write one difference between geostationary and polar satellites.",
+      "solutionHint": {
+        "id": "hspta-u07-057",
+        "score": 0.56
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q3",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define escape speed of an object.",
+          "page": 48
+        },
+        {
+          "label": "b",
+          "text": "How escape speed is related to the mass of the object ?",
+          "page": 48
+        }
+      ],
+      "text": "The escape speed of an object from the earth is 11.2 km/s. (a) Define escape speed of an object. (b) How escape speed is related to the mass of the object ?",
+      "solutionHint": {
+        "id": "hspta-u07-010",
+        "score": 0.571
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q4",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "3+2"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Choose the correct alternative :",
+          "page": 48
+        },
+        {
+          "label": "i",
+          "text": "Acceleration due to gravity increases/decreases with increasing altitude.",
+          "page": 48
+        },
+        {
+          "label": "ii",
+          "text": "Acceleration due to gravity increases/decreases with increasing depth.",
+          "page": 48
+        },
+        {
+          "label": "iii",
+          "text": "The total energy of an orbiting satellite is negative of its kinetic/potential energy.",
+          "page": 48
+        },
+        {
+          "label": "iv",
+          "text": "The polar satellite go around the earth in a north-south direction/east-west direction.",
+          "page": 48
+        },
+        {
+          "label": "b",
+          "text": "State Kepler's law of time periods.",
+          "page": 48
+        }
+      ],
+      "text": "(a) Choose the correct alternative : (i) Acceleration due to gravity increases/decreases with increasing altitude. (ii) Acceleration due to gravity increases/decreases with increasing depth. (iii) The total energy of an orbiting satellite is negative of its kinetic/potential energy. (iv) The polar satellite go around the earth in a north-south direction/east-west direction. (b) State Kepler's law of time periods.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q5",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Derive an expression for the variation of g with height (h) above the surface of the earth.",
+      "solutionHint": {
+        "id": "hspta-u07-028",
+        "score": 0.91
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q6",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the Kepler's law of periods?",
+          "page": 48
+        },
+        {
+          "label": "b",
+          "text": "A Saturn year is 29.5 times the earth year. How far is the Saturn from the sun if the earth is 1.5 x l0 9 km away from the sun ?",
+          "page": 48
+        },
+        {
+          "label": "c",
+          "text": "Of which conservation law is the Kepler's second law of planetary motion, a consequence",
+          "page": 48
+        }
+      ],
+      "text": "Kepler formulated three laws of planetory motion. (a) State the Kepler's law of periods? (b) A Saturn year is 29.5 times the earth year. How far is the Saturn from the sun if the earth is 1.5 x l0 9 km away from the sun ? (c) Of which conservation law is the Kepler's second law of planetary motion, a consequence",
+      "solutionHint": {
+        "id": "aptnum-u07-q02-02",
+        "score": 0.634
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q7",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Time period of a geostationary satellite is...........",
+          "page": 48
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for the time period of a satellite.",
+          "page": 48
+        },
+        {
+          "label": "c",
+          "text": "By using the expression you derived above, show that motion of satellite obeys Kepler's law of periods.",
+          "page": 48
+        }
+      ],
+      "text": "Earth satellites are objects which revolve around the earth. a) Time period of a geostationary satellite is........... b) Derive an expression for the time period of a satellite. c) By using the expression you derived above, show that motion of satellite obeys Kepler's law of periods.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q8",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Derive an expression for escape speed from a planet.",
+      "solutionHint": {
+        "id": "hspta-u07-028",
+        "score": 0.569
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q9",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 48,
+      "pageEnd": 48,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Three objects with a mass of 40 kg each are placed in a straight line 50 cm apart. What is the net gravitational force at the centre object due to the other two?",
+      "solutionHint": {
+        "id": "hspta-u07-004",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q10",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 48,
+      "pageEnd": 49,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The direction of revolution of a geosynchronous satellite is from",
+          "page": 48
+        },
+        {
+          "label": "i",
+          "text": "east to west",
+          "page": 48
+        },
+        {
+          "label": "ii",
+          "text": "west to east",
+          "page": 48
+        },
+        {
+          "label": "iii",
+          "text": "north to south",
+          "page": 48
+        },
+        {
+          "label": "iv",
+          "text": "south to north",
+          "page": 48
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for a total energy of an orbiting satellite.",
+          "page": 49
+        },
+        {
+          "label": "c",
+          "text": "What is the magnitude of the angular velocity for a geosynchronous satellite?",
+          "page": 49
+        }
+      ],
+      "text": "Satellites are objects which revolve around the earth. a. The direction of revolution of a geosynchronous satellite is from i. east to west ii. west to east iii. north to south iv. south to north b. Derive an expression for a total energy of an orbiting satellite. c. What is the magnitude of the angular velocity for a geosynchronous satellite?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q11",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "If the zero of potential energy is at infinity, the total energy of an orbiting satellite is negative of its ............ energy.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q12",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Derive an expression for the escapes velocity of an object from the surface of a planet.",
+      "solutionHint": {
+        "id": "apt-u07-q07",
+        "score": 0.694
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q13",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "2+1"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Prove the above statement by deriving the proper equation.",
+          "page": 49
+        },
+        {
+          "label": "b",
+          "text": "Using the equation, show that acceleration due to gravity is maximum at the surface and zero at the centre of the earth.",
+          "page": 49
+        }
+      ],
+      "text": "Acceleration due to gravity decreases with depth. a. Prove the above statement by deriving the proper equation. b. Using the equation, show that acceleration due to gravity is maximum at the surface and zero at the centre of the earth.",
+      "solutionHint": {
+        "id": "aptnum-u07-q09-09",
+        "score": 0.615
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q14",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "4"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The value of acceleration due to gravity (g) is same for all objects at a given place. Derive an equation for the acceleration due to gravity in terms of radius (R) and mass (M) of the earth. Arrive at mathematical expressions for variation of g below and above the surface of the earth.",
+      "solutionHint": {
+        "id": "hspta-u07-055",
+        "score": 0.985
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q15",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "4"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "What is gravitational potential energy? Derive an expression for the gravitational potential energy and gravitational potential?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q16",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "one",
+          "page": 49
+        },
+        {
+          "label": "b",
+          "text": "zero",
+          "page": 49
+        },
+        {
+          "label": "c",
+          "text": "between one and zero",
+          "page": 49
+        },
+        {
+          "label": "d",
+          "text": "infinite",
+          "page": 49
+        }
+      ],
+      "text": "The maximum value of gravitational potential is....... a) one b) zero c) between one and zero d) infinite",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q17",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The escape speed from the surface of the earth is given by .......................",
+          "page": 49
+        },
+        {
+          "label": "b",
+          "text": "An artificial satellite circulating the earth is at a height 3400 km from the surface of the earth. If the radius of the earth is 6400 km and g = 9.8 m/s 2 , calculate the orbital velocity of the satellite.",
+          "page": 49
+        }
+      ],
+      "text": "a. The escape speed from the surface of the earth is given by ....................... b. An artificial satellite circulating the earth is at a height 3400 km from the surface of the earth. If the radius of the earth is 6400 km and g = 9.8 m/s 2 , calculate the orbital velocity of the satellite.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q18",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 49,
+      "pageEnd": 49,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State Kepler's second law of planetary motion. (Law of areas).",
+          "page": 49
+        },
+        {
+          "label": "b",
+          "text": "Derive an equation for the orbital velocity of a satellite.",
+          "page": 49
+        },
+        {
+          "label": "c",
+          "text": "Escape the velocity of a planet is 20 Km/s. Find the orbital velocity of the smallest possible orbit.",
+          "page": 49
+        }
+      ],
+      "text": "a) State Kepler's second law of planetary motion. (Law of areas). b) Derive an equation for the orbital velocity of a satellite. c) Escape the velocity of a planet is 20 Km/s. Find the orbital velocity of the smallest possible orbit.",
+      "solutionHint": {
+        "id": "hspta-u07-050",
+        "score": 0.615
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q19",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2+2+1"
+      ],
+      "pageStart": 50,
+      "pageEnd": 50,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Arrive at an expression for acceleration due to gravity at a height h. (h << R E )",
+          "page": 50
+        },
+        {
+          "label": "b",
+          "text": "Why does satellite need no fuel to go around a planet in its fixed orbit?",
+          "page": 50
+        },
+        {
+          "label": "c",
+          "text": "Acceleration due to gravity is independent of ............ (Mass of earth / mass of body)",
+          "page": 50
+        }
+      ],
+      "text": "The acceleration due to gravity may vary with altitude and depth. a) Arrive at an expression for acceleration due to gravity at a height h. (h << R E ) b) Why does satellite need no fuel to go around a planet in its fixed orbit? c) Acceleration due to gravity is independent of ............ (Mass of earth / mass of body)",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q20",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 50,
+      "pageEnd": 50,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the minimum velocity.",
+          "page": 50
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression for the above minimum velocity.",
+          "page": 50
+        },
+        {
+          "label": "c",
+          "text": "A ball bounces more on the surface of the moon than on the earth. Explain why.",
+          "page": 50
+        }
+      ],
+      "text": "For a particle to overcome the gravitational pull of earth, it is projected with a minimum velocity. a) Name the minimum velocity. b) Obtain an expression for the above minimum velocity. c) A ball bounces more on the surface of the moon than on the earth. Explain why.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q21",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 50,
+      "pageEnd": 50,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "i) Name the velocity",
+          "page": 50
+        },
+        {
+          "label": "ii",
+          "text": "Derive an expression for this velocity",
+          "page": 50
+        },
+        {
+          "label": "b",
+          "text": "The moon does not have an atmosphere around it. Give reason.",
+          "page": 50
+        }
+      ],
+      "text": "For a body to leave from earth's gravitational field, it should be projected with a minimum velocity. a) i) Name the velocity ii) Derive an expression for this velocity b) The moon does not have an atmosphere around it. Give reason.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q22",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "2+2+1"
+      ],
+      "pageStart": 50,
+      "pageEnd": 50,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If acceleration due to gravity at the surface of earth is 'g', arrive at the expression for acceleration due to gravity at a depth 'd'.",
+          "page": 50
+        },
+        {
+          "label": "b",
+          "text": "Distance to the moon from the earth is 3.84 x 10 8 m and the time period of the moon's revolution is 27.3 days. Obtain the mass of the earth. (Gravitational constant G = 6.67 x 10 -11 Nm 2 kg -2 )",
+          "page": 50
+        },
+        {
+          "label": "c",
+          "text": "How do you explain weightlessness in an artificial satellite?",
+          "page": 50
+        }
+      ],
+      "text": "Our earth has several artificial satellites. But the moon is the only natural satellite. a) If acceleration due to gravity at the surface of earth is 'g', arrive at the expression for acceleration due to gravity at a depth 'd'. b) Distance to the moon from the earth is 3.84 x 10 8 m and the time period of the moon's revolution is 27.3 days. Obtain the mass of the earth. (Gravitational constant G = 6.67 x 10 -11 Nm 2 kg -2 ) c) How do you explain weightlessness in an artificial satellite?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q23",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 50,
+      "pageEnd": 50,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q24",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "2+1+1"
+      ],
+      "pageStart": 50,
+      "pageEnd": 50,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the relation between orbital velocity and escape velocity.",
+          "page": 50
+        },
+        {
+          "label": "b",
+          "text": "What is a geostationary satellite?",
+          "page": 50
+        },
+        {
+          "label": "c",
+          "text": "Moon has no atmosphere. Why?",
+          "page": 50
+        }
+      ],
+      "text": "The velocity of a satellite in its orbit is called orbital velocity. a) Find the relation between orbital velocity and escape velocity. b) What is a geostationary satellite? c) Moon has no atmosphere. Why?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q25",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 51,
+      "pageEnd": 51,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Escape velocity is independent of the mass of the earth / the mass of the body.",
+          "page": 51
+        },
+        {
+          "label": "b",
+          "text": "Gravitational force / weak nuclear force is the weakest fundamental force.",
+          "page": 51
+        }
+      ],
+      "text": "Choose the correct alternative. a) Escape velocity is independent of the mass of the earth / the mass of the body. b) Gravitational force / weak nuclear force is the weakest fundamental force.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q26",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 51,
+      "pageEnd": 51,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Give an equation for its orbital velocity.",
+          "page": 51
+        },
+        {
+          "label": "b",
+          "text": "Obtain an equation for the period of the above satellite.",
+          "page": 51
+        },
+        {
+          "label": "c",
+          "text": "Distinguish between geo stationary satellites and polar satellites.",
+          "page": 51
+        }
+      ],
+      "text": "Earth satellites are objects which revolve around the earth. Consider a satellite at a height 'h' from the surface of the earth. a) Give an equation for its orbital velocity. b) Obtain an equation for the period of the above satellite. c) Distinguish between geo stationary satellites and polar satellites.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q27",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 51,
+      "pageEnd": 51,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the relation between acceleration due to gravity and gravitational constant.",
+          "page": 51
+        },
+        {
+          "label": "b",
+          "text": "Obtain an equation for the variation of 'g' with height",
+          "page": 51
+        },
+        {
+          "label": "c",
+          "text": "Draw a graph showing the variation of 'g' with depth and height from the surface of the earth. Assume that the density of earth is constant.",
+          "page": 51
+        }
+      ],
+      "text": "The value of acceleration due to gravity is maximum on the surface of the earth. a) Write the relation between acceleration due to gravity and gravitational constant. b) Obtain an equation for the variation of 'g' with height c) Draw a graph showing the variation of 'g' with depth and height from the surface of the earth. Assume that the density of earth is constant.",
+      "solutionHint": {
+        "id": "hspta-u07-034",
+        "score": 0.541
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q28",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+2+2+1"
+      ],
+      "pageStart": 51,
+      "pageEnd": 51,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the velocity.",
+          "page": 51
+        },
+        {
+          "label": "b",
+          "text": "Obtain the expression for the above velocity.",
+          "page": 51
+        },
+        {
+          "label": "c",
+          "text": "An elephant and an ant are to be projected from earth into space. Whether the velocities required for doing so are the same or different? Justify your answer.",
+          "page": 51
+        },
+        {
+          "label": "d",
+          "text": "Find the period of a simple pendulum, if this experiment is performed inside a satellite?",
+          "page": 51
+        }
+      ],
+      "text": "For a particle to leave from the earth's field, it should be projected with a minimum velocity. a) Name the velocity. b) Obtain the expression for the above velocity. c) An elephant and an ant are to be projected from earth into space. Whether the velocities required for doing so are the same or different? Justify your answer. d) Find the period of a simple pendulum, if this experiment is performed inside a satellite?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q29",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+3+2"
+      ],
+      "pageStart": 51,
+      "pageEnd": 51,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define acceleration due to gravity (g).",
+          "page": 51
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for the variation of (g) with height (h) above the surface of the earth.",
+          "page": 51
+        },
+        {
+          "label": "c",
+          "text": "At what height 'h' the value of 'g' will be half of that on the surface of the earth?",
+          "page": 51
+        }
+      ],
+      "text": "The acceleration due to gravity (g) on the surface of the earth is 9.8m/s 2 a) Define acceleration due to gravity (g). b) Derive an expression for the variation of (g) with height (h) above the surface of the earth. c) At what height 'h' the value of 'g' will be half of that on the surface of the earth?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q30",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 51,
+      "pageEnd": 51,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is mean by escape speed?",
+          "page": 51
+        },
+        {
+          "label": "b",
+          "text": "Arrive at an expression for the escape speed from the earth.",
+          "page": 51
+        },
+        {
+          "label": "c",
+          "text": "Explain whether the escape speed depends on the mass of the object or not.",
+          "page": 51
+        },
+        {
+          "label": "d",
+          "text": "The earth contains an atmosphere while the moon does not. Give the reason.",
+          "page": 51
+        }
+      ],
+      "text": "The escape speed for an object from the earth is 11.2 km/s. a) What is mean by escape speed? b) Arrive at an expression for the escape speed from the earth. c) Explain whether the escape speed depends on the mass of the object or not. d) The earth contains an atmosphere while the moon does not. Give the reason.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q31",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 52,
+      "pageEnd": 52,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define the acceleration due to gravity (g).",
+          "page": 52
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for the variation of g at a depth 'd' below the surface of earth.",
+          "page": 52
+        },
+        {
+          "label": "c",
+          "text": "At what height 'h' will the value of 'g' be half of that on the surface of the earth?",
+          "page": 52
+        }
+      ],
+      "text": "The acceleration due to gravity (g) on the surface of the earth is 9.8 m/s 2 . a) Define the acceleration due to gravity (g). b) Derive an expression for the variation of g at a depth 'd' below the surface of earth. c) At what height 'h' will the value of 'g' be half of that on the surface of the earth?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q32",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 52,
+      "pageEnd": 52,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following:",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q33",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 52,
+      "pageEnd": 52,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name any two satellites.",
+          "page": 52
+        },
+        {
+          "label": "b",
+          "text": "Differentiate escape velocity from orbital velocity.",
+          "page": 52
+        },
+        {
+          "label": "c",
+          "text": "For an earth satellite show that, Escape Velocity = √2 x Orbital Velocity.",
+          "page": 52
+        }
+      ],
+      "text": "Nowadays we are familiar with satellites. a) Name any two satellites. b) Differentiate escape velocity from orbital velocity. c) For an earth satellite show that, Escape Velocity = √2 x Orbital Velocity.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q34",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 52,
+      "pageEnd": 52,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The value of acceleration due to gravity is maximum at the.................",
+          "page": 52
+        },
+        {
+          "label": "i",
+          "text": "Poles",
+          "page": 52
+        },
+        {
+          "label": "ii",
+          "text": "Equator",
+          "page": 52
+        },
+        {
+          "label": "iii",
+          "text": "Center of the earth",
+          "page": 52
+        },
+        {
+          "label": "b",
+          "text": "Find the height at which 'g' is reduced to g/2.",
+          "page": 52
+        },
+        {
+          "label": "c",
+          "text": "A rat and a horse are to be projected from earth into space. State whether the velocity is the same or different in projecting each animal. Justify.",
+          "page": 52
+        }
+      ],
+      "text": "a) The value of acceleration due to gravity is maximum at the................. i. Poles ii. Equator iii. Center of the earth b) Find the height at which 'g' is reduced to g/2. c) A rat and a horse are to be projected from earth into space. State whether the velocity is the same or different in projecting each animal. Justify.",
+      "solutionHint": {
+        "id": "hspta-u07-008",
+        "score": 0.577
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q35",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 52,
+      "pageEnd": 52,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Imagine a point mass 'm' maintained at the centre of a shell of uniform density having mass 'M'. If the radius of the shell is R, what will be the gravitational force exerted by the shell on the point mass? Explain.",
+      "solutionHint": {
+        "id": "hspta-u07-035",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q36",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 36,
+      "qLabel": "36",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 52,
+      "pageEnd": 52,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why does earth impart same acceleration on all bodies?",
+          "page": 52
+        },
+        {
+          "label": "b",
+          "text": "Show graphically the variation of strength with distance from the centre of the earth outwards.",
+          "page": 52
+        }
+      ],
+      "text": "The acceleration of a body due to the force exerted by earth on it is known as acceleration due to gravity. a) Why does earth impart same acceleration on all bodies? b) Show graphically the variation of strength with distance from the centre of the earth outwards.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q37",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 37,
+      "qLabel": "37",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 53,
+      "pageEnd": 53,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Can a person on the moon experience weight? Why?",
+          "page": 53
+        },
+        {
+          "label": "b",
+          "text": "A satellite is revolving very close to earth. What is the percentage increase in velocity needed to make it escape from the gravitational field of the earth?",
+          "page": 53
+        },
+        {
+          "label": "c",
+          "text": "Acceleration due to gravity 'g' depends on the distance 'r' from the center of the earth. Draw a graph showing the variation of 'g' with 'r'.",
+          "page": 53
+        }
+      ],
+      "text": "A person in an artificial satellite of the earth experiences weightlessness The moon is a natural satellite of the earth. a) Can a person on the moon experience weight? Why? b) A satellite is revolving very close to earth. What is the percentage increase in velocity needed to make it escape from the gravitational field of the earth? c) Acceleration due to gravity 'g' depends on the distance 'r' from the center of the earth. Draw a graph showing the variation of 'g' with 'r'.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q39",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 39,
+      "qLabel": "39",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 53,
+      "pageEnd": 53,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The earth revolves around the sun in an elliptical orbit. The closet approach of the earth with the sun is called perihelion. When the approaches the perihelion, its speed increases. Explain this principle.",
+      "solutionHint": {
+        "id": "hspta-u07-051",
+        "score": 0.918
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q40",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 40,
+      "qLabel": "40",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 53,
+      "pageEnd": 53,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Obtain an expression for the acceleration due to gravity of a body in terms of the mass of the earth.",
+          "page": 53
+        },
+        {
+          "label": "b",
+          "text": "If you imagine the motion of a body from the centre of the earth to the surface of the moon, what change will you observe in the weight of the body during that motion? (Neglect the effect of all other objects).",
+          "page": 53
+        }
+      ],
+      "text": "Weight of a body is the force of gravitational attraction experienced by it. It is equal to the product of mass of the body and acceleration due to gravity. a) Obtain an expression for the acceleration due to gravity of a body in terms of the mass of the earth. b) If you imagine the motion of a body from the centre of the earth to the surface of the moon, what change will you observe in the weight of the body during that motion? (Neglect the effect of all other objects).",
+      "solutionHint": {
+        "id": "hspta-u07-031",
+        "score": 0.574
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q41",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 41,
+      "qLabel": "41",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 53,
+      "pageEnd": 53,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why does a satellite revolve around the earth in a circular path?",
+          "page": 53
+        },
+        {
+          "label": "b",
+          "text": "Why is it easy to lift a heavy stone in water?",
+          "page": 53
+        }
+      ],
+      "text": "There are different types of forces in nature. We learnt their effects and applications. Give the exact reasons for the following. a) Why does a satellite revolve around the earth in a circular path? b) Why is it easy to lift a heavy stone in water?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q42",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 42,
+      "qLabel": "42",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 53,
+      "pageEnd": 53,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The minimum velocity with which a body is to be projected so that it never returns to earth is called the escape velocity. Arrive at an expression for escape velocity of earth.",
+          "page": 53
+        },
+        {
+          "label": "b",
+          "text": "Explain whether escape velocity depends on mass of the body or not.",
+          "page": 53
+        },
+        {
+          "label": "c",
+          "text": "Show how escape velocity and orbital velocity are related.",
+          "page": 53
+        }
+      ],
+      "text": "a) The minimum velocity with which a body is to be projected so that it never returns to earth is called the escape velocity. Arrive at an expression for escape velocity of earth. b) Explain whether escape velocity depends on mass of the body or not. c) Show how escape velocity and orbital velocity are related.",
+      "solutionHint": {
+        "id": "hspta-u07-057",
+        "score": 0.807
+      }
+    },
+    {
+      "id": "aneesh-u07-ch08-q43",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 43,
+      "qLabel": "43",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 53,
+      "pageEnd": 53,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What will happen to acceleration due to gravity",
+          "page": 53
+        },
+        {
+          "label": "i",
+          "text": "If the earth stops rotating",
+          "page": 53
+        },
+        {
+          "label": "ii",
+          "text": "If the rotational speed is increased?",
+          "page": 53
+        },
+        {
+          "label": "b",
+          "text": "Keeping the mass of earth the same if the diameter is shrinked by 1%, what will be the percentage change in acceleration due to gravity on the surface.",
+          "page": 53
+        },
+        {
+          "label": "c",
+          "text": "If the radius of earth suddenly reduces to half its value, what will be its effect on the duration of the day?",
+          "page": 53
+        }
+      ],
+      "text": "a) What will happen to acceleration due to gravity i. If the earth stops rotating ii. If the rotational speed is increased? b) Keeping the mass of earth the same if the diameter is shrinked by 1%, what will be the percentage change in acceleration due to gravity on the surface. c) If the radius of earth suddenly reduces to half its value, what will be its effect on the duration of the day?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u07-ch08-q44",
+      "source": "aneesh",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 44,
+      "qLabel": "44",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 54,
+      "pageEnd": 54,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Explain the term escape velocity. What is its value on the surface of the earth?",
+          "page": 54
+        },
+        {
+          "label": "b",
+          "text": "The radius of the earth is reduced by 4 % of its initial value. The mass of the earth remains unchanged. What will be the percentage of change in the escape velocity?",
+          "page": 54
+        },
+        {
+          "label": "c",
+          "text": "Assuming that planets move in circular orbits, derive Kepler's third law on planetary motion.",
+          "page": 54
+        }
+      ],
+      "text": "When we throw a stone into the air, it comes back to the earth. But when we increase the speed of the stone, it may escape from the gravitational attraction of the earth. a) Explain the term escape velocity. What is its value on the surface of the earth? b) The radius of the earth is reduced by 4 % of its initial value. The mass of the earth remains unchanged. What will be the percentage of change in the escape velocity? c) Assuming that planets move in circular orbits, derive Kepler's third law on planetary motion.",
+      "solutionHint": null
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u07-ch08-q1",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State Kepler's second law of planetary motion. (Law of areas).",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "Derive an equation for the orbital velocity of a satellite.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Escape the velocity of a planet is 20 Km/s. Find the orbital velocity of the smallest possible orbit.",
+          "page": 21
+        }
+      ],
+      "text": "a) State Kepler's second law of planetary motion. (Law of areas). b) Derive an equation for the orbital velocity of a satellite. c) Escape the velocity of a planet is 20 Km/s. Find the orbital velocity of the smallest possible orbit.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q18",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q2A",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2A",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2",
+        "2+1"
+      ],
+      "pageStart": 21,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Arrive at an expression for acceleration due to gravity at a height h. (h<< RE)",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Why does satellite need no fuel to go around a planet in its fixed orbit?",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Acceleration due to gravity is independent of ................ (mass of earth / mass of body) OR",
+          "page": 22
+        }
+      ],
+      "text": "The acceleration due to gravity may vary with altitude and depth. a) Arrive at an expression for acceleration due to gravity at a height h. (h<< RE) b) Why does satellite need no fuel to go around a planet in its fixed orbit? c) Acceleration due to gravity is independent of ................ (mass of earth / mass of body) OR",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q19",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q2B",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2B",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the minimum velocity.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression for the above minimum velocity.",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "A ball bounces more on the surface of the moon than on the earth. Explain why.",
+          "page": 22
+        }
+      ],
+      "text": "For a particle to overcome the gravitational pull of earth, it is projected with a minimum velocity. a) Name the minimum velocity. b) Obtain an expression for the above minimum velocity. c) A ball bounces more on the surface of the moon than on the earth. Explain why.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q20",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q3",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "i) Name the velocity",
+          "page": 22
+        },
+        {
+          "label": "ii",
+          "text": "Derive an expression for this velocity",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "The moon does not have an atmosphere around it. Give reason.",
+          "page": 22
+        }
+      ],
+      "text": "For a body to leave from earth's gravitational field, it should be projected with a minimum velocity. a) i) Name the velocity ii) Derive an expression for this velocity b) The moon does not have an atmosphere around it. Give reason.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q21",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q4",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If acceleration due to gravity at the surface of earth is 'g', arrive at the expression for acceleration due to gravity at a depth 'd'.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Distance to the moon from the earth is 3.84 x 108 m and the time period of the moon's revolution is 27.3 days. Obtain the mass of the earth. (Gravitational constant g=6.67 x 10-11 Nm2kg-2.)",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "How do you explain weightlessness in an artificial satellite?",
+          "page": 22
+        }
+      ],
+      "text": "Out earth has several artificial satellites. But the moon is the only natural satellite. a) If acceleration due to gravity at the surface of earth is 'g', arrive at the expression for acceleration due to gravity at a depth 'd'. b) Distance to the moon from the earth is 3.84 x 108 m and the time period of the moon's revolution is 27.3 days. Obtain the mass of the earth. (Gravitational constant g=6.67 x 10-11 Nm2kg-2.) c) How do you explain weightlessness in an artificial satellite?",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q22",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q5",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 11,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Kepler's laws",
+          "page": 22
+        },
+        {
+          "label": "i",
+          "text": "Scalar",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Gravitational constant",
+          "page": 22
+        },
+        {
+          "label": "ii",
+          "text": "Planetary motion",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Velocity",
+          "page": 22
+        },
+        {
+          "label": "iii",
+          "text": "Inertia",
+          "page": 22
+        },
+        {
+          "label": "d",
+          "text": "Newton's first law of motion",
+          "page": 22
+        },
+        {
+          "label": "iv",
+          "text": "9.8 ms-2",
+          "page": 22
+        },
+        {
+          "label": "e",
+          "text": "Acceleration due to gravity",
+          "page": 22
+        },
+        {
+          "label": "v",
+          "text": "[LT-1]",
+          "page": 22
+        },
+        {
+          "label": "f",
+          "text": "Distance vi)",
+          "page": 22
+        }
+      ],
+      "text": "Match the following ( 6 x ½ = 3) a) Kepler's laws i) Scalar b) Gravitational constant ii) Planetary motion c) Velocity iii) Inertia d) Newton's first law of motion iv) 9.8 ms-2 e) Acceleration due to gravity v) [LT-1] f) Distance vi)",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u07-ch08-q6",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "2+1+1"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the relation between orbital velocity and escape velocity.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "What is a geostationary satellite?",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Moon has no atmosphere. Why?",
+          "page": 22
+        }
+      ],
+      "text": "67 × 10-11 Nm2kg-2 6. The velocity of a satellite in its orbit is called orbital velocity. a) Find the relation between orbital velocity and escape velocity. b) What is a geostationary satellite? c) Moon has no atmosphere. Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q24",
+        "score": 0.954
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q7",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Escape velocity is independent of the mass of the earth / the mass of the body.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Gravitational force / weak nuclear force is the weakest fundamental force.",
+          "page": 22
+        }
+      ],
+      "text": "Choose the correct alternative. a) Escape velocity is independent of the mass of the earth / the mass of the body. b) Gravitational force / weak nuclear force is the weakest fundamental force.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q8A",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8A",
+      "examTags": [],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Give an equation for its orbital velocity.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Obtain an equation for the period of the above satellite.",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Distinguish between geo stationary satellites and polar satellites. OR",
+          "page": 22
+        }
+      ],
+      "text": "Earth satellites are objects which revolve around the earth. Consider a satellite at a height 'h' from the surface of the earth a) Give an equation for its orbital velocity. b) Obtain an equation for the period of the above satellite. c) Distinguish between geo stationary satellites and polar satellites. OR",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q26",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q8B",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8B",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 22,
+      "pageEnd": 23,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the relation between acceleration due to gravity and gravitational constant.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Obtain an equation for the variation of 'g' with height",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Draw a graph showing the variation of 'g' with depth and height from the surface of the earth. Assume that the density of earth is constant.",
+          "page": 23
+        }
+      ],
+      "text": "The value of acceleration due to gravity is maximum on the surface of the earth. a) Write the relation between acceleration due to gravity and gravitational constant. b) Obtain an equation for the variation of 'g' with height c) Draw a graph showing the variation of 'g' with depth and height from the surface of the earth. Assume that the density of earth is constant.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q27",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q9A",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9A",
+      "examTags": [],
+      "marks": [
+        "1+2+2+1"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the velocity.",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "Obtain the expression for the above velocity.",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "An elephant and an ant are to be projected from earth into space. Whether the velocities required for doing so are the same or different? Justify your answer.",
+          "page": 23
+        },
+        {
+          "label": "d",
+          "text": "Find the period of a simple pendulum, if this experiment is performed inside a satellite? OR",
+          "page": 23
+        }
+      ],
+      "text": "For a particle to leave from the earth's field, it should be projected with a minimum velocity. a) Name the velocity. b) Obtain the expression for the above velocity. c) An elephant and an ant are to be projected from earth into space. Whether the velocities required for doing so are the same or different? Justify your answer. d) Find the period of a simple pendulum, if this experiment is performed inside a satellite? OR",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q28",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q9B",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9B",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+3+2"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define acceleration due to gravity (g).",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for the variation of (g) with height (h) above the surface of the earth.",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "At what height 'h' the value of 'g' will be half of that on the surface of the earth?",
+          "page": 23
+        }
+      ],
+      "text": "The acceleration due to gravity (g) on the surface of the earth is 9.8m/s2 a) Define acceleration due to gravity (g). b) Derive an expression for the variation of (g) with height (h) above the surface of the earth. c) At what height 'h' the value of 'g' will be half of that on the surface of the earth?",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q29",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q10A",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10A",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is mean by escape speed?",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "Arrive at an expression for the escape speed from the earth.",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "Explain whether the escape speed depends on the mass of the object or not.",
+          "page": 23
+        },
+        {
+          "label": "d",
+          "text": "The earth contains an atmosphere while the moon does not. Give the reason.",
+          "page": 23
+        }
+      ],
+      "text": "The escape speed for an object from the earth is 11.2km/s. a) What is mean by escape speed? b) Arrive at an expression for the escape speed from the earth. c) Explain whether the escape speed depends on the mass of the object or not. d) The earth contains an atmosphere while the moon does not. Give the reason.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q30",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q10B",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10B",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define the acceleration due to gravity (g).",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for the variation of g at a depth 'd' below the surface of earth.",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "At what height 'h' will the value of 'g' be half of that on the surface of the earth?",
+          "page": 23
+        }
+      ],
+      "text": "The acceleration due to gravity (g) on the surface of the earth is 9.8m/s2. a) Define the acceleration due to gravity (g). b) Derive an expression for the variation of g at a depth 'd' below the surface of earth. c) At what height 'h' will the value of 'g' be half of that on the surface of the earth?",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q31",
+        "score": 0.992
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q11",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following: Fundamental force Planetary motion Newton's first law Centripetal force Strong force Recoil of the gun Kepler's law Nuclear force Circular motion Inertia Newton's third law Gravitational force",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u07-ch08-q12",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name any two satellites.",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "Differentiate escape velocity from orbital velocity.",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "For an earth satellite show that Escape Velocity = 2 ×Orbital Velocity.",
+          "page": 23
+        }
+      ],
+      "text": "Nowadays we are familiar with satellites. a) Name any two satellites. b) Differentiate escape velocity from orbital velocity. c) For an earth satellite show that Escape Velocity = 2 ×Orbital Velocity.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q33",
+        "score": 0.995
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q13",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The value of acceleration due to gravity is maximum at the................. i. Poles ii. Equator",
+          "page": 23
+        },
+        {
+          "label": "iii",
+          "text": "Center of the earth",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "Find the height at which 'g' is reduced to g/2.",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "A rat and a horse are to be projected from earth into space. State whether the velocity is the same or different in projecting each animal. Justify.",
+          "page": 23
+        }
+      ],
+      "text": "a) The value of acceleration due to gravity is maximum at the................. i. Poles ii. Equator iii. Center of the earth b) Find the height at which 'g' is reduced to g/2. c) A rat and a horse are to be projected from earth into space. State whether the velocity is the same or different in projecting each animal. Justify.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q34",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q14",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Imagine a point mass 'm' maintained at the centre of a shell of uniform density having mass 'M'. If the radius of the shell is R, what will be the gravitational force exerted by the shell on the point mass? Explain.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q35",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q15",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why does earth impart same acceleration on all bodies?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "Show graphically the variation of strength with distance from the centre of the earth outwards.",
+          "page": 24
+        }
+      ],
+      "text": "The acceleration of a body due to the force exerted by earth on it is known as acceleration due to gravity. a) Why does earth impart same acceleration on all bodies? b) Show graphically the variation of strength with distance from the centre of the earth outwards.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q36",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q16",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Can a person on the moon experience weight? Why?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "A satellite is revolving very close to earth. What is the percentage increase in velocity needed to make it escape from the gravitational field of the earth?",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "Acceleration due to gravity 'g' depends on the distance 'r' from the center of the earth. Draw a graph showing the variation of 'g' with 'r'.",
+          "page": 24
+        }
+      ],
+      "text": "A person in an artificial satellite of the earth experiences weightlessness The moon is a natural satellite of the earth. a) Can a person on the moon experience weight? Why? b) A satellite is revolving very close to earth. What is the percentage increase in velocity needed to make it escape from the gravitational field of the earth? c) Acceleration due to gravity 'g' depends on the distance 'r' from the center of the earth. Draw a graph showing the variation of 'g' with 'r'.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q37",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q17",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The earth revolves around the sun in an elliptical orbit. The closet approach of the earth with the sun is called perihelion. When the approaches the perihelion, its speed increases. Explain this principle.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q39",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q18",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Obtain an expression for the acceleration due to gravity of a body in terms of the mass of the earth.",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "If you imagine the motion of a body from the centre of the earth to the surface of the moon, what change will you observe in the weight of the body during that motion? (Neglect the effect of all other objects).",
+          "page": 24
+        }
+      ],
+      "text": "weight of a body is the force of gravitational attraction experienced by it. It is equal to the product of mass of the body and acceleration due to gravity. a) Obtain an expression for the acceleration due to gravity of a body in terms of the mass of the earth. b) If you imagine the motion of a body from the centre of the earth to the surface of the moon, what change will you observe in the weight of the body during that motion? (Neglect the effect of all other objects).",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q40",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q19",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Why does a satellite revolve around the earth in a circular path?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "Why is it easy to lift a heavy stone in water?",
+          "page": 24
+        }
+      ],
+      "text": "There are different types of forces in nature. We learnt their effects and applications. Give the exact reasons for the following. a) Why does a satellite revolve around the earth in a circular path? b) Why is it easy to lift a heavy stone in water?",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q41",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q20A",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20A",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The minimum velocity with which a body is to be projected so that it never returns to earth is called the escape velocity. Arrive at an expression for escape velocity of earth.",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "Explain whether escape velocity depends on mass of the body or not.",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "Show how escape velocity and orbital velocity are related. OR 20B a) What will happen to acceleration due to gravity",
+          "page": 24
+        },
+        {
+          "label": "i",
+          "text": "If the earth stops rotating",
+          "page": 24
+        },
+        {
+          "label": "ii",
+          "text": "If the rotational speed is increased?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "Keeping the mass of earth the same if the diameter is shrinked by 1%, what will be the percentage change in acceleration due to gravity on the surface.",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "If the radius of earth suddenly reduces to half its value, what will be its effect on the duration of the day?",
+          "page": 24
+        }
+      ],
+      "text": "a) The minimum velocity with which a body is to be projected so that it never returns to earth is called the escape velocity. Arrive at an expression for escape velocity of earth. b) Explain whether escape velocity depends on mass of the body or not. c) Show how escape velocity and orbital velocity are related. OR 20B a) What will happen to acceleration due to gravity i. If the earth stops rotating ii. If the rotational speed is increased? b) Keeping the mass of earth the same if the diameter is shrinked by 1%, what will be the percentage change in acceleration due to gravity on the surface. c) If the radius of earth suddenly reduces to half its value, what will be its effect on the duration of the day?",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q42",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u07-ch08-q21",
+      "source": "saju",
+      "unit": 7,
+      "pre2023Chapter": 8,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 25,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Explain the term escape velocity. What is its value on the surface of the earth?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "The radius of the earth is reduced by 4 % of its initial value. The mass of the earth remains unchanged. What will be the percentage of change in the escape velocity?",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "Assuming that planets move in circular orbits, derive Kepler's third law on planetary motion.",
+          "page": 25
+        }
+      ],
+      "text": "When we throw a stone into the air, it comes back to the earth. But when we increase the speed of the stone, it may escape from the gravitational attraction of the earth. a) Explain the term escape velocity. What is its value on the surface of the earth? b) The radius of the earth is reduced by 4 % of its initial value. The mass of the earth remains unchanged. What will be the percentage of change in the escape velocity? c) Assuming that planets move in circular orbits, derive Kepler's third law on planetary motion.",
+      "aneeshMatch": {
+        "id": "aneesh-u07-ch08-q44",
+        "score": 1.0
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "13_kamil_ch07.pdf",
+    "pyqStartPage": 6,
+    "pyq": [
+      {
+        "id": "kamil-u07-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "The escape speed of an object from the earth is 11.2 km/s. (a) Define escape speed of an object. (b) How escape speed is related to the mass of the object ?",
+        "solutionHint": {
+          "id": "hspta-u07-010",
+          "score": 0.571
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "3",
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "(a) Choose the correct alternative : (i)Acceleration due to gravity increases/decreases with increasing altitude. (ii)Acceleration due to gravity increases /decreases with increasing depth. (iii) The total energy of an orbiting satellite is negative of its kinetic/potential energy. (iv) The polar satellite go around the earth in a north-south direction/east-west direction. (b) State Kepler's law of time periods",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u07-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 3,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "State Kepler's law of orbits and law of periods",
+        "solutionHint": {
+          "id": "hspta-u07-052",
+          "score": 0.681
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020",
+          "Improvement 2021",
+          "Improvement 2022"
+        ],
+        "marks": [
+          "3",
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "The minimum speed with which an object is projected such that it permanently escapes from the gravitational field of the earth is called escape speed (a) Obtain expression for the escape speed from the earth (b) Show that escape speed is √2 times the orbital speed",
+        "solutionHint": {
+          "id": "hspta-u07-057",
+          "score": 0.556
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 5,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "State Newton's Universal Law of Gravitation.",
+        "solutionHint": {
+          "id": "apt-u07-q03",
+          "score": 0.851
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 6,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Derive an expression for acceleration due to gravity at any point above the surface of earth.",
+        "solutionHint": {
+          "id": "hspta-u07-028",
+          "score": 0.749
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 7,
+        "examTags": [
+          "Improvement 2021",
+          "March 2022"
+        ],
+        "marks": [
+          "2",
+          "3"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "(a) Write the unit and dimensional formula of gravitational constant. (b) Derive an expression for acceleration due to gravity at a depth below the surface of earth.",
+        "solutionHint": {
+          "id": "aptnum-u07-q09-09",
+          "score": 0.549
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 8,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Write the value of escape velocity of an object from the surface of moon.",
+        "solutionHint": {
+          "id": "apt-u07-q07",
+          "score": 0.929
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 9,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "What is the weight of a body at the centre of Earth ? (sub qn 4,ark)",
+        "solutionHint": {
+          "id": "hspta-u07-022",
+          "score": 0.683
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 10,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "3"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Assuming satellite orbits around a planet to be circular. Obtain expressions for orbital velocity and time period of a satellite around earth.",
+        "solutionHint": {
+          "id": "apt-u07-q09",
+          "score": 0.791
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 11,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "(a) The vale of acceleration due to gravity is maximum at the -------------------- (Poles, Equator, Centre of the earth) (b) Find the height at which g is reduced to g/2",
+        "solutionHint": {
+          "id": "hspta-u07-008",
+          "score": 0.767
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 12,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "1",
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "(a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. If t1 and t2 be the time taken by the planet to go from P1 to P2 and from P3 to P4 respectively. The two shaded parts have equal area, then (i) t 1 < t 2 (ii) t 1 = t 2 (iii) t 1 > t 2 (iv) t 2 = -t 1 (b)State the law which explains the above case",
+        "solutionHint": {
+          "id": "apt-u07-q10",
+          "score": 0.842
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 13,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "1",
+          "3",
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Escape velocity from the earth for a body of mass m is 11 km/s. (a) If the body is projected at an angle of 45o with the vertical, the escape velocity will be (i) 11√2km/s (ii) 22√2km/s (iii) 22 km/s (iv) 11 km/s (b) Derive an expression for the escape velocity of an object from the surface of the earth. (c) The moon has no atmosphere. Why ?",
+        "solutionHint": {
+          "id": "apt-u07-q11",
+          "score": 0.661
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q14-14",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 14,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 7,
+        "text": "The dimensional formula for gravitational constant (a) M LT -2 (b) M L 2T -2 (c) M -1L 3T -2 (d) M -1L 2T -2",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u07-pyq-q15-15",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 15,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "State Kepler's laws of planetary motion",
+        "solutionHint": {
+          "id": "hspta-u07-054",
+          "score": 0.916
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q16-16",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 16,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "1",
+          "3"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "(a) What do you mean by escape speed (b) Derive an expression for the escape speed from the surface of the earth",
+        "solutionHint": {
+          "id": "hspta-u07-028",
+          "score": 0.588
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q17-17",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 17,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Acceleration due to gravity is independent of _____ . (mass of earth /mass of body)",
+        "solutionHint": {
+          "id": "hspta-u07-005",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q18-18",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 18,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "1+3+1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Potential energy is an energy relative to conservative force. (a) Define gravitational Potential energy. (b) Derive the equation for gravitational Potential energy of a particle on earth surface. (c) Is Gravitational Potential energy positive or negative ? Comment on it.",
+        "solutionHint": {
+          "id": "apt-u07-q15",
+          "score": 0.844
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q19-19",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 19,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "At the centre of Earth, the value of g is -------------",
+        "solutionHint": {
+          "id": "hspta-u07-003",
+          "score": 0.75
+        }
+      },
+      {
+        "id": "kamil-u07-pyq-q20-20",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 7,
+        "number": 20,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "What is escape speed ? Obtain the relation between escape speed and orbital velocity of satellite",
+        "solutionHint": {
+          "id": "hspta-u07-006",
+          "score": 0.5
+        }
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u07-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 7,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Calculate the gravitational force of attraction between a proton and an electron separated at a distance of 10 -6m Soln) [Ans: 2650 km] don't use h<<R approximation]"
+      },
+      {
+        "id": "kamil-u07-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 7,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Derive an equation for the orbital velocity of a satellite."
+      },
+      {
+        "id": "kamil-u07-extra-q03-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 7,
+        "number": 3,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "An artificial satellite revolves around the earth at a height of 1000 km. The radius of the earth is"
+      },
+      {
+        "id": "kamil-u07-extra-q06-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 7,
+        "number": 6,
+        "examTags": [
+          "March 2017"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 7,
+        "pageEnd": 8,
+        "text": "38 x10 3km. Mass of the earth 6 x10 24 kg and G=6.67 x 10 -11 Nm 2kg -2. Find its orbital velocity and period of revolution. [Ans: vo=7364m/s T=6297s ] 4. An artificial satellite circulating the earth is at a height 3400 km from the surface of the earth. If the radius of the earth is 6400 km and g=9.8 m/s2. Calculate the orbital velocity of the satellite Soln) [Ans: 6.39 km/s] 5. Draw a graph showing the variation of 'g' with depth and height from the surface of the earth. Assume that the density of the earth is constant. Soln) 6. True or False ? The escape speed of a body from the earth depend on a. the mass of the body b. the direction of projection c. the height of location from where the body is launched."
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u07-q01",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 1,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "qText": "Identify the fundamental force in nature from the following SEPTEMBER 2021 (i)Gravitational force (ii) Elastic force (iii) Restoring force (iv) Frictional force",
+      "ansText": "Ans : Gravitational force"
+    },
+    {
+      "id": "apt-u07-q02",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 2,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "qText": "Name the branch of Science which deals with the study of stars. SEPTEMBER 2021",
+      "ansText": "Ans :Astrophysics"
+    },
+    {
+      "id": "apt-u07-q03",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 3,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "qText": "State Newton's universal law of gravitation SEPTEMBER 2021",
+      "ansText": "Ans ::Any two material bodies in the universe experiences a force of attraction which is directly proportional to the product of their masses and inversely proportional to the square of the distance between them. F = Gm1m2 r2 Derive the expression for acceleration due to gravity at any point above the surface of earth. September 2021, IMPT 2022,IMPT 2023"
+    },
+    {
+      "id": "apt-u07-q04",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 4,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 28,
+      "pageEnd": 28,
+      "qText": "",
+      "ansText": "Ans : On the surface of earth, g = GM R2 At a height 'h' from the surface of earth , g' = GM (R+h)2 g′ g = R2 (R+h)2 g' = g R2 (R+h)2 If h ≪R , g' = g (1- 2h R )"
+    },
+    {
+      "id": "apt-u07-q05",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 28,
+      "pageEnd": 29,
+      "qText": "Derive an expression for escape velocity of an object from the surface of earth. SEPTEMBER 2021 Or Derive an expression for the escape velocity of an object from the surface of earth MARCH 2023 Or What do you mean by escape speed? MARCH 2024, 2025,IMPT2022 Derive the expression for escape speed of a body from the surface of earth MARCH 2024,IMPT2022",
+      "ansText": "Ans: Escape velocity (ve ) is the minimum speed needed for an object to escape a planet's gravitational pull At the surface KE = 1 2 mve2 and PE = - GMm R At infinity both KE and PE are zero, According to the conservation of energy, 1 2 mve2 + -- GMm R = 0 Solving, ve = √2GM R = √2Rg The value of escape velocity from the surface of earth is 11.2 km/s"
+    },
+    {
+      "id": "apt-u07-q06",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 29,
+      "pageEnd": 29,
+      "qText": "(a) Write unit and dimensional formula of gravitational constant. September 2021 Unit Nm2kg2 Dimension M-1L3T-2 (b) Derive an expression for acceleration due to gravity at a depth below the surface of earth OR The value of acceleration due to gravity decreases with depth. MARCH 2022,IMPT2022 (i) Derive an expression for acceleration due to gravity at a depth 'd' below the surface of earth (ii) What is the weight of a body at the centre of Earth?",
+      "ansText": "Ans: On the surface of earth, g = GM R2 = G 4 3 πR3 R2 ρ At a depth 'd' from the surface of earth , g' =G 4 3 π(R-d)3 R2 ρ g′ g = (R-d) R g' = g (R-d) R g' = g(1 - d R) Ans: (ii) g' = g(1 - d R) At the centre of earth d = R g' = 0 ∴ mg = 0 , the weight of the body at the centre of earth equal to zero"
+    },
+    {
+      "id": "apt-u07-q07",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 29,
+      "pageEnd": 29,
+      "qText": "Write the value of escape velocity of an object from the surface of moon MARCH 2022",
+      "ansText": "Ans: 2.3 km/s"
+    },
+    {
+      "id": "apt-u07-q08",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "qText": "Check the dimensional correctness of the relation: v = √GM R MARCH 2022 where v is orbital velocity ,G is gravitational constant and R is radius of Earth.",
+      "ansText": "Ans : [v] = LT-1 [√GM R ] = √M-1L3T-2M L = LT-1 [LHS] = [RHS] The given equation is dimensionally correct."
+    },
+    {
+      "id": "apt-u07-q09",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 9,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "qText": "Assuming satellite orbits around a planet to be circular MARCH 2022 (i) Obtain expressions for orbital velocity and time period of a satellite around earth. (ii) Write one use each for geostationary and polar satellites.",
+      "ansText": "Ans: (i) mv02 (r+h) = GMm (R+h)2 Orbital velocity , vo= √ GM (R+h) Time period ,T = 2π(R+h) vo = 2π(R+h) √GM (R+h) = 2π(R+h) 3 2 √GM (iii) Uses of geostationary satellites 1.Telecommunications and Broadcasting 2. Meteorology and Environmental monitoring 3.Defence , Intelligence Navigation Uses of polar satellites 1. Weather forecasting and Meteorology 2. Earth Observation and Remote Sensing 3. Environmental monitoring 4. Military Surveilliance 5. Scientific Research 6. Telecommunication"
+    },
+    {
+      "id": "apt-u07-q10",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 10,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 30,
+      "qText": "(a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. If t1 and t2 be the time taken by the planet to go from P1 to P2 and from P3 to P4 respectively .The two shaded parts have equal area, then March 2023 (i) t1 < t2 (ii) t1=t2 (iii) t1 > t2 (iv) t2 = -t1",
+      "ansText": "Ans: t1 = t2 (iii) State the law which explains the above case. Ans: Kepler's second law. Or Law of area. Line joining the planet to the sun sweeps out equal areas in equal interval of time. .or Areal velocity is constant, dA dt = constant"
+    },
+    {
+      "id": "apt-u07-q11",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 11,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 30,
+      "pageEnd": 31,
+      "qText": "Escape velocity from the surface of earth for a body of mass m is 11 km/s. MARCH 2023 (a) If the body is projected at an angle of 450 with the vertical ,the escape velocity will be (i) 11 √2 ⁄ km/s (ii) 22√2 km/s (iii) 22 km/s (iv) 11 km/s",
+      "ansText": "Ans : 11 km/s 12 The moon has no atmosphere . Why? MARCH 2023, MARCH 2025 Ans : Moon has no atmosphere .The escape speed of gases on the surface of moon is much less than the root mean square velocity of gases due to low gravity. Due to this, all the gases escape from the surface of moon."
+    },
+    {
+      "id": "apt-u07-q13",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "qText": "State Kepler's laws of motion. March 2024",
+      "ansText": "Ans: Kepler's first law or law of orbit Orbit of a a planet is ellipse with sun at one of the foci Kepler's second law. Or Law of area. Line joining the planet to the sun sweeps out equal areas in equal interval of time. .or Areal velocity is constant, dA dt = constant Kepler's third law or law of period. Square of time period of revolution of a a planet is directly proportional to cube of semi major axis T2 ∝a3"
+    },
+    {
+      "id": "apt-u07-q14",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 14,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "qText": "Acceleration due to gravity is independent of ___ (mass of earth / mass of body) MARCH 2025",
+      "ansText": "Ans: mass of body"
+    },
+    {
+      "id": "apt-u07-q15",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 15,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "qText": "Potential energy is an energy relative to conservative force. MARCH 2025 ,IMPT2023 (a) Define gravitational Potential energy. (b) Derive the equation for gravitational potential energy of a particle on earth surface and hence derive gravitational potential (c) Is gravitational Potential energy positive or negative? Comment on it.",
+      "ansText": "Ans: (a) The gravitational potential energy of a a body at a point is defined as the amount of work done in bringing the body from infinity to that point against the gravitational force. (b) dW = Fdx = GMm x2 dx Work done in bringing the body from infinity to on earth surface. W = ∫dW R ∞ = ∫ GMm x2 R ∞ dx = - GMm R This work done is stored inside the body as its gravitational potential energy(U) U = - GMm R Gravitational potential is the work done to bring unit mass from infinity to the point. Gravitational potential =- GM R (c ) Gravitational potential energy is negative. It shows that it is a bound system"
+    },
+    {
+      "id": "apt-u07-q16",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 16,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 31,
+      "qText": "At what height above the earth's surface, the value of g is same as that in a mine 80km deep. IMPT 2022",
+      "ansText": "Ans: gh=gd G(1- 2h R) = g (1- d R ) 2h = d h = d 2 = 80 2 = 40km"
+    },
+    {
+      "id": "apt-u07-q17",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 17,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 31,
+      "pageEnd": 32,
+      "qText": "At what height the value of g will be half of that on the surface of earth. IMPT 2023 Ans g' = g (1- 2h R ) g 2 = g (1- 2h R ) ∴ h= R 4",
+      "ansText": ""
+    },
+    {
+      "id": "apt-u07-q18",
+      "source": "apt_kozhikode",
+      "unit": 7,
+      "number": 18,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 32,
+      "pageEnd": 32,
+      "qText": "Acceleration due to gravity depends on mass and radius of the planet. IMPT2022 (a) Write an equation for Acceleration due to gravity in terms of mass and at radius of the planet (b) A body weighs 63 N on the surface of earth. What is the gravitational force on it due to the earth at a height equal to half the radius of the earth.",
+      "ansText": "Ans : (a) g = GM R2 (b) At a height equal to half the radius of the earth , h = R 2 g' = GM (R+h)2 substituting for h we get g'= 4 9 g mg'= m 4 9 g = 4 9 mg = 4 9 × 63 = 28 N"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u07-001",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "The acceleration due to gravity-----------with increase of altitude.",
+      "ansText": "Ans: Decreases."
+    },
+    {
+      "id": "hspta-u07-002",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "The acceleration due to gravity ----------with increase of depth.",
+      "ansText": "Ans: Decreases."
+    },
+    {
+      "id": "hspta-u07-003",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 3,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "At the centre of earth , the acceleration due to gravity ,g= -------",
+      "ansText": "Ans : Zero."
+    },
+    {
+      "id": "hspta-u07-004",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "Three objects with a mass of 40 kg each are placed in a straight line 50 cm apart. What is the net gravitational force at the centre object due to the other two?",
+      "ansText": "Ans: Zero."
+    },
+    {
+      "id": "hspta-u07-005",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "Acceleration due to gravity is independent of ............ (Mass of earth / mass of body)",
+      "ansText": "Ans: Mass of body."
+    },
+    {
+      "id": "hspta-u07-006",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "Write the relation between acceleration due to gravity and gravitational constant.",
+      "ansText": "Ans: g=GM R 2"
+    },
+    {
+      "id": "hspta-u07-007",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "Define acceleration due to gravity",
+      "ansText": "Ans: The acceleration produced in a body due to force of gravity is called acceleration due to gravity and its value is 9.8 m/ s2."
+    },
+    {
+      "id": "hspta-u07-008",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "The value of acceleration due to gravity is maximum at the ------------------ i) Poles ii) equator iii) Centre of the earth (iv) None of these",
+      "ansText": "Ans: Poles"
+    },
+    {
+      "id": "hspta-u07-009",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "a) A ball bounces more on the surface of the moon than on the earth. Explain why.",
+      "ansText": "Ans: 1) small acceleration due to gravity at the surface of moon. 2) Zero air friction b) Acceleration due to gravity is independent of ................ (mass of earth / mass of body) Ans: Mass of the body"
+    },
+    {
+      "id": "hspta-u07-010",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "Escape speed of an object from the earth.......Ans: 11.2 km/s",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u07-011",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "A rat and a horse are to be projected from earth into space. State whether the velocity is the same or different in projecting each animal. Justify.",
+      "ansText": "Ans: Yes. Escape velocity is independent of the mass of the body projected."
+    },
+    {
+      "id": "hspta-u07-012",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "What will be the period of a simple pendulum, if this experiment is performed inside a satellite?",
+      "ansText": "Ans: we have, T = 2π√ l g In a satellite which is revolving around earth, g = 0. Therefore T = Infinity. That means, the simple pendulum will not oscillate at all."
+    },
+    {
+      "id": "hspta-u07-013",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 102,
+      "qText": "Value of universal Gravitational constant is.......",
+      "ansText": "Ans. 6.67×10-11 Nm2/kg2"
+    },
+    {
+      "id": "hspta-u07-014",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "The gravitational force between two masses in air is F. If they are inside water of density 1000Kg/m3at the same initial distance. The new gravitational force will be",
+      "ansText": "Ans: F"
+    },
+    {
+      "id": "hspta-u07-015",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Dimensional formula of acceleration due to gravity is.......",
+      "ansText": "Ans. LT-2"
+    },
+    {
+      "id": "hspta-u07-016",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 16,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Variation of g with height is given by the equation......",
+      "ansText": "Ans. g'= gR 2 (R+h) 2"
+    },
+    {
+      "id": "hspta-u07-017",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Mass of earth is.....",
+      "ansText": "Ans. 6×1024 kg"
+    },
+    {
+      "id": "hspta-u07-018",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Radius of earth is......",
+      "ansText": "Ans. 6400km"
+    },
+    {
+      "id": "hspta-u07-019",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Volume of earth is.... a) Ans. 1021m3",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u07-020",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 20,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Density of earth is......",
+      "ansText": "Ans. 6×103 kg/m3"
+    },
+    {
+      "id": "hspta-u07-021",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 21,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Density of earth is given by the eqn....",
+      "ansText": "Ans. 3 g 4 πRG"
+    },
+    {
+      "id": "hspta-u07-022",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 22,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Weight of a body of mass m, at the centre of the earth is....",
+      "ansText": "Ans: Zero"
+    },
+    {
+      "id": "hspta-u07-023",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 23,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "An object is placed at four different points A, B, C & D near the Surface of earth. which of the point, the object feel Maximum weight",
+      "ansText": "Ans: A"
+    },
+    {
+      "id": "hspta-u07-024",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 24,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "Choose the correct alternative i.g increases / decreases with increase in the altitude",
+      "ansText": "Ans. g decreases ii.g independent of the mass of the earth / mass of the body. Ans. Mass of the body iii.g is maximum/ minimum at the poles. Ans. Maximum iv.g increases / decreases with increase in the depth Ans. g decreases"
+    },
+    {
+      "id": "hspta-u07-025",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 25,
+      "scoreSection": "One",
+      "page": 103,
+      "qText": "A planet moves around the sun in an elliptical orbit with the sun at one of its foci. The physical quantity associated with the motion of the planet that remains constant with time is:.............. (velocity, centripetal force, linear momentum, angular momentum)",
+      "ansText": "Ans: Angular momentum is conserved (constant) because of the force of gravitational attraction between the planets and the sun exerts zero torque on the planet."
+    },
+    {
+      "id": "hspta-u07-026",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 26,
+      "scoreSection": "One",
+      "page": 104,
+      "qText": "Kepler's second law states that the radius vector to a planet from the sun sweeps out equal areas in equal intervals of time. This law is a consequence of the conservation of ............... (time, mass, angular momentum, linear momentum)",
+      "ansText": "Ans: angular momentum"
+    },
+    {
+      "id": "hspta-u07-027",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 104,
+      "qText": "A ball bounces more on the surface of the moon than on the earth. Explain why.",
+      "ansText": "Ans:Ball bounces more on the surface of the moon because acceleration due to gravity at the moon is 1/6 th that of the earth."
+    },
+    {
+      "id": "hspta-u07-028",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 104,
+      "qText": "Derive an expression for variation of 'g' with height 'h' from the surface of earth.",
+      "ansText": "Ans: Let g--> acceleration due to gravity on the surface of earth. gh--> acceleration due to gravity at a height 'h'. h--> height from the surface of earth. R--> Radius of earth. M--> Mass of earth. We have g=GM R 2 and gh= GM (R+h) 2 Therefore gh= GM R 2(1+ h R ) 2=g(1+ h R ) -2 For h R << 1 , using binomial expression, gh=g[1-2h R ] Thus the acceleration due to gravity decreases with height from the surface of earth."
+    },
+    {
+      "id": "hspta-u07-029",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 104,
+      "qText": "How do you explain weightlessness in an artificial satellite?",
+      "ansText": "Ans:Astronauts merely feel weightless because there is no external contact force pushing or pulling upon their body. They are in a state of free fall."
+    },
+    {
+      "id": "hspta-u07-030",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 104,
+      "qText": "Can a person on the moon experience weight? Why?",
+      "ansText": "Ans:Yes. Because there is a gravitational force of moon acting on the person. It is approximately 1/6 th of that due to earth. So the person experiences weight."
+    },
+    {
+      "id": "hspta-u07-031",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 104,
+      "qText": "If you imagine the motion of a body from the centre of the earth to the surface of the moon, what change will you observe in the weight of the body during that motion? (Neglect the effect of all other objects).",
+      "ansText": "Ans:At the centre of earth g=0, therefore the body feel weightlessness. As it moves to wards the surface 'g' increases and hence the weight. At the surface of earth 'g' is maximum and hence weight is maximum. As it goes from the surface of earth towards moon again 'g' decreases with height and hence weight decreases to a minimum."
+    },
+    {
+      "id": "hspta-u07-032",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 104,
+      "qText": "Why does earth impart same acceleration on all bodies?",
+      "ansText": "Ans:Acceleration due to gravity g=GM E RE 2 Where G--> gravitational constant. ME --> mass of earth RE --> Radius of earth. Here Acceleration due to gravity is independent of shape, size and mass of the body. Thus earth impart same acceleration on all bodies."
+    },
+    {
+      "id": "hspta-u07-033",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 105,
+      "qText": "At what height 'h' the value of 'g' will be half of that on the surface of the earth? (Radius of earth is =6400km)",
+      "ansText": "Ans:At a height 'h' gh=g[ R R+h ] 2 When gh= g 2 g 2=g[ R R+h ] 2 1 2=[ R R+h] 2 1 √2 = R R+h R+h=√2 R h=(√2-1)R Therefore h=(1.44-1)×6400=2650km."
+    },
+    {
+      "id": "hspta-u07-034",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 105,
+      "qText": "Draw a graph showing the variation of 'g' with depth and height from the surface of the earth. Assume that the density of earth is constant.",
+      "ansText": "Ans:"
+    },
+    {
+      "id": "hspta-u07-035",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 105,
+      "qText": "Imagine a point mass 'm' maintained at the centre of a shell of uniform density having mass 'M'. If the radius of the shell is R, what will be the gravitational force exerted by the shell on the point mass? Explain",
+      "ansText": "Ans:Zero. As it is considered as the entire mass of the shell is concentrated at the centre of the shell."
+    },
+    {
+      "id": "hspta-u07-036",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 105,
+      "qText": "a)The kinetic energy of a satellite revolving around earth is 200MJ. What is its potential energy?",
+      "ansText": "Ans: Potential energy of the satellite = - 400 M J b)How much energy is required for it to escape from the gravitational pull of earth? Ans: Minimum 200MJ energy (= T.E) is required to escape from the gravitational pull of earth."
+    },
+    {
+      "id": "hspta-u07-037",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "Why G is called universal Gravitational constant?",
+      "ansText": "Ans:The gravitational force between two masses is independent of the medium in which masses are placed."
+    },
+    {
+      "id": "hspta-u07-038",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "Mass and weight of an object on the surface of the Earth is 10kg and 98 N. What are the corresponding values when the object is placed on the surface of moon ( given that acceleration due to gravity on the surface of moon is g/6)",
+      "ansText": "Ans: Mass on the surface of moon= 10kg weight = mg' = mg/6= 98/6 = 16.33 N"
+    },
+    {
+      "id": "hspta-u07-039",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "Find the value of g at a height equal to Radius of earth?",
+      "ansText": "Ans. g' = gR 2 (R+h) 2 g'= gR 2 (R+R) 2 g'= gR 2 4 R 2 g'= g 4"
+    },
+    {
+      "id": "hspta-u07-040",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "The tidal effect of moon's pull is greater than tidal effect of the sun although sun's pull is greater than moon's pull?",
+      "ansText": "Ans. The distance between moon and earth is very much less than distance between sun and earth. So the force due to moon is greater than that of sun."
+    },
+    {
+      "id": "hspta-u07-041",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "Among the known types of forces in nature, gravitational force is weakest, then why it plays a dominant role for motion of bodies on the terrestrial, astronomical and cosmological scale.",
+      "ansText": "Ans. Gravitational force will be dominating when the masses are large. Here the bodies are lighter but mass of earth is large. Similar to that if planets are considered gravitational force have dominant role"
+    },
+    {
+      "id": "hspta-u07-042",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "Which is greater, the attraction of earth for 1 kg of iron or attraction of 1 kg irons for earth? Explain.",
+      "ansText": "Ans. Both forces are same. One is the action and the other one is the reaction. As per newton's third law action and reaction are equal and opposite. So they are same"
+    },
+    {
+      "id": "hspta-u07-043",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "No two bodies on earth move towards each other due to force of gravitational attraction between them. Why?",
+      "ansText": "Ans. Here the masses are lighter, so the gravitational force between them will be very small"
+    },
+    {
+      "id": "hspta-u07-044",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "When an apple falls towards the earth, the earth move up to meet apple. Is this true? If yes why earth's motion is not noticeable?",
+      "ansText": "Ans. No. F=ma. Here mass of earth is very large, so acceleration produced on earth will be infinitesimally small, so there is no noticable movement."
+    },
+    {
+      "id": "hspta-u07-045",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 19,
+      "scoreSection": "Two",
+      "page": 106,
+      "qText": "An aircraft is going from earth to moon how does its weight change as it goes from earth to moon? Will be there any change in mass?",
+      "ansText": "Ans. No. Mass is a constant. It will not change from place to place"
+    },
+    {
+      "id": "hspta-u07-046",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "Why one can jump higher on the surface of moon. than on earth?",
+      "ansText": "Ans. g on the surface of moon is 1/6 to the g of earth. So weight will be reduced. So we can jump more height on the surface of moon than on the earth"
+    },
+    {
+      "id": "hspta-u07-047",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 21,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "Explain why tennis ball bounces higher on hills than in plains?",
+      "ansText": "Ans. g at the top of hills should be small comparing to that at the surface. So weight will be less and it bounces more at the top of hills"
+    },
+    {
+      "id": "hspta-u07-048",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 22,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "Find the value of g of a planet having mass 4 times that of earth and radius double that of earth? g=GM/R2 g'= G4M/(2R)2 g'= 4GM/4R2 g'= GM/R2 g'=g",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u07-049",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 23,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "Find the value of g at a depth equal to 1/4 of radius of earth?",
+      "ansText": "Ans. g'= g(1-d R) g'= g(1-R/ 4 R ) g'=g(1-1/4) g'=3g/4"
+    },
+    {
+      "id": "hspta-u07-050",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 24,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "Escape the velocity of a planet is 20 km/s. Find the orbital velocity of the smallest possible orbit.",
+      "ansText": "Ans: Ve = Vo√2 Vo = Ve/√2 = 20/√2 Vo = 14.14 km/s"
+    },
+    {
+      "id": "hspta-u07-051",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 25,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "Earth revolves around the sun in elliptical orbit. The closest approach of earth with the sun is called perihelion. When earth approaches the perihelion, its speed increases. Explain?",
+      "ansText": "Ans: For any planet like earth, L = mvr = constant vr = constant When earth is near to sun r decreases hence v increases."
+    },
+    {
+      "id": "hspta-u07-052",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 26,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "State Kepler's first law of planetary motion.",
+      "ansText": "Ans: \"Every planet revolves round the sun in an elliptical orbit with sun at one of its foci\"."
+    },
+    {
+      "id": "hspta-u07-053",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 27,
+      "scoreSection": "Two",
+      "page": 107,
+      "qText": "State Kepler's second law of planetary motion.",
+      "ansText": "Ans: \"The radius vector drawn from the sun to the planet sweeps out equal areas in equal intervals of time\""
+    },
+    {
+      "id": "hspta-u07-054",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 28,
+      "scoreSection": "Two",
+      "page": 108,
+      "qText": "State Kepler's third law of planetary motion.",
+      "ansText": "Ans: \"The square of the time period of revolution of the planet around the sun is proportional to the cube of the semi-major axis of the elliptical orbit\" T 2 α a3 1 Acceleration due to gravity decreases with depth. (a). Prove the above statement by deriving the proper equation. (b). Using the equation, show that acceleration due to gravity is maximum at the surface and zero at the centre of the earth. Ans:(a) Let g--> acceleration due to gravity on the surface of earth. gd--> acceleration due to gravity at a depth 'd'. d--> depth from the surface of earth. R--> Radius of earth. M--> Mass of earth. ρ-->density of earth. We have g=GM R 2 But mass M=4 3 π R 3ρ Therefore g=4 3 πRρG Similarly gd=4 3 π(R-d)ρG Therefore gd=g[1-d R ] Thus the acceleration due to gravity decreases with depth from the surface of earth. (b) At the surface of earth d=0, therefore acceleration due to gravity is maximum. At the centre of earth d=R, therefore acceleration due to gravity is equal to zero. 2 Find the height at which g become 1/3 of g at the surface?(Radius of earth is =6400km) Ans. g' = gR 2 (R+h) 2 g 3 = gR 2 (R+h) 2 (R+h)2=3R2 R+h= √3R h=( √3 -1)R h=(1.73-1)×6400Km h=0.73×6400Km h=4672Km 3 Find the height at which value of g at that point is equal to value of g at a depth 600Km from the surface? Ans. At a height g'= g(1-2h R ) At a depth g'= g(1-d R) Both are equal. g(1-2h R ) = g(1-d R) (1-2h R ) = (1-d R) 2h=d h=d/2 h=600/2=300Km 4 Find the percentage change in g at a height 3200 Km from the surface of earth? (Radius of earth is =6400km) Ans: g' = gR 2 (R+h) 2 g'= gR 2 (R+ R 2 ) 2 g'= gR 2 (9R 2) 4 g'=4g/9 Percentage change =(g-g')*100/g =5*100/9 =55% 5 A comet orbits round the sun in a highly elliptical orbit. (i) Does the comet have a constant a) Linear speed b) Angular speed c) Angular momentum d) Kinetic energy e) Potential energy f) Total energy throughout the orbit? (ii) What are the consequences if the angular momentum is conserved? Ans: (i) angular momentum and total energy throughout the orbit. (ii) Areal Velocity, dA/dt = L/2m = constant L = mvr = constant vr = constant When r increases v decreases 6 A Saturn year is 29.5 times the earth year. How far is the saturn from the sun if the earth is 1.50×108 km away from the sun? Ans: Ts = 29.5 year, as = ?, Te = 1 year, ae = 1.50×108 km By Kepler's third law, we have Ts 2 α as 3.......... (1) Te 2 α ae 3.......... (2) (1)/(2) => Ts 2/Te 2 = as 3/ae 3 (29.5)2/1 2 = as 3/(1.50×108) 3 as = 1.43×109km 7 Prove that the areal velocity of a planet is constant. Ans: 8 Find the height at which the acceleration due to gravity is reduced to half. Ans:"
+    },
+    {
+      "id": "hspta-u07-055",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 1,
+      "scoreSection": "Four",
+      "page": 111,
+      "qText": "The value of acceleration due to gravity (g) is same for all objects at a given place. (a) Derive an equation for the acceleration due to gravity in terms of radius (R) and mass (M) of the earth. (b)Arrive at mathematical expressions for variation of g below and above the surface of the earth.",
+      "ansText": "Ans:(a)If the mass m is situated on the surface of earth, then F=mg= GmM E RE 2 Therefore Acceleration due to gravity g=GM E RE 2 Where G--> gravitational constant. ME --> mass of earth RE --> Radius of earth. (b)Variation of acceleration due to gravity with depth from the surface of earth: Let g--> acceleration due to gravity on the surface of earth. gd--> acceleration due to gravity at a depth 'd'. d--> depth from the surface of earth. R--> Radius of earth. M--> Mass of earth. ρ-->density of earth. We have g=GM R 2 But mass M=4 3 π R 3ρ Therefore g=4 3 πRρG Similarly gd=4"
+    },
+    {
+      "id": "hspta-u07-056",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 3,
+      "scoreSection": "Four",
+      "page": 111,
+      "qText": "π(R-d)ρG Therefore gd=g[1-d R ] Thus the acceleration due to gravity decreases with depth from the surface of earth. Variation of acceleration due to gravity with altitude (height) from the surface of earth: Let g--> acceleration due to gravity on the surface of earth. gh--> acceleration due to gravity at a height 'h'. h--> height from the surface of earth. R--> Radius of earth. M--> Mass of earth. We have g=GM R 2 and gh= GM (R+h) 2 Therefore gh= GM R 2(1+ h R ) 2=g(1+ h R ) -2 For h R << 1 , using binomial expression, gh=g[1-2h R ] Thus the acceleration due to gravity decreases with height from the surface of earth. 2 Earth satellites are objects which revolve around the earth. Consider a satellite at a height 'h' from the surface of the earth a) Give an equation for its orbital velocity. b) Obtain an equation for the period of the above satellite.",
+      "ansText": "Ans:a) v0 = √ GM R+h b)Time period of satellite It is the time taken by the satellite to revolve once round the earth. If r is the radius of the orbit and v is the orbital velocity, time period, T = 2π r vo -------(1) But vo = √ G M r -------- (2) Substituting eq (2) in eq (1) we get T = 2π r √ G M r = 2 π √ r 3 G M -------- (3). But r = R + h. Therefore T = 2 π √ (R+h) 3 G M -------- (4). c) The direction of revolution of geostationary satellite is from ............. i) east to west ii) west to east iii) north to south iv) south to north Ans: west to east 3 Nowadays we are familiar with satellites. a)Why does satellite need no fuel to go around a planet in its fixed orbit? Ans: While a satellite is revolving around earth, the necessary centripetal force is provided by the gravitational force of attraction. No other force is required for the satellite to keep in orbital motion. That is why a satellite needs no fuel to go around a planet in its fixed orbit. b) Obtain an equation for the orbital velocity of a satellite revolving around earth. Hence explain why the orbital velocity of a satellite is independent of mass of the satellite but depends on the mass of the planet. Ans: Consider a satellite of mass m moving round in a closed orbit of radius r with orbital velocity vo. Let M be the mass of earth and R its radius. When the satellite is in stable orbit, the centripetal force is provided by the gravitational force. That is m v0 2 r = G M m r 2 or v0 = √ G M r -------- (1) If h is the height of the satellite above earth, r = R + h v0 = √ G M R+h -------- (2) But g = G M R 2 or G M = g R2 -------- (3). Substituting eq(3) in eq(2) we get v0 = √ g R 2 R+h -------- (4) According to the above equation the orbital velocity of a satellite is independent of mass of the satellite but depends on the mass of the planet. c) The moon does not have an atmosphere around it. Give reason. Ans: If gases molecules were present in moon, the rms velocity of the gas molecules would be greater than escape velocity on the surface of moon and hence all gases molecules were escaped out."
+    },
+    {
+      "id": "hspta-u07-057",
+      "source": "hspta_malappuram",
+      "unit": 7,
+      "number": 1,
+      "scoreSection": "Five",
+      "page": 113,
+      "qText": "a) The minimum velocity with which a body is to be projected so that it never returns to earth is called the escape velocity. Arrive at an expression for escape velocity of earth.",
+      "ansText": "Ans: Let M be the mass of earth and R is its radius. Let ve be the velocity of a body of mass m with which it is to be projected so that it escapes from the gravitational field of earth. Kinetic energy near the surface of earth K.E= ½ m ve 2 Potential energy of the body on the surface of earth , P . E = -G M m R Total energy of the body near the surface of earth, T . E = K . E + P . E = ½ m ve 2 + -G M m R -------- (1) At infinity, K.E = P.E = 0. Therefore the total energy of the body at infinity = 0 -----(2) According to the law of conservation of energy, the total energy near the surface of earth is equal to the total energy at infinity. That is ½ m ve 2 + -G M m R = 0 Or ½ m ve 2 = G M m R or ve = √ 2G M R -------- (3) Put G M = g R2 in eq (3) we get, ve = √ 2 g R 2 R = √2g R ------ (4) b) Explain whether escape velocity depends on mass of the body or not. We have the escape velocity ve = √ 2G M R According to this equation the escape velocity is independent of the mass of the body. c) Show how escape velocity and orbital velocity are related. Ans: We have the orbital velocity for minimum orbit, v01 = √gR Therefore, escape velocity ve = √2g R = √2 v0 escape velocity = √2 orbital velocity for minimum orbit. d) A satellite is revolving very close to earth. What is the percentage increase in velocity needed to make it escape from the gravitational field of the earth? Ans: 41.4% Note: √2 v-v v ×100=(1.414-1)×100=41.4 %"
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u07-q01-01",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 1,
+      "page": 31,
+      "qText": "Distance of the moon from the earth is 3.84x108 m and its time period is 27.3 days. Obtain the mass of the earth.",
+      "ansText": "Solution: If M is the mass of the earth and r is the distance of the moon from the earth, then according to Kepler's third law, T2α r3 T2= (4π2/GM)x r3 ie., M= 4 π 2r3/GT2 M= 4x3.142x( 3.84x108)3/6.67x10-11(27.3x24x60x60)2 = 6.02x1024Kg."
+    },
+    {
+      "id": "aptnum-u07-q02-02",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 2,
+      "page": 31,
+      "qText": "A Saturn year is 29.5 times the earth year. How far is the Saturn from the sun if the earth is 1.5x109 Km away from the sun?",
+      "ansText": "Solution: according to Kepler's third law, T2α r3 TE2α rE3 (1) TS2α rS3 (2) (2)/(1) = TS2/TE2 = rS3/rE3 = (29.5/1)2 = rS3/(1.5x109)3 = rS3 = (29.5)2x (1.9x109)3 rS=1.432x1013m"
+    },
+    {
+      "id": "aptnum-u07-q03-03",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 3,
+      "page": 31,
+      "qText": "If the mass of one particle is increased by 50% and the mass of another particle is decreased by 50%, is there any change in gravitational force between them ?",
+      "ansText": "Solution: Yes. Decreases by25%. Calculations:- by the universal law of gravitation, F=GMm/R2 F1=[G(M+Mx50/100) (m-mx50/100)]/R2 [GMm/R2 - GMm50/100 + GmM50/100 - GMm x 50x50 / 10000]/ R2 [GMm/R2 - GMm 25/100]/R2 F- 25% of F , ie, force decreases by 25%"
+    },
+    {
+      "id": "aptnum-u07-q04-04",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 4,
+      "page": 31,
+      "qText": "The centres of two identical spheres are at a distance one metre apart. If the gravitational force between them is 1N, then find the mass of each sphere.(G=6.67x1011m3kg-1s-2)",
+      "ansText": "Solution: gravitational force F = GMM/R2 M2 = FR2/G Substituting the values, we get M= 1.224x105 kg"
+    },
+    {
+      "id": "aptnum-u07-q05-05",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 5,
+      "page": 31,
+      "qText": "Two masses M and 4M are kept at a distance of 12m apart. A small particle of mass m is to be placed so that the net gravitational force on it is zero. What will be its distance from mass M AN INITIATIVE BY APT KOZHIKODE",
+      "ansText": "Solution: Force on m by M=Force on m by 4M GM1 m/r2 = GM2 m/(d-r)2 [(d-r)/r]2=M2 /M1 [(d/r)-1]2= M2 /M1 M1 = M And M2 = 4M r = d[√M/(√M+ √4M)] = 12[√M÷ (√M+ √4M)] = 12x 1/3 = 4m"
+    },
+    {
+      "id": "aptnum-u07-q06-06",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 6,
+      "page": 32,
+      "qText": "A mass M is split into m and M-m, which are separated by a certain distance. What ratio of m/M maximises the gravitational force between them?",
+      "ansText": "Solution: If r is the distance between m and M-m, then the gravitational force between them will be , F=Gm(M-m)/r2 =G(Mm-m2)/r2 For F to be maximum dF/dm = 0 and r is constant G/r2 x d(Mm-m2)/dm =0 therefore d(Mm-m2)/dm =0 M-2m = 0 m/M =1/2"
+    },
+    {
+      "id": "aptnum-u07-q07-07",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 7,
+      "page": 32,
+      "qText": "A body weighs 63N on the surface of the earth. What is the gravitational force on it at a height equal to half the radius of the earth ?",
+      "ansText": "Solution: On the surface of the earth g =GM/R2 At a height h above the earth g'= GM/(R+h)2 . g/g' = R2/(R+h)2 = R2/(R+R/2)2 = 4/9 That is; g' = 4g/9 Then, gravitational force at the height, mg' = m x 4g/9 = mg(4/9) = 63 x (4/9) = 28N."
+    },
+    {
+      "id": "aptnum-u07-q08-08",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 8,
+      "page": 32,
+      "qText": "An earth satellite makes a complete circuit around the earth in 90 minutes. If the orbit is circular, calculate the height of the satellite above the earth. Given that the radius of earth= 6370km and g = 9.8m/s2",
+      "ansText": "Solution: T= 90 Min = 90 x 60 = 5400s R= 6370km =6370 x103 m , g = 9.8 m/s2 h=? GMm/r2 = ma = mrω2 = mr(2Π/T)2 = 4Π2mr / T2 .r3 = GMT2/4Π2 ; r = (GMT2/4Π2)1/3 = [g R2T2/ 4Π2]1/3 . r =[ (9.8 x (6370x103)2x54002) / 4Π2]1/3 = 6649 x 103m = 6649m .r = R+h = 6649km; h= 6649-6370 = 279km AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u07-q09-09",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 9,
+      "page": 33,
+      "qText": "Acceleration due to gravity on earth changes with depth and height. Find the height at which acceleration due to gravity is 1/4th that the surface of the earth.",
+      "ansText": "Solution: g' = g (1- (2h/R) ) g/4 = g (1- (2h/R) ) 1/4 = 1- 2h/R 2h/R = 1- ¼ = ¾ therefore h = ¾ X R/2 = ¾ X (6400/2) = 2400km."
+    },
+    {
+      "id": "aptnum-u07-q10-10",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 10,
+      "page": 33,
+      "qText": "An artificial satellite of mas 100 kg is in a circular orbit at 500 km above earth's surface. Taking the radius of earth as 6.5 x 106m . find (a) the acceleration due to gravity at any point along the satellite path. (b) centripetal acceleration of the satellite ?",
+      "ansText": "Solution: h=500km R+h = 6.5 x 106 + 0.5 x 106 = 7 x 106 m . g =? ; a=? a) g' = g[R/(R+h) ]2 = 9.8 x ( 6.5x106/ 7.0 x106)2 = 8.45 ms-2 b) a = v2/ r =[ gR2/ ( R +h) ] / [R+h] = R2g / (R+h)2 = (6.5 x 106)2 x 9.8 / (7.0 x 106)2 = 8.45 ms-2"
+    },
+    {
+      "id": "aptnum-u07-q11-11",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 11,
+      "page": 33,
+      "qText": "The acceleration due to gravity on the moon's surface is 1.7 m/s2. The radius of the moon's 0.27 times that of the earth. Acceleration due to gravity on the surface of the earth is 9.8m/s2. Find the ratio of the mass of the earth to that of the moon.",
+      "ansText": "Solution: for the earth ge = GMe/Re2 For the moon = gm = GMm/Rm2 Simplifying to,Me/Mm = ge/gm x (Re/Rm)2 =9.8/1.7 x (1/0.27)2 = 77.27"
+    },
+    {
+      "id": "aptnum-u07-q12-12",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 12,
+      "page": 33,
+      "qText": "Period of Saturn is 29.5 earth years. Calculate the average distance of Saturn from the sun . given that the earth's orbit is 1.5 x 108 km.",
+      "ansText": "Solution: (T1/T2)2 = (d1/d2)3 . d1 = 1.5 x108 d2 = ? We can simplify the equation and write as, d23= T22d13/T12 =(1.5 x 108)3 x 29.52 Therefore, d2 = 1.5 x 108 x 29.52/3 = 14.3 x 108 km"
+    },
+    {
+      "id": "aptnum-u07-q13-13",
+      "source": "apt_numerical",
+      "unit": 7,
+      "number": 13,
+      "page": 33,
+      "qText": "A satellite of the earth revolves in circular orbits at a height 250 km above the earth's surface. What is the period of revolution of the satellite? R=6.38 X 106m , g=9.8m/s2 AN INITIATIVE BY APT KOZHIKODE",
+      "ansText": ""
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q12",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 12,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 7,
+      "classifyNote": "hits=['universal law of gravitation']",
+      "text": "State Newton's Universal Law of Gravitation.",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q05-05",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u07-q03",
+        "score": 0.851
+      }
+    },
+    {
+      "id": "march2021-q23",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 23,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 8,
+      "unitGuess": 7,
+      "classifyNote": "hits=['acceleration due to gravity']",
+      "text": "Derive an expression for acceleration due to gravity at any point above the surface of earth. 8",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q06-06",
+        "score": 0.989
+      },
+      "aptMatch": {
+        "id": "apt-u07-q14",
+        "score": 0.52
+      }
+    },
+    {
+      "id": "march2021-q30",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 30,
+      "sectionMarks": "4",
+      "partMarks": [],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "unitGuess": 7,
+      "classifyNote": "hits=['escape velocity']",
+      "text": "Derive an expression for escape velocity of an object from the surface of earth.",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q08-08",
+        "score": 0.768
+      },
+      "aptMatch": {
+        "id": "apt-u07-q07",
+        "score": 0.753
+      }
+    },
+    {
+      "id": "march2022-q04",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 4,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 7,
+      "classifyNote": "hits=['escape velocity']",
+      "text": "Write the value of escape velocity of an object from the surface of moon.",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q08-08",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u07-q07",
+        "score": 0.929
+      }
+    },
+    {
+      "id": "march2022-q18",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 18,
+      "sectionMarks": "3",
+      "partMarks": [
+        "2",
+        "1"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "unitGuess": 7,
+      "classifyNote": "hits=['acceleration due to gravity']",
+      "text": "The value of acceleration due to gravity decreases with depth. (a) Derive an expression for acceleration due to gravity (g) at a depth 'd' below the surface of Earth. (b) What is the weight of a body at the centre of Earth ?",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q07-07",
+        "score": 0.604
+      },
+      "aptMatch": {
+        "id": "apt-u07-q06",
+        "score": 0.553
+      }
+    },
+    {
+      "id": "march2022-q29",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 29,
+      "sectionMarks": "5",
+      "partMarks": [
+        "3",
+        "2"
+      ],
+      "pageStart": 12,
+      "pageEnd": 14,
+      "unitGuess": 7,
+      "classifyNote": "hits=['orbital velocity', 'geostationary', 'polar satellite']",
+      "text": "Assuming satellite orbits around a planet to be circular, (a) Obtain expressions for orbital velocity and time period of a satellite around earth. (b) Write one use each for geostationary and polar satellites. 14",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q10-10",
+        "score": 0.812
+      },
+      "aptMatch": {
+        "id": "apt-u07-q09",
+        "score": 0.955
+      }
+    },
+    {
+      "id": "march2023-q12",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 12,
+      "sectionMarks": "2",
+      "partMarks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 6,
+      "unitGuess": 7,
+      "classifyNote": "hits=['elliptical orbit']",
+      "text": "(a) Consider a planet moving in an elliptical orbit around the sun as shown in fig. If t1 and t2 be the time taken by the planet to go from P1 to P2 and from P3 to P4 respectively. The two shaded parts have equal area, then (i) t1 < t2 (ii) t1 = t2 (iii) t1 > t2 (iv) t2 = -t1 (b) State the law which explains the above case. 6",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q12-12",
+        "score": 0.923
+      },
+      "aptMatch": {
+        "id": "apt-u07-q10",
+        "score": 0.842
+      }
+    },
+    {
+      "id": "march2023-q28",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 28,
+      "sectionMarks": "5",
+      "partMarks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 12,
+      "pageEnd": 14,
+      "unitGuess": 7,
+      "classifyNote": "hits=['escape velocity', 'moon has no atmosphere']",
+      "text": "Escape velocity from the earth for a body of mass m is 11 km/s. (a) If the body is projected at an angle of 45º with the vertical, the escape velocity will be (i) 11/ 2 km/s (ii) 22 2 km/s (iii) 22 km/s (iv) 11 km/s (b) Derive an expression for the escape velocity of an object from the surface of the earth. (c) The moon has no atmosphere. Why ? 14",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q13-13",
+        "score": 0.946
+      },
+      "aptMatch": {
+        "id": "apt-u07-q11",
+        "score": 0.831
+      }
+    },
+    {
+      "id": "march2024-q17",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 17,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 7,
+      "classifyNote": "hits=['kepler']",
+      "text": "State Kepler's laws of planetary motion.",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q15-15",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u07-q13",
+        "score": 0.734
+      }
+    },
+    {
+      "id": "march2024-q24",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 24,
+      "sectionMarks": "4",
+      "partMarks": [
+        "1",
+        "3"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 7,
+      "classifyNote": "hits=['escape speed']",
+      "text": "(a) What do you mean by escape speed ? (b) Derive the expression for escape speed of a body from the earth.",
+      "kamilMatch": {
+        "id": "kamil-u07-pyq-q16-16",
+        "score": 0.842
+      },
+      "aptMatch": {
+        "id": "apt-u07-q05",
+        "score": 0.552
+      }
+    }
+  ]
+}

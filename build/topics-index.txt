@@ -1,0 +1,127 @@
+ch01-t01 HIGH 1     | State the principle of homogeneity of dimensions.
+ch01-t02 MEDI 3     | Derive the expression for a physical quantity using the method of dimensional analysis.
+ch01-t03 MEDI 1     | Find the dimensional formula (and units) of a constant / coefficient in the given relation.
+ch01-t04 MEDI 1–2   | Units of length: light year, angstrom, fermi, astronomical unit (values and matching).
+ch01-t05 SING 1     | State the number of significant figures: (i) 0.060607 m^2 (ii) 6.0320 N/m^2
+ch01-t06 SING 1     | Find out the fundamental quantity: velocity / temperature / force / density
+ch01-t07 NUME 2–3   | Check the dimensional correctness of the given equation using the principle of homogeneity.
+ch01-t08 NUME 2     | The velocity V of a particle depends on time t as V = At^2 + Bt. Find the dimensions and units of A and B.
+ch02-t01 HIGH 1–2   | Position-time graph: slope gives velocity; compare velocities / draw the velocity-time graph.
+ch02-t02 HIGH 1–2   | Show that the area under the velocity-time graph gives displacement; derive x = v₀t + ½at² using the graph.
+ch02-t03 SING 1     | Define uniform motion.
+ch02-t04 SING 1     | Give an example for a body possessing zero velocity which is accelerating.
+ch02-t05 SING 1     | Draw the position-time graph of a freely falling particle.
+ch02-t06 SING 1     | Draw the velocity-time graph of a freely falling particle.
+ch02-t07 SING 1     | Draw the acceleration-time graph of a freely falling particle.
+ch02-t08 NUME 2     | A vehicle moving with a given speed is brought to rest (uniform retardation): find the distance / retardation.
+ch02-t09 NUME 2     | A ball is thrown vertically upwards: find the time to reach maximum height / time in air.
+ch02-t10 NUME 1     | Train A moves north at 15 m/s, train B south at 25 m/s on parallel tracks. What is the velocity of B with resp
+ch02-t11 NUME 1     | What is the velocity of ground with respect to B?
+ch02-t12 NUME 1     | Velocity of a monkey running on the roof of train A against its motion (5 m/s w.r.t. train A) as seen from the
+ch02-t13 NUME 1     | Find the ratio of velocities of A and B.
+ch03-t01 HIGH 1–3   | Projectile motion: shape of path; derive maximum height, time of flight and horizontal range; angle for maximu
+ch03-t02 MEDI 3     | Derive the expression for centripetal acceleration in uniform circular motion.
+ch03-t03 MEDI 1–2   | Vectors: angle between two vectors / magnitude of the resultant (parallelogram law).
+ch03-t04 MEDI 1–2   | What is a null (zero) vector? Give its properties.
+ch03-t05 SING 1     | True or false: The magnitude of displacement is either less or equal to the path length of an object between t
+ch03-t06 NUME 2     | Projectile motion: shape of path; derive maximum height, time of flight and horizontal range; angle for maximu
+ch03-t07 NUME 1–2   | An insect trapped in a circular groove of radius 12 cm completes 7 revolutions in 100 s. What is the linear sp
+ch04-t01 HIGH 1–3   | Vehicle on a circular (level / banked) road: draw the forces and derive the maximum safe speed.
+ch04-t02 MEDI 1–2   | Inertia: why passengers fall forward when a bus stops suddenly; mass as the measure of inertia (Newton's first
+ch04-t03 MEDI 1–2   | State Newton's second law of motion and derive F = ma.
+ch04-t04 MEDI ½–2   | Conservation of linear momentum: recoil of a gun when a bullet is fired.
+ch04-t05 SING 1     | What is the net force acting on a book at rest on the table?
+ch04-t06 SING 1     | What is the SI unit of impulse?
+ch04-t07 SING 1     | Write the relation between static friction and normal reaction.
+ch04-t08 SING 2     | State the laws of limiting friction.
+ch04-t09 SING 1     | A child of 30 kg stands in a lift. What happens to the apparent weight if the lift moves up with uniform accel
+ch04-t10 SING 1     | Write an expression for the apparent weight of the child.
+ch04-t11 NUME 2     | Two billiard balls each of mass 0.05 kg moving in opposite directions with speed 6 m/s collide and rebound wit
+ch04-t12 NUME 2     | Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, give
+ch04-t13 NUME 1     | A circular road of radius 300 m is banked at 15 deg. Coefficient of friction 0.2. What is the optimum speed of
+ch04-t14 NUME 1½    | A bullet of mass 15 g fired with velocity 100 m/s from a gun of mass 2 kg. Find the recoil speed of the gun.
+ch04-t15 NUME 2     | Find the apparent weight if the lift moves down with constant acceleration 5 m/s^2.
+ch05-t01 HIGH 1–2   | Kinetic energy and linear momentum: which body has greater momentum / kinetic energy when the other is equal.
+ch05-t02 MEDI 3     | Show that the total mechanical energy of a freely falling body is conserved.
+ch05-t03 MEDI ½–1   | Conservative forces: spring force, work in a closed path, change in potential energy.
+ch05-t04 MEDI ½–3   | Collisions: difference between elastic and inelastic collisions; relative velocity in an elastic collision.
+ch05-t05 MEDI 1–2   | Draw the variation of kinetic energy and potential energy (freely falling body / spring).
+ch05-t06 SING ½     | Work done by a body against friction always results in a loss of its ...... (kinetic/potential energy)
+ch05-t07 SING 3     | State and prove work-energy theorem.
+ch05-t08 NUME 2     | If the mass of truck is 100 times greater than that of the car, find the ratio of velocity of the truck to tha
+ch06-t01 HIGH 1–2   | Moment of inertia: concept, factors affecting it, rod / ring / disc, radius of gyration.
+ch06-t02 HIGH 1–2   | Law of conservation of angular momentum: statement and applications (swivel chair, ballet dancer, shrinking ea
+ch06-t03 MEDI 2     | Derive the relation between torque and angular momentum (τ = dL/dt).
+ch06-t04 MEDI 1–2   | Angular velocity: same for all particles of a rigid body in rotation; relation v = rω; scalar or vector.
+ch06-t05 MEDI 1     | Rotational kinetic energy of a solid cylinder (mass 20 kg, 100 rad/s, radius 0.25 m).
+ch06-t06 SING ½     | The rate of change of total momentum of a many-particle system is proportional to the ...... on the system (ex
+ch06-t07 SING 1     | The point at which the whole mass of the body is supposed to be concentrated is called ________.
+ch06-t08 NUME 2     | Moment of inertia: concept, factors affecting it, rod / ring / disc, radius of gyration.
+ch06-t09 NUME 2–3   | Rotational kinetic energy of a solid cylinder (mass 20 kg, 100 rad/s, radius 0.25 m).
+ch06-t10 NUME 2     | Calculate the duration of a day when Earth shrinks to 1/8th of its initial volume.
+ch07-t01 HIGH 1–3   | Escape speed: define, derive the expression, value for earth / moon.
+ch07-t02 MEDI 1–2   | Kepler's laws of planetary motion.
+ch07-t03 MEDI 1     | The moon has no atmosphere. Why?
+ch07-t04 MEDI 2     | Derive the variation of acceleration due to gravity with height / depth.
+ch07-t05 MEDI 3     | Earth satellite: derive orbital velocity, time period and total energy.
+ch07-t06 SING 1     | What is the weight of a body at the centre of Earth?
+ch07-t07 SING 1     | Acceleration due to gravity is independent of _____. (mass of earth / mass of body)
+ch07-t08 SING 1     | Define gravitational potential energy.
+ch07-t09 SING 3     | Derive the equation for gravitational potential energy of a particle on earth surface.
+ch07-t10 SING 1     | Is gravitational potential energy positive or negative? Comment on it.
+ch07-t11 NUME 1     | Three objects of mass 40 kg each are placed in a straight line 50 cm apart. What is the net gravitational forc
+ch07-t12 NUME 2     | A saturn year is 29.5 times the earth year. How far is the saturn from the sun if the earth is 1.5x10^9 km awa
+ch08-t01 MEDI 1–2   | Stress-strain curve: draw it and mark the points / compare two materials.
+ch08-t02 MEDI 1     | State Hooke's law.
+ch08-t03 MEDI 1     | Young's modulus: stress, strain and elongation of a wire under load.
+ch08-t04 SING 1     | Which type of elasticity is involved in stretching a wire?
+ch08-t05 SING 1     | Steel is more elastic than rubber. Why?
+ch08-t06 SING 1     | True or false: 'The stretching of a coil is determined by its shear modulus.'
+ch08-t07 NUME 2     | Young's modulus: stress, strain and elongation of a wire under load.
+ch08-t08 NUME 1     | If the bulk modulus of water is 2x10^9 N/m^2, find its compressibility.
+ch09-t01 HIGH 1–4   | Bernoulli's principle: state and prove; speed of efflux; Torricelli's law.
+ch09-t02 HIGH 1–2½  | Viscosity and terminal velocity: definition, expression, numerical, raindrops.
+ch09-t03 MEDI 1–3   | Surface tension: excess pressure inside a drop, spherical drops, effect of temperature.
+ch09-t04 MEDI 1–3   | State Pascal's law; hydraulic lift and mechanical advantage.
+ch09-t05 MEDI 1–3   | Derive an expression for the rise of a liquid in a capillary tube.
+ch09-t06 SING 2     | What is the difference between streamline flow and turbulent flow?
+ch09-t07 SING 1     | Due to capillary action water rises inside a glass tube. The angle of contact is (Acute / Obtuse / 90 deg / Ze
+ch09-t08 SING 1     | Three vessels A, B, C of different shapes with liquid up to the same height. This phenomenon is an illustratio
+ch09-t09 SING 1     | Excess pressure at depth below the surface of a liquid open to the atmosphere is called _____.
+ch09-t10 NUME 2     | Terminal velocity of a copper ball of radius 2 mm falling through a tank of oil at 20 C is 6.5 cm/s. Compute t
+ch09-t11 NUME 2     | A car of mass 1350 kg is placed in a hydraulic lift. Small piston radius 5 cm, large piston radius 15 cm. Calc
+ch09-t12 NUME 2     | Calculate the pressure on a swimmer 10 m below the surface of a lake.
+ch10-t01 MEDI 1     | Newton's law of cooling: statement, graph, limitation; cooling-time problems.
+ch10-t02 MEDI 1–2   | Modes of heat transfer: sea breeze, blackened vessels, fastest mode.
+ch10-t03 MEDI 1     | Name the substance with the highest specific heat capacity.
+ch10-t04 SING 1     | Write the equation for coefficient of linear expansion.
+ch10-t05 SING 2     | Show that the coefficient of volume expansion is thrice its coefficient of linear expansion.
+ch10-t06 SING 1     | The absolute zero is ......... (-273.15 C, -273.15 K, -273.15 F, 0 C)
+ch10-t07 SING 1     | The change of state from liquid to solid is called _________.
+ch10-t08 NUME 2–3   | Newton's law of cooling: statement, graph, limitation; cooling-time problems.
+ch11-t01 HIGH 1–2   | Carnot cycle: name the four processes / draw the P-V diagram.
+ch11-t02 MEDI 1     | Efficiency of a Carnot / heat engine: expression and problems.
+ch11-t03 MEDI 1–3   | Derive an expression for the work done in an isothermal process.
+ch11-t04 MEDI 1–2   | Refrigerator / heat engine: block diagram and coefficient of performance.
+ch11-t05 SING 2     | Derive the relation Cp - Cv = R where Cp and Cv are molar specific heat capacities at constant pressure and vo
+ch11-t06 SING 1     | Can a Carnot engine work if its sink and source are interchanged? Explain.
+ch11-t07 SING 1     | What is the work done in an isochoric process?
+ch11-t08 SING 1     | State First law of thermodynamics.
+ch11-t09 SING 2     | Match: isothermal - temperature constant; adiabatic - no heat transfer; isochoric - volume constant; isobaric 
+ch11-t10 NUME 1–2   | Efficiency of a Carnot / heat engine: expression and problems.
+ch12-t01 MEDI 1–2   | State the law of equipartition of energy.
+ch12-t02 MEDI 1     | Average kinetic energy of a gas molecule and absolute temperature: expression and explanation.
+ch12-t03 SING 2     | What do you mean by mean free path? Give an equation for mean free path.
+ch12-t04 SING 3     | Derive an expression for the pressure exerted by an ideal gas based on kinetic theory.
+ch12-t05 SING 1     | A box contains equal numbers of hydrogen and oxygen molecules. If there is a fine hole on top, which gas will 
+ch12-t06 NUME 3     | P = (1/3) n m v^2 (mean square speed). Find the average kinetic energy of a molecule.
+ch13-t01 HIGH 1–3   | Simple pendulum: derive the expression for time period; show the motion is SHM; seconds pendulum.
+ch13-t02 HIGH 1–4   | Simple harmonic motion: velocity, acceleration, energy, numerical.
+ch13-t03 MEDI 2–3   | Spring-mass system: derive the time period / show that the motion is SHM.
+ch13-t04 NUME 2     | Simple harmonic motion: velocity, acceleration, energy, numerical.
+ch13-t05 NUME 2     | What is seconds pendulum? Find the length of seconds pendulum.
+ch14-t01 MEDI 1     | Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.
+ch14-t02 MEDI 1–3   | Stationary waves: nodes, harmonics in strings and closed pipes, resonance column.
+ch14-t03 SING 1     | Most fundamental property of wave is (Temperature / Pressure / Frequency / Wavelength)
+ch14-t04 NUME 1–2   | Progressive wave equation: travelling or stationary, speed, frequency, wavelength, phase.
+ch14-t05 NUME 2     | A wire 0.72 m long has a mass of 5x10^-3 kg. If under tension of 60 N, what is the speed of transverse waves o

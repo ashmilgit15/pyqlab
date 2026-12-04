@@ -1,0 +1,3707 @@
+{
+  "number": 4,
+  "title": "Chemical Bonding and Molecular Structure",
+  "blurb": "Octet rule and formal charge, Fajans' rules, VSEPR geometries, bond parameters and dipole moment, valence bond theory, hybridisation, molecular orbital theory, and hydrogen bonding — 126 sub-part board questions from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "c04-q001",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Water is a liquid while H<sub>2</sub>S is a gas. Suggest the reason for this fact.</p>",
+      "steps": [
+        "Oxygen is small and highly electronegative (3.44), so O–H bonds in H<sub>2</sub>O are strongly polar and form extensive intermolecular hydrogen bonds between adjacent water molecules.",
+        "Sulphur is larger and much less electronegative (2.58), so H<sub>2</sub>S molecules experience only weak van der Waals forces and no significant hydrogen bonding."
+      ],
+      "finalAnswer": "<p>Water molecules are associated through intermolecular hydrogen bonding, which is absent in H<sub>2</sub>S; therefore H<sub>2</sub>O is a liquid while H<sub>2</sub>S is a gas at room temperature.</p>",
+      "boardTip": "Always name the specific interaction—<strong>intermolecular</strong> hydrogen bonding—rather than just saying “strong bonds”.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q002",
+      "marks": "2",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Water is a liquid while H<sub>2</sub>S is a gas. Explain the phenomenon responsible for this.</p>",
+      "steps": [
+        "Hydrogen bonding is the weak electrostatic attractive force between a hydrogen atom covalently bonded to a strongly electronegative atom (F, O, or N) of one molecule and an electronegative atom (F, O, or N) of another molecule (or another part of the same molecule).",
+        "For example, in hydrogen fluoride (HF), intermolecular hydrogen bonds link molecules into chains: <code>···H–F···H–F···H–F···</code>."
+      ],
+      "finalAnswer": "<p>Hydrogen bonding is the attractive interaction between a covalently bonded H atom (attached to F, O, or N) and an electronegative atom (F, O, or N), e.g. <code>···H–F···H–F···H–F···</code>.</p>",
+      "boardTip": "Mention the three small, highly electronegative elements (F, O, N) and illustrate with dotted lines (<code>···</code>) in HF or H<sub>2</sub>O.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>What do you understand by bond pair electrons and lone pair electrons?</p>",
+      "steps": [
+        "Valence-shell electron pairs around a central atom are divided into shared and unshared pairs.",
+        "<strong>Bond pairs</strong> are the valence electron pairs that participate in covalent bond formation between atoms, whereas <strong>lone pairs</strong> are the valence electron pairs that do not participate in bond formation and remain localised on a single atom."
+      ],
+      "finalAnswer": "<p>Bond pairs are valence electron pairs shared in bond formation; lone pairs are unshared valence electron pairs that do not participate in bonding.</p>",
+      "boardTip": "Keep the two definitions parallel and specify that both belong to the <em>valence shell</em>.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2009,
+        "number": 2,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q004",
+      "marks": "3",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Explain the bond pair electrons and lone pair electrons in H<sub>2</sub>O and NH<sub>3</sub> molecules with suitable drawings.</p>",
+      "steps": [
+        "In H<sub>2</sub>O, central oxygen (6 valence electrons) shares 2 electrons with two H atoms to form <strong>2 bond pairs</strong>, leaving 4 unshared electrons as <strong>2 lone pairs</strong>; lp–lp and lp–bp repulsions give a bent geometry with bond angle 104.5°.",
+        "In NH<sub>3</sub>, central nitrogen (5 valence electrons) shares 3 electrons with three H atoms to form <strong>3 bond pairs</strong>, leaving 2 unshared electrons as <strong>1 lone pair</strong>; lp–bp repulsion gives a trigonal pyramidal geometry with bond angle 107°."
+      ],
+      "finalAnswer": "<p>H<sub>2</sub>O has <strong>2 bond pairs and 2 lone pairs</strong> (bent, 104.5°), while NH<sub>3</sub> has <strong>3 bond pairs and 1 lone pair</strong> (trigonal pyramidal, 107°).</p>",
+      "boardTip": "Draw the lone pairs explicitly as dots on O and N and label the bond angles (104.5° for H<sub>2</sub>O, 107° for NH<sub>3</sub>).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q002-f1.png",
+          "placement": "answer",
+          "alt": "Bent geometry diagram of a water (H2O) molecule showing central oxygen with two lone pairs, two O–H bond pairs, and an H–O–H bond angle of 104.5°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q002-f2.png",
+          "placement": "answer",
+          "alt": "Trigonal pyramidal geometry diagram of an ammonia (NH3) molecule showing central nitrogen with one lone pair, three N–H bond pairs, and an H–N–H bond angle of 107°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2009,
+        "number": 2,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q005",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>The stability and magnetic properties of a molecule can be explained using the molecular orbital theory proposed by F. Hund and R.S. Mulliken. Define bond order according to the MO theory.</p>",
+      "steps": [
+        "In molecular orbital theory, electrons occupy bonding molecular orbitals (which stabilise the molecule) and antibonding molecular orbitals (which destabilise it).",
+        "Bond order is defined as one-half of the difference between the number of electrons present in bonding molecular orbitals ($N_b$) and antibonding molecular orbitals ($N_a$): $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$."
+      ],
+      "finalAnswer": "<p>Bond order is half the difference between the number of bonding electrons ($N_b$) and antibonding electrons ($N_a$): $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$.</p>",
+      "boardTip": "State both the word definition and the formula $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$ for full 1-mark credit.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Draw the energy level diagram for the formation of O<sub>2</sub> molecule.</p>",
+      "steps": [
+        "Each oxygen atom ($Z = 8$) contributes 8 electrons, so the O<sub>2</sub> molecule has 16 electrons. Because $Z &gt; 7$, $\\sigma 2p_z$ lies lower in energy than the degenerate $\\pi 2p_x, \\pi 2p_y$ orbitals.",
+        "Filling the 16 electrons in order gives the MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>, shown in the energy level diagram."
+      ],
+      "finalAnswer": "<p>MO configuration of O<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup> (see energy level diagram above).</p>",
+      "boardTip": "For O<sub>2</sub> and F<sub>2</sub>, remember the level ordering is $\\sigma 2p_z$ <em>below</em> $\\pi 2p_x = \\pi 2p_y$ (opposite to N<sub>2</sub>), and put 1 parallel-spin electron in each of $\\pi^*2p_x$ and $\\pi^*2p_y$ (Hund's rule).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q003-f1.png",
+          "placement": "answer",
+          "alt": "Molecular orbital energy level diagram of O2 showing 2s and 2p atomic orbitals combining into σ2s, σ*2s, σ2pz, degenerate bonding π orbitals, degenerate antibonding π*2px and π*2py orbitals each containing one unpaired electron, and empty σ*2pz.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q007",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Calculate the bond order and predict the magnetic character of O<sub>2</sub> molecule.</p>",
+      "steps": [
+        "From the MO configuration of O<sub>2</sub> (σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>), count bonding and antibonding electrons: $N_b = 2 + 2 + 2 + 2 + 2 = 10$ and $N_a = 2 + 2 + 1 + 1 = 6$.",
+        "Compute bond order: $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 6) = 2$.",
+        "Because O<sub>2</sub> contains two unpaired electrons in the degenerate antibonding $\\pi^*2p_x$ and $\\pi^*2p_y$ orbitals, it is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>Bond order of O<sub>2</sub> = <strong>2</strong>; O<sub>2</sub> is <strong>paramagnetic</strong> due to 2 unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$.</p>",
+      "boardTip": "Always state <em>which</em> orbitals contain the unpaired electrons ($\\pi^*2p_x^1, \\pi^*2p_y^1$) when justifying paramagnetism.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 3,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q008",
+      "marks": "3",
+      "examTags": [
+        "October 2010"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>VSEPR theory is used to predict the shape of covalent molecules. State the main postulates of VSEPR theory.</p>",
+      "steps": [
+        "The shape of a molecule depends upon the number of valence shell electron pairs (bonded or non-bonded) around the central atom.",
+        "Pairs of electrons in the valence shell repel one another since their electron clouds are negatively charged.",
+        "To minimise electrostatic repulsion, these electron pairs occupy positions in space that maximise the distance between them.",
+        "The repulsive interaction decreases in the order: lone pair – lone pair (lp–lp) &gt; lone pair – bond pair (lp–bp) &gt; bond pair – bond pair (bp–bp).",
+        "Presence of lone pairs on the central atom distorts the regular geometry and reduces bond angles; repulsion also decreases as the angle between electron pairs increases."
+      ],
+      "finalAnswer": "<p>Molecular geometry is determined by the total valence-shell electron pairs around the central atom, which arrange themselves as far apart as possible under the repulsion order lp–lp &gt; lp–bp &gt; bp–bp.</p>",
+      "boardTip": "Include the exact repulsion hierarchy (lp–lp &gt; lp–bp &gt; bp–bp) and mention distortion caused by lone pairs for 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2010,
+        "number": 4,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q009",
+      "marks": "2",
+      "examTags": [
+        "October 2010"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Based on VSEPR theory, predict the shape of H<sub>2</sub>O and NH<sub>3</sub>.</p>",
+      "steps": [
+        "<strong>H<sub>2</sub>O:</strong> Oxygen has 4 valence electron pairs (2 bond pairs + 2 lone pairs). Although the ideal tetrahedral angle is 109.5°, stronger lp–lp and lp–bp repulsions distort the shape to <strong>bent (angular / V-shape)</strong> with an H–O–H bond angle of <strong>104.5°</strong>.",
+        "<strong>NH<sub>3</sub>:</strong> Nitrogen has 4 valence electron pairs (3 bond pairs + 1 lone pair). Because lp–bp repulsion exceeds bp–bp repulsion, the shape becomes <strong>trigonal pyramidal</strong> with an H–N–H bond angle of <strong>107°</strong>."
+      ],
+      "finalAnswer": "<p>H<sub>2</sub>O has a <strong>bent (V-shaped)</strong> structure (104.5°), and NH<sub>3</sub> has a <strong>trigonal pyramidal</strong> structure (107°).</p>",
+      "boardTip": "State the bond-pair and lone-pair counts first, then explain how lp–lp / lp–bp repulsion compresses the angle below 109.5°.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q002-f1.png",
+          "placement": "answer",
+          "alt": "Bent geometry diagram of a water (H2O) molecule showing central oxygen with two lone pairs, two O–H bond pairs, and an H–O–H bond angle of 104.5°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q002-f2.png",
+          "placement": "answer",
+          "alt": "Trigonal pyramidal geometry diagram of an ammonia (NH3) molecule showing central nitrogen with one lone pair, three N–H bond pairs, and an H–N–H bond angle of 107°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2010,
+        "number": 4,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q010",
+      "marks": "2½",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c04-t05"
+      ],
+      "question": "<p>Explain the formation of a H<sub>2</sub> molecule on the basis of the valence bond theory (VBT).</p>",
+      "steps": [
+        "Consider two hydrogen atoms A and B approaching each other from a large distance, where their potential energy is zero and there is no interaction.",
+        "As they come closer, new attractive forces (nucleus–other electron) and repulsive forces (electron–electron and nucleus–nucleus) arise; initially, attractive forces exceed repulsive forces so potential energy decreases.",
+        "At an equilibrium internuclear distance of <strong>74 pm</strong> (the bond length), net attraction balances net repulsion and potential energy reaches a minimum of <strong>−435.8 kJ mol<sup>−1</sup></strong> (bond enthalpy = 435.8 kJ mol<sup>−1</sup>), forming a stable H<sub>2</sub> molecule."
+      ],
+      "finalAnswer": "<p>H<sub>2</sub> forms at the potential-energy minimum where attractive and repulsive forces balance, at a bond length of <strong>74 pm</strong> and bond enthalpy of <strong>435.8 kJ mol<sup>−1</sup></strong> (see curve).</p>",
+      "boardTip": "Sketching the potential-energy vs internuclear-distance curve and labelling 74 pm and 435.8 kJ mol<sup>−1</sup> secures full marks.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q005-f1.png",
+          "placement": "answer",
+          "alt": "Potential energy curve versus internuclear distance (pm) for two hydrogen atoms forming H2, showing potential energy decreasing to a minimum (bond energy) at the equilibrium bond length.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q011",
+      "marks": "1½",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Using the molecular orbital theory (MOT), explain why Ne<sub>2</sub> molecule does not exist.</p>",
+      "steps": [
+        "Each neon atom ($Z = 10$) has 10 electrons, so a hypothetical Ne<sub>2</sub> molecule (20 electrons) has MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> σ*2p<sub>z</sub><sup>2</sup>.",
+        "Count electrons: $N_b = 10$ and $N_a = 10$. Therefore $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 10) = 0$. Since bond order is zero, Ne<sub>2</sub> is unstable and does not exist."
+      ],
+      "finalAnswer": "<p>Ne<sub>2</sub> has $N_b = 10$ and $N_a = 10$, giving <strong>bond order = 0</strong>; hence Ne<sub>2</sub> does not exist.</p>",
+      "boardTip": "Note that the published answer key misprints “O<sub>2</sub>” before writing the 20-electron configuration of Ne<sub>2</sub>; verify electron count = 20 for Ne<sub>2</sub>.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q012",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Calculate the bond order of dinitrogen (N<sub>2</sub>).</p>",
+      "steps": [
+        "Dinitrogen (N<sub>2</sub>) has $7 + 7 = 14$ electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>.",
+        "Here $N_b = 10$ and $N_a = 4$, so $\\text{B.O.} = \\frac{1}{2}(10 - 4) = 3$."
+      ],
+      "finalAnswer": "<p>Bond order of N<sub>2</sub> = <strong>3</strong>.</p>",
+      "boardTip": "Show the MO configuration or $N_b = 10, N_a = 4$ explicitly rather than writing just “3”.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 5,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q013",
+      "marks": "1½",
+      "examTags": [
+        "September 2011"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Hydrogen bonding plays an important role in determining the physical properties of substances. Illustrate hydrogen bonding using an example.</p>",
+      "steps": [
+        "Hydrogen bond is the weak attractive force between a hydrogen atom covalently bonded to an electronegative atom (F, O, or N) of one molecule and an electronegative atom (F, O, or N) of the same or another molecule.",
+        "For example, in HF, partial positive H of one molecule attracts the electronegative F of a neighbouring molecule: <code>···H<sup>δ+</sup>–F<sup>δ−</sup>···H<sup>δ+</sup>–F<sup>δ−</sup>···H<sup>δ+</sup>–F<sup>δ−</sup>···</code>."
+      ],
+      "finalAnswer": "<p>A hydrogen bond links H (attached to F, O, or N) to another F, O, or N atom, illustrated in HF as <code>···H–F···H–F···H–F···</code>.</p>",
+      "boardTip": "Show at least three HF units linked by dotted lines to represent intermolecular association.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2011,
+        "number": 6,
+        "part": "a-i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q014",
+      "marks": "1½",
+      "examTags": [
+        "September 2011"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Compare the boiling points of <em>o</em>-nitrophenol and <em>p</em>-nitrophenol based on hydrogen bonding.</p>",
+      "steps": [
+        "In <em>o</em>-nitrophenol, the –OH and –NO<sub>2</sub> groups are adjacent, allowing <strong>intramolecular</strong> hydrogen bonding within a single molecule, so molecules do not associate strongly with each other.",
+        "In <em>p</em>-nitrophenol, the –OH and –NO<sub>2</sub> groups are far apart, so it forms <strong>intermolecular</strong> hydrogen bonds linking many molecules together, requiring more energy to separate them during boiling."
+      ],
+      "finalAnswer": "<p><strong><em>p</em>-Nitrophenol has a higher boiling point</strong> than <em>o</em>-nitrophenol because <em>p</em>-nitrophenol exhibits intermolecular hydrogen bonding (molecular association), whereas <em>o</em>-nitrophenol exhibits intramolecular hydrogen bonding.</p>",
+      "boardTip": "Pair the exact terms: <em>p</em>-nitrophenol → <strong>intermolecular</strong> (higher b.p.), <em>o</em>-nitrophenol → <strong>intramolecular</strong> (steam-volatile, lower b.p.).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2011,
+        "number": 6,
+        "part": "a-ii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q015",
+      "marks": "2",
+      "examTags": [
+        "September 2011"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Describe the hybridisation and structure of PCl<sub>5</sub> molecule.</p>",
+      "steps": [
+        "In PCl<sub>5</sub>, central phosphorus undergoes <strong>sp<sup>3</sup>d hybridisation</strong> (mixing one 3s, three 3p, and one 3d orbital) to form five equivalent sp<sup>3</sup>d hybrid orbitals.",
+        "These five orbitals overlap with Cl 3p orbitals to form five P–Cl σ bonds directed toward the corners of a <strong>trigonal bipyramid</strong>: three equatorial bonds in a plane at 120° and two axial bonds perpendicular to the plane at 90°."
+      ],
+      "finalAnswer": "<p>P in PCl<sub>5</sub> is <strong>sp<sup>3</sup>d hybridised</strong> with a <strong>trigonal bipyramidal</strong> structure (equatorial angles 120°, axial–equatorial angle 90°).</p>",
+      "boardTip": "Distinguish the three equatorial P–Cl bonds (120°) from the two axial P–Cl bonds (90°) in both text and sketch.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q006-f1.png",
+          "placement": "answer",
+          "alt": "Trigonal bipyramidal geometry of the PCl5 molecule showing central phosphorus bonded to three equatorial chlorine atoms and two axial chlorine atoms.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2011,
+        "number": 6,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q016",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Out of the following, which is the hybridisation of phosphorus in PCl<sub>5</sub>? (sp<sup>3</sup>, sp<sup>2</sup>, dsp<sup>2</sup>, sp<sup>3</sup>d)</p>",
+      "steps": [
+        "Phosphorus has 5 valence electrons and forms 5 P–Cl single bonds with zero lone pairs (steric number = 5).",
+        "Mixing one s, three p, and one d orbital yields 5 sp<sup>3</sup>d hybrid orbitals."
+      ],
+      "finalAnswer": "<p><strong>sp<sup>3</sup>d</strong></p>",
+      "boardTip": "Match steric number 5 (5 bond pairs + 0 lone pairs) directly to sp<sup>3</sup>d hybridisation.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q017",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Explain the geometry of PCl<sub>5</sub> molecule and account for its high reactivity.</p>",
+      "steps": [
+        "In PCl<sub>5</sub>, central P is sp<sup>3</sup>d hybridised, giving a <strong>trigonal bipyramidal</strong> geometry with three equatorial P–Cl bonds (120° apart) and two axial P–Cl bonds (90° to the equatorial plane).",
+        "Each axial bond pair experiences stronger 90° repulsion from three equatorial bond pairs than equatorial pairs experience from one another; consequently, axial P–Cl bonds are longer and weaker than equatorial bonds, making PCl<sub>5</sub> thermally unstable and highly reactive."
+      ],
+      "finalAnswer": "<p>PCl<sub>5</sub> has a <strong>trigonal bipyramidal</strong> geometry; its axial P–Cl bonds suffer greater repulsion from equatorial bond pairs, making them longer, weaker, and easily broken, which causes high reactivity.</p>",
+      "boardTip": "State clearly that axial bonds are <em>longer and weaker</em> due to 90° bp–bp repulsion from the three equatorial bonds.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q006-f1.png",
+          "placement": "answer",
+          "alt": "Trigonal bipyramidal geometry of the PCl5 molecule showing central phosphorus bonded to three equatorial chlorine atoms and two axial chlorine atoms.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q018",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital configuration of the C<sub>2</sub> molecule and calculate its bond order.</p>",
+      "steps": [
+        "Each carbon atom ($Z = 6$) has 6 electrons, so C<sub>2</sub> has 12 electrons. Because $Z \\le 7$, $\\pi 2p_x$ and $\\pi 2p_y$ lie lower in energy than $\\sigma 2p_z$: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup>.",
+        "Here $N_b = 2 + 2 + 2 + 2 = 8$ and $N_a = 2 + 2 = 4$, so $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(8 - 4) = 2$."
+      ],
+      "finalAnswer": "<p>MO configuration of C<sub>2</sub>: <strong>σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup></strong>; <strong>Bond order = 2</strong>.</p>",
+      "boardTip": "Note that both bonding pairs in the valence 2p shell of C<sub>2</sub> occupy $\\pi$ orbitals (forming a double bond consisting of two $\\pi$ bonds).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 7,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q019",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c04-t02"
+      ],
+      "question": "<p>Explain the covalent character of lithium chloride (LiCl) using Fajans' rule.</p>",
+      "steps": [
+        "According to Fajans' rule, smaller cation size and larger anion size increase the polarising power of the cation and polarisability of the anion, producing greater covalent character in an ionic bond.",
+        "In LiCl, the Li<sup>+</sup> cation is very small while the Cl<sup>−</sup> anion is relatively large, so Li<sup>+</sup> strongly distorts the electron cloud of Cl<sup>−</sup>, giving LiCl appreciable covalent character."
+      ],
+      "finalAnswer": "<p>By Fajans' rule, the small size of Li<sup>+</sup> (high polarising power) and large size of Cl<sup>−</sup> (high polarisability) distort the anion's electron cloud, imparting covalent character to LiCl.</p>",
+      "boardTip": "Mention both ion properties: <em>small cation</em> (Li<sup>+</sup>) and <em>large anion</em> (Cl<sup>−</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2012,
+        "number": 8,
+        "part": "a-i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q020",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>NF<sub>3</sub> and NH<sub>3</sub> show dipole moment. But the dipole moment of NF<sub>3</sub> is less than that of NH<sub>3</sub>. Why?</p>",
+      "steps": [
+        "Both NH<sub>3</sub> and NF<sub>3</sub> are trigonal pyramidal with one lone pair on nitrogen, whose orbital dipole points away from the N atom.",
+        "In NH<sub>3</sub>, the three N–H bond dipoles point toward the more electronegative N and <strong>reinforce</strong> the lone-pair dipole, whereas in NF<sub>3</sub>, the three N–F bond dipoles point toward the more electronegative F and <strong>oppose</strong> the lone-pair dipole, causing partial cancellation."
+      ],
+      "finalAnswer": "<p>In NH<sub>3</sub>, the orbital dipole due to the lone pair is in the same direction as the resultant N–H bond dipoles, whereas in NF<sub>3</sub> it opposes the resultant N–F bond dipoles, lowering the net dipole moment of NF<sub>3</sub>.</p>",
+      "boardTip": "Drawing the vector arrows on both pyramidal diagrams makes the reinforcement vs opposition immediately clear.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q008-f1.png",
+          "placement": "answer",
+          "alt": "Comparison of dipole vectors in NH3 (N–H bond dipoles reinforcing the lone-pair orbital dipole) and NF3 (N–F bond dipoles opposing the lone-pair orbital dipole).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2012,
+        "number": 8,
+        "part": "a-ii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q021",
+      "marks": "3",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>The covalent bond can be explained by Molecular Orbital Theory (MOT). Using MO diagram, explain the paramagnetic nature of oxygen molecule.</p>",
+      "steps": [
+        "O<sub>2</sub> has 16 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup> (see MO energy level diagram).",
+        "From the diagram, $N_b = 10$ and $N_a = 6$, giving $\\text{B.O.} = \\frac{1}{2}(10 - 6) = 2$ (a double bond).",
+        "Because the two highest-energy electrons occupy degenerate antibonding $\\pi^*2p_x$ and $\\pi^*2p_y$ orbitals singly with parallel spins (Hund's rule), O<sub>2</sub> has two unpaired electrons and is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>MO configuration of O<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>; $\\text{B.O.} = 2$. Due to two unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$, O<sub>2</sub> is <strong>paramagnetic</strong>.</p>",
+      "boardTip": "Note: Question paper labels this sub-part <code>a) iii)</code> while the published key labels it <code>b)</code> and cross-references Q3(b)–(c). Include the full MO diagram in exams.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q003-f1.png",
+          "placement": "answer",
+          "alt": "Molecular orbital energy level diagram of O2 showing 2s and 2p atomic orbitals combining into σ2s, σ*2s, σ2pz, degenerate bonding π orbitals, degenerate antibonding π*2px and π*2py orbitals each containing one unpaired electron, and empty σ*2pz.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2012,
+        "number": 8,
+        "part": "a-iii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q022",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>The Valence Shell Electron Pair Repulsion (VSEPR) theory helps in predicting the shapes of covalent molecules. Arrange the bond pair electron and lone pair electron in the decreasing order of the repulsive interactions among them.</p>",
+      "steps": [
+        "Lone pairs occupy a larger angular volume around the central atom than bond pairs (which are stretched between two nuclei).",
+        "Therefore, repulsive interactions decrease in the order: lone pair – lone pair &gt; lone pair – bond pair &gt; bond pair – bond pair."
+      ],
+      "finalAnswer": "<p><strong>lone pair – lone pair &gt; lone pair – bond pair &gt; bond pair – bond pair</strong></p>",
+      "boardTip": "Watch the inequality direction: the question asks for <em>decreasing</em> order (&gt;).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 9,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q023",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>A molecule of the type AB<sub>3</sub>E<sub>2</sub> has three bond pairs and two lone pairs of electrons. Predict the most stable arrangement of electron pairs in this molecule.</p>",
+      "steps": [
+        "Total electron pairs around central atom A = 3 bond pairs + 2 lone pairs = 5 (trigonal bipyramidal electron-pair geometry).",
+        "To minimise 90° lp–lp and lp–bp repulsions, both lone pairs occupy two equatorial positions, leaving the three B atoms in one axial–equatorial–axial plane to give a <strong>T-shape</strong> (e.g., ClF<sub>3</sub>)."
+      ],
+      "finalAnswer": "<p><strong>T-shape</strong> (with the two lone pairs in equatorial positions of a trigonal bipyramid).</p>",
+      "boardTip": "In trigonal bipyramidal electron geometry (5 pairs), lone pairs always prefer <em>equatorial</em> positions because equatorial sites have only two 90° neighbours instead of three.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 9,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q024",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>The bond order value is an important property of a molecule. How is bond order related to bond length?</p>",
+      "steps": [
+        "Higher bond order corresponds to greater electron density and stronger attraction between the two bonded nuclei.",
+        "Consequently, bond order is <strong>inversely proportional</strong> to bond length: as bond order increases, bond length decreases."
+      ],
+      "finalAnswer": "<p>Bond order is <strong>inversely proportional</strong> to bond length (as bond order increases, bond length decreases).</p>",
+      "boardTip": "You can illustrate briefly with C–C (154 pm, B.O. 1) &gt; C=C (133 pm, B.O. 2) &gt; C≡C (120 pm, B.O. 3).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 9,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q025",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the electronic configuration of an oxygen molecule and justify its magnetic character.</p>",
+      "steps": [
+        "O<sub>2</sub> has $8 + 8 = 16$ electrons, giving the MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>.",
+        "Because the $\\pi^*2p_x$ and $\\pi^*2p_y$ antibonding orbitals each contain one unpaired electron, O<sub>2</sub> is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>MO configuration of O<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>. Presence of two unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$ makes O<sub>2</sub> <strong>paramagnetic</strong>.</p>",
+      "boardTip": "Write the full configuration starting from σ1s<sup>2</sup> σ*1s<sup>2</sup> rather than only the valence shell.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 9,
+        "part": "d",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q026",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Only valence electrons of atoms take part in chemical combination. Draw the Lewis representation of NF<sub>3</sub>.</p>",
+      "steps": [
+        "Count total valence electrons: N (5) + 3 × F (3 × 7) = 26 valence electrons (13 pairs).",
+        "Place N at the centre single-bonded to three F atoms (using 3 pairs = 6 e<sup>−</sup>), complete the octet of each F atom with 3 lone pairs (9 pairs = 18 e<sup>−</sup>), and place the remaining 1 lone pair (2 e<sup>−</sup>) on N."
+      ],
+      "finalAnswer": "<p>Central N atom has one lone pair and three single bonds to F atoms, each F carrying three lone pairs (see Lewis diagram).</p>",
+      "boardTip": "Always verify the final octet count: each F has 6 non-bonding + 2 bonding = 8 e<sup>−</sup>, and N has 2 non-bonding + 6 bonding = 8 e<sup>−</sup>.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q010-f1.png",
+          "placement": "answer",
+          "alt": "Lewis structure of NF3 showing central nitrogen with one lone pair single-bonded to three fluorine atoms, each carrying three lone pairs.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2013,
+        "number": 10,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q027",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Define dipole moment. The dipole moment of BF<sub>3</sub> is zero. Why?</p>",
+      "steps": [
+        "Dipole moment ($\\mu$) is defined as the product of the magnitude of the charge ($Q$) at either end and the distance ($r$) between the centres of positive and negative charge: $\\mu = Q \\times r$.",
+        "BF<sub>3</sub> has a symmetric <strong>trigonal planar</strong> geometry with three equal B–F bond dipoles oriented at 120° to one another; the resultant of any two bond dipoles is equal in magnitude and opposite in direction to the third, so the net dipole moment cancels to zero."
+      ],
+      "finalAnswer": "<p>Dipole moment is $\\mu = Q \\times r$. BF<sub>3</sub> has zero net dipole moment because its symmetric trigonal planar geometry causes the resultant of any two B–F bond dipoles to cancel the third.</p>",
+      "boardTip": "Draw the 120° vector triangle/parallelogram cancellation diagram alongside the definition.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q010-f2.png",
+          "placement": "answer",
+          "alt": "Bond dipole diagram of trigonal planar BF3 showing three equal B–F bond dipoles at 120° whose resultant cancels to zero.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2013,
+        "number": 10,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q028",
+      "marks": "2",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Based on bond order, compare the relative stability of O<sub>2</sub> and O<sub>2</sub><sup>2−</sup>.</p>",
+      "steps": [
+        "<strong>O<sub>2</sub> (16 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>. Here $N_b = 10, N_a = 6$, so $\\text{B.O.} = \\frac{1}{2}(10 - 6) = 2$.",
+        "<strong>O<sub>2</sub><sup>2−</sup> (18 e<sup>−</sup>):</strong> The two extra electrons fill $\\pi^*2p_x$ and $\\pi^*2p_y$: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup>. Here $N_b = 10, N_a = 8$, so $\\text{B.O.} = \\frac{1}{2}(10 - 8) = 1$.",
+        "Higher bond order implies greater bond strength and stability; since $\\text{B.O.}(\\text{O}_2) = 2 &gt; \\text{B.O.}(\\text{O}_2^{2-}) = 1$, O<sub>2</sub> is more stable than O<sub>2</sub><sup>2−</sup>."
+      ],
+      "finalAnswer": "<p><strong>O<sub>2</sub> (B.O. = 2) is more stable than O<sub>2</sub><sup>2−</sup> (B.O. = 1)</strong> because O<sub>2</sub> has a higher bond order.</p>",
+      "boardTip": "Double-check the electron count for peroxide ion O<sub>2</sub><sup>2−</sup>: 16 + 2 = 18 electrons, so both additional electrons enter antibonding $\\pi^*$ orbitals.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2013,
+        "number": 10,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q029",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>He<sub>2</sub> cannot exist as a stable molecule. Justify this statement on the basis of bond order.</p>",
+      "steps": [
+        "He<sub>2</sub> has $2 + 2 = 4$ electrons, giving MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup>.",
+        "With $N_b = 2$ and $N_a = 2$, $\\text{B.O.} = \\frac{1}{2}(2 - 2) = 0$. A zero bond order indicates no net bonding, so He<sub>2</sub> cannot exist."
+      ],
+      "finalAnswer": "<p>MO configuration of He<sub>2</sub> is σ1s<sup>2</sup> σ*1s<sup>2</sup>, giving <strong>bond order = 0</strong>; hence He<sub>2</sub> cannot exist as a stable molecule.</p>",
+      "boardTip": "Write out σ1s<sup>2</sup> σ*1s<sup>2</sup> and show $\\frac{1}{2}(2 - 2) = 0$ explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 11,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q030",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c04-t02"
+      ],
+      "question": "<p>State Fajans' rule regarding the partial covalent character of an ionic bond.</p>",
+      "steps": [
+        "Fajans' rules identify the ionic size and charge factors that increase polarisation of the anion by the cation.",
+        "1) The smaller the size of the cation and the larger the size of the anion, the greater the covalent character of an ionic bond. 2) The greater the charge on the cation, the greater the covalent character of the ionic bond."
+      ],
+      "finalAnswer": "<p>Covalent character of an ionic bond increases with (i) smaller cation size and larger anion size, and (ii) greater charge on the cation.</p>",
+      "boardTip": "State both rules concisely: small cation + large anion, and high cation charge.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 11,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q031",
+      "marks": "3",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Which has higher boiling point — <em>o</em>-nitrophenol or <em>p</em>-nitrophenol? Give reason.</p>",
+      "steps": [
+        "In <em>p</em>-nitrophenol, the –OH and –NO<sub>2</sub> groups at positions 1 and 4 are too far apart for internal H-bonding, so molecules link together via <strong>intermolecular hydrogen bonding</strong>.",
+        "In <em>o</em>-nitrophenol, the adjacent –OH and –NO<sub>2</sub> groups form an internal ring via <strong>intramolecular hydrogen bonding</strong>, preventing strong association between separate molecules.",
+        "Breaking the extensive intermolecular H-bonds in <em>p</em>-nitrophenol requires more thermal energy, raising its boiling point above that of <em>o</em>-nitrophenol."
+      ],
+      "finalAnswer": "<p><strong><em>p</em>-Nitrophenol</strong> has the higher boiling point because its molecules are associated through intermolecular hydrogen bonding (unlike <em>o</em>-nitrophenol, which forms intramolecular hydrogen bonds).</p>",
+      "boardTip": "For 3 marks, contrast both isomers explicitly: intermolecular association in <em>p</em>-nitrophenol vs intramolecular ring in <em>o</em>-nitrophenol.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 11,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q032",
+      "marks": "3",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>Molecular orbitals are formed by the linear combination of atomic orbitals (LCAO). Give the salient features of molecular orbital theory.</p>",
+      "steps": [
+        "Electrons in a molecule are present in various molecular orbitals just as electrons of atoms are present in atomic orbitals.",
+        "Atomic orbitals of comparable energy and proper symmetry combine (by LCAO) to form molecular orbitals; atomic orbitals are monocentric whereas molecular orbitals are polycentric.",
+        "The number of molecular orbitals formed equals the number of combining atomic orbitals: two atomic orbitals give one bonding molecular orbital (BMO, lower energy and higher stability) and one antibonding molecular orbital (ABMO, higher energy).",
+        "Molecular orbitals give the electron probability distribution around a group of nuclei, and they are filled in increasing order of energy according to the Aufbau principle, Pauli's exclusion principle, and Hund's rule."
+      ],
+      "finalAnswer": "<p>Electrons occupy polycentric molecular orbitals formed by LCAO (producing lower-energy bonding MOs and higher-energy antibonding MOs equal in number to the combining AOs) and are filled following Aufbau, Pauli, and Hund rules.</p>",
+      "boardTip": "Aim for 5–6 crisp points covering polycentric MOs, AO-to-MO count conservation, BMO vs ABMO stability, and filling rules.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2014,
+        "number": 12,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q033",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Explain sp<sup>3</sup>d hybridisation with a suitable example.</p>",
+      "steps": [
+        "sp<sup>3</sup>d hybridisation is the intermixing of one s orbital, three p orbitals, and one d orbital of nearly equal energy to form five equivalent sp<sup>3</sup>d hybrid orbitals.",
+        "<strong>Example (PCl<sub>5</sub>):</strong> Central P undergoes sp<sup>3</sup>d hybridisation; the five sp<sup>3</sup>d orbitals point to the corners of a <strong>trigonal bipyramid</strong> (three equatorial P–Cl bonds at 120° and two axial P–Cl bonds at 90°)."
+      ],
+      "finalAnswer": "<p>sp<sup>3</sup>d hybridisation mixes one s, three p, and one d orbital to form 5 equivalent hybrid orbitals in a trigonal bipyramidal geometry (e.g. PCl<sub>5</sub>, bond angles 120° and 90°).</p>",
+      "boardTip": "Include the trigonal bipyramidal diagram of PCl<sub>5</sub> as requested in the answer key.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q006-f1.png",
+          "placement": "answer",
+          "alt": "Trigonal bipyramidal geometry of the PCl5 molecule showing central phosphorus bonded to three equatorial chlorine atoms and two axial chlorine atoms.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2014,
+        "number": 12,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q034",
+      "marks": "3",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>The shape of the molecules is based on the VSEPR theory. Give the salient features of this theory.</p>",
+      "steps": [
+        "The shape of a molecule depends upon the number of valence shell electron pairs (bonded or non-bonded) around the central atom.",
+        "Pairs of electrons in the valence shell repel one another since their electron clouds are negatively charged.",
+        "To minimise electrostatic repulsion, these electron pairs occupy positions in space that maximise the distance between them.",
+        "The repulsive interaction decreases in the order: lone pair – lone pair (lp–lp) &gt; lone pair – bond pair (lp–bp) &gt; bond pair – bond pair (bp–bp).",
+        "Presence of lone pairs on the central atom distorts the regular geometry and reduces bond angles; repulsion also decreases as the angle between electron pairs increases."
+      ],
+      "finalAnswer": "<p>VSEPR theory states that molecular shape depends on the number of valence-shell electron pairs around the central atom, which repel one another and minimise repulsion under the order lp–lp &gt; lp–bp &gt; bp–bp.</p>",
+      "boardTip": "Write at least 5 clear postulates including the lp–lp &gt; lp–bp &gt; bp–bp repulsion order.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2014,
+        "number": 13,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q035",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c04-t05"
+      ],
+      "question": "<p>Draw the potential energy curve for the formation of a hydrogen molecule on the basis of inter-nuclear distance of the hydrogen atoms.</p>",
+      "steps": [
+        "Plot potential energy (kJ mol<sup>−1</sup>) on the y-axis against internuclear distance (pm) on the x-axis: at large separation, potential energy is zero.",
+        "As two H atoms approach, attractive forces lower the potential energy to a minimum of −435.8 kJ mol<sup>−1</sup> at the equilibrium bond length of 74 pm, before rising steeply at shorter distances due to nuclear/electronic repulsion."
+      ],
+      "finalAnswer": "<p>Potential energy curve of H<sub>2</sub> showing an energy minimum (bond enthalpy = 435.8 kJ mol<sup>−1</sup>) at equilibrium bond length 74 pm (see diagram).</p>",
+      "boardTip": "Label both axes (Potential Energy vs Internuclear Distance), the bond length (74 pm), and the bond energy depth (435.8 kJ mol<sup>−1</sup>).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q005-f1.png",
+          "placement": "answer",
+          "alt": "Potential energy curve versus internuclear distance (pm) for two hydrogen atoms forming H2, showing potential energy decreasing to a minimum (bond energy) at the equilibrium bond length.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2014,
+        "number": 13,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q036",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>Molecular orbital theory was developed by F. Hund and R.S. Mulliken. One-half of the difference between the number of electrons in the bonding and antibonding molecular orbitals is called …………</p>",
+      "steps": [
+        "The quantity $\\frac{1}{2}(N_b - N_a)$ measures the net bonding strength between two atoms in MO theory.",
+        "This quantity is called <strong>bond order</strong>."
+      ],
+      "finalAnswer": "<p><strong>Bond order</strong></p>",
+      "boardTip": "Remember the factor of $\\frac{1}{2}$: $(N_b - N_a)$ without $\\frac{1}{2}$ is only the net excess of bonding electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q037",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular electronic configuration of the N<sub>2</sub> molecule.</p>",
+      "steps": [
+        "Each N atom ($Z = 7$) contributes 7 electrons, giving 14 electrons in N<sub>2</sub>.",
+        "Because $Z \\le 7$, $\\pi 2p_x$ and $\\pi 2p_y$ lie below $\\sigma 2p_z$, giving: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>."
+      ],
+      "finalAnswer": "<p>σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup></p>",
+      "boardTip": "For B<sub>2</sub>, C<sub>2</sub>, and N<sub>2</sub>, always place $\\pi 2p_x^2\\ \\pi 2p_y^2$ <em>before</em> $\\sigma 2p_z^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "b-i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q038",
+      "marks": "3",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Predict the stability and magnetic property of N<sub>2</sub> with reasons.</p>",
+      "steps": [
+        "From the MO configuration of N<sub>2</sub> (σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>), $N_b = 10$ and $N_a = 4$.",
+        "Bond order is $\\text{B.O.} = \\frac{1}{2}(10 - 4) = 3$. Since bond order is positive (and high, corresponding to a triple bond), N<sub>2</sub> is highly <strong>stable</strong>.",
+        "All 14 electrons in N<sub>2</sub> are paired in molecular orbitals (zero unpaired electrons), so N<sub>2</sub> is <strong>diamagnetic</strong>."
+      ],
+      "finalAnswer": "<p>N<sub>2</sub> is <strong>stable</strong> (positive bond order = 3) and <strong>diamagnetic</strong> (no unpaired electrons).</p>",
+      "boardTip": "Give separate reasons for stability ($N_b &gt; N_a$, positive bond order = 3) and magnetic character (all electrons paired).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "b-ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q039",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>In order to explain the geometrical shapes of molecules, the concept of hybridisation was introduced. The geometry of SF<sub>6</sub> molecule is ………</p><ul><li>i) Tetrahedral</li><li>ii) Planar</li><li>iii) Octahedral</li><li>iv) Trigonal bipyramidal</li></ul>",
+      "steps": [
+        "In SF<sub>6</sub>, sulphur (6 valence electrons) forms 6 S–F single bonds with 0 lone pairs (steric number = 6, sp<sup>3</sup>d<sup>2</sup> hybridisation).",
+        "Six bond pairs arrange symmetrically around S at 90° angles to form an <strong>octahedral</strong> geometry."
+      ],
+      "finalAnswer": "<p>iii) <strong>Octahedral</strong></p>",
+      "boardTip": "Associate steric numbers quickly: 4 → tetrahedral, 5 → trigonal bipyramidal, 6 → octahedral.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 15,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q040",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Define the term hybridisation.</p>",
+      "steps": [
+        "Hybridisation explains how atomic orbitals of a central atom adjust before forming directional covalent bonds.",
+        "It is the process of intermixing of atomic orbitals having slightly different energies so as to redistribute their energies, forming a new set of orbitals of equivalent energy and identical shape (hybrid orbitals)."
+      ],
+      "finalAnswer": "<p>Hybridisation is the process of intermixing atomic orbitals of slightly different energies to form new hybrid orbitals of equivalent energy and identical shape.</p>",
+      "boardTip": "Include both key conditions: <em>slightly different energies</em> of the starting orbitals, and <em>equivalent energy and identical shape</em> of the new hybrid orbitals.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 15,
+        "part": "b-i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q041",
+      "marks": "3",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Explain sp<sup>3</sup> hybridisation taking methane (CH<sub>4</sub>) as an example.</p>",
+      "steps": [
+        "In methane (CH<sub>4</sub>), the central carbon atom (excited state $2s^1 2p_x^1 2p_y^1 2p_z^1$) undergoes <strong>sp<sup>3</sup> hybridisation</strong>, mixing one 2s and three 2p orbitals to produce four equivalent sp<sup>3</sup> hybrid orbitals.",
+        "These four sp<sup>3</sup> hybrid orbitals are directed toward the four corners of a regular tetrahedron at an angle of <strong>109°28′</strong> (109.5°).",
+        "Each sp<sup>3</sup> orbital overlaps axially with the 1s orbital of a hydrogen atom to form four equivalent C–H σ bonds, giving CH<sub>4</sub> a <strong>tetrahedral</strong> shape."
+      ],
+      "finalAnswer": "<p>In CH<sub>4</sub>, central C is sp<sup>3</sup> hybridised; its four equivalent sp<sup>3</sup> orbitals overlap with four H 1s orbitals to give a <strong>tetrahedral</strong> molecule with H–C–H bond angle <strong>109°28′</strong>.</p>",
+      "boardTip": "Include the tetrahedral sketch with the 109°28′ bond angle labelled.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q015-f1.png",
+          "placement": "answer",
+          "alt": "Tetrahedral geometry of methane (CH4) showing sp3-hybridised central carbon bonded to four hydrogen atoms with H–C–H bond angle 109°28'.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 15,
+        "part": "b-ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q042",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>The net dipole moment of a polyatomic molecule depends on the spatial arrangement of various bonds in the molecule. The dipole moment of BF<sub>3</sub> is zero while that of NF<sub>3</sub> is not zero. Justify.</p>",
+      "steps": [
+        "BF<sub>3</sub> has a symmetric <strong>trigonal planar</strong> geometry (120° angles); the resultant of any two B–F bond dipoles is equal and opposite to the third, so the net dipole moment is zero.",
+        "NF<sub>3</sub> has a <strong>trigonal pyramidal</strong> geometry with one lone pair on N; although the three N–F bond dipoles oppose the lone-pair orbital dipole, they do not cancel completely, leaving a non-zero net dipole moment."
+      ],
+      "finalAnswer": "<p>BF<sub>3</sub> is trigonal planar so its three equal B–F bond dipoles cancel completely ($\\mu = 0$), whereas pyramidal NF<sub>3</sub> has incomplete cancellation between its N–F bond dipoles and N lone-pair dipole ($\\mu \\neq 0$).</p>",
+      "boardTip": "Contrast the <em>planar symmetric</em> cancellation in BF<sub>3</sub> with the <em>pyramidal asymmetric</em> partial cancellation in NF<sub>3</sub>.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q010-f2.png",
+          "placement": "answer",
+          "alt": "Bond dipole diagram of trigonal planar BF3 showing three equal B–F bond dipoles at 120° whose resultant cancels to zero.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q016-f1.png",
+          "placement": "answer",
+          "alt": "Dipole vector diagram of pyramidal NF3 showing three N–F bond dipoles pointing opposite to the lone-pair orbital dipole.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2015,
+        "number": 16,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q043",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>The type of hybridization indicates the geometry of a molecule. In water molecule, the oxygen atom is sp<sup>3</sup> hybridized. But water molecule has no tetrahedral geometry. Explain.</p>",
+      "steps": [
+        "Although oxygen in H<sub>2</sub>O is sp<sup>3</sup> hybridised with four valence electron pairs, only <strong>2 pairs are bond pairs</strong> (O–H) while <strong>2 pairs are lone pairs</strong>.",
+        "According to VSEPR theory, lp–lp repulsion &gt; lp–bp repulsion &gt; bp–bp repulsion; the two lone pairs repel each other and push the two O–H bond pairs closer together, distorting the tetrahedral geometry into a <strong>bent / angular / V-shape</strong> with a bond angle of 104.5°."
+      ],
+      "finalAnswer": "<p>Oxygen in H<sub>2</sub>O has 2 bond pairs and 2 lone pairs; greater lp–lp and lp–bp repulsions distort the expected tetrahedral geometry into a <strong>bent (angular / V-shaped)</strong> structure with bond angle 104.5°.</p>",
+      "boardTip": "Mention both the 2 bp + 2 lp count and the lp–lp &gt; lp–bp &gt; bp–bp repulsion order.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2015,
+        "number": 16,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q044",
+      "marks": "1",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>The formation of molecular orbitals can be described by the linear combination of atomic orbitals. Which one of the following correctly represents the formation of bonding molecular orbital from the atomic orbitals having wave functions $\\psi_A$ and $\\psi_B$?</p><ul><li>i) $\\psi_A \\times \\psi_B$</li><li>ii) $\\psi_A / \\psi_B$</li><li>iii) $\\psi_A + \\psi_B$</li><li>iv) $\\psi_A - \\psi_B$</li></ul>",
+      "steps": [
+        "In LCAO, atomic wave functions combine linearly by addition (constructive interference) or subtraction (destructive interference).",
+        "Constructive combination $\\psi_{\\text{BMO}} = \\psi_A + \\psi_B$ increases electron density between the nuclei and forms the lower-energy <strong>bonding molecular orbital</strong> (whereas $\\psi_A - \\psi_B$ forms the antibonding MO)."
+      ],
+      "finalAnswer": "<p>iii) $\\psi_A + \\psi_B$</p>",
+      "boardTip": "Remember: <strong>+</strong> gives the bonding MO (constructive overlap), while <strong>−</strong> gives the antibonding MO (nodal plane between nuclei).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2015,
+        "number": 17,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q045",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the electronic configuration of oxygen molecule on the basis of Molecular Orbital Theory. Justify the presence of double bond in it and account for its paramagnetic character.</p>",
+      "steps": [
+        "O<sub>2</sub> contains 16 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>.",
+        "Bond order is $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 6) = 2$. Since bond order = 2, O<sub>2</sub> has a <strong>double bond</strong>.",
+        "Because there are two unpaired electrons in the $\\pi^*2p_x$ and $\\pi^*2p_y$ orbitals, O<sub>2</sub> is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>MO configuration of O<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>. Bond order = 2 confirms a double bond, and two unpaired electrons in $\\pi^*2p_x, \\pi^*2p_y$ explain its paramagnetism.</p>",
+      "boardTip": "Address all three prompts in the 2-mark answer: MO configuration, bond order = 2 (double bond), and 2 unpaired electrons (paramagnetic).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2015,
+        "number": 17,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q046",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>The electronic configuration of a molecule can give information about bond order.</p><ol><li>i) Write the molecular orbital configuration of F<sub>2</sub> molecule.</li><li>ii) Find its bond order.</li></ol>",
+      "steps": [
+        "Each fluorine atom ($Z = 9$) has 9 electrons, so F<sub>2</sub> has 18 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup>.",
+        "Count electrons: $N_b = 10$ and $N_a = 8$. Therefore $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 8) = 1$."
+      ],
+      "finalAnswer": "<p>(i) σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup><br>(ii) Bond order of F<sub>2</sub> = <strong>1</strong>.</p>",
+      "boardTip": "Like O<sub>2</sub>, F<sub>2</sub> has $Z &gt; 7$, so $\\sigma 2p_z$ comes <em>before</em> $\\pi 2p_x, \\pi 2p_y$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2016,
+        "number": 18,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q047",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c04-t02"
+      ],
+      "question": "<p>Give any two factors influencing the formation of an ionic bond.</p>",
+      "steps": [
+        "An ionic bond forms readily when electron transfer from the metal to the non-metal and crystal-lattice packing are energetically favourable.",
+        "Key favourable factors are: (i) low ionisation enthalpy of the electropositive (metal) atom, (ii) high negative electron gain enthalpy of the electronegative (non-metal) atom, and (iii) high lattice enthalpy of the resulting ionic solid."
+      ],
+      "finalAnswer": "<p>Two key factors favouring ionic bond formation are: (i) <strong>low ionisation enthalpy</strong> of the metal atom, and (ii) <strong>high negative electron gain enthalpy</strong> of the non-metal atom (along with high lattice enthalpy).</p>",
+      "boardTip": "Specify <em>negative</em> (exothermic) electron gain enthalpy for the non-metal and <em>low</em> ionisation enthalpy for the metal.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2016,
+        "number": 18,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q048",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Give the shape of the following species: i) NH<sub>4</sub><sup>+</sup> &nbsp;&nbsp; ii) HgCl<sub>2</sub></p>",
+      "steps": [
+        "In NH<sub>4</sub><sup>+</sup>, central N has 4 bond pairs and 0 lone pairs (sp<sup>3</sup> hybridised), giving a <strong>tetrahedral</strong> shape.",
+        "In HgCl<sub>2</sub>, central Hg has 2 bond pairs and 0 lone pairs (sp hybridised), giving a <strong>linear</strong> shape."
+      ],
+      "finalAnswer": "<p>i) NH<sub>4</sub><sup>+</sup>: <strong>Tetrahedral</strong> &nbsp;&nbsp; ii) HgCl<sub>2</sub>: <strong>Linear</strong></p>",
+      "boardTip": "Count valence electrons carefully for polyatomic ions: N has 5, minus 1 for the +1 charge = 4 valence e<sup>−</sup> → 4 N–H bonds, 0 lone pairs.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2016,
+        "number": 18,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q049",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>VSEPR theory is used to predict the shape and bond angle of molecules. Write the postulates of VSEPR theory.</p>",
+      "steps": [
+        "The shape of a molecule depends upon the number of valence shell electron pairs (bonded or non-bonded) around the central atom.",
+        "Pairs of electrons in the valence shell repel one another since their electron clouds are negatively charged.",
+        "To minimise electrostatic repulsion, these electron pairs occupy positions in space that maximise the distance between them.",
+        "The repulsive interaction decreases in the order: lone pair – lone pair (lp–lp) &gt; lone pair – bond pair (lp–bp) &gt; bond pair – bond pair (bp–bp).",
+        "Presence of lone pairs on the central atom distorts the regular geometry and reduces bond angles; repulsion also decreases as the angle between electron pairs increases."
+      ],
+      "finalAnswer": "<p>Molecular shape is governed by the number of valence electron pairs around the central atom, which repel each other in the order lp–lp &gt; lp–bp &gt; bp–bp and maximise their separation.</p>",
+      "boardTip": "Note: The published key prints a broken cross-reference (“Question no. 3 (ii)”); the VSEPR postulates actually appear in Q4(a).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2016,
+        "number": 19,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q050",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Explain the shape and bond angle of NH<sub>3</sub> molecule using VSEPR theory.</p>",
+      "steps": [
+        "In NH<sub>3</sub>, central nitrogen has 4 valence-shell electron pairs: <strong>3 bond pairs</strong> (N–H) and <strong>1 lone pair</strong>.",
+        "The ideal tetrahedral arrangement of 4 pairs (109.5°) is distorted because lp–bp repulsion is stronger than bp–bp repulsion, giving a <strong>trigonal pyramidal</strong> shape with H–N–H bond angle <strong>107°</strong>."
+      ],
+      "finalAnswer": "<p>NH<sub>3</sub> has a <strong>trigonal pyramidal</strong> shape with bond angle <strong>107°</strong> due to stronger lp–bp repulsion compressing the three N–H bond pairs.</p>",
+      "boardTip": "Draw the trigonal pyramid with the lone pair at the apex and label the 107° H–N–H angle.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q002-f2.png",
+          "placement": "answer",
+          "alt": "Trigonal pyramidal geometry diagram of an ammonia (NH3) molecule showing central nitrogen with one lone pair, three N–H bond pairs, and an H–N–H bond angle of 107°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2016,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q051",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>PCl<sub>5</sub> molecule is unsymmetric. Why?</p>",
+      "steps": [
+        "In trigonal bipyramidal PCl<sub>5</sub>, three Cl atoms lie in the equatorial plane (120° apart) and two Cl atoms occupy axial positions (90° to the equatorial plane).",
+        "The two axial bond pairs suffer greater electrostatic repulsion from the three equatorial bond pairs than equatorial pairs experience from each other, making the axial P–Cl bonds longer than the equatorial P–Cl bonds and rendering PCl<sub>5</sub> unsymmetric."
+      ],
+      "finalAnswer": "<p>In PCl<sub>5</sub>, axial bond pairs suffer greater repulsion from equatorial bond pairs, so the axial P–Cl bond length is greater than the equatorial bond length; hence PCl<sub>5</sub> is unsymmetric.</p>",
+      "boardTip": "Key values from NCERT: equatorial P–Cl = 202 pm, axial P–Cl = 240 pm (longer because of 90° repulsions).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "september",
+        "year": 2016,
+        "number": 19,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q052",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>The geometry of the molecule is decided by the type of hybridisation. Discuss the shape of PCl<sub>5</sub> molecule using hybridisation.</p>",
+      "steps": [
+        "Central phosphorus in PCl<sub>5</sub> undergoes <strong>sp<sup>3</sup>d hybridisation</strong>, forming five equivalent sp<sup>3</sup>d hybrid orbitals.",
+        "These orbitals overlap with Cl 3p orbitals to point toward the five corners of a <strong>trigonal bipyramid</strong>, with three equatorial bonds at 120° and two axial bonds at 90° to the equatorial plane."
+      ],
+      "finalAnswer": "<p>P in PCl<sub>5</sub> is <strong>sp<sup>3</sup>d hybridised</strong>, giving a <strong>trigonal bipyramidal</strong> shape with bond angles 120° (equatorial) and 90° (axial–equatorial).</p>",
+      "boardTip": "Sketch the trigonal bipyramid clearly showing the three equatorial and two axial Cl atoms.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q006-f1.png",
+          "placement": "answer",
+          "alt": "Trigonal bipyramidal geometry of the PCl5 molecule showing central phosphorus bonded to three equatorial chlorine atoms and two axial chlorine atoms.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2017,
+        "number": 20,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q053",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Give the reason for the high reactivity of PCl<sub>5</sub>.</p>",
+      "steps": [
+        "In trigonal bipyramidal PCl<sub>5</sub>, the two axial bond pairs suffer greater repulsion from the three 90° equatorial bond pairs.",
+        "As a result, the two axial P–Cl bonds are longer and weaker than the three equatorial bonds, so PCl<sub>5</sub> readily loses Cl<sub>2</sub> (forming PCl<sub>3</sub>) and is highly reactive."
+      ],
+      "finalAnswer": "<p>Axial P–Cl bond pairs suffer greater repulsion from equatorial bond pairs, making the axial bonds longer, weaker, and more easily cleaved, so PCl<sub>5</sub> is unstable and highly reactive.</p>",
+      "boardTip": "Link <em>axial repulsion → longer axial bond → weaker bond → high reactivity</em> in one logical chain.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2017,
+        "number": 20,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q054",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Isoelectronic species have the same bond order. Among the following, choose the pair having the same bond order: CN<sup>−</sup>, O<sub>2</sub><sup>−</sup>, NO<sup>+</sup>, CN<sup>+</sup>.</p>",
+      "steps": [
+        "Count total electrons in each species: CN<sup>−</sup> = $6 + 7 + 1 = 14$; O<sub>2</sub><sup>−</sup> = $8 + 8 + 1 = 17$; NO<sup>+</sup> = $7 + 8 - 1 = 14$; CN<sup>+</sup> = $6 + 7 - 1 = 12$.",
+        "CN<sup>−</sup> and NO<sup>+</sup> are isoelectronic (both have 14 electrons like N<sub>2</sub>), so both have bond order = 3 (whereas O<sub>2</sub><sup>−</sup> has B.O. = 1.5 and CN<sup>+</sup> has B.O. = 2)."
+      ],
+      "finalAnswer": "<p><strong>CN<sup>−</sup> and NO<sup>+</sup></strong> (both have 14 electrons and bond order = 3).</p>",
+      "boardTip": "Always sum atomic numbers and adjust for charge (+1 subtracts 1 e<sup>−</sup>, −1 adds 1 e<sup>−</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2017,
+        "number": 20,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q055",
+      "marks": "1",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>The hybridization of C in ethene is ……………</p><ul><li>i) sp</li><li>ii) sp<sup>2</sup></li><li>iii) sp<sup>3</sup></li><li>iv) sp<sup>3</sup>d</li></ul>",
+      "steps": [
+        "In ethene (CH<sub>2</sub>=CH<sub>2</sub>), each carbon atom forms three σ bonds (two C–H and one C–C) and one π bond, with zero lone pairs.",
+        "Three σ-bond regions correspond to <strong>sp<sup>2</sup></strong> hybridisation (trigonal planar, 120°)."
+      ],
+      "finalAnswer": "<p>ii) <strong>sp<sup>2</sup></strong></p>",
+      "boardTip": "Remember the carbon shortcut: all single bonds → sp<sup>3</sup>, one double bond → sp<sup>2</sup>, one triple bond (or two cumulated double bonds) → sp.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2017,
+        "number": 21,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q056",
+      "marks": "3",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Explain sp<sup>3</sup>d<sup>2</sup> hybridization with an example.</p>",
+      "steps": [
+        "sp<sup>3</sup>d<sup>2</sup> hybridisation is the intermixing of one s orbital, three p orbitals, and two d orbitals of comparable energy to form six equivalent sp<sup>3</sup>d<sup>2</sup> hybrid orbitals.",
+        "<strong>Example (SF<sub>6</sub>):</strong> Central sulphur undergoes sp<sup>3</sup>d<sup>2</sup> hybridisation, producing six equivalent hybrid orbitals directed toward the six corners of a regular octahedron.",
+        "These six sp<sup>3</sup>d<sup>2</sup> orbitals overlap with 2p orbitals of six fluorine atoms to form six S–F σ bonds, giving SF<sub>6</sub> a regular <strong>octahedral</strong> geometry with all adjacent bond angles equal to <strong>90°</strong>."
+      ],
+      "finalAnswer": "<p>sp<sup>3</sup>d<sup>2</sup> hybridisation mixes one s, three p, and two d orbitals to give 6 equivalent hybrid orbitals in a regular <strong>octahedral</strong> geometry (90°), as in SF<sub>6</sub>.</p>",
+      "boardTip": "For 3 marks, define sp<sup>3</sup>d<sup>2</sup>, name SF<sub>6</sub>, describe the 6 S–F σ overlaps, and state octahedral geometry with 90° bond angle.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2017,
+        "number": 21,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q057",
+      "marks": "1",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Calculate the bond order of lithium molecule. (At. no. of Li is 3)</p>",
+      "steps": [
+        "Each Li atom ($Z = 3$) has 3 electrons, so Li<sub>2</sub> has 6 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup>.",
+        "Count electrons: $N_b = 4$ (σ1s<sup>2</sup>, σ2s<sup>2</sup>) and $N_a = 2$ (σ*1s<sup>2</sup>), giving $\\text{B.O.} = \\frac{1}{2}(4 - 2) = 1$."
+      ],
+      "finalAnswer": "<p>Bond order of Li<sub>2</sub> = <strong>1</strong>.</p>",
+      "boardTip": "You can also count only valence 2s electrons ($N_b = 2, N_a = 0 \\implies \\frac{1}{2}(2 - 0) = 1$), since filled inner 1s shells cancel.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2017,
+        "number": 21,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q058",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Predict the shape of XeF<sub>4</sub> molecule, according to VSEPR theory.</p>",
+      "steps": [
+        "Central xenon has 8 valence electrons; forming 4 Xe–F single bonds uses 4 electrons, leaving 4 electrons as <strong>2 lone pairs</strong> (total 6 electron pairs → octahedral electron geometry).",
+        "To minimise lp–lp repulsion, the two lone pairs occupy opposite (trans) positions, placing the four fluorine atoms in one plane to give a <strong>square planar</strong> shape."
+      ],
+      "finalAnswer": "<p><strong>Square planar</strong> (4 bond pairs + 2 lone pairs on Xe).</p>",
+      "boardTip": "Memorise the AB<sub>4</sub>E<sub>2</sub> classic: XeF<sub>4</sub> is <strong>square planar</strong>, not tetrahedral.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 22,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q059",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>By using the concept of hybridization, explain the structure of H<sub>2</sub>O molecule.</p>",
+      "steps": [
+        "In H<sub>2</sub>O, central oxygen undergoes <strong>sp<sup>3</sup> hybridisation</strong> to form four sp<sup>3</sup> hybrid orbitals.",
+        "Two sp<sup>3</sup> orbitals are occupied by lone pairs, while the remaining two overlap with the 1s orbitals of two H atoms to form two O–H σ bonds (bond length 95.7 pm).",
+        "Because lp–lp repulsion is stronger than lp–bp and bp–bp repulsions, the tetrahedral angle compresses from 109.5° to <strong>104.5°</strong>, giving a <strong>bent / angular / inverted V-shape</strong>."
+      ],
+      "finalAnswer": "<p>Oxygen in H<sub>2</sub>O is sp<sup>3</sup> hybridised with 2 bond pairs and 2 lone pairs; lp–lp repulsion compresses the angle to <strong>104.5°</strong>, giving a <strong>bent (angular / V) shape</strong>.</p>",
+      "boardTip": "Combine hybridisation (sp<sup>3</sup> on O) with VSEPR distortion (2 lone pairs → 104.5°) and include the labelled bent diagram.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q023-f1.png",
+          "placement": "answer",
+          "alt": "Bent structure of H2O showing oxygen with two lone pairs, O–H bond length 95.7 pm, and H–O–H bond angle 104.5°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 23,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q060",
+      "marks": "4",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital electronic configurations of N<sub>2</sub> and O<sub>2</sub> and calculate their bond orders. Give a comparison of their stability and magnetic behaviour.</p>",
+      "steps": [
+        "<strong>N<sub>2</sub> (14 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>. Here $N_b = 10, N_a = 4 \\implies \\text{B.O.} = \\frac{1}{2}(10 - 4) = 3$.",
+        "<strong>O<sub>2</sub> (16 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>. Here $N_b = 10, N_a = 6 \\implies \\text{B.O.} = \\frac{1}{2}(10 - 6) = 2$.",
+        "<strong>Stability:</strong> Since $\\text{B.O.}(\\text{N}_2) = 3 &gt; \\text{B.O.}(\\text{O}_2) = 2$, N<sub>2</sub> is more stable than O<sub>2</sub>.",
+        "<strong>Magnetic behaviour:</strong> N<sub>2</sub> has only paired electrons and is <strong>diamagnetic</strong>, whereas O<sub>2</sub> has two unpaired electrons ($\\pi^*2p_x^1, \\pi^*2p_y^1$) and is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>N<sub>2</sub> (B.O. = 3, diamagnetic) is more stable than O<sub>2</sub> (B.O. = 2, paramagnetic).</p>",
+      "boardTip": "Remember the orbital energy switch between N<sub>2</sub> ($\\pi 2p$ below $\\sigma 2p_z$) and O<sub>2</sub> ($\\sigma 2p_z$ below $\\pi 2p$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 24,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q061",
+      "marks": "1",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c04-t05"
+      ],
+      "question": "<p>If Z-axis is the internuclear axis, name the type of covalent bond formed by the overlapping of two p<sub>y</sub>-orbitals.</p>",
+      "steps": [
+        "When the Z-axis is the internuclear axis, only $p_z$ orbitals lie along the axis to undergo head-on (axial) overlap to form a σ bond.",
+        "The two $p_y$ orbitals are perpendicular to the Z-axis, so they undergo sideways (lateral) overlap to form a <strong>π bond</strong>."
+      ],
+      "finalAnswer": "<p><strong>π bond</strong></p>",
+      "boardTip": "Check which axis is the internuclear axis: along Z, $p_z + p_z \\to \\sigma$, while $p_x + p_x$ and $p_y + p_y \\to \\pi$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2018,
+        "number": 25,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q062",
+      "marks": "2",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Write any two limitations of octet rule.</p>",
+      "steps": [
+        "The octet rule fails for molecules with an <strong>incomplete octet</strong> around the central atom (fewer than 8 valence electrons), e.g., LiCl, BeH<sub>2</sub>, BF<sub>3</sub>, BCl<sub>3</sub>.",
+        "It fails for <strong>odd-electron molecules</strong> (e.g., NO, NO<sub>2</sub>) and <strong>expanded-octet compounds</strong> where the central atom holds more than 8 valence electrons (e.g., PCl<sub>5</sub>, SF<sub>6</sub>, H<sub>2</sub>SO<sub>4</sub>)."
+      ],
+      "finalAnswer": "<p>Two limitations: (i) incomplete octet of central atom (e.g. LiCl, BeH<sub>2</sub>, BCl<sub>3</sub>), and (ii) odd-electron molecules (e.g. NO, NO<sub>2</sub>) or expanded-octet molecules (e.g. PCl<sub>5</sub>, SF<sub>6</sub>).</p>",
+      "boardTip": "Always give at least one valid chemical example for each limitation you state.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2018,
+        "number": 26,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q063",
+      "marks": "4",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>The diatomic species Ne<sub>2</sub> does not exist, but Ne<sub>2</sub><sup>−</sup> can exist. Explain on the basis of molecular orbital theory.</p>",
+      "steps": [
+        "<strong>Ne<sub>2</sub> (20 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> σ*2p<sub>z</sub><sup>2</sup>. Here $N_b = 10, N_a = 10$, so $\\text{B.O.} = \\frac{1}{2}(10 - 10) = 0$.",
+        "<strong>Ne<sub>2</sub><sup>−</sup> (21 e<sup>−</sup>):</strong> The 21st electron enters the next higher bonding MO, $\\sigma 3s$: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> σ*2p<sub>z</sub><sup>2</sup> σ3s<sup>1</sup>. Here $N_b = 11, N_a = 10$, so $\\text{B.O.} = \\frac{1}{2}(11 - 10) = 0.5$.",
+        "Because Ne<sub>2</sub> has bond order 0, it cannot exist; because Ne<sub>2</sub><sup>−</sup> has a positive bond order (0.5), it can exist."
+      ],
+      "finalAnswer": "<p>Ne<sub>2</sub> has B.O. = 0 and does not exist, whereas Ne<sub>2</sub><sup>−</sup> places its 21st electron in the bonding $\\sigma 3s$ orbital, giving a positive B.O. = <strong>0.5</strong>, so it can exist.</p>",
+      "boardTip": "Show the extra electron in $\\sigma 3s^1$ so it is crystal clear why $N_b$ increases from 10 to 11.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "august",
+        "year": 2018,
+        "number": 27,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q064",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Represent the Lewis structure of Ozone (O<sub>3</sub>) molecule and assign the formal charge on each atom.</p>",
+      "steps": [
+        "In O<sub>3</sub> (18 valence e<sup>−</sup>), one resonance Lewis structure has a central O bonded by a double bond to one terminal O and by a single bond to the other terminal O (see diagram).",
+        "Using $\\text{Formal charge} = V - L - \\frac{1}{2}B$ (where $V = 6$ for oxygen, $L$ = non-bonding electrons, $B$ = bonding electrons):<br>• Central O (1 lone pair, 3 bonds): $6 - 2 - \\frac{1}{2}(6) = +1$.<br>• Doubly bonded terminal O (2 lone pairs, 2 bonds): $6 - 4 - \\frac{1}{2}(4) = 0$.<br>• Singly bonded terminal O (3 lone pairs, 1 bond): $6 - 6 - \\frac{1}{2}(2) = -1$."
+      ],
+      "finalAnswer": "<p>Formal charges in O<sub>3</sub>: central O = <strong>+1</strong>, doubly bonded terminal O = <strong>0</strong>, singly bonded terminal O = <strong>−1</strong> (sum = 0; see resonance structures).</p>",
+      "boardTip": "Verify that the formal charges sum to the net molecular charge ($+1 + 0 - 1 = 0$ for O<sub>3</sub>).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q028-f1.png",
+          "placement": "answer",
+          "alt": "Two resonance Lewis structures of ozone (O3) showing lone pairs and formal charges (+1 on central oxygen, 0 on doubly bonded oxygen, −1 on singly bonded oxygen).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 28,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q065",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c04-t02"
+      ],
+      "question": "<p>Among NaCl, BeCl<sub>2</sub> and AlCl<sub>3</sub>, which one is more covalent? Justify the answer.</p>",
+      "steps": [
+        "All three chlorides share the same Cl<sup>−</sup> anion, so covalent character depends on the polarising power of the cation (Na<sup>+</sup>, Be<sup>2+</sup>, Al<sup>3+</sup>).",
+        "According to Fajans' rule, smaller cation size and higher positive charge produce greater polarising power; Al<sup>3+</sup> is very small and carries the highest charge (+3), so AlCl<sub>3</sub> has the greatest covalent character."
+      ],
+      "finalAnswer": "<p><strong>AlCl<sub>3</sub></strong> is the most covalent because, by Fajans' rule, Al<sup>3+</sup> has the highest charge (+3) and small ionic radius, giving it the greatest polarising power.</p>",
+      "boardTip": "Compare cations across the shared anion: charge increases Na<sup>+</sup> (+1) &lt; Be<sup>2+</sup> (+2) &lt; Al<sup>3+</sup> (+3), so polarising power and covalent character are highest for AlCl<sub>3</sub>.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 29,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q066",
+      "marks": "3",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital electronic configuration of N<sub>2</sub> and O<sub>2</sub> molecules. Compare the stability and magnetic behaviour of these molecules on the basis of MO theory.</p>",
+      "steps": [
+        "<strong>N<sub>2</sub> (14 e<sup>−</sup>):</strong> σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>; $N_b = 10, N_a = 4 \\implies \\text{B.O.} = \\frac{1}{2}(10 - 4) = 3$.",
+        "<strong>O<sub>2</sub> (16 e<sup>−</sup>):</strong> σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>; $N_b = 10, N_a = 6 \\implies \\text{B.O.} = \\frac{1}{2}(10 - 6) = 2$.",
+        "<strong>Comparison:</strong> Because $\\text{B.O.}(\\text{N}_2) &gt; \\text{B.O.}(\\text{O}_2)$, N<sub>2</sub> is more stable than O<sub>2</sub>. All electrons in N<sub>2</sub> are paired (<strong>diamagnetic</strong>), whereas O<sub>2</sub> has two unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$ (<strong>paramagnetic</strong>)."
+      ],
+      "finalAnswer": "<p>N<sub>2</sub> has B.O. = 3 and is <strong>diamagnetic</strong> and more stable; O<sub>2</sub> has B.O. = 2 and is <strong>paramagnetic</strong>.</p>",
+      "boardTip": "Always compute bond orders explicitly to justify the stability comparison.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 30,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q067",
+      "marks": "2",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>The dipole moment of BeF<sub>2</sub> is zero, while that of H<sub>2</sub>O is 1.85 D. Account for this on the basis of their molecular structure.</p>",
+      "steps": [
+        "<strong>BeF<sub>2</sub></strong> has a <strong>linear</strong> geometry (180°); its two equal Be–F bond dipoles point in exactly opposite directions and cancel each other, giving a net dipole moment of zero.",
+        "<strong>H<sub>2</sub>O</strong> has a <strong>bent</strong> geometry (104.5°) due to two lone pairs on oxygen; its two O–H bond dipoles do not cancel and instead add up (along with the lone-pair contribution) to produce a net dipole moment of 1.85 D."
+      ],
+      "finalAnswer": "<p>BeF<sub>2</sub> is linear so its equal and opposite Be–F bond dipoles cancel ($\\mu = 0$), whereas H<sub>2</sub>O is bent so its O–H bond dipoles reinforce to give a net dipole moment of 1.85 D.</p>",
+      "boardTip": "Draw both vector diagrams (linear cancellation for BeF<sub>2</sub>, bent resultant arrow for H<sub>2</sub>O).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q031-f1.png",
+          "placement": "answer",
+          "alt": "Linear BeF2 diagram showing two equal and opposite Be–F bond dipoles cancelling to a zero total dipole moment.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q031-f2.png",
+          "placement": "answer",
+          "alt": "Bent H2O diagram showing two O–H bond dipoles combining into a non-zero resultant dipole moment.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2019,
+        "number": 31,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q068",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>A molecule of the type AB<sub>4</sub>E has 4 bond pairs of electrons and 1 lone pair of electrons. Predict the most stable structure of this compound.</p>",
+      "steps": [
+        "With 4 bond pairs and 1 lone pair (5 electron pairs total), the electron-pair geometry is trigonal bipyramidal.",
+        "Placing the lone pair in an equatorial position minimises 90° lp–bp repulsions, leaving the 4 B atoms in a <strong>see-saw</strong> arrangement (e.g., SF<sub>4</sub>)."
+      ],
+      "finalAnswer": "<p><strong>See-saw shape</strong></p>",
+      "boardTip": "Contrast AB<sub>4</sub>E (see-saw, e.g. SF<sub>4</sub>) with AB<sub>3</sub>E<sub>2</sub> (T-shape, e.g. ClF<sub>3</sub>).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2019,
+        "number": 32,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q069",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Hydrogen fluoride is a liquid, while hydrogen chloride is a gas. Why?</p>",
+      "steps": [
+        "Fluorine is very small and strongly electronegative, so HF molecules associate extensively through <strong>intermolecular hydrogen bonding</strong>.",
+        "Chlorine is larger and less electronegative, so HCl lacks hydrogen bonding and exists as discrete molecules with weak intermolecular forces, making it a gas."
+      ],
+      "finalAnswer": "<p>HF molecules are associated through <strong>intermolecular hydrogen bonding</strong>, whereas HCl has no hydrogen bonding; hence HF is a liquid while HCl is a gas.</p>",
+      "boardTip": "State <em>intermolecular</em> hydrogen bonding explicitly (the same reason H<sub>2</sub>O is a liquid while H<sub>2</sub>S is a gas).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2019,
+        "number": 32,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q070",
+      "marks": "3",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Draw the molecular orbital diagram for F<sub>2</sub> molecule. Account for its magnetic character.</p>",
+      "steps": [
+        "Each F atom ($Z = 9$) has 9 electrons, so F<sub>2</sub> has 18 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> (shown in the MO energy diagram).",
+        "From the diagram, $N_b = 10$ and $N_a = 8$ (so $\\text{B.O.} = \\frac{1}{2}(10 - 8) = 1$).",
+        "Because every molecular orbital is completely filled with paired electrons (zero unpaired electrons), F<sub>2</sub> is <strong>diamagnetic</strong>."
+      ],
+      "finalAnswer": "<p>MO configuration of F<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> (see MO diagram). Since all electrons are paired, F<sub>2</sub> is <strong>diamagnetic</strong>.</p>",
+      "boardTip": "Keep $\\sigma 2p_z$ below $\\pi 2p_x = \\pi 2p_y$ in the F<sub>2</sub> MO diagram, and leave $\\sigma^*2p_z$ empty at the top.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q033-f1.png",
+          "placement": "answer",
+          "alt": "Molecular orbital energy level diagram of F2 showing 2s and 2p atomic orbitals combining into filled σ2s, σ*2s, σ2pz, π2px/π2py, and π*2px/π*2py molecular orbitals with empty σ*2pz.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "july",
+        "year": 2019,
+        "number": 33,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q071",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Give two examples of compounds having expanded octet.</p>",
+      "steps": [
+        "Elements in the third period and beyond have vacant d orbitals and can accommodate more than 8 valence electrons around the central atom.",
+        "In PCl<sub>5</sub>, phosphorus has 10 valence electrons; in SF<sub>6</sub>, sulphur has 12 valence electrons."
+      ],
+      "finalAnswer": "<p><strong>PCl<sub>5</sub> and SF<sub>6</sub></strong> (also IF<sub>7</sub>, H<sub>2</sub>SO<sub>4</sub>).</p>",
+      "boardTip": "Any two standard NCERT examples—PCl<sub>5</sub> (10 e<sup>−</sup>), SF<sub>6</sub> (12 e<sup>−</sup>), or H<sub>2</sub>SO<sub>4</sub> (12 e<sup>−</sup>)—are accepted.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 34,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q072",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Draw the Lewis dot symbols of (i) Cl<sub>2</sub> and (ii) NF<sub>3</sub>.</p>",
+      "steps": [
+        "<strong>(i) Cl<sub>2</sub>:</strong> Each Cl has 7 valence electrons; sharing 1 electron pair forms a Cl–Cl single bond, leaving 3 lone pairs on each Cl atom (8 valence electrons each).",
+        "<strong>(ii) NF<sub>3</sub>:</strong> N (5 valence e<sup>−</sup>) forms 3 single bonds with three F atoms (7 valence e<sup>−</sup> each), leaving 1 lone pair on N and 3 lone pairs on each F atom."
+      ],
+      "finalAnswer": "<p>Lewis structures of Cl<sub>2</sub> (1 shared pair + 3 lone pairs per Cl) and NF<sub>3</sub> (3 N–F single bonds + 1 lone pair on N + 3 lone pairs per F), as drawn above.</p>",
+      "boardTip": "Never omit the non-bonding lone pairs around terminal Cl or F atoms in Lewis dot drawings.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q034-f1.png",
+          "placement": "answer",
+          "alt": "Lewis structure of Cl2 showing a single Cl–Cl bond with three lone pairs on each chlorine atom.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q034-f2.png",
+          "placement": "answer",
+          "alt": "Lewis structure of NF3 showing central nitrogen with one lone pair single-bonded to three fluorine atoms, each with three lone pairs.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 34,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q073",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Predict the hybridisation of phosphorus atom in PCl<sub>5</sub> molecule.</p>",
+      "steps": [
+        "Phosphorus has 5 valence electrons and forms 5 P–Cl σ bonds with 0 lone pairs (steric number = 5).",
+        "Steric number 5 corresponds to <strong>sp<sup>3</sup>d</strong> hybridisation."
+      ],
+      "finalAnswer": "<p><strong>sp<sup>3</sup>d</strong></p>",
+      "boardTip": "Count 5 valence electrons on P and 5 monovalent Cl atoms to get steric number 5 → sp<sup>3</sup>d.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 35,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q074",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Account for the high reactivity of PCl<sub>5</sub> molecule.</p>",
+      "steps": [
+        "In trigonal bipyramidal PCl<sub>5</sub>, the two axial P–Cl bond pairs experience greater repulsion from the three 90° equatorial bond pairs.",
+        "Consequently, the axial P–Cl bonds are longer and weaker than the equatorial bonds, making PCl<sub>5</sub> unstable and very reactive."
+      ],
+      "finalAnswer": "<p>The axial P–Cl bonds suffer greater repulsion from equatorial bond pairs, making them longer, weaker, and easily broken, so PCl<sub>5</sub> is highly reactive.</p>",
+      "boardTip": "Mention both parts: greater repulsion on <em>axial</em> bonds and their resulting <em>longer, weaker</em> character.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 35,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q075",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Draw the MO energy level diagram of O<sub>2</sub> molecule.</p>",
+      "steps": [
+        "O<sub>2</sub> has 16 electrons with configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>.",
+        "Arrange the 2s and 2p atomic orbitals on the sides and the molecular orbitals in the centre in increasing order of energy, placing two unpaired parallel-spin electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$."
+      ],
+      "finalAnswer": "<p>MO energy level diagram of O<sub>2</sub> (σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>), showing 2 unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$.</p>",
+      "boardTip": "Label every orbital level (σ2s, σ*2s, σ2p<sub>z</sub>, π2p<sub>x</sub>/π2p<sub>y</sub>, π*2p<sub>x</sub>/π*2p<sub>y</sub>, σ*2p<sub>z</sub>) and the energy axis.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q003-f1.png",
+          "placement": "answer",
+          "alt": "Molecular orbital energy level diagram of O2 showing 2s and 2p atomic orbitals combining into σ2s, σ*2s, σ2pz, degenerate bonding π orbitals, degenerate antibonding π*2px and π*2py orbitals each containing one unpaired electron, and empty σ*2pz.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 35,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q076",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Define bond angle.</p>",
+      "steps": [
+        "In a polyatomic molecule or ion, valence orbitals holding bonding electron pairs meet at the central atom.",
+        "Bond angle is defined as the angle between the orbitals containing bonding electron pairs around the central atom in a molecule or complex ion."
+      ],
+      "finalAnswer": "<p>Bond angle is the angle between the orbitals containing bonding electron pairs around the central atom in a molecule or complex ion.</p>",
+      "boardTip": "Refer to the orbitals containing <em>bonding</em> electron pairs around the central atom (not lone pairs).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2020,
+        "number": 36,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q077",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>NH<sub>3</sub> and NF<sub>3</sub> molecules have a pyramidal shape with a lone pair of electrons on nitrogen atom. But the dipole moment of NH<sub>3</sub> is 4.9 × 10<sup>−30</sup> C m and that of NF<sub>3</sub> is 0.8 × 10<sup>−30</sup> C m. Give reason.</p>",
+      "steps": [
+        "In NH<sub>3</sub>, N is more electronegative than H, so the three N–H bond dipoles point toward N and lie in the <strong>same direction</strong> as the lone-pair orbital dipole, giving a large resultant dipole moment (4.9 × 10<sup>−30</sup> C m).",
+        "In NF<sub>3</sub>, F is more electronegative than N, so the three N–F bond dipoles point away from N toward F—in the <strong>opposite direction</strong> to the lone-pair orbital dipole—resulting in partial cancellation and a much smaller net dipole moment (0.8 × 10<sup>−30</sup> C m)."
+      ],
+      "finalAnswer": "<p>In NH<sub>3</sub>, the lone-pair orbital dipole reinforces the resultant of the three N–H bond dipoles, whereas in NF<sub>3</sub> it opposes the resultant of the three N–F bond dipoles, leading to partial cancellation.</p>",
+      "boardTip": "Use the SI unit C m (coulomb-metre) consistently if quoting the numerical dipole values.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q008-f1.png",
+          "placement": "answer",
+          "alt": "Comparison of dipole vectors in NH3 (N–H bond dipoles reinforcing the lone-pair orbital dipole) and NF3 (N–F bond dipoles opposing the lone-pair orbital dipole).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2020,
+        "number": 36,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q078",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>The bond angle in water is lower than the tetrahedral angle. Why?</p>",
+      "steps": [
+        "In H<sub>2</sub>O, central oxygen has 2 bond pairs and 2 lone pairs.",
+        "Because lp–lp repulsion &gt; lp–bp repulsion &gt; bp–bp repulsion, the two lone pairs push the two O–H bond pairs closer together, reducing the bond angle from the tetrahedral value (109.5°) to 104.5°."
+      ],
+      "finalAnswer": "<p>Due to the presence of two lone pairs on oxygen, stronger lp–lp and lp–bp repulsions push the O–H bond pairs closer, reducing the bond angle from 109.5° to 104.5°.</p>",
+      "boardTip": "Name both the <em>2 lone pairs on oxygen</em> and the <em>lp–lp &gt; lp–bp &gt; bp–bp</em> repulsion order.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2020,
+        "number": 37,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q079",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Give 1 example of a molecule in which the central atom is in sp hybridisation. Predict its geometry.</p>",
+      "steps": [
+        "In BeCl<sub>2</sub> (or BeF<sub>2</sub> / C<sub>2</sub>H<sub>2</sub> / CO<sub>2</sub>), the central atom has 2 σ-bond regions and 0 lone pairs, corresponding to sp hybridisation.",
+        "The two sp hybrid orbitals point 180° apart, giving a <strong>linear</strong> geometry."
+      ],
+      "finalAnswer": "<p>Example: <strong>BeCl<sub>2</sub></strong> (or CO<sub>2</sub> / C<sub>2</sub>H<sub>2</sub>); its geometry is <strong>linear</strong>.</p>",
+      "boardTip": "Pick BeCl<sub>2</sub> or CO<sub>2</sub> where the central atom is unambiguous.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2020,
+        "number": 37,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q080",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the MO configuration of N<sub>2</sub> molecule and calculate its bond order.</p>",
+      "steps": [
+        "N<sub>2</sub> contains $7 + 7 = 14$ electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>.",
+        "Here $N_b = 10$ and $N_a = 4$, so $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 4) = 3$."
+      ],
+      "finalAnswer": "<p>MO configuration of N<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>; <strong>Bond order = 3</strong>.</p>",
+      "boardTip": "Check the total electron superscript sum: $2 + 2 + 2 + 2 + 2 + 2 + 2 = 14$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2020,
+        "number": 37,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q081",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Fill in the blanks:</p><table class=\"data-table\"><thead><tr><th>Molecule</th><th>Structure</th><th>Bond Angle</th></tr></thead><tbody><tr><td>BF<sub>3</sub></td><td>……………</td><td>120°</td></tr><tr><td>BeCl<sub>2</sub></td><td>Linear</td><td>……………</td></tr></tbody></table>",
+      "steps": [
+        "<strong>BF<sub>3</sub>:</strong> Central B is sp<sup>2</sup> hybridised with 3 bond pairs and 0 lone pairs, so its structure is <strong>trigonal planar</strong> (or planar triangular) with 120° bond angles.",
+        "<strong>BeCl<sub>2</sub>:</strong> Central Be is sp hybridised with 2 bond pairs and 0 lone pairs, giving a linear structure with bond angle <strong>180°</strong>."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Molecule</th><th>Structure</th><th>Bond Angle</th></tr></thead><tbody><tr><td>BF<sub>3</sub></td><td>Trigonal planar (or Planar triangular)</td><td>120°</td></tr><tr><td>BeCl<sub>2</sub></td><td>Linear</td><td>180°</td></tr></tbody></table>",
+      "boardTip": "Both “Trigonal planar” and “Planar triangular” are accepted for BF<sub>3</sub>; do not write “0” in place of the degree symbol (°) in 120° and 180°.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 38,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q082",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>What is bond order according to MO theory?</p>",
+      "steps": [
+        "Bond order measures the net number of covalent bonds between two atoms in a molecule.",
+        "It is defined as one-half of the difference between the number of electrons in bonding molecular orbitals ($N_b$) and antibonding molecular orbitals ($N_a$): $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$."
+      ],
+      "finalAnswer": "<p>Bond order is half the difference between the number of bonding and antibonding electrons: $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$.</p>",
+      "boardTip": "Include both the verbal definition and the equation $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 39,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q083",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>He<sub>2</sub> molecule does not exist, why?</p>",
+      "steps": [
+        "He<sub>2</sub> has $2 + 2 = 4$ electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup>.",
+        "With $N_b = 2$ and $N_a = 2$, $\\text{B.O.} = \\frac{1}{2}(2 - 2) = 0$. Since bond order is zero, no stable bond forms and He<sub>2</sub> does not exist."
+      ],
+      "finalAnswer": "<p>MO configuration of He<sub>2</sub> is σ1s<sup>2</sup> σ*1s<sup>2</sup>, giving $\\text{B.O.} = \\frac{1}{2}(2 - 2) = 0$; hence He<sub>2</sub> does not exist.</p>",
+      "boardTip": "For 2 marks, write the MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> as well as the bond-order calculation.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 39,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q084",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Write any two postulates of VSEPR theory.</p>",
+      "steps": [
+        "The shape of a molecule depends on the number of valence-shell electron pairs (bonded or non-bonded) around the central atom, which repel each other and stay as far apart as possible to minimise repulsion.",
+        "Repulsive interactions decrease in the order: lone pair – lone pair &gt; lone pair – bond pair &gt; bond pair – bond pair."
+      ],
+      "finalAnswer": "<p>(1) Valence electron pairs around the central atom repel each other and maximise separation to determine molecular shape; (2) repulsion decreases in the order lp–lp &gt; lp–bp &gt; bp–bp.</p>",
+      "boardTip": "When “any two postulates” are asked, always include the lp–lp &gt; lp–bp &gt; bp–bp order as one of them.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 40,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q085",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Hydrogen bonds are of two types, which are they? Write one example for each.</p>",
+      "steps": [
+        "<strong>Intermolecular hydrogen bond:</strong> Formed between two different molecules of the same or different compounds, e.g., HF (<code>···H–F···H–F···</code>), H<sub>2</sub>O, NH<sub>3</sub>, or <em>p</em>-nitrophenol.",
+        "<strong>Intramolecular hydrogen bond:</strong> Formed when a hydrogen atom lies between two electronegative atoms present within the <em>same</em> molecule, e.g., <em>o</em>-nitrophenol."
+      ],
+      "finalAnswer": "<p>(1) <strong>Intermolecular hydrogen bond</strong> (e.g., HF, H<sub>2</sub>O, NH<sub>3</sub>) and (2) <strong>Intramolecular hydrogen bond</strong> (e.g., <em>o</em>-nitrophenol).</p>",
+      "boardTip": "Pair <em>inter-</em> (between molecules: HF, H<sub>2</sub>O) with <em>intra-</em> (within one molecule: <em>o</em>-nitrophenol) and sketch the ring in <em>o</em>-nitrophenol if time permits.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q040-f1.png",
+          "placement": "answer",
+          "alt": "Structural formula of o-nitrophenol showing intramolecular hydrogen bonding between the phenolic O–H hydrogen and an oxygen atom of the adjacent nitro group.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 40,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q086",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Hybridisation of carbon in CH<sub>4</sub> is</p><ul><li>(A) sp<sup>2</sup></li><li>(B) sp</li><li>(C) sp<sup>3</sup></li><li>(D) sp<sup>3</sup>d</li></ul>",
+      "steps": [
+        "In CH<sub>4</sub>, central carbon forms 4 C–H single (σ) bonds and has 0 lone pairs (steric number = 4).",
+        "Four hybrid orbitals require mixing one s and three p orbitals, giving <strong>sp<sup>3</sup></strong> hybridisation."
+      ],
+      "finalAnswer": "<p><strong>(C) sp<sup>3</sup></strong></p>",
+      "boardTip": "Write both the option letter (C) and the value sp<sup>3</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 41,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q087",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Write any two characteristics of hybridisation.</p>",
+      "steps": [
+        "The number of hybrid orbitals formed is equal to the number of atomic orbitals that undergo hybridisation.",
+        "The hybridised orbitals are always equivalent in energy and identical in shape.",
+        "Hybrid orbitals are more effective in forming stable directional covalent bonds than pure atomic orbitals, and their spatial orientation determines the geometry of the molecule."
+      ],
+      "finalAnswer": "<p>Any two: (1) The number of hybrid orbitals formed equals the number of atomic orbitals undergoing hybridisation; (2) hybrid orbitals are always equivalent in energy and identical in shape.</p>",
+      "boardTip": "Keep each point crisp—equality of orbital count and equivalence of energy/shape are the easiest to recall accurately.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 41,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q088",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>O<sub>2</sub> molecule is paramagnetic, explain using MO theory.</p>",
+      "steps": [
+        "O<sub>2</sub> has 16 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>.",
+        "Because there are two unpaired electrons in the degenerate antibonding $\\pi^*2p_x$ and $\\pi^*2p_y$ orbitals, O<sub>2</sub> is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>From the MO configuration of O<sub>2</sub> (σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>), the presence of two unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$ makes O<sub>2</sub> <strong>paramagnetic</strong>.</p>",
+      "boardTip": "Remember to end O<sub>2</sub> with $\\pi^*2p_x^1\\ \\pi^*2p_y^1$, not $\\pi^*2p_x^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 41,
+        "part": "iii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q089",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t05"
+      ],
+      "question": "<p>Draw the potential energy curve for the formation of a hydrogen molecule on the basis of inter-nuclear distance between the hydrogen atoms.</p>",
+      "steps": [
+        "Plot potential energy (kJ mol<sup>−1</sup>) against internuclear distance (pm), starting at zero energy when the two H atoms are far apart.",
+        "As the atoms approach, attraction lowers the potential energy to a minimum of −435.8 kJ mol<sup>−1</sup> at the equilibrium bond length of 74 pm, after which short-range repulsion causes the curve to rise sharply."
+      ],
+      "finalAnswer": "<p>Potential energy curve for H<sub>2</sub> formation showing a minimum (bond energy = 435.8 kJ mol<sup>−1</sup>) at equilibrium bond length 74 pm (see diagram).</p>",
+      "boardTip": "Mark the minimum point clearly with both the equilibrium bond length (74 pm) and bond enthalpy (435.8 kJ mol<sup>−1</sup>).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q005-f1.png",
+          "placement": "answer",
+          "alt": "Potential energy curve versus internuclear distance (pm) for two hydrogen atoms forming H2, showing potential energy decreasing to a minimum (bond energy) at the equilibrium bond length.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 42,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q090",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>What is meant by dipole moment?</p>",
+      "steps": [
+        "Dipole moment measures the polarity of a covalent bond or molecule.",
+        "It is defined as the product of the magnitude of charge ($Q$) at either end and the distance ($r$) separating the charges: $\\mu = Q \\times r$."
+      ],
+      "finalAnswer": "<p>Dipole moment is defined as the product of the magnitude of charge at one end ($Q$) and the distance between the charges ($r$): $\\mu = Q \\times r$.</p>",
+      "boardTip": "Mentioning the SI unit (C m) or common unit (Debye, $1\\text{ D} = 3.33564 \\times 10^{-30}\\text{ C m}$) is a good bonus.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 43,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q091",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Dipole moment of BF<sub>3</sub> is zero, but that of NH<sub>3</sub> is not zero. Why?</p>",
+      "steps": [
+        "BF<sub>3</sub> has a symmetric <strong>trigonal planar</strong> shape (120° angles); the resultant of any two B–F bond dipoles is equal and opposite to the third, so the net dipole moment cancels to zero.",
+        "NH<sub>3</sub> has a <strong>trigonal pyramidal</strong> shape with one lone pair on nitrogen; the resultant of the three N–H bond dipoles acts in the same direction as the lone-pair orbital dipole, giving a non-zero net dipole moment."
+      ],
+      "finalAnswer": "<p>In trigonal planar BF<sub>3</sub>, the symmetric B–F bond dipoles cancel to zero; in pyramidal NH<sub>3</sub>, the N–H bond dipoles reinforce the N lone-pair dipole, giving a net dipole moment.</p>",
+      "boardTip": "Notice the key text in Q43(ii) slightly blurs NH<sub>3</sub> with NF<sub>3</sub> wording (“in opposite direction”); in NH<sub>3</sub>, the N–H bond dipoles actually <em>reinforce</em> (same direction as) the lone-pair dipole, as shown in the arrow diagram!",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q043-f1.png",
+          "placement": "answer",
+          "alt": "Bond dipole vector diagram of trigonal planar BF3 showing three symmetric B–F bond dipoles cancelling to zero.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q043-f2.png",
+          "placement": "answer",
+          "alt": "Dipole vector diagram of pyramidal NH3 showing three N–H bond dipoles reinforcing the lone-pair orbital dipole.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 43,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q092",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>A molecule of the type AB<sub>2</sub>E<sub>2</sub> has 2 bond pairs of electrons and 2 lone pairs of electrons. The most stable structure of this molecule is ……… .</p><ul><li>(A) Tetrahedral</li><li>(B) Bent</li><li>(C) Square planar</li><li>(D) Square pyramid</li></ul>",
+      "steps": [
+        "With 2 bond pairs and 2 lone pairs (4 electron pairs, like H<sub>2</sub>O), the electron-pair geometry is tetrahedral.",
+        "Viewing only the positions of the atoms (two B atoms around A), the molecular shape is <strong>bent</strong> (angular / V-shape)."
+      ],
+      "finalAnswer": "<p><strong>(B) Bent</strong></p>",
+      "boardTip": "Distinguish <em>electron-pair geometry</em> (tetrahedral for 4 pairs) from <em>molecular shape</em> (bent when 2 pairs are lone pairs).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 44,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q093",
+      "marks": "3",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Write the important postulates of VSEPR theory.</p>",
+      "steps": [
+        "The shape of a molecule depends upon the number of valence shell electron pairs (bonded or non-bonded) around the central atom.",
+        "Pairs of electrons in the valence shell repel one another since their electron clouds are negatively charged.",
+        "To minimise electrostatic repulsion, these electron pairs occupy positions in space that maximise the distance between them.",
+        "The repulsive interaction decreases in the order: lone pair – lone pair (lp–lp) &gt; lone pair – bond pair (lp–bp) &gt; bond pair – bond pair (bp–bp).",
+        "Presence of lone pairs on the central atom distorts the regular geometry and reduces bond angles; repulsion also decreases as the angle between electron pairs increases."
+      ],
+      "finalAnswer": "<p>Molecular geometry depends on the valence electron pairs around the central atom, which repel one another and maximise separation under the order lp–lp &gt; lp–bp &gt; bp–bp.</p>",
+      "boardTip": "State at least 5 clear postulates for 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 44,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q094",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital configuration of O<sub>2</sub> molecule. Account for its paramagnetic character.</p>",
+      "steps": [
+        "O<sub>2</sub> contains 16 electrons with MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>.",
+        "Because there are two unpaired electrons in the $\\pi^*2p_x$ and $\\pi^*2p_y$ antibonding orbitals, O<sub>2</sub> is <strong>paramagnetic</strong>."
+      ],
+      "finalAnswer": "<p>MO configuration of O<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>. O<sub>2</sub> is <strong>paramagnetic</strong> due to the presence of two unpaired electrons in $\\pi^*2p_x$ and $\\pi^*2p_y$.</p>",
+      "boardTip": "Include all electrons from $\\sigma 1s^2$ upward and point out the two unpaired $\\pi^*$ electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 45,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q095",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Calculate the bond order of O<sub>2</sub> molecule.</p>",
+      "steps": [
+        "From the MO configuration of O<sub>2</sub> (σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>), $N_b = 10$ and $N_a = 6$.",
+        "Substitute into the formula: $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 6) = 2$."
+      ],
+      "finalAnswer": "<p>Bond order of O<sub>2</sub> = <strong>2</strong>.</p>",
+      "boardTip": "Always show $\\frac{1}{2}[10 - 6] = 2$ rather than writing the final number alone.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "december",
+        "year": 2021,
+        "number": 45,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q096",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c04-t02"
+      ],
+      "question": "<p>With the help of Fajans' rules, explain why the ionic compound LiCl exhibits covalent character.</p>",
+      "steps": [
+        "By Fajans' rules, the smaller the size of the cation and the larger the size of the anion, the greater the polarising power and thus the greater the covalent character of an ionic bond.",
+        "In LiCl, the Li<sup>+</sup> cation is very small and the Cl<sup>−</sup> anion is large, so Li<sup>+</sup> strongly polarises the electron cloud of Cl<sup>−</sup>, giving LiCl significant covalent character."
+      ],
+      "finalAnswer": "<p>According to Fajans' rules, the small size of Li<sup>+</sup> and large size of Cl<sup>−</sup> lead to strong polarisation of Cl<sup>−</sup> by Li<sup>+</sup>, imparting covalent character to LiCl.</p>",
+      "boardTip": "State the size rule first, then apply it specifically to Li<sup>+</sup> (small cation) and Cl<sup>−</sup> (large anion).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 46,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q097",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Complete the following table:</p><table class=\"data-table\"><thead><tr><th>Molecule</th><th>Hybridisation of central atom</th><th>Shape of molecule</th></tr></thead><tbody><tr><td>CH<sub>4</sub></td><td>sp<sup>3</sup></td><td>Tetrahedral</td></tr><tr><td>BF<sub>3</sub></td><td>……………</td><td>……………</td></tr><tr><td>SF<sub>6</sub></td><td>……………</td><td>……………</td></tr></tbody></table>",
+      "steps": [
+        "<strong>BF<sub>3</sub>:</strong> Central B forms 3 σ bonds with 0 lone pairs (steric number = 3) → <strong>sp<sup>2</sup></strong> hybridisation and <strong>trigonal planar</strong> (planar triangular) shape.",
+        "<strong>SF<sub>6</sub>:</strong> Central S forms 6 σ bonds with 0 lone pairs (steric number = 6) → <strong>sp<sup>3</sup>d<sup>2</sup></strong> hybridisation and <strong>octahedral</strong> shape."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Molecule</th><th>Hybridisation of central atom</th><th>Shape of molecule</th></tr></thead><tbody><tr><td>CH<sub>4</sub></td><td>sp<sup>3</sup></td><td>Tetrahedral</td></tr><tr><td>BF<sub>3</sub></td><td>sp<sup>2</sup></td><td>Trigonal planar (or planar triangular)</td></tr><tr><td>SF<sub>6</sub></td><td>sp<sup>3</sup>d<sup>2</sup></td><td>Octahedral</td></tr></tbody></table>",
+      "boardTip": "Match steric numbers: 3 → sp<sup>2</sup> (trigonal planar), 4 → sp<sup>3</sup> (tetrahedral), 6 → sp<sup>3</sup>d<sup>2</sup> (octahedral).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 47,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q098",
+      "marks": "4",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital configuration of N<sub>2</sub>. Calculate its bond order and predict its magnetic behaviour.</p>",
+      "steps": [
+        "N<sub>2</sub> has $7 + 7 = 14$ electrons; because $Z \\le 7$, $\\pi 2p_x$ and $\\pi 2p_y$ lie below $\\sigma 2p_z$, giving MO configuration σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>.",
+        "Count electrons: $N_b = 10$ and $N_a = 4$, so $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 4) = 3$ (a triple bond, showing high stability).",
+        "All 14 electrons are paired in molecular orbitals with zero unpaired electrons, so N<sub>2</sub> is <strong>diamagnetic</strong>."
+      ],
+      "finalAnswer": "<p>MO configuration of N<sub>2</sub>: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>; <strong>Bond order = 3</strong>; <strong>Diamagnetic</strong>.</p>",
+      "boardTip": "For 4 marks, show the full configuration, $N_b$ and $N_a$ counts, bond-order formula, stability note, and magnetic justification.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 48,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q099",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Based on molecular orbital theory, calculate the bond order of O<sub>2</sub> and O<sub>2</sub><sup>2−</sup>.</p>",
+      "steps": [
+        "<strong>O<sub>2</sub> (16 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>1</sup> π*2p<sub>y</sub><sup>1</sup>. Here $N_b = 10$ and $N_a = 6$, so $\\text{B.O.} = \\frac{1}{2}(10 - 6) = 2$.",
+        "<strong>O<sub>2</sub><sup>2−</sup> (18 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup>. Here $N_b = 10$ and $N_a = 8$, so $\\text{B.O.} = \\frac{1}{2}(10 - 8) = 1$."
+      ],
+      "finalAnswer": "<p>Bond order of O<sub>2</sub> = <strong>2</strong>; Bond order of O<sub>2</sub><sup>2−</sup> = <strong>1</strong>.</p>",
+      "boardTip": "Adding 2 electrons to O<sub>2</sub> fills the antibonding $\\pi^*$ orbitals, reducing the bond order from 2 to 1.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2022,
+        "number": 49,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q100",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Write any two postulates of VSEPR theory.</p>",
+      "steps": [
+        "The shape of a molecule depends on the number of valence-shell electron pairs (bonded or non-bonded) around the central atom, which repel each other and stay as far apart as possible.",
+        "The magnitude of repulsion decreases in the order: lone pair – lone pair &gt; lone pair – bond pair &gt; bond pair – bond pair."
+      ],
+      "finalAnswer": "<p>(1) Valence electron pairs around the central atom repel each other and maximise separation to determine molecular shape; (2) repulsion decreases as lp–lp &gt; lp–bp &gt; bp–bp.</p>",
+      "boardTip": "Mentioning the lp–lp &gt; lp–bp &gt; bp–bp hierarchy is essential whenever VSEPR postulates are asked.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2022,
+        "number": 50,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q101",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Explain hydrogen bonding using suitable example.</p>",
+      "steps": [
+        "Hydrogen bonding is the weak electrostatic attraction between a hydrogen atom covalently bonded to a highly electronegative atom (F, O, or N) of one molecule and an electronegative atom (F, O, or N) of the same or another molecule.",
+        "<strong>Example (HF):</strong> Neighbouring HF molecules link via intermolecular hydrogen bonds: <code>···H–F···H–F···H–F···</code>."
+      ],
+      "finalAnswer": "<p>Hydrogen bonding is the attraction between H (bonded to F, O, or N) and another electronegative atom (F, O, or N), e.g. in HF: <code>···H–F···H–F···H–F···</code>.</p>",
+      "boardTip": "Show the dotted-line chain for HF (or H<sub>2</sub>O) to illustrate the bond clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2022,
+        "number": 51,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q102",
+      "marks": "2",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Explain hybridisation and structure of BF<sub>3</sub> molecule.</p>",
+      "steps": [
+        "In BF<sub>3</sub>, central boron (excited state $2s^1 2p_x^1 2p_y^1$) undergoes <strong>sp<sup>2</sup> hybridisation</strong> to form three equivalent sp<sup>2</sup> hybrid orbitals.",
+        "These three sp<sup>2</sup> orbitals overlap with 2p orbitals of three fluorine atoms to form three B–F σ bonds, giving a <strong>trigonal planar</strong> (planar triangular) geometry with an F–B–F bond angle of <strong>120°</strong>."
+      ],
+      "finalAnswer": "<p>Boron in BF<sub>3</sub> is <strong>sp<sup>2</sup> hybridised</strong>, giving a <strong>trigonal planar</strong> (planar triangular) molecule with bond angle <strong>120°</strong>.</p>",
+      "boardTip": "Draw the planar triangle and label the 120° F–B–F bond angle.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q051-f1.png",
+          "placement": "answer",
+          "alt": "Trigonal planar structure of BF3 showing central boron bonded to three fluorine atoms with an F–B–F bond angle of 120°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2022,
+        "number": 51,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q103",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>What is dipole moment?</p>",
+      "steps": [
+        "Dipole moment measures the net polarity of a bond or molecule.",
+        "It is defined as the product of the magnitude of charge ($Q$) at one end and the distance ($r$) between the charges: $\\mu = Q \\times r$."
+      ],
+      "finalAnswer": "<p>Dipole moment is the product of the magnitude of charge at one end ($Q$) and the distance between the charges ($r$): $\\mu = Q \\times r$.</p>",
+      "boardTip": "State $\\mu = Q \\times r$ cleanly; it is expressed in Debye (D) or C m.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 52,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q104",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Dipole moment of NH<sub>3</sub> is higher than that of NF<sub>3</sub>. Why?</p>",
+      "steps": [
+        "Both NH<sub>3</sub> and NF<sub>3</sub> have trigonal pyramidal geometry with one lone pair on N.",
+        "In NH<sub>3</sub>, the orbital dipole of the lone pair acts in the <strong>same direction</strong> as the resultant of the three N–H bond dipoles (reinforcing it), whereas in NF<sub>3</sub> it acts in the <strong>opposite direction</strong> to the resultant of the three N–F bond dipoles (partially cancelling it)."
+      ],
+      "finalAnswer": "<p>In NH<sub>3</sub>, the lone-pair orbital dipole reinforces the resultant N–H bond dipoles, while in NF<sub>3</sub> it opposes the resultant N–F bond dipoles; hence NH<sub>3</sub> has a higher dipole moment than NF<sub>3</sub>.</p>",
+      "boardTip": "Sketching the vector directions for N–H vs N–F makes the explanation effortless to grade.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q008-f1.png",
+          "placement": "answer",
+          "alt": "Comparison of dipole vectors in NH3 (N–H bond dipoles reinforcing the lone-pair orbital dipole) and NF3 (N–F bond dipoles opposing the lone-pair orbital dipole).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 52,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q105",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>What is octet rule?</p>",
+      "steps": [
+        "Proposed by Kössel and Lewis, the octet rule explains why atoms combine chemically.",
+        "It states that atoms undergo chemical reactions (by transferring or sharing valence electrons) in order to attain a stable configuration of 8 electrons in their valence shell."
+      ],
+      "finalAnswer": "<p>The octet rule states that atoms tend to gain, lose, or share electrons during chemical combination so as to attain 8 electrons in their valence shell.</p>",
+      "boardTip": "Mention that atoms achieve the octet either by <em>transfer</em> (ionic) or <em>sharing</em> (covalent) of valence electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 53,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q106",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Write any two drawbacks of octet rule.</p>",
+      "steps": [
+        "It cannot explain the stability of compounds with an <strong>incomplete octet</strong> (fewer than 8 valence electrons around the central atom), e.g., LiCl, BeH<sub>2</sub>, BCl<sub>3</sub>.",
+        "It cannot explain <strong>odd-electron molecules</strong> (e.g., NO, NO<sub>2</sub>) or <strong>expanded-octet molecules</strong> (e.g., PCl<sub>5</sub>, SF<sub>6</sub>)."
+      ],
+      "finalAnswer": "<p>(1) Fails to explain incomplete-octet molecules (e.g. LiCl, BeH<sub>2</sub>, BCl<sub>3</sub>); (2) fails to explain odd-electron molecules (e.g. NO, NO<sub>2</sub>) and expanded-octet compounds (e.g. PCl<sub>5</sub>, SF<sub>6</sub>).</p>",
+      "boardTip": "Pair each limitation with 1–2 standard examples.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 53,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q107",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>Write any two salient features of molecular orbital theory.</p>",
+      "steps": [
+        "Electrons in a molecule are present in various molecular orbitals just as electrons of atoms are present in atomic orbitals.",
+        "Atomic orbitals of comparable energy and proper symmetry combine (by LCAO) to form molecular orbitals; atomic orbitals are monocentric whereas molecular orbitals are polycentric."
+      ],
+      "finalAnswer": "<p>Any two: (1) Electrons in molecules occupy polycentric molecular orbitals formed by LCAO of atomic orbitals of comparable energy and symmetry; (2) the number of MOs formed equals the number of combining AOs (one lower-energy BMO and one higher-energy ABMO).</p>",
+      "boardTip": "State two distinct, non-overlapping points (e.g., polycentric MOs and BMO/ABMO count &amp; energy).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 54,
+        "part": "i",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q108",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Match the molecules given in Column A with their hybridization given in Column B:</p><table class=\"data-table\"><thead><tr><th></th><th>A</th><th></th><th>B</th></tr></thead><tbody><tr><td>I.</td><td>BeCl<sub>2</sub></td><td>a.</td><td>sp<sup>3</sup>d</td></tr><tr><td>II.</td><td>PCl<sub>5</sub></td><td>b.</td><td>sp<sup>3</sup></td></tr><tr><td>III.</td><td>CH<sub>4</sub></td><td>c.</td><td>sp<sup>2</sup></td></tr><tr><td>IV.</td><td>BCl<sub>3</sub></td><td>d.</td><td>sp</td></tr><tr><td></td><td></td><td>e.</td><td>sp<sup>3</sup>d<sup>2</sup></td></tr></tbody></table>",
+      "steps": [
+        "Determine the steric number (σ bonds + lone pairs) on each central atom: BeCl<sub>2</sub> has 2 → <strong>sp</strong> (d); PCl<sub>5</sub> has 5 → <strong>sp<sup>3</sup>d</strong> (a); CH<sub>4</sub> has 4 → <strong>sp<sup>3</sup></strong> (b); BCl<sub>3</sub> has 3 → <strong>sp<sup>2</sup></strong> (c).",
+        "Option (e) sp<sup>3</sup>d<sup>2</sup> is an extra distractor not matched to any molecule in Column A."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>A</th><th>B (Match)</th></tr></thead><tbody><tr><td>I. BeCl<sub>2</sub></td><td>d. sp</td></tr><tr><td>II. PCl<sub>5</sub></td><td>a. sp<sup>3</sup>d</td></tr><tr><td>III. CH<sub>4</sub></td><td>b. sp<sup>3</sup></td></tr><tr><td>IV. BCl<sub>3</sub></td><td>c. sp<sup>2</sup></td></tr></tbody></table>",
+      "boardTip": "Check central-atom bond counts quickly: Be(2) → sp, B(3) → sp<sup>2</sup>, C(4) → sp<sup>3</sup>, P(5) → sp<sup>3</sup>d.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 54,
+        "part": "ii",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q109",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital configuration of fluorine molecule.</p>",
+      "steps": [
+        "Each fluorine atom ($Z = 9$) contributes 9 electrons, so F<sub>2</sub> has 18 electrons.",
+        "Since $Z &gt; 7$, $\\sigma 2p_z$ lies below $\\pi 2p_x$ and $\\pi 2p_y$, giving: σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup>."
+      ],
+      "finalAnswer": "<p>σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup></p>",
+      "boardTip": "Check the electron total ($2+2+2+2+2+2+2+2+2 = 18$) and keep $\\sigma^*2p_z$ empty.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 55,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q110",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Find the bond order of fluorine molecule.</p>",
+      "steps": [
+        "From the MO configuration of F<sub>2</sub> (σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup>), $N_b = 10$ and $N_a = 8$.",
+        "Compute bond order: $\\text{B.O.} = \\frac{1}{2}(N_b - N_a) = \\frac{1}{2}(10 - 8) = 1$."
+      ],
+      "finalAnswer": "<p>Bond order of F<sub>2</sub> = <strong>1</strong>.</p>",
+      "boardTip": "Even though F<sub>2</sub> has 18 electrons, 8 of them are antibonding, leaving a single bond (B.O. = 1).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 55,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q111",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Write any two postulates of Valence Shell Electron Pair Repulsion (VSEPR) theory.</p>",
+      "steps": [
+        "The shape of a molecule depends on the number of valence-shell electron pairs (bonded or non-bonded) around the central atom, which repel one another and stay as far apart as possible.",
+        "The repulsive interaction between electron pairs decreases in the order: lone pair – lone pair &gt; lone pair – bond pair &gt; bond pair – bond pair."
+      ],
+      "finalAnswer": "<p>(1) Valence electron pairs around the central atom repel each other and arrange to maximise separation; (2) repulsion decreases in the order lp–lp &gt; lp–bp &gt; bp–bp.</p>",
+      "boardTip": "State the exact repulsion inequality lp–lp &gt; lp–bp &gt; bp–bp clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 56,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q112",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>What is the hybridisation of sulphur in SF<sub>6</sub>?</p>",
+      "steps": [
+        "In SF<sub>6</sub>, sulphur forms 6 S–F σ bonds with 0 lone pairs (steric number = 6).",
+        "Six hybrid orbitals are formed by mixing one s, three p, and two d orbitals → <strong>sp<sup>3</sup>d<sup>2</sup></strong>."
+      ],
+      "finalAnswer": "<p><strong>sp<sup>3</sup>d<sup>2</sup></strong></p>",
+      "boardTip": "Remember SF<sub>6</sub> has 6 S–F bonds → steric number 6 → sp<sup>3</sup>d<sup>2</sup> (octahedral).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 56,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q113",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Define dipole moment.</p>",
+      "steps": [
+        "Dipole moment quantifies the separation of positive and negative charge in a polar bond or molecule.",
+        "It is defined as the product of the magnitude of charge ($Q$) at one end and the distance ($r$) between the charges: $\\mu = Q \\times r$."
+      ],
+      "finalAnswer": "<p>Dipole moment is the product of the magnitude of charge at one end ($Q$) and the distance between the charges ($r$): $\\mu = Q \\times r$.</p>",
+      "boardTip": "Write both the definition and $\\mu = Q \\times r$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 57,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q114",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Dipole moment of BF<sub>3</sub> is zero. Why?</p>",
+      "steps": [
+        "BF<sub>3</sub> has a symmetric <strong>trigonal planar</strong> shape with 120° F–B–F bond angles.",
+        "The vector resultant of any two B–F bond dipoles is equal in magnitude and opposite in direction to the third B–F bond dipole, so the net dipole moment cancels to zero."
+      ],
+      "finalAnswer": "<p>Because BF<sub>3</sub> is trigonal planar (120°), the resultant of any two B–F bond dipoles is equal and opposite to the third, making its net dipole moment zero.</p>",
+      "boardTip": "Including the small 120° cancellation vector sketch strengthens a 1-mark answer.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q010-f2.png",
+          "placement": "answer",
+          "alt": "Bond dipole diagram of trigonal planar BF3 showing three equal B–F bond dipoles at 120° whose resultant cancels to zero.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 57,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q115",
+      "marks": "2",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Explain the shape and bond angle of NH<sub>3</sub> molecule using VSEPR theory.</p>",
+      "steps": [
+        "In NH<sub>3</sub>, central nitrogen has 4 valence electron pairs: <strong>3 bond pairs</strong> (N–H) and <strong>1 lone pair</strong>.",
+        "Because lp–bp repulsion is greater than bp–bp repulsion, the ideal tetrahedral geometry (109.5°) is distorted to a <strong>trigonal pyramidal</strong> shape with H–N–H bond angle <strong>107°</strong>."
+      ],
+      "finalAnswer": "<p>NH<sub>3</sub> has a <strong>trigonal pyramidal</strong> shape with bond angle <strong>107°</strong> due to stronger lp–bp repulsion from the single lone pair on N.</p>",
+      "boardTip": "State both the 3 bp + 1 lp count and the compressed 107° bond angle.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q002-f2.png",
+          "placement": "answer",
+          "alt": "Trigonal pyramidal geometry diagram of an ammonia (NH3) molecule showing central nitrogen with one lone pair, three N–H bond pairs, and an H–N–H bond angle of 107°.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "october",
+        "year": 2023,
+        "number": 57,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q116",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>The hybridisation of carbon in Ethyne molecule is ……………</p>",
+      "steps": [
+        "Ethyne (C<sub>2</sub>H<sub>2</sub>, H–C≡C–H) has a carbon–carbon triple bond (one σ and two π bonds) plus one C–H σ bond per carbon.",
+        "Each carbon atom forms 2 σ bonds with 0 lone pairs (steric number = 2), so its hybridisation is <strong>sp</strong> (linear, 180°)."
+      ],
+      "finalAnswer": "<p><strong>sp</strong> (sp hybridisation)</p>",
+      "boardTip": "In H–C≡C–H, each carbon has 2 σ bonds + 2 π bonds; only σ bonds (plus lone pairs) count toward hybridisation → sp.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 58,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q117",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>NF<sub>3</sub> and NH<sub>3</sub> are polar molecules. The dipole moment of NF<sub>3</sub> is less than that of NH<sub>3</sub>. Why?</p>",
+      "steps": [
+        "Both molecules are trigonal pyramidal with one lone pair on nitrogen.",
+        "In NH<sub>3</sub>, the lone-pair orbital dipole acts in the <strong>same direction</strong> as the resultant of the three N–H bond dipoles (reinforcing it), whereas in NF<sub>3</sub>, the N–F bond dipoles point toward the more electronegative F atoms and <strong>oppose</strong> the lone-pair dipole, leading to partial cancellation."
+      ],
+      "finalAnswer": "<p>In NH<sub>3</sub>, the lone-pair dipole reinforces the resultant N–H bond dipoles, whereas in NF<sub>3</sub> it opposes the resultant N–F bond dipoles; hence NF<sub>3</sub> has a smaller dipole moment than NH<sub>3</sub>.</p>",
+      "boardTip": "Mention electronegativity order (F &gt; N &gt; H) to explain why N–H dipoles point toward N while N–F dipoles point away from N.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q008-f1.png",
+          "placement": "answer",
+          "alt": "Comparison of dipole vectors in NH3 (N–H bond dipoles reinforcing the lone-pair orbital dipole) and NF3 (N–F bond dipoles opposing the lone-pair orbital dipole).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 59,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q118",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>Give three salient features of molecular orbital theory.</p>",
+      "steps": [
+        "Electrons in a molecule are present in various molecular orbitals just as electrons of atoms are present in atomic orbitals.",
+        "Atomic orbitals of comparable energy and proper symmetry combine (by LCAO) to form molecular orbitals; atomic orbitals are monocentric whereas molecular orbitals are polycentric.",
+        "The number of molecular orbitals formed equals the number of combining atomic orbitals: two atomic orbitals give one bonding molecular orbital (BMO, lower energy and higher stability) and one antibonding molecular orbital (ABMO, higher energy)."
+      ],
+      "finalAnswer": "<p>(1) Electrons in molecules occupy polycentric molecular orbitals; (2) atomic orbitals of comparable energy and symmetry combine via LCAO to give an equal number of MOs (BMO of lower energy and ABMO of higher energy); (3) MOs are filled according to Aufbau, Pauli, and Hund rules.</p>",
+      "boardTip": "Give 3 distinct features cleanly numbered for a 3-mark question.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 60,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q119",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c04-t04"
+      ],
+      "question": "<p>Match the molecules in Column-I with their shape in Column-II:</p><table class=\"data-table\"><thead><tr><th></th><th>Column-I</th><th></th><th>Column-II</th></tr></thead><tbody><tr><td>(1)</td><td>PCl<sub>5</sub></td><td>(A)</td><td>Trigonal Pyramidal</td></tr><tr><td>(2)</td><td>SF<sub>6</sub></td><td>(B)</td><td>Trigonal bipyramidal</td></tr><tr><td>(3)</td><td>CH<sub>4</sub></td><td>(C)</td><td>Octahedral</td></tr><tr><td>(4)</td><td>NH<sub>3</sub></td><td>(D)</td><td>Tetrahedral</td></tr></tbody></table>",
+      "steps": [
+        "Identify bond pairs and lone pairs around each central atom: PCl<sub>5</sub> (5 bp, 0 lp) → Trigonal bipyramidal; SF<sub>6</sub> (6 bp, 0 lp) → Octahedral; CH<sub>4</sub> (4 bp, 0 lp) → Tetrahedral.",
+        "NH<sub>3</sub> (3 bp, 1 lp) → Trigonal pyramidal."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Column-I</th><th>Column-II (Match)</th></tr></thead><tbody><tr><td>(1) PCl<sub>5</sub></td><td>(B) Trigonal bipyramidal</td></tr><tr><td>(2) SF<sub>6</sub></td><td>(C) Octahedral</td></tr><tr><td>(3) CH<sub>4</sub></td><td>(D) Tetrahedral</td></tr><tr><td>(4) NH<sub>3</sub></td><td>(A) Trigonal pyramidal</td></tr></tbody></table>",
+      "boardTip": "Do not confuse <em>trigonal bipyramidal</em> (PCl<sub>5</sub>, 5 bonds) with <em>trigonal pyramidal</em> (NH<sub>3</sub>, 3 bonds + 1 lone pair).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 61,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q120",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c04-t07"
+      ],
+      "question": "<p>Define bond order of a molecule.</p>",
+      "steps": [
+        "In MO theory, bond order measures the net covalent bonding between two atoms.",
+        "It is defined as one-half of the difference between the number of electrons present in bonding and antibonding molecular orbitals: $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$ (equivalently, the number of covalent bonds between two atoms in a Lewis picture)."
+      ],
+      "finalAnswer": "<p>Bond order is one-half of the difference between the number of electrons in bonding and antibonding molecular orbitals: $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$.</p>",
+      "boardTip": "Write $\\text{B.O.} = \\frac{1}{2}(N_b - N_a)$ along with the sentence definition.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 61,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q121",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c04-t09"
+      ],
+      "question": "<p>Mention the two types of hydrogen bonding.</p>",
+      "steps": [
+        "Hydrogen bonding occurs either between separate molecules or within a single molecule.",
+        "The two types are <strong>intermolecular hydrogen bonding</strong> and <strong>intramolecular hydrogen bonding</strong>."
+      ],
+      "finalAnswer": "<p><strong>Intermolecular hydrogen bonding</strong> and <strong>intramolecular hydrogen bonding</strong>.</p>",
+      "boardTip": "Keep the prefixes straight: <em>inter</em> = between molecules, <em>intra</em> = within one molecule.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 61,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q122",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c04-t01"
+      ],
+      "question": "<p>Analyse the following statements and choose the correct option:</p><p><strong>Statement I:</strong> Sodium chloride formed by the action of chlorine gas on sodium metal is a stable compound.<br><strong>Statement II:</strong> This is because sodium and chloride ions acquire octet in sodium chloride formation.</p><ul><li>(a) Both statement I and statement II are true, and statement II is the correct explanation of statement I.</li><li>(b) Both statement I and II are true but statement II is not the correct explanation of statement I.</li><li>(c) Statement II is true but statement I is false.</li><li>(d) Both statement I and statement II are false.</li></ul>",
+      "steps": [
+        "Na ($2, 8, 1$) loses its single 3s electron to form Na<sup>+</sup> ($2, 8$), while Cl ($2, 8, 7$) gains one electron to form Cl<sup>−</sup> ($2, 8, 8$). Both ions thus achieve a stable noble-gas octet (Statement II is true).",
+        "Electrostatic attraction between the resulting stable octet ions forms crystalline NaCl, which is a stable ionic compound (Statement I is true, and Statement II correctly explains Statement I)."
+      ],
+      "finalAnswer": "<p><strong>(a) Both statement I and statement II are true, and statement II is the correct explanation of statement I.</strong></p>",
+      "boardTip": "For Statement I/II questions, test each statement independently first, then check whether Statement II explains the “why” of Statement I.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 62,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q123",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c04-t06"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Column - I</th><th>Column - II</th></tr></thead><tbody><tr><td>(i) CH<sub>4</sub></td><td>(a) sp<sup>3</sup>d</td></tr><tr><td>(ii) PCl<sub>5</sub></td><td>(b) sp<sup>3</sup>d<sup>2</sup></td></tr><tr><td>(iii) BeF<sub>2</sub></td><td>(c) sp<sup>3</sup></td></tr><tr><td>(iv) SF<sub>6</sub></td><td>(d) sp<sup>2</sup></td></tr><tr><td></td><td>(e) sp</td></tr></tbody></table>",
+      "steps": [
+        "Determine the central-atom steric number (σ bonds + lone pairs) for each molecule: CH<sub>4</sub> has 4 → <strong>sp<sup>3</sup></strong> (c); PCl<sub>5</sub> has 5 → <strong>sp<sup>3</sup>d</strong> (a); BeF<sub>2</sub> has 2 → <strong>sp</strong> (e); SF<sub>6</sub> has 6 → <strong>sp<sup>3</sup>d<sup>2</sup></strong> (b).",
+        "Option (d) sp<sup>2</sup> is an unused distractor."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Column - I</th><th>Column - II (Match)</th></tr></thead><tbody><tr><td>(i) CH<sub>4</sub></td><td>(c) sp<sup>3</sup></td></tr><tr><td>(ii) PCl<sub>5</sub></td><td>(a) sp<sup>3</sup>d</td></tr><tr><td>(iii) BeF<sub>2</sub></td><td>(e) sp</td></tr><tr><td>(iv) SF<sub>6</sub></td><td>(b) sp<sup>3</sup>d<sup>2</sup></td></tr></tbody></table>",
+      "boardTip": "Note: The source paper misprints option (b) in Column II as <code>Sp<sup>3</sup></code> (duplicating (c)); the official answer key confirms (iv) SF<sub>6</sub> matches (b) sp<sup>3</sup>d<sup>2</sup>.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 63,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q124",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Discuss the significance of dipole moment.</p>",
+      "steps": [
+        "Dipole moment indicates the polarity of a molecule and helps distinguish polar molecules ($\\mu \\neq 0$) from non-polar molecules ($\\mu = 0$).",
+        "It provides insight into molecular geometry/symmetry, distinguishes <em>cis</em> and <em>trans</em> isomers, and is used to calculate the percentage ionic character of a covalent bond."
+      ],
+      "finalAnswer": "<p>Dipole moment reveals molecular polarity, helps predict molecular geometry and distinguish <em>cis</em>/<em>trans</em> isomers, and allows calculation of percentage ionic character.</p>",
+      "boardTip": "For a 1-mark prompt, stating 2–3 distinct applications (polarity, geometry/symmetry, % ionic character) is ideal.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 64,
+        "part": "i",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q125",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c04-t03"
+      ],
+      "question": "<p>Represent diagrammatically the bond moments and the resultant dipole moments in CO<sub>2</sub> and NF<sub>3</sub>.</p>",
+      "steps": [
+        "<strong>CO<sub>2</sub>:</strong> Linear O=C=O has two equal C=O bond dipoles pointing in opposite directions (180° apart), so they cancel completely to give net dipole moment $\\mu = 0$.",
+        "<strong>NF<sub>3</sub>:</strong> Trigonal pyramidal NF<sub>3</sub> has three N–F bond dipoles pointing toward F, opposing the lone-pair orbital dipole on N; partial cancellation leaves a non-zero net dipole moment."
+      ],
+      "finalAnswer": "<p>CO<sub>2</sub> is linear so its two C=O bond dipoles cancel ($\\mu = 0$); NF<sub>3</sub> is trigonal pyramidal with N–F bond dipoles opposing the N lone-pair dipole, leaving a non-zero net dipole moment (see diagrams).</p>",
+      "boardTip": "Draw the crossed-arrow bond dipole convention ($+\\!\\!\\longrightarrow$) pointing from the less electronegative atom toward the more electronegative atom.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c04-q064-f1.png",
+          "placement": "answer",
+          "alt": "Linear CO2 dipole diagram showing two equal and opposite C=O bond dipoles cancelling to a net dipole moment of zero.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        },
+        {
+          "src": "assets/figures-chem/c04-q064-f2.png",
+          "placement": "answer",
+          "alt": "Pyramidal NF3 dipole diagram showing three N–F bond dipoles opposing the lone-pair orbital dipole.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 64,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c04-q126",
+      "marks": "4",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c04-t08"
+      ],
+      "question": "<p>Write the molecular orbital configurations of N<sub>2</sub>, Ne<sub>2</sub> and show that N<sub>2</sub> has a triple bond in between nitrogen atoms, while Ne<sub>2</sub> does not exist.</p>",
+      "steps": [
+        "<strong>N<sub>2</sub> (14 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>. Here $N_b = 10, N_a = 4$, giving $\\text{B.O.} = \\frac{1}{2}(10 - 4) = 3$. Since bond order = 3, N<sub>2</sub> contains a <strong>triple bond</strong>.",
+        "<strong>Ne<sub>2</sub> (20 e<sup>−</sup>):</strong> MO configuration is σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> σ*2p<sub>z</sub><sup>2</sup>. Here $N_b = 10, N_a = 10$, giving $\\text{B.O.} = \\frac{1}{2}(10 - 10) = 0$. Since bond order = 0, Ne<sub>2</sub> does not exist."
+      ],
+      "finalAnswer": "<p><strong>N<sub>2</sub>:</strong> σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> σ2p<sub>z</sub><sup>2</sup>, B.O. = <strong>3</strong> (triple bond).<br><strong>Ne<sub>2</sub>:</strong> σ1s<sup>2</sup> σ*1s<sup>2</sup> σ2s<sup>2</sup> σ*2s<sup>2</sup> σ2p<sub>z</sub><sup>2</sup> π2p<sub>x</sub><sup>2</sup> π2p<sub>y</sub><sup>2</sup> π*2p<sub>x</sub><sup>2</sup> π*2p<sub>y</sub><sup>2</sup> σ*2p<sub>z</sub><sup>2</sup>, B.O. = <strong>0</strong> (does not exist).</p>",
+      "boardTip": "Be careful with the 2p ordering: N<sub>2</sub> ($Z \\le 7$) fills $\\pi 2p_x, \\pi 2p_y$ before $\\sigma 2p_z$, whereas Ne<sub>2</sub> fills all 2s and 2p bonding and antibonding MOs equally.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 65,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

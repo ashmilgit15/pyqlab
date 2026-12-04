@@ -1,0 +1,3722 @@
+{
+  "number": 6,
+  "title": "System of Particles and Rotational Motion",
+  "blurb": "Centre of mass, torque and angular momentum, conservation of angular momentum, moment of inertia and radius of gyration, parallel and perpendicular axes theorems, rotational kinetic energy, equilibrium of rigid bodies, and rolling motion — 131 board sub-parts from March 2009 to March 2026.",
+  "questions": [
+    {
+      "id": "ch06-q001",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch06-t07"
+      ],
+      "question": "<p>For which of the following shapes, the centre of mass does not lie on the body?</p><ul><li>(a) Pencil</li><li>(b) Dice</li><li>(c) Shotput</li><li>(d) Bangle</li></ul>",
+      "steps": [
+        "For a solid uniform body such as a pencil, dice, or shotput, the mass is distributed throughout its interior and the centre of mass lies inside the material of the body.",
+        "A bangle is a thin circular ring; by symmetry, its centre of mass lies at its geometric centre, which is in the empty space outside the material of the bangle."
+      ],
+      "finalAnswer": "<p>(d) Bangle</p>",
+      "boardTip": "The centre of mass does not have to lie within the material of a body; hollow symmetric objects such as rings, hollow spheres, and bangles have their centre of mass in empty space.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2026,
+        "number": 5,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q002",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What is moment of inertia of a body? Name the factors on which moment of inertia of a body depend.</p>",
+      "steps": [
+        "The <strong>moment of inertia</strong> of a rigid body about a given axis is the property by which it opposes any change in its state of rest or uniform rotational motion about that axis; quantitatively, $I = \\sum m_i r_i^2 = MK^2$.",
+        "It depends on: (i) the mass of the body, (ii) the distribution of mass about the axis of rotation, (iii) the position and orientation of the axis of rotation, and (iv) the size and shape of the body."
+      ],
+      "finalAnswer": "<p>Moment of inertia $I = \\sum m_i r_i^2$ is the rotational inertia of a body about a given axis. It depends on the mass of the body, the distribution of mass about the axis, the position and orientation of the axis, and the shape/size of the body.</p>",
+      "boardTip": "Include the phrase 'about a given axis' in the definition and list at least two clear factors (mass and mass distribution / axis position) for full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2026,
+        "number": 8,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>State and prove law of conservation of angular momentum.</p>",
+      "steps": [
+        "<strong>Statement:</strong> If the total external torque acting on a system of particles is zero, then the total angular momentum of the system remains constant (conserved).",
+        "<strong>Proof:</strong> The external torque $\\vec{\\tau}_{\\text{ext}}$ equals the time rate of change of total angular momentum $\\vec{L}$: $$\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}.$$",
+        "When $\\vec{\\tau}_{\\text{ext}} = 0$, we have $\\frac{d\\vec{L}}{dt} = 0$, which implies $\\vec{L} = \\text{constant}$ (or $I_1 \\omega_1 = I_2 \\omega_2$ for rotation about a fixed axis)."
+      ],
+      "finalAnswer": "<p>When $\\vec{\\tau}_{\\text{ext}} = 0$, $\\frac{d\\vec{L}}{dt} = 0 \\implies \\vec{L} = \\text{constant}$.</p>",
+      "boardTip": "State the condition ($\\vec{\\tau}_{\\text{ext}} = 0$) clearly in words and prove it directly from $\\vec{\\tau}_{\\text{ext}} = d\\vec{L}/dt$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2026,
+        "number": 21,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>What happens when the spinning ice skater (i) stretches her hands and (ii) folds her hands as shown in the following figure:</p>",
+      "steps": [
+        "No external vertical torque acts on the spinning skater, so her angular momentum $L = I\\omega$ remains constant.",
+        "(i) When she stretches her hands outward, mass moves farther from the axis of rotation, so moment of inertia $I$ increases and angular velocity $\\omega$ decreases (she spins slower).",
+        "(ii) When she folds her hands close to her body, $I$ decreases and hence angular velocity $\\omega$ increases (she spins faster)."
+      ],
+      "finalAnswer": "<p>(i) Moment of inertia $I$ increases, so angular speed $\\omega$ decreases (spins slower). (ii) Moment of inertia $I$ decreases, so angular speed $\\omega$ increases (spins faster).</p>",
+      "boardTip": "Mention both the change in $I$ and the opposite change in $\\omega$ based on $I\\omega = \\text{constant}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2023-q27b-dancer.png",
+          "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
+          "caption": "Source: HSSLive (DHSE March 2023)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2026,
+        "number": 21,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q005",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2026"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Define moment of inertia.</p>",
+      "steps": [
+        "The moment of inertia of a rigid body about a given axis is its rotational inertia — its inability to change its state of rest or uniform rotation about that axis by itself.",
+        "For a system of particles, it is defined as $I = \\sum_{i} m_i r_i^2$, where $r_i$ is the perpendicular distance of the $i^{\\text{th}}$ particle of mass $m_i$ from the axis."
+      ],
+      "finalAnswer": "<p>Moment of inertia about a given axis is $I = \\sum m_i r_i^2$, the measure of rotational inertia of the body about that axis.</p>",
+      "boardTip": "Always specify 'about a given axis' and write the defining sum $I = \\sum m_i r_i^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2026,
+        "number": 1,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q006",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2026"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>State any two factors on which the moment of inertia of a rigid body depends.</p>",
+      "steps": [
+        "From $I = \\sum m_i r_i^2$, moment of inertia depends on the total mass $M$ of the body.",
+        "It also depends on the distribution of mass around the axis of rotation (and hence on the position and orientation of the axis, and the shape and size of the body)."
+      ],
+      "finalAnswer": "<p>(i) Mass of the body; (ii) Distribution of mass about the axis of rotation (position and orientation of the axis, and shape/size of the body).</p>",
+      "boardTip": "Give two distinct factors clearly; avoid repeating 'size' and 'shape' as separate points if only two are asked.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2026,
+        "number": 1,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q007",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2026"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>The rotational analogue of mass in linear motion is ______.</p>",
+      "steps": [
+        "In linear motion, mass $m$ measures resistance to linear acceleration ($\\vec{F} = m\\vec{a}$).",
+        "In rotational motion about a fixed axis, moment of inertia $I$ measures resistance to angular acceleration ($\\tau = I\\alpha$), so $I$ is the rotational analogue of mass."
+      ],
+      "finalAnswer": "<p>Moment of inertia</p>",
+      "boardTip": "Analogues: mass $\\leftrightarrow$ moment of inertia ($I$); force $\\leftrightarrow$ torque ($\\vec{\\tau}$); linear momentum $\\leftrightarrow$ angular momentum ($\\vec{L}$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2026,
+        "number": 2,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q008",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2026"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Derive the relation between torque and angular momentum.</p>",
+      "steps": [
+        "The angular momentum of a particle of linear momentum $\\vec{p} = m\\vec{v}$ at position $\\vec{r}$ is $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating with respect to time using the product rule: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt}.$$",
+        "Since $\\frac{d\\vec{r}}{dt} = \\vec{v}$ and $\\vec{p} = m\\vec{v}$, the first term is $\\vec{v} \\times (m\\vec{v}) = 0$.",
+        "By Newton's second law, $\\frac{d\\vec{p}}{dt} = \\vec{F}$, so the second term is $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$. Hence $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = \\frac{d\\vec{l}}{dt}$$",
+      "boardTip": "Keep the order of vectors in the cross product ($\\vec{r} \\times \\vec{p}$, not $\\vec{p} \\times \\vec{r}$) and explicitly show $\\vec{v} \\times \\vec{p} = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2026,
+        "number": 2,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q009",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch06-t04"
+      ],
+      "question": "<p>In rotation of a rigid body about a fixed axis, every particle of the body has same ______. (linear velocity / angular velocity)</p>",
+      "steps": [
+        "In rigid-body rotation about a fixed axis, every particle turns through the same angle $\\Delta\\theta$ in the same time interval $\\Delta t$, so every particle has the same angular velocity $\\omega = \\frac{d\\theta}{dt}$.",
+        "By contrast, the linear velocity $v = r\\omega$ varies with the perpendicular distance $r$ from the axis."
+      ],
+      "finalAnswer": "<p>Angular velocity</p>",
+      "boardTip": "Angular velocity $\\omega$ is shared by the entire rigid body; linear speed $v = r\\omega$ increases with distance $r$ from the axis.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 11,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q010",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch06-t04"
+      ],
+      "question": "<p>The quantity angular velocity is ______. (scalar / vector)</p>",
+      "steps": [
+        "Angular velocity has both magnitude ($\\omega = d\\theta/dt$) and a well-defined direction along the axis of rotation given by the right-hand screw rule.",
+        "Infinitesimal angular displacements obey vector addition, so angular velocity $\\vec{\\omega}$ is a vector (specifically an axial vector)."
+      ],
+      "finalAnswer": "<p>Vector</p>",
+      "boardTip": "Angular velocity $\\vec{\\omega}$ is an axial vector directed along the rotation axis by the right-hand rule.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 11,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q011",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>Write the expression for the kinetic energy of a rotating body.</p>",
+      "steps": [
+        "For a rigid body of moment of inertia $I$ rotating about a fixed axis with angular speed $\\omega$, summing $\\frac{1}{2}m_i(r_i\\omega)^2$ over all particles gives the rotational kinetic energy.",
+        "The expression is $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$."
+      ],
+      "finalAnswer": "$$K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$$",
+      "boardTip": "Compare directly with translational kinetic energy $\\frac{1}{2}mv^2$ ($m \\to I$, $v \\to \\omega$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 17,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q012",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A solid cylinder of mass $20\\ \\mathrm{kg}$ rotates about its axis with angular speed $100\\ \\mathrm{rad\\,s}^{-1}$. The radius of the cylinder is $0.25\\ \\mathrm{m}$. What is the kinetic energy associated with the rotation of the cylinder?</p>",
+      "steps": [
+        "Moment of inertia of a solid cylinder about its own symmetry axis: $$I = \\frac{1}{2}MR^2 = \\frac{1}{2} \\times 20 \\times (0.25)^2 = 10 \\times 0.0625 = 0.625\\ \\mathrm{kg\\,m}^2.$$",
+        "Rotational kinetic energy: $$K = \\frac{1}{2}I\\omega^2 = \\frac{1}{2} \\times 0.625 \\times (100)^2 = 0.3125 \\times 10000 = 3125\\ \\mathrm{J}.$$"
+      ],
+      "finalAnswer": "<p>$K = 3125\\ \\mathrm{J}$ (with $I = 0.625\\ \\mathrm{kg\\,m}^2$)</p>",
+      "boardTip": "First compute $I = \\frac{1}{2}MR^2$ for a solid cylinder (not $MR^2$ of a hollow cylinder), then substitute into $K = \\frac{1}{2}I\\omega^2$ and include the unit $\\mathrm{J}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 17,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q013",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2025"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Define moment of inertia.</p>",
+      "steps": [
+        "Moment of inertia of a rigid body about a given axis is the property by which it resists any change in its state of rest or uniform rotation about that axis.",
+        "For a collection of particles, $I = \\sum m_i r_i^2$, where $r_i$ is the perpendicular distance of mass $m_i$ from the axis."
+      ],
+      "finalAnswer": "<p>Moment of inertia about a given axis is $I = \\sum m_i r_i^2$, the rotational analogue of mass.</p>",
+      "boardTip": "Always state both the physical meaning (rotational inertia about a given axis) and the defining formula $I = \\sum m_i r_i^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2025,
+        "number": 3,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q014",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2025"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What are the factors on which the moment of inertia of a rigid body depends?</p>",
+      "steps": [
+        "Moment of inertia $I = \\sum m_i r_i^2$ depends on the total mass of the body and the distribution of mass about the axis of rotation.",
+        "It also depends on the position and orientation of the axis of rotation, as well as the size and shape of the body."
+      ],
+      "finalAnswer": "<p>(i) Mass of the body, (ii) distribution of mass about the axis, (iii) position and orientation of the axis, and (iv) size and shape of the body.</p>",
+      "boardTip": "Write all four standard factors cleanly for full marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2025,
+        "number": 3,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q015",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2025"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>State the law of conservation of angular momentum.</p>",
+      "steps": [
+        "External torque on a system equals the rate of change of its total angular momentum: $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$.",
+        "Therefore, if no net external torque acts on a system ($\\vec{\\tau}_{\\text{ext}} = 0$), the total angular momentum $\\vec{L}$ of the system remains constant."
+      ],
+      "finalAnswer": "<p>When no net external torque acts on a system, its total angular momentum remains conserved ($\\vec{L} = \\text{constant}$).</p>",
+      "boardTip": "State clearly that *external* torque must be zero; internal torques cancel in pairs.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2025,
+        "number": 4,
+        "part": "a",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q016",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2025"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The angular momentum of a rotating body is $\\vec{l} = \\vec{r} \\times \\vec{p}$. Using this relation, arrive at the equation $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$.</p>",
+      "steps": [
+        "Differentiating $\\vec{l} = \\vec{r} \\times \\vec{p}$ with respect to time $t$: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt}.$$",
+        "Here $\\frac{d\\vec{r}}{dt} = \\vec{v}$ and $\\vec{p} = m\\vec{v}$, so $\\vec{v} \\times \\vec{p} = m(\\vec{v} \\times \\vec{v}) = 0$.",
+        "Since $\\frac{d\\vec{p}}{dt} = \\vec{F}$, we get $\\frac{d\\vec{l}}{dt} = \\vec{r} \\times \\vec{F} = \\vec{\\tau}$."
+      ],
+      "finalAnswer": "$$\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$$",
+      "boardTip": "Show the product rule step and the cancellation $\\vec{v} \\times m\\vec{v} = 0$ explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2025,
+        "number": 4,
+        "part": "b",
+        "page": 22,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q017",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>The moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane:</p><ul><li>(a) $MR^2$</li><li>(b) $\\frac{1}{2}MR^2$</li><li>(c) $\\frac{2}{3}MR^2$</li><li>(d) $\\frac{2}{5}MR^2$</li></ul>",
+      "steps": [
+        "For a uniform circular disc of mass $M$ and radius $R$, mass is spread from $r = 0$ to $r = R$, so its moment of inertia about the perpendicular central axis is $I = \\frac{1}{2}MR^2$.",
+        "(By comparison: $MR^2$ is a ring, $\\frac{2}{3}MR^2$ is a hollow sphere, and $\\frac{2}{5}MR^2$ is a solid sphere about a diameter.)"
+      ],
+      "finalAnswer": "<p>(b) $\\frac{1}{2}MR^2$</p>",
+      "boardTip": "Distinguish the standard coefficients: ring $1$, disc $\\frac{1}{2}$, hollow sphere $\\frac{2}{3}$, solid sphere $\\frac{2}{5}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 2,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q018",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>State and explain: (i) Torque (ii) Angular momentum.</p>",
+      "steps": [
+        "(i) <strong>Torque (moment of force):</strong> The turning effect of a force about an axis or reference point is called torque. It is defined as the vector product of the position vector $\\vec{r}$ and force $\\vec{F}$: $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$, with magnitude $\\tau = rF\\sin\\theta$ and SI unit $\\mathrm{N\\,m}$.",
+        "(ii) <strong>Angular momentum (moment of linear momentum):</strong> The rotational analogue of linear momentum is angular momentum. For a particle with linear momentum $\\vec{p}$ at position $\\vec{r}$, $\\vec{L} = \\vec{r} \\times \\vec{p}$, with magnitude $L = rp\\sin\\theta = I\\omega$ (for rigid-body rotation about a symmetry axis) and SI unit $\\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>(i) Torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$ (turning effect of force). (ii) Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p}$ (moment of linear momentum).</p>",
+      "boardTip": "Notice the official mark split ($1\\frac{1}{2} + 1\\frac{1}{2} = 3$): each part awards 1 mark for the statement/definition and $\\frac{1}{2}$ mark for the vector formula.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 23,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q019",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Write the relation between torque and angular momentum.</p>",
+      "steps": [
+        "Torque equals the time rate of change of angular momentum of a particle or system.",
+        "In vector form, $\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$ (the rotational analogue of Newton's second law $\\vec{F} = \\frac{d\\vec{p}}{dt}$)."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$$",
+      "boardTip": "Write the vector relation $\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$ clearly (1 mark requires no derivation here).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 23,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q020",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2024"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Define moment of inertia of a body.</p>",
+      "steps": [
+        "Moment of inertia of a rigid body about a given axis is its rotational inertia — the opposition offered by the body to any change in its state of rest or uniform rotation about that axis.",
+        "Mathematically, for a system of particles, $I = \\sum m_i r_i^2$."
+      ],
+      "finalAnswer": "<p>Moment of inertia about a given axis is $I = \\sum m_i r_i^2$.</p>",
+      "boardTip": "State both the physical definition and the formula $I = \\sum m_i r_i^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2024,
+        "number": 7,
+        "part": "a",
+        "page": 23,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q021",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2024"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Which physical quantity is represented by the product of moment of inertia and angular velocity?</p>",
+      "steps": [
+        "For a rigid body rotating about a fixed symmetry axis, the angular momentum is $L = I\\omega$ (in vector form $\\vec{L} = I\\vec{\\omega}$).",
+        "This is the rotational analogue of linear momentum $p = mv$."
+      ],
+      "finalAnswer": "<p>Angular momentum ($L = I\\omega$)</p>",
+      "boardTip": "Link it to linear momentum: $m \\to I$ and $v \\to \\omega$, so $mv \\to I\\omega = L$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2024,
+        "number": 7,
+        "part": "b",
+        "page": 23,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q022",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2024"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>The rotational analogue of mass in linear motion is ______.</p>",
+      "steps": [
+        "Moment of inertia $I$ plays the same role in rotational dynamics ($\\tau = I\\alpha$) that mass $m$ plays in linear dynamics ($F = ma$).",
+        "Hence moment of inertia is the rotational analogue of mass."
+      ],
+      "finalAnswer": "<p>Moment of inertia</p>",
+      "boardTip": "Remember: unlike mass, moment of inertia depends on the choice and orientation of the axis.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2024,
+        "number": 8,
+        "part": "a",
+        "page": 23,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q023",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2024"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The angular momentum of a rotating body is $\\vec{l} = \\vec{r} \\times \\vec{p}$. Using this relation arrive at the equation $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$.</p>",
+      "steps": [
+        "Differentiating $\\vec{l} = \\vec{r} \\times \\vec{p}$ with respect to time: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt}.$$",
+        "Since $\\frac{d\\vec{r}}{dt} = \\vec{v}$ and $\\vec{p} = m\\vec{v}$, $\\vec{v} \\times \\vec{p} = m(\\vec{v} \\times \\vec{v}) = 0$.",
+        "Also $\\frac{d\\vec{p}}{dt} = \\vec{F}$, so $\\frac{d\\vec{l}}{dt} = \\vec{r} \\times \\vec{F} = \\vec{\\tau}$."
+      ],
+      "finalAnswer": "$$\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$$",
+      "boardTip": "Show every step of the product rule and explain why the first cross product vanishes.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2024,
+        "number": 8,
+        "part": "b",
+        "page": 23,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q024",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch06-t07"
+      ],
+      "question": "<p>The point at which the whole mass of the body is supposed to be concentrated is called ______.</p>",
+      "steps": [
+        "For describing translational motion of a system of particles or rigid body under external forces, the system behaves as if its entire mass were concentrated at a single point.",
+        "This mass-weighted average position $\\vec{R}_{\\text{cm}} = \\frac{\\sum m_i \\vec{r}_i}{\\sum m_i}$ is called the <strong>centre of mass</strong>."
+      ],
+      "finalAnswer": "<p>Centre of mass</p>",
+      "boardTip": "Centre of mass is defined by mass distribution; in a uniform gravitational field it coincides with the centre of gravity.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 4,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q025",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What are the factors affecting moment of inertia of an object?</p>",
+      "steps": [
+        "Moment of inertia $I = \\sum m_i r_i^2$ depends on: (1) mass of the body, and (2) distribution of mass about the axis of rotation.",
+        "It also depends on: (3) size and shape of the body, and (4) position and orientation of the axis of rotation (official key awards $\\frac{1}{2} \\times 4 = 2$ marks for all four factors)."
+      ],
+      "finalAnswer": "<p>(1) Mass of the body, (2) size and shape, (3) distribution of mass about the axis of rotation, and (4) position and orientation of the axis.</p>",
+      "boardTip": "List all four factors because the official 2023 key splits 2 marks as $\\frac{1}{2} \\times 4 = 2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 11,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q026",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>State the law of conservation of angular momentum.</p>",
+      "steps": [
+        "The time rate of change of total angular momentum of a system equals the net external torque acting on it: $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$.",
+        "Hence, if no external torque acts on a system ($\\vec{\\tau}_{\\text{ext}} = 0$), its total angular momentum remains constant."
+      ],
+      "finalAnswer": "<p>If the total external torque acting on a system is zero, its total angular momentum remains constant ($\\vec{L} = \\text{constant}$).</p>",
+      "boardTip": "Write the statement in words and include $L = I\\omega = \\text{constant}$ for clarity.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 27,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q027",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Based on law of conservation of angular momentum, how does the speed of a ballet dancer vary when (i) outstretching her arms and legs, (ii) folding her arms and legs?</p>",
+      "steps": [
+        "In the absence of external torque, angular momentum is conserved: $L = I\\omega = \\text{constant}$.",
+        "(i) When the dancer outstretches her arms and legs, mass moves farther from the axis of rotation, so her moment of inertia $I$ increases and her angular speed $\\omega$ decreases.",
+        "(ii) When she folds her arms and legs close to her body, $I$ decreases and her angular speed $\\omega$ increases."
+      ],
+      "finalAnswer": "<p>(i) $I$ increases, so angular speed $\\omega$ decreases. (ii) $I$ decreases, so angular speed $\\omega$ increases.</p>",
+      "boardTip": "Awarded $1 + 1 = 2$ marks in the official key: explicitly state $L = I\\omega = \\text{constant}$ and the $I \\leftrightarrow \\omega$ change for both poses.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2023-q27b-dancer.png",
+          "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
+          "caption": "Source: HSSLive (DHSE March 2023)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 27,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q028",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Derive the relation connecting torque and angular momentum.</p>",
+      "steps": [
+        "Start from angular momentum of a particle: $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating with respect to time: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt} = \\vec{v} \\times (m\\vec{v}) + \\vec{r} \\times \\vec{F}.$$",
+        "Since $\\vec{v} \\times \\vec{v} = 0$ and $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$, we obtain $\\vec{\\tau} = \\frac{d\\vec{l}}{dt}$ (and summing over a system gives $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$)."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$$",
+      "boardTip": "Show the product rule and the cancellation $\\vec{v} \\times \\vec{p} = 0$; writing only the final formula earns 1 out of 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 27,
+        "part": "c",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q029",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2023"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>What is moment of force?</p>",
+      "steps": [
+        "The turning effect of a force acting on a body about a point or axis is called the moment of force, or torque.",
+        "Mathematically, $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$, with magnitude $\\tau = rF\\sin\\theta$."
+      ],
+      "finalAnswer": "<p>Moment of force (torque) is the turning effect of a force about a point or axis, given by $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$.</p>",
+      "boardTip": "State both its physical name (torque / turning effect) and its cross-product definition $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2023,
+        "number": 11,
+        "part": "a",
+        "page": 24,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q030",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2023"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Under what conditions is the torque due to an applied force zero?</p>",
+      "steps": [
+        "The magnitude of torque is $\\tau = rF\\sin\\theta$, where $\\theta$ is the angle between $\\vec{r}$ and $\\vec{F}$.",
+        "Thus $\\tau = 0$ if: (i) $F = 0$ (no force acts), (ii) $r = 0$ (force is applied at the origin/axis of rotation), or (iii) $\\theta = 0^\\circ$ or $180^\\circ$ (the line of action of the force passes through the axis/origin)."
+      ],
+      "finalAnswer": "<p>Torque is zero when $F = 0$, $r = 0$ (applied at the axis), or $\\theta = 0^\\circ$ / $180^\\circ$ (force parallel or antiparallel to $\\vec{r}$).</p>",
+      "boardTip": "Read off all three zero-factors directly from $\\tau = rF\\sin\\theta$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2023,
+        "number": 11,
+        "part": "b",
+        "page": 24,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q031",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2023"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>State law of conservation of angular momentum.</p>",
+      "steps": [
+        "Since $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$, if the net external torque on a system vanishes, $\\frac{d\\vec{L}}{dt} = 0$.",
+        "Thus the total angular momentum of the system remains constant in magnitude and direction."
+      ],
+      "finalAnswer": "<p>When no external torque acts on a body or system, its total angular momentum remains constant ($\\vec{L} = \\text{constant}$).</p>",
+      "boardTip": "Remember to say *external* torque is zero.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2023,
+        "number": 12,
+        "part": "a",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q032",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2023"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>What is the torque of the force $\\vec{F} = (2\\hat{i} - 5\\hat{j} + 4\\hat{k})$ acting at the point $\\vec{r} = (3\\hat{i} + 3\\hat{j} + 3\\hat{k})$ about the origin?</p>",
+      "steps": [
+        "Torque is $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$. Expand component-wise with $\\vec{r} = (3, 3, 3)$ and $\\vec{F} = (2, -5, 4)$:",
+        "$\\tau_x = r_y F_z - r_z F_y = (3)(4) - (3)(-5) = 12 + 15 = 27$.",
+        "$\\tau_y = r_z F_x - r_x F_z = (3)(2) - (3)(4) = 6 - 12 = -6$.",
+        "$\\tau_z = r_x F_y - r_y F_x = (3)(-5) - (3)(2) = -15 - 6 = -21$."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = 27\\hat{i} - 6\\hat{j} - 21\\hat{k}\\ \\mathrm{N\\,m}$$",
+      "boardTip": "Write $\\vec{r}$ in the second row and $\\vec{F}$ in the third row of the determinant ($\\vec{r} \\times \\vec{F}$, never $\\vec{F} \\times \\vec{r}$), and watch the minus sign on the $\\hat{j}$ cofactor.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2023,
+        "number": 12,
+        "part": "b",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q033",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What are the analogues of mass and force in rotational motion?</p>",
+      "steps": [
+        "In translational dynamics, Newton's second law is $\\vec{F} = m\\vec{a}$, where mass $m$ measures inertia and force $\\vec{F}$ produces linear acceleration.",
+        "In rotational dynamics about a fixed axis, $\\tau = I\\alpha$: moment of inertia $I$ is the rotational analogue of mass, and torque $\\vec{\\tau}$ (moment of force) is the rotational analogue of force."
+      ],
+      "finalAnswer": "<p>Mass $\\to$ Moment of inertia ($I$); Force $\\to$ Torque ($\\vec{\\tau}$).</p>",
+      "boardTip": "Give both rotational analogues clearly in order (1 mark each).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 12,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q034",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>Derive an expression for the kinetic energy of a rotating body.</p>",
+      "steps": [
+        "Consider a rigid body rotating about a fixed axis with angular speed $\\omega$, divided into $n$ particles of masses $m_1, m_2, \\ldots, m_n$ at perpendicular distances $r_1, r_2, \\ldots, r_n$ from the axis.",
+        "The linear speed of the $i^{\\text{th}}$ particle is $v_i = r_i \\omega$, so its kinetic energy is $K_i = \\frac{1}{2}m_i v_i^2 = \\frac{1}{2}m_i r_i^2 \\omega^2$.",
+        "Summing over all particles (with $\\omega$ common to every particle): $$K_{\\text{rot}} = \\sum_{i=1}^{n} \\frac{1}{2}m_i r_i^2 \\omega^2 = \\frac{1}{2}\\left(\\sum_{i=1}^{n} m_i r_i^2\\right)\\omega^2.$$",
+        "Since $I = \\sum_{i=1}^{n} m_i r_i^2$ is the moment of inertia about the axis, we obtain $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$."
+      ],
+      "finalAnswer": "$$K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$$",
+      "boardTip": "State explicitly that every particle of the rigid body has the same $\\omega$, allowing $\\omega^2$ to be factored out of the sum.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 12,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q035",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch06-t10"
+      ],
+      "question": "<p>The angular speed of a rotating body changes from $\\omega_1$ to $\\omega_2$ without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases.</p>",
+      "steps": [
+        "Since no external torque acts on the body, angular momentum is conserved: $I_1 \\omega_1 = I_2 \\omega_2$.",
+        "Using $I = Mk^2$ (mass $M$ unchanged, radii of gyration $k_1$ and $k_2$): $$Mk_1^2 \\omega_1 = Mk_2^2 \\omega_2 \\implies \\frac{k_1^2}{k_2^2} = \\frac{\\omega_2}{\\omega_1}.$$",
+        "Taking the positive square root on both sides gives $\\frac{k_1}{k_2} = \\sqrt{\\frac{\\omega_2}{\\omega_1}}$."
+      ],
+      "finalAnswer": "$$\\frac{k_1}{k_2} = \\sqrt{\\frac{\\omega_2}{\\omega_1}}$$",
+      "boardTip": "Write $I = Mk^2$ first so $M$ cancels cleanly; remember the square root in the final ratio.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 14,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q036",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>'$\\tau$' is the torque and '$L$' is the angular momentum of rotating rigid body, show that $\\tau = \\frac{dL}{dt}$.</p>",
+      "steps": [
+        "For a particle of momentum $\\vec{p}$ at position $\\vec{r}$, angular momentum is $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating with respect to time: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt} = \\vec{v} \\times (m\\vec{v}) + \\vec{r} \\times \\vec{F} = \\vec{\\tau},$$ since $\\vec{v} \\times \\vec{v} = 0$.",
+        "Summing over all particles of the rigid body (internal torques cancel in action–reaction pairs), $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$, or in scalar magnitude about a fixed axis, $\\tau = \\frac{dL}{dt}$."
+      ],
+      "finalAnswer": "$$\\tau = \\frac{dL}{dt}$$",
+      "boardTip": "You may also show $\\tau = I\\alpha = I\\frac{d\\omega}{dt} = \\frac{d(I\\omega)}{dt} = \\frac{dL}{dt}$ for a fixed-axis rigid body (the official key accepts any valid method).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 25,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q037",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch06-t10"
+      ],
+      "question": "<p>Calculate the duration of a day when Earth shrinks to $\\frac{1}{8}^{\\text{th}}$ of its initial volume.</p>",
+      "steps": [
+        "Since no external torque acts on the Earth during contraction, angular momentum is conserved: $I_1 \\omega_1 = I_2 \\omega_2$.",
+        "Volume of a sphere is $V = \\frac{4}{3}\\pi R^3 \\propto R^3$. Given $V_2 = \\frac{1}{8}V_1$, the new radius is $R_2 = \\left(\\frac{1}{8}\\right)^{1/3} R_1 = \\frac{R_1}{2}$.",
+        "Treating Earth as a uniform solid sphere ($I = \\frac{2}{5}MR^2$) with $\\omega = \\frac{2\\pi}{T}$: $$\\frac{2}{5}MR_1^2\\left(\\frac{2\\pi}{T_1}\\right) = \\frac{2}{5}MR_2^2\\left(\\frac{2\\pi}{T_2}\\right) \\implies \\frac{R_1^2}{T_1} = \\frac{R_2^2}{T_2}.$$",
+        "With $T_1 = 24\\ \\mathrm{h}$ and $R_2 = \\frac{R_1}{2}$, we get $T_2 = T_1\\left(\\frac{R_2}{R_1}\\right)^2 = 24 \\times \\frac{1}{4} = 6\\ \\mathrm{hours}$."
+      ],
+      "finalAnswer": "<p>$T_2 = 6\\ \\mathrm{hours}$</p>",
+      "boardTip": "Convert the volume ratio $\\frac{1}{8}$ to radius ratio $\\frac{1}{2}$ via $V \\propto R^3$ before applying $I_1\\omega_1 = I_2\\omega_2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2022,
+        "number": 25,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q038",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2022"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The angular momentum of a rotating body is $\\vec{l} = \\vec{r} \\times \\vec{p}$. Using this relation arrive at the equation $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$.</p>",
+      "steps": [
+        "Differentiating $\\vec{l} = \\vec{r} \\times \\vec{p}$ with respect to time $t$: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt}.$$",
+        "Because $\\frac{d\\vec{r}}{dt} = \\vec{v}$ is parallel to $\\vec{p} = m\\vec{v}$, $\\vec{v} \\times \\vec{p} = 0$.",
+        "Using $\\frac{d\\vec{p}}{dt} = \\vec{F}$ and $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$, we obtain $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$."
+      ],
+      "finalAnswer": "$$\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$$",
+      "boardTip": "Write out the product rule and state explicitly why $\\vec{v} \\times \\vec{p} = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2022,
+        "number": 16,
+        "part": "",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q039",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2022"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What are analogues of mass and force in rotational motion?</p>",
+      "steps": [
+        "In rotational motion about an axis, moment of inertia $I$ resists angular acceleration just as mass $m$ resists linear acceleration.",
+        "Torque $\\vec{\\tau}$ produces angular acceleration just as force $\\vec{F}$ produces linear acceleration."
+      ],
+      "finalAnswer": "<p>Moment of inertia ($I$) and torque ($\\vec{\\tau}$)</p>",
+      "boardTip": "State both clearly in the order asked: mass $\\leftrightarrow$ moment of inertia; force $\\leftrightarrow$ torque.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2022,
+        "number": 17,
+        "part": "i",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q040",
+      "marks": "Unprinted",
+      "examTags": [
+        "Model 2022"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>Derive an expression for kinetic energy of a rotating body.</p>",
+      "steps": [
+        "Let a rigid body rotate with angular velocity $\\omega$ about a fixed axis, with $i^{\\text{th}}$ particle of mass $m_i$ at perpendicular distance $r_i$ moving at linear speed $v_i = r_i\\omega$.",
+        "Total rotational kinetic energy is $$K = \\sum \\frac{1}{2}m_i v_i^2 = \\sum \\frac{1}{2}m_i r_i^2 \\omega^2 = \\frac{1}{2}\\left(\\sum m_i r_i^2\\right)\\omega^2 = \\frac{1}{2}I\\omega^2.$$"
+      ],
+      "finalAnswer": "$$K = \\frac{1}{2}I\\omega^2$$",
+      "boardTip": "Identify $I = \\sum m_i r_i^2$ after factoring $\\frac{1}{2}\\omega^2$ outside the summation.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "model",
+        "year": 2022,
+        "number": 17,
+        "part": "ii",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q041",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What is the analogue of mass in rotational motion?</p>",
+      "steps": [
+        "In translational motion, mass $m$ is the measure of inertia ($\\vec{F} = m\\vec{a}$).",
+        "In rotational motion about a given axis, moment of inertia $I = \\sum m_i r_i^2$ measures rotational inertia ($\\tau = I\\alpha$)."
+      ],
+      "finalAnswer": "<p>Moment of inertia</p>",
+      "boardTip": "A concise 1-mark direct answer: 'Moment of inertia'.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 4,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q042",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>What are the factors on which the moment of inertia of a rigid body depends?</p>",
+      "steps": [
+        "Since $I = \\sum m_i r_i^2$, moment of inertia depends on: (i) mass of the body, and (ii) distribution of mass about the axis of rotation.",
+        "It also depends on: (iii) size and shape of the body, and (iv) position and orientation of the axis of rotation."
+      ],
+      "finalAnswer": "<p>(i) Mass of the body, (ii) size and shape, (iii) distribution of mass about the axis, and (iv) position and orientation of the axis of rotation.</p>",
+      "boardTip": "Write at least three to four factors clearly; the official 2021 key notes any two factors earn full 3 marks, while writing $I = MR^2$ alone earns 2.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 22,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q043",
+      "marks": "5",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>State theorem of perpendicular axes. Using this theorem derive moment of inertia of the given disc about one of its diameter. The moment of inertia of the disc about $Z$ axis is $\\frac{MR^2}{2}$.</p>",
+      "steps": [
+        "<strong>Theorem of perpendicular axes:</strong> The moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two mutually perpendicular axes lying in the plane of the lamina and intersecting at the point where the perpendicular axis passes through it: $I_z = I_x + I_y$.",
+        "For the circular disc in the $x$-$y$ plane, the $x$-axis and $y$-axis are two mutually perpendicular diameters through the centre $O$.",
+        "By symmetry of the uniform circular disc, the moment of inertia about any diameter is the same: $I_x = I_y = I_d$.",
+        "Applying the perpendicular axes theorem with $I_z = \\frac{MR^2}{2}$: $$I_z = I_x + I_y \\implies \\frac{MR^2}{2} = I_d + I_d = 2I_d \\implies I_d = \\frac{MR^2}{4}.$$"
+      ],
+      "finalAnswer": "<p>$I_z = I_x + I_y$; moment of inertia of the disc about a diameter is $I_d = \\frac{MR^2}{4}$.</p>",
+      "boardTip": "State the theorem carefully for a *planar lamina* with concurrent mutually perpendicular axes ($I_z = I_x + I_y$), then invoke symmetry $I_x = I_y = I_d$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2021-q39-disc-axes.png",
+          "alt": "Thin circular disc centered at O with mutually perpendicular x and y axes in the plane of the disc and z axis perpendicular to the disc.",
+          "caption": "Source: HSSLive (DHSE March 2021)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2021,
+        "number": 39,
+        "part": "",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q044",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Fill in the blanks:</p><table class=\\\"data-table\\\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius $R$</td><td>Perpendicular to disc at centre</td><td>............</td></tr><tr><td>Thin circular ring, radius $R$</td><td>............</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin rod, length $L$</td><td>Perpendicular to rod, at mid-point</td><td>............</td></tr><tr><td>............</td><td>Perpendicular to plane, at centre</td><td>$MR^2$</td></tr></tbody></table>",
+      "steps": [
+        "Row 1 (Circular disc, perpendicular at centre): $I = \\frac{MR^2}{2}$.",
+        "Row 2 (Thin circular ring, $I = \\frac{MR^2}{2}$): Since $I_{\\text{perp}} = MR^2$, by perpendicular axes theorem $I_{\\text{diameter}} = \\frac{MR^2}{2}$, so the axis is <strong>About diameter</strong> (any diameter in its plane).",
+        "Row 3 (Thin rod of length $L$, perpendicular at mid-point): $I = \\frac{ML^2}{12}$.",
+        "Row 4 ($I = MR^2$ about an axis perpendicular to plane at centre): <strong>Thin circular ring of radius $R$</strong>."
+      ],
+      "finalAnswer": "<table class=\\\"data-table\\\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius $R$</td><td>Perpendicular to disc at centre</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin circular ring, radius $R$</td><td>About diameter</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin rod, length $L$</td><td>Perpendicular to rod, at mid-point</td><td>$\\frac{ML^2}{12}$</td></tr><tr><td>Thin circular ring, radius $R$</td><td>Perpendicular to plane, at centre</td><td>$MR^2$</td></tr></tbody></table>",
+      "boardTip": "Check each blank ($\\frac{1}{2}$ mark each): ring vs disc perpendicular axes ($MR^2$ vs $\\frac{1}{2}MR^2$), ring diameter ($\\frac{1}{2}MR^2$), and rod at mid-point ($\\frac{1}{12}ML^2$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q045",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch06-t04"
+      ],
+      "question": "<p>In pure rotational motion every particle of the body has the same angular velocity at any instant of time. State whether this statement is True or False.</p>",
+      "steps": [
+        "In pure rotation of a rigid body about a fixed axis, all particles rotate rigidly together through the same angle $\\theta$ in the same time $t$.",
+        "Hence every particle has the exact same angular velocity $\\omega = \\frac{d\\theta}{dt}$ at any instant (though their linear speeds $v = r\\omega$ differ). The statement is <strong>True</strong>."
+      ],
+      "finalAnswer": "<p>True</p>",
+      "boardTip": "True for angular velocity $\\omega$; remember it would be False for linear velocity $v = r\\omega$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q046",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Show that $\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$ for rotational motion.</p>",
+      "steps": [
+        "For a particle with linear momentum $\\vec{p}$ at position $\\vec{r}$, angular momentum is $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating with respect to time: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt} = \\vec{v} \\times (m\\vec{v}) + \\vec{r} \\times \\vec{F}.$$",
+        "Since $\\vec{v} \\times \\vec{v} = 0$ and $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$, we get $\\vec{\\tau} = \\frac{d\\vec{l}}{dt}$; summing over all particles of a system (where internal torques cancel) gives $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$$",
+      "boardTip": "Show both the product rule and why $\\frac{d\\vec{r}}{dt} \\times \\vec{p} = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 3,
+        "part": "a",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q047",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>State the law of conservation of angular momentum.</p>",
+      "steps": [
+        "From $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$, when $\\vec{\\tau}_{\\text{ext}} = 0$, $\\frac{d\\vec{L}}{dt} = 0$.",
+        "Thus, if no external torque acts on a system, its total angular momentum remains constant."
+      ],
+      "finalAnswer": "<p>If the total external torque acting on a system is zero, its total angular momentum remains constant.</p>",
+      "boardTip": "Always state the condition ($\\vec{\\tau}_{\\text{ext}} = 0$) alongside $\\vec{L} = \\text{constant}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 3,
+        "part": "b",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q048",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Write an example for the motion in which angular momentum is conserved.</p>",
+      "steps": [
+        "A planet revolving around the Sun moves under a central gravitational force directed toward the Sun, so the torque about the Sun is zero ($\\vec{\\tau} = \\vec{r} \\times \\vec{F} = 0$) and its angular momentum is conserved.",
+        "Other common examples include a spinning ballet dancer / ice skater folding or stretching her arms, or a diver curling up in mid-air."
+      ],
+      "finalAnswer": "<p>Planetary motion around the Sun (or a spinning ice skater / ballet dancer folding or stretching her arms).</p>",
+      "boardTip": "Give one crisp standard example (planetary motion or spinning ice skater/ballet dancer).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 3,
+        "part": "c",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q049",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The rotational analogue of force is ...............</p><ul><li>(a) energy</li><li>(b) work</li><li>(c) inertia</li><li>(d) torque</li></ul>",
+      "steps": [
+        "In translational motion, force causes linear acceleration ($\\vec{F} = d\\vec{p}/dt$).",
+        "In rotational motion, torque (moment of force) causes angular acceleration ($\\vec{\\tau} = d\\vec{L}/dt$), so torque is the rotational analogue of force."
+      ],
+      "finalAnswer": "<p>(d) torque</p>",
+      "boardTip": "Force $\\leftrightarrow$ torque; mass $\\leftrightarrow$ moment of inertia.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q050",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A cord of negligible mass is wound round the rim of a flywheel mounted on a horizontal axle as shown in figure. Calculate the angular acceleration of the wheel if steady pull of $25\\ \\mathrm{N}$ is applied on the cord. Moment of inertia of flywheel about its axis $= \\frac{MR^2}{2}$.</p>",
+      "steps": [
+        "From the figure: mass $M = 20\\ \\mathrm{kg}$, radius $R = 20\\ \\mathrm{cm} = 0.2\\ \\mathrm{m}$, tangential pull $F = 25\\ \\mathrm{N}$.",
+        "Moment of inertia of the flywheel about its axis: $$I = \\frac{MR^2}{2} = \\frac{20 \\times (0.2)^2}{2} = 10 \\times 0.04 = 0.4\\ \\mathrm{kg\\,m}^2.$$",
+        "Torque applied by the pull: $\\tau = R F = 0.2 \\times 25 = 5\\ \\mathrm{N\\,m}$.",
+        "Since $\\tau = I\\alpha$, the angular acceleration is $$\\alpha = \\frac{\\tau}{I} = \\frac{5}{0.4} = 12.5\\ \\mathrm{rad\\,s}^{-2}.$$"
+      ],
+      "finalAnswer": "$$\\alpha = 12.5\\ \\mathrm{rad\\,s}^{-2}$$",
+      "boardTip": "Read $M = 20\\ \\mathrm{kg}$ and $R = 20\\ \\mathrm{cm} = 0.2\\ \\mathrm{m}$ directly from the diagram; convert $\\mathrm{cm}$ to $\\mathrm{m}$ before calculating $I$ and $\\tau$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2020-q05-flywheel.png",
+          "alt": "Flywheel of mass M = 20 kg and radius R = 20 cm mounted on a horizontal axle with a cord wound around its rim pulled downward by force F = 25 N.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 5,
+        "part": "",
+        "page": 39,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q051",
+      "marks": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>State theorem of perpendicular axes on moment of inertia. Derive an expression to find the moment of inertia of a circular disc about one of its diameters with the help of a neat diagram.</p>",
+      "steps": [
+        "<strong>Theorem of perpendicular axes:</strong> The moment of inertia of a planar lamina about an axis perpendicular to its plane ($z$-axis) equals the sum of its moments of inertia about two mutually perpendicular axes ($x$ and $y$) in its plane intersecting at the point where the perpendicular axis meets it: $I_z = I_x + I_y$.",
+        "Consider a uniform circular disc of mass $M$ and radius $R$ lying in the $x$-$y$ plane with centre $O$. Let $Ox$ and $Oy$ be two perpendicular diameters and $Oz$ be the perpendicular central axis.",
+        "We know $I_z = \\frac{1}{2}MR^2$. By symmetry of the disc, $I_x = I_y = I_d$ (moment of inertia about any diameter).",
+        "By the perpendicular axes theorem: $$I_z = I_x + I_y \\implies \\frac{MR^2}{2} = 2I_d \\implies I_d = \\frac{MR^2}{4}.$$"
+      ],
+      "finalAnswer": "<p>$I_z = I_x + I_y$; moment of inertia of the circular disc about a diameter is $I_d = \\frac{MR^2}{4}$.</p>",
+      "boardTip": "Draw a disc in the $x$-$y$ plane showing perpendicular axes $Ox, Oy$ (diameters) and $Oz$ through the centre, and verify $I_z = \\frac{1}{2}MR^2 \\implies I_d = \\frac{1}{4}MR^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 6,
+        "part": "",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q052",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>The rotational analogue of mass is called ...............</p>",
+      "steps": [
+        "In rotational motion, moment of inertia $I$ plays the same role of inertia as mass $m$ does in linear motion.",
+        "Hence the rotational analogue of mass is moment of inertia."
+      ],
+      "finalAnswer": "<p>Moment of inertia</p>",
+      "boardTip": "One-mark fill-in-the-blank: write 'Moment of inertia'.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 7,
+        "part": "",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q053",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>The moment of inertia of a thin rod of mass $M$ and length $l$ about an axis perpendicular to the rod at its midpoint is $\\frac{Ml^2}{12}$. Find the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod.</p>",
+      "steps": [
+        "The axis through one end of the rod is parallel to the axis through its centre of mass (midpoint), at a perpendicular distance $d = \\frac{l}{2}$.",
+        "By the parallel axes theorem, $I = I_{\\text{cm}} + Md^2$: $$I_{\\text{end}} = \\frac{Ml^2}{12} + M\\left(\\frac{l}{2}\\right)^2 = \\frac{Ml^2}{12} + \\frac{Ml^2}{4} = \\frac{Ml^2 + 3Ml^2}{12} = \\frac{4Ml^2}{12} = \\frac{Ml^2}{3}.$$"
+      ],
+      "finalAnswer": "$$I_{\\text{end}} = \\frac{Ml^2}{3}$$",
+      "boardTip": "Use $d = l/2$ (not $l$) in the parallel axes theorem $I = I_{\\text{cm}} + Md^2$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-hspta-q14-rod-axes-ans.png",
+          "alt": "Thin uniform rod of length L with perpendicular axis I through its midpoint and parallel axis I' at distance L/2 through one end.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 8,
+        "part": "",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q054",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A solid cylinder of mass $20\\ \\mathrm{kg}$ rotates about its axis with angular speed $100\\ \\mathrm{rad\\,s}^{-1}$. The radius of the cylinder is $0.25\\ \\mathrm{m}$. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?</p>",
+      "steps": [
+        "Moment of inertia of the solid cylinder about its axis: $$I = \\frac{1}{2}MR^2 = \\frac{1}{2} \\times 20 \\times (0.25)^2 = 0.625\\ \\mathrm{kg\\,m}^2.$$",
+        "Rotational kinetic energy: $$K = \\frac{1}{2}I\\omega^2 = \\frac{1}{2} \\times 0.625 \\times (100)^2 = 3125\\ \\mathrm{J}.$$",
+        "Magnitude of angular momentum about its axis: $$L = I\\omega = 0.625 \\times 100 = 62.5\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}\\ (\\text{or }\\mathrm{J\\,s}).$$"
+      ],
+      "finalAnswer": "<p>$K = 3125\\ \\mathrm{J}$; $L = 62.5\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}$ ($\\mathrm{J\\,s}$).</p>",
+      "boardTip": "Notice both quantities are asked ($K$ and $L$); include SI units ($\\mathrm{J}$ and $\\mathrm{J\\,s}$ or $\\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}$) for both.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 9,
+        "part": "",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q055",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Starting from rest, a solid sphere rolls down an inclined plane of vertical height $h$ without slipping. If $M$ is the mass and $R$ is the radius of the sphere, write an equation for the moment of inertia of the above sphere about a diameter.</p>",
+      "steps": [
+        "A solid uniform sphere of mass $M$ and radius $R$ has radius of gyration $K = \\sqrt{\\frac{2}{5}}R$ about any diameter.",
+        "Therefore its moment of inertia about a diameter is $I = \\frac{2}{5}MR^2$."
+      ],
+      "finalAnswer": "$$I = \\frac{2}{5}MR^2$$",
+      "boardTip": "Do not confuse solid sphere ($\\frac{2}{5}MR^2$) with hollow spherical shell ($\\frac{2}{3}MR^2$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 10,
+        "part": "a",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q056",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>Prove that the velocity with which the sphere reaches the bottom of the plane is $1.2\\sqrt{gh}$.</p>",
+      "steps": [
+        "By conservation of mechanical energy for pure rolling from rest down height $h$, loss in gravitational potential energy equals total kinetic energy at the bottom: $$Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2.$$",
+        "For rolling without slipping, $\\omega = \\frac{v}{R}$, and for a solid sphere, $I = \\frac{2}{5}MR^2$: $$Mgh = \\frac{1}{2}Mv^2 + \\frac{1}{2}\\left(\\frac{2}{5}MR^2\\right)\\frac{v^2}{R^2} = \\left(\\frac{1}{2} + \\frac{1}{5}\\right)Mv^2 = \\frac{7}{10}Mv^2.$$",
+        "Solving for $v$: $$v = \\sqrt{\\frac{10}{7}gh} = \\sqrt{1.4286\\,gh} \\approx 1.195\\sqrt{gh} \\approx 1.2\\sqrt{gh}.$$"
+      ],
+      "finalAnswer": "$$v = \\sqrt{\\frac{10}{7}gh} \\approx 1.2\\sqrt{gh}$$",
+      "boardTip": "Write both the exact radical $\\sqrt{\\frac{10}{7}gh}$ and its numerical approximation $1.195\\sqrt{gh} \\approx 1.2\\sqrt{gh}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 10,
+        "part": "b",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q057",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>If instead of sphere another object of the same mass and radius with a different shape is used in the above experiment, will it reach the bottom with the same or different velocity?</p>",
+      "steps": [
+        "For any rolling body of radius of gyration $K$, energy conservation gives $v = \\sqrt{\\frac{2gh}{1 + K^2/R^2}}$.",
+        "Because the dimensionless ratio $K^2/R^2$ depends on the shape (mass distribution) of the body (for instance, $\\frac{2}{5}$ for a solid sphere, $\\frac{1}{2}$ for a disc, $1$ for a ring), another shape will reach the bottom with a <strong>different velocity</strong>."
+      ],
+      "finalAnswer": "<p>Different velocity (since $v = \\sqrt{\\frac{2gh}{1 + K^2/R^2}}$ depends on $K^2/R^2$, i.e., the shape of the body).</p>",
+      "boardTip": "State 'Different velocity' and briefly point to $K^2/R^2$ dependence for completeness.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 10,
+        "part": "c",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q058",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch06-t09"
+      ],
+      "question": "<p>Match the following:</p><table class=\\\"data-table\\\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque ($\\vec{\\tau}$)</td><td>(i) Perpendicular to $\\vec{r}$ and $\\vec{p}$</td></tr><tr><td>(b) Angular Momentum ($\\vec{L}$)</td><td>(ii) $\\sum\\vec{F} = 0$</td></tr><tr><td>(c) Rotational equilibrium</td><td>(iii) $\\vec{\\omega} \\times \\vec{r}$</td></tr><tr><td>(d) Linear velocity ($\\vec{v}$)</td><td>(iv) $\\vec{r} \\times \\vec{F}$</td></tr><tr><td></td><td>(v) $\\sum\\vec{\\tau} = 0$</td></tr></tbody></table>",
+      "steps": [
+        "(a) Torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$ $\\to$ (iv).",
+        "(b) Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p}$ is a cross product, so it is perpendicular to both $\\vec{r}$ and $\\vec{p}$ $\\to$ (i).",
+        "(c) Rotational equilibrium requires zero net torque, $\\sum\\vec{\\tau} = 0$ $\\to$ (v) (whereas $\\sum\\vec{F} = 0$ is translational equilibrium).",
+        "(d) Linear velocity of a particle in rigid-body rotation is $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$ $\\to$ (iii)."
+      ],
+      "finalAnswer": "<table class=\\\"data-table\\\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque ($\\vec{\\tau}$)</td><td>(iv) $\\vec{r} \\times \\vec{F}$</td></tr><tr><td>(b) Angular Momentum ($\\vec{L}$)</td><td>(i) Perpendicular to $\\vec{r}$ and $\\vec{p}$</td></tr><tr><td>(c) Rotational equilibrium</td><td>(v) $\\sum\\vec{\\tau} = 0$</td></tr><tr><td>(d) Linear velocity ($\\vec{v}$)</td><td>(iii) $\\vec{\\omega} \\times \\vec{r}$</td></tr></tbody></table>",
+      "boardTip": "Watch the distractor $\\sum\\vec{F} = 0$ (translational equilibrium); rotational equilibrium specifically means $\\sum\\vec{\\tau} = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 11,
+        "part": "",
+        "page": 40,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q059",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A solid sphere of mass $m$ and radius $R$ starts from rest and rolls down along an inclined plane of height $h$ without slipping as shown below. Calculate the kinetic energy of the sphere when it reaches the ground.</p>",
+      "steps": [
+        "In rolling without slipping, the contact point is instantaneously at rest, so static friction does zero work and total mechanical energy is conserved.",
+        "At the top (height $h$, at rest), mechanical energy is purely potential: $E_i = mgh$.",
+        "At the ground (height $0$), potential energy is converted completely into total kinetic energy (translational + rotational): $$K_{\\text{total}} = K_{\\text{trans}} + K_{\\text{rot}} = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2 = mgh.$$",
+        "Using $I = \\frac{2}{5}mR^2$ and $v = \\sqrt{\\frac{10}{7}gh}$, the split is $K_{\\text{trans}} = \\frac{5}{7}mgh$ and $K_{\\text{rot}} = \\frac{2}{7}mgh$, summing to $K_{\\text{total}} = mgh$."
+      ],
+      "finalAnswer": "$$K_{\\text{total}} = mgh \\quad \\left(K_{\\text{trans}} = \\frac{5}{7}mgh,\\ K_{\\text{rot}} = \\frac{2}{7}mgh\\right)$$",
+      "boardTip": "State energy conservation for pure rolling clearly: $K_{\\text{total}} = mgh$ directly equals the initial potential energy.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-imp2018-q12-sphere-incline.png",
+          "alt": "Solid sphere of mass m and radius R rolling down an inclined plane of height h and angle θ.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 12,
+        "part": "a",
+        "page": 41,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q060",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>Find the velocity when it reaches the base.</p>",
+      "steps": [
+        "Equating total kinetic energy at the base to $mgh$ with $I = \\frac{2}{5}mR^2$ and $\\omega = v/R$: $$\\frac{1}{2}mv^2 + \\frac{1}{2}\\left(\\frac{2}{5}mR^2\\right)\\frac{v^2}{R^2} = mgh \\implies \\frac{7}{10}mv^2 = mgh.$$",
+        "Therefore $v = \\sqrt{\\frac{10}{7}gh}$."
+      ],
+      "finalAnswer": "$$v = \\sqrt{\\frac{10}{7}gh}$$",
+      "boardTip": "Check the factor: $\\frac{1}{2} + \\frac{1}{5} = \\frac{7}{10}$, which inverts to $\\frac{10}{7}$ inside the square root.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 12,
+        "part": "b",
+        "page": 41,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q061",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>A girl rotates on a swivel chair as shown below. What happens to her angular speed when she stretches her arms?</p>",
+      "steps": [
+        "When the girl stretches her arms horizontally outward, mass moves farther from the axis of rotation, increasing her moment of inertia $I$.",
+        "Since angular momentum $L = I\\omega$ is conserved, her angular speed $\\omega$ <strong>decreases</strong>."
+      ],
+      "finalAnswer": "<p>Her angular speed decreases.</p>",
+      "boardTip": "State both why $I$ changes (mass moves away from the axis) and the result ($\\omega$ decreases).",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
+          "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 13,
+        "part": "a",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q062",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Name and state the conservation law applied for your justification.</p>",
+      "steps": [
+        "The law applied is the <strong>law of conservation of angular momentum</strong>.",
+        "<strong>Statement:</strong> If the total external torque acting on a system of particles is zero, the total angular momentum of the system remains constant ($\\vec{L} = \\text{constant}$, or $I\\omega = \\text{constant}$)."
+      ],
+      "finalAnswer": "<p>Law of conservation of angular momentum: when no external torque acts on a system, its total angular momentum remains constant ($I\\omega = \\text{constant}$).</p>",
+      "boardTip": "Name the law first (1 mark) and state the zero-external-torque condition accurately (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 13,
+        "part": "b",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q063",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>State the theorem of parallel axes on a moment of inertia.</p>",
+      "steps": [
+        "The theorem of parallel axes relates the moment of inertia about any axis to that about a parallel axis through the centre of mass.",
+        "<strong>Statement:</strong> The moment of inertia of a body about any axis is equal to the sum of the moment of inertia of the body about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes: $I = I_{\\text{cm}} + Md^2$."
+      ],
+      "finalAnswer": "<p>$I = I_{\\text{cm}} + Md^2$, where $I_{\\text{cm}}$ is the moment of inertia about a parallel axis through the centre of mass and $d$ is the perpendicular distance between the axes.</p>",
+      "boardTip": "Do not omit 'parallel axis passing through its centre of mass' — the formula $I = I_0 + Md^2$ fails if $I_0$ is not through the CM.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 14,
+        "part": "",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q064",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Write the equation connecting torque with force.</p>",
+      "steps": [
+        "Torque (moment of force) about an origin is defined as the vector cross product of position vector $\\vec{r}$ and force $\\vec{F}$.",
+        "In vector form, $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$ (with magnitude $\\tau = rF\\sin\\theta$)."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = \\vec{r} \\times \\vec{F}$$",
+      "boardTip": "Write the cross product $\\vec{r} \\times \\vec{F}$ in that order (not $\\vec{F} \\times \\vec{r}$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 15,
+        "part": "a",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q065",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch06-t09"
+      ],
+      "question": "<p>A meter stick is balanced at its centre ($50\\ \\mathrm{cm}$). When two coins, each of mass $5\\ \\mathrm{g}$, are put one on the top of the other at the $12\\ \\mathrm{cm}$ mark, it is found to be balanced at $45\\ \\mathrm{cm}$. What is the mass of the stick?</p>",
+      "steps": [
+        "The uniform metre stick's weight $mg$ acts at its midpoint ($50\\ \\mathrm{cm}$ mark), at distance $d_2 = 50 - 45 = 5\\ \\mathrm{cm}$ to the right of the new knife-edge ($45\\ \\mathrm{cm}$ mark).",
+        "Total mass of the two coins is $m_1 = 2 \\times 5\\ \\mathrm{g} = 10\\ \\mathrm{g}$, placed at the $12\\ \\mathrm{cm}$ mark, at distance $d_1 = 45 - 12 = 33\\ \\mathrm{cm}$ to the left of the knife-edge.",
+        "By the principle of moments for rotational equilibrium about the $45\\ \\mathrm{cm}$ mark: $$m_1 g d_1 = m g d_2 \\implies 10 \\times 33 = m \\times 5 \\implies m = \\frac{330}{5} = 66\\ \\mathrm{g}.$$"
+      ],
+      "finalAnswer": "$$m = 66\\ \\mathrm{g}$$",
+      "boardTip": "Draw a quick number-line sketch marking $12\\ \\mathrm{cm}$, $45\\ \\mathrm{cm}$ (pivot), and $50\\ \\mathrm{cm}$ (CM) so the lever arms $33\\ \\mathrm{cm}$ and $5\\ \\mathrm{cm}$ are obvious.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 15,
+        "part": "b",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q066",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Derive the relation connecting torque with angular momentum.</p>",
+      "steps": [
+        "For a particle with linear momentum $\\vec{p} = m\\vec{v}$ at position $\\vec{r}$, angular momentum is $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating with respect to time: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt} = \\vec{v} \\times (m\\vec{v}) + \\vec{r} \\times \\vec{F}.$$",
+        "Since $\\vec{v} \\times \\vec{v} = 0$ and $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$, we obtain $\\vec{\\tau} = \\frac{d\\vec{l}}{dt}$ (and $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$ for a system)."
+      ],
+      "finalAnswer": "$$\\vec{\\tau} = \\frac{d\\vec{l}}{dt}$$",
+      "boardTip": "Show the product rule explicitly; writing only the final formula earns 1 out of 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 15,
+        "part": "c",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q067",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>A ring of mass $M$ and radius $R$ rolls over a horizontal surface. Find the moment of inertia of the ring about its diameter.</p>",
+      "steps": [
+        "The moment of inertia of a thin circular ring of mass $M$ and radius $R$ about an axis perpendicular to its plane through its centre is $I_z = MR^2$.",
+        "Let $Ox$ and $Oy$ be two mutually perpendicular diameters in the plane of the ring. By symmetry, $I_x = I_y = I_d$.",
+        "By the perpendicular axes theorem, $I_z = I_x + I_y \\implies MR^2 = 2I_d \\implies I_d = \\frac{MR^2}{2}$."
+      ],
+      "finalAnswer": "$$I_d = \\frac{MR^2}{2}$$",
+      "boardTip": "State the perpendicular axes theorem ($I_z = I_x + I_y$) and $I_z = MR^2$ before dividing by 2.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "a",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q068",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>In the case of this ring, show that both the translational and rotational kinetic energy have the same value.</p>",
+      "steps": [
+        "Let the ring roll without slipping with centre-of-mass speed $v$ and angular speed $\\omega = \\frac{v}{R}$.",
+        "Translational kinetic energy: $K_{\\text{trans}} = \\frac{1}{2}Mv^2$.",
+        "Since the ring rotates about its symmetry axis perpendicular to its plane ($I = MR^2$), rotational kinetic energy is $$K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{1}{2}(MR^2)\\left(\\frac{v}{R}\\right)^2 = \\frac{1}{2}Mv^2 = K_{\\text{trans}}.$$"
+      ],
+      "finalAnswer": "$$K_{\\text{trans}} = K_{\\text{rot}} = \\frac{1}{2}Mv^2$$",
+      "boardTip": "Note that for rolling, the rotation axis is the symmetry axis perpendicular to the ring ($I = MR^2$), not its diameter.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "b",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q069",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>In translatory motion, angular momentum .........</p><ul><li>(i) is always zero</li><li>(ii) is always greater than one</li><li>(iii) may be present</li><li>(iv) is always infinite</li></ul>",
+      "steps": [
+        "Even in pure straight-line translatory motion with linear momentum $\\vec{p} = m\\vec{v}$, the angular momentum about a reference point $O$ is $\\vec{l} = \\vec{r} \\times \\vec{p}$ with magnitude $l = mvr_\\perp$.",
+        "It is zero if $O$ lies on the line of motion ($r_\\perp = 0$), and non-zero if $O$ does not lie on the line of motion ($r_\\perp \\neq 0$). Therefore angular momentum <strong>may be present</strong>."
+      ],
+      "finalAnswer": "<p>(iii) may be present</p>",
+      "boardTip": "Translatory motion can still carry angular momentum $mvr_\\perp$ about any point off the line of motion.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "c",
+        "page": 41,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q070",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>The demonstration of conservation of angular momentum is schematically shown in the figures. Identify the figure which has more angular velocity.</p>",
+      "steps": [
+        "With no external vertical torque on the turntable, angular momentum $L = I\\omega$ is conserved.",
+        "In FIGURE.2, the person's arms are folded close to the rotation axis, so moment of inertia $I$ is smaller and angular velocity $\\omega = L/I$ is larger than in FIGURE.1."
+      ],
+      "finalAnswer": "<p>FIGURE.2</p>",
+      "boardTip": "Arms folded $\\implies$ smaller $I$ $\\implies$ larger $\\omega$ by $I_1\\omega_1 = I_2\\omega_2$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2017-q17-turntable.png",
+          "alt": "Two schematic figures showing a person on a rotating turntable: FIGURE.1 with arms stretched horizontally outward and FIGURE.2 with arms folded inward.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 17,
+        "part": "",
+        "page": 42,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q071",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The angular momentum of a particle is the rotational analogue of its linear momentum. The equation connecting angular momentum and linear momentum is ............</p><ul><li>(i) $\\vec{l} = \\vec{p} \\times \\vec{r}$</li><li>(ii) $\\vec{l} = \\vec{r} \\times \\vec{p}$</li><li>(iii) $\\vec{l} = \\vec{r} \\cdot \\vec{p}$</li><li>(iv) $\\vec{l} = \\frac{1}{2}\\vec{r} \\times \\vec{p}$</li></ul>",
+      "steps": [
+        "Angular momentum of a particle about the origin is defined as the moment of linear momentum: $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Order matters in a cross product ($\\vec{p} \\times \\vec{r} = -\\vec{l}$), so option (ii) is correct."
+      ],
+      "finalAnswer": "<p>(ii) $\\vec{l} = \\vec{r} \\times \\vec{p}$</p>",
+      "boardTip": "Remember 'r cross p' ($\\vec{r} \\times \\vec{p}$) — position vector comes first, just like $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "a",
+        "page": 42,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q072",
+      "marks": "4",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Starting from the equation connecting angular momentum and linear momentum, deduce the relation between torque and angular momentum.</p>",
+      "steps": [
+        "From part (a), angular momentum of a particle of linear momentum $\\vec{p} = m\\vec{v}$ at position $\\vec{r}$ is $\\vec{l} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating both sides with respect to time $t$ using the product rule: $$\\frac{d\\vec{l}}{dt} = \\frac{d}{dt}(\\vec{r} \\times \\vec{p}) = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt}.$$",
+        "Here $\\frac{d\\vec{r}}{dt} = \\vec{v}$ and $\\vec{p} = m\\vec{v}$, so the first term is $\\vec{v} \\times (m\\vec{v}) = 0$.",
+        "By Newton's second law, $\\frac{d\\vec{p}}{dt} = \\vec{F}$, and $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$. Therefore $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$ (and for a system of particles, $\\frac{d\\vec{L}}{dt} = \\vec{\\tau}_{\\text{ext}}$)."
+      ],
+      "finalAnswer": "$$\\frac{d\\vec{l}}{dt} = \\vec{\\tau} \\quad \\left(\\text{and }\\frac{d\\vec{L}}{dt} = \\vec{\\tau}_{\\text{ext}}\\right)$$",
+      "boardTip": "Official 2017 key awards 2 marks for differentiating $\\vec{r} \\times \\vec{p}$, 1 mark for expanding both terms and cancelling $\\vec{v} \\times \\vec{p} = 0$, and 1 mark for $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "b",
+        "page": 42,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q073",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Moment of inertia in rotational motion is analogous to mass in linear motion. The moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by ......</p><ul><li>(i) $\\frac{MR^2}{4}$</li><li>(ii) $\\frac{MR^2}{6}$</li><li>(iii) $\\frac{3MR^2}{2}$</li><li>(iv) $\\frac{MR^2}{2}$</li></ul>",
+      "steps": [
+        "For a uniform circular disc of mass $M$ and radius $R$, the moment of inertia about the central axis perpendicular to its plane is $I = \\frac{MR^2}{2}$.",
+        "(By comparison, $\\frac{MR^2}{4}$ is about a diameter, and $\\frac{3MR^2}{2}$ is about a tangent perpendicular to the plane.)"
+      ],
+      "finalAnswer": "<p>(iv) $\\frac{MR^2}{2}$</p>",
+      "boardTip": "Read the axis carefully: 'perpendicular to the plane, at the centre' is $\\frac{MR^2}{2}$; 'about a diameter' is $\\frac{MR^2}{4}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 19,
+        "part": "a",
+        "page": 42,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q074",
+      "marks": "4",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>State perpendicular axis theorem and by using the theorem, deduce the moment of inertia of the circular disc about an axis passing through the diameter.</p>",
+      "steps": [
+        "<strong>Perpendicular axis theorem:</strong> The moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes concurrent with the perpendicular axis and lying in the plane of the body: $I_z = I_x + I_y$.",
+        "Draw a circular disc of mass $M$ and radius $R$ in the $x$-$y$ plane with centre $O$, diameters along $Ox$ and $Oy$, and the perpendicular axis along $Oz$.",
+        "From part (a), $I_z = \\frac{MR^2}{2}$. By circular symmetry, the moments of inertia about the two perpendicular diameters are equal: $I_x = I_y = I_D$.",
+        "Substituting into $I_z = I_x + I_y$: $$\\frac{MR^2}{2} = I_D + I_D = 2I_D \\implies I_D = \\frac{MR^2}{4}.$$"
+      ],
+      "finalAnswer": "<p>$I_z = I_x + I_y$; moment of inertia of the disc about a diameter is $I_D = \\frac{MR^2}{4}$.</p>",
+      "boardTip": "Official 2017 key awards 2 marks for statement with diagram/equation, 1 mark for $\\frac{MR^2}{2} = I_D + I_D$, and 1 mark for $I_D = \\frac{MR^2}{4}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 19,
+        "part": "b",
+        "page": 42,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q075",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them.</p>",
+      "steps": [
+        "Bringing the hands closer decreases the dancer's moment of inertia $I$ about the vertical axis.",
+        "Since external torque is zero, angular speed $\\omega$ increases so that $L = I\\omega$ stays constant — this is the <strong>law of conservation of angular momentum</strong>."
+      ],
+      "finalAnswer": "<p>Law of conservation of angular momentum</p>",
+      "boardTip": "Name the principle directly ('Law of conservation of angular momentum').",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 20,
+        "part": "a",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q076",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A wheel rolls along a straight line. Derive an expression for its total kinetic energy.</p>",
+      "steps": [
+        "A wheel rolling without slipping along a straight line undergoes both translation of its centre of mass with speed $v_{\\text{cm}}$ and rotation about its centre of mass with angular speed $\\omega = \\frac{v_{\\text{cm}}}{R}$.",
+        "Its total kinetic energy is the sum of translational and rotational kinetic energies: $$K = K_{\\text{trans}} + K_{\\text{rot}} = \\frac{1}{2}Mv_{\\text{cm}}^2 + \\frac{1}{2}I\\omega^2.$$",
+        "Writing $I = MK^2$ (where $K$ is the radius of gyration) and substituting $\\omega = \\frac{v_{\\text{cm}}}{R}$: $$K = \\frac{1}{2}Mv_{\\text{cm}}^2 + \\frac{1}{2}(MK^2)\\frac{v_{\\text{cm}}^2}{R^2} = \\frac{1}{2}Mv_{\\text{cm}}^2\\left(1 + \\frac{K^2}{R^2}\\right).$$"
+      ],
+      "finalAnswer": "$$K = \\frac{1}{2}Mv_{\\text{cm}}^2\\left(1 + \\frac{K^2}{R^2}\\right)$$",
+      "boardTip": "Write $K = \\frac{1}{2}Mv_{\\text{cm}}^2 + \\frac{1}{2}I\\omega^2$, then substitute both $I = MK^2$ and the no-slip condition $\\omega = v_{\\text{cm}}/R$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 20,
+        "part": "b",
+        "page": 43,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q077",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The rotational analogue of force is ....................</p>",
+      "steps": [
+        "Torque ($\\vec{\\tau} = \\vec{r} \\times \\vec{F}$) produces angular acceleration in rotational motion just as force produces linear acceleration in translational motion.",
+        "Hence the rotational analogue of force is torque (moment of force)."
+      ],
+      "finalAnswer": "<p>Torque (moment of force)</p>",
+      "boardTip": "Do not confuse with moment of inertia (which is the analogue of mass).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 20,
+        "part": "c",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q078",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Moment of inertia about a diameter of a ring is $I_0 = \\frac{MR^2}{2}$. Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter.</p>",
+      "steps": [
+        "The tangent in the plane of the ring is parallel to a diameter and separated from it by a perpendicular distance equal to the radius $R$.",
+        "The theorem relating moments of inertia about two parallel axes (one through the centre of mass) is the <strong>parallel axes theorem</strong>."
+      ],
+      "finalAnswer": "<p>Parallel axes theorem</p>",
+      "boardTip": "Check the wording: 'parallel to the diameter' signals the parallel axes theorem (not perpendicular axes theorem).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 21,
+        "part": "a",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q079",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring.</p>",
+      "steps": [
+        "Draw a circular ring of mass $M$, radius $R$, and centre $C$, showing a diameter axis ($I_{\\text{diameter}} = \\frac{MR^2}{2}$) and a parallel tangent axis in the plane of the ring at perpendicular distance $d = R$.",
+        "By the parallel axes theorem, $I_{\\text{tangent}} = I_{\\text{cm}} + Md^2$: $$I_{\\text{tangent}} = \\frac{MR^2}{2} + MR^2 = \\frac{3}{2}MR^2.$$"
+      ],
+      "finalAnswer": "$$I_{\\text{tangent}} = \\frac{3}{2}MR^2$$",
+      "boardTip": "Draw the ring showing both the diameter through $C$ and the parallel tangent at distance $R$, then apply $I = I_{\\text{cm}} + MR^2$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-hspta-ring-tangent-ans.png",
+          "alt": "Circular ring of radius R and centre C showing a diameter axis and a parallel tangent axis in the plane of the ring.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 21,
+        "part": "b",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q080",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>The rotational analogue of mass is ....................</p>",
+      "steps": [
+        "In rotational motion, moment of inertia $I$ measures rotational inertia just as mass $m$ measures translational inertia.",
+        "Hence the rotational analogue of mass is moment of inertia."
+      ],
+      "finalAnswer": "<p>Moment of inertia</p>",
+      "boardTip": "Mass $\\leftrightarrow$ moment of inertia; force $\\leftrightarrow$ torque.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 21,
+        "part": "c",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q081",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>The rotational analogue of force is moment of force, also called torque. The turning effect of force is maximum when the angle between $\\vec{r}$ and $\\vec{F}$ is ............</p>",
+      "steps": [
+        "The magnitude of torque is $\\tau = rF\\sin\\theta$, where $\\theta$ is the angle between $\\vec{r}$ and $\\vec{F}$.",
+        "Since $\\sin\\theta$ takes its maximum value $1$ at $\\theta = 90^\\circ$ ($\\frac{\\pi}{2}\\ \\mathrm{rad}$), the turning effect is maximum at $90^\\circ$."
+      ],
+      "finalAnswer": "<p>$90^\\circ$ (or $\\frac{\\pi}{2}\\ \\mathrm{rad}$)</p>",
+      "boardTip": "From $\\tau = rF\\sin\\theta$, $\\tau_{\\max} = rF$ occurs when $\\sin\\theta = 1$, i.e., $\\theta = 90^\\circ$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 22,
+        "part": "a",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q082",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A wheel starting from rest acquires an angular velocity of $10\\ \\mathrm{rad\\,s}^{-1}$ in two seconds. The moment of inertia of the wheel is $0.4\\ \\mathrm{kg\\,m}^2$. Calculate the torque acting on it.</p>",
+      "steps": [
+        "Given: initial angular velocity $\\omega_0 = 0$, final angular velocity $\\omega = 10\\ \\mathrm{rad\\,s}^{-1}$, time $t = 2\\ \\mathrm{s}$, moment of inertia $I = 0.4\\ \\mathrm{kg\\,m}^2$.",
+        "Angular acceleration: $$\\alpha = \\frac{\\omega - \\omega_0}{t} = \\frac{10 - 0}{2} = 5\\ \\mathrm{rad\\,s}^{-2}.$$",
+        "Torque acting on the wheel: $$\\tau = I\\alpha = 0.4 \\times 5 = 2\\ \\mathrm{N\\,m}.$$"
+      ],
+      "finalAnswer": "$$\\tau = 2\\ \\mathrm{N\\,m}$$",
+      "boardTip": "The SI unit of torque is $\\mathrm{N\\,m}$ (not joule $\\mathrm{J}$, even though dimensions match work/energy).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 22,
+        "part": "b",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q083",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch06-t09"
+      ],
+      "question": "<p>The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.</p>",
+      "steps": [
+        "For a leaning ladder resting against a wall with its foot on the floor, climbing higher increases the horizontal distance (moment arm) of the person's weight from the wall/foot pivot and raises the combined centre of mass.",
+        "This produces a larger turning torque due to the person's weight about the point of contact with the floor (requiring a larger frictional force at the base to maintain rotational equilibrium), so the ladder is much more likely to slip and fall backward."
+      ],
+      "finalAnswer": "<p>When high up on the ladder, the person's weight creates a larger turning torque about the point of contact with the floor (and raises the centre of gravity), increasing the tendency of the ladder to slip and fall backward.</p>",
+      "boardTip": "Connect height on the ladder directly to increased torque about the floor contact point (or raised centre of gravity).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 22,
+        "part": "c",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q084",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter.</p>",
+      "steps": [
+        "<strong>Perpendicular axis theorem:</strong> The moment of inertia of a planar lamina about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two mutually perpendicular axes in the plane of the lamina intersecting on the perpendicular axis: $I_z = I_x + I_y$.",
+        "For a thin circular ring of mass $M$ and radius $R$ in the $x$-$y$ plane, the moment of inertia about the central perpendicular $z$-axis is $I_z = MR^2$.",
+        "By symmetry, the moments of inertia about two perpendicular diameters $Ox$ and $Oy$ are equal: $I_x = I_y = I_d$.",
+        "Applying $I_z = I_x + I_y$: $$MR^2 = I_d + I_d = 2I_d \\implies I_d = \\frac{MR^2}{2}.$$"
+      ],
+      "finalAnswer": "<p>$I_z = I_x + I_y$; moment of inertia of a ring about a diameter is $I_d = \\frac{MR^2}{2}$.</p>",
+      "boardTip": "State the theorem for a planar body first, then use $I_z = MR^2$ and symmetry $I_x = I_y = I_d$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 23,
+        "part": "a",
+        "page": 43,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q085",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Two identical concentric rings each of mass $M$ and radius $R$ are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system?</p><ul><li>(i) $\\frac{3}{2}MR^2$</li><li>(ii) $2MR^2$</li><li>(iii) $3MR^2$</li><li>(iv) $\\frac{1}{4}MR^2$</li></ul>",
+      "steps": [
+        "Consider an axis passing through the common centre of mass perpendicular to the plane of the first ring; this same axis lies in the plane of the second ring along its diameter.",
+        "Moment of inertia of the first ring about this axis is $I_1 = MR^2$, and of the second ring (about its diameter) is $I_2 = \\frac{1}{2}MR^2$.",
+        "Total moment of inertia of the system: $I = I_1 + I_2 = MR^2 + \\frac{1}{2}MR^2 = \\frac{3}{2}MR^2$."
+      ],
+      "finalAnswer": "<p>(i) $\\frac{3}{2}MR^2$</p>",
+      "boardTip": "One ring has the axis perpendicular to its plane ($MR^2$) while the perpendicular ring has the axis along a diameter ($\\frac{1}{2}MR^2$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 23,
+        "part": "b",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q086",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum.</p>",
+      "steps": [
+        "Angular momentum of a particle is $\\vec{l} = \\vec{r} \\times \\vec{p}$. Differentiating with respect to time: $$\\frac{d\\vec{l}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt} = \\vec{v} \\times (m\\vec{v}) + \\vec{r} \\times \\vec{F}.$$",
+        "Since $\\vec{v} \\times \\vec{v} = 0$ and $\\vec{r} \\times \\vec{F} = \\vec{\\tau}$, we get $\\vec{\\tau} = \\frac{d\\vec{l}}{dt}$ (and for a system, $\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$).",
+        "<strong>Law of conservation of angular momentum:</strong> If no net external torque acts on a system ($\\vec{\\tau}_{\\text{ext}} = 0$), then $\\frac{d\\vec{L}}{dt} = 0$, so the total angular momentum $\\vec{L}$ of the system remains constant."
+      ],
+      "finalAnswer": "<p>$\\vec{\\tau}_{\\text{ext}} = \\frac{d\\vec{L}}{dt}$; if $\\vec{\\tau}_{\\text{ext}} = 0$, $\\vec{L} = \\text{constant}$.</p>",
+      "boardTip": "Complete both tasks: first derive $\\vec{\\tau} = d\\vec{l}/dt$ via the product rule, then state the conservation law.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "a",
+        "page": 43,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q087",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch06-t10"
+      ],
+      "question": "<p>A solid sphere is rotating about a diameter at an angular velocity $\\omega$. If it cools so that the radius reduces to $\\frac{1}{n}$ of its original value, its angular velocity becomes ......</p><ul><li>(i) $\\frac{\\omega}{n}$</li><li>(ii) $\\frac{\\omega}{n^2}$</li><li>(iii) $n\\omega$</li><li>(iv) $n^2\\omega$</li></ul>",
+      "steps": [
+        "No external torque acts during cooling, so angular momentum is conserved: $I_1 \\omega_1 = I_2 \\omega_2$.",
+        "With $I = \\frac{2}{5}MR^2$ and $R_2 = \\frac{R}{n}$: $$\\frac{2}{5}MR^2 \\omega = \\frac{2}{5}M\\left(\\frac{R}{n}\\right)^2 \\omega' \\implies \\omega' = n^2\\omega.$$"
+      ],
+      "finalAnswer": "<p>(iv) $n^2\\omega$</p>",
+      "boardTip": "Since $I \\propto R^2$, reducing $R$ by a factor $n$ shrinks $I$ by $n^2$ and multiplies $\\omega$ by $n^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "b",
+        "page": 43,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q088",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane.</p>",
+      "steps": [
+        "For a uniform circular disc of mass $M$ and radius $R$, its mass is distributed uniformly from $r = 0$ to $r = R$.",
+        "About an axis through its centre and perpendicular to its plane, $I = \\frac{1}{2}MR^2$."
+      ],
+      "finalAnswer": "$$I = \\frac{1}{2}MR^2$$",
+      "boardTip": "Define $M$ as mass and $R$ as radius of the disc when writing $I = \\frac{1}{2}MR^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "a",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q089",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>State the parallel axis theorem of moment of inertia.</p>",
+      "steps": [
+        "The moment of inertia of a body about any axis equals the sum of its moment of inertia about a parallel axis passing through its centre of mass and the product of its mass $M$ and the square of the perpendicular distance $d$ between the two parallel axes.",
+        "In equation form: $I = I_{\\text{cm}} + Md^2$."
+      ],
+      "finalAnswer": "<p>$I = I_{\\text{cm}} + Md^2$ (for an axis parallel to an axis through the centre of mass at distance $d$).</p>",
+      "boardTip": "Specify both 'parallel axis through the centre of mass' and the formula $I = I_{\\text{cm}} + Md^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "b",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q090",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?</p>",
+      "steps": [
+        "A coin behaves as a uniform circular disc rolling upright on its rim about its symmetry axis perpendicular to its plane, so $I = \\frac{1}{2}MR^2$ and $\\omega = \\frac{v}{R}$.",
+        "Rotational kinetic energy: $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2 = \\frac{1}{2}\\left(\\frac{1}{2}MR^2\\right)\\left(\\frac{v}{R}\\right)^2 = \\frac{1}{4}Mv^2$.",
+        "Total kinetic energy: $K_{\\text{total}} = K_{\\text{trans}} + K_{\\text{rot}} = \\frac{1}{2}Mv^2 + \\frac{1}{4}Mv^2 = \\frac{3}{4}Mv^2$.",
+        "Therefore the rotational fraction is $$\\frac{K_{\\text{rot}}}{K_{\\text{total}}} = \\frac{\\frac{1}{4}Mv^2}{\\frac{3}{4}Mv^2} = \\frac{1}{3}.$$"
+      ],
+      "finalAnswer": "$$\\frac{K_{\\text{rot}}}{K_{\\text{total}}} = \\frac{1}{3}$$",
+      "boardTip": "A rolling coin rotates about the axis perpendicular to its face ($I = \\frac{1}{2}MR^2$), not a diameter ($I = \\frac{1}{4}MR^2$); the rotational fraction is $\\frac{1}{3}$ (about $33.3\\%$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "c",
+        "page": 44,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q091",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Moments of inertia of a ring about an axis passing through the centre is $MR^2$. The moment of inertia about a diameter can be found using the perpendicular axis theorem. State the perpendicular axis theorem.</p>",
+      "steps": [
+        "The theorem applies to any planar body (lamina) in the $x$-$y$ plane.",
+        "<strong>Statement:</strong> The moment of inertia of a planar lamina about an axis perpendicular to its plane ($z$-axis) is equal to the sum of its moments of inertia about two mutually perpendicular axes ($x$ and $y$) in its plane intersecting at the point where the perpendicular axis passes through it: $I_z = I_x + I_y$."
+      ],
+      "finalAnswer": "<p>$I_z = I_x + I_y$ for a planar lamina with mutually perpendicular concurrent axes $Ox, Oy$ in its plane and $Oz$ perpendicular to it.</p>",
+      "boardTip": "Mention 'planar body / lamina' and 'mutually perpendicular axes concurrent at a point'.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 26,
+        "part": "a",
+        "page": 44,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q092",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Obtain the expression for the moment of inertia of a ring about its diameter.</p>",
+      "steps": [
+        "Take the thin circular ring of mass $M$ and radius $R$ in the $x$-$y$ plane with $Oz$ perpendicular to its plane at the centre ($I_z = MR^2$).",
+        "By circular symmetry, the moments of inertia about the two perpendicular diameters $Ox$ and $Oy$ are equal: $I_x = I_y = I_d$.",
+        "Using the perpendicular axis theorem, $I_z = I_x + I_y \\implies MR^2 = 2I_d \\implies I_d = \\frac{MR^2}{2}$."
+      ],
+      "finalAnswer": "$$I_d = \\frac{MR^2}{2}$$",
+      "boardTip": "Use the figure's notation ($I_z = MR^2$, $I_x$ and $I_y$ along perpendicular diameters) directly in your derivation.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-imp2014-q26-ring-axes.png",
+          "alt": "Thin circular ring showing perpendicular axis Iz = MR^2 through its centre and in-plane diameter axes Ix and Iy.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 26,
+        "part": "b",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q093",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Moment of inertia is the analogue of mass in rotational motion. But unlike mass, it is not a fixed quantity. Moment of inertia can be regarded as a measure of rotational inertia. Why?</p>",
+      "steps": [
+        "In linear motion, inertia is the tendency of a body to resist any change in its state of rest or uniform straight-line motion, and is measured by mass $m$.",
+        "In rotational motion, moment of inertia $I$ resists any change in the state of rest or uniform rotation about an axis ($\\tau = I\\alpha$): a larger $I$ requires a larger torque for the same angular acceleration. Hence $I$ is called rotational inertia."
+      ],
+      "finalAnswer": "<p>Because moment of inertia $I$ measures the opposition of a body to any change in its state of rest or uniform rotational motion about a given axis ($\\tau = I\\alpha$).</p>",
+      "boardTip": "Link 'inertia = resistance to change' directly to 'rotational motion about an axis'.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "a",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q094",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Write any two factors on which the moment of inertia of a rigid body depends.</p>",
+      "steps": [
+        "From $I = \\sum m_i r_i^2$, moment of inertia depends on the mass of the body.",
+        "It also depends on the distribution of mass about the axis of rotation (the position/orientation of the axis and the shape/size of the body)."
+      ],
+      "finalAnswer": "<p>(i) Mass of the body; (ii) distribution of mass about the axis of rotation (or position and orientation of the axis).</p>",
+      "boardTip": "Two clear factors are sufficient here; mass and mass distribution about the axis are the most direct.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "b",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q095",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>The moments of inertia of two rotating bodies $A$ and $B$ are $I_A$ and $I_B$ ($I_A > I_B$) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.</p>",
+      "steps": [
+        "Rotational kinetic energy is $K = \\frac{1}{2}I\\omega^2$. Multiplying and dividing by $I$ gives $$K = \\frac{(I\\omega)^2}{2I} = \\frac{L^2}{2I}.$$",
+        "Since angular momentum $L$ is the same for both bodies, $K \\propto \\frac{1}{I}$.",
+        "Given $I_A > I_B$, it follows that $K_B > K_A$: body <strong>B</strong> has greater kinetic energy."
+      ],
+      "finalAnswer": "<p>Body <strong>B</strong> has greater kinetic energy ($K = \\frac{L^2}{2I}$, so $I_A > I_B \\implies K_B > K_A$).</p>",
+      "boardTip": "Always write $K = \\frac{L^2}{2I}$ when $L$ is held constant (just like $K = \\frac{p^2}{2m}$ in linear motion).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "c",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q096",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>A thin circular ring is rotating about an axis. State the theorem which will help you to find the moment of inertia about its diameter.</p>",
+      "steps": [
+        "The ring is a planar body whose known moment of inertia $I_z = MR^2$ is about an axis perpendicular to its plane through the centre.",
+        "To relate this perpendicular-axis moment of inertia to those along two perpendicular diameters in its plane, we use the <strong>perpendicular axes theorem</strong>: $I_z = I_x + I_y$."
+      ],
+      "finalAnswer": "<p>Perpendicular axes theorem: $I_z = I_x + I_y$ for a planar lamina.</p>",
+      "boardTip": "Name the perpendicular axes theorem and state $I_z = I_x + I_y$ for a planar lamina.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "a",
+        "page": 44,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q097",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Using this theorem, find the moment of inertia of the ring about its diameter.</p>",
+      "steps": [
+        "For a thin circular ring of mass $M$ and radius $R$, the moment of inertia about the central axis perpendicular to its plane is $I_z = MR^2$.",
+        "By symmetry, the moments of inertia about two perpendicular diameters $Ox$ and $Oy$ are equal: $I_x = I_y = I_d$.",
+        "Applying $I_z = I_x + I_y$: $$MR^2 = I_d + I_d = 2I_d \\implies I_d = \\frac{MR^2}{2}.$$"
+      ],
+      "finalAnswer": "$$I_d = \\frac{MR^2}{2}$$",
+      "boardTip": "State symmetry ($I_x = I_y = I_d$) explicitly before solving $2I_d = MR^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "b",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q098",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A [ring] rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.</p>",
+      "steps": [
+        "Let the ring of mass $m$ and radius $r$ start from rest at vertical height $h$. By conservation of mechanical energy during pure rolling: $$mgh = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2.$$",
+        "For a ring rolling about its symmetry axis, $I = mr^2$ and $\\omega = \\frac{v}{r}$: $$mgh = \\frac{1}{2}mv^2 + \\frac{1}{2}(mr^2)\\left(\\frac{v}{r}\\right)^2 = \\frac{1}{2}mv^2 + \\frac{1}{2}mv^2 = mv^2.$$",
+        "Solving for $v$ gives $v = \\sqrt{gh}$."
+      ],
+      "finalAnswer": "$$v = \\sqrt{gh}$$",
+      "boardTip": "Notice that for a ring, translational and rotational kinetic energies are equal, so $v = \\sqrt{gh}$ (compared to $\\sqrt{2gh}$ for frictionless sliding).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "c",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q099",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). When string B is released, the rim keeps rotating in a vertical plane and the plane of rotation turns around the string A. Mention the law that explains the above result.</p>",
+      "steps": [
+        "In the Kerala HSE board syllabus, the demonstration is explained using the <strong>law of conservation of angular momentum</strong> (more specifically, the torque $\\vec{\\tau} = d\\vec{L}/dt$ produced by gravity when string B is released is perpendicular to the spin angular momentum $\\vec{L}$, causing $\\vec{L}$ and the plane of rotation to precess horizontally about string A instead of toppling).",
+        "Thus the governing principle cited in the HSE key is the law of conservation of angular momentum (and the torque–angular momentum relation $\\vec{\\tau} = d\\vec{L}/dt$)."
+      ],
+      "finalAnswer": "<p>Law of conservation of angular momentum (governing $\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$ / gyroscopic precession).</p>",
+      "boardTip": "In the HSE board exam, write 'Law of conservation of angular momentum' clearly; you may add one line noting that gravity's torque changes the direction of $\\vec{L}$ rather than toppling the wheel.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2014-q29-bicycle-rim.png",
+          "alt": "Bicycle wheel rim held vertically in rotation with strings A and B attached to opposite ends of its axle.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "a",
+        "page": 44,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q100",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Explain the practical example (shown in the fig) based on the law mentioned in (a).</p>",
+      "steps": [
+        "The figure shows a girl sitting on a rotating swivel chair with her arms outstretched.",
+        "Because no external torque acts about the vertical axis, angular momentum $L = I\\omega$ is conserved: when she stretches her arms outward, $I$ increases and $\\omega$ decreases (spins slower); when she folds her arms close to her chest, $I$ decreases and $\\omega$ increases (spins faster)."
+      ],
+      "finalAnswer": "<p>With $L = I\\omega = \\text{constant}$, stretching her arms increases $I$ and slows her rotation ($\\omega$ decreases), whereas folding her arms decreases $I$ and speeds up her rotation ($\\omega$ increases).</p>",
+      "boardTip": "Describe both poses (arms stretched vs folded) using $L = I\\omega = \\text{constant}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
+          "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "b",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q101",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top?</p>",
+      "steps": [
+        "Spin both eggs gently on a flat table top with the same effort. The <strong>hard-boiled egg</strong> spins faster and for a longer time, whereas the <strong>raw egg</strong> spins more slowly and stops quickly.",
+        "<em>Reason:</em> A hard-boiled egg is solid inside and rotates as a single rigid body with smaller moment of inertia $I$. In a raw egg, the liquid interior lags behind and is flung outward toward the shell, giving a larger effective $I$ (smaller $\\omega$ for the same angular momentum) and rapid energy dissipation due to internal fluid viscosity."
+      ],
+      "finalAnswer": "<p>Spin each egg on a table: the hard-boiled egg spins faster and longer (solid rigid body, smaller $I$), while the raw egg spins more slowly and stops sooner (liquid interior increases effective $I$ and dissipates energy).</p>",
+      "boardTip": "Be careful: the raw egg has larger effective $I$ and internal viscous drag, so it spins *slower* and stops *sooner*, not longer.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "c",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q102",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A solid cylinder of mass $20\\ \\mathrm{kg}$ rotates about its axis with an angular speed of $100\\ \\mathrm{rad\\,s}^{-1}$. The radius of the cylinder is $0.25\\ \\mathrm{m}$. What is the magnitude of angular momentum of the cylinder about its axis?</p>",
+      "steps": [
+        "Moment of inertia of the solid cylinder about its axis: $$I = \\frac{1}{2}MR^2 = \\frac{1}{2} \\times 20 \\times (0.25)^2 = 0.625\\ \\mathrm{kg\\,m}^2.$$",
+        "Magnitude of angular momentum: $$L = I\\omega = 0.625 \\times 100 = 62.5\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}\\ (\\text{or }\\mathrm{J\\,s}).$$"
+      ],
+      "finalAnswer": "$$L = 62.5\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}\\ (\\text{or }62.5\\ \\mathrm{J\\,s})$$",
+      "boardTip": "Do not forget the factor $\\frac{1}{2}$ in $I = \\frac{1}{2}MR^2$ for a solid cylinder, and include the unit.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "d",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q103",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>A solid sphere of mass '$m$' and radius '$r$' starts from rest and rolls down along an inclined plane as shown. Write an expression for the moment of inertia of the sphere about its axis passing through the centre.</p>",
+      "steps": [
+        "For a solid uniform sphere of mass $m$ and radius $r$, every axis passing through its centre is a diameter.",
+        "Its moment of inertia about a central axis (diameter) is $I = \\frac{2}{5}mr^2$."
+      ],
+      "finalAnswer": "$$I = \\frac{2}{5}mr^2$$",
+      "boardTip": "Match the question's symbols ($m$ and $r$, lowercase) in your formula.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-imp2012-q30-sphere-incline-abc.png",
+          "alt": "Solid sphere rolling down right-angled inclined plane ABC of height h and angle θ.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "a",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q104",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Why moment of inertia is also called as rotational inertia?</p>",
+      "steps": [
+        "Inertia in linear motion is the tendency of a body to resist any change in its state of rest or uniform linear motion, measured by mass $m$.",
+        "In rotational motion, moment of inertia $I$ resists any change in the body's state of rest or uniform rotation about an axis ($\\tau = I\\alpha$); hence it is called rotational inertia."
+      ],
+      "finalAnswer": "<p>Because moment of inertia measures the resistance of a body to any change in its state of rest or uniform rotational motion about an axis.</p>",
+      "boardTip": "Contrast linear inertia (mass) with rotational inertia (moment of inertia).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "b",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q105",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>Find the velocity when it reaches the ground.</p>",
+      "steps": [
+        "From the diagram, the sphere starts from rest at vertical height $h$ and rolls without slipping ($\\omega = v/r$) to the base.",
+        "By conservation of mechanical energy: $$mgh = \\frac{1}{2}mv^2 + \\frac{1}{2}I\\omega^2 = \\frac{1}{2}mv^2 + \\frac{1}{2}\\left(\\frac{2}{5}mr^2\\right)\\frac{v^2}{r^2} = \\frac{7}{10}mv^2.$$",
+        "Solving for $v$ gives $v = \\sqrt{\\frac{10}{7}gh}$."
+      ],
+      "finalAnswer": "$$v = \\sqrt{\\frac{10}{7}gh}$$",
+      "boardTip": "Show both $K_{\\text{trans}}$ and $K_{\\text{rot}}$ explicitly before solving for $v$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "c",
+        "page": 45,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q106",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. What do you mean by the radius of gyration of a rolling body?</p>",
+      "steps": [
+        "The <strong>radius of gyration</strong> $K$ of a body about a given axis is the radial distance from the axis at which the entire mass $M$ of the body could be concentrated as a point mass so that it would have the same moment of inertia $I$ about that axis.",
+        "Mathematically, $I = MK^2$, so $K = \\sqrt{\\frac{I}{M}}$ (SI unit: $\\mathrm{m}$)."
+      ],
+      "finalAnswer": "<p>Radius of gyration $K = \\sqrt{\\frac{I}{M}}$ is the distance from the axis of rotation at which the whole mass may be assumed concentrated to give the same moment of inertia $I = MK^2$.</p>",
+      "boardTip": "Include both the physical definition and the formula $K = \\sqrt{I/M}$ (mentioning it depends on axis and mass distribution).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "a",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q107",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Show that the disc has the moment of inertia $I = \\frac{MR^2}{2}$ about an axis perpendicular to the disc at its centre.</p>",
+      "steps": [
+        "Consider a uniform circular disc of mass $M$, radius $R$, and surface mass density $\\sigma = \\frac{M}{\\pi R^2}$.",
+        "Divide it into concentric thin rings; a ring of radius $r$ and width $dr$ has area $2\\pi r\\,dr$ and mass $dm = \\sigma(2\\pi r\\,dr) = \\frac{2M}{R^2}r\\,dr$.",
+        "The moment of inertia of this elementary ring about the central perpendicular axis is $dI = r^2\\,dm = \\frac{2M}{R^2}r^3\\,dr$.",
+        "Integrating from $r = 0$ to $r = R$: $$I = \\int_0^R \\frac{2M}{R^2}r^3\\,dr = \\frac{2M}{R^2}\\left[\\frac{r^4}{4}\\right]_0^R = \\frac{2M}{R^2}\\cdot\\frac{R^4}{4} = \\frac{MR^2}{2}.$$"
+      ],
+      "finalAnswer": "$$I = \\frac{MR^2}{2}$$",
+      "boardTip": "Clearly define the elementary concentric ring ($dm = \\frac{2M}{R^2}r\\,dr$) and integrate $r^2\\,dm$ from $0$ to $R$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "b",
+        "page": 45,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q108",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.</p>",
+      "steps": [
+        "No external torque acts on the spinning dancer about the vertical axis, so angular momentum $L = I\\omega$ is conserved.",
+        "In <strong>Fig (a)</strong>, her arms are outstretched, placing mass farther from the axis of rotation and giving a larger moment of inertia $I$ than in Fig (b).",
+        "Since $\\omega = \\frac{L}{I}$, a larger moment of inertia $I$ results in a smaller angular velocity $\\omega$. Thus she has less angular velocity in <strong>Fig (a)</strong>."
+      ],
+      "finalAnswer": "<p><strong>Fig (a)</strong> — with arms outstretched, her moment of inertia $I$ is larger, so by conservation of angular momentum ($L = I\\omega = \\text{constant}$), her angular velocity $\\omega$ is smaller.</p>",
+      "boardTip": "State 'Fig (a)' first and justify via $L = I\\omega = \\text{constant}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-march2012-q31c-dancer.png",
+          "alt": "Two spinning poses of a ballet dancer: Fig (a) with arms outstretched and Fig (b) with arms folded across the chest.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "c",
+        "page": 45,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q109",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Moment of inertia plays the same role in rotational motion as mass in linear motion. The moment of inertia of a body changes when the axis of rotation changes. State the parallel axes theorem on moment of inertia.</p>",
+      "steps": [
+        "The theorem of parallel axes states that the moment of inertia of a body about any axis is equal to the sum of its moment of inertia about a parallel axis passing through its centre of mass and the product of its mass and the square of the perpendicular distance between the two parallel axes.",
+        "In symbols: $I = I_{\\text{cm}} + Md^2$."
+      ],
+      "finalAnswer": "<p>$I = I_{\\text{cm}} + Md^2$ (for any axis parallel to an axis through the centre of mass at perpendicular distance $d$).</p>",
+      "boardTip": "Always mention that the reference axis $I_{\\text{cm}}$ passes through the centre of mass and is parallel to the chosen axis.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "a",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q110",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>Write the relation between moment of inertia and angular momentum.</p>",
+      "steps": [
+        "For a rigid body rotating about a fixed symmetry axis with angular velocity $\\vec{\\omega}$, each particle contributes $m_i r_i^2 \\omega$ to the axial angular momentum.",
+        "Summing over the body gives $L = I\\omega$ (or in vector form $\\vec{L} = I\\vec{\\omega}$)."
+      ],
+      "finalAnswer": "$$L = I\\omega \\quad (\\vec{L} = I\\vec{\\omega})$$",
+      "boardTip": "Define $I$ (moment of inertia about the axis) and $\\omega$ (angular velocity).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "b",
+        "page": 46,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q111",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is $\\frac{MR^2}{2}$ ($M$ is the mass of the disc and $R$ is radius), determine its moment of inertia about a diameter and about a tangent.</p>",
+      "steps": [
+        "<strong>About a diameter:</strong> By the perpendicular axes theorem ($I_z = I_x + I_y$) with $I_x = I_y = I_d$ and $I_z = \\frac{MR^2}{2}$, we get $2I_d = \\frac{MR^2}{2} \\implies I_d = \\frac{MR^2}{4}$.",
+        "<strong>About a tangent in the plane of the disc (parallel to a diameter):</strong> By the parallel axes theorem with $d = R$, $$I_{\\text{tan, in-plane}} = I_d + MR^2 = \\frac{MR^2}{4} + MR^2 = \\frac{5}{4}MR^2.$$",
+        "<em>(Note: About a tangent perpendicular to the plane of the disc, parallel to $I_z$: $I_{\\text{tan, perp}} = I_z + MR^2 = \\frac{MR^2}{2} + MR^2 = \\frac{3}{2}MR^2$.)</em>"
+      ],
+      "finalAnswer": "<p>About a diameter: $I_d = \\frac{MR^2}{4}$; about a tangent in the plane (parallel to a diameter): $I_{\\text{tan}} = \\frac{5}{4}MR^2$ (or $\\frac{3}{2}MR^2$ if perpendicular to the plane).</p>",
+      "boardTip": "Since 'about a tangent' does not specify its orientation, derive $\\frac{5}{4}MR^2$ (parallel to the diameter just found) and also state $\\frac{3}{2}MR^2$ for a tangent perpendicular to the plane.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "c",
+        "page": 46,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q112",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy $E$. Show that the kinetic energy of the body is $E\\left(1 + \\frac{K^2}{R^2}\\right)$, where $K$ is the radius of gyration and $R$ is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc.</p>",
+      "steps": [
+        "Given translational kinetic energy $E = \\frac{1}{2}Mv^2$. For rolling without slipping, $\\omega = \\frac{v}{R}$ and $I = MK^2$.",
+        "Total kinetic energy: $$K_{\\text{total}} = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2 = \\frac{1}{2}Mv^2 + \\frac{1}{2}(MK^2)\\frac{v^2}{R^2} = \\frac{1}{2}Mv^2\\left(1 + \\frac{K^2}{R^2}\\right) = E\\left(1 + \\frac{K^2}{R^2}\\right).$$",
+        "For a circular disc rolling about its central perpendicular axis, $I = \\frac{1}{2}MR^2 = MK^2 \\implies \\frac{K^2}{R^2} = \\frac{1}{2}$.",
+        "Substituting $\\frac{K^2}{R^2} = \\frac{1}{2}$ gives $K_{\\text{total, disc}} = E\\left(1 + \\frac{1}{2}\\right) = \\frac{3}{2}E$."
+      ],
+      "finalAnswer": "<p>$K_{\\text{total}} = E\\left(1 + \\frac{K^2}{R^2}\\right)$; for a circular disc, $K_{\\text{total}} = \\frac{3}{2}E$.</p>",
+      "boardTip": "Remember to answer the second sentence ('find the total kinetic energy of a circular disc') by substituting $K^2/R^2 = \\frac{1}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "a",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q113",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A wheel of mass $1000\\ \\mathrm{kg}$ and radius $1\\ \\mathrm{m}$ is rotating at the rate of $420\\ \\mathrm{r.p.m.}$ What is the constant torque required to stop the wheel in $14$ rotations, assuming the mass to be concentrated at the rim of the wheel?</p>",
+      "steps": [
+        "Mass at the rim means the wheel behaves as a ring: $I = MR^2 = 1000 \\times (1)^2 = 1000\\ \\mathrm{kg\\,m}^2$.",
+        "Initial frequency $f = \\frac{420}{60} = 7\\ \\mathrm{rev\\,s}^{-1}$, so initial angular speed $\\omega_0 = 2\\pi f = 14\\pi\\ \\mathrm{rad\\,s}^{-1}$, and final angular speed $\\omega = 0$.",
+        "Angular displacement in $14$ rotations: $\\theta = 14 \\times 2\\pi = 28\\pi\\ \\mathrm{rad}$.",
+        "From $\\omega^2 = \\omega_0^2 - 2\\alpha\\theta$, the magnitude of angular deceleration is $$\\alpha = \\frac{\\omega_0^2}{2\\theta} = \\frac{(14\\pi)^2}{2(28\\pi)} = \\frac{196\\pi^2}{56\\pi} = \\frac{7\\pi}{2}\\ \\mathrm{rad\\,s}^{-2} \\approx 11.0\\ \\mathrm{rad\\,s}^{-2}.$$",
+        "Required retarding torque: $$\\tau = I\\alpha = 1000 \\times \\frac{7\\pi}{2} = 3500\\pi\\ \\mathrm{N\\,m} \\approx 1.10 \\times 10^4\\ \\mathrm{N\\,m}\\ (\\text{exactly } 11000\\ \\mathrm{N\\,m}\\ \\text{using }\\pi = \\frac{22}{7}).$$"
+      ],
+      "finalAnswer": "<p>$\\tau = 3500\\pi\\ \\mathrm{N\\,m} \\approx 1.10 \\times 10^4\\ \\mathrm{N\\,m}$ ($11000\\ \\mathrm{N\\,m}$ with $\\pi = \\frac{22}{7}$).</p>",
+      "boardTip": "Work-energy theorem ($\\tau\\theta = \\frac{1}{2}I\\omega_0^2$) gives the exact same result; taking $\\pi = \\frac{22}{7}$ simplifies $\\frac{7\\pi}{2} = 11\\ \\mathrm{rad\\,s}^{-2}$ cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "b",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q114",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is $\\frac{MR^2}{4}$, where $M$ is the mass and $R$ is the radius of the disc. There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem.</p>",
+      "steps": [
+        "The theorem required is the <strong>theorem of parallel axes</strong>.",
+        "<strong>Statement:</strong> The moment of inertia of a body about any axis is equal to the sum of its moment of inertia about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes ($I = I_{\\text{cm}} + Md^2$)."
+      ],
+      "finalAnswer": "<p>Theorem of parallel axes: $I = I_{\\text{cm}} + Md^2$.</p>",
+      "boardTip": "Name the theorem and give its full verbal statement along with $I = I_{\\text{cm}} + Md^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "a",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q115",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc.</p>",
+      "steps": [
+        "A tangential axis in the plane of the disc is parallel to a diameter ($I_{\\text{cm}} = \\frac{MR^2}{4}$) at a perpendicular distance $d = R$.",
+        "Applying the parallel axes theorem ($I = I_{\\text{cm}} + Md^2$): $$I_{\\text{tangent}} = \\frac{MR^2}{4} + MR^2 = \\frac{5}{4}MR^2.$$"
+      ],
+      "finalAnswer": "$$I_{\\text{tangent}} = \\frac{5}{4}MR^2$$",
+      "boardTip": "Check the phrase 'in the plane of the disc': it is parallel to a diameter ($I_{\\text{cm}} = \\frac{1}{4}MR^2$), giving $\\frac{5}{4}MR^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "b",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q116",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>A circular disc of mass $0.15\\ \\mathrm{kg}$ and radius $0.1\\ \\mathrm{m}$ makes $120$ revolutions in one minute about its own axis. Calculate its angular momentum.</p>",
+      "steps": [
+        "Moment of inertia of the disc about its own symmetry axis: $$I = \\frac{1}{2}MR^2 = \\frac{1}{2} \\times 0.15 \\times (0.1)^2 = 7.5 \\times 10^{-4}\\ \\mathrm{kg\\,m}^2.$$",
+        "Frequency $f = \\frac{120}{60} = 2\\ \\mathrm{rev\\,s}^{-1}$, so angular speed $\\omega = 2\\pi f = 4\\pi\\ \\mathrm{rad\\,s}^{-1} \\approx 12.57\\ \\mathrm{rad\\,s}^{-1}$.",
+        "Angular momentum: $$L = I\\omega = (7.5 \\times 10^{-4}) \\times 4\\pi = 3\\pi \\times 10^{-3}\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1} \\approx 9.42 \\times 10^{-3}\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}.$$"
+      ],
+      "finalAnswer": "$$L = 3\\pi \\times 10^{-3}\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1} \\approx 9.42 \\times 10^{-3}\\ \\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}$$",
+      "boardTip": "Convert $120\\ \\mathrm{rev\\,min}^{-1}$ to $2\\ \\mathrm{Hz}$ before computing $\\omega = 2\\pi f$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "c",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q117",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>In a hammer throw event, a solid sphere of mass $16\\ \\mathrm{kg}$ is tied to a light $50\\ \\mathrm{cm}$ long chain. A sportsman gives to it a constant moment of $30\\ \\mathrm{N\\,m}$ for $10$ seconds and then throws the sphere. Consider the sphere as a point mass. Find the moment of inertia about the axis of rotation.</p>",
+      "steps": [
+        "Treating the sphere as a point mass $m = 16\\ \\mathrm{kg}$ at radial distance $r = 50\\ \\mathrm{cm} = 0.5\\ \\mathrm{m}$ from the axis of rotation:",
+        "$$I = mr^2 = 16 \\times (0.5)^2 = 16 \\times 0.25 = 4\\ \\mathrm{kg\\,m}^2.$$"
+      ],
+      "finalAnswer": "$$I = 4\\ \\mathrm{kg\\,m}^2$$",
+      "boardTip": "Convert $50\\ \\mathrm{cm} = 0.5\\ \\mathrm{m}$ and remember to square $r$ in $I = mr^2$ ($0.5^2 = 0.25$, giving $4\\ \\mathrm{kg\\,m}^2$, not $8$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "a",
+        "page": 46,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q118",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch06-t03"
+      ],
+      "question": "<p>If '$L$' is the angular momentum and '$T$' is the torque, show that $T = \\frac{dL}{dt}$.</p>",
+      "steps": [
+        "For a particle with linear momentum $\\vec{p} = m\\vec{v}$ at position $\\vec{r}$, angular momentum is $\\vec{L} = \\vec{r} \\times \\vec{p}$.",
+        "Differentiating with respect to time $t$: $$\\frac{d\\vec{L}}{dt} = \\frac{d\\vec{r}}{dt} \\times \\vec{p} + \\vec{r} \\times \\frac{d\\vec{p}}{dt} = \\vec{v} \\times (m\\vec{v}) + \\vec{r} \\times \\vec{F}.$$",
+        "Since $\\vec{v} \\times \\vec{v} = 0$ and $\\vec{r} \\times \\vec{F} = \\vec{T}$ (torque $\\vec{\\tau}$), we obtain $\\vec{T} = \\frac{d\\vec{L}}{dt}$, or in magnitude $T = \\frac{dL}{dt}$."
+      ],
+      "finalAnswer": "$$T = \\frac{dL}{dt}$$",
+      "boardTip": "Use the question's symbol $T$ for torque while explaining clearly that $T = |\\vec{\\tau}|$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "b",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q119",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Write an example for the motion in which an angular momentum remains constant.</p>",
+      "steps": [
+        "When a planet orbits the Sun, the gravitational force is directed toward the Sun ($\\vec{r}$ and $\\vec{F}$ are antiparallel), so external torque is zero and angular momentum remains constant.",
+        "Equivalently, a spinning ice skater or ballet dancer pulling her arms in conserves angular momentum."
+      ],
+      "finalAnswer": "<p>Motion of a planet around the Sun (or a spinning ice skater pulling her arms inward).</p>",
+      "boardTip": "Any situation with zero net external torque ($\\vec{\\tau}_{\\text{ext}} = 0$) works.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "c",
+        "page": 46,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q120",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch06-t02"
+      ],
+      "question": "<p>Remya stands at the centre of a turn-table with her two arms outstretched. The table rotates with an angular speed of $40$ revolutions/minute. What will happen to the moment of inertia if she folds her hands back?</p>",
+      "steps": [
+        "Folding her hands back brings the mass of her arms closer to the vertical axis of rotation (reducing their perpendicular distances $r_i$).",
+        "Since $I = \\sum m_i r_i^2$, her moment of inertia <strong>decreases</strong>."
+      ],
+      "finalAnswer": "<p>Her moment of inertia decreases.</p>",
+      "boardTip": "Keep $I = \\sum m_i r_i^2$ in mind: arms closer to the axis $\\implies$ smaller $r_i \\implies$ smaller $I$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 36,
+        "part": "a",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q121",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch06-t10"
+      ],
+      "question": "<p>If the angular speed is increased to $100$ revolutions/minute, what will be the new moment of inertia?</p>",
+      "steps": [
+        "Since no external torque acts on the Remya–turntable system, angular momentum is conserved: $I_1 \\omega_1 = I_2 \\omega_2$.",
+        "Given $f_1 = 40\\ \\mathrm{rpm}$ and $f_2 = 100\\ \\mathrm{rpm}$ (and $\\omega = 2\\pi f$): $$I_1 (40) = I_2 (100) \\implies I_2 = \\frac{40}{100}I_1 = 0.4\\,I_1\\ \\left(\\text{or }\\frac{2}{5}I_1\\right).$$"
+      ],
+      "finalAnswer": "$$I_2 = 0.4\\,I_1 = \\frac{2}{5}I_1$$",
+      "boardTip": "The $2\\pi/60$ conversion factor cancels on both sides of $I_1\\omega_1 = I_2\\omega_2$, so you can plug $\\mathrm{rpm}$ values directly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 36,
+        "part": "b",
+        "page": 46,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q122",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch06-t05"
+      ],
+      "question": "<p>Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.</p>",
+      "steps": [
+        "For a rigid system rotating about a fixed axis, rotational kinetic energy is $K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$.",
+        "Here $I$ is the moment of inertia of the system about the axis of rotation ($\\mathrm{kg\\,m}^2$), and $\\omega$ is its angular velocity ($\\mathrm{rad\\,s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>$K_{\\text{rot}} = \\frac{1}{2}I\\omega^2$, where $I$ is the moment of inertia about the axis of rotation and $\\omega$ is the angular velocity.</p>",
+      "boardTip": "Explain every symbol ($I$ and $\\omega$) clearly — never leave bare letters unexplained when 'explain the terms' is asked.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 36,
+        "part": "c",
+        "page": 46,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q123",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take $M$ as the mass of the scale.</p>",
+      "steps": [
+        "A thin metre scale is a uniform thin rod of mass $M$ and length $L = 1\\ \\mathrm{m}$.",
+        "The moment of inertia of a thin rod of mass $M$ and length $L$ about a perpendicular axis through its centre is $I_{\\text{rod}} = \\frac{ML^2}{12}$.",
+        "Substituting $L = 1\\ \\mathrm{m}$ for a metre scale gives $I_{\\text{scale}} = \\frac{M(1)^2}{12} = \\frac{M}{12}\\ \\mathrm{kg\\,m}^2$."
+      ],
+      "finalAnswer": "$$I_{\\text{scale}} = \\frac{ML^2}{12} = \\frac{M}{12}\\ \\mathrm{kg\\,m}^2\\quad (L = 1\\ \\mathrm{m})$$",
+      "boardTip": "State the general rod formula $\\frac{ML^2}{12}$ and then substitute $L = 1\\ \\mathrm{m}$ for a metre scale.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 37,
+        "part": "a",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q124",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>Find the moment of inertia of a thin circular disc of mass $m$ and radius $R$ about one of its diameters.</p>",
+      "steps": [
+        "About the central axis perpendicular to the disc, $I_z = \\frac{1}{2}mR^2$.",
+        "By symmetry, the moments of inertia about two perpendicular diameters in the plane of the disc are equal: $I_x = I_y = I_d$.",
+        "By the perpendicular axes theorem ($I_z = I_x + I_y$), $\\frac{1}{2}mR^2 = 2I_d \\implies I_d = \\frac{1}{4}mR^2$."
+      ],
+      "finalAnswer": "$$I_d = \\frac{1}{4}mR^2$$",
+      "boardTip": "Use lowercase $m$ as given in this sub-question.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 37,
+        "part": "b",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q125",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure, what will be the moment of inertia of the system?</p>",
+      "steps": [
+        "From the figure, each disc is mounted perpendicular to the metre scale at its end ($d = \\frac{L}{2} = 0.5\\ \\mathrm{m}$ from the central rotation axis), so the central axis is parallel to a diameter of each disc.",
+        "By the parallel axes theorem, the moment of inertia of each disc about the central axis is $$I_{\\text{disc}} = I_d + m\\left(\\frac{L}{2}\\right)^2 = \\frac{1}{4}mR^2 + \\frac{1}{4}mL^2.$$",
+        "Adding the metre scale ($I_{\\text{scale}} = \\frac{1}{12}ML^2$) and both identical discs: $$I_{\\text{system}} = \\frac{ML^2}{12} + 2\\left(\\frac{1}{4}mR^2 + \\frac{1}{4}mL^2\\right) = \\frac{ML^2}{12} + \\frac{1}{2}mR^2 + \\frac{1}{2}mL^2.$$",
+        "With $L = 1\\ \\mathrm{m}$ for the metre scale: $I_{\\text{system}} = \\frac{M}{12} + \\frac{m}{2}(R^2 + 1)\\ \\mathrm{kg\\,m}^2$."
+      ],
+      "finalAnswer": "$$I_{\\text{system}} = \\frac{ML^2}{12} + \\frac{1}{2}mR^2 + \\frac{1}{2}mL^2 = \\frac{M}{12} + \\frac{m}{2}(R^2 + 1)\\ \\mathrm{kg\\,m}^2$$",
+      "boardTip": "Notice how the discs are oriented in the diagram: the rotation axis is parallel to a *diameter* ($I_d = \\frac{1}{4}mR^2$) of each disc, shifted by $d = L/2 = 0.5\\ \\mathrm{m}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch06-imp2009-q37c-dumbbell.png",
+          "alt": "Two circular discs fixed at opposite ends of a metre scale rotating about a perpendicular axis through its midpoint.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 37,
+        "part": "c",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q126",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch06-t01"
+      ],
+      "question": "<p>Explain the term radius of gyration of a body.</p>",
+      "steps": [
+        "The radius of gyration $K$ of a body about a given axis is the perpendicular distance from the axis to a point where the entire mass $M$ of the body can be imagined to be concentrated so that the moment of inertia remains unchanged.",
+        "Thus $I = MK^2$, or $K = \\sqrt{\\frac{I}{M}}$ (unit: $\\mathrm{m}$)."
+      ],
+      "finalAnswer": "<p>Radius of gyration $K = \\sqrt{\\frac{I}{M}}$ is the effective distance from the axis at which the body's entire mass would give the same moment of inertia $I = MK^2$.</p>",
+      "boardTip": "State both the definition and $K = \\sqrt{I/M}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 38,
+        "part": "a",
+        "page": 47,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q127",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>If the acceleration of a rolling body through an inclined plane is given by $a = \\frac{g\\sin\\theta}{1 + K^2/R^2}$, find the acceleration of a sphere of mass $M$ and radius $R$. $K$ is the radius of gyration.</p>",
+      "steps": [
+        "For a solid sphere about a diameter, $I = \\frac{2}{5}MR^2 = MK^2$, so $\\frac{K^2}{R^2} = \\frac{2}{5}$.",
+        "Substituting into the rolling acceleration formula: $$a_{\\text{sphere}} = \\frac{g\\sin\\theta}{1 + \\frac{2}{5}} = \\frac{g\\sin\\theta}{\\frac{7}{5}} = \\frac{5}{7}g\\sin\\theta.$$"
+      ],
+      "finalAnswer": "$$a_{\\text{sphere}} = \\frac{5}{7}g\\sin\\theta$$",
+      "boardTip": "Find $K^2/R^2$ directly from the coefficient of $MR^2$ in $I$: for a solid sphere it is $\\frac{2}{5}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 38,
+        "part": "b",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q128",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>Using the above equation find the acceleration of a disc of radius $R$ and mass $M$. If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.</p>",
+      "steps": [
+        "For a circular disc about its central perpendicular axis, $I = \\frac{1}{2}MR^2 = MK^2 \\implies \\frac{K^2}{R^2} = \\frac{1}{2}$.",
+        "Substituting into $a = \\frac{g\\sin\\theta}{1 + K^2/R^2}$: $$a_{\\text{disc}} = \\frac{g\\sin\\theta}{1 + \\frac{1}{2}} = \\frac{2}{3}g\\sin\\theta.$$",
+        "Comparing accelerations: $a_{\\text{sphere}} = \\frac{5}{7}g\\sin\\theta \\approx 0.714\\,g\\sin\\theta$ and $a_{\\text{disc}} = \\frac{2}{3}g\\sin\\theta \\approx 0.667\\,g\\sin\\theta$.",
+        "Since $a_{\\text{sphere}} > a_{\\text{disc}}$ (smaller $K^2/R^2$), the <strong>solid sphere</strong> reaches the bottom first."
+      ],
+      "finalAnswer": "<p>$a_{\\text{disc}} = \\frac{2}{3}g\\sin\\theta$; the <strong>solid sphere</strong> reaches the bottom first because it has greater acceleration ($\\frac{5}{7}g\\sin\\theta > \\frac{2}{3}g\\sin\\theta$, smaller $K^2/R^2$).</p>",
+      "boardTip": "Compare $\\frac{5}{7} = \\frac{15}{21}$ with $\\frac{2}{3} = \\frac{14}{21}$ to prove clearly which acceleration is greater.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 38,
+        "part": "c",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q129",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipping from the same height, starting from rest. Which will reach the bottom first?</p>",
+      "steps": [
+        "The linear acceleration of a rolling body down an incline of angle $\\theta$ is $a = \\frac{g\\sin\\theta}{1 + K^2/R^2}$.",
+        "Values of $K^2/R^2$: solid sphere $= \\frac{2}{5} = 0.40$, circular disc $= \\frac{1}{2} = 0.50$, ring $= 1$.",
+        "Hence $a_{\\text{sphere}} = \\frac{5}{7}g\\sin\\theta > a_{\\text{disc}} = \\frac{2}{3}g\\sin\\theta > a_{\\text{ring}} = \\frac{1}{2}g\\sin\\theta$. The <strong>solid sphere</strong> reaches the bottom first."
+      ],
+      "finalAnswer": "<p>The <strong>solid sphere</strong> reaches the bottom first (smallest $K^2/R^2 = \\frac{2}{5}$, hence greatest rolling acceleration $\\frac{5}{7}g\\sin\\theta$).</p>",
+      "boardTip": "Order of arrival down an incline from rest: solid sphere first, then disc, then ring last.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 39,
+        "part": "a",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch06-q130",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch06-t06"
+      ],
+      "question": "<p>The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is $\\frac{MR^2}{2}$. Find its moment of inertia about an axis passing through its edge and parallel to its diameter.</p>",
+      "steps": [
+        "First find the moment of inertia about a diameter using the perpendicular axes theorem ($I_z = I_x + I_y$): $\\frac{MR^2}{2} = 2I_d \\implies I_d = \\frac{MR^2}{4}$.",
+        "An axis passing through the edge of the disc and parallel to a diameter lies in the plane of the disc at perpendicular distance $d = R$ from the diameter.",
+        "By the parallel axes theorem: $$I_{\\text{edge}} = I_d + MR^2 = \\frac{MR^2}{4} + MR^2 = \\frac{5}{4}MR^2.$$"
+      ],
+      "finalAnswer": "$$I_{\\text{edge}} = \\frac{5}{4}MR^2$$",
+      "boardTip": "This is a two-theorem problem: perpendicular axes theorem first ($\\frac{1}{2}MR^2 \\to \\frac{1}{4}MR^2$), then parallel axes theorem ($\\frac{1}{4}MR^2 + MR^2 = \\frac{5}{4}MR^2$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 39,
+        "part": "b",
+        "page": 47,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch06-q131",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch06-t08"
+      ],
+      "question": "<p>A ring of radius $2\\ \\mathrm{m}$ weighs $100\\ \\mathrm{kg}$. It rolls along a horizontal floor so that its centre of mass has a speed of $20\\ \\mathrm{cm\\,s}^{-1}$. What is its total kinetic energy?</p>",
+      "steps": [
+        "Given: mass $M = 100\\ \\mathrm{kg}$, radius $R = 2\\ \\mathrm{m}$, speed of centre of mass $v = 20\\ \\mathrm{cm\\,s}^{-1} = 0.2\\ \\mathrm{m\\,s}^{-1}$.",
+        "For a ring rolling without slipping, $I = MR^2$ and $\\omega = \\frac{v}{R}$: $$K_{\\text{total}} = \\frac{1}{2}Mv^2 + \\frac{1}{2}I\\omega^2 = \\frac{1}{2}Mv^2 + \\frac{1}{2}(MR^2)\\frac{v^2}{R^2} = Mv^2.$$",
+        "Substituting $M = 100\\ \\mathrm{kg}$ and $v = 0.2\\ \\mathrm{m\\,s}^{-1}$: $$K_{\\text{total}} = 100 \\times (0.2)^2 = 100 \\times 0.04 = 4\\ \\mathrm{J}.$$"
+      ],
+      "finalAnswer": "$$K_{\\text{total}} = 4\\ \\mathrm{J}$$",
+      "boardTip": "Convert $20\\ \\mathrm{cm\\,s}^{-1} = 0.2\\ \\mathrm{m\\,s}^{-1}$ first; notice $R = 2\\ \\mathrm{m}$ cancels out of $K_{\\text{total}} = Mv^2$ for a ring.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 39,
+        "part": "c",
+        "page": 47,
+        "keyStatus": "authored"
+      }
+    }
+  ]
+}

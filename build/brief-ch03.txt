@@ -1,0 +1,79 @@
+﻿=== CH 3: 7 topics, 15 raw questions ===
+
+-- TOPICS --
+ch03-t01 | HIGH   | marks 1–3   | years [2019, 2020, 2022, 2023, 2025]
+    Projectile motion: shape of path; derive maximum height, time of flight and horizontal range; angle for maximum range.
+ch03-t02 | MEDIUM | marks 3     | years [2018, 2020, 2022]
+    Derive the expression for centripetal acceleration in uniform circular motion.
+ch03-t03 | MEDIUM | marks 1–2   | years [2018, 2022]
+    Vectors: angle between two vectors / magnitude of the resultant (parallelogram law).
+ch03-t04 | MEDIUM | marks 1–2   | years [2023, 2025]
+    What is a null (zero) vector? Give its properties.
+ch03-t05 | SINGLE | marks 1     | years [2025]
+    True or false: The magnitude of displacement is either less or equal to the path length of an object between two points.
+ch03-t06 | NUMERICAL | marks 2     | years [2022, 2023, 2025]
+    Projectile motion: shape of path; derive maximum height, time of flight and horizontal range; angle for maximum range.
+ch03-t07 | NUMERICAL | marks 1–2   | years [2018]
+    An insect trapped in a circular groove of radius 12 cm completes 7 revolutions in 100 s. What is the linear speed of the motion?
+
+-- RAW QUESTIONS --
+#1 [March 2021] page 11
+  Q: Momentum is a _______ quantity. (vector/scalar) (1) (MARCH 2021)
+  A: Ans: Vector
+
+#2 [March 2021] page 11
+  Q: Two vectors A and B are given below. (2) Redraw the figure and show the vector sum using parallelogram method. (MARCH 2021)
+  A: Ans: From figure , R⃗⃗ = 𝑂𝐴⃗⃗⃗⃗⃗ + 𝑂𝐵⃗⃗⃗⃗⃗ 𝐶𝑜𝑠𝜃= 𝐴𝐷 𝐴𝐶= 𝐴𝐷 𝐵 𝑜𝑟𝐴𝐷= 𝐵 𝑐𝑜𝑠𝜃 Sinθ = CD AC = CD B 𝑜𝑟 𝐶𝐷= 𝐵 𝑆𝑖𝑛𝜃 Applying Pythegorus theorem, Magnitude of resultant | 𝑅| = √𝑂𝐷2 + 𝐶𝐷2 = √(𝑂𝐴+ 𝐴𝐷)2 + 𝐷𝐶2 = √(𝐴+ 𝐵𝐶𝑜𝑠𝜃)2 + (𝐵𝑠𝑖𝑛𝜃2) = √𝐴2 + 𝐵2 cos2 𝜃+ 2𝐴𝐵𝑐𝑜𝑠𝜃+ 𝐵2 sin2𝜃 = √𝐴2 + 𝐵2 + 2𝐴𝐵 𝑐𝑜𝑠𝜃 Direction, ie the angle between horizontal and resultant 𝑡𝑎𝑛𝛼= 𝐶𝐷 𝑂𝐷= 𝐵𝑠𝑖𝑛𝜃 𝐴+ 𝐵 𝑐𝑜𝑠𝜃 𝛼= tan−1 ( 𝐵𝑠𝑖𝑛𝜃 𝐴+ 𝐵 𝑐𝑜𝑠𝜃)
+
+#3 [March 2021] page 11
+  Q: What are the conditions for equality of two vectors ? (1) (MARCH 2021)\
+  A: Ans: Both magnitude and direction must be same
+
+#4 [March 2022] page 11
+  Q: |𝐴 + 𝐵⃗ | = |𝐴 −𝐵⃗ |, then the angle between 𝐴 𝑎𝑛𝑑 𝐵⃗ ? (1) (MARCH 2022)
+  A: Ans: 900
+
+#5 [] page 11
+  Q: A javeline is projected at an angle of 300 with an initial velocity of 5 𝑚𝑠−1 from the ground. What are its velocity and acceleration at highest point ? (2)
+  A: Ans:Vertical velocity will be zero. There it will have only horizontal velocity Horizontal Velocity ,𝑣ℎ= 𝑢cos 𝜃= 5 × cos 300 = 5 × √3 2 = 4.33𝑚𝑠−1
+
+#6 [] page 11
+  Q: A projectile is projected with a velocity v0 making an angle 𝜃 with the horizontal. Find the expression for (i) maximum height (ii) time of flight (IMP 2022)
+  A: Ans: (i) Vertical velocity when object reaches max height=0 Initial Vertical velocity =𝑢 𝑠𝑖𝑛𝜃 Vertical acceleration=−𝑔 We have velocity- position relation, 𝑣2 = 𝑢2 + 2𝑎𝑠 Or, 0 = (𝑢𝑠𝑖𝑛𝜃)2 −2𝑔𝐻 Or , 𝐻= 𝑢2 sin2𝜃 2𝑔 (ii) Displacement when the projectile re-touches the ground 𝑠= 0 Initial vertical velocity 𝑣= 𝑢𝑠𝑖𝑛𝜃 Acceleration 𝑎= −𝑔 We have P-T relation 𝑠= 𝑢𝑡+ 1 2 𝑎𝑡2 𝑂𝑟, 0 = 𝑢 𝑠𝑖𝑛𝜃. 𝑡 −1 2 𝑔𝑡2 𝑜𝑟 𝑇= 2𝑢𝑠𝑖𝑛𝜃 𝑔
+
+#7 [] page 12
+  Q: (a What is meant by uniform circular motion ? (2) (b) Derive the expression for centripetal acceleration (3)
+  A: Ans: (a) .If a body travelling in a circular path travels equal distances in equal intervals of time then it is said to be executing uniform circular motion. Or, the radius vector sweeps equal angle in equal interval of time. (b) From figure, |Δ𝑣| 𝑣 = |Δ𝑟| 𝑟 |Δ𝑉| = |Δ𝑟| 𝑟 . 𝑣 Dividing Bothe sides by Δt |Δ𝑣| Δ𝑡= |Δ𝑟| Δ𝑡 𝑟 𝑣 or, a = v r . 𝑣= 𝑣2 𝑟
+
+#8 [] page 12
+  Q: Obtain an expression for centripetal acceleration of a body in uniform circular motion.( 3)
+  A: Ans: Ref Q 7
+
+#9 [March 2023] page 12
+  Q: What is a null (zero) vector ? Give any two properties. (2) (MARCH 2023)
+  A: Ans: Any vector with an arbitrary direction and zero magnitude . Whne it is added to a vector , nothing happens to that vector. Its magnitude is always zero.
+
+#10 [March 2023] page 12
+  Q: A boy throws a cricket ball with velocity u at an angle 𝜃 with the horizontal. (a) What is the trajectory of the ball ? (1) (b) Deduce an expression for maximum height reached by the ball. (2) (c) If the boy can throw the ball to a maximum height ‘h’, what is the maximum horizontal distance to which he can throw ? (2) (MARCH 2023)
+  A: Ans: a). A Parabola b).Refer 1.i c. maximum height he can throw ℎ= 𝑢2 2𝑔 𝜃= 900 𝑜𝑟, 𝑣2 = 2𝑔ℎ Maximum Range 𝑅= 𝑣2𝑠𝑖𝑛2𝜃 𝑔 = (𝑣2) 𝑔= 2𝑔ℎ 𝑔= 2ℎ
+
+#11 [] page 12
+  Q: The parallelogram law is used to find the resultant of two vectors. Find the magnitude of resultant of two vectors in terms of their magnitudes and angle between them. (3) (IMP 2023)
+  A: Ans: Refer 1
+
+#12 [] page 12
+  Q: When a body is projected into air with certain initial velocity making an angle ‘Q’ with the horizontal, it will travel in a parabolic path : (a) What is the horizontal and vertical component of velocity at the highest point ? (1) (b) Derive expressions for Time of flight and Maximum height. (4) (IMP 2023)
+  A: Ans:𝒂. 𝒗𝒉= 𝒖 𝒄𝒐𝒔𝜽, 𝒗𝒗= 𝒐 b. Refer 6
+
+#13 [March 2024] page 13
+  Q: State and explain parallelogram law of vector addition. (3) (MARCH 2024)
+  A: Ans: a).If two forces acting simultaneously on a particle are represented in magnitude and direction by two adjacent sides of a parallelogram, their resultant is represented in magnitude and direction by the diagonal of the parallelogram passing through the common point. b. R=√𝐴2 + 𝐵2 + 2𝐴𝐵 𝑐𝑜𝑠𝜃
+
+#14 [March 2024] page 13
+  Q: Figure shows the path of a projectile motion of a body. (MARCH 2024) (a) Derive the expression for maximum height attained by the body. (2) (b) A ball is thrown at a speed of 28 𝑚𝑠−1 in a direction 30º from the horizontal range. Calculate its horizontal range. (2) (c) At what angle of projection is the horizontal range maximum ? (2)
+  A: Ans: a). Refer 6 b). = 𝑣2𝑠𝑖𝑛2𝜃 𝑔 = 282 × ( sin (2×30) 𝑔 ) = 28 × 28 × √3 2 × 1 9.8 = 69.28 𝑚
+
+#15 [March 2025] page 13
+  Q: It was Galileo who stated the independency of vertical and horizontal components of projectile motion. (MARCH 2025) a. Write down the horizontal and vertical components of projectile motion. (1) b. Derive an expression for maximum height reached by a projectile (2) c. A cricket ball is thrown at a speed of 28𝑚𝑠−1 in a direction 300above the horizontal. Calculate the maximum height. (2)
+  A: Ans: a). 𝒗𝒉= 𝒖 𝒄𝒐𝒔𝜽, 𝒗𝒗= 𝒖 𝒔𝒊𝒏𝜽 b). Refer 6 c). Maximum Height 𝐻= 𝑢2 sin2𝜃 2𝑔 = 282 × sin2 30 × 1 2×9.8 = 10 𝑚
+

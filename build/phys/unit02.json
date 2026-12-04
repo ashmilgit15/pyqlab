@@ -1,0 +1,4006 @@
+{
+  "unit": 2,
+  "title": "Motion in a Straight Line",
+  "counts": {
+    "aneesh": 36,
+    "aneeshPhysicalWorld": 0,
+    "saju": 22,
+    "sajuUnmatchedInAneesh": 0,
+    "kamilPyq": 19,
+    "kamilExtra": 6,
+    "aptKozhikode": 19,
+    "hspta": 62,
+    "aptNumerical": 12,
+    "march2021_2024": 9
+  },
+  "pageRanges": {
+    "aneesh": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+    ],
+    "saju": [
+      4,
+      5,
+      6,
+      7
+    ],
+    "kamilPdf": "08_kamil_ch02.pdf",
+    "kamilPyqStartPage": 5,
+    "aptKozhikode": [
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "hspta": [
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "aptNumerical": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u02-ch03-q1",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define uniform motion.",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "Draw the velocity - time graph of an uniformly accelerated motion.",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "Using the graph obtain the equation x = vt + 1 2 at 2 .",
+          "page": 9
+        }
+      ],
+      "text": "(a) Define uniform motion. (b) Draw the velocity - time graph of an uniformly accelerated motion. (c) Using the graph obtain the equation x = vt + 1 2 at 2 .",
+      "solutionHint": {
+        "id": "hspta-u02-040",
+        "score": 0.606
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q2",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The slope of the position-time graph of uniform motion gives (a) acceleration (b) velocity (c) displacement (d) force",
+      "solutionHint": {
+        "id": "hspta-u02-011",
+        "score": 0.732
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q3",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1+1.5+1.5"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the magnitude of initial velocity of the ball ?",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "Calculate the distance travelled by the ball during 20 s, from the graph.",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "Calculate the acceleration of the ball from the graph.",
+          "page": 9
+        }
+      ],
+      "text": "Velocity-time graph of a ball thrown vertically upwards with an initial velocity is shown in figure. (a) What is the magnitude of initial velocity of the ball ? (b) Calculate the distance travelled by the ball during 20 s, from the graph. (c) Calculate the acceleration of the ball from the graph.",
+      "solutionHint": {
+        "id": "hspta-u02-049",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q4",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Four pairs of initial and final positions of a body along an x axis are given. Which pair gives a positive displacement of the body ? (a) -10 m, +15 m (b) -5 m, -12 m (c) 2 m, -5 m (d) 2 m, 1m",
+      "solutionHint": {
+        "id": "hspta-u02-013",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q5",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 9,
+      "pageEnd": 10,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which body has greater velocity?",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "Find the ratio of velocities of A and B.",
+          "page": 10
+        }
+      ],
+      "text": "The position - time graph of two objects A and B are shown below. (a) Which body has greater velocity? (b) Find the ratio of velocities of A and B.",
+      "solutionHint": {
+        "id": "hspta-u02-042",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q6",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The area under this graph gives......",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "Derive the relation x = v 0 t+1 2 at2 using the above graph.",
+          "page": 10
+        }
+      ],
+      "text": "The velocity - time graph of an object is given below. (a) The area under this graph gives...... (b) Derive the relation x = v 0 t+1 2 at2 using the above graph.",
+      "solutionHint": {
+        "id": "apt-u02-q03",
+        "score": 0.66
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q7",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the velocity - time graph of free fall.",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "A ball is thrown vertically upwards with a velocity of 20 ms -1 from the top of a building. The height of the point from where the ball is thrown is 25.0 m from the ground.",
+          "page": 10
+        },
+        {
+          "label": "i",
+          "text": "How high will the ball rise?",
+          "page": 10
+        },
+        {
+          "label": "ii",
+          "text": "How long will it be before the ball hits the ground?",
+          "page": 10
+        }
+      ],
+      "text": "Free fall is a uniformly accelerated motion. a) Draw the velocity - time graph of free fall. b) A ball is thrown vertically upwards with a velocity of 20 ms -1 from the top of a building. The height of the point from where the ball is thrown is 25.0 m from the ground. i) How high will the ball rise? ii) How long will it be before the ball hits the ground?",
+      "solutionHint": {
+        "id": "hspta-u02-061",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q8",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Position (r) - time (t) graphs of two objects A and B are shown below. At what time the objects meet?",
+      "solutionHint": {
+        "id": "hspta-u02-015",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q9",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A car travelling at a speed 54 km/hr is brought to rest in the 90s. Find the distance travelled by car before coming to rest.",
+      "solutionHint": {
+        "id": "hspta-u02-043",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q10",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the velocity of B with respect to A?",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "What is the velocity of the ground with respect to B?",
+          "page": 10
+        },
+        {
+          "label": "c",
+          "text": "What is the velocity of a monkey running on the roof of the train A against its motion (with a velocity of 5 m/s with respect to the train A) as observed by a man standing on the ground?",
+          "page": 10
+        }
+      ],
+      "text": "Two parallel rail tracks run north-south. Train A moves north with a speed of 15 m/s and train B moves south with a speed of 25 m/s. a. What is the velocity of B with respect to A? b. What is the velocity of the ground with respect to B? c. What is the velocity of a monkey running on the roof of the train A against its motion (with a velocity of 5 m/s with respect to the train A) as observed by a man standing on the ground?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q11",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Using a suitable velocity-time graph, derive the relation x =v 0 t + 1 2 at 2 .",
+      "solutionHint": {
+        "id": "apt-u02-q13",
+        "score": 0.565
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q12",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the velocity-time graph for a freely falling object.",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "Define uniform acceleration.",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "From the given figures, identify the figure which represents uniformly accelerated motion.",
+          "page": 11
+        }
+      ],
+      "text": "A body falling under the effect of gravity is said to be in free fall. a. Draw the velocity-time graph for a freely falling object. b. Define uniform acceleration. c. From the given figures, identify the figure which represents uniformly accelerated motion.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q13",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 11,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The position - time graph of an object in uniform motion is...........",
+          "page": 11
+        },
+        {
+          "label": "i",
+          "text": "a straight line parallel to the time axis.",
+          "page": 11
+        },
+        {
+          "label": "ii",
+          "text": "a straight line parallel to the position axis.",
+          "page": 11
+        },
+        {
+          "label": "iii",
+          "text": "a straight line inclined to the time axis.",
+          "page": 11
+        },
+        {
+          "label": "iv",
+          "text": "a parabola.",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "Derive the relation x =v 0 t + 1 2 at 2 . for uniformly accelerated motion with the help of velocity-time graph.",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "Which of the following statements is/are TRUE?",
+          "page": 11
+        },
+        {
+          "label": "i",
+          "text": "An object with constant velocity has always constant speed.",
+          "page": 11
+        },
+        {
+          "label": "ii",
+          "text": "An object with constant speed has always constant velocity.",
+          "page": 11
+        },
+        {
+          "label": "iii",
+          "text": "An object with zero velocity has always zero acceleration.",
+          "page": 11
+        },
+        {
+          "label": "iv",
+          "text": "An object with zero acceleration has always zero velocity",
+          "page": 11
+        }
+      ],
+      "text": "An object moving along a straight line covers equal distances in equal intervals of time, it is said to be in uniform motion along a straight line. a) The position - time graph of an object in uniform motion is........... i) a straight line parallel to the time axis. ii) a straight line parallel to the position axis. iii) a straight line inclined to the time axis. iv) a parabola. b) Derive the relation x =v 0 t + 1 2 at 2 . for uniformly accelerated motion with the help of velocity-time graph. c) Which of the following statements is/are TRUE? i) An object with constant velocity has always constant speed. ii) An object with constant speed has always constant velocity. iii) An object with zero velocity has always zero acceleration. iv) An object with zero acceleration has always zero velocity",
+      "solutionHint": {
+        "id": "hspta-u02-051",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q14",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Choose the correct alternative from the clues given at the end of the statement. \"Free fall is an example of........ accelerated motion\"(uniformly/non-uniformly)",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "The incomplete table shows the velocity (v) of a freely falling object in a time interval of 1s. (Take g=10m/s 2 ). Complete the table and draw the velocity time graph.",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "Area under velocity-time graph gives ........",
+          "page": 12
+        }
+      ],
+      "text": "An object released near the surface of the earth is said to be in free fall. (Neglect the air resistance) a. Choose the correct alternative from the clues given at the end of the statement. \"Free fall is an example of........ accelerated motion\"(uniformly/non-uniformly) b. The incomplete table shows the velocity (v) of a freely falling object in a time interval of 1s. (Take g=10m/s 2 ). Complete the table and draw the velocity time graph. c. Area under velocity-time graph gives ........",
+      "solutionHint": {
+        "id": "hspta-u02-062",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q15",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which portion of the graph represents uniform retardation? (i) OA (ii) AB (iii) BC (iv) OC",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "Find the displacement in time 2s to 7s.",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "A stone is dropped from a height h. Arrive at an expression for the time taken to reach the ground.",
+          "page": 12
+        }
+      ],
+      "text": "Velocity - time graph of a body is given below. a) Which portion of the graph represents uniform retardation? (i) OA (ii) AB (iii) BC (iv) OC b) Find the displacement in time 2s to 7s. c) A stone is dropped from a height h. Arrive at an expression for the time taken to reach the ground.",
+      "solutionHint": {
+        "id": "hspta-u02-052",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q16",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 12,
+      "pageEnd": 13,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What type of motion is indicated by the above graph?",
+          "page": 12
+        },
+        {
+          "label": "b",
+          "text": "Derive a relation connecting the displacement and time for this type of motion.",
+          "page": 12
+        },
+        {
+          "label": "c",
+          "text": "The ratio of velocity to speed of an object is.................... i. One ii. Greater than one iii. Less than one iv. Either less than one or equal to one.",
+          "page": 13
+        }
+      ],
+      "text": "Velocity - time graph of an object is given below. a) What type of motion is indicated by the above graph? b) Derive a relation connecting the displacement and time for this type of motion. c) The ratio of velocity to speed of an object is.................... i. One ii. Greater than one iii. Less than one iv. Either less than one or equal to one.",
+      "solutionHint": {
+        "id": "hspta-u02-053",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q17",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Identify the type of motion the runner A has.",
+          "page": 13
+        },
+        {
+          "label": "i",
+          "text": "Uniform motion",
+          "page": 13
+        },
+        {
+          "label": "ii",
+          "text": "Non-uniform motion",
+          "page": 13
+        },
+        {
+          "label": "iii",
+          "text": "Accelerated motion",
+          "page": 13
+        },
+        {
+          "label": "iv",
+          "text": "Jerking motion",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "Derive a mathematical relation that connects displacement, velocity and time for runner A.",
+          "page": 13
+        },
+        {
+          "label": "c",
+          "text": "Analysing the above two graphs, find which runner will win the race. Why? (Here θ 1 > θ 2 ).",
+          "page": 13
+        }
+      ],
+      "text": "Figure 1 shows displacement-time graph of runner A. Figure 2 shows velocity-time graph of runner B. a) Identify the type of motion the runner A has. i) Uniform motion ii) Non-uniform motion iii) Accelerated motion iv) Jerking motion b) Derive a mathematical relation that connects displacement, velocity and time for runner A. c) Analysing the above two graphs, find which runner will win the race. Why? (Here θ 1 > θ 2 ).",
+      "solutionHint": {
+        "id": "hspta-u02-054",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q18",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Estimate the velocity during the time interval t = 2s to t = 3s.",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "Displacement of an object is proportional to t 3 . Show that its acceleration is increasing with time.",
+          "page": 13
+        }
+      ],
+      "text": "Position - time graph of a body is given. a) Estimate the velocity during the time interval t = 2s to t = 3s. b) Displacement of an object is proportional to t 3 . Show that its acceleration is increasing with time.",
+      "solutionHint": {
+        "id": "aptnum-u02-q03-03",
+        "score": 0.824
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q19",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "2+1+2"
+      ],
+      "pageStart": 13,
+      "pageEnd": 14,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Distinguish between average velocity and instantaneous velocity.",
+          "page": 13
+        },
+        {
+          "label": "b",
+          "text": "When does the average velocity becomes equal to the instantaneous velocity?",
+          "page": 13
+        },
+        {
+          "label": "c",
+          "text": "A car travels from A to B at 60 km/hr and returns to A at 90 km/hr. What is its average velocity and Average Speed?",
+          "page": 14
+        }
+      ],
+      "text": "Velocity is defined as the rate of change of displacement. a) Distinguish between average velocity and instantaneous velocity. b) When does the average velocity becomes equal to the instantaneous velocity? c) A car travels from A to B at 60 km/hr and returns to A at 90 km/hr. What is its average velocity and Average Speed?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q20",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Is it possible for a body to have acceleration without velocity? Explain.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "Draw the velocity - time graph of a body moving with uniform acceleration 'a' and initial velocity v0 .",
+          "page": 14
+        },
+        {
+          "label": "c",
+          "text": "Using the above graph, obtain the equation for displacement in time 't'.",
+          "page": 14
+        }
+      ],
+      "text": "Acceleration is defined as the rate of change of velocity. a) Is it possible for a body to have acceleration without velocity? Explain. b) Draw the velocity - time graph of a body moving with uniform acceleration 'a' and initial velocity v0 . c) Using the above graph, obtain the equation for displacement in time 't'.",
+      "solutionHint": {
+        "id": "hspta-u02-055",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q21",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Drawn the corresponding velocity-time graph.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "What does the area under the velocity - time graph represent?",
+          "page": 14
+        },
+        {
+          "label": "c",
+          "text": "Arrive at a relation connecting velocity (v) and time (t) for a uniformly accelerated body.",
+          "page": 14
+        }
+      ],
+      "text": "Acceleration - time graph of a body is shown below: a) Drawn the corresponding velocity-time graph. b) What does the area under the velocity - time graph represent? c) Arrive at a relation connecting velocity (v) and time (t) for a uniformly accelerated body.",
+      "solutionHint": {
+        "id": "hspta-u02-056",
+        "score": 0.998
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q22",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Complete the following table:",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "Is the motion of the bus uniform or non-uniform? Justify your answer.",
+          "page": 14
+        },
+        {
+          "label": "c",
+          "text": "Draw the position - time graph of the above motion.",
+          "page": 14
+        },
+        {
+          "label": "d",
+          "text": "A student in the school bus notices the speedometer of the bus. Which type of speed is shown by the speedometer?",
+          "page": 14
+        }
+      ],
+      "text": "Figure given below shows the motion of a school bus starting from the point O and travels along a straight line. a) Complete the following table: b) Is the motion of the bus uniform or non-uniform? Justify your answer. c) Draw the position - time graph of the above motion. d) A student in the school bus notices the speedometer of the bus. Which type of speed is shown by the speedometer?",
+      "solutionHint": {
+        "id": "hspta-u02-047",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q23",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 14,
+      "pageEnd": 15,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State in the following cases whether the motion is one, two or three dimensions.",
+          "page": 14
+        },
+        {
+          "label": "i",
+          "text": "A butterfly flying around a flower.",
+          "page": 14
+        },
+        {
+          "label": "ii",
+          "text": "A bus moving along a long and straight road.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "Derive the equations of motion for non-uniform motion in one dimension. c) Look at the graph in fig. (a) and fig.(b) carefully and state which of these can't possible represent one- dimensional motion with reasons.",
+          "page": 15
+        }
+      ],
+      "text": "a) State in the following cases whether the motion is one, two or three dimensions. i. A butterfly flying around a flower. ii. A bus moving along a long and straight road. b) Derive the equations of motion for non-uniform motion in one dimension. c) Look at the graph in fig. (a) and fig.(b) carefully and state which of these can't possible represent one- dimensional motion with reasons.",
+      "solutionHint": {
+        "id": "hspta-u02-025",
+        "score": 0.755
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q24",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the distance travelled in one revolution?",
+          "page": 15
+        },
+        {
+          "label": "b",
+          "text": "What is the displacement in one revolution?",
+          "page": 15
+        },
+        {
+          "label": "c",
+          "text": "What is the speedometer of the car measure?",
+          "page": 15
+        },
+        {
+          "label": "d",
+          "text": "Can a body have acceleration without velocity. Explain.",
+          "page": 15
+        }
+      ],
+      "text": "A car is moving along the circumference of a circle of radius r. a) What is the distance travelled in one revolution? b) What is the displacement in one revolution? c) What is the speedometer of the car measure? d) Can a body have acceleration without velocity. Explain.",
+      "solutionHint": {
+        "id": "hspta-u02-029",
+        "score": 0.759
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q25",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the use of the acceleration-time graph?",
+          "page": 15
+        },
+        {
+          "label": "b",
+          "text": "Draw the velocity - time graph using the above graph.",
+          "page": 15
+        },
+        {
+          "label": "c",
+          "text": "Find the displacement in the given interval of time from 0 to 3 Seconds.",
+          "page": 15
+        }
+      ],
+      "text": "Acceleration - time graph of a body starts from rest as shown below: a) What is the use of the acceleration-time graph? b) Draw the velocity - time graph using the above graph. c) Find the displacement in the given interval of time from 0 to 3 Seconds.",
+      "solutionHint": {
+        "id": "hspta-u02-045",
+        "score": 0.674
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q26",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Acceleration is the time rate of change of velocity. Give an example of a body possessing zero velocity and still accelerating.",
+      "solutionHint": {
+        "id": "hspta-u02-014",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q27",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Graph representing the motion of two bodies are shown below. State with reason whether it can represent one- dimensional motion.",
+      "solutionHint": {
+        "id": "hspta-u02-031",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q28",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The figure shown the position - time graph of a body moving along a straight line.",
+          "page": 16
+        },
+        {
+          "label": "i",
+          "text": "Draw the velocity-time graph of the body.",
+          "page": 16
+        },
+        {
+          "label": "ii",
+          "text": "From the graph, find the displacement in 20 seconds.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "From the velocity-time graph of a body moving with uniform acceleration, deduce the velocity-time relation and the velocity-displacement relation.",
+          "page": 16
+        }
+      ],
+      "text": "a) The figure shown the position - time graph of a body moving along a straight line. i) Draw the velocity-time graph of the body. ii) From the graph, find the displacement in 20 seconds. b) From the velocity-time graph of a body moving with uniform acceleration, deduce the velocity-time relation and the velocity-displacement relation.",
+      "solutionHint": {
+        "id": "hspta-u02-057",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q29",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write an expression for stopping distance in terms of initial velocity (u) and retardation (a).",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "If the initial speed is doubled keeping the retardation same, by how much will the stopping distance change?",
+          "page": 16
+        }
+      ],
+      "text": "When breaks are applied on a moving vehicle, it stops after travelling a distance. This distance is called stopping distance. a) Write an expression for stopping distance in terms of initial velocity (u) and retardation (a). b) If the initial speed is doubled keeping the retardation same, by how much will the stopping distance change?",
+      "solutionHint": {
+        "id": "hspta-u02-046",
+        "score": 0.931
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q30",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "V ≠ 0, a = 0",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "V = 0, a ≠ 0",
+          "page": 16
+        },
+        {
+          "label": "c",
+          "text": "V > 0, a < 0",
+          "page": 16
+        },
+        {
+          "label": "d",
+          "text": "V < 0, a > 0",
+          "page": 16
+        }
+      ],
+      "text": "If v is the velocity and a is the acceleration, give an example of a physical situation for each of the following cases. a) V ≠ 0, a = 0 b) V = 0, a ≠ 0 c) V > 0, a < 0 d) V < 0, a > 0",
+      "solutionHint": {
+        "id": "aptnum-u02-q08-08",
+        "score": 0.971
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q31",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the horizontal and vertical displacement after 1,2,3,4,5 seconds, then the path of the motion of ball.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "If the ball reaches the ground in 4 seconds, find the height of the tower.",
+          "page": 16
+        }
+      ],
+      "text": "A ball is thrown horizontally from the top of a tower with a velocity of 40 ms -1 . Take g = 10 ms -2 . a) Find the horizontal and vertical displacement after 1,2,3,4,5 seconds, then the path of the motion of ball. b) If the ball reaches the ground in 4 seconds, find the height of the tower.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q32",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Acceleration is the time rate at which velocity of a body changes. Show that for a car, moving with constant acceleration for a period of time, the distance travelled in the second half is three times of that in the first half.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "The acceleration caused by the earth's attraction towards its centre is known as acceleration due to gravity. It is always directed towards the centre of earth. Show that in the absence of air resistance, for a ball thrown upwards the time of ascent is equal to the time of descent.",
+          "page": 16
+        },
+        {
+          "label": "c",
+          "text": "Shown that when air resistance is also taken into account, the time of descent is greater than the time of ascent.",
+          "page": 16
+        }
+      ],
+      "text": "a) Acceleration is the time rate at which velocity of a body changes. Show that for a car, moving with constant acceleration for a period of time, the distance travelled in the second half is three times of that in the first half. b) The acceleration caused by the earth's attraction towards its centre is known as acceleration due to gravity. It is always directed towards the centre of earth. Show that in the absence of air resistance, for a ball thrown upwards the time of ascent is equal to the time of descent. c) Shown that when air resistance is also taken into account, the time of descent is greater than the time of ascent.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q33",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 1,
+      "subparts": [
+        {
+          "label": "b",
+          "text": "A boy drops a ball through the window of a train, which is moving with the uniform velocity. What will be the path of the ball as observed by 1. The same boy sitting in the train? 2. Another boy standing on the platform? 3. A third boy sitting in a train moving in the opposite direction on a parallel track?",
+          "page": 17
+        }
+      ],
+      "text": "a ) A ball thrown vertically upwards from the top of a tower with a velocity V. Another ball is thrown vertically downwards with the same velocity V. Which ball will hit the ground with greater velocity? b) A boy drops a ball through the window of a train, which is moving with the uniform velocity. What will be the path of the ball as observed by 1. The same boy sitting in the train? 2. Another boy standing on the platform? 3. A third boy sitting in a train moving in the opposite direction on a parallel track?",
+      "solutionHint": {
+        "id": "hspta-u02-018",
+        "score": 0.502
+      }
+    },
+    {
+      "id": "aneesh-u02-ch03-q34",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "To describe the motion of a body we require a frame of reference. What are the inertial and non-inertial frames of references?",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Can a frame of reference fixed at a point on the surface of earth be truly inertial? Why?",
+          "page": 17
+        }
+      ],
+      "text": "a) To describe the motion of a body we require a frame of reference. What are the inertial and non-inertial frames of references? b) Can a frame of reference fixed at a point on the surface of earth be truly inertial? Why?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q35",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "In situations demanding our immediate action, normally it takes sometime before we really respond. This time is known as reaction time. A truck is moving forward at a constant speed of 20 m/s. The driver sees a car in front of him at a distance of 110 meters stopping suddenly. After a reaction time he applies the brakes which give the truck an acceleration of -3 m/s2 . What will be the maximum allowable reaction time to avoid a collision and what distance the truck would have moved before the brakes take hold?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u02-ch03-q36",
+      "source": "aneesh",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 36,
+      "qLabel": "36",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The slope of position - time graph of a particle gives: (A. Acceleration B. Displacement C. Velocity D. Momentum)",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Give an example of a body possessing zero velocity and that is still accelerating.",
+          "page": 17
+        },
+        {
+          "label": "c",
+          "text": "A car starts accelerating from rest for some time, moves with a uniform velocity for some time and comes to rest with a uniform retardation. Draw the velocity time graph of the car.",
+          "page": 17
+        },
+        {
+          "label": "d",
+          "text": "A car covers the first half of the distance between two places at a speed of 40kmph and the second half at 60kmph. Calculate the average speed of the car.",
+          "page": 17
+        }
+      ],
+      "text": "Motion is common to everything in the Universe. It is the change of position of an object with time. (a) The slope of position - time graph of a particle gives: (A. Acceleration B. Displacement C. Velocity D. Momentum) (b) Give an example of a body possessing zero velocity and that is still accelerating. (c) A car starts accelerating from rest for some time, moves with a uniform velocity for some time and comes to rest with a uniform retardation. Draw the velocity time graph of the car. (d) A car covers the first half of the distance between two places at a speed of 40kmph and the second half at 60kmph. Calculate the average speed of the car.",
+      "solutionHint": {
+        "id": "hspta-u02-011",
+        "score": 0.539
+      }
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u02-ch03-q1",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which portion of the graph represents uniform retardation?",
+          "page": 4
+        },
+        {
+          "label": "i",
+          "text": "OA (ii)AB (iii) BC (iv) OC",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "Find the displacement in time 2s to 7s.",
+          "page": 4
+        },
+        {
+          "label": "c",
+          "text": "A stone is dropped from a height h. Arrive at an expression for the time taken to reach the ground.",
+          "page": 4
+        }
+      ],
+      "text": "Velocity - time graph of a body is given below. a) Which portion of the graph represents uniform retardation? (i) OA (ii)AB (iii) BC (iv) OC b) Find the displacement in time 2s to 7s. c) A stone is dropped from a height h. Arrive at an expression for the time taken to reach the ground.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q15",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q2",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What type of motion is indicated by the above graph?",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "Derive a relation connecting the displacement and time for this type of motion.",
+          "page": 4
+        },
+        {
+          "label": "c",
+          "text": "The ratio of velocity to speed of an object is.................... i. One ii. Greater than one",
+          "page": 4
+        },
+        {
+          "label": "iii",
+          "text": "Less than one iv. Either less than one or equal to one.",
+          "page": 4
+        }
+      ],
+      "text": "Velocity - time graph of an object is given below. a) What type of motion is indicated by the above graph? b) Derive a relation connecting the displacement and time for this type of motion. c) The ratio of velocity to speed of an object is.................... i. One ii. Greater than one iii. Less than one iv. Either less than one or equal to one.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q16",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q3",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Identify the type of motion the runner A has. i) Uniform motion ii) Non-uniform motion",
+          "page": 4
+        },
+        {
+          "label": "iii",
+          "text": "Accelerated motion",
+          "page": 4
+        },
+        {
+          "label": "iv",
+          "text": "Jerking motion",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "Derive a mathematical relation that connects displacement, velocity and time for runner A.",
+          "page": 4
+        },
+        {
+          "label": "c",
+          "text": "Analysing the above two graphs, find which runner will win the race. Why? (Here θ1> θ2).",
+          "page": 4
+        }
+      ],
+      "text": "Figure 1 shows displacement-time graph of runner A. Figure 2 shows velocity-time graph of runner B. a) Identify the type of motion the runner A has. i) Uniform motion ii) Non-uniform motion iii) Accelerated motion iv) Jerking motion b) Derive a mathematical relation that connects displacement, velocity and time for runner A. c) Analysing the above two graphs, find which runner will win the race. Why? (Here θ1> θ2).",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q17",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q4",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Estimate the velocity during the time interval t = 2s to t = 3s.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Displacement of an object is proportional to t3. Show that its acceleration is increasing with time.",
+          "page": 5
+        }
+      ],
+      "text": "Position - time graph of a body is given. a) Estimate the velocity during the time interval t = 2s to t = 3s. b) Displacement of an object is proportional to t3. Show that its acceleration is increasing with time.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q18",
+        "score": 0.998
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q5",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "2+1+2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Distinguish between average velocity and instantaneous velocity.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "When does the average velocity becomes equal to the instantaneous velocity?",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "A car travels from A to B at 60 km/hr and returns to A at 90 km/hr. What is its average velocity and Average speed?",
+          "page": 5
+        }
+      ],
+      "text": "Velocity is defined as the rate of change of displacement. a) Distinguish between average velocity and instantaneous velocity. b) When does the average velocity becomes equal to the instantaneous velocity? c) A car travels from A to B at 60 km/hr and returns to A at 90 km/hr. What is its average velocity and Average speed?",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q19",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q6",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Is it possible for a body to have acceleration without velocity? Explain.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Draw the velocity - time graph of a body moving with uniform acceleration 'a' and initial velocity Vo.",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "Using the above graph, obtain the equation for displacement in time 't'.",
+          "page": 5
+        }
+      ],
+      "text": "Acceleration is defined as the rate of change of velocity. a) Is it possible for a body to have acceleration without velocity? Explain. b) Draw the velocity - time graph of a body moving with uniform acceleration 'a' and initial velocity Vo. c) Using the above graph, obtain the equation for displacement in time 't'.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q20",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q7",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Drawn the corresponding velocity-time graph.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "What does the area under the velocity - time graph represent?",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "Arrive at a relation connecting velocity",
+          "page": 5
+        },
+        {
+          "label": "v",
+          "text": "and time (t) for a uniformly accelerated body.",
+          "page": 5
+        }
+      ],
+      "text": "Acceleration - time graph of a body is shown below: a) Drawn the corresponding velocity-time graph. b) What does the area under the velocity - time graph represent? c) Arrive at a relation connecting velocity (v) and time (t) for a uniformly accelerated body.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q21",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q8",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Complete the following table Time taken Displacement from 0 Velocity 2s 10-0=10m .............. 10s ................ 5m/s",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Is the motion of the bus uniform or non-uniform? Justify your answer.",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "Draw the position - time graph of the above motion.",
+          "page": 5
+        },
+        {
+          "label": "d",
+          "text": "A student in the school bus notices the speedometer of the bus. Which type of speed is shown by the speedometer?",
+          "page": 5
+        }
+      ],
+      "text": "Figure given below shows the motion of a school bus starting from the point O and travels along a straight line. a) Complete the following table Time taken Displacement from 0 Velocity 2s 10-0=10m .............. 10s ................ 5m/s b) Is the motion of the bus uniform or non-uniform? Justify your answer. c) Draw the position - time graph of the above motion. d) A student in the school bus notices the speedometer of the bus. Which type of speed is shown by the speedometer?",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q22",
+        "score": 0.821
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q9",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 5,
+      "pageEnd": 6,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State in the following cases whether the motion is one, two or three dimensions.",
+          "page": 5
+        },
+        {
+          "label": "i",
+          "text": "A butterfly flying around a flower.",
+          "page": 5
+        },
+        {
+          "label": "ii",
+          "text": "A bus moving along a long and straight road.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Derive the equations of motion for non- uniform motion in one dimension.",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "Look at the graph in fig. (a) and fig.(b) carefully and state which of these can't possible represent one-dimensional motion with reasons.",
+          "page": 5
+        }
+      ],
+      "text": "a) State in the following cases whether the motion is one, two or three dimensions. i. A butterfly flying around a flower. ii. A bus moving along a long and straight road. b) Derive the equations of motion for non- uniform motion in one dimension. c) Look at the graph in fig. (a) and fig.(b) carefully and state which of these can't possible represent one-dimensional motion with reasons.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q10",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the distance travelled in one revolution?",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "What is the displacement in one revolution?",
+          "page": 6
+        },
+        {
+          "label": "c",
+          "text": "What is the speedometer of the car measure?",
+          "page": 6
+        },
+        {
+          "label": "d",
+          "text": "Can a body have acceleration without velocity. Explain.",
+          "page": 6
+        }
+      ],
+      "text": "A car is moving along the circumference of a circle of radius r. a) What is the distance travelled in one revolution? b) What is the displacement in one revolution? c) What is the speedometer of the car measure? d) Can a body have acceleration without velocity. Explain.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q24",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q11",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the use of the acceleration-time graph?",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "Draw the velocity - time graph using the above graph.",
+          "page": 6
+        },
+        {
+          "label": "c",
+          "text": "Find the displacement in the given interval of time from 0 to 3 seconds.",
+          "page": 6
+        }
+      ],
+      "text": "Acceleration - time graph of a body starts from rest as shown below: a) What is the use of the acceleration-time graph? b) Draw the velocity - time graph using the above graph. c) Find the displacement in the given interval of time from 0 to 3 seconds.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q12",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Acceleration is the time rate of change of velocity. Give an example of a body possessing zero velocity and still accelerating.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q26",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q13",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Graph representing the motion of two bodies are shown below. State with reason whether it can represent one-dimensional motion.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q27",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q14",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The figure shown the position - time graph of a body moving along a straight line.",
+          "page": 6
+        },
+        {
+          "label": "i",
+          "text": "Draw the velocity-time graph of the body.",
+          "page": 6
+        },
+        {
+          "label": "ii",
+          "text": "From the graph, find the displacement in 20 seconds.",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "From the velocity-time graph of a body moving with uniform acceleration, deduce the velocity-time relation and the velocity- displacement relation.",
+          "page": 6
+        }
+      ],
+      "text": "a) The figure shown the position - time graph of a body moving along a straight line. i. Draw the velocity-time graph of the body. ii. From the graph, find the displacement in 20 seconds. b) From the velocity-time graph of a body moving with uniform acceleration, deduce the velocity-time relation and the velocity- displacement relation.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q28",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q15",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write an expression for stopping distance in terms of initial velocity (u) and retardation (a).",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "If the initial speed is doubled keeping the retardation same, by how much will the stopping distance change?",
+          "page": 6
+        }
+      ],
+      "text": "When breaks are applied on a moving vehicle, it stops after travelling a distance. This distance is called stopping distance. a) Write an expression for stopping distance in terms of initial velocity (u) and retardation (a). b) If the initial speed is doubled keeping the retardation same, by how much will the stopping distance change?",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q29",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q16",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "V≠0, a = 0",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "V = 0, a≠0",
+          "page": 6
+        },
+        {
+          "label": "c",
+          "text": "V > 0, a < 0",
+          "page": 6
+        },
+        {
+          "label": "d",
+          "text": "V < 0, a > 0",
+          "page": 6
+        }
+      ],
+      "text": "If v is the velocity and a is the acceleration give an example of a physical situation for each of the following cases. a) V≠0, a = 0 b) V = 0, a≠0 c) V > 0, a < 0 d) V < 0, a > 0",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q30",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q17",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 7,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the horizontal and vertical displacement after 1,2,3,4,5 seconds then the path of the motion of ball.",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "If the ball reaches the ground in 4 seconds, find the height of the tower.",
+          "page": 7
+        }
+      ],
+      "text": "A ball is thrown horizontally from the top of a tower with a velocity of 40 ms-1. Take g = 10 ms-2. a) Find the horizontal and vertical displacement after 1,2,3,4,5 seconds then the path of the motion of ball. b) If the ball reaches the ground in 4 seconds, find the height of the tower.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q31",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q18",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Acceleration is the time rate at which velocity of a body changes. Show that for a car, moving with constant acceleration for a period of time, the distance travelled in the second half is three times of that in the first half.",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "The acceleration caused by the earth's attraction towards its centre is known as acceleration due to gravity. It is always directed towards the centre of earth. Show that in the absence of air resistance, for a ball thrown upwards, the time of ascent is equal to the time of descent.",
+          "page": 7
+        },
+        {
+          "label": "c",
+          "text": "Shown that when air resistance is also taken into account, the time of descent is greater than the time of ascent.",
+          "page": 7
+        }
+      ],
+      "text": "a) Acceleration is the time rate at which velocity of a body changes. Show that for a car, moving with constant acceleration for a period of time, the distance travelled in the second half is three times of that in the first half. b) The acceleration caused by the earth's attraction towards its centre is known as acceleration due to gravity. It is always directed towards the centre of earth. Show that in the absence of air resistance, for a ball thrown upwards, the time of ascent is equal to the time of descent. c) Shown that when air resistance is also taken into account, the time of descent is greater than the time of ascent.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q32",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q19",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 1,
+      "subparts": [
+        {
+          "label": "b",
+          "text": "A boy drops a ball through the window of a train, which is moving with the uniform velocity. What will be the path of the ball as observed by 1. The same boy sitting in the train? 2. Another boy standing on the platform? and 3. A third boy sitting in a train moving in the opposite direction on a parallel track?",
+          "page": 7
+        }
+      ],
+      "text": "a ) A ball thrown vertically upwards from the top of a tower with a velocity V. Another ball is thrown vertically downwards with the same velocity V. Which ball will hit the ground with greater velocity? b) A boy drops a ball through the window of a train, which is moving with the uniform velocity. What will be the path of the ball as observed by 1. The same boy sitting in the train? 2. Another boy standing on the platform? and 3. A third boy sitting in a train moving in the opposite direction on a parallel track?",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q33",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q20",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "To describe the motion of a body we require a frame of reference. What are the inertial and non-inertial frames of references?",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "Can a frame of reference fixed at a point on the surface of earth be truly inertial? Why?",
+          "page": 7
+        }
+      ],
+      "text": "a) To describe the motion of a body we require a frame of reference. What are the inertial and non-inertial frames of references? b) Can a frame of reference fixed at a point on the surface of earth be truly inertial? Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q34",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q21",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "In situations demanding our immediate action, normally it takes sometime before we really respond. This time is known as reaction time. A truck is moving forward at a constant speed of 20 m/s. The driver sees a car in front of him at a distance of 110 meters stopping suddenly. After a reaction time he applies the brakes which give the truck an acceleration of -3 m/s2. What will be the maximum allowable reaction time to avoid a collision and what distance the truck would have moved before the brakes take hold?",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q35",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u02-ch03-q22",
+      "source": "saju",
+      "unit": 2,
+      "pre2023Chapter": 3,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The slope of position - time graph of a particle gives: A. Acceleration B. Displacement C. Velocity D. Momentum",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "Give an example of a body possessing zero velocity and that is still accelerating.",
+          "page": 7
+        },
+        {
+          "label": "c",
+          "text": "A car starts accelerating from rest for some time, moves with a uniform velocity for some time and comes to rest with a uniform retardation. Draw the velocity time graph of the car.",
+          "page": 7
+        },
+        {
+          "label": "d",
+          "text": "A car covers the first half of the distance between two places at a speed of 40kmph and the second half at 60kmph. Calculate the average speed of the car.",
+          "page": 7
+        }
+      ],
+      "text": "Motion is common to everything in the Universe. It is the change of position of an object with time. (a) The slope of position - time graph of a particle gives: A. Acceleration B. Displacement C. Velocity D. Momentum (b) Give an example of a body possessing zero velocity and that is still accelerating. (c) A car starts accelerating from rest for some time, moves with a uniform velocity for some time and comes to rest with a uniform retardation. Draw the velocity time graph of the car. (d) A car covers the first half of the distance between two places at a speed of 40kmph and the second half at 60kmph. Calculate the average speed of the car.",
+      "aneeshMatch": {
+        "id": "aneesh-u02-ch03-q36",
+        "score": 1.0
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "08_kamil_ch02.pdf",
+    "pyqStartPage": 5,
+    "pyq": [
+      {
+        "id": "kamil-u02-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Four pairs of initial and final positions of a body along an x axis are given. Which pair gives a positive displacement of the body ? (a) -10 m, +15 m (b) -5 m, -12 m (c) 2 m, -5 m (d) 2 m, 1m 1",
+        "solutionHint": {
+          "id": "hspta-u02-013",
+          "score": 0.994
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) c) Velocity-time graph of a ball thrown vertically upwards with an initial velocity is shown in figure. What is the magnitude of initial velocity of the ball ? Calculate the distance travelled by the ball during 20 s, from the graph. Calculate the acceleration of the ball from the graph. 1 1.5 1.5",
+        "solutionHint": {
+          "id": "hspta-u02-049",
+          "score": 0.938
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 3,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "The slope of position-time graph of uniform motion gives (a) acceleration (b) velocity (c) displacement (d) force 1",
+        "solutionHint": {
+          "id": "hspta-u02-011",
+          "score": 0.739
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) c) Define uniform motion Draw velocity-time graph of a uniformly accelerated motion Using the graph derive the equation x=v 0t+ 1 2 at 2 1 1 2",
+        "solutionHint": {
+          "id": "apt-u02-q03",
+          "score": 0.642
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 5,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "An astronaut in a space shuttle moves along a straight line. The data given below give the measured velocities starting from t = 2s. Time (s) 2 4 6 8 10 12 14 16 Velocity (m/s) 2 4 6 2 0 -2 -4 -2 Draw the velocity-time graph from 2s to 16s (use of graph paper is not required) 3",
+        "solutionHint": {
+          "id": "apt-u02-q02",
+          "score": 0.646
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 6,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "v-t curve for an object with uniform acceleration is given below. Using this graph derive the relation x=v 0t+ 1 2 at 2 and v 2=v0 2+2ax. 4",
+        "solutionHint": {
+          "id": "apt-u02-q03",
+          "score": 0.852
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 7,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "The position - time graph of an object is shown below. Draw the velocity - time graph and find total displacement. 3",
+        "solutionHint": {
+          "id": "apt-u02-q07",
+          "score": 0.901
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 8,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) A particle is moving along X-axis with uniform positive acceleration. Obtain an expression for displacement by drawing v-t graph. A ball is thrown vertically upwards with a velocity of 20 m/s from the top of a tower of height 25 m from ground. How long does it remain in air ? (g = 10 ms -2 ) 2 2",
+        "solutionHint": {
+          "id": "apt-u02-q08",
+          "score": 0.915
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 9,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) Draw velocity time graph of a uniformly accelerated body Using the graph derive an equation for displacement in terms of initial velocity v(0) and acceleration 'a' 2 2",
+        "solutionHint": {
+          "id": "hspta-u02-040",
+          "score": 0.591
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 10,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) An object is released near the surface of the earth is accelerated downward under the influence of gravity Write down the equations of motion in this case Also plot a graph connecting acceleration and time 3 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u02-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 11,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "A ball is thrown vertically upwards with an initial velocity u. Calculate the time taken to reach maximum height. 2",
+        "solutionHint": {
+          "id": "apt-u02-q11",
+          "score": 0.962
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 12,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) Give an example for a body possessing zero velocity which is accelerating. Show that area under velocity-time graph gives displacement. 1 2",
+        "solutionHint": {
+          "id": "apt-u02-q12",
+          "score": 0.664
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 13,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Derive the relation v = u + at 2",
+        "solutionHint": {
+          "id": "apt-u02-q14",
+          "score": 0.963
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q14-14",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 14,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) c) Draw velocity-time graph for uniformly accelerated motion Write significance of v-t graph Derive the equation s=ut +1 2 at 2 1 2 2",
+        "solutionHint": {
+          "id": "hspta-u02-040",
+          "score": 0.69
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q15-15",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 15,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "A graph of position- time of an object is given. Choose the correct answer related to this graph (a) velocity of object increases (b) object is stationary (c) object has constant velocity",
+        "solutionHint": {
+          "id": "apt-u02-q16",
+          "score": 0.955
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q16-16",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 16,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "A car moving along a straight highway with speed of 126 km h -1 is brought to a stop within a distance of 200 m. What is the retardation of the car (assumed uniform) ? 2",
+        "solutionHint": {
+          "id": "apt-u02-q17",
+          "score": 0.964
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q17-17",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 17,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Draw the following graphs related to freely falling particle : (a) position time graph (b) velocity time graph (c) acceleration time graph 3",
+        "solutionHint": {
+          "id": "apt-u02-q19",
+          "score": 0.96
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q18-18",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 18,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "The Velocity-time graph of a body with uniform acceleration is shown below. Obtain the equation of motion S=ut +(1/2)at 2 from the graph 2",
+        "solutionHint": {
+          "id": "apt-u02-q03",
+          "score": 0.648
+        }
+      },
+      {
+        "id": "kamil-u02-pyq-q19-19",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 2,
+        "number": 19,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) (i) (ii) Differentiate between distance and displacement. Assume that your school is located 2km away from your home. In the morning, you are going to school and in the evening, you are coming back to home. What is The total distance travelled Displacement when you reach home? 2 2",
+        "solutionHint": null
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u02-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 2,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 7,
+        "text": "Velocity is defined as the rate of change of displacement. a) Distinguish between average velocity and instantaneous velocity. Ans) b) When does the average velocity becomes equal to the instantaneous velocity? Ans) c) A car travels from A to B at 60 km/hr and returns to A at 90 km/hr. What is its average velocity and Average speed? Ans)"
+      },
+      {
+        "id": "kamil-u02-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 2,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "The figure shows the position - time graph of a body moving along a straight line. a)Draw the velocity-time graph of the body. From the graph Ans) b) find the displacement in 20 seconds."
+      },
+      {
+        "id": "kamil-u02-extra-q03-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 2,
+        "number": 3,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Acceleration - time graph of a body starts from rest as shown below: ( a in m/s2 and t in seconds) a) Draw the velocity - time graph using the below graph. Ans) b) Find the displacement in the given interval of time from 0 to 6 seconds. Ans) c) Why the following graph is not a possible velocity -time graph? Ans)"
+      },
+      {
+        "id": "kamil-u02-extra-q04-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 2,
+        "number": 4,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 8,
+        "text": "A ball is thrown vertically downward with a velocity of 20 m/s from the top of a tower. It hits the ground after some time with a velocity of 80 m/s. The height of the tower is : (g = 10 m/s2 ) [NEET 2020] (A) 300 m (B) 360 m (C) 340 m (D) 320 m Ans) 6) A car covers the first half of the distance between two places at a speed of 40 km/h and the second half at 60 km/h. Calculate the average speed of the car. Ans) 7) A car moving along straight high way with speed of 126 km/his brought to stop within a distance of 200 m. What is the retardation of the car and how long does it take for the car to stop. Ans) 8) Fill in the blanks A B C a Circle of radius r Distance = πr Displacement= ..................... b V-t graph ....................... Acceleration c ....................... Area Displacement d Radius= 3 m Time = 9.42 s Average speed=............."
+      },
+      {
+        "id": "kamil-u02-extra-q09-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 2,
+        "number": 9,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Can a body have zero velocity and still possess acceleration? If 'yes' give an example Ans)"
+      },
+      {
+        "id": "kamil-u02-extra-q10-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 2,
+        "number": 10,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A stone throws up and comes down. Draw the velocity-time graph."
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u02-q01",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 1,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "qText": "A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the highest point of its motion? SEPTEMBER 2021",
+      "ansText": "Ans: Velocity =0 Acceleration =-g"
+    },
+    {
+      "id": "apt-u02-q02",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 2,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "qText": "An astronaut in a space shuttle moves along a straight line .The data given below shows the measured velocities starting from t=2s. Draw velocity -time graph from t=2s to t=16s (use of graph is not required) SEPTEMBER 2021",
+      "ansText": "Ans:"
+    },
+    {
+      "id": "apt-u02-q03",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 3,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 6,
+      "pageEnd": 7,
+      "qText": "Velocity -time graph of an object with uniform acceleration is given below. Using this graph derive the relation x=v0 t+ 1 2 at2 and v2 = v02 +2ax SEPTEMBER 2021",
+      "ansText": "Ans: (a) Displacement =area of v-t graph = Area of triangle ABC+Area of rectangle OACD = 1 2 (v-v0)t +vot = 1 2 at2+v0t = x Displacement = Area of trapezium OABCD = 1 2 × sum of parallel sides × height x = 1 2 × (OA+ BD) × OD = 1 2 × (v0 + v) × t = 1 2 × (v0 + v) × (v-v0) a 2ax = v2 -v02 v2 = v02 +2ax"
+    },
+    {
+      "id": "apt-u02-q04",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 4,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "qText": "State whether the following statements are true or false: (i)The magnitude of displacement may or may not be equal to the path length traversed by an object. (ii)During motion magnitude of displacement may be zero but the corresponding path length is not zero JANUARY 2022",
+      "ansText": "Ans : (i) true (ii)true"
+    },
+    {
+      "id": "apt-u02-q05",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "qText": "(a) Define average velocity (b)Draw position-time graph of an object moving with constant positive velocity JANUARY 2022",
+      "ansText": "Ans: (a) Average velocity = displacement time interval = Δx Δt (b)"
+    },
+    {
+      "id": "apt-u02-q06",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "qText": "An object is moving with uniform acceleration 'a'. (a)Write the equation connecting the velocity of object with time. (b)Using suitable velocity -time graph ,derive the equation x=v0 t+ 1 2 at2. January 2022,March 2023,September 2023,March 2024",
+      "ansText": "Ans : (a) vt= v0 + at (b) Displacement =area under v-t graph = area of triangle + area of rectangle = 1 2 (vt-v0)t +v0t = 1 2 at2 + v0t = x"
+    },
+    {
+      "id": "apt-u02-q07",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 8,
+      "qText": "The position-time graph of an object is given below. Draw the velocity -time graph and find the total displacement. MARCH 2022",
+      "ansText": "Ans : Displacement = area under v-t graph =(3× 2) + (2 × -3) =0"
+    },
+    {
+      "id": "apt-u02-q08",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "qText": "A particle is moving along X-axis with uniform positive acceleration. (a) Obtain an expression for displacement by drawing velocity -time graph. (b) A ball is thrown vertically upwards with a velocity of 20m/s from the top of a tower of height 25m from ground. How long does it remains in air?(g=10m/s2)",
+      "ansText": "Ans: (a) Displacement =area under v-t graph = area of triangle + area of rectangle = 1 2 (vt-v0)t +v0t = 1 2 at2 + v0t = x (b)Time taken to reach maximum height from the top of the tower v=u+at 0=20-10t t = 2s Maximum height reached above the ower v2 -u2 = 2as 0-400 = -2× 10 × s s= 20m Total height from the ground =45m Time taken to fall from maximum height S=ut+ 1 2 at2 -45= 0× t+ 1 2 × -10 × t2 t=3s total time the ball remains in air =5s"
+    },
+    {
+      "id": "apt-u02-q09",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 9,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 9,
+      "qText": "Distinguish between average velocity and instantaneous velocity OCTOBER 2022",
+      "ansText": "Ans : average velocity = displacement time interval = Δx Δt Instantaneous velocity ,v = lim Δt→0 Δx Δt= dx dt"
+    },
+    {
+      "id": "apt-u02-q10",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 10,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "For uniformly accelerated body, prove that (a) x=v0t+ 1 2 at2 (b) v2 = v02 + 2ax OCTOBER 2022",
+      "ansText": "Ans: (a) x=( v+v0 2 ) t = ( v0+at+v0 2 ) t x=v0t+ 1 2 at2 (b) ax=( v-v0 a) ( v+v0 2 ) t v2 = v02 + 2ax"
+    },
+    {
+      "id": "apt-u02-q11",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 11,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "A ball is thrown vertically upwards with an initial velocity u.Calculate the time taken to reach maximum height. MARCH 2023",
+      "ansText": "Ans: v=u+at v=0, a= -g t = v-u a = u g"
+    },
+    {
+      "id": "apt-u02-q12",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 12,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "Give an example for a body processing zero velocity which is accelerating",
+      "ansText": "Ans: A body at maximum height MARCH 2023"
+    },
+    {
+      "id": "apt-u02-q13",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "Area under velocity -time graph gives........... SEPTEMBER 2023",
+      "ansText": "Ans:Displacement"
+    },
+    {
+      "id": "apt-u02-q14",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 14,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "Derive the relation v=u+at",
+      "ansText": "Ans : a = v-u t at=v-u v=u+at"
+    },
+    {
+      "id": "apt-u02-q15",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 15,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "What is the significance of velocity-time graph of uniformly accelerated motion MARCH2024",
+      "ansText": "Ans: area under velocity time graph=displacement Slope of velocity -time graph= acceleration"
+    },
+    {
+      "id": "apt-u02-q16",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 16,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "qText": "A graph of position-time graph of an object is given. Choose the correct answer related to this graph (a)Velocity of object increases (b)Object is stationary (c)Object has constant velocity MARCH 2025",
+      "ansText": "Ans: (c) Object has constant velocity"
+    },
+    {
+      "id": "apt-u02-q17",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 17,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 10,
+      "qText": "A car moving along a straight highway with speed of 126 kmhr-1 is brought to a stop within a distance of 200m.What is the retardation of the car (Assumed uniform) MARCH 2025",
+      "ansText": "Ans: v2 -u2 = 2as a= v2-u2 2s = 0-352 2×200 126 kmhr-1 = 35ms-1 = - 3.06ms-2"
+    },
+    {
+      "id": "apt-u02-q18",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 18,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "qText": "State true or false Magnitude of displacement is either less or equal to the pathlength of an object between two points MARCH 2025",
+      "ansText": "Ans: True"
+    },
+    {
+      "id": "apt-u02-q19",
+      "source": "apt_kozhikode",
+      "unit": 2,
+      "number": 19,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "qText": "Draw the following graphs related to freely falling particle (a) Position -time graph (b) Velocity -time graph (c) Acceleration -time graph MARCH 2025",
+      "ansText": "Ans:"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u02-001",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "If an object moves in a straight line , it is called as ----------dimensional motion.",
+      "ansText": "Ans:One dimensional Motion."
+    },
+    {
+      "id": "hspta-u02-002",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "If an object moves in a plane , it is called as ----------------dimensional motion.",
+      "ansText": "Ans:Two dimensional motion."
+    },
+    {
+      "id": "hspta-u02-003",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 3,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "If an object moves in a space, it is called as ----------dimensional motion.",
+      "ansText": "Ans:Three dimensional motion."
+    },
+    {
+      "id": "hspta-u02-004",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "For a moving body distance is always ------------------- a) equal to displacement. b) less than displacement. c) greater than or equal to displacement. d) less than or equal to displacement.",
+      "ansText": "Ans:c) Greater than or equal to displacement."
+    },
+    {
+      "id": "hspta-u02-005",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "The ratio of distance to displacement of a moving body is always ------- a) =1 b) >1 c) <1 d) ≥1",
+      "ansText": "Ans:d) ≥ 1"
+    },
+    {
+      "id": "hspta-u02-006",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "For a moving body Speed is always ------------------- a) equal to velocity. b) less than velocity. c) greater than or equal to velocity. d) less than or equal to velocity.",
+      "ansText": "Ans:c) greater than or equal to velocity."
+    },
+    {
+      "id": "hspta-u02-007",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 14,
+      "qText": "The ratio of speed to velocity of a moving body is always ------- a) =1 b) >1 c) <1 d) ≥1",
+      "ansText": "Ans:d) ≥ 1"
+    },
+    {
+      "id": "hspta-u02-008",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "What does the speedometer of the car measure?",
+      "ansText": "Ans:Instantaneous speed."
+    },
+    {
+      "id": "hspta-u02-009",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "Give the expression for distance covered in 'n'th second by a body moving with uniform acceleration.",
+      "ansText": "Ans: Distance covered in 'n'th second Snth=u+(2n-1) a 2 OR Snth=u+(n-1 2)a"
+    },
+    {
+      "id": "hspta-u02-010",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "Define acceleration due to gravity(g).",
+      "ansText": "Ans:The uniform acceleration produced on a freely falling body is called acceleration due to gravity."
+    },
+    {
+      "id": "hspta-u02-011",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "The slope of position - time graph of a particle gives......... (Acceleration ,Displacement ,Velocity,Momentum )",
+      "ansText": "Ans:Velocity"
+    },
+    {
+      "id": "hspta-u02-012",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "The area under the velocity -time graph gives -------------- (Displacement ,Velocity ,Acceleration ,None of the these)",
+      "ansText": "Ans:Displacement"
+    },
+    {
+      "id": "hspta-u02-013",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "Four pairs of initial and final positions of a body along an x axis are given. Which pair gives a positive displacement of the body ? (a) -10 m, +15 m (b) -5 m, -12 m (c) 2 m, -5 m (d) 2 m, 1m",
+      "ansText": "Ans:(a) -10 m, +15 m"
+    },
+    {
+      "id": "hspta-u02-014",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "Acceleration is the time rate of change of velocity. Give an example of a body possessing zero velocity and still accelerating.",
+      "ansText": "Ans:If a body is thrown up , at the highest point the velocity is zero but there is an acceleration downwards."
+    },
+    {
+      "id": "hspta-u02-015",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 15,
+      "qText": "Position (r) - time (t) graphs of two objects A and B are shown below. At what time the objects meet?",
+      "ansText": "Ans: 3 s. 16 An ant moving over an apple comes under ............dimensional motion Ans: Two"
+    },
+    {
+      "id": "hspta-u02-016",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "An object travel towards east for 6m, then move towrds north for 8m. Find its distance and displacement",
+      "ansText": "Ans : Distance 14m., Displacement 10m."
+    },
+    {
+      "id": "hspta-u02-017",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "Area under acceleration -time graph is...........? a) Displacement. b) Force. c) Change in velocity. d) Retardation.",
+      "ansText": "Ans:c) Change in velocity"
+    },
+    {
+      "id": "hspta-u02-018",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "From a height an object A thrown up with a speed 40m/s and other object B thrown downwards with same speed. Which one will reach the ground with more speed? a) B b) A c) Same speed d) We can't say.",
+      "ansText": "Ans: c) Same speed"
+    },
+    {
+      "id": "hspta-u02-019",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 20,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "Write an example for a body moving with constant speed and variable velocity?",
+      "ansText": "Ans: Circular motion"
+    },
+    {
+      "id": "hspta-u02-020",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 21,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "A boy starts from a point A, travels to a point B at a distance of 1.5 km and returns to A. If he takes one hour to do so, his average velocity is (a) 3 km/h (b) zero (c) 1.5 km/h (d) 2 km/h",
+      "ansText": "Ans :( b) Zero"
+    },
+    {
+      "id": "hspta-u02-021",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 22,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "What is instantaneous velocity?",
+      "ansText": "Ans : Velocity of a body at any particular instant is a called instantaneous velocity OR It is the rate of change of position at that instant. v=dx dt =lim Δ t→0 Δ x Δt"
+    },
+    {
+      "id": "hspta-u02-022",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 23,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "What does the speedometer of the car shows?",
+      "ansText": "Ans : Instantaneous Velocity"
+    },
+    {
+      "id": "hspta-u02-023",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 24,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "What is instantaneous speed?",
+      "ansText": "Ans :Instantaneous speed is the magnitude of instantaneous velocity."
+    },
+    {
+      "id": "hspta-u02-024",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 25,
+      "scoreSection": "One",
+      "page": 16,
+      "qText": "A boy drops a ball through the window of a train, which is moving with the uniform velocity .What is the path of the ball viewed by another boy standing on the plat form",
+      "ansText": "Ans : Parabola"
+    },
+    {
+      "id": "hspta-u02-025",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 17,
+      "qText": "State in the following cases whether the motion is one , two or three dimensions. a) A butterfly flying around a flower. b) A bus moving along a long and straight road.",
+      "ansText": "Ans:(a)Three dimensional motion. (b)One dimensional motion."
+    },
+    {
+      "id": "hspta-u02-026",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 17,
+      "qText": "Draw the position time graph for - a) State of rest b) State of motion",
+      "ansText": "Ans:a) State of rest b) State of Motion"
+    },
+    {
+      "id": "hspta-u02-027",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 17,
+      "qText": "What are the differences between distance and displacement ?",
+      "ansText": "Ans: DISTANCE DISPLACEMENT Actual length of the path Shortest distance from initial position to final position. Scalar Vector Always positive Can be positive ,zero and negative"
+    },
+    {
+      "id": "hspta-u02-028",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 17,
+      "qText": "In the figure the point 'P' on a wheel of radius 'R' is in contact with the ground . What is the distance and displacement of the point 'P' wheel rolls a half revolution?",
+      "ansText": "Ans: P 2R πR P' Distance=πR Displacement = PP'=√(π R 2)+(2R 2) = R√π 2+4"
+    },
+    {
+      "id": "hspta-u02-029",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 18,
+      "qText": "A car is moving along the circumference of a circle of radius 'r'. a) What is the distance travelled in one revolution? b) What is the displacement in one revolution?",
+      "ansText": "Ans:a) Distance travelled in one revolution = 2πr b) Displacement in one revolution = zero."
+    },
+    {
+      "id": "hspta-u02-030",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 18,
+      "qText": "Look at the graph in fig. (a) and fig.(b) carefully and state which of these can't possible represent one-dimensional motion with reasons",
+      "ansText": "Ans:Both the graphs do not represent one dimensional motion. Because for a moving body two positions at the same time is impossible."
+    },
+    {
+      "id": "hspta-u02-031",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 18,
+      "qText": "Graph representing the motion of two bodies are shown below.. State with reason whether it can represent one-dimensional motion.",
+      "ansText": "Ans: i) Can not represent one dimensional motion. Because velocity can not have two values at the same time. ii) Can not represent one dimensional motion. Because path length can not be decreased with time."
+    },
+    {
+      "id": "hspta-u02-032",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 18,
+      "qText": "Mention the differences between Speed and Velocity.",
+      "ansText": "Ans: SPEED VELOCITY The rate of change of distance. The rate of change of displacement. Scalar Vector Always positive. Can be positive , zero or negative."
+    },
+    {
+      "id": "hspta-u02-033",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 18,
+      "qText": "Distinguish between the average speed and average velocity.",
+      "ansText": "Ans:Average speed: It is the ratio of total distance travelled to the total time taken. Average velocity: It is the ratio of total displacement travelled to the total time taken."
+    },
+    {
+      "id": "hspta-u02-034",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 18,
+      "qText": "Distinguish between instantaneous speed and instantaneous velocity.",
+      "ansText": "Ans:Instantaneous speed: The speed at any instant. V i=dx dt Instantaneous velocity: The velocity at any instant.⃗ V i=⃗dx dt"
+    },
+    {
+      "id": "hspta-u02-035",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 19,
+      "qText": "What is the condition for positive and negative acceleration?",
+      "ansText": "Ans: Positive Acceleration:If the velocity of the body increases with time then its acceleration is positive. Negative acceleration (Deceleration OR Retardation): If the velocity of the body decreases with time then its acceleration is negative."
+    },
+    {
+      "id": "hspta-u02-036",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 19,
+      "qText": "Give example for positive and negative acceleration.",
+      "ansText": "Ans:Example for Positive acceleration: A bus starting from rest. Example for Negative acceleration : A bus coming to rest after applying breaks."
+    },
+    {
+      "id": "hspta-u02-037",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 19,
+      "qText": "What do you mean by deceleration or retardation? Give example.",
+      "ansText": "Ans:If the velocity of a body decreases with time then the acceleration is negative. This negative acceleration is called deceleration or retardation. Example: A bus coming to rest."
+    },
+    {
+      "id": "hspta-u02-038",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 19,
+      "qText": "Show that the slope of position-time graph gives velocity.",
+      "ansText": "Ans:The slope is given by Slope=tan θ = Δ x Δt = velocity. That is the slope of position time graph gives the Velocity."
+    },
+    {
+      "id": "hspta-u02-039",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 19,
+      "qText": "Draw the velocity-time graph for an object in uniform motion. Show that area under the velocity - time graph gives displacement.",
+      "ansText": "Ans:From the graph Area under the graph = v x t = Displacement. That is the area under the Velocity - time graph represents the displacement."
+    },
+    {
+      "id": "hspta-u02-040",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 19,
+      "qText": "Draw the velocity -time graph for uniformly accelerated motion. Show that the slope of velocity- time graph gives acceleration.",
+      "ansText": "Ans:The slope of the graph = tan θ = ΔV Δt = acceleration That is the slope of velocity-time graph gives the acceleration of the body."
+    },
+    {
+      "id": "hspta-u02-041",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 20,
+      "qText": "Show that area under the velocity-time graph of an object moving with constant acceleration in a straight line in certain time interval is equal to the distance covered by the object in that interval.",
+      "ansText": "Ans:Area under the velocity-time graph = Area of trapezium OABD = 1 2(OA+BD)×OD = 1 2(u+v)×t = Average velocity x time interval = Distance travelled."
+    },
+    {
+      "id": "hspta-u02-042",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 20,
+      "qText": "The position - time graph of two objects A and B are shown below. (a) Which body has greater velocity? (b) Find the ratio of velocities of A and B.",
+      "ansText": "Ans:a) Body A.[The slope of position time graph gives the velocity. Higher the slope greater the velocity] b) Ratio of velocities V A V B =Slopeof A Slopeof B V A V B =tan 60 tan30 V A V B = √3 1/√3 = 3"
+    },
+    {
+      "id": "hspta-u02-043",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 19,
+      "scoreSection": "Two",
+      "page": 20,
+      "qText": "A car travelling at a speed 54 km/hr is brought to rest in the 90s. Find the distance travelled by car before coming to rest.",
+      "ansText": "Ans:The initial velocity(u) of the car is =54km/hr = 15m/s The final velocity(v) of the car is = 0 m/s The time taken(t) by the car to come to rest = 90 seconds We must find the acceleration(a) and displacement(s) covered by the car From v= u+at .we find acceleration of the car . By substituting in the equation we get A B 0 = 15 + a(90) a = - 15/90 a = -1/6 m/s² The displacement of the car is given by v²-u² = 2as 0²-15² = 2 x (-1/6)s 225 = (1/3)s s= 225x3 =675 m."
+    },
+    {
+      "id": "hspta-u02-044",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 21,
+      "qText": "Position of an object moving along X axis is given by x= at 2 where a=8.5 m/s2 and t is the time in s. What is the velocity at t=2s.",
+      "ansText": "Ans: v=dx dt =a d t 2 dt =a.2.t v=8.5(2t)=17t when t=2s , v=17×2=34m/s 1 A particle moves along a circle of radius 'R'. It starts from 'A' and moves in clockwise direction. Calculate the distance and displacement of the particle in each case. a) From 'A' to 'C' b) From 'A' to 'B' c) In one complete revolution. Ans:a) From 'A' to 'C' Distance = πR (2πR /2 ) Displacement = 2R b) From 'A' to 'B' Distance = 2π R 4 = πR 2 Displacement = √R 2+R 2=√2R 2=√2R c) For one complete revolution Distance =2πR Displacement =0 2 A car travels from A to B at 60 km/hr and returns to A at 90 km/hr. What is its average velocity and average speed? Ans:Average velocity = 0 (because total displacement =0) Average speed=Total distance Totaltime = S+S t1+t2 A B C = 2S S V 1 + S V 2 = 2V 1V 2 V 1+V 2 = 2 x60 x 90 150 =72 km/hr 3 Velocity is defined as the rate of change of displacement. a) Distinguish between average velocity and instantaneous velocity. b) When does the average velocity becomes equal to the instantaneous velocity? Ans:a) Average velocity: It is the ratio of total displacement travelled to the total time taken. Instantaneous velocity: The velocity at any instant.⃗V i=⃗dx dt b) When the velocity is uniform or constant. 4 Write the equations of motion for a freely falling body. Ans:For a freely falling body u=0 and a=g There fore v=gt S=1 2 gt2 v 2=2gS Snth=(2n-1) g 2 OR Snth=(n-1 2)g 5 A body falling under the effect of gravity is said to be in free fall. a. Draw the velocity-time graph for a freely falling object. b. Define uniform acceleration. c. From the given figures, identify the figure which represents uniformly accelerated motion. Ans:(a) (b) If a body travels with equal change in velocity in equal intervals of time then it is said to be in uniform acceleration. (c) Fig 3 6 Position - time graph of a body is given. a)Estimate the velocity during the time interval t = 2s to t = 3s. b)Displacement of an object is proportional to t 3 . Show that its acceleration is increasing with time. Ans:a)Velocity during the time interval t = 2s to t = 3s. v=Δx Δt =30-10 3-2 =20"
+    },
+    {
+      "id": "hspta-u02-045",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 1,
+      "scoreSection": "Three",
+      "page": 23,
+      "qText": "=20m/ s. b) Given S αt 3 velocity v=ds dt =3t 2 acceleration a=dv dt =6t Thus acceleration aαt That is acceleration increases with time. 7 Acceleration - time graph of a body starts from rest as shown below: a)What is the use of the acceleration-time graph? b)Draw the velocity - time graph using the above graph. c)Find the displacement in the given interval of time from 0 to 3 seconds.",
+      "ansText": "Ans:a) Uses of acceleration-time graph: (i) To find acceleration at any instant. (ii) To find velocity. b) c) Displacement = Area under the graph. = 1"
+    },
+    {
+      "id": "hspta-u02-046",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 2,
+      "scoreSection": "Three",
+      "page": 24,
+      "qText": "x12x 3=18m . 8 When breaks are applied on a moving vehicle, it stops after travelling a distance. This distance is called stopping distance. a) Derive an expression for stopping distance in terms of initial velocity (u) and retardation (a). b) If the initial speed is doubled keeping the retardation same, by how much will the stopping distance change?",
+      "ansText": "Ans: a) By the equation of motion, v 2=u 2+2as Here v=0 a=-a retardation , S--> Stopping distances Therefore 0=u 2-2as Stopping distance S= u 2 2a b) Stopping distance S= u 2 2a If u = 2u, then S '=(2u) 2 2a =4u 2 2a =4S That is Stopping distance becomes four times. V t 12 0 3 6 9 Two Parallel rail tracks run north-south. Train A moves north with a speed of 54km/h and train B moves south with a speed of 90km/h. What is the velocity of B with respect to A Ans: South North Choose positive direction of X axis to be from south to north VA= 54km/h = 15m/s VB= -90km/h = -25m/s VBA = VB-VA = -25 -15 = -40m/s Which means train B appears to A as moving with a speed of 40m/s from north to south"
+    },
+    {
+      "id": "hspta-u02-047",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 1,
+      "scoreSection": "Four",
+      "page": 25,
+      "qText": "Figure given below shows the motion of a school bus starting from the point 'O' and travels along a straight line. a) Complete the following table: b) Is the motion of the bus uniform or non-uniform? Justify your answer. c) Draw the position - time graph of the above motion. d) A student in the school bus notices the speedometer of the bus. Which type of speed is shown by the speedometer?",
+      "ansText": "Ans:(a) Time Taken Displacement from 'O' Velocity 2s 10-0=10m 5 m/s 10 s 50 m 5 m/s b) Uniform motion. Bus travels equal displacements in equal intervals of time. c) d) Instantaneous speed."
+    },
+    {
+      "id": "hspta-u02-048",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 2,
+      "scoreSection": "Four",
+      "page": 26,
+      "qText": "A man walks on a straight road from his home to a market 2.5 km away with a speed of 5 km/h . Finding market closed he instantly turns and walks back home with a speed of 7.5 km/h. a) How long does the man take to reach the market from his home? b) Calculate the time taken to return back to home from the market. c) Find the average speed and magnitude of average velocity.",
+      "ansText": "Ans:a) time= distance speed = 2.5 5 = 1 2 hour =30 minutes. b) time=distance speed = 2.5 7.5 = 1 3 hour =20 minutes. c) Average speed=totaldistance totaltime Total distance = 5 km. totaltime=1 2 +1 3 =5 6 hour Average speed= 5 5/6 = 6 kmph. Average velocity =0. (Because total displacement =0)."
+    },
+    {
+      "id": "hspta-u02-049",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 3,
+      "scoreSection": "Four",
+      "page": 26,
+      "qText": "Velocity-time graph of a ball thrown vertically upwards with an initial velocity is shown in figure. (a) What is the magnitude of initial velocity of the ball ? (b) Calculate the distance travelled by the ball during 20 s, from the graph. (c) Calculate the acceleration of the ball from the graph.",
+      "ansText": "Ans:a)Magnitude of initial velocity = 100m/s. b) Distance = Area under the graph. = 2×1 2 bh = 2×1 2 10×100 = 1000m. c) Acceleration a = Slope of the graph. a=-100 10 a=-10 m/s2"
+    },
+    {
+      "id": "hspta-u02-050",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 4,
+      "scoreSection": "Four",
+      "page": 27,
+      "qText": "The velocity - time graph of an object is given below.",
+      "ansText": "Ans:(a) Displacement. (b)Second equation of motion OR Displacement time relation: From the graph Displacement S = Area under the graph AB = Area of rectangle OADE + Area of triangle ADB = OA×OE+1 2 DB×AD = u×t+ 1 2(v-u)×t = ut+ 1 2 at×t A B D E S=ut+1 2 at2 This is the displacement - time relation."
+    },
+    {
+      "id": "hspta-u02-051",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 5,
+      "scoreSection": "Four",
+      "page": 28,
+      "qText": "An object moving along a straight line covers equal distances in equal intervals of time, it is said to be in uniform motion along a straight line. a) The position - time graph of an object in uniform motion is........... i) a straight line parallel to the time axis. ii) a straight line parallel to the position axis. iii) a straight line inclined to the time axis. iv) a parabola. b)Derive the relation S=ut +1 2 at 2 for uniformly accelerated motion with the help of velocity-time graph. c)Which of the following statements is/are TRUE? i) An object with constant velocity has always constant speed. ii) An object with constant speed has always constant velocity. iii) An object with zero velocity has always zero acceleration. iv) An object with zero acceleration has always zero velocity",
+      "ansText": "Ans:a) iii) a straight line inclined to the time axis. b) Second equation of motion OR Displacement time relation: From the graph Displacement S = Area under the graph AB = Area of rectangle OADE + Area of triangle ADB = OA×OE+1 2 DB×AD = u×t+ 1 2(v-u)×t = ut+ 1 2 at×t S=ut+1 2 at2 A B D E This is the displacement - time relation. c) i) An object with constant velocity has always constant speed."
+    },
+    {
+      "id": "hspta-u02-052",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 6,
+      "scoreSection": "Four",
+      "page": 29,
+      "qText": "Velocity - time graph of a body is given below. a) Which portion of the graph represents uniform retardation? (i) OA (ii)AB (iii) BC (iv) OC b) Find the displacement in time 2s to 7s. c) A stone is dropped from a height h. Arrive at an expression for the time taken to reach the ground.",
+      "ansText": "Ans:a) BC b) Displacement = Area under the line AB(from 2s to 7s); = 6 x 5 =30 m. c) We have S=ut +1 2 at 2 Here S=-h u=0 a=-g -h=0+-1 2 gt 2 t 2=2h g Therefore t=√ 2h g"
+    },
+    {
+      "id": "hspta-u02-053",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 7,
+      "scoreSection": "Four",
+      "page": 29,
+      "qText": "Velocity - time graph of an object is given below. a)What type of motion is indicated by the above graph? b)Derive a relation connecting the displacement and time for this type of motion. c)The ratio of velocity to speed of an object is.................... i. One ii. Greater than one iii. Less than one iv. Either less than one or equal to one.",
+      "ansText": "Ans:a)Uniformly accelerated motion. b)Displacement-time relation: S=ut+1 2 at2 Let S--> Displacement u-->initial velocity v--> final velocity a-->acceleration t-->time. We have Averagevelocity=Totaldisplacement Time V av=S t Also V av=v+u 2 Therefore s t = v+u 2 S=(v+u)t 2 S=(u+at+u)t 2 S=(2u+at)t 2 S=2ut 2 + at 2 2 S=ut+1 2 at2 This is the displacement-time relation. c) iv. Either less than one or equal to one."
+    },
+    {
+      "id": "hspta-u02-054",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 8,
+      "scoreSection": "Four",
+      "page": 30,
+      "qText": "Figure 1 shows displacement-time graph of runner A. Figure 2 shows velocity-time graph of runner B. a) Identify the type of motion the runner A has.--------- i) Uniform motion ii) Non-uniform motion iii) Accelerated motion iv) Jerking motion b)Derive a mathematical relation that connects displacement, velocity and time for runner A. c)Analysing the above two graphs, find which runner will win the race. Why? (Here θ 1 > θ 2 ).",
+      "ansText": "Ans:a) i) Uniform motion b) Velocity -Displacement relation: v 2=u 2+2as Let S--> Displacement u-->initial velocity v--> final velocity a-->acceleration t-->time. We have Average velocity=Totaldisplacement Time V av=S t Also V av=v+u 2 Therefore s t = v+u 2 That is v+u=2S t ---------(1) But v-u=at ---------(2) Multiplying (1) and (2) (v+u)(v-u)=2S t at v 2-u 2=2aS V2=u2+2as This is the velocity-displacement relation. c) Data insufficient."
+    },
+    {
+      "id": "hspta-u02-055",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 9,
+      "scoreSection": "Four",
+      "page": 31,
+      "qText": "Acceleration is defined as the rate of change of velocity. a) Is it possible for a body to have acceleration without velocity? Explain. b) Draw the velocity-time graph of a body moving with uniform acceleration 'a' and initial velocity V0. c) Using the above graph, obtain the equation for displacement in time 't'.",
+      "ansText": "Ans:a)Yes. For example if a body is thrown up , at the highest point the velocity is zero but there is an acceleration downwards. b) c)Second equation of motion OR Displacement time relation: From the graph Displacement S = Area under the graph AB = Area of rectangle OADE + Area of triangle ADB = OA×OE+1 2 DB×AD = u×t+ 1 2(v-u)×t A B D E = ut+ 1 2 at×t S=ut+1 2 at2 This is the displacement - time relation."
+    },
+    {
+      "id": "hspta-u02-056",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 10,
+      "scoreSection": "Four",
+      "page": 32,
+      "qText": "Acceleration - time graph of a body is shown below: a)Draw the corresponding velocity-time graph. b)What does the area under the velocity - time graph represent? c)Arrive at a relation connecting velocity (v) and time (t) for a uniformly accelerated body.",
+      "ansText": "Ans: a) b) Displacement. c)Velocity -time relation: v=u+at Let u--> initial velocity v-->final velocity a-->acceleration t-->time. We have acceleration=Changeinvelocity time a= v-u t v-u=at v=u+at This is the velocity -time relation."
+    },
+    {
+      "id": "hspta-u02-057",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 11,
+      "scoreSection": "Four",
+      "page": 32,
+      "qText": "a) The figure shown the position - time graph of a body moving along a straight line. i) Draw the velocity-time graph of the body. ii) From the graph, find the displacement in 20 seconds. b) From the velocity-time graph of a body moving with uniform acceleration, deduce the velocity-time relation and the velocity-displacement relation.",
+      "ansText": "Ans:a) (i) (ii) Displacement = Area under the graph =2 x 5 + (-2x5) =0 b) First equation of motion (velocity-time relation) From the graph , Acceleration a = Slope of velocity time graph AB. 0 2 -2 15 20 V t A B D E a= DB AD =(v-u) t v - u = at v=u+at This is the first equation of motion or velocity-time relation. Third equation of motion OR Velocity-Displacement relation: From the graph Displacement travelled S = Area of trapezium OABE = 1 2(EB+OA)×OE=1 2 (EB+ED)×OE --------(1) acceleration a = slope of the graph AB a= DB AD =EB-ED OE Therefore OE= EB-ED a --------(2) Substituting eqn (2) in eqn (1) S=1 2(EB+ED)×(EB-ED) a S=1 2 (EB 2-ED 2) a (EB 2-ED 2)=2as (v 2-u 2)=2as v 2=u 2+2as This is the velocity -Displacement relation."
+    },
+    {
+      "id": "hspta-u02-058",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 12,
+      "scoreSection": "Four",
+      "page": 34,
+      "qText": "If v is the velocity and a is the acceleration, give an example of a physical situation for each of the following cases. a) V ≠ 0, a = 0 b) V = 0, a ≠ 0 c) V > 0, a < 0",
+      "ansText": "Ans:a)A ball moving with uniform velocity. b)A ball thrown up to reach the highest point. c)A ball moving upward."
+    },
+    {
+      "id": "hspta-u02-059",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 1,
+      "scoreSection": "Five",
+      "page": 35,
+      "qText": "Derive the following equations of motion for a body moving with uniform acceleration in a straight line. a) v=u+at b) S=ut+1 2 at2 c) v 2=u 2+2as",
+      "ansText": "Ans:a)Velocity -time relation: v=u+at Let u--> initial velocity v-->final velocity a-->acceleration t-->time. We have acceleration=Changeinvelocity time a= v-u t v-u=at v=u+at This is the velocity -time relation. b)Displacement-time relation: S=ut+1 2 at2 Let S--> Displacement u-->initial velocity v--> final velocity a-->acceleration t-->time. We have Averagevelocity=Totaldisplacement Time V av=S t Also V av=v+u 2 Therefore s t = v+u 2 S=(v+u)t 2 S=(u+at+u)t 2 S=(2u+at)t 2 S=2ut 2 + at 2 2 S=ut+1 2 at2 This is the displacement-time relation. c) Velocity -Displacement relation: v 2=u 2+2as Let S--> Displacement u-->initial velocity v--> final velocity a-->acceleration t-->time. We have Average velocity=Totaldisplacement Time V av=S t Also V av=v+u 2 Therefore s t = v+u 2 That is v+u=2S t ---------(1) But v-u=at ---------(2) Multiplying (1) and (2) (v+u)(v-u)=2S t at v 2-u 2=2aS V2=u2+2as This is the velocity-displacement relation."
+    },
+    {
+      "id": "hspta-u02-060",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 2,
+      "scoreSection": "Five",
+      "page": 36,
+      "qText": "Derive the equations of motion for a uniformly accelerating body from velocity-time graph.",
+      "ansText": "Ans:a)First equation of motion (velocity-time relation) From the graph , Acceleration a = Slope of velocity time graph AB. a= DB AD =(v-u) t v - u = at v=u+at This is the first equation of motion or velocity-time relation. b) Second equation of motion OR Displacement time relation: From the graph A B D E Displacement S = Area under the graph AB = Area of rectangle OADE + Area of triangle ADB = OA×OE+1 2 DB×AD = u×t+ 1 2(v-u)×t = ut+ 1 2 at×t S=ut+1 2 at2 This is the displacement - time relation. c) Third equation of motion OR Velocity-Displacement relation: From the graph Displacement travelled S = Area of trapezium OABE = 1 2(EB+OA)×OE=1 2 (EB+ED)×OE --------(1) acceleration a = slope of the graph AB a= DB AD =EB-ED OE Therefore OE= EB-ED a -----------(2) Substituting eqn (2) in eqn (1) S=1 2(EB+ED)×(EB-ED) a S=1 2 (EB 2-ED 2) a (EB 2-ED 2)=2as (v 2-u 2)=2as v 2=u 2+2as This is the velocity -Displacement relation."
+    },
+    {
+      "id": "hspta-u02-061",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 3,
+      "scoreSection": "Five",
+      "page": 37,
+      "qText": "Free fall is a uniformly accelerated motion. a) Draw the velocity - time graph of free fall. b) A ball is thrown vertically upwards with a velocity of 20 ms-1 from the top of a building. The height of the point from where the ball is thrown is 25.0 m from the ground. i) How high will the ball rise? ii) How long will it be before the ball hits the ground?",
+      "ansText": "Ans:(a) (b) (i) Here u= +20 m/s. a=g=-10 m/s2 At the highest point v=0 By equation of motion v 2=u 2+2aS 0=20 2-2 x10 xS 20 S=400 S=20 m (ii) Net displacement S = -25 m u=+20m/s. a=g=-10m/s2 By equation of motion S=ut+1 2 at2 -25=20t-5t 2 5t 2-20t-25=0 t 2-4t-5=0 (t+1)(t-5)=0 therefore t=5 s."
+    },
+    {
+      "id": "hspta-u02-062",
+      "source": "hspta_malappuram",
+      "unit": 2,
+      "number": 4,
+      "scoreSection": "Five",
+      "page": 38,
+      "qText": "An object released near the surface of the earth is said to be in free fall. (Neglect the air resistance) a). Choose the correct alternative from the clues given at the end of the statement. \"Free fall is an example of........ accelerated motion\"(uniformly/non-uniformly) b). The incomplete table shows the velocity (v) of a freely falling object in a time interval of 1s. (Take g=10 m/s 2 ). Complete the table and draw the velocity time graph. c). Area under velocity-time graph gives ........",
+      "ansText": "Ans:a)\"Free fall is an example of uniformly accelerated motion\" b) c)Displacement."
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u02-q01-01",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 1,
+      "page": 9,
+      "qText": "A car is moving along a straight line OP as shown in figure. It moves from O to P in 18s and returns from P to Q in 6s.What is the average velocity and average speed of the car in going from a) O to P b) O to P and back to Q",
+      "ansText": "Solution: a) O to P O Q P 0 240m 360m Average speed = distance timeinterval= pathlength timeinterval= 360 18 =20m/s Average velocity = dispacement timeinterval= finalposition-initialposition finaltime-initialtime = 360 18 = 20 ms ⁄ b) O to P and back to Q Average speed = 480 24 = 20 ms ⁄ Average velocity = 240 24 = 10 ms ⁄"
+    },
+    {
+      "id": "aptnum-u02-q02-02",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 2,
+      "page": 9,
+      "qText": "A car travels from A to B at 60km/hr and returns to A at 90km/hr. What is the average velocity and average speed?",
+      "ansText": "Solution: Average speed = 2v1v2 v1+v2= 2x60x90 60+90 = 72 kmhr ⁄ = 20 ms ⁄ Average velocity =0"
+    },
+    {
+      "id": "aptnum-u02-q03-03",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 3,
+      "page": 9,
+      "qText": "Position -time graph of a body is given AN INITIATIVE BY APT KOZHIKODE a)Estimate the velocity during the time interval t=2s to t=3s b)Displacement of an object is proportional to t 3 ,show that its acceleration increases with time",
+      "ansText": "Solution:a) velocity =slope of x-t graph in the time interval 2-3 s v = 30-10 3-2 = 20 ms ⁄ b) s∝t3 v= ds dt= dt3 dt= 3t2 a= dv dt= d3t2 dt= 6t a∝t"
+    },
+    {
+      "id": "aptnum-u02-q04-04",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 4,
+      "page": 10,
+      "qText": "Fig (1) shows displacement- time graph of runner A and fig (2) shows velocity-time graph of runner B a)Identify the type of motion the runner A has b)Analysing the above two graph ,find which runner will win the race. Why?",
+      "ansText": "Solution: a)Uniform motion b) Runner B will win the race. Because his velocity is increasing"
+    },
+    {
+      "id": "aptnum-u02-q05-05",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 5,
+      "page": 10,
+      "qText": "The figure shows the position -time graph of a body moving along a straight line a)Draw v-t graph b)From the graph find the displacement in 20s AN INITIATIVE BY APT KOZHIKODE Solution a) b) displacement =area under v-t graph =(2x5)+0+(-2x5) =0",
+      "ansText": ""
+    },
+    {
+      "id": "aptnum-u02-q06-06",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 6,
+      "page": 11,
+      "qText": "v-t graph of a body is given below. a)Which portion of the graph represents uniform acceleration uniform retardation and uniform motion b) Find the displacement in the time 2s - 7s",
+      "ansText": "Solution: a) OA , BC ,AB b) displacement =area under v-t graph AN INITIATIVE BY APT KOZHIKODE =(7-2)× 6 = 30m"
+    },
+    {
+      "id": "aptnum-u02-q07-07",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 7,
+      "page": 12,
+      "qText": "Velocity -time graph of an object is given below a) What type of motion is indicated by the above graph b) Ratio of velocity to speed of an object is i) one ii) Greater than one iii) Less than one iv) Either less than one or equal to one",
+      "ansText": "Solution: a) the graph indicates uniformly accelerated motion b) either less than one or equal to one"
+    },
+    {
+      "id": "aptnum-u02-q08-08",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 8,
+      "page": 12,
+      "qText": "If v is velocity and a is acceleration give an example of a physical situation for each of the following case a) v≠ 0 ,a = 0 b) v=0 , a ≠ 0 c) v> 0 ,a < 0 d) v< 0 ,a > 0",
+      "ansText": "Solution: a)an object in uniform motion b)an object at maximum height c)an object moving in positive direction with decreasing velocity d)an object moving in negative direction with increasing velocity"
+    },
+    {
+      "id": "aptnum-u02-q09-09",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 9,
+      "page": 12,
+      "qText": "A player throws a ball vertically upwards with an initial speed of 29.4m/s. a)What is the direction of acceleration during the upward motion of the ball. b) What are the velocity and acceleration of the ball at the highest point? of its motion c)To what height does the ball rise d) How long does the ball take to reach the highest point?",
+      "ansText": "Solution: a)Direction of acceleration during upward motion is down ward b)At the highest point of its motion v=0 a=-g = - 9.8ms-2 AN INITIATIVE BY APT KOZHIKODE To find height v2 -u2 = 2as 0-29. 4 2 = -2 × 9. 8 × s s=44.1m to find time v=u+at 0=29.4-9.8t t=3s"
+    },
+    {
+      "id": "aptnum-u02-q10-10",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 10,
+      "page": 13,
+      "qText": "A coin dropped from the top of Leaning tower of Pisa reaches the bottom in 3.42s.What is the height of the tower",
+      "ansText": "Solution: s = ut+ 1 2 at2 h=0+( 0.5× -9. 8 × 3.42x3.42) =-57.31m"
+    },
+    {
+      "id": "aptnum-u02-q11-11",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 11,
+      "page": 13,
+      "qText": "A boy is playing with a ball on the terrace of a multi storey building of 25m height . Calculate the time the ball take to reach the ground if a)he drops the ball b)he throws the ball vertically up with a speed of 20m/s c)he throws the ball vertically down with a speed of 20m/s",
+      "ansText": "Solution: a) free fall s=ut+ 1 2 at2 -25 = 0 - 1 2 x9.8xt2t= 2.25s b) Time taken to reach maximum height v = u+at 0 =20-9.8t t=2.04s Distance covered in upward direction v2 -u2 = 2as 0-(20x20) = 2 × -9. 8 × s s= 20.4m Total distance from maximum height =20.4+25=45.4m s= ut+ 1 2 at2 -45.4 =0+ × -9. 8t2 t= 3s total time =2.04+3=5.04s AN INITIATIVE BY APT KOZHIKODE c) S=ut+ 1 2 at2 -25 =-20t + 0.5× -10t2 -25 =-20t-5 t2 -5 =-4t- t2 t2+4t-5=0 (t+5)(t-1)=0 t=-5s or t=1s t=1s"
+    },
+    {
+      "id": "aptnum-u02-q12-12",
+      "source": "apt_numerical",
+      "unit": 2,
+      "number": 12,
+      "page": 14,
+      "qText": "When brakes are applied on a moving vehicle, it stops after travelling a distance called stopping distance. If the initial speed is doubled keeping the retardation same , by how much will the stopping distance change",
+      "ansText": "Solution: initial stopping distance S1 = U2 2a final stopping distance S2 = (2u)2 2a=4s1 change in stopping distance =3s1 AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q07",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 7,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 2,
+      "classifyNote": "hits=['highest point of its motion']",
+      "text": "A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the highest point of its motion ?",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q11-11",
+        "score": 0.544
+      },
+      "aptMatch": {
+        "id": "apt-u02-q01",
+        "score": 0.944
+      }
+    },
+    {
+      "id": "march2021-q18",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 18,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 2,
+      "classifyNote": "hits=['velocity-time', 'astronaut in a space shuttle']",
+      "text": "An astronaut in a space shuttle moves along a straight line. The data given below give the measured velocities starting from t = 2s. Time(s) 2 4 6 8 10 12 13 16 Velocity(m/s) 2 4 6 2 0 -2 -4 -2 Draw the velocity-time graph from 2s to 16s (use of graph paper is not required)",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q05-05",
+        "score": 0.996
+      },
+      "aptMatch": {
+        "id": "apt-u02-q02",
+        "score": 0.66
+      }
+    },
+    {
+      "id": "march2021-q37",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 37,
+      "sectionMarks": "5",
+      "partMarks": [],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "unitGuess": 2,
+      "classifyNote": "hits=['v-t curve', 'x = v0t']",
+      "text": "v-t curve for an object with uniform acceleration is given below. Using this graph derive the relation, x = v0t + 1 2at2 and v2 = v2 0 + 2 ax.",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q06-06",
+        "score": 0.966
+      },
+      "aptMatch": {
+        "id": "apt-u02-q03",
+        "score": 0.839
+      }
+    },
+    {
+      "id": "march2022-q08",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 8,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 2,
+      "classifyNote": "hits=['position - time', 'velocity - time']",
+      "text": "The position - time graph of an object is shown below. Draw the velocity - time graph and find total displacement.",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q07-07",
+        "score": 0.991
+      },
+      "aptMatch": {
+        "id": "apt-u02-q07",
+        "score": 0.9
+      }
+    },
+    {
+      "id": "march2022-q23",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 23,
+      "sectionMarks": "4",
+      "partMarks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "unitGuess": 2,
+      "classifyNote": "hits=['v-t graph', 'uniform positive acceleration', 'tower of height']",
+      "text": "A particle is moving along X-axis with uniform positive acceleration. (a) Obtain an expression for displacement by drawing v-t graph. (b) A ball is thrown vertically upwards with a velocity of 20 m/s from the top of a tower of height 25 m from ground. How long does it remain in air ? (g = 10 ms-2)",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q08-08",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u02-q08",
+        "score": 0.954
+      }
+    },
+    {
+      "id": "march2023-q08",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 8,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 2,
+      "classifyNote": "hits=['time taken to reach maximum height']",
+      "text": "A ball is thrown vertically upwards with an initial velocity u. Calculate the time taken to reach maximum height.",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q11-11",
+        "score": 0.991
+      },
+      "aptMatch": {
+        "id": "apt-u02-q11",
+        "score": 0.953
+      }
+    },
+    {
+      "id": "march2023-q15",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 15,
+      "sectionMarks": "3",
+      "partMarks": [
+        "1",
+        "2"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 2,
+      "classifyNote": "hits=['velocity-time', 'zero velocity which is accelerating']",
+      "text": "(a) Give an example for a body possessing zero velocity which is accelerating. (b) Show that area under velocity-time graph gives displacement.",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q12-12",
+        "score": 0.971
+      },
+      "aptMatch": {
+        "id": "apt-u02-q12",
+        "score": 0.676
+      }
+    },
+    {
+      "id": "march2024-q10",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 10,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 2,
+      "classifyNote": "hits=['v = u + at']",
+      "text": "Derive the relation v = u + at.",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q13-13",
+        "score": 0.963
+      },
+      "aptMatch": {
+        "id": "apt-u02-q14",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q26",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 26,
+      "sectionMarks": "5",
+      "partMarks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 2,
+      "classifyNote": "hits=['velocity-time', 'v-t graph', 'uniformly accelerated']",
+      "text": "(a) Draw velocity-time graph for uniformly accelerated motion. (b) Write the significance of v-t graph. (c) Derive the equation s = ut + 2 1 at2 from the v-t graph.",
+      "kamilMatch": {
+        "id": "kamil-u02-pyq-q14-14",
+        "score": 0.885
+      },
+      "aptMatch": {
+        "id": "apt-u02-q03",
+        "score": 0.588
+      }
+    }
+  ]
+}

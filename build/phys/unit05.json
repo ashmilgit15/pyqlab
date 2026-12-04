@@ -1,0 +1,3657 @@
+{
+  "unit": 5,
+  "title": "Work, Energy and Power",
+  "counts": {
+    "aneesh": 35,
+    "aneeshPhysicalWorld": 0,
+    "saju": 22,
+    "sajuUnmatchedInAneesh": 2,
+    "kamilPyq": 13,
+    "kamilExtra": 7,
+    "aptKozhikode": 14,
+    "hspta": 63,
+    "aptNumerical": 10,
+    "march2021_2024": 11
+  },
+  "pageRanges": {
+    "aneesh": [
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39
+    ],
+    "saju": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "kamilPdf": "11_kamil_ch05.pdf",
+    "kamilPyqStartPage": 6,
+    "aptKozhikode": [
+      19,
+      20,
+      21
+    ],
+    "hspta": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86
+    ],
+    "aptNumerical": [
+      24,
+      25,
+      26
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u05-ch06-q1",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 32,
+      "pageEnd": 32,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "An object is dropped from a height H as shown below : Show that total energy is conserved at the points A, B and C.",
+      "solutionHint": {
+        "id": "apt-u05-q07",
+        "score": 0.514
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q2",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Two bodies of masses m1 and m2 have the same linear momentum. What is the ratio of their kinetic energies ?",
+      "solutionHint": {
+        "id": "hspta-u05-036",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q3",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Work done by a man in lifting a bucket out of a well.",
+          "page": 33
+        },
+        {
+          "label": "b",
+          "text": "Work done by friction on a body sliding down an inclined plane.",
+          "page": 33
+        },
+        {
+          "label": "c",
+          "text": "Work done by an applied force on a body moving on a rough horizontal plane.",
+          "page": 33
+        },
+        {
+          "label": "d",
+          "text": "Work done by the resistive force of air on a vibrating pendulum.",
+          "page": 33
+        }
+      ],
+      "text": "Find out the sign of work done in the following cases : (a) Work done by a man in lifting a bucket out of a well. (b) Work done by friction on a body sliding down an inclined plane. (c) Work done by an applied force on a body moving on a rough horizontal plane. (d) Work done by the resistive force of air on a vibrating pendulum.",
+      "solutionHint": {
+        "id": "hspta-u05-035",
+        "score": 0.973
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q4",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find out the potential energy, kinetic energy and total energy from the graph.",
+          "page": 33
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression to find the potential energy of a spring. (1.5 + 1.5 )",
+          "page": 33
+        }
+      ],
+      "text": "Graphs of the potential energy, kinetic energy and total energy of an oscillating spring is shown in figure : (a) Find out the potential energy, kinetic energy and total energy from the graph. (b) Derive an expression to find the potential energy of a spring. (1.5 + 1.5 )",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q5",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is meant by completely inelastic collision?",
+          "page": 33
+        },
+        {
+          "label": "b",
+          "text": "Show that in a perfectly elastic collision in one dimension, the relative velocity after collision is numerically equal to relative velocity before collision.",
+          "page": 33
+        }
+      ],
+      "text": "Several games such as billiards, marbles or czurom involve collision. (a) What is meant by completely inelastic collision? (b) Show that in a perfectly elastic collision in one dimension, the relative velocity after collision is numerically equal to relative velocity before collision.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q6",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A light body and a heavy body have equal kinetic energies, which one has greater momentum?",
+      "solutionHint": {
+        "id": "hspta-u05-038",
+        "score": 0.978
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q7",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Express power in terms of force and velocity.",
+          "page": 33
+        },
+        {
+          "label": "b",
+          "text": "An elevator carrying the maximum load of 1800 kg is moving up with a constant speed of 2 ms-l. The frictional force opposing the motion is 4000 N. Determine the minimum power delivered by the motor to the elevator.",
+          "page": 33
+        },
+        {
+          "label": "c",
+          "text": "Express your above answer in horse power?",
+          "page": 33
+        }
+      ],
+      "text": "Power is the rate at which work is done. a) Express power in terms of force and velocity. b) An elevator carrying the maximum load of 1800 kg is moving up with a constant speed of 2 ms-l. The frictional force opposing the motion is 4000 N. Determine the minimum power delivered by the motor to the elevator. c) Express your above answer in horse power?",
+      "solutionHint": {
+        "id": "hspta-u05-058",
+        "score": 0.805
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q8",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 33,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Write any two properties of conservative force.",
+      "solutionHint": {
+        "id": "hspta-u05-037",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q9",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 33,
+      "pageEnd": 34,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "When a conservative force does positive work on a body, the potential energy of the body .................. 1.increases 2.decreases 3.remain unaltered",
+          "page": 33
+        },
+        {
+          "label": "b",
+          "text": "Work was done by a body against friction always results in a loss of it's.............. 1. kinetic energy 2. potential energy",
+          "page": 33
+        },
+        {
+          "label": "c",
+          "text": "The quantity which is conserved in an in an elastic collision of two bodies is ............. 1. total kinetic energy 2. total linear momentum",
+          "page": 34
+        }
+      ],
+      "text": "Select the CORRECT alternative. a. When a conservative force does positive work on a body, the potential energy of the body .................. 1.increases 2.decreases 3.remain unaltered b. Work was done by a body against friction always results in a loss of it's.............. 1. kinetic energy 2. potential energy c. The quantity which is conserved in an in an elastic collision of two bodies is ............. 1. total kinetic energy 2. total linear momentum",
+      "solutionHint": {
+        "id": "hspta-u05-001",
+        "score": 0.501
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q10",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which one will have greater momentum?",
+          "page": 34
+        },
+        {
+          "label": "b",
+          "text": "If the mass of truck is 100 times greater than that of the car, find the ratio of velocity of the truck to that of the car.",
+          "page": 34
+        }
+      ],
+      "text": "A car and a truck have the same kinetic energies at a certain instant while they are moving along two parallel roads. a. Which one will have greater momentum? b. If the mass of truck is 100 times greater than that of the car, find the ratio of velocity of the truck to that of the car.",
+      "solutionHint": {
+        "id": "hspta-u05-053",
+        "score": 0.704
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q11",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Work was done by centripetal force in circular motion.",
+          "page": 34
+        },
+        {
+          "label": "b",
+          "text": "Work was done by friction.",
+          "page": 34
+        },
+        {
+          "label": "c",
+          "text": "Work was done by the gravitational force on a freely falling object.",
+          "page": 34
+        },
+        {
+          "label": "d",
+          "text": "Work was done by the applied force in lifting an object",
+          "page": 34
+        }
+      ],
+      "text": "Write the work done in each of the following cases as zero, positive or negative. a. Work was done by centripetal force in circular motion. b. Work was done by friction. c. Work was done by the gravitational force on a freely falling object. d. Work was done by the applied force in lifting an object",
+      "solutionHint": {
+        "id": "hspta-u05-039",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q12",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "2+3"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive a mathematical expression to explain work-energy theorem.",
+          "page": 34
+        },
+        {
+          "label": "b",
+          "text": "A particle of mass 4 m kg which is at rest explodes into three fragments. Two of the fragments each of mass m kg are found to move in mutually perpendicular directions with speed v m/s each. Find the energy released in the process of explosion.",
+          "page": 34
+        }
+      ],
+      "text": "The total mechanical energy of the system is conserved, if the forces doing work on it are conservative. a) Derive a mathematical expression to explain work-energy theorem. b) A particle of mass 4 m kg which is at rest explodes into three fragments. Two of the fragments each of mass m kg are found to move in mutually perpendicular directions with speed v m/s each. Find the energy released in the process of explosion.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q13",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The energy possessed by a body by virtue of motion is known as .............",
+          "page": 34
+        },
+        {
+          "label": "b",
+          "text": "A body of mass 5 kg initially at rest is subjected to a horizontal force of 20 N. What is the kinetic energy acquired by the body at the end of 10 s?",
+          "page": 34
+        },
+        {
+          "label": "c",
+          "text": "State whether the following statement is TRUE or FALSE. \"The change in kinetic energy of a particle is equal to the work done on it by the net force\".",
+          "page": 34
+        }
+      ],
+      "text": "\"Energy of a body is defined as its capacity of doing work\". a. The energy possessed by a body by virtue of motion is known as ............. b. A body of mass 5 kg initially at rest is subjected to a horizontal force of 20 N. What is the kinetic energy acquired by the body at the end of 10 s? c. State whether the following statement is TRUE or FALSE. \"The change in kinetic energy of a particle is equal to the work done on it by the net force\".",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q14",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 34,
+      "pageEnd": 34,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the work energy theorem.",
+          "page": 34
+        },
+        {
+          "label": "b",
+          "text": "Show that the potential energy of a body is completely converted into kinetic energy during its free fall under the gravity.",
+          "page": 34
+        },
+        {
+          "label": "c",
+          "text": "A man carefully brings down a glass sheet from a height 2 m to the ground. The work done by him is ......... (i) negative (ii) zero (iii) positive (iv) unpredictable",
+          "page": 34
+        }
+      ],
+      "text": "a) State the work energy theorem. b) Show that the potential energy of a body is completely converted into kinetic energy during its free fall under the gravity. c) A man carefully brings down a glass sheet from a height 2 m to the ground. The work done by him is ......... (i) negative (ii) zero (iii) positive (iv) unpredictable",
+      "solutionHint": {
+        "id": "hspta-u05-026",
+        "score": 0.539
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q15",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 34,
+      "pageEnd": 35,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the energy possessed by the body at maximum height. Write an equation for it.",
+          "page": 35
+        },
+        {
+          "label": "b",
+          "text": "A man of mass 60 kg carries a stone of mass 20 kg to the top of a multi-storeyed building of height 50m. Calculate the total energy spent by him? (9.8m/s 2 )",
+          "page": 35
+        }
+      ],
+      "text": "Force is required to lift a body from the ground to a height h and work is measured as the product of force and magnitude of displacement. a) Name the energy possessed by the body at maximum height. Write an equation for it. b) A man of mass 60 kg carries a stone of mass 20 kg to the top of a multi-storeyed building of height 50m. Calculate the total energy spent by him? (9.8m/s 2 )",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q16",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 35,
+      "pageEnd": 35,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which is the type of energy possessed by this body at a height h?",
+          "page": 35
+        },
+        {
+          "label": "b",
+          "text": "Prove that total mechanical energy is conserved at B and C.",
+          "page": 35
+        },
+        {
+          "label": "c",
+          "text": "A body of mass 5kg is thrown vertically up with a kinetic energy of 490 J. Find the height at which the kinetic energy of the body becomes half of the original value.",
+          "page": 35
+        }
+      ],
+      "text": "The figure shows a body of mass m placed at a height h. A, B and C are the three points on the trajectory of this body. a) Which is the type of energy possessed by this body at a height h? b) Prove that total mechanical energy is conserved at B and C. c) A body of mass 5kg is thrown vertically up with a kinetic energy of 490 J. Find the height at which the kinetic energy of the body becomes half of the original value.",
+      "solutionHint": {
+        "id": "hspta-u05-060",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q17",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 35,
+      "pageEnd": 35,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The work done in sliding a load is ......... with respect to frictional force. (zero, positive, negative, infinity)",
+          "page": 35
+        },
+        {
+          "label": "b",
+          "text": "State and prove the work energy theorem for constant force.",
+          "page": 35
+        },
+        {
+          "label": "c",
+          "text": "A pump on the ground floor of a building can pump water to fill a tank of volume 30 m 3 in 15 minutes. If the tank is 40 m above the ground and the efficiency of the pump is 30%, how munch electric power is consumed by the pump?",
+          "page": 35
+        }
+      ],
+      "text": "The scalar product of force and displacement gives work. It can be negative, zero or positive. a) The work done in sliding a load is ......... with respect to frictional force. (zero, positive, negative, infinity) b) State and prove the work energy theorem for constant force. c) A pump on the ground floor of a building can pump water to fill a tank of volume 30 m 3 in 15 minutes. If the tank is 40 m above the ground and the efficiency of the pump is 30%, how munch electric power is consumed by the pump?",
+      "solutionHint": {
+        "id": "hspta-u05-061",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q18",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 35,
+      "pageEnd": 35,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "When two object collide, after collision they could move together, the collision is........ (elastic, completely elastic, inelastic, completely inelastic)",
+          "page": 35
+        },
+        {
+          "label": "b",
+          "text": "Show that in a perfectly elastic collision in one dimension, relative velocity after collision is equal to relative velocity before collision.",
+          "page": 35
+        },
+        {
+          "label": "c",
+          "text": "A ball at rest is dropped from a height of 12 m. It loses 25% of its kinetic energy on striking the ground. Find the height at which it bounces.",
+          "page": 35
+        }
+      ],
+      "text": "Several such as billiards, marbles, or caroms involve collisions. a) When two object collide, after collision they could move together, the collision is........ (elastic, completely elastic, inelastic, completely inelastic) b) Show that in a perfectly elastic collision in one dimension, relative velocity after collision is equal to relative velocity before collision. c) A ball at rest is dropped from a height of 12 m. It loses 25% of its kinetic energy on striking the ground. Find the height at which it bounces.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q19",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 35,
+      "pageEnd": 35,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Below figure represents two point masses, m 1 and m 2 approaching each other with speeds u 1 and u 2. Let them undergo one-dimensional collision and retrieve each other with velocities v 1 and v 2 . Show that ( u 1 - u 2 ) = - ( v 1 - v 2 ). i.e. before and after collision, their relative velocities are equal.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q20",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1+1+2"
+      ],
+      "pageStart": 36,
+      "pageEnd": 36,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the force - displacement graph.",
+          "page": 36
+        },
+        {
+          "label": "b",
+          "text": "How can you find the work done from the above graph?",
+          "page": 36
+        },
+        {
+          "label": "c",
+          "text": "Suggest any two situations in which the work done by a force is zero.",
+          "page": 36
+        },
+        {
+          "label": "d",
+          "text": "A ball is pushed with a force of 3N for 2s along a frictionless track. The graph shows the force on the body against time. How much work is done by the force?",
+          "page": 36
+        }
+      ],
+      "text": "From the table given below: a) Draw the force - displacement graph. b) How can you find the work done from the above graph? c) Suggest any two situations in which the work done by a force is zero. d) A ball is pushed with a force of 3N for 2s along a frictionless track. The graph shows the force on the body against time. How much work is done by the force?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q21",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+2+3"
+      ],
+      "pageStart": 36,
+      "pageEnd": 36,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the network done by the external force on the car?",
+          "page": 36
+        },
+        {
+          "label": "b",
+          "text": "State work energy theorem.",
+          "page": 36
+        },
+        {
+          "label": "c",
+          "text": "A bullet of mass 10g and velocity 800 m/s is passed through a mud wall of thickness 1 m. Its velocity reduces to 100m/s. Find the average resistance offered by the mud wall.",
+          "page": 36
+        }
+      ],
+      "text": "A car is moving with a constant speed on straight line a) What is the network done by the external force on the car? b) State work energy theorem. c) A bullet of mass 10g and velocity 800 m/s is passed through a mud wall of thickness 1 m. Its velocity reduces to 100m/s. Find the average resistance offered by the mud wall.",
+      "solutionHint": {
+        "id": "hspta-u05-041",
+        "score": 0.611
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q22",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 36,
+      "pageEnd": 36,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Fill in the blanks.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q23",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 36,
+      "pageEnd": 36,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State and explain the work done in the following situations:",
+          "page": 36
+        },
+        {
+          "label": "i",
+          "text": "A person carrying a heavy load walks on a level road.",
+          "page": 36
+        },
+        {
+          "label": "ii",
+          "text": "A man spending his energy by pushing on a concrete wall.",
+          "page": 36
+        },
+        {
+          "label": "b",
+          "text": "A constant force of 200 N displaces a body through 5m in the direction of the force. Find the work done on the body.",
+          "page": 36
+        }
+      ],
+      "text": "a) State and explain the work done in the following situations: i) A person carrying a heavy load walks on a level road. ii) A man spending his energy by pushing on a concrete wall. b) A constant force of 200 N displaces a body through 5m in the direction of the force. Find the work done on the body.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q24",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State and prove that the law of conservation of energy for a freely falling body.",
+          "page": 37
+        },
+        {
+          "label": "b",
+          "text": "Draw graphically the variation of kinetic energy and potential energy with the height of the body in the above case.",
+          "page": 37
+        }
+      ],
+      "text": "a) State and prove that the law of conservation of energy for a freely falling body. b) Draw graphically the variation of kinetic energy and potential energy with the height of the body in the above case.",
+      "solutionHint": {
+        "id": "hspta-u05-062",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q25",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Fill in the blanks:",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q26",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Calculate the work done in lifting a body of mass 10 kg to a height of 10 m above the ground.",
+          "page": 37
+        },
+        {
+          "label": "b",
+          "text": "State and prove the law of conservation of energy of a freely falling body.",
+          "page": 37
+        },
+        {
+          "label": "c",
+          "text": "Draw the variation of KE and PE with the height of the body.",
+          "page": 37
+        }
+      ],
+      "text": "Work is required to lift a body through a height from the ground. a) Calculate the work done in lifting a body of mass 10 kg to a height of 10 m above the ground. b) State and prove the law of conservation of energy of a freely falling body. c) Draw the variation of KE and PE with the height of the body.",
+      "solutionHint": {
+        "id": "hspta-u05-051",
+        "score": 0.753
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q27",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A force is required to do work. The work done by a force is the product of displacement and the component of force in the direction of displacement. Prove this statement.",
+      "solutionHint": {
+        "id": "hspta-u05-043",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q28",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Consider a body falling freely through the atmosphere. Neglecting the air resistance prove that the total mechanical energy of the body remains constant throughout the fall.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q29",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the force-displacement graph.",
+          "page": 37
+        },
+        {
+          "label": "b",
+          "text": "If 'A' is the area of the graph, what quantity does A t indicate?",
+          "page": 37
+        }
+      ],
+      "text": "Ramesh lifts a body of mass 'm' to a height 'h' near the surface of the earth in a time 't'. a) Draw the force-displacement graph. b) If 'A' is the area of the graph, what quantity does A t indicate?",
+      "solutionHint": {
+        "id": "hspta-u05-044",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u05-ch06-q30",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 37,
+      "pageEnd": 37,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A lorry and a car moving with a same kinetic energy are stopped by applying breaks which provides the same retardation. Which of them will come to a rest in a shorter distance? Explain.",
+          "page": 37
+        },
+        {
+          "label": "b",
+          "text": "If the kinetic energy of a body is doubled, what is the percentage change in its linear momentum?",
+          "page": 37
+        }
+      ],
+      "text": "According to the work-energy theorem, work done by a force on a body is equal to change in its kinetic energy. a) A lorry and a car moving with a same kinetic energy are stopped by applying breaks which provides the same retardation. Which of them will come to a rest in a shorter distance? Explain. b) If the kinetic energy of a body is doubled, what is the percentage change in its linear momentum?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q31",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 38,
+      "pageEnd": 38,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the work done by the centripetal force on the ball?",
+          "page": 38
+        },
+        {
+          "label": "b",
+          "text": "An arrow shot from a bow has kinetic energy. How does it get this kinetic energy?",
+          "page": 38
+        },
+        {
+          "label": "c",
+          "text": "Show that the total mechanical energy of a freely falling body is conserved.",
+          "page": 38
+        }
+      ],
+      "text": "A ball moves along a circle under the influence of centripetal force. a) What is the work done by the centripetal force on the ball? b) An arrow shot from a bow has kinetic energy. How does it get this kinetic energy? c) Show that the total mechanical energy of a freely falling body is conserved.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q32",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 38,
+      "pageEnd": 38,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the quantity that remains conserved in all types of collisions?",
+          "page": 38
+        },
+        {
+          "label": "b",
+          "text": "Suppose an electron and a proton are projected with equal kinetic energy, what will be the ratio of their linear momentums if the proton is 1830 times heavier than an electron?",
+          "page": 38
+        },
+        {
+          "label": "c",
+          "text": "The bob of a pendulum released from 300 to the vertical hits on another bob of equal mass at rest. How high does the first bob rise after the collision? (Assume that the collision is elastic and the sizes of the bobs are negligible.)",
+          "page": 38
+        }
+      ],
+      "text": "Collision between two particles need not be the physical contact of two particles as in the case of scattering of the α -particle by a nucleus. a) What is the quantity that remains conserved in all types of collisions? b) Suppose an electron and a proton are projected with equal kinetic energy, what will be the ratio of their linear momentums if the proton is 1830 times heavier than an electron? c) The bob of a pendulum released from 300 to the vertical hits on another bob of equal mass at rest. How high does the first bob rise after the collision? (Assume that the collision is elastic and the sizes of the bobs are negligible.)",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q33",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 38,
+      "pageEnd": 38,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A man tries to pull a rigid wall for a long time but fails to displace it. What is the external work done by him?",
+          "page": 38
+        },
+        {
+          "label": "b",
+          "text": "Suggest two conditions for the work done by a force to be zero.",
+          "page": 38
+        },
+        {
+          "label": "c",
+          "text": "A body of mass 1 kg travels in a 3 straight line with a velocity v = kx 3/2where k = 5 SI units. Calculate the work done by the net force to displace from x = 0 to x = 2 m.",
+          "page": 38
+        }
+      ],
+      "text": "Work is related to force and displacement over which it acts. a) A man tries to pull a rigid wall for a long time but fails to displace it. What is the external work done by him? b) Suggest two conditions for the work done by a force to be zero. c) A body of mass 1 kg travels in a 3 straight line with a velocity v = kx 3/2where k = 5 SI units. Calculate the work done by the net force to displace from x = 0 to x = 2 m.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q34",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 38,
+      "pageEnd": 38,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State work-energy theorem.",
+          "page": 38
+        },
+        {
+          "label": "b",
+          "text": "Prove work-energy principle for a particle moving with a constant acceleration along a straight line.",
+          "page": 38
+        },
+        {
+          "label": "c",
+          "text": "A bullet of mass 20g pierces through a plate of mass 1 kilogram and then comes to rest inside a second plate of mass 2.98 kilograms as in figure. It is found that the two plates Initially at rest, now move with equal velocity. Find the percentage loss of the initial velocity of the bullet when it is between the plates.",
+          "page": 38
+        }
+      ],
+      "text": "a) State work-energy theorem. b) Prove work-energy principle for a particle moving with a constant acceleration along a straight line. c) A bullet of mass 20g pierces through a plate of mass 1 kilogram and then comes to rest inside a second plate of mass 2.98 kilograms as in figure. It is found that the two plates Initially at rest, now move with equal velocity. Find the percentage loss of the initial velocity of the bullet when it is between the plates.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u05-ch06-q35",
+      "source": "aneesh",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 38,
+      "pageEnd": 39,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the work-energy theorem.",
+          "page": 38
+        },
+        {
+          "label": "b",
+          "text": "Draw graphically, the variation of K.E and P.E. with the height of the body. Where do you find: i ) The maximum P.E. ?",
+          "page": 39
+        },
+        {
+          "label": "ii",
+          "text": "The maximum K.E.?",
+          "page": 39
+        },
+        {
+          "label": "c",
+          "text": "State and prove the law of conservation of energy in this case.",
+          "page": 39
+        }
+      ],
+      "text": "Work is required to be done to lift a body from the ground. Let the body be dropped from the height 'h'. a) State the work-energy theorem. b) Draw graphically, the variation of K.E and P.E. with the height of the body. Where do you find: i ) The maximum P.E. ? ii) The maximum K.E.? c) State and prove the law of conservation of energy in this case.",
+      "solutionHint": null
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u05-ch06-q1",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the work energy theorem.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "Show that the potential energy of a body is completely converted into kinetic energy during its free fall under the gravity.",
+          "page": 14
+        },
+        {
+          "label": "c",
+          "text": "A man carefully brings down a glass sheet from a height 2 m to the ground. The work done by him is ................. (i) negative (ii) zero",
+          "page": 14
+        },
+        {
+          "label": "iii",
+          "text": "positive (iv) unpredictable",
+          "page": 14
+        }
+      ],
+      "text": "a) State the work energy theorem. b) Show that the potential energy of a body is completely converted into kinetic energy during its free fall under the gravity. c) A man carefully brings down a glass sheet from a height 2 m to the ground. The work done by him is ................. (i) negative (ii) zero (iii) positive (iv) unpredictable",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q14",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q2",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 14,
+      "pageEnd": 15,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the energy possessed by the body at maximum height. Write an equation for it.",
+          "page": 14
+        },
+        {
+          "label": "b",
+          "text": "A man of mass 60 kg carries a stone of mass 20 kg to the top of a multi-storeyed building of height 50m. Calculate the total energy spent by him? (9.8m/s2)",
+          "page": 14
+        }
+      ],
+      "text": "Force is required to lift a body from the ground to a height h and work is measured as the product of force and magnitude of displacement. a) Name the energy possessed by the body at maximum height. Write an equation for it. b) A man of mass 60 kg carries a stone of mass 20 kg to the top of a multi-storeyed building of height 50m. Calculate the total energy spent by him? (9.8m/s2)",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q15",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q3",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which is the type of energy possessed by this body at a height h?",
+          "page": 15
+        },
+        {
+          "label": "b",
+          "text": "Prove that total mechanical energy is conserved at B and C.",
+          "page": 15
+        },
+        {
+          "label": "c",
+          "text": "A body of mass 5kg is thrown vertically up with a kinetic energy of 490 J. Find the height at which the kinetic energy of the body becomes half of the original value.",
+          "page": 15
+        }
+      ],
+      "text": "The figure shows a body of mass m placed at a height h. A, B and C are the three points on the trajectory of this body. a) Which is the type of energy possessed by this body at a height h? b) Prove that total mechanical energy is conserved at B and C. c) A body of mass 5kg is thrown vertically up with a kinetic energy of 490 J. Find the height at which the kinetic energy of the body becomes half of the original value.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q16",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q4A",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4A",
+      "examTags": [],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The work done in sliding a load is ......... with respect to frictional force. (zero, positive, negative, infinity)",
+          "page": 15
+        },
+        {
+          "label": "b",
+          "text": "State and prove the work energy theorem for constant force.",
+          "page": 15
+        },
+        {
+          "label": "c",
+          "text": "A pump on the ground floor of a building can pump water to fill a tank of volume 30 m3 in 15 minutes. If the tank is 40 m above the ground and the efficiency of the pump is 30%, how munch electric power is consumed by the pump? OR",
+          "page": 15
+        }
+      ],
+      "text": "The scalar product of force and displacement gives work. It can be negative zero or positive. a) The work done in sliding a load is ......... with respect to frictional force. (zero, positive, negative, infinity) b) State and prove the work energy theorem for constant force. c) A pump on the ground floor of a building can pump water to fill a tank of volume 30 m3 in 15 minutes. If the tank is 40 m above the ground and the efficiency of the pump is 30%, how munch electric power is consumed by the pump? OR",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q17",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q4B",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4B",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "When two object collide, after collision they could move together the collision is........ (elastic, completely elastic, inelastic completely inelastic)",
+          "page": 15
+        },
+        {
+          "label": "b",
+          "text": "Show that in a perfectly elastic collision in one dimension, relative velocity after collision is equal to relative velocity before collision.",
+          "page": 15
+        },
+        {
+          "label": "c",
+          "text": "A ball at rest is dropped from a height of 12 m. It loses 25% of its kinetic energy on striking the ground. Find the height at which it bounces.",
+          "page": 15
+        }
+      ],
+      "text": "Several such as billiards, marbles, or caroms involve collisions. a) When two object collide, after collision they could move together the collision is........ (elastic, completely elastic, inelastic completely inelastic) b) Show that in a perfectly elastic collision in one dimension, relative velocity after collision is equal to relative velocity before collision. c) A ball at rest is dropped from a height of 12 m. It loses 25% of its kinetic energy on striking the ground. Find the height at which it bounces.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q18",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q5",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 15,
+      "pageEnd": 15,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Below figure represents two point masses m1 and m2 approaching each other with speeds u1 and u2. Let them undergo one-dimensional collision and retrieve each other with velocities v1 and v2. Show that (u1 - u2) = - (v1 - v2). i.e. before and after collision, their relative velocities are equal.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q19",
+        "score": 0.796
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q6",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1+1+2"
+      ],
+      "pageStart": 15,
+      "pageEnd": 16,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the force -displacement graph.",
+          "page": 15
+        },
+        {
+          "label": "b",
+          "text": "How can you find the work done from the above graph?",
+          "page": 15
+        },
+        {
+          "label": "c",
+          "text": "Suggest any two situations in which the work done by a force is zero.",
+          "page": 15
+        },
+        {
+          "label": "d",
+          "text": "A ball is pushed with a force of 3N for 2s along a frictionless track. The graph shows the force on the body against time. How much work is done by the force?",
+          "page": 15
+        }
+      ],
+      "text": "From the table given below: Force(N) 2 4 6 8 10 Displacement(M) 1 2 3 4 5 a) Draw the force -displacement graph. b) How can you find the work done from the above graph? c) Suggest any two situations in which the work done by a force is zero. d) A ball is pushed with a force of 3N for 2s along a frictionless track. The graph shows the force on the body against time. How much work is done by the force?",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q20",
+        "score": 0.818
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q7",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+2+3"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the network done by the external force on the car?",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "State work energy theorem.",
+          "page": 16
+        },
+        {
+          "label": "c",
+          "text": "A bullet of mass 10g and velocity 800 m/s is passed through a mud wall of thickness 1 m. Its velocity reduces to 100m/s. Find the average resistance offered by the mud wall.",
+          "page": 16
+        }
+      ],
+      "text": "A car is moving with a constant speed on straight line a) What is the network done by the external force on the car? b) State work energy theorem. c) A bullet of mass 10g and velocity 800 m/s is passed through a mud wall of thickness 1 m. Its velocity reduces to 100m/s. Find the average resistance offered by the mud wall.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q21",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q8",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "........... →→ F . S Scalar quantity",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "Mass, m Momentum m KE=.......",
+          "page": 16
+        },
+        {
+          "label": "c",
+          "text": "............. collision Momentum conserved Energy conserved",
+          "page": 16
+        },
+        {
+          "label": "d",
+          "text": "Unit of power ............ 746watt",
+          "page": 16
+        },
+        {
+          "label": "e",
+          "text": "Body of mass, m At a height h PE=........",
+          "page": 16
+        },
+        {
+          "label": "f",
+          "text": "Power, p P=........ Scalar product",
+          "page": 16
+        }
+      ],
+      "text": "Fill in the blanks. a) ........... →→ F . S Scalar quantity b) Mass, m Momentum m KE=....... c) ............. collision Momentum conserved Energy conserved d) Unit of power ............ 746watt e) Body of mass, m At a height h PE=........ f) Power, p P=........ Scalar product",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u05-ch06-q9",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State and explain the work done in the following situations:",
+          "page": 16
+        },
+        {
+          "label": "i",
+          "text": "A person carrying a heavy load walks on a level road.",
+          "page": 16
+        },
+        {
+          "label": "ii",
+          "text": "A man spending his energy by pushing on a concrete wall.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "A constant force of 200 N displaces a body through 5m in the direction of the force. Find the work done on the body.",
+          "page": 16
+        }
+      ],
+      "text": "a) State and explain the work done in the following situations: i) A person carrying a heavy load walks on a level road. ii) A man spending his energy by pushing on a concrete wall. b) A constant force of 200 N displaces a body through 5m in the direction of the force. Find the work done on the body.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q10",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State and prove that the law of conservation of energy for a freely falling body.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "Draw graphically the variation of kinetic energy and potential energy with the height of the body in the above case.",
+          "page": 16
+        }
+      ],
+      "text": "a) State and prove that the law of conservation of energy for a freely falling body. b) Draw graphically the variation of kinetic energy and potential energy with the height of the body in the above case.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q24",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q11",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "water stored in a dam Potential energy ............",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "........ Kinetic energy 1 2 E mv = 2 c)Mass=10k g Accelera tion Force=10N d)Lift falls freely a=g R=..........",
+          "page": 16
+        }
+      ],
+      "text": "Fill in the blanks: a) water stored in a dam Potential energy ............ b) ........ Kinetic energy 1 2 E mv = 2 c)Mass=10k g Accelera tion Force=10N d)Lift falls freely a=g R=..........",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u05-ch06-q12",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Calculate the work done in lifting a body of mass 10 kg to a height of 10 m above the ground.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "State and prove the law of conservation of energy of a freely falling body.",
+          "page": 16
+        },
+        {
+          "label": "c",
+          "text": "Draw the variation of KE and PE with the height of the body.",
+          "page": 16
+        }
+      ],
+      "text": "Work is required to lift a body through a height from the ground. a) Calculate the work done in lifting a body of mass 10 kg to a height of 10 m above the ground. b) State and prove the law of conservation of energy of a freely falling body. c) Draw the variation of KE and PE with the height of the body.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q26",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q13",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A force is required to do work. The work done by a force is the product of displacement and the component of force in the direction of displacement. Prove this statement.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q27",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q14",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Consider a body falling freely through the atmosphere. Neglecting the air resistance prove that the total mechanical energy of the body remains constant throughout the fall.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q28",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q15",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 16,
+      "pageEnd": 16,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Draw the force-displacement graph.",
+          "page": 16
+        },
+        {
+          "label": "b",
+          "text": "If 'A' is the area of the graph, what quantity does A t ( ) ( ) ( ) indicate?",
+          "page": 16
+        }
+      ],
+      "text": "Ramesh lifts a body of mass 'm' to a height 'h' near the surface of the earth in a time 't'. a) Draw the force-displacement graph. b) If 'A' is the area of the graph, what quantity does A t ( ) ( ) ( ) indicate?",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q29",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q16",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A lorry and a car moving with a same kinetic energy are stopped by applying breaks which provides the same retardation. Which of them will come to a rest in a shorter distance? Explain.",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "If the kinetic energy of a body is doubled, what is the percentage change in its linear momentum?",
+          "page": 17
+        }
+      ],
+      "text": "According to the work-energy theorem work done by a force on a body is equal to change in its kinetic energy. a) A lorry and a car moving with a same kinetic energy are stopped by applying breaks which provides the same retardation. Which of them will come to a rest in a shorter distance? Explain. b) If the kinetic energy of a body is doubled, what is the percentage change in its linear momentum?",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q30",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q17",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the work done by the centripetal force on the ball?",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "An arrow shot from a bow has kinetic energy. How does it get this kinetic energy?",
+          "page": 17
+        },
+        {
+          "label": "c",
+          "text": "Show that the total mechanical energy of a freely falling body is conserved.",
+          "page": 17
+        }
+      ],
+      "text": "A ball moves along a circle under the influence of centripetal force. a) What is the work done by the centripetal force on the ball? b) An arrow shot from a bow has kinetic energy. How does it get this kinetic energy? c) Show that the total mechanical energy of a freely falling body is conserved.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q31",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q18",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the quantity that remains conserved in all types of collisions?",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Suppose an electron and a proton are projected with equal kinetic energy what will be the ratio of their linear momentums if the proton is 1830 times heavier than an electron?",
+          "page": 17
+        },
+        {
+          "label": "c",
+          "text": "The bob of a pendulum released from 300 to the vertical hits on another bob of equal mass at rest. How high does the first bob rise after the collision? (Assume that the collision is elastic and the sizes of the bobs are negligible.)",
+          "page": 17
+        }
+      ],
+      "text": "Collision between two particles need not be the physical contact of two particles as in the case of scattering of the α-particle by a nucleus a) What is the quantity that remains conserved in all types of collisions? b) Suppose an electron and a proton are projected with equal kinetic energy what will be the ratio of their linear momentums if the proton is 1830 times heavier than an electron? c) The bob of a pendulum released from 300 to the vertical hits on another bob of equal mass at rest. How high does the first bob rise after the collision? (Assume that the collision is elastic and the sizes of the bobs are negligible.)",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q32",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q19",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A man tries to pull a rigid wall for a long time but fails to displace it. What is the external work done by him?",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Suggest two conditions for the work done by a force to be zero.",
+          "page": 17
+        },
+        {
+          "label": "c",
+          "text": "A body of mass 1 kg travels in a straight line with a velocity 32 v kx = where k = 5 SI units. Calculate the work done by the net force to displace from x =0 to x = 2 m.",
+          "page": 17
+        }
+      ],
+      "text": "Work is related to force and displacement over which it acts. a) A man tries to pull a rigid wall for a long time but fails to displace it. What is the external work done by him? b) Suggest two conditions for the work done by a force to be zero. c) A body of mass 1 kg travels in a straight line with a velocity 32 v kx = where k = 5 SI units. Calculate the work done by the net force to displace from x =0 to x = 2 m.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q33",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q20",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State work-energy theorem.",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Prove work-energy principle for a particle moving with a constant acceleration along a straight line.",
+          "page": 17
+        },
+        {
+          "label": "c",
+          "text": "A bullet of mass 20g pierces through a plate of mass 1 kilogram and then comes to rest inside a second plate of mass 2.98 kilograms as in figure. It is found that the two plates Initially at rest, now move with equal velocity. Find the percentage loss of the initial velocity of the bullet when it is between the plates.",
+          "page": 17
+        }
+      ],
+      "text": "a) State work-energy theorem. b) Prove work-energy principle for a particle moving with a constant acceleration along a straight line. c) A bullet of mass 20g pierces through a plate of mass 1 kilogram and then comes to rest inside a second plate of mass 2.98 kilograms as in figure. It is found that the two plates Initially at rest, now move with equal velocity. Find the percentage loss of the initial velocity of the bullet when it is between the plates.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q34",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u05-ch06-q21",
+      "source": "saju",
+      "unit": 5,
+      "pre2023Chapter": 6,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the work-energy theorem.",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Draw graphically, the variation of K.E and P.E. with the height of the body. Where do you find: i ) The maximum P.E. ?",
+          "page": 17
+        },
+        {
+          "label": "ii",
+          "text": "The maximum K.E.?",
+          "page": 17
+        },
+        {
+          "label": "c",
+          "text": "State and prove the law of conservation of energy in this case.",
+          "page": 17
+        }
+      ],
+      "text": "Work is required to be done to lift a body from the ground. Let the body be dropped from the height 'h'. a) State the work-energy theorem. b) Draw graphically, the variation of K.E and P.E. with the height of the body. Where do you find: i ) The maximum P.E. ? ii) The maximum K.E.? c) State and prove the law of conservation of energy in this case.",
+      "aneeshMatch": {
+        "id": "aneesh-u05-ch06-q35",
+        "score": 1.0
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "11_kamil_ch05.pdf",
+    "pyqStartPage": 6,
+    "pyq": [
+      {
+        "id": "kamil-u05-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) c) d) Find out the sign of work done in the following cases : Work done by a man in lifting a bucket out of a well. Work done by friction on a body sliding down an inclined plane. Work done by an applied force on a body moving on a rough horizontal plane. Work done by the resistive force of air on a vibrating pendulum. 2",
+        "solutionHint": {
+          "id": "hspta-u05-035",
+          "score": 0.947
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 2,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Two bodies of masses m1 ad m2 have the same linear momentum . What is the ratio of their kinetic energies? 1",
+        "solutionHint": {
+          "id": "hspta-u05-036",
+          "score": 0.986
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 3,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "An object is dropped from a height as shown in below. Shaow that total energy is conserved at points A, B and C 2",
+        "solutionHint": {
+          "id": "hspta-u05-040",
+          "score": 0.502
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) Write whether the work done in the following cases is positive, negative or zero. The work done by the frictional force during the motion of an object. The work done by the gravitational force during the motion of an object on a horizontal surface. 2",
+        "solutionHint": {
+          "id": "apt-u05-q11",
+          "score": 0.982
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 5,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "A light body and a heavy body have equal momentum. Which one has greater kinetic energy 1",
+        "solutionHint": {
+          "id": "apt-u05-q08",
+          "score": 0.983
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 6,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Draw the variation of kinetic energy and potential energy of a freely falling body, with height. 2",
+        "solutionHint": {
+          "id": "apt-u05-q09",
+          "score": 0.968
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 7,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) c) What is meant by work done by a force Write down any two conditions in which work done is zero Write any example for work done is negative 1 2 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u05-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 8,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) Choose the correct option : The spring force is a conservative/non conservative force. Draw the variation of potential and kinetic energies of a spring with its displacement from the equilibrium position. 1 1",
+        "solutionHint": {
+          "id": "apt-u05-q04",
+          "score": 0.96
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 9,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) A car and a lorry have equal kinetic energy, which one will have greater momentum ? Explain. State and prove work-energy theorem. 1 3",
+        "solutionHint": {
+          "id": "apt-u05-q05",
+          "score": 0.969
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 10,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) State Work Energy Theorem What is a collision? Explain its different types 2 2",
+        "solutionHint": {
+          "id": "apt-u05-q03",
+          "score": 0.908
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 11,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Differentiate between elastic and inelastic collision. 2",
+        "solutionHint": {
+          "id": "apt-u05-q13",
+          "score": 0.831
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 12,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) Illustrate the conservation of mechanical energy for a ball of mass m dropped from a height H. State true or false :- The work done by any force in a closed path is zero. 3 1 12. Define power. Convert 1kWh into joule. 1",
+        "solutionHint": {
+          "id": "apt-u05-q01",
+          "score": 0.867
+        }
+      },
+      {
+        "id": "kamil-u05-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 5,
+        "number": 13,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Differentiate between conservative and non-conservative forces. Give ONE example for each. 2",
+        "solutionHint": {
+          "id": "hspta-u05-057",
+          "score": 0.525
+        }
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u05-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "The sign of work done by a force on a body is important to understand. State carefully if the following quantities are positive or negative: Work +Ve (or) - Ve (a) work done by a man in lifting a bucket out of a well by means of a rope tied to the bucket. (b) work done by gravitational force in the above case (c) work done by friction on a body sliding down an inclined plane (d) work done by an applied force on a body moving on a rough horizontal plane with uniform velocity (e) work done by the resistive force of air on a vibrating pendulum in bringing it to rest"
+      },
+      {
+        "id": "kamil-u05-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 2,
+        "examTags": [
+          "March 2016"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "A man of mass 60 kg carries a stone of mass 20 kg to the top of a multi-storey building of height 50m. Calculate the total energy spent by him? (9.8m/s 2 ) Soln)"
+      },
+      {
+        "id": "kamil-u05-extra-q03-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 3,
+        "examTags": [
+          "March 2016"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "From the table given below: Force(N) 2 4 6 8 10 Displacement(m) 1 2 3 4 5 a) Draw the force -displacement graph. b) How can you find the work done from the above graph? Soln) a) b)"
+      },
+      {
+        "id": "kamil-u05-extra-q04-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 4,
+        "examTags": [
+          "March 2014"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 7,
+        "pageEnd": 8,
+        "text": "A body is pushed with a force of 3 N for 2 s along a frictionless track. The graph shows the velocity of the body against time. How much work is done by the force? Soln)"
+      },
+      {
+        "id": "kamil-u05-extra-q05-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 5,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A pump on the ground floor of a building can pump up water to fill a tank of volume 30m 3 in 15 min. If the tank is 40 m above the ground, and the efficiency of the pump is 30%, how much electric power is consumed by the pump ? Soln)"
+      },
+      {
+        "id": "kamil-u05-extra-q06-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 6,
+        "examTags": [
+          "March 2011"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Ramesh lifts a body of mass 'm' to a height 'h' near the surface of the earth in a time 't'. a) Draw the force-displacement graph. b) If 'A' is the area of the graph, what quantity does ( A t ) indicate? Soln) a) b)"
+      },
+      {
+        "id": "kamil-u05-extra-q07-07",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 5,
+        "number": 7,
+        "examTags": [
+          "Improvement 2011"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "State and prove work energy theorem Soln)"
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u05-q01",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 1,
+      "examTags": [],
+      "marks": [
+        "3+1"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "qText": "(a) Illustrate the conservation of mechanical energy for a ball of mass m dropped from a height h (b) State true or false:- The workdone by any force in a closed path is zero",
+      "ansText": "Ans: Consider a body of mass 'm' at a height h from the ground. Total energy at the point A The potential energy of A, PE = mgh Kinetic energy, KE = = ½ mv² (since the body is at rest, v = 0) ∴ Total mechanical energy = PE + KE = mgh + 0 = mgh Total energy at the point B The body travels a distance x when it reaches B. The velocity at B can be found using the formula. v2 = u2 + 2as v2 = 0 + 2gx ∴ KE at B = 1/2 mv² = ½ m2gx = mgx P.E. at B = mg(h - x) Total mechanical energy = PE + KE = mg(h - x) + mgx = mgh Total energy at C Velocity at C can be found using the formula v2 = u2 + 2as v2 = 0 + 2gh ∴ KE at C = ½ mv² = ½ m 2gh = mgh P.E. at C = 0 Total energy = PE + KE = 0 + mgh = mgh Total energy remains constant. (b) .False (MARCH 2024)"
+    },
+    {
+      "id": "apt-u05-q02",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 2,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "qText": "Define power.Write its unit and dimension",
+      "ansText": "Ans: Power of a body is defined as the rate of doing work by the body. Unit: J/S= Watt (W) Dimension:M L² T ˉ³"
+    },
+    {
+      "id": "apt-u05-q03",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 3,
+      "examTags": [],
+      "marks": [
+        "2+2"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "qText": "(a).State work- energy theorem (b).What is collision? Explain different types",
+      "ansText": "Ans: (a) According to this principle, the workdone by a force is equal to change in the kinetic energy of the body. (b) Collision between twobodies is defined as the process of mutual interaction of bodies for a very short interval of time due to which energy and momentum of the interacting bodies get changed. i) Elastic collision: Collision in which both momentum and kinetic energy of the system are conserved is called perfectly elastic collision. ii) Inelastic collision: Collision in which momentum of the system is conserved but kinetic energy of the system is not conserved is called inelastic collision. MARCH 2023"
+    },
+    {
+      "id": "apt-u05-q04",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 4,
+      "examTags": [],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "qText": "(a) Choose the correct option: The spring force is a conservative/non-conservative force. (b) Draw the variation of potential and kinetic energies of a spring with its displacement from the equilibrium position.",
+      "ansText": "Ans: (a) Conservative (b)"
+    },
+    {
+      "id": "apt-u05-q05",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "1",
+        "3"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "qText": "(a) A car and a lorry have equal kinetic energy, which one will have greater momentum? Explain. (b) State and prove work-energy theorem.",
+      "ansText": "Ans: (a) KElorry = KEcar P = √2 m×KE-------- KE=constant ∴ P ∝ √m The mass of the lorry is large compared to the mass of the car. Hence the momentum of the lorry is greater than that of the car. (b) The change in kinetic energy of a particle is equal to the work done on it by the net force. Proof: We know v2 = u2 + 2as v2 - u2 = 2as Multipling both sides by m/2 1/2 mv² -1/2 mu²=mas 1/2 mv² -1/2 mu²=Fs 1/2 mv² -1/2 mu²=W Final kinetic energy - Initial kinetic energy= Workdone. Change in K E = Workdone. SEPTEMBER2023"
+    },
+    {
+      "id": "apt-u05-q06",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "qText": "State work- energy theorem for conservative force",
+      "ansText": "Ans:According to this principle, the workdone by a force is equal to change in the kinetic energy of the body."
+    },
+    {
+      "id": "apt-u05-q07",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 20,
+      "pageEnd": 21,
+      "qText": "(a).What is a conservative force (b) Show that the total mechanical energy of a system is conserved if the force doing work on it are conservative",
+      "ansText": "Ans: (a) A force is said to be conservative, if the workdone by that force is independent of the path followed, but depend only on initial and final points.. (b) Ref . Q 1 JUNE2022"
+    },
+    {
+      "id": "apt-u05-q08",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "A light body and a heavy body have eaqual momentum, which one has greater kinetic energy",
+      "ansText": "Ans: Light body"
+    },
+    {
+      "id": "apt-u05-q09",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 9,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "Draw variation of kinetic energy and potential energy of a freely falling body with height",
+      "ansText": "Ans:"
+    },
+    {
+      "id": "apt-u05-q10",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 10,
+      "examTags": [],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "Show that total mechanical energy ofa freely falling body is constant.",
+      "ansText": "Ans: Refer Q 1 SEPTEMBER 2021"
+    },
+    {
+      "id": "apt-u05-q11",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 11,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "Write whether the work done in the following cases is positive,negative or zero (a).The work done by the frictional force during the motionof an object (b). The work done by the gravitational force during the motion of an object on a horizontal surface ( 2)",
+      "ansText": "Ans: (a) Negative (b) Zero"
+    },
+    {
+      "id": "apt-u05-q12",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 12,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "Write the SI Unit and dimensional formula of energy",
+      "ansText": "Ans: Jule or Kgm2s-2 or Kwh or Nm [E] =ML2T-2"
+    },
+    {
+      "id": "apt-u05-q13",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "What is the difference between elastic and inelastic collisions",
+      "ansText": "Ans: i) Elastic collision: Collision in which both momentum and kinetic energy of the system are conserved is called perfectly elastic collision. ii) Inelastic collision: Collision in which momentum of the system is conserved but kinetic energy of the system is not conserved is called inelastic collision."
+    },
+    {
+      "id": "apt-u05-q14",
+      "source": "apt_kozhikode",
+      "unit": 5,
+      "number": 14,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "qText": "Prove that mechanical energy for a ball of mass m dropped from a height h is cnserved. Consider a body of mass 'm' at a height h from the ground.",
+      "ansText": "Ans: Ref Q 1"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u05-001",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "When a conservative force does positive work on a body, the potential energy of the body..........",
+      "ansText": "Ans: Decreases."
+    },
+    {
+      "id": "hspta-u05-002",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Work was done by a body against friction always results in a loss of its..............(KE/PE)",
+      "ansText": "Ans: Kinetic Energy. 3 Calculate the work done in lifting a body of mass 10 kg to a height of 10 m above the ground (g=10m/s2) Ans: W=mgh =10 x10 x10=1000J"
+    },
+    {
+      "id": "hspta-u05-003",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Unit of work is........",
+      "ansText": "Ans: joule."
+    },
+    {
+      "id": "hspta-u05-004",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "1J=......... erg",
+      "ansText": "Ans: 107"
+    },
+    {
+      "id": "hspta-u05-005",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Is work a scalar or vector?",
+      "ansText": "Ans: Scalar."
+    },
+    {
+      "id": "hspta-u05-006",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "The area under F-S graph will give.......",
+      "ansText": "Ans: Work done."
+    },
+    {
+      "id": "hspta-u05-007",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Gravitational force is a .......................force (Conservative, Non Conservative)",
+      "ansText": "Ans: Conservative."
+    },
+    {
+      "id": "hspta-u05-008",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Energy associated with motion is called.....",
+      "ansText": "Ans: Kinetic energy."
+    },
+    {
+      "id": "hspta-u05-009",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Energy associated with position is called.....",
+      "ansText": "Ans: Potential energy."
+    },
+    {
+      "id": "hspta-u05-010",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Energy associated with wound watch is.....",
+      "ansText": "Ans. Potential."
+    },
+    {
+      "id": "hspta-u05-011",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Energy associated with spring is called.....",
+      "ansText": "Ans: Potential."
+    },
+    {
+      "id": "hspta-u05-012",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Energy associated with water in a dam is.....",
+      "ansText": "Ans : Potential."
+    },
+    {
+      "id": "hspta-u05-013",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Force × velocity is called.......",
+      "ansText": "Ans: Power."
+    },
+    {
+      "id": "hspta-u05-014",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Unit of power is.......",
+      "ansText": "Ans: watt or J/s"
+    },
+    {
+      "id": "hspta-u05-015",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 16,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Dimension of power is.....",
+      "ansText": "Ans: [M1 L2 T-3]"
+    },
+    {
+      "id": "hspta-u05-016",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "kWh is the unit of......",
+      "ansText": "Ans: Energy."
+    },
+    {
+      "id": "hspta-u05-017",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 72,
+      "qText": "Is power a scalar or vector?",
+      "ansText": "Ans: Scalar."
+    },
+    {
+      "id": "hspta-u05-018",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Horse power is the unit of.....",
+      "ansText": "Ans: Power"
+    },
+    {
+      "id": "hspta-u05-019",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 20,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "1hp=....... watt",
+      "ansText": "Ans: 746 watt."
+    },
+    {
+      "id": "hspta-u05-020",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 21,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "1kW =..... watt",
+      "ansText": "Ans: 1000 watt."
+    },
+    {
+      "id": "hspta-u05-021",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 22,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Unit of Kinetic energy is.......",
+      "ansText": "Ans: joule."
+    },
+    {
+      "id": "hspta-u05-022",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 23,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Relation between kinetic energy and momentum is.......",
+      "ansText": "Ans: p 2 2m 23 A constant force of 200 N displaces a body through 5m in the direction of force. The work done on the body is...... Ans.1000J"
+    },
+    {
+      "id": "hspta-u05-023",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 24,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "A car is moving with a constant speed on a straight road. The net work done by external force on the car is.....",
+      "ansText": "Ans. Zero"
+    },
+    {
+      "id": "hspta-u05-024",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 25,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "The work done in sliding load is.....with respect to frictional force",
+      "ansText": "Ans. negative"
+    },
+    {
+      "id": "hspta-u05-025",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 26,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "1kWh = ----------- joules",
+      "ansText": "Ans:3600000 joules"
+    },
+    {
+      "id": "hspta-u05-026",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 27,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "A man carefully brings down a glass sheet from a height 2m to the ground. The work done by him is ......",
+      "ansText": "Ans. Negative"
+    },
+    {
+      "id": "hspta-u05-027",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 28,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "A man holds a heavy object weighing 50kg perfectly still for an hour. Calculate the work done by him.",
+      "ansText": "Ans. Zero"
+    },
+    {
+      "id": "hspta-u05-028",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 29,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Work done by a man in lifting a bucket out of a well by means of a rope tied to the bucket is.....",
+      "ansText": "Ans: Positive"
+    },
+    {
+      "id": "hspta-u05-029",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 30,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Can a body have energy without momentum",
+      "ansText": "Ans : Yes. A body at rest at a height has PE but its momentum is zero"
+    },
+    {
+      "id": "hspta-u05-030",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 31,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Can a body have momentum without energy",
+      "ansText": "Ans: No. if a body has momentum it has energy"
+    },
+    {
+      "id": "hspta-u05-031",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 32,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Define conservative force",
+      "ansText": "Ans: If the work done depends on the initial and final position it is said to be conservative"
+    },
+    {
+      "id": "hspta-u05-032",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 33,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Define non conservative force",
+      "ansText": "Ans: If the work done depends on the path followed it is said to be be non conservative."
+    },
+    {
+      "id": "hspta-u05-033",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 34,
+      "scoreSection": "One",
+      "page": 73,
+      "qText": "Define elastic collision",
+      "ansText": "Ans: The coalition which the momentum and kinetic energy of the system are conserved is called elastic collision"
+    },
+    {
+      "id": "hspta-u05-034",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 35,
+      "scoreSection": "One",
+      "page": 74,
+      "qText": "Define in elastic collision",
+      "ansText": "Ans: Collision in which momentum of the system is conserved and the kinetic energy of the system is not conserved is called in elastic collision."
+    },
+    {
+      "id": "hspta-u05-035",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 74,
+      "qText": "Find out the sign of work done in the following cases: a) Work done by a man in lifting a bucket out of well. b) Work done by friction on a body sliding down an inclined plane. c) Work done by an applied force on a body moving on a rough horizontal surface. d) Work done by the resistive force of air on a vibrating pendulum.",
+      "ansText": "Ans: a) Positive. b) Negative. c) Positive d) Negative."
+    },
+    {
+      "id": "hspta-u05-036",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 74,
+      "qText": "Two bodies of masses m1 and m2 have the same linear momentum. What is the ratio of their kinetic energies ?",
+      "ansText": "Ans: Kinetic Energy KE= P 2 2m Given momentum of masses m1 and m2 are same. Therefore KE1 KE2 =m2 m1"
+    },
+    {
+      "id": "hspta-u05-037",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 74,
+      "qText": "Write any two properties of conservative force",
+      "ansText": "Ans:1. The work done by the conservative force depends only on the end points. 2. The work done by this force in a closed path is zero."
+    },
+    {
+      "id": "hspta-u05-038",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 74,
+      "qText": "A light body and a heavy body have equal kinetic energies, which one has greater momentum? Why?",
+      "ansText": "Ans: Heavy body. Kinetic Energy KE= P 2 2m Given Kinetic Energy are same. There fore P 2α m Thus heavy body have greater momentum."
+    },
+    {
+      "id": "hspta-u05-039",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 74,
+      "qText": "Write the work done in each of the following cases as zero, positive or negative. a. Work was done by centripetal force in circular motion. b. Work was done by friction. c. Work was done by the gravitational force on a freely falling object. d. Work was done by the applied force in lifting an object",
+      "ansText": "Ans: a. Zero b. Negative. c. Positive d. Positive."
+    },
+    {
+      "id": "hspta-u05-040",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 74,
+      "qText": "A ball at rest is dropped from a height of 12 m. It loses 25% of its kinetic energy on striking the ground. Find the height at which it bounces.",
+      "ansText": "Ans: Given KEf =0.75 KEi (because 25% loss of KE) Therefore mgh'=0.75mgh h'=0.75h=0.75 x12=9m. This is the height it bounces to loss 25% of its KE."
+    },
+    {
+      "id": "hspta-u05-041",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 75,
+      "qText": "A car is moving with a constant speed on straight line, what is the network done by the external force on the car? Justify",
+      "ansText": "Ans: Zero. As the car is moving with constant speed, acceleration a=0 and hence F=0. Therefore work done =0."
+    },
+    {
+      "id": "hspta-u05-042",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 75,
+      "qText": "Fill in the blanks: a) -------------⃗ F.⃗S Scalar quantity b) Mass , m Momentum , P KE=-------- c) Body of mass , m At a height , h PE = -------- d) Power P P= ---------- Scalar product.",
+      "ansText": "Ans: a) Work⃗ F.⃗S Scalar quantity b) Mass , m Momentum , P KE= P 2 2m c) Body of mass , m At a height , h PE = mgh d) Power P P= ⃗F.⃗v Scalar product."
+    },
+    {
+      "id": "hspta-u05-043",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 75,
+      "qText": "A force is required to do work. The work done by a force is the product of displacement and the component of force in the direction of displacement. Prove this statement.",
+      "ansText": "Ans: From the diagram ,Work W= (Fcosθ) d =⃗F .⃗d"
+    },
+    {
+      "id": "hspta-u05-044",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 75,
+      "qText": "Ramesh lifts a body of mass 'm' to a height 'h' near the surface of the earth in a time 't'. a) Draw the force-displacement graph. b) If 'A' is the area of the graph, what quantity does A t indicate?",
+      "ansText": "Ans: a) b) Area under the graph , A = Work. Therefore A t =Work time =Power"
+    },
+    {
+      "id": "hspta-u05-045",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "Raju increased the speed of moving mass 50kg from 2 m/s to 4 m/s. a) How much force will be required, if velocity change takes place within 0.2s? b) How much work is done by Raju?",
+      "ansText": "Ans: (a) F = mass × acceleration = 50 × (4-2) 0.2 = 500N (b) W = 1 2 mv 2 - 1 2 mu 2 = 1 2×50(4 2-2 2) = 300J"
+    },
+    {
+      "id": "hspta-u05-046",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "In a nuclear reactor if 5g of fuel is completely converted into energy. (a) Find the amount of energy released (b) The average power of reactor is 3000MW.How long does this fuel last?",
+      "ansText": "Ans: (a) E= mc2 = 5 1000 x (3x 108 )2 = 4.5 x 1014 J (b) P = E t , ie, t = E P = 4.5 x10 14 3000 x10 6 = 150000 = 41.6h"
+    },
+    {
+      "id": "hspta-u05-047",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "Force and displacement vector is given as ⃗F=3^i +4 ^j-5 ^k and ⃗d=5 ^i+4 ^j+3 ^k (a) Find work done. (b) State the conditions under which a force does no work.",
+      "ansText": "Ans: (a) W=(3^i+4 ^j-5 ^k) (5^i+4 ^j+3 ^k) = 15 + 16-15 = 16joule (b) 1.displacement is zero 2. force and displacement are perpendicular to each other"
+    },
+    {
+      "id": "hspta-u05-048",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "Can a body have energy without momentum or vice versa? explain.",
+      "ansText": "Ans: Yes a body can have energy without momentum, that is Potential energy. But a body can't have momentum without energy."
+    },
+    {
+      "id": "hspta-u05-049",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "a) What is the quantity that remains conserved in all types of collisions? b) Suppose an electron and a proton are projected with equal kinetic energy, what will be the ratio of their linear momentums if the proton is 1830 times heavier than an electron?",
+      "ansText": "Ans: We have P = √2m E Pe P p = √2me E √2m pE = √me √mp = √ 1 1830"
+    },
+    {
+      "id": "hspta-u05-050",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "A bullet of mass 10g and velocity 800 m/s is passed through a mud wall of thickness 1 m. Its velocity reduces to 100m/s. Find the average resistance offered by the mud wall.",
+      "ansText": "Ans: Deceleration = a = v 2-u 2 2s = 100 2-800 2 2 x1 = - 315000 m/s2. F = m x a = 10 x 10-3 x 315000 = 3150 N"
+    },
+    {
+      "id": "hspta-u05-051",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 76,
+      "qText": "Work is required to lift a body through a height from the ground. Calculate the work done in lifting a body of mass 10 kg to a height of 10 m above the ground.",
+      "ansText": "Ans: Workdone= m g h = 10×9.8×10 = 980 J"
+    },
+    {
+      "id": "hspta-u05-052",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 77,
+      "qText": "A body of mass 5kg is thrown vertically up with a kinetic energy of 490 J. Find the height at which the kinetic energy of the body becomes half of the original value.",
+      "ansText": "Ans: Let it be at a height h/ say. At this height, the potential energy becomes half of the maximum value. PE maximum = 490 J. mgh/ = 1 2 × 490 h/ = 490 2 Xm X g = 490 2 X5 X 9.8 = 5 m"
+    },
+    {
+      "id": "hspta-u05-053",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 19,
+      "scoreSection": "Two",
+      "page": 77,
+      "qText": "A car and a truck have the same kinetic energies at a certain instant while they are moving along two parallel roads. a) Which one will have greater momentum? Ans KE is same = E say. We have P = √2m K .E Pc = √2mc E Pt = √2mt E since mt > mc we get Pt > Pc b) If the mass of truck is 100 times greater than that of the car, find the ratio of the velocity of the truck to that of the car.",
+      "ansText": "Ans: E = 1 2 mcv c 2=1 2 mt vt 2 => V t V c = √ mc mt = √ 1 100 = 1 10 c) A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify. Ans: Pm =Pb = P (say) K. E = P 2 2m Em = P 2 2mm Eb = P 2 2mb since mm < mb we get Em > Eb"
+    },
+    {
+      "id": "hspta-u05-054",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 77,
+      "qText": "Total energy of a system is always conserved, no matter what internal or external forces on the body are present. a).State true/ false. b).Justify your answer.",
+      "ansText": "Ans: a).False. b).External forces can change the total energy of the system"
+    },
+    {
+      "id": "hspta-u05-055",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 21,
+      "scoreSection": "Two",
+      "page": 77,
+      "qText": "Distinguish between elastic collision and inelastic collision",
+      "ansText": "Ans: Elastic Inelastic Momentum conserved Kinetic Energy conserved Forces involved are conservative Momentum conserved Kinetic energy is not conserved Forces involved are non conservative"
+    },
+    {
+      "id": "hspta-u05-056",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 22,
+      "scoreSection": "Two",
+      "page": 77,
+      "qText": "Name any two forms of energy",
+      "ansText": "Ans: Heat energy chemical energy internal energy electrical energy nuclear energy"
+    },
+    {
+      "id": "hspta-u05-057",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 23,
+      "scoreSection": "Two",
+      "page": 77,
+      "qText": "Classify the following into conservative and non conservative forces 1)Gravitational force2) viscous force 3) electrostatic force 4) frictional force",
+      "ansText": "Ans: 1 and 3 - conservative 2 and 4 -non conservative 1 An object is dropped from a height H as shown below : Show that total energy is conserved at the points A, B and C. Ans: At the point 'A':- Kinetic Energy , KE =0 (because velocity u=0) Potential Energy , PE =mgH Therefore, Total Energy , TE = KE+PE =mgH.-------(1) At the point 'B' :- Kinetic energy , KE = 1 2 mv1 2 But v1 2=2g(H -h) (because u=0, a=g) Therefore , KE =mg(H-h) and PE = mgh Therefore TE = KE +PE =mg(H-h)+ mgh =mgH --------(2) At the point 'C':- Kinetic energy , KE = 1 2 mv 2 But v 2=2gH (because u=0, a=g) Therefore , KE =mgH and PE = 0 Therefore TE = KE +PE =mgH+ 0 =mgH --------(3) Thus Equation (1) , (2) and (3) shows that the total energy of a freely falling body is constant at every point along its path. 2 a. State and explain the work done in the following situations: i) A person carrying a heavy load walks on a level road. ii) A man spending his energy by pushing on a concrete wall. b. A constant force of 200 N displaces a body through 5m in the direction of the force. Find the work done on the body. Ans: a) i) Zero ii) Zero. b) Work done W= F.S=200×5 =1000J 3 A man tries to lift a mass 200kg with a force 100N. (a)Is he doing work? Explain. (b) If yes, find the amount of work done. if no,find the force required to lift it. (c) If it is lifted to 2m in 10 s, Find power. Ans: (a) No work is done because there is no displacement.100N force is insufficient to raise 200kg. (b) Force required to lift is mg = 200×9.8 = 1960N (c) Power = mgh t = 200×9.8×2 10 = 392W 4 A constant force of 5N is applied on a body whose displacement with time is given in the table below. Time(s) 0 1 2 3 4 Displacement (m) 0 2 4 6 8 (a) Draw the force displacement graph (b) What is the significance of this graph? (c) Draw displacement-time graph and from that determine the power. Ans: (a) (b) Area represents Work done (c) Slope = 4/2 = 2 = v Power = F.v = 5×2 = 10 W 5 (a)A truck and a car are moving with the same kinetic energy are stopped by applying same retarding force by means of brakes. Which one will stop at a smaller distance. (b) How the work energy theorem helps us to generate electricity? Ans: (a) Here the work done is equal to the loss of K.E. So both will stop at the same distance. (b) P.E of water at the top of dam is converted to K.E of the bottom which is used to turn the turbine and electricity(or electrical energy) is produced. 6 A cyclist comes to a skidding stop in 10m. During this process, the force on the cycle dur to the road is 200N and is directly opposed to the motion. (a) How much work does the road do on the cycle? 1.5 score (b) How much work does the cycle do on the road? 1.5 score Ans: (a) The work done on the cycle by the road is the work done by the frictional force on the cycle. W = ⃗F⋅⃗S .The frictional force and displacement make an angle 180o with each other. Iet, W= FS cos ө = Fscos180o = -FS = -200×10 = -2000J (b) Since the displacement of the road is zero, the work done by the cycle on the road is zero. 7 A ship of mass 105 kg moving with a velocity of 10 m/s is stopped by brake. Find the work done to stop the ship? Ans: W= change in KE W=1 2 mv 2-1 2 m u 2 W=1 2 .10 5.10 2=50∗10 5J 8 A motor pump can fill water in a tank of 40 m3 at a height 5m from the ground in 30 minutes. Find the power required for this process? Given density of water is 1000 kg/m^3. Power=Work time Power=mgh t mass=volume×density Power=volume∗density∗g∗h t Power=40∗1000∗9.8∗5 30∗60 =1111.11W =P=1.11 KW 9 a)Write the equation for potential energy of a spring. b)A spring extended to a length x the energy stored is E. If it is extended a distance 2x, find the energy developed in the spring in terms of E. Ans: a) E=1 2 k x 2 b) E 1=1 2 k (2x) 2=4 E 10 Derive an expression for potential energy of a stretched string Ans: Consider a spring of spring constant K let the spring be stretched by a force f through a small distance dx Work Done dw = f dx = kxdx The work done in increasing the length of the spring by an amount x can be calculated by integrating the above equation between the limit X = 0 to x ∫ dw= ∫ kx dx W=k ∫ x dx= kx2/2 W= ½ kx2 - 0 W = ½ kx2"
+    },
+    {
+      "id": "hspta-u05-058",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 1,
+      "scoreSection": "Four",
+      "page": 81,
+      "qText": "Power is the rate at which work is done. a) Express power in terms of force and velocity. b) An elevator carrying the maximum load of 1800 kg is moving up with a constant speed of",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u05-059",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 2,
+      "scoreSection": "Four",
+      "page": 81,
+      "qText": "ms-l. The frictional force opposing the motion is 4000 N. Determine the minimum power delivered by the motor to the elevator. c) Express your above answer in horse power?",
+      "ansText": "Ans: a) Power P= F v b) The total down ward force , F=mg+Frictional force = (1800×10) +4000=22000N Thus minimum power to be supplied by the motor P =F.V =22000×2=44000W c) 59 hp 2 a) State the work energy theorem. b) Show that the potential energy of a body is completely converted into kinetic energy during its free fall under the gravity. c) A man carefully brings down a glass sheet from a height 2 m to the ground. The work done by him is ......... 1. (i) negative 2. (ii) zero 3. (iii) positive (iv) unpredictable Ans: a) Work -Energy theorem states that \"Work done is equal to change in Kinetic energy\". b)At the point 'A':- Kinetic Energy , KE =0 (because velocity u=0) Potential Energy , PE =mgH At the point 'B':- Kinetic energy , KE = 1 2 mv 2 But v 2=2gH (because u=0, a=g) Therefore , KE =mgH and PE = 0 This shows that the potential energy of a body is completely converted into kinetic energy during its free fall under the gravity. c) negative. 3 Force is required to lift a body from the ground to a height h and work is measured as the product of force and magnitude of displacement. a. Name the energy possessed by the body at maximum height. Write an equation for it. b. A man of mass 60 kg carries a stone of mass 20 kg to the top of a multi-storied building of height 50m. Calculate the total energy spent by him? (9.8m/s 2 ) Ans: a) Potential Energy.PE = mgh b) Energy Spent = PE =mgh = (60+20) x 9.8×50 = 39.2 x 103J 1 The total mechanical energy of the system is conserved, if the forces doing work on it are conservative. a) Derive a mathematical expression to explain work-energy theorem. b) A particle of mass 4 m kg which is at rest explodes into three fragments. Two of the fragments each of mass 'm' kg are found to move in mutually perpendicular directions with speed 'v' m/s each. Find the energy released in the process of explosion. Ans: a) Let m--> mass of the body u--> initial velocity v--> final velocity a--> acceleration S--> displacement. By equation of motion v 2=u 2+2as v 2-u 2=2as Therefore as=(v 2-u 2) 2 But W = F.S=m as W=1 2 mv 2-1 2 mu 2=KEf -KEi That is Work done is equal to change in Kinetic energy. This is the work energy theorm. b) According to the law of conservation of linear momentum P3=√P1 2+P2 2=√(mv ) 2+(mv) 2=√2mv Thus , final Kinetic Energy of the system , KE= P1 2 2m + P2 2 2m + P3 2 2(2m) KE=1 2 mv 2+ 1 2 mv 2+ 1 2 mv 2=3 2 mv 2 2 Energy of a body is defined as its capacity of doing work\". a). The energy possessed by a body by virtue of motion is known as ............. b). A body of mass 5 kg initially at rest is subjected to a horizontal force of 20 N. What is the kinetic energy acquired by the body at the end of 10 s? c). State whether the following statement is TRUE or FALSE. \"The change in kinetic energy of a particle is equal to the work done on it by the net force\". Ans: a) Kinetic Energy. b) Given m=5kg u=0 F=20N t=10s We have F=ma Therefore a=F m=20 5 =4 ms -2 Thus v=u+at=0+4 x10=40ms -1 Therefore KE=1 2 mv 2=1 2 x5 x 40 2=4 x10 3J c) True"
+    },
+    {
+      "id": "hspta-u05-060",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 3,
+      "scoreSection": "Five",
+      "page": 82,
+      "qText": "The figure shows a body of mass m placed at a height h. A, B and C are the three points on the trajectory of this body. a)Which is the type of energy possessed by this body at a height h? b) Prove that total mechanical energy is conserved at B and C c) A body of mass 5kg is thrown vertically up with a kinetic energy of 490 J. Find the height at which the kinetic energy of the body becomes half of the original value.",
+      "ansText": "Ans: a) Potential Energy. b)At the point 'B' :- Kinetic energy , KE = 1 2 mv1 2 But v1 2=2g(h-BC) (because u=0, a=g) Therefore , KE =mg(h-BC) and PE = mg(BC) Therefore TE = KE +PE =mg(h-BC)+ mg(BC) =mgh --------(1) At the point 'C':- Kinetic energy , KE = 1 2 mv 2 But v 2=2gh (because u=0, a=g) Therefore , KE =mgh and PE = 0 Therefore TE = KE +PE =mgh+ 0 =mgh --------(2) Thus Equation (1) and (2) shows that the total energy of a freely falling body is constant at every point along its path. c) KEf=KEi 2 =490 2 Therefore 1 2 mv 2= 490 2 1 2 5x v 2=490 2 That is v2 =98 m/s. Thus height h= v 2 2 g (because u2 = 2v2) h= 98 2 x9.8=5m"
+    },
+    {
+      "id": "hspta-u05-061",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 4,
+      "scoreSection": "Five",
+      "page": 83,
+      "qText": "The scalar product of force and displacement gives work. It can be negative, zero or positive. a) The work done in sliding a load is ......... with respect to frictional force. (zero, positive, negative, infinity) b) State and prove the work energy theorem for constant force. c) A pump on the ground floor of a building can pump water to fill a tank of volume 30 m 3 in 15 minutes. If the tank is 40 m above the ground and the efficiency of the pump is 30%, how munch electric power is consumed by the pump?",
+      "ansText": "Ans: a) negative. b)Work -Energy theorem states that \"Work done is equal to change in Kinetic energy\". Let m--> mass of the body u--> initial velocity v--> final velocity a--> acceleration S--> displacement. By equation of motion v 2=u 2+2as v 2-u 2=2as Therefore as=(v 2-u 2) 2 But W = F.S=m as W=1 2 mv 2-1 2 mu 2=KEf -KEi That is Work done is equal to change in Kinetic energy. This is the work energy theorm. c) Efficiency η= Output power Input Power(Power consumed)=0.3 Therefore Input Power (Power consumed)=Output power 0.3 -------(1) Output Power=mgh t =(Volume x Density)gh t Output Power=(30 x10 3)x10 x 40 15x 60 =13.33 x10 3 W Substituting in (1) , we get Input Power (Power consumed)=13.33 x10 3 0.3 =4.4 x10 4W 5 From the table given below: a) Draw the force -displacement graph. b) How can you find the work done from the above graph? c) Suggest any two situations in which the work done by a force is zero. d) A ball is pushed with a force of 3N for 2s along a frictionless track. The graph shows the velocity of the body against time. How much work is done by the force? Ans: a) b) Area under the graph gives work done. force displacement c) i) When displacement =0. ii) When force and displacement are perpendicular to each other. d) From the graph , Displacement during 2 s, S= area under the graph = 1 2 x2 x0.5=0.5m Work done = F.S =3×0.5 =1.5 J"
+    },
+    {
+      "id": "hspta-u05-062",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 6,
+      "scoreSection": "Five",
+      "page": 85,
+      "qText": "a) State and prove that the law of conservation of energy for a freely falling body. b) Draw graphically the variation of kinetic energy and potential energy with the height of the body in the above case.",
+      "ansText": "Ans: a) The principle of conservation of total mechanical energy can be stated as \"The total mechanical energy of a system is conserved if the forces, doing work on it, are conservative\" Proof: At the point 'A':- Kinetic Energy , KE =0 (because velocity u=0) Potential Energy , PE =mgh Therefore, Total Energy , TE = KE+PE =mgh.-------(1) At the point 'B' :- Kinetic energy , KE = 1 2 mv1 2 But v1 2=2gs (because u=0, a=g) Therefore , KE =mgs and PE = mg(h-s) Therefore TE = KE +PE =mgs+ mg(h-s) =mgh --------(2) At the point 'C':- Kinetic energy , KE = 1 2 mv 2 But v 2=2gh (because u=0, a=g) Therefore , KE =mgh and PE = 0 Therefore TE = KE +PE =mgh+ 0 =mgh --------(3) Thus Equation (1) , (2) and (3) shows that the total energy of a freely falling body is constant at every point along its path. b) Graph Showing the variation of KE, PE and TE with height for a freely falling body:"
+    },
+    {
+      "id": "hspta-u05-063",
+      "source": "hspta_malappuram",
+      "unit": 5,
+      "number": 7,
+      "scoreSection": "Five",
+      "page": 86,
+      "qText": "A particle of mass m1 and moving with velocity u1 makes an elastic collision with another particle of mass m2 at rest. Derive expression for velocity of m1 and m2 after collision assuming the collision to be one dimensional.",
+      "ansText": "Ans: Consider a body A of mass m1 moving with velocity u1 makes an elastic collision with another body B of mass m2 at rest(u2=0)After collision let the two masses A and B mov with velocities v1 and v2 respectively. As the cillisio is elatic momentum is conserved. Momentum before collision = momentum after collision m1u1= m1v1 + m2 v2 ......................... (1) Since K E is also conserved in elastic collision ½ m1u1 2= ½ m1v1 2+1/2 m2v2 2 ..................(2) From eq (1) we get m1(u1-v1) = m2v2 ....................................(3) From eq (2) we get m1(u1 2-v1 2) = m2v2 2..................................(4) eq (4) / eq (3) (u1 2- v1 2)/u1-v1 = v2 (u1- v1) ( u1- v1)/ u1- v1 = v2 V2= u1 - v1 ............................................(5) Substituting eq (5) in eq (1) m1u1 = m1v1 + m2(u1- v1) m1u1= m1v1+m2u1+m2v1 m1u1-m2u1= m1v1 +m2v1 (m1- m2)u1 =v1(m1+m2) V1= (m1-m2)u1/m1+m2 Similarly V2= 2 m1u1/m1+m2"
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u05-q01-01",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 1,
+      "page": 24,
+      "qText": "A particle moves along the x-axis under a force F(x) = 3x² + 2x. Find the work done by this force as the particle moves from x = 0 to x = 4 m.",
+      "ansText": "Solution: A: Work done by variable force,W =∫ F(x)dx xf xi W = ∫(3x² + 2x²) dx 4 0 = [3 * x³ 3 + 2 * x² 2 ]04=(43 + 42 ) - 0 = 64 + 16 = 80 J"
+    },
+    {
+      "id": "aptnum-u05-q02-02",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 2,
+      "page": 24,
+      "qText": "A block of mass 4 kg slides down a rough inclined plane of angle 30° and length 10 m. The coefficient of kinetic friction is 0.2. Find the work done by friction?",
+      "ansText": "Solution: Frictional force, Fk = µkN= µk mg cosθ = 0.2 x 4 x 9.8 x cos 30° = 0.2 × 4 × 9.8 x 0.866 ≈ 6.78 N Work = - fk × d = -6.78 × 10 = -67.8 J"
+    },
+    {
+      "id": "aptnum-u05-q03-03",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 3,
+      "page": 24,
+      "qText": "A block of mass 2 kg moving at 4 m/s compresses a spring of spring constant 800 N/m. Find the maximum compression of the spring.",
+      "ansText": "Solution: kinetic energy of the block is stored as the potential energy of spring. So , Kinetic energy = Potential energy ½mv² =½ kx2 ½x 2 x 16 = ½ * 800 *x2 X² =2×16/800 = 0.04 x= √0.04 = 0.2 m"
+    },
+    {
+      "id": "aptnum-u05-q04-04",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 4,
+      "page": 24,
+      "qText": "5 kg object is acted upon by a constant force of 30 N at 60° to the horizontal. It moves 4 m along a frictionless surface. Find the final speed.",
+      "ansText": "Solution: W = F d cos ∅ = 30 ×4× cos 60° = 60 J Using work-energy theorem: AN INITIATIVE BY APT KOZHIKODE W= ΔK.E 60=½mv²-0 60=½×5×v² v²=120/5= 24 v=√24=4.9m/s"
+    },
+    {
+      "id": "aptnum-u05-q05-05",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 5,
+      "page": 25,
+      "qText": "A block slides from a height h and enters a loop of radius R. Find the minimum height so that the block just completes the loop.",
+      "ansText": "Solution: At the top of the loop: centripetal force is provided by Gravitational force and Normal reaction. For minimum speed,N should be zero So mv²/R = mg v²= Rg Total energy at start = total energy at top of loop mgh = mg(2R)+½mv² mgh = mg2R+ ½mRg = mg(2R+½R) mgh = 5/2 mg R or h = 5/2 R"
+    },
+    {
+      "id": "aptnum-u05-q06-06",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 6,
+      "page": 25,
+      "qText": "A force vs. displacement graph is a triangle, with force linearly increasing from 0 to 10 N over 5 m. Find the work done.",
+      "ansText": "Solution: work done = Area under the triangle W = ½× 5 × 10 = 25 J"
+    },
+    {
+      "id": "aptnum-u05-q07-07",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 7,
+      "page": 25,
+      "qText": "A 2 kg block is pushed with 10 J energy across a rough surface and stops after 2 m. Find µk.",
+      "ansText": "Solution: Energy given to block is equal to work done by friction to stop the block 10J = force × displacement 10 = uk× N × displacement 10= uk × 2×9.8 ×2 uk= 10/39.2 = 0.255 AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u05-q08-08",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 8,
+      "page": 26,
+      "qText": "An engine pumps up 100kg of water to a height of 10m in 5 seconds. If the efficiency of the engine is 60%, calculate the power of the engine in kW. (take g=10m/s2)",
+      "ansText": "Solution: power required, P= w t =mgh/t = 100*10*10 / 5 =2000 watts Efficiency of the Engine =60% Efficiency= output power input power*100=60 Input power = output power*100/60 =2000*100/60 =3333 watts= 3.333kW"
+    },
+    {
+      "id": "aptnum-u05-q09-09",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 9,
+      "page": 26,
+      "qText": "A bullet of mass 20g and velocity 500m/s is passed through a mud wall of thickness 80 cm. Its velocity reduces to 50m/s. Find the average resistance offered by the wall.",
+      "ansText": "Solution: from work energy theorem, work done =change in kinetic energy F*displacement =K.Ef - K.Ei F * 1m =1/2mv2 - ½ mu2 = ½* 10*10-3*502 - ½ 10*10-3 5002 F = -1237.5 N Resistive force is 1237.5N"
+    },
+    {
+      "id": "aptnum-u05-q10-10",
+      "source": "apt_numerical",
+      "unit": 5,
+      "number": 10,
+      "page": 26,
+      "qText": "A ball of 0.1 kg makes an elastic head on collision with a ball of unknown mass that is initially at rest. If the 0.1 kg ball rebounds at one third of its original speed, what is the mass of the other ball ?",
+      "ansText": "Solution: V1 =[ m1-m2 m1+m2 ] u1 - u1 3 =[ 0.1-m2 0.1+m2 ]u1 -(0.1+m2)=3 (0.1-m2) m2 m2 m1 m1 u1 u2=0 v1= - u1/3 AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q10",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 10,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 5,
+      "classifyNote": "hits=['work done']",
+      "text": "Write whether the work done in the following cases is positive, negative or zero. (a) The work done by the frictional force during the motion of an object. (b) The work done by the gravitational force during the motion of an object on a horizontal surface.",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q04-04",
+        "score": 0.98
+      },
+      "aptMatch": {
+        "id": "apt-u05-q11",
+        "score": 0.994
+      }
+    },
+    {
+      "id": "march2021-q27",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 27,
+      "sectionMarks": "4",
+      "partMarks": [],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "unitGuess": 5,
+      "classifyNote": "hits=['inelastic collision']",
+      "text": "What is the difference between elastic and inelastic collisions ? Derive an expression for loss in kinetic energy on completely inelastic collision of two bodies in one dimensional motion.",
+      "kamilMatch": null,
+      "aptMatch": {
+        "id": "apt-u05-q13",
+        "score": 0.508
+      }
+    },
+    {
+      "id": "march2021-q28",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 28,
+      "sectionMarks": "4",
+      "partMarks": [],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "unitGuess": 5,
+      "classifyNote": "hits=['mechanical energy of a ball']",
+      "text": "Prove that the mechanical energy of a ball of mass 'm' dropped from a height 'H' is conserved.",
+      "kamilMatch": null,
+      "aptMatch": {
+        "id": "apt-u05-q14",
+        "score": 0.722
+      }
+    },
+    {
+      "id": "march2021-q29",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 29,
+      "sectionMarks": "4",
+      "partMarks": [],
+      "pageStart": 8,
+      "pageEnd": 10,
+      "unitGuess": 5,
+      "classifyNote": "hits=['100 watt bulb']",
+      "text": "Calculate the energy used by a 100 watt bulb which is on for 10 hours. 10",
+      "kamilMatch": null,
+      "aptMatch": null
+    },
+    {
+      "id": "march2022-q06",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 6,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 5,
+      "classifyNote": "hits=['equal momentum']",
+      "text": "A light body and a heavy body have equal momentum. Which one has greater kinetic energy ?",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q05-05",
+        "score": 0.989
+      },
+      "aptMatch": {
+        "id": "apt-u05-q08",
+        "score": 0.994
+      }
+    },
+    {
+      "id": "march2022-q11",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 11,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 6,
+      "unitGuess": 5,
+      "classifyNote": "hits=['freely falling body, with height']",
+      "text": "Draw the variation of kinetic energy and potential energy of a freely falling body, with height. 6",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q06-06",
+        "score": 0.99
+      },
+      "aptMatch": {
+        "id": "apt-u05-q09",
+        "score": 0.968
+      }
+    },
+    {
+      "id": "march2022-q17",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 17,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "unitGuess": 5,
+      "classifyNote": "hits=['total mechanical energy of a freely falling']",
+      "text": "Show that the total mechanical energy of a freely falling body is constant.",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q06-06",
+        "score": 0.588
+      },
+      "aptMatch": {
+        "id": "apt-u05-q10",
+        "score": 0.965
+      }
+    },
+    {
+      "id": "march2023-q10",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 10,
+      "sectionMarks": "2",
+      "partMarks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 5,
+      "classifyNote": "hits=['conservative/non conservative']",
+      "text": "(a) Choose the correct option : The spring force is a conservative/non conservative force. (b) Draw the variation of potential and kinetic energies of a spring with its displacement from the equilibrium position.",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q08-08",
+        "score": 0.981
+      },
+      "aptMatch": {
+        "id": "apt-u05-q04",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2023-q24",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 24,
+      "sectionMarks": "4",
+      "partMarks": [
+        "1",
+        "3"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "unitGuess": 5,
+      "classifyNote": "hits=['work-energy', 'equal kinetic energy']",
+      "text": "(a) A car and a lorry have equal kinetic energy, which one will have greater momentum ? Explain. (b) State and prove work-energy theorem.",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q09-09",
+        "score": 0.969
+      },
+      "aptMatch": {
+        "id": "apt-u05-q05",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q11",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 11,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 5,
+      "classifyNote": "hits=['define power']",
+      "text": "Define power, write its unit and dimension.",
+      "kamilMatch": null,
+      "aptMatch": {
+        "id": "apt-u05-q02",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q22",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 22,
+      "sectionMarks": "4",
+      "partMarks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 5,
+      "classifyNote": "hits=['work-energy', 'what is a collision']",
+      "text": "(a) State work-energy theorem. (b) What is a collision ? Explain its different types.",
+      "kamilMatch": {
+        "id": "kamil-u05-pyq-q10-10",
+        "score": 0.949
+      },
+      "aptMatch": {
+        "id": "apt-u05-q03",
+        "score": 0.959
+      }
+    }
+  ]
+}

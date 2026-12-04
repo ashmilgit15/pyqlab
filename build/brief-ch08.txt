@@ -1,0 +1,73 @@
+﻿=== CH 8: 8 topics, 13 raw questions ===
+
+-- TOPICS --
+ch08-t01 | MEDIUM | marks 1–2   | years [2019, 2022, 2025]
+    Stress-strain curve: draw it and mark the points / compare two materials.
+ch08-t02 | MEDIUM | marks 1     | years [2019, 2020, 2023]
+    State Hooke's law.
+ch08-t03 | MEDIUM | marks 1     | years [2018, 2019, 2020]
+    Young's modulus: stress, strain and elongation of a wire under load.
+ch08-t04 | SINGLE | marks 1     | years [2023]
+    Which type of elasticity is involved in stretching a wire?
+ch08-t05 | SINGLE | marks 1     | years [2023]
+    Steel is more elastic than rubber. Why?
+ch08-t06 | SINGLE | marks 1     | years [2025]
+    True or false: 'The stretching of a coil is determined by its shear modulus.'
+ch08-t07 | NUMERICAL | marks 2     | years [2018, 2020]
+    Young's modulus: stress, strain and elongation of a wire under load.
+ch08-t08 | NUMERICAL | marks 1     | years [2023]
+    If the bulk modulus of water is 2x10^9 N/m^2, find its compressibility.
+
+-- RAW QUESTIONS --
+#1 [] page 33
+  Q: State true or false : ‘The stretching of a coil determined by it’s shear modulus’ (1)
+  A: Ans: True
+
+#2 [March 2024] page 33
+  Q: (a)Draw typical stress-strain graph. (b)Mark the following points on graph : (i)proportional limit (ii)fracture point (1+2)
+  A: Ans: MARCH 2024
+
+#3 [March 2023] page 33
+  Q: Explain Young’s modulus, write its unit. (3)
+  A: Ans: Ratio of longitudinal stress to longitudinal strain is called Young’s modulus. Y = 𝐿𝑜𝑛𝑔𝑖𝑡𝑢𝑑𝑛𝑎𝑙 𝑆𝑡𝑟𝑒𝑠𝑠 𝐿𝑜𝑛𝑔𝑖𝑡𝑢𝑑𝑛𝑎𝑙 𝑆𝑡𝑟𝑎𝑖𝑛 = 𝐹/𝐴 ∆𝐿/𝐿 = 𝐹𝐿 𝐴∆𝐿 = 𝑚𝑔𝐿 𝜋𝑟2∆𝐿 Unit : 𝑁 𝑚2 or Pascal MARCH 2023
+
+#4 [] page 33
+  Q: True or False : Elastomers do not obey Hooke’s law. (1)
+  A: Ans: True
+
+#5 [June 2022] page 33
+  Q: (a)Which type of elasticity is involved in stretching a wire ? (b)Steel is more elastic than rubber.Why? (c)If the bulk modulus of water is 2 x 109 Nm-2, find its compressibility. (1 + 1 + 1)
+  A: Ans: (a) Young’s modulus or any explanation about elasticity (b) For a given stress strain is less for steel (c)Compressibility = 1 𝐵𝑢𝑙𝑘 𝑀𝑜𝑑𝑢𝑙𝑢𝑠 = 1 2×109= .5 × 10−9 JUNE 2022
+
+#6 [] page 33
+  Q: Stress-strain curve of steel wire is shown below. From the plot, identify the following : (2) JAN 2022
+  A: 
+
+#7 [] page 33
+  Q: Define the terms : (i) tensile stress and (ii) longitudinal strain. (2)
+  A: ANS: (i) Tensile stress is the ratio of force to area (ii)Definition of longitudinal strain
+
+#8 [] page 34
+  Q: Draw a typical stress – strain curve for a metal and mark the proportional limit. (2)
+  A: Ans: Draw the curve and mark the proportional limit SAY 2023
+
+#9 [] page 34
+  Q: Reciprocal of Bulk modulus is --------- (1)
+  A: Ans: Compressibility
+
+#10 [] page 34
+  Q: Stress-strain graph for two materials is shown below : (a)State the law which relates stress with strain (b)Which of the materials has greater Young’s Modulus, A or B ? (1+1)
+  A: Ans: (a)Within elastic limit, stress is directly proportional to strain. (b) A SAY 2022
+
+#11 [] page 34
+  Q: State Hookes Law (1)
+  A: Ans:Hookes law states that stress is directly proportional to strain within elastic limit
+
+#12 [] page 34
+  Q: Two wires of diameter .25 cm one made of steel and the other made of brass are loaded as shown in the figure.The unloaded length of steel wire is 1.5 m and that of brass wire is 1 m .Compute the elongations of steel and brass wire (3)
+  A: Ans: SAY 2021 A typical stress-strain curve for a metal is given below.
+
+#13 [] page 34
+  Q: What is denoted by the points A and B. (2)
+  A: Ans: A – Proportional limit B – Yield point
+

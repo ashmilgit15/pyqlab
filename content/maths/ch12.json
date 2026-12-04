@@ -1,0 +1,2097 @@
+{
+  "number": 12,
+  "title": "Limits and Derivatives",
+  "blurb": "Direct substitution, one-sided limits of piecewise and greatest-integer functions, factoring and rationalisation, standard algebraic and trigonometric limits, exponential limits, first-principle derivatives, and product, quotient, and power rules — 134 board questions from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "m12-q001",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Write the value of $\\lim_{x \\to \\pi} \\left(x - \\frac{22}{7}\\right)$.</p>",
+      "steps": [
+        "Since $x - \\frac{22}{7}$ is a polynomial in $x$, its limit as $x \\to \\pi$ is obtained by direct substitution.",
+        "Substituting $x = \\pi$ gives $\\lim_{x \\to \\pi} \\left(x - \\frac{22}{7}\\right) = \\pi - \\frac{22}{7}$."
+      ],
+      "finalAnswer": "<p>$\\pi - \\frac{22}{7}$</p>",
+      "boardTip": "Do not replace $\\pi$ with $\\frac{22}{7}$ to write $0$; $\\pi$ is irrational, whereas $\\frac{22}{7}$ is only a rational approximation.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2026, "number": 1, "part": "a", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q002",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\left(\\frac{x^2 - 2x}{2 \\sin x}\\right)$.</p>",
+      "steps": [
+        "Direct substitution at $x = 0$ gives the $\\frac{0}{0}$ indeterminate form, so factor $x$ from the numerator: $\\frac{x^2 - 2x}{2 \\sin x} = \\frac{x(x - 2)}{2 \\sin x}$.",
+        "Rewrite using the standard limit $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$: $\\lim_{x \\to 0} \\left(\\frac{x}{\\sin x} \\cdot \\frac{x - 2}{2}\\right)$.",
+        "Evaluate the limit: $1 \\cdot \\frac{0 - 2}{2} = \\frac{-2}{2} = -1$."
+      ],
+      "finalAnswer": "<p>$-1$</p>",
+      "boardTip": "Factor out $x$ in the numerator before pairing $\\frac{x}{\\sin x} \\to 1$; do not drop the factor of $\\frac{1}{2}$ in the denominator.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2026, "number": 1, "part": "b", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q003",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\sin^2 x$ with respect to $x$.</p>",
+      "steps": [
+        "Write $\\sin^2 x$ as a product: $y = \\sin x \\cdot \\sin x$.",
+        "Apply the product rule $\\frac{d}{dx}(uv) = u \\frac{dv}{dx} + v \\frac{du}{dx}$: $\\frac{dy}{dx} = \\sin x \\cdot \\frac{d}{dx}(\\sin x) + \\sin x \\cdot \\frac{d}{dx}(\\sin x)$.",
+        "Substitute $\\frac{d}{dx}(\\sin x) = \\cos x$: $\\frac{dy}{dx} = \\sin x \\cos x + \\sin x \\cos x = 2 \\sin x \\cos x = \\sin 2x$."
+      ],
+      "finalAnswer": "<p>$2 \\sin x \\cos x$ (or $\\sin 2x$)</p>",
+      "boardTip": "Writing $\\sin^2 x = \\sin x \\cdot \\sin x$ avoids chain-rule guesswork using only the Class XI product rule.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2026, "number": 2, "part": "a-i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q004",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{2x + 3}{x - 3}$ with respect to $x$.</p>",
+      "steps": [
+        "Let $y = \\frac{2x + 3}{x - 3}$. Apply the quotient rule $\\frac{d}{dx}\\left(\\frac{u}{v}\\right) = \\frac{v u' - u v'}{v^2}$ with $u = 2x + 3$ and $v = x - 3$.",
+        "Compute $u' = 2$ and $v' = 1$: $\\frac{dy}{dx} = \\frac{(x - 3)(2) - (2x + 3)(1)}{(x - 3)^2}$.",
+        "Expand and simplify the numerator: $\\frac{2x - 6 - 2x - 3}{(x - 3)^2} = \\frac{-9}{(x - 3)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{9}{(x - 3)^2}$</p>",
+      "boardTip": "Keep parentheses around $(2x + 3)$ when subtracting so the minus sign applies to both $2x$ and $+3$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2026, "number": 2, "part": "a-ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q005",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $f(x) = x$ using first principle.</p>",
+      "steps": [
+        "Given $f(x) = x$, we have $f(x + h) = x + h$, so $f(x + h) - f(x) = (x + h) - x = h$.",
+        "By first principle, $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{h}{h} = \\lim_{h \\to 0} 1 = 1$."
+      ],
+      "finalAnswer": "<p>$f'(x) = 1$</p>",
+      "boardTip": "Cancel $h$ before taking the limit $h \\to 0$, since $h \\neq 0$ during the limiting process.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2026, "number": 2, "part": "b", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q006",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\sin x}{x}$.</p>",
+      "steps": [
+        "This is the fundamental trigonometric limit with angle $x$ measured in radians.",
+        "By the standard theorem, $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "Recall that $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$ holds when $x$ is in radians.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2025, "number": 3, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q007",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\sin ax + bx}{ax}$ ($a \\neq 0$).</p>",
+      "steps": [
+        "Split the fraction into two terms: $\\frac{\\sin ax + bx}{ax} = \\frac{\\sin ax}{ax} + \\frac{bx}{ax} = \\frac{\\sin ax}{ax} + \\frac{b}{a}$ ($x \\neq 0$).",
+        "Take the limit as $x \\to 0$ (noting $ax \\to 0$): $\\lim_{x \\to 0} \\frac{\\sin ax}{ax} + \\lim_{x \\to 0} \\frac{b}{a} = 1 + \\frac{b}{a} = \\frac{a + b}{a}$."
+      ],
+      "finalAnswer": "<p>$\\frac{a + b}{a}$ (or $1 + \\frac{b}{a}$)</p>",
+      "boardTip": "Split the numerator over the common denominator $ax$ first instead of trying to factor $x$ out of $\\sin ax$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2025, "number": 3, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q008",
+      "marks": "3",
+      "examTags": ["March 2025"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>If $y = \\frac{x - 1}{x + 2}$, then find $\\frac{dy}{dx}$.</p>",
+      "steps": [
+        "Apply the quotient rule with $u = x - 1$ and $v = x + 2$: $\\frac{dy}{dx} = \\frac{(x + 2)\\frac{d}{dx}(x - 1) - (x - 1)\\frac{d}{dx}(x + 2)}{(x + 2)^2}$.",
+        "Substitute $\\frac{d}{dx}(x - 1) = 1$ and $\\frac{d}{dx}(x + 2) = 1$: $\\frac{dy}{dx} = \\frac{(x + 2)(1) - (x - 1)(1)}{(x + 2)^2}$.",
+        "Simplify the numerator: $\\frac{x + 2 - x + 1}{(x + 2)^2} = \\frac{3}{(x + 2)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{dy}{dx} = \\frac{3}{(x + 2)^2}$</p>",
+      "boardTip": "For any linear fractional function $\\frac{ax + b}{cx + d}$, the numerator simplifies to the constant $ad - bc$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2025, "number": 4, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q009",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>$\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = \\dots$</p>",
+      "steps": [
+        "This is the standard algebraic limit theorem for any positive integer (or rational) $n$.",
+        "Using the standard formula, $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n - 1}$."
+      ],
+      "finalAnswer": "<p>$n a^{n - 1}$</p>",
+      "boardTip": "Remember the exponent of $a$ drops by $1$ ($n a^{n-1}$), just like the power rule derivative of $x^n$ at $x = a$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2024, "number": 5, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q010",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>If $\\lim_{x \\to 2} \\frac{x^n - 2^n}{x - 2} = 32$, then find the value of $n$.</p>",
+      "steps": [
+        "Apply the standard limit formula $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n - 1}$ with $a = 2$: $n \\cdot 2^{n - 1} = 32$.",
+        "Rewrite $32 = 2^5 = 4 \\cdot 2^3 = 4 \\cdot 2^{4 - 1}$.",
+        "Comparing both sides gives $n = 4$."
+      ],
+      "finalAnswer": "<p>$n = 4$</p>",
+      "boardTip": "Check your value by substituting back: $4 \\cdot 2^{4-1} = 4 \\cdot 8 = 32$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2024, "number": 5, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q011",
+      "marks": "3",
+      "examTags": ["March 2024"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Using first principle find the derivative of $f(x) = \\frac{1}{x}$.</p>",
+      "steps": [
+        "For $f(x) = \\frac{1}{x}$ ($x \\neq 0$), compute the difference $f(x + h) - f(x) = \\frac{1}{x + h} - \\frac{1}{x} = \\frac{x - (x + h)}{x(x + h)} = \\frac{-h}{x(x + h)}$.",
+        "Apply the definition $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{1}{h} \\cdot \\frac{-h}{x(x + h)}$.",
+        "Cancel $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\frac{-1}{x(x + h)} = -\\frac{1}{x(x + 0)} = -\\frac{1}{x^2}$."
+      ],
+      "finalAnswer": "<p>$f'(x) = -\\frac{1}{x^2}$</p>",
+      "boardTip": "Write the first-principle formula accurately as $\\frac{f(x + h) - f(x)}{h}$, not $f(h)$ in the second term.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2024, "number": 6, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q012",
+      "marks": "3",
+      "examTags": ["March 2024"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find $\\frac{d}{dx}\\left(\\frac{x^2 + 1}{x^2 - 1}\\right)$.</p>",
+      "steps": [
+        "Let $y = \\frac{x^2 + 1}{x^2 - 1}$. By the quotient rule, $\\frac{dy}{dx} = \\frac{(x^2 - 1)\\frac{d}{dx}(x^2 + 1) - (x^2 + 1)\\frac{d}{dx}(x^2 - 1)}{(x^2 - 1)^2}$.",
+        "Differentiate the numerator terms: $\\frac{dy}{dx} = \\frac{(x^2 - 1)(2x) - (x^2 + 1)(2x)}{(x^2 - 1)^2}$.",
+        "Expand and cancel $2x^3$: $\\frac{2x^3 - 2x - 2x^3 - 2x}{(x^2 - 1)^2} = -\\frac{4x}{(x^2 - 1)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{4x}{(x^2 - 1)^2}$</p>",
+      "boardTip": "Factor out $2x$ in the numerator: $2x[(x^2 - 1) - (x^2 + 1)] = 2x(-2) = -4x$ for faster simplification.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2024, "number": 6, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q013",
+      "marks": "3",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Using first principle, find the derivative of $y = x^2$.</p>",
+      "steps": [
+        "Let $f(x) = x^2$. Then $f(x + h) = (x + h)^2 = x^2 + 2xh + h^2$.",
+        "Compute $f(x + h) - f(x) = (x^2 + 2xh + h^2) - x^2 = 2xh + h^2 = h(2x + h)$.",
+        "Apply $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{h(2x + h)}{h} = \\lim_{h \\to 0}(2x + h) = 2x$."
+      ],
+      "finalAnswer": "<p>$\\frac{dy}{dx} = 2x$</p>",
+      "boardTip": "Expanding $(x + h)^2 - x^2$ directly is cleaner and avoids sign mistakes in $(x+h) \\to x$ substitutions.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2023, "number": 7, "part": "", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q014",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>$\\lim_{x \\to 3}(x + 1) = \\dots$</p>",
+      "steps": [
+        "Since $x + 1$ is a polynomial, evaluate by direct substitution at $x = 3$.",
+        "$\\lim_{x \\to 3}(x + 1) = 3 + 1 = 4$."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "Always check direct substitution first; only factor or rationalise if substitution yields $\\frac{0}{0}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2023, "number": 8, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q015",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 3} \\frac{x^2 - 4x + 3}{x - 3}$.</p>",
+      "steps": [
+        "Direct substitution at $x = 3$ gives $\\frac{9 - 12 + 3}{3 - 3} = \\frac{0}{0}$ (indeterminate form).",
+        "Factor the numerator: $x^2 - 4x + 3 = (x - 3)(x - 1)$.",
+        "Cancel the common factor $(x - 3)$ for $x \\neq 3$: $\\lim_{x \\to 3} \\frac{(x - 3)(x - 1)}{x - 3} = \\lim_{x \\to 3}(x - 1) = 3 - 1 = 2$."
+      ],
+      "finalAnswer": "<p>$2$</p>",
+      "boardTip": "Show the $\\frac{0}{0}$ check first and keep the $\\lim_{x \\to 3}$ notation until you actually substitute $x = 3$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2023, "number": 8, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q016",
+      "marks": "3",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find $\\frac{d}{dx}\\left(\\frac{1 - \\sin x}{1 + \\sin x}\\right)$.</p>",
+      "steps": [
+        "Let $y = \\frac{1 - \\sin x}{1 + \\sin x}$. By the quotient rule, $\\frac{dy}{dx} = \\frac{(1 + \\sin x)\\frac{d}{dx}(1 - \\sin x) - (1 - \\sin x)\\frac{d}{dx}(1 + \\sin x)}{(1 + \\sin x)^2}$.",
+        "Substitute the derivatives: $\\frac{dy}{dx} = \\frac{(1 + \\sin x)(-\\cos x) - (1 - \\sin x)(\\cos x)}{(1 + \\sin x)^2}$.",
+        "Expand the numerator: $\\frac{-\\cos x - \\sin x \\cos x - \\cos x + \\sin x \\cos x}{(1 + \\sin x)^2} = \\frac{-2\\cos x}{(1 + \\sin x)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{2\\cos x}{(1 + \\sin x)^2}$</p>",
+      "boardTip": "Watch the signs carefully: $\\sin x \\cos x$ cancels out, leaving $-\\cos x - \\cos x = -2\\cos x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2023, "number": 8, "part": "iii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q017",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>If $f: \\mathbb{R} \\to \\mathbb{R}$ is defined by $f(x) = \\begin{cases} 2x + 3 & \\text{if } x \\le 0 \\\\ 3(x + 1) & \\text{if } x > 0 \\end{cases}$, evaluate $\\lim_{x \\to 0} f(x)$.</p>",
+      "steps": [
+        "Compute the left-hand limit using the $x \\le 0$ branch: $\\text{LHL} = \\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^-}(2x + 3) = 2(0) + 3 = 3$.",
+        "Compute the right-hand limit using the $x > 0$ branch: $\\text{RHL} = \\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} 3(x + 1) = 3(0 + 1) = 3$.",
+        "Since $\\text{LHL} = \\text{RHL} = 3$, the limit exists and $\\lim_{x \\to 0} f(x) = 3$."
+      ],
+      "finalAnswer": "<p>$\\lim_{x \\to 0} f(x) = 3$</p>",
+      "boardTip": "At a piecewise boundary $x = 0$, always compute both LHL and RHL separately before concluding that the limit exists.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2023, "number": 9, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q018",
+      "marks": "4",
+      "examTags": ["March 2023"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\tan x$ using first principles.</p>",
+      "steps": [
+        "Let $f(x) = \\tan x$. Then $f(x + h) - f(x) = \\tan(x + h) - \\tan x = \\frac{\\sin(x + h)}{\\cos(x + h)} - \\frac{\\sin x}{\\cos x}$.",
+        "Combine over a common denominator and apply $\\sin(A - B) = \\sin A \\cos B - \\cos A \\sin B$: $f(x + h) - f(x) = \\frac{\\sin(x + h)\\cos x - \\cos(x + h)\\sin x}{\\cos(x + h)\\cos x} = \\frac{\\sin(x + h - x)}{\\cos(x + h)\\cos x} = \\frac{\\sin h}{\\cos(x + h)\\cos x}$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\frac{\\sin h}{h} \\cdot \\frac{1}{\\cos(x + h)\\cos x}\\right] = 1 \\cdot \\frac{1}{\\cos^2 x} = \\sec^2 x$."
+      ],
+      "finalAnswer": "<p>$\\sec^2 x$</p>",
+      "boardTip": "Converting $\\tan$ to $\\frac{\\sin}{\\cos}$ turns the numerator directly into $\\sin((x+h)-x) = \\sin h$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2023, "number": 10, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q019",
+      "marks": "2",
+      "examTags": ["March 2023"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>If $y = x \\sin x$, find $\\frac{dy}{dx}$.</p>",
+      "steps": [
+        "Apply the product rule $\\frac{d}{dx}(uv) = u \\frac{dv}{dx} + v \\frac{du}{dx}$ with $u = x$ and $v = \\sin x$.",
+        "$\\frac{dy}{dx} = x \\frac{d}{dx}(\\sin x) + \\sin x \\frac{d}{dx}(x) = x \\cos x + \\sin x \\cdot 1 = x \\cos x + \\sin x$."
+      ],
+      "finalAnswer": "<p>$\\frac{dy}{dx} = x \\cos x + \\sin x$</p>",
+      "boardTip": "Do not treat $x$ as a constant multiplier; both $x$ and $\\sin x$ depend on $x$, so the product rule is required.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2023, "number": 10, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q020",
+      "marks": "3",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>Find $\\lim_{x \\to 0} f(x)$, where $f(x) = \\begin{cases} 2x + 3, & x \\le 0 \\\\ 3(x + 1), & x > 0 \\end{cases}$.</p>",
+      "steps": [
+        "Left-hand limit: $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^-}(2x + 3) = 2(0) + 3 = 3$.",
+        "Right-hand limit: $\\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} 3(x + 1) = 3(0 + 1) = 3$.",
+        "Since $\\text{LHL} = \\text{RHL} = 3$, $\\lim_{x \\to 0} f(x) = 3$."
+      ],
+      "finalAnswer": "<p>$3$</p>",
+      "boardTip": "Notice that even though the two pieces have different algebraic formulas, their values meet at $3$ when $x \\to 0$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2022, "number": 11, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q021",
+      "marks": "3",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $y = x^2$ from first principle.</p>",
+      "steps": [
+        "Let $f(x) = x^2$. Then $f(x + h) - f(x) = (x + h)^2 - x^2 = 2xh + h^2$.",
+        "Compute $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{h(2x + h)}{h} = \\lim_{h \\to 0}(2x + h) = 2x$."
+      ],
+      "finalAnswer": "<p>$\\frac{dy}{dx} = 2x$</p>",
+      "boardTip": "Factor $h$ out of $2xh + h^2$ clearly before cancelling with the denominator $h$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2022, "number": 12, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q022",
+      "marks": "3",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>If $y = \\frac{\\cos x}{1 + \\sin x}$, find $\\frac{dy}{dx}$.</p>",
+      "steps": [
+        "Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(1 + \\sin x)\\frac{d}{dx}(\\cos x) - \\cos x \\frac{d}{dx}(1 + \\sin x)}{(1 + \\sin x)^2}$.",
+        "Substitute derivatives: $\\frac{dy}{dx} = \\frac{(1 + \\sin x)(-\\sin x) - \\cos x(\\cos x)}{(1 + \\sin x)^2} = \\frac{-\\sin x - \\sin^2 x - \\cos^2 x}{(1 + \\sin x)^2}$.",
+        "Use $\\sin^2 x + \\cos^2 x = 1$: $\\frac{-\\sin x - 1}{(1 + \\sin x)^2} = \\frac{-(1 + \\sin x)}{(1 + \\sin x)^2} = -\\frac{1}{1 + \\sin x}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{1 + \\sin x}$</p>",
+      "boardTip": "Spot $-(\\sin^2 x + \\cos^2 x) = -1$ in the numerator so the $(1 + \\sin x)$ factor cancels cleanly.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2022, "number": 12, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q023",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Evaluate $\\lim_{x \\to 2}(x^2 - 4)$.</p>",
+      "steps": [
+        "Since $x^2 - 4$ is a polynomial, evaluate directly at $x = 2$.",
+        "$\\lim_{x \\to 2}(x^2 - 4) = 2^2 - 4 = 4 - 4 = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "A limit of $0$ is a valid finite value; do not confuse $0$ with $\\frac{0}{0}$ indeterminate form.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2022, "number": 13, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q024",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 2}\\left(\\frac{x^2 - 4}{x - 2}\\right)$.</p>",
+      "steps": [
+        "Substitution at $x = 2$ gives $\\frac{0}{0}$, so factor the numerator: $x^2 - 4 = (x - 2)(x + 2)$.",
+        "Cancel $(x - 2)$ for $x \\neq 2$: $\\lim_{x \\to 2} \\frac{(x - 2)(x + 2)}{x - 2} = \\lim_{x \\to 2}(x + 2) = 2 + 2 = 4$."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "You can double-check with the standard limit $\\lim_{x \\to 2} \\frac{x^2 - 2^2}{x - 2} = 2 \\cdot 2^{2-1} = 4$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2022, "number": 13, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q025",
+      "marks": "1",
+      "examTags": ["March 2022"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\sin 4x}{x}$.</p>",
+      "steps": [
+        "Multiply and divide by $4$ to match the argument $4x$: $\\lim_{x \\to 0} \\frac{\\sin 4x}{x} = 4 \\lim_{4x \\to 0} \\frac{\\sin 4x}{4x}$.",
+        "Using $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$, the limit equals $4 \\times 1 = 4$."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "Match the denominator exactly to the sine argument $4x$, noting that $x \\to 0 \\implies 4x \\to 0$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2022, "number": 13, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q026",
+      "marks": "3",
+      "examTags": ["March 2022"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\cos x$ using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\cos x$. Using $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$, we get $f(x + h) - f(x) = \\cos(x + h) - \\cos x = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and rewrite $\\frac{h}{2}$ under $\\sin\\left(\\frac{h}{2}\\right)$: $f'(x) = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right]$.",
+        "As $h \\to 0$, $\\frac{h}{2} \\to 0$, so $\\frac{\\sin(h/2)}{h/2} \\to 1$ and $f'(x) = -\\sin\\left(\\frac{2x + 0}{2}\\right) \\cdot 1 = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "Recall the minus sign in $\\cos C - \\cos D = -2\\sin\\frac{C+D}{2}\\sin\\frac{C-D}{2}$; that is where the negative in $-\\sin x$ comes from.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2022, "number": 14, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q027",
+      "marks": "3",
+      "examTags": ["March 2022"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{x^2}{3x - 1}$.</p>",
+      "steps": [
+        "Let $f(x) = \\frac{x^2}{3x - 1}$. By the quotient rule, $f'(x) = \\frac{(3x - 1)\\frac{d}{dx}(x^2) - x^2 \\frac{d}{dx}(3x - 1)}{(3x - 1)^2}$.",
+        "Compute derivatives: $f'(x) = \\frac{(3x - 1)(2x) - x^2(3)}{(3x - 1)^2}$.",
+        "Simplify the numerator: $\\frac{6x^2 - 2x - 3x^2}{(3x - 1)^2} = \\frac{3x^2 - 2x}{(3x - 1)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3x^2 - 2x}{(3x - 1)^2}$</p>",
+      "boardTip": "Leave the denominator in factored form $(3x - 1)^2$ rather than expanding it.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2022, "number": 14, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q028",
+      "marks": "1",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Find $\\lim_{x \\to 2}(x^2 - 2)$.</p>",
+      "steps": [
+        "Direct substitution is valid for the polynomial $x^2 - 2$.",
+        "$\\lim_{x \\to 2}(x^2 - 2) = 2^2 - 2 = 4 - 2 = 2$."
+      ],
+      "finalAnswer": "<p>$2$</p>",
+      "boardTip": "Polynomial limits never produce indeterminate forms; substitute the target value directly.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2021, "number": 15, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q029",
+      "marks": "2",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 1}\\left(\\frac{x^2 - 1}{x - 1}\\right)$.</p>",
+      "steps": [
+        "At $x = 1$, the expression gives $\\frac{1^2 - 1}{1 - 1} = \\frac{0}{0}$.",
+        "Factor $x^2 - 1 = (x + 1)(x - 1)$ and cancel $(x - 1)$ for $x \\neq 1$: $\\lim_{x \\to 1} \\frac{(x + 1)(x - 1)}{x - 1} = \\lim_{x \\to 1}(x + 1) = 1 + 1 = 2$."
+      ],
+      "finalAnswer": "<p>$2$</p>",
+      "boardTip": "Checking $\\frac{0}{0}$ explicitly earns full method marks in 2-mark board questions.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2021, "number": 15, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q030",
+      "marks": "3",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{x^2}{x + 1}$ with respect to $x$.</p>",
+      "steps": [
+        "Let $f(x) = \\frac{x^2}{x + 1}$. Apply the quotient rule: $f'(x) = \\frac{(x + 1)\\frac{d}{dx}(x^2) - x^2 \\frac{d}{dx}(x + 1)}{(x + 1)^2}$.",
+        "Evaluate derivatives: $f'(x) = \\frac{(x + 1)(2x) - x^2(1)}{(x + 1)^2}$.",
+        "Simplify the numerator: $\\frac{2x^2 + 2x - x^2}{(x + 1)^2} = \\frac{x^2 + 2x}{(x + 1)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2 + 2x}{(x + 1)^2}$</p>",
+      "boardTip": "Write $(v u' - u v') / v^2$ in the exact order so you do not reverse the sign of the derivative.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2021, "number": 16, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q031",
+      "marks": "1",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>Find the derivative of $x^2 + 2$ with respect to $x$.</p>",
+      "steps": [
+        "Differentiate term by term using the power rule and constant rule.",
+        "$\\frac{d}{dx}(x^2 + 2) = 2x + 0 = 2x$."
+      ],
+      "finalAnswer": "<p>$2x$</p>",
+      "boardTip": "The derivative of any constant ($2$) is always $0$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2021, "number": 16, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q032",
+      "marks": "3",
+      "examTags": ["March 2021"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>Find $\\lim_{x \\to 0} f(x)$, where $f(x) = \\begin{cases} 2x + 3, & x \\le 0 \\\\ 3(x + 1), & x > 0 \\end{cases}$.</p>",
+      "steps": [
+        "Compute LHL: $\\lim_{x \\to 0^-} f(x) = \\lim_{x \\to 0^-}(2x + 3) = 2(0) + 3 = 3$.",
+        "Compute RHL: $\\lim_{x \\to 0^+} f(x) = \\lim_{x \\to 0^+} 3(x + 1) = 3(0 + 1) = 3$.",
+        "Since $\\text{LHL} = \\text{RHL} = 3$, $\\lim_{x \\to 0} f(x) = 3$."
+      ],
+      "finalAnswer": "<p>$3$</p>",
+      "boardTip": "State explicitly that $\\text{LHL} = \\text{RHL}$ before writing the final value of $\\lim_{x \\to 0} f(x)$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2021, "number": 17, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q033",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>Find the derivative of $x(x^2 + 2x + 1)$ with respect to $x$.</p>",
+      "steps": [
+        "Expand the product into a polynomial: $f(x) = x(x^2 + 2x + 1) = x^3 + 2x^2 + x$.",
+        "Differentiate term by term using the power rule: $f'(x) = 3x^2 + 2(2x) + 1 = 3x^2 + 4x + 1$."
+      ],
+      "finalAnswer": "<p>$3x^2 + 4x + 1$</p>",
+      "boardTip": "Multiplying out polynomial products before differentiating is usually faster and less error-prone than the product rule.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2021, "number": 18, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q034",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{x + 1}{x}$ with respect to $x$.</p>",
+      "steps": [
+        "Let $f(x) = \\frac{x + 1}{x}$. By the quotient rule, $f'(x) = \\frac{x \\frac{d}{dx}(x + 1) - (x + 1)\\frac{d}{dx}(x)}{x^2}$.",
+        "Substitute derivatives and simplify: $f'(x) = \\frac{x(1) - (x + 1)(1)}{x^2} = \\frac{x - x - 1}{x^2} = -\\frac{1}{x^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{x^2}$</p>",
+      "boardTip": "You can quickly verify this by splitting $\\frac{x+1}{x} = 1 + x^{-1}$, whose derivative is $0 - x^{-2} = -\\frac{1}{x^2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2021, "number": 18, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q035",
+      "marks": "2",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Graph of a function $f: \\mathbb{R} \\to \\mathbb{R}$ is given below. Find $\\lim_{x \\to 1^-} f(x)$ and $\\lim_{x \\to 1^+} f(x)$.</p>",
+      "steps": [
+        "Tracing the curve from the left of $x = 1$ (parabola $y = x^2$ approaching the closed dot $(1, 1)$), the $y$-values approach $1$, so $\\lim_{x \\to 1^-} f(x) = 1$.",
+        "Tracing the curve from the right of $x = 1$ (line $y = x + 1$ approaching the open circle $(1, 2)$), the $y$-values approach $2$, so $\\lim_{x \\to 1^+} f(x) = 2$."
+      ],
+      "finalAnswer": "<p>$\\lim_{x \\to 1^-} f(x) = 1$ and $\\lim_{x \\to 1^+} f(x) = 2$</p>",
+      "boardTip": "Read the $y$-coordinate each branch approaches near $x = 1$; an open circle at $(1, 2)$ still determines the right-hand limit $2$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch12-imp2020-q19-graph.png",
+          "placement": "question",
+          "alt": "Piecewise function graph f(x): parabola y = x^2 for x <= 1 ending at closed dot (1, 1), and line y = x + 1 for x > 1 starting at open circle (1, 2).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2020, "number": 19, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q036",
+      "marks": "1",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>From the given graph of $f: \\mathbb{R} \\to \\mathbb{R}$, does the limit $\\lim_{x \\to 1} f(x)$ exist? Give reason for your answer.</p>",
+      "steps": [
+        "From part (i), $\\lim_{x \\to 1^-} f(x) = 1$ while $\\lim_{x \\to 1^+} f(x) = 2$.",
+        "Since $\\lim_{x \\to 1^-} f(x) \\neq \\lim_{x \\to 1^+} f(x)$ (left-hand limit $\\neq$ right-hand limit), $\\lim_{x \\to 1} f(x)$ does not exist."
+      ],
+      "finalAnswer": "<p>No, $\\lim_{x \\to 1} f(x)$ does not exist because $\\lim_{x \\to 1^-} f(x) \\neq \\lim_{x \\to 1^+} f(x)$.</p>",
+      "boardTip": "Say \"$\\lim_{x \\to 1} f(x)$ does not exist\", not \"$f(x)$ does not exist\" — the function value $f(1) = 1$ does exist, only the two-sided limit fails.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch12-imp2020-q19-graph.png",
+          "placement": "question",
+          "alt": "Piecewise function graph f(x): parabola y = x^2 for x <= 1 ending at closed dot (1, 1), and line y = x + 1 for x > 1 starting at open circle (1, 2).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2020, "number": 19, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q037",
+      "marks": "3",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $x^2 + 2$ using first principle.</p>",
+      "steps": [
+        "Let $f(x) = x^2 + 2$. Then $f(x + h) = (x + h)^2 + 2 = x^2 + 2xh + h^2 + 2$.",
+        "Subtract $f(x)$: $f(x + h) - f(x) = (x^2 + 2xh + h^2 + 2) - (x^2 + 2) = 2xh + h^2$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\frac{2xh + h^2}{h} = \\lim_{h \\to 0}(2x + h) = 2x$."
+      ],
+      "finalAnswer": "<p>$2x$</p>",
+      "boardTip": "Notice how the constant $+2$ cancels out immediately in $f(x + h) - f(x)$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2020, "number": 20, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q038",
+      "marks": "3",
+      "examTags": ["March 2020"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\cos x$ from first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\cos x$. Using $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$, we get $f(x + h) - f(x) = \\cos(x + h) - \\cos x = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Form the difference quotient: $f'(x) = \\lim_{h \\to 0} \\frac{-2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)}{h} = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right]$.",
+        "Evaluating at $h \\to 0$ with $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$ gives $f'(x) = -\\sin x \\cdot 1 = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "Move the factor $2$ into the denominator under $\\sin(h/2)$ as $h/2$ to match the standard $\\frac{\\sin u}{u}$ limit.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2020, "number": 21, "part": "", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q039",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>Derivative of $f(x) = 1 + x + x^2 + \\dots + x^{50}$ at $x = 1$ is</p><ul><li>a) $50$</li><li>b) $1250$</li><li>c) $1275$</li><li>d) $\\frac{101}{2}$</li></ul>",
+      "steps": [
+        "Differentiate term by term: $f'(x) = 0 + 1 + 2x + 3x^2 + \\dots + 50x^{49}$.",
+        "Substitute $x = 1$: $f'(1) = 1 + 2 + 3 + \\dots + 50 = \\frac{50 \\times 51}{2} = 25 \\times 51 = 1275$."
+      ],
+      "finalAnswer": "<p>c) $1275$</p>",
+      "boardTip": "The constant term $1$ differentiates to $0$, so the sum runs from $1$ to $50$ (giving $\\frac{n(n+1)}{2}$ with $n = 50$).",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2020, "number": 22, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q040",
+      "marks": "2",
+      "examTags": ["March 2020"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} f(x)$ if it exists, where $f(x) = \\begin{cases} \\frac{|x|}{x}, & x \\neq 0 \\\\ 0, & x = 0 \\end{cases}$.</p>",
+      "steps": [
+        "For $x < 0$, $|x| = -x$, so $\\text{LHL} = \\lim_{x \\to 0^-} \\frac{|x|}{x} = \\lim_{x \\to 0^-} \\frac{-x}{x} = -1$.",
+        "For $x > 0$, $|x| = x$, so $\\text{RHL} = \\lim_{x \\to 0^+} \\frac{|x|}{x} = \\lim_{x \\to 0^+} \\frac{x}{x} = 1$.",
+        "Since $\\text{LHL} = -1 \\neq 1 = \\text{RHL}$, $\\lim_{x \\to 0} f(x)$ does not exist."
+      ],
+      "finalAnswer": "<p>$\\lim_{x \\to 0} f(x)$ does not exist.</p>",
+      "boardTip": "The value $f(0) = 0$ does not affect the limit; only the values of $f(x)$ for $x \\neq 0$ determine LHL and RHL.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2020, "number": 22, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q041",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>If $\\lim_{x \\to 2} \\left[\\frac{x^n - 2^n}{x - 2}\\right] = 80$, then $n = \\dots$</p>",
+      "steps": [
+        "By the standard limit $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n-1}$ with $a = 2$, we get $n \\cdot 2^{n-1} = 80$.",
+        "Factor $80 = 5 \\times 16 = 5 \\times 2^4 = 5 \\times 2^{5 - 1}$, so $n = 5$."
+      ],
+      "finalAnswer": "<p>$n = 5$</p>",
+      "boardTip": "Factor out the odd part of $80$ ($80 = 5 \\times 16$); that immediately suggests $n = 5$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2019, "number": 23, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q042",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>The value of $\\frac{d}{dx}[\\sin^2 x + \\cos^2 x] = \\dots$</p>",
+      "steps": [
+        "Use the Pythagorean trigonometric identity $\\sin^2 x + \\cos^2 x = 1$.",
+        "Differentiate the constant: $\\frac{d}{dx}(1) = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Always simplify using basic identities before differentiating; here $\\sin^2 x + \\cos^2 x = 1$ gives $0$ in one line.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2019, "number": 23, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q043",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m12-t06"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\left(\\frac{e^{3x} - 1}{x}\\right)$.</p>",
+      "steps": [
+        "Multiply and divide by $3$ to match the exponent $3x$: $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x} = 3 \\lim_{x \\to 0} \\frac{e^{3x} - 1}{3x}$.",
+        "Using the standard exponential limit $\\lim_{u \\to 0} \\frac{e^u - 1}{u} = 1$ with $u = 3x \\to 0$, we obtain $3 \\times 1 = 3$."
+      ],
+      "finalAnswer": "<p>$3$</p>",
+      "boardTip": "Match the denominator to the exponent $3x$ before applying $\\lim_{u \\to 0} \\frac{e^u - 1}{u} = 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2019, "number": 24, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q044",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{\\sin x - \\cos x}{\\sin x + \\cos x}$.</p>",
+      "steps": [
+        "Let $y = \\frac{\\sin x - \\cos x}{\\sin x + \\cos x}$. Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(\\sin x + \\cos x)\\frac{d}{dx}(\\sin x - \\cos x) - (\\sin x - \\cos x)\\frac{d}{dx}(\\sin x + \\cos x)}{(\\sin x + \\cos x)^2}$.",
+        "Compute derivatives: $\\frac{dy}{dx} = \\frac{(\\sin x + \\cos x)(\\cos x + \\sin x) - (\\sin x - \\cos x)(\\cos x - \\sin x)}{(\\sin x + \\cos x)^2} = \\frac{(\\sin x + \\cos x)^2 + (\\sin x - \\cos x)^2}{(\\sin x + \\cos x)^2}$.",
+        "Apply $(a + b)^2 + (a - b)^2 = 2(a^2 + b^2)$ and $\\sin^2 x + \\cos^2 x = 1$: $\\frac{dy}{dx} = \\frac{2(\\sin^2 x + \\cos^2 x)}{(\\sin x + \\cos x)^2} = \\frac{2}{(\\sin x + \\cos x)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{2}{(\\sin x + \\cos x)^2}$</p>",
+      "boardTip": "Notice $(\\cos x - \\sin x) = -(\\sin x - \\cos x)$, turning the minus between the two products into $+(\\sin x - \\cos x)^2$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2019, "number": 24, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q045",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $f(x) = 2x$ with respect to $x$ from first principle.</p>",
+      "steps": [
+        "Given $f(x) = 2x$, we have $f(x + h) = 2(x + h) = 2x + 2h$, so $f(x + h) - f(x) = 2h$.",
+        "By first principle, $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{2h}{h} = \\lim_{h \\to 0} 2 = 2$."
+      ],
+      "finalAnswer": "<p>$f'(x) = 2$</p>",
+      "boardTip": "For any linear function $mx + c$, the difference quotient simplifies directly to the constant slope $m$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2019, "number": 24, "part": "c", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q046",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Consider the graph of the function $f(x)$. Identify the function $f(x)$:</p><ul><li>i) $f(x) = \\sin x$</li><li>ii) $f(x) = \\cos x$</li><li>iii) $f(x) = \\tan x$</li><li>iv) $f(x) = \\operatorname{cosec} x$</li></ul>",
+      "steps": [
+        "From the graph, $f(0) = 0$ and the curve oscillates smoothly between $-1$ and $+1$ with period $2\\pi$.",
+        "Specifically, $f\\left(\\frac{\\pi}{2}\\right) = 1$, $f(\\pi) = 0$, and $f\\left(-\\frac{\\pi}{2}\\right) = -1$, which uniquely identifies $f(x) = \\sin x$."
+      ],
+      "finalAnswer": "<p>i) $f(x) = \\sin x$</p>",
+      "boardTip": "Check the value at $x = 0$ and the range $[-1, 1]$: $\\sin x$ passes through $(0, 0)$, whereas $\\cos x$ passes through $(0, 1)$.",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q22-trig.png",
+          "placement": "question",
+          "alt": "Graph of the sine function y = sin x on [-3pi, 3pi], oscillating between -1 and 1 and passing through the origin (0, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 12, "kind": "march", "year": 2019, "number": 25, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q047",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Using the function $f(x)$ from the graph, find $\\lim_{x \\to \\frac{\\pi}{2}} \\frac{f(x) - f\\left(\\frac{\\pi}{2}\\right)}{x - \\frac{\\pi}{2}}$.</p>",
+      "steps": [
+        "From part (a), $f(x) = \\sin x$, so the limit is $\\lim_{x \\to \\frac{\\pi}{2}} \\frac{\\sin x - \\sin\\left(\\frac{\\pi}{2}\\right)}{x - \\frac{\\pi}{2}}$ (which has the $\\frac{0}{0}$ form).",
+        "Substitute $x = \\frac{\\pi}{2} + h$, so as $x \\to \\frac{\\pi}{2}$, $h \\to 0$, and $\\sin\\left(\\frac{\\pi}{2} + h\\right) = \\cos h$: $\\lim_{h \\to 0} \\frac{\\cos h - 1}{h}$.",
+        "Use $1 - \\cos h = 2\\sin^2\\left(\\frac{h}{2}\\right)$: $\\lim_{h \\to 0} \\frac{-2\\sin^2(h/2)}{h} = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -0 \\cdot 1 = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Notice this limit is the derivative $f'\\left(\\frac{\\pi}{2}\\right) = \\cos\\left(\\frac{\\pi}{2}\\right) = 0$ (horizontal tangent at the peak of $\\sin x$).",
+      "figures": [
+        {
+          "src": "assets/figures-maths/ch02-march2019-q22-trig.png",
+          "placement": "question",
+          "alt": "Graph of the sine function y = sin x on [-3pi, 3pi], oscillating between -1 and 1 and passing through the origin (0, 0).",
+          "caption": "Source: HSSLIVE"
+        }
+      ],
+      "source": {"chapter": 12, "kind": "march", "year": 2019, "number": 25, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q048",
+      "marks": "3",
+      "examTags": ["March 2019"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $y = x^2$ using the first principle.</p>",
+      "steps": [
+        "Let $f(x) = x^2$. Then $f(x + h) = (x + h)^2 = x^2 + 2xh + h^2$.",
+        "Compute $f(x + h) - f(x) = 2xh + h^2 = h(2x + h)$.",
+        "Therefore, $f'(x) = \\lim_{h \\to 0} \\frac{h(2x + h)}{h} = \\lim_{h \\to 0}(2x + h) = 2x$."
+      ],
+      "finalAnswer": "<p>$\\frac{dy}{dx} = 2x$</p>",
+      "boardTip": "Always write the definition $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h}$ clearly before substituting.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2019, "number": 26, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q049",
+      "marks": "3",
+      "examTags": ["March 2019"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find $\\frac{dy}{dx}$ if $y = \\frac{x}{1 + \\tan x}$.</p>",
+      "steps": [
+        "Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(1 + \\tan x)\\frac{d}{dx}(x) - x \\frac{d}{dx}(1 + \\tan x)}{(1 + \\tan x)^2}$.",
+        "Substitute $\\frac{d}{dx}(x) = 1$ and $\\frac{d}{dx}(1 + \\tan x) = \\sec^2 x$: $\\frac{dy}{dx} = \\frac{(1 + \\tan x)(1) - x(0 + \\sec^2 x)}{(1 + \\tan x)^2} = \\frac{1 + \\tan x - x \\sec^2 x}{(1 + \\tan x)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1 + \\tan x - x\\sec^2 x}{(1 + \\tan x)^2}$</p>",
+      "boardTip": "Recall $\\frac{d}{dx}(\\tan x) = \\sec^2 x$ and leave the denominator as $(1 + \\tan x)^2$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2019, "number": 26, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q050",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Consider the real valued function $f(x) = \\frac{x - 3}{x^2 - x - 6}$. Find the domain of $f(x)$.</p>",
+      "steps": [
+        "A rational function is defined for all real $x$ except where the denominator is zero.",
+        "Solve $x^2 - x - 6 = 0 \\implies (x - 3)(x + 2) = 0 \\implies x = 3$ or $x = -2$.",
+        "Therefore, the domain of $f(x)$ is $\\mathbb{R} - \\{-2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$\\mathbb{R} - \\{-2, 3\\}$</p>",
+      "boardTip": "Do NOT cancel $(x - 3)$ before finding the domain; $x = 3$ makes the original denominator $0$, so $3$ is excluded from the domain.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2018, "number": 27, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q051",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 3} f(x)$ for $f(x) = \\frac{x - 3}{x^2 - x - 6}$.</p>",
+      "steps": [
+        "Factor the denominator: $x^2 - x - 6 = (x - 3)(x + 2)$.",
+        "For $x \\neq 3$, cancel $(x - 3)$: $\\lim_{x \\to 3} \\frac{x - 3}{(x - 3)(x + 2)} = \\lim_{x \\to 3} \\frac{1}{x + 2} = \\frac{1}{3 + 2} = \\frac{1}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{5}$</p>",
+      "boardTip": "Even though $f(3)$ is undefined, $\\lim_{x \\to 3} f(x) = \\frac{1}{5}$ exists because limits depend on $x \\neq 3$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2018, "number": 27, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q052",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $f(x) = x \\sin x$ with respect to $x$.</p>",
+      "steps": [
+        "Use the product rule: $f'(x) = x \\frac{d}{dx}(\\sin x) + \\sin x \\frac{d}{dx}(x)$.",
+        "Simplify: $f'(x) = x \\cos x + \\sin x \\cdot 1 = x \\cos x + \\sin x$."
+      ],
+      "finalAnswer": "<p>$x \\cos x + \\sin x$</p>",
+      "boardTip": "A 1-mark product-rule question still needs both terms shown explicitly.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2018, "number": 28, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q053",
+      "marks": "3",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of the function $y = \\sqrt{x}$ with respect to $x$ by using first principles.</p>",
+      "steps": [
+        "Let $f(x) = \\sqrt{x}$ ($x > 0$). Then $f(x + h) - f(x) = \\sqrt{x + h} - \\sqrt{x}$.",
+        "Rationalise the numerator by multiplying by $\\frac{\\sqrt{x + h} + \\sqrt{x}}{\\sqrt{x + h} + \\sqrt{x}}$: $f(x + h) - f(x) = \\frac{(x + h) - x}{\\sqrt{x + h} + \\sqrt{x}} = \\frac{h}{\\sqrt{x + h} + \\sqrt{x}}$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\frac{1}{\\sqrt{x + h} + \\sqrt{x}} = \\frac{1}{\\sqrt{x} + \\sqrt{x}} = \\frac{1}{2\\sqrt{x}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2\\sqrt{x}}$</p>",
+      "boardTip": "Multiply numerator and denominator by the conjugate $\\sqrt{x + h} + \\sqrt{x}$ to eliminate the $h$ in the denominator.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2018, "number": 28, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q054",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>$\\lim_{x \\to 2} [x] = \\dots$ (where $[x]$ is the greatest integer function)</p><ul><li>i) $2$</li><li>ii) $3$</li><li>iii) $0$</li><li>iv) does not exist</li></ul>",
+      "steps": [
+        "For $x$ slightly less than $2$ ($1 < x < 2$), $[x] = 1$, so $\\text{LHL} = \\lim_{x \\to 2^-} [x] = 1$.",
+        "For $x$ slightly greater than $2$ ($2 < x < 3$), $[x] = 2$, so $\\text{RHL} = \\lim_{x \\to 2^+} [x] = 2$.",
+        "Since $\\text{LHL} \\neq \\text{RHL}$, $\\lim_{x \\to 2} [x]$ does not exist."
+      ],
+      "finalAnswer": "<p>iv) does not exist</p>",
+      "boardTip": "The greatest integer function $[x]$ has a jump discontinuity at every integer $n$: $\\text{LHL} = n - 1$ while $\\text{RHL} = n$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2018, "number": 29, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q055",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 2} \\frac{x^3 - 4x^2 + 4x}{x^2 - 4}$.</p>",
+      "steps": [
+        "Direct substitution at $x = 2$ gives $\\frac{8 - 16 + 8}{4 - 4} = \\frac{0}{0}$.",
+        "Factor numerator and denominator: $x^3 - 4x^2 + 4x = x(x^2 - 4x + 4) = x(x - 2)^2$, and $x^2 - 4 = (x - 2)(x + 2)$.",
+        "Cancel $(x - 2)$ for $x \\neq 2$: $\\lim_{x \\to 2} \\frac{x(x - 2)}{x + 2} = \\frac{2(2 - 2)}{2 + 2} = \\frac{0}{4} = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Do not stop after seeing $0$ in the numerator once $(x - 2)$ is cancelled: $\\frac{0}{4} = 0$ is a definite answer, not $\\frac{0}{0}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2018, "number": 29, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q056",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $y = \\sin x$ from the first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\sin x$. Using $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$, we have $f(x + h) - f(x) = \\sin(x + h) - \\sin x = 2\\cos\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and group $\\frac{\\sin(h/2)}{h/2}$: $f'(x) = \\lim_{h \\to 0} \\left[\\cos\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right]$.",
+        "Using $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$ with $u = \\frac{h}{2} \\to 0$, we obtain $f'(x) = \\cos\\left(\\frac{2x + 0}{2}\\right) \\cdot 1 = \\cos x$."
+      ],
+      "finalAnswer": "<p>$\\frac{dy}{dx} = \\cos x$</p>",
+      "boardTip": "Note that $\\sin C - \\sin D = +2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$ has a plus sign (unlike $\\cos C - \\cos D$), so the derivative of $\\sin x$ is $+\\cos x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2018, "number": 30, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q057",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find $\\frac{dy}{dx}$, if $y = \\frac{x^5 - \\cos x}{\\sin x}$.</p>",
+      "steps": [
+        "Apply the quotient rule: $\\frac{dy}{dx} = \\frac{\\sin x \\frac{d}{dx}(x^5 - \\cos x) - (x^5 - \\cos x)\\frac{d}{dx}(\\sin x)}{\\sin^2 x}$.",
+        "Differentiate: $\\frac{dy}{dx} = \\frac{\\sin x(5x^4 + \\sin x) - (x^5 - \\cos x)\\cos x}{\\sin^2 x} = \\frac{5x^4 \\sin x + \\sin^2 x - x^5 \\cos x + \\cos^2 x}{\\sin^2 x}$.",
+        "Use $\\sin^2 x + \\cos^2 x = 1$: $\\frac{dy}{dx} = \\frac{5x^4 \\sin x - x^5 \\cos x + 1}{\\sin^2 x}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1 + 5x^4 \\sin x - x^5 \\cos x}{\\sin^2 x}$</p>",
+      "boardTip": "Always look for $\\sin^2 x + \\cos^2 x = 1$ after expanding the quotient-rule numerator.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2018, "number": 30, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q058",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Find $\\lim_{x \\to 2}(x^2 - 2)$.</p>",
+      "steps": [
+        "Substitute $x = 2$ directly into the polynomial $x^2 - 2$.",
+        "$\\lim_{x \\to 2}(x^2 - 2) = 2^2 - 2 = 2$."
+      ],
+      "finalAnswer": "<p>$2$</p>",
+      "boardTip": "Direct substitution gives the exact limit for any polynomial.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2017, "number": 31, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q059",
+      "marks": "3",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $\\frac{1}{x}$ from the first principles.</p>",
+      "steps": [
+        "Let $f(x) = \\frac{1}{x}$ ($x \\neq 0$). Then $f(x + h) - f(x) = \\frac{1}{x + h} - \\frac{1}{x} = \\frac{x - (x + h)}{x(x + h)} = \\frac{-h}{x(x + h)}$.",
+        "Form the limit: $f'(x) = \\lim_{h \\to 0} \\frac{f(x + h) - f(x)}{h} = \\lim_{h \\to 0} \\frac{-1}{x(x + h)} = -\\frac{1}{x^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{x^2}$</p>",
+      "boardTip": "Check against the power rule: $\\frac{d}{dx}(x^{-1}) = -1 \\cdot x^{-2} = -\\frac{1}{x^2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2017, "number": 31, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q060",
+      "marks": "2",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $x \\sin x$.</p>",
+      "steps": [
+        "Apply the product rule with $u = x$ and $v = \\sin x$.",
+        "$\\frac{d}{dx}(x \\sin x) = x \\frac{d}{dx}(\\sin x) + \\sin x \\frac{d}{dx}(x) = x \\cos x + \\sin x$."
+      ],
+      "finalAnswer": "<p>$x \\cos x + \\sin x$</p>",
+      "boardTip": "State the product rule formula $(uv)' = uv' + vu'$ clearly before substituting.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2017, "number": 31, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q061",
+      "marks": "2",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>Find $\\lim_{x \\to 0} \\frac{(x + 1)^5 - 1}{x}$.</p>",
+      "steps": [
+        "Rewrite the denominator as $(x + 1) - 1$ and $1$ as $1^5$: $\\lim_{x \\to 0} \\frac{(x + 1)^5 - 1^5}{(x + 1) - 1}$.",
+        "Let $u = x + 1$; as $x \\to 0$, $u \\to 1$. By $\\lim_{u \\to a} \\frac{u^n - a^n}{u - a} = n a^{n-1}$, we get $\\lim_{u \\to 1} \\frac{u^5 - 1^5}{u - 1} = 5 \\cdot 1^{5 - 1} = 5$."
+      ],
+      "finalAnswer": "<p>$5$</p>",
+      "boardTip": "Watch the limit target after substituting $u = x + 1$: as $x \\to 0$, $u \\to 1$ (not $0$).",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2017, "number": 31, "part": "a-or", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q062",
+      "marks": "3",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $f(x) = \\cos x$ from the first principles.</p>",
+      "steps": [
+        "Compute $f(x + h) - f(x) = \\cos(x + h) - \\cos x = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -\\sin x \\cdot 1 = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "Remember to check the sign: the derivative of $\\cos x$ is $-\\sin x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2017, "number": 31, "part": "b-or", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q063",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>$\\frac{d}{dx}(x^n) = \\dots$</p>",
+      "steps": [
+        "By the standard power rule of differentiation for any real exponent $n$, bring down the power $n$ and reduce the exponent by $1$.",
+        "$\\frac{d}{dx}(x^n) = n x^{n - 1}$."
+      ],
+      "finalAnswer": "<p>$n x^{n - 1}$</p>",
+      "boardTip": "Do not confuse differentiation $\\frac{d}{dx}(x^n) = n x^{n-1}$ with the limit $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n-1}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2017, "number": 31, "part": "c-or", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q064",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m12-t06"],
+      "question": "<p>$\\lim_{x \\to 0} \\frac{e^{\\sin x} - 1}{x} = \\dots$</p><ul><li>i) $0$</li><li>ii) $1$</li><li>iii) $2$</li><li>iv) $3$</li></ul>",
+      "steps": [
+        "Multiply and divide by $\\sin x$ (for $x \\neq 0$ near $0$): $\\lim_{x \\to 0} \\left(\\frac{e^{\\sin x} - 1}{\\sin x} \\cdot \\frac{\\sin x}{x}\\right)$.",
+        "As $x \\to 0$, $\\sin x \\to 0$, so $\\lim_{x \\to 0} \\frac{e^{\\sin x} - 1}{\\sin x} = 1$ and $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$, giving $1 \\times 1 = 1$."
+      ],
+      "finalAnswer": "<p>ii) $1$</p>",
+      "boardTip": "Pair $e^{\\sin x} - 1$ with $\\sin x$ (not $x$) and balance with $\\frac{\\sin x}{x}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2017, "number": 32, "part": "a", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q065",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Find $\\lim_{x \\to 0} \\frac{\\sqrt{1 + x} - 1}{x}$.</p>",
+      "steps": [
+        "Direct substitution at $x = 0$ gives $\\frac{\\sqrt{1 + 0} - 1}{0} = \\frac{0}{0}$ (indeterminate form).",
+        "Rationalise the numerator by multiplying numerator and denominator by $\\sqrt{1 + x} + 1$: $\\lim_{x \\to 0} \\frac{(\\sqrt{1 + x} - 1)(\\sqrt{1 + x} + 1)}{x(\\sqrt{1 + x} + 1)} = \\lim_{x \\to 0} \\frac{(1 + x) - 1}{x(\\sqrt{1 + x} + 1)}$.",
+        "Cancel $x$ (for $x \\neq 0$) and substitute $x = 0$: $\\lim_{x \\to 0} \\frac{1}{\\sqrt{1 + x} + 1} = \\frac{1}{\\sqrt{1} + 1} = \\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2}$</p>",
+      "boardTip": "Whenever you see $\\sqrt{a + x} - \\sqrt{a}$ in a $\\frac{0}{0}$ limit, multiply top and bottom by its conjugate $\\sqrt{a + x} + \\sqrt{a}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2017, "number": 32, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q066",
+      "marks": "3",
+      "examTags": ["March 2017"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $f(x) = \\sin x$ by using the first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\sin x$. Then $f(x + h) - f(x) = \\sin(x + h) - \\sin x = 2\\cos\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Form the difference quotient: $f'(x) = \\lim_{h \\to 0} \\left[\\cos\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right]$.",
+        "Take the limit as $h \\to 0$: $f'(x) = \\cos x \\cdot 1 = \\cos x$."
+      ],
+      "finalAnswer": "<p>$\\cos x$</p>",
+      "boardTip": "Verify the sign by testing $x = 0$: $\\sin x$ increases at $x = 0$, so its derivative at $0$ must be $+\\cos 0 = +1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2017, "number": 32, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q067",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>$\\frac{d}{dx}(\\tan x) = \\dots$</p>",
+      "steps": [
+        "Write $\\tan x = \\frac{\\sin x}{\\cos x}$ and apply the quotient rule: $\\frac{\\cos x (\\cos x) - \\sin x (-\\sin x)}{\\cos^2 x}$.",
+        "Use $\\cos^2 x + \\sin^2 x = 1$ to get $\\frac{1}{\\cos^2 x} = \\sec^2 x$."
+      ],
+      "finalAnswer": "<p>$\\sec^2 x$</p>",
+      "boardTip": "Memorise the standard derivative $\\frac{d}{dx}(\\tan x) = \\sec^2 x$ for quick use in quotient-rule questions.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2016, "number": 33, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q068",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m12-t06"],
+      "question": "<p>Compute $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x}$.</p>",
+      "steps": [
+        "Multiply and divide by $3$: $\\lim_{x \\to 0} \\frac{e^{3x} - 1}{x} = 3 \\lim_{x \\to 0} \\frac{e^{3x} - 1}{3x}$.",
+        "Since $3x \\to 0$ as $x \\to 0$, apply $\\lim_{u \\to 0} \\frac{e^u - 1}{u} = 1$ to get $3 \\times 1 = 3$."
+      ],
+      "finalAnswer": "<p>$3$</p>",
+      "boardTip": "In general, $\\lim_{x \\to 0} \\frac{e^{kx} - 1}{x} = k$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2016, "number": 33, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q069",
+      "marks": "3",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Using the first principle, find the derivative of $\\cos x$.</p>",
+      "steps": [
+        "Let $f(x) = \\cos x$. Then $f(x + h) - f(x) = \\cos(x + h) - \\cos x = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -\\sin x \\cdot 1 = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "Keep both factors in $-2\\sin\\left(\\frac{2x+h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$ intact until you cancel $2$ into $\\frac{h}{2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2016, "number": 33, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q070",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>$\\frac{d}{dx}(9 + \\sin x) = \\dots$</p>",
+      "steps": [
+        "Differentiate term by term using linearity: $\\frac{d}{dx}(9) + \\frac{d}{dx}(\\sin x)$.",
+        "Since $\\frac{d}{dx}(9) = 0$ and $\\frac{d}{dx}(\\sin x) = \\cos x$, the derivative is $0 + \\cos x = \\cos x$."
+      ],
+      "finalAnswer": "<p>$\\cos x$</p>",
+      "boardTip": "The derivative of an added constant is $0$, not $9$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2016, "number": 33, "part": "a-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q071",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\sin ax}{\\sin bx}$ ($a, b \\neq 0$).</p>",
+      "steps": [
+        "Rewrite by introducing $ax$ and $bx$: $\\lim_{x \\to 0} \\frac{\\sin ax}{\\sin bx} = \\lim_{x \\to 0} \\left(\\frac{\\sin ax}{ax} \\cdot \\frac{bx}{\\sin bx} \\cdot \\frac{ax}{bx}\\right) = \\frac{a}{b} \\lim_{x \\to 0} \\left(\\frac{\\sin ax}{ax} \\cdot \\frac{bx}{\\sin bx}\\right)$.",
+        "As $x \\to 0$, both $ax \\to 0$ and $bx \\to 0$, so both trigonometric ratios tend to $1$: $\\frac{a}{b} \\times (1 \\times 1) = \\frac{a}{b}$."
+      ],
+      "finalAnswer": "<p>$\\frac{a}{b}$</p>",
+      "boardTip": "Explicitly note $ax \\to 0$ and $bx \\to 0$ as $x \\to 0$ when applying $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2016, "number": 33, "part": "b-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q072",
+      "marks": "3",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find $\\frac{dy}{dx}$, if $y = \\frac{4 + 5\\sin x}{3 + 7\\cos x}$.</p>",
+      "steps": [
+        "Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(3 + 7\\cos x)\\frac{d}{dx}(4 + 5\\sin x) - (4 + 5\\sin x)\\frac{d}{dx}(3 + 7\\cos x)}{(3 + 7\\cos x)^2}$.",
+        "Substitute derivatives: $\\frac{dy}{dx} = \\frac{(3 + 7\\cos x)(5\\cos x) - (4 + 5\\sin x)(-7\\sin x)}{(3 + 7\\cos x)^2}$.",
+        "Expand and combine $35(\\cos^2 x + \\sin^2 x) = 35$: $\\frac{15\\cos x + 35\\cos^2 x + 28\\sin x + 35\\sin^2 x}{(3 + 7\\cos x)^2} = \\frac{15\\cos x + 28\\sin x + 35}{(3 + 7\\cos x)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{15\\cos x + 28\\sin x + 35}{(3 + 7\\cos x)^2}$</p>",
+      "boardTip": "Do not forget the double minus sign from $- (4 + 5\\sin x)(-7\\sin x)$, which becomes $+28\\sin x + 35\\sin^2 x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2016, "number": 33, "part": "c-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q073",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>$\\frac{d}{dx}\\left(\\frac{x^n}{n}\\right) = \\dots$</p>",
+      "steps": [
+        "Factor out the constant $\\frac{1}{n}$: $\\frac{d}{dx}\\left(\\frac{x^n}{n}\\right) = \\frac{1}{n} \\frac{d}{dx}(x^n)$.",
+        "Apply the power rule: $\\frac{1}{n} \\cdot n x^{n - 1} = x^{n - 1}$."
+      ],
+      "finalAnswer": "<p>$x^{n - 1}$</p>",
+      "boardTip": "Since $n$ is a constant, treat $\\frac{1}{n}$ as a constant multiplier rather than using the quotient rule.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2016, "number": 34, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q074",
+      "marks": "2",
+      "examTags": ["March 2016"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Differentiate $y = \\frac{\\sin x}{x + 1}$ with respect to $x$.</p>",
+      "steps": [
+        "Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(x + 1)\\frac{d}{dx}(\\sin x) - \\sin x \\frac{d}{dx}(x + 1)}{(x + 1)^2}$.",
+        "Evaluate the derivatives: $\\frac{dy}{dx} = \\frac{(x + 1)\\cos x - \\sin x(1)}{(x + 1)^2} = \\frac{(x + 1)\\cos x - \\sin x}{(x + 1)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{(x + 1)\\cos x - \\sin x}{(x + 1)^2}$</p>",
+      "boardTip": "Keep $(x + 1)$ in parentheses so $\\cos x$ multiplies both $x$ and $1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2016, "number": 34, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q075",
+      "marks": "3",
+      "examTags": ["March 2016"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Using first principles, find the derivative of $\\cos x$.</p>",
+      "steps": [
+        "Let $f(x) = \\cos x$. Then $f(x + h) - f(x) = \\cos(x + h) - \\cos x = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "Write the $\\cos C - \\cos D$ formula explicitly so no mark is deducted for skipped trigonometric steps.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2016, "number": 34, "part": "c", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q076",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>$\\frac{d}{dx}(-\\sin x) = \\dots$</p>",
+      "steps": [
+        "Factor out $-1$: $\\frac{d}{dx}(-\\sin x) = -\\frac{d}{dx}(\\sin x)$.",
+        "Since $\\frac{d}{dx}(\\sin x) = \\cos x$, the result is $-\\cos x$."
+      ],
+      "finalAnswer": "<p>$-\\cos x$</p>",
+      "boardTip": "Keep track of signs: $\\sin x \\mapsto \\cos x$, while $\\cos x \\mapsto -\\sin x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2016, "number": 34, "part": "a-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q077",
+      "marks": "2",
+      "examTags": ["March 2016"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>Find $\\frac{dy}{dx}$ if $y = \\frac{a}{x^4} - \\frac{b}{x^2} + \\cos x$, where $a, b$ are constants.</p>",
+      "steps": [
+        "Rewrite negative powers: $y = a x^{-4} - b x^{-2} + \\cos x$.",
+        "Differentiate term by term: $\\frac{dy}{dx} = a(-4x^{-5}) - b(-2x^{-3}) + (-\\sin x) = -\\frac{4a}{x^5} + \\frac{2b}{x^3} - \\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\frac{4a}{x^5} + \\frac{2b}{x^3} - \\sin x$</p>",
+      "boardTip": "Convert $\\frac{1}{x^k}$ to $x^{-k}$ before differentiating so $-b(-2x^{-3})$ gives $+\\frac{2b}{x^3}$ without sign errors.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2016, "number": 34, "part": "b-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q078",
+      "marks": "3",
+      "examTags": ["March 2016"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Using first principles, find the derivative of $\\sin x$.</p>",
+      "steps": [
+        "Let $f(x) = \\sin x$. Then $f(x + h) - f(x) = \\sin(x + h) - \\sin x = 2\\cos\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\cos\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = \\cos x \\cdot 1 = \\cos x$."
+      ],
+      "finalAnswer": "<p>$\\cos x$</p>",
+      "boardTip": "State $\\lim_{h \\to 0} \\frac{\\sin(h/2)}{h/2} = 1$ explicitly as the key step.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2016, "number": 34, "part": "c-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q079",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>$\\lim_{x \\to 0} \\frac{\\tan x}{x} = \\dots$</p><ul><li>i) $1$</li><li>ii) $-1$</li><li>iii) $0$</li><li>iv) $2$</li></ul>",
+      "steps": [
+        "Write $\\frac{\\tan x}{x} = \\frac{\\sin x}{x} \\cdot \\frac{1}{\\cos x}$.",
+        "Take $x \\to 0$: $\\lim_{x \\to 0} \\frac{\\sin x}{x} \\cdot \\lim_{x \\to 0} \\frac{1}{\\cos x} = 1 \\cdot \\frac{1}{1} = 1$."
+      ],
+      "finalAnswer": "<p>i) $1$</p>",
+      "boardTip": "Remember both $\\lim_{x \\to 0} \\frac{\\sin x}{x} = 1$ and $\\lim_{x \\to 0} \\frac{\\tan x}{x} = 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2015, "number": 35, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q080",
+      "marks": "2",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Find $\\lim_{x \\to 0} \\frac{\\sin 4x}{\\sin 2x}$.</p>",
+      "steps": [
+        "Rewrite by balancing $4x$ and $2x$: $\\lim_{x \\to 0} \\frac{\\sin 4x}{\\sin 2x} = \\lim_{x \\to 0} \\left(\\frac{\\sin 4x}{4x} \\cdot \\frac{2x}{\\sin 2x} \\cdot \\frac{4x}{2x}\\right) = 2 \\lim_{x \\to 0} \\left(\\frac{\\sin 4x}{4x} \\cdot \\frac{2x}{\\sin 2x}\\right)$.",
+        "As $x \\to 0$, $4x \\to 0$ and $2x \\to 0$, so both trigonometric ratios tend to $1$, giving $2 \\times 1 = 2$."
+      ],
+      "finalAnswer": "<p>$2$</p>",
+      "boardTip": "Note that $\\frac{\\sin 4x}{\\sin 2x}$ is NOT $\\sin 2x$; always use the $\\frac{\\sin u}{u} \\to 1$ limit.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2015, "number": 35, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q081",
+      "marks": "3",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\cos x$ using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\cos x$. Using $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$, we have $f(x + h) - f(x) = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and evaluate the limit as $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "Be careful to write $\\sin\\left(\\frac{2x+h}{2}\\right)$ and not $\\cos$, since both factors in $\\cos C - \\cos D$ are sines.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2015, "number": 35, "part": "c", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q082",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>Derivative of $x^2 - 2$ at $x = 10$ is $\\dots$</p><ul><li>i) $10$</li><li>ii) $20$</li><li>iii) $-10$</li><li>iv) $-20$</li></ul>",
+      "steps": [
+        "Let $f(x) = x^2 - 2$. Differentiate: $f'(x) = 2x$.",
+        "Evaluate at $x = 10$: $f'(10) = 2(10) = 20$."
+      ],
+      "finalAnswer": "<p>ii) $20$</p>",
+      "boardTip": "Differentiate first to get $f'(x) = 2x$, and only then substitute $x = 10$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2015, "number": 35, "part": "a-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q083",
+      "marks": "2",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>If $f(x) = \\begin{cases} 2x + 3, & x \\le 0 \\\\ 3(x + 1), & x > 0 \\end{cases}$, find $\\lim_{x \\to 0} f(x)$ and $\\lim_{x \\to 1} f(x)$.</p>",
+      "steps": [
+        "At $x = 0$: $\\text{LHL} = \\lim_{x \\to 0^-}(2x + 3) = 3$ and $\\text{RHL} = \\lim_{x \\to 0^+} 3(x + 1) = 3$. Since $\\text{LHL} = \\text{RHL} = 3$, $\\lim_{x \\to 0} f(x) = 3$.",
+        "At $x = 1$: since $1 > 0$, $f(x) = 3(x + 1)$ for all $x$ near $1$ (both $1^-$ and $1^+$), so $\\lim_{x \\to 1} f(x) = 3(1 + 1) = 6$."
+      ],
+      "finalAnswer": "<p>$\\lim_{x \\to 0} f(x) = 3$ and $\\lim_{x \\to 1} f(x) = 6$</p>",
+      "boardTip": "At $x = 1$ (away from the split point $0$), both LHL and RHL use the same $x > 0$ formula $3(x + 1)$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2015, "number": 35, "part": "b-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q084",
+      "marks": "3",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>If $xy = c^2$, prove that $x^2 \\frac{dy}{dx} + c^2 = 0$.</p>",
+      "steps": [
+        "Differentiate both sides of $xy = c^2$ with respect to $x$ using the product rule (noting $c^2$ is constant): $x \\frac{dy}{dx} + y(1) = 0 \\implies x \\frac{dy}{dx} = -y$.",
+        "Multiply both sides by $x$: $x^2 \\frac{dy}{dx} = -xy$.",
+        "Substitute $xy = c^2$: $x^2 \\frac{dy}{dx} = -c^2 \\implies x^2 \\frac{dy}{dx} + c^2 = 0$."
+      ],
+      "finalAnswer": "<p>$x^2 \\frac{dy}{dx} + c^2 = 0$. Proved.</p>",
+      "boardTip": "Alternatively, write $y = \\frac{c^2}{x} = c^2 x^{-1}$, giving $\\frac{dy}{dx} = -\\frac{c^2}{x^2}$, and clear $x^2$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2015, "number": 35, "part": "c-or", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q085",
+      "marks": "3",
+      "examTags": ["March 2015"],
+      "topicIds": ["m12-t06"],
+      "question": "<p>Match the following limits with their values:</p><ul><li>i) $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x}$</li><li>ii) $\\lim_{x \\to 0} \\cos 5x$</li><li>iii) $\\lim_{x \\to 0} \\frac{\\sin 8x}{x}$</li></ul><p>Values: 1) $1$, &nbsp; 2) $0$, &nbsp; 3) $2$, &nbsp; 4) $8$.</p>",
+      "steps": [
+        "i) $\\lim_{x \\to 0} \\frac{e^{2x} - 1}{x} = 2 \\lim_{2x \\to 0} \\frac{e^{2x} - 1}{2x} = 2 \\times 1 = 2$, which matches 3).",
+        "ii) $\\lim_{x \\to 0} \\cos 5x = \\cos(5 \\cdot 0) = \\cos 0 = 1$, which matches 1).",
+        "iii) $\\lim_{x \\to 0} \\frac{\\sin 8x}{x} = 8 \\lim_{8x \\to 0} \\frac{\\sin 8x}{8x} = 8 \\times 1 = 8$, which matches 4)."
+      ],
+      "finalAnswer": "<p>i) $\\to$ 3) $2$, &nbsp; ii) $\\to$ 1) $1$, &nbsp; iii) $\\to$ 4) $8$</p>",
+      "boardTip": "Check each limit independently; one value ($0$) is an extra distractor.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2015, "number": 36, "part": "a", "page": 7, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q086",
+      "marks": "3",
+      "examTags": ["March 2015"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\tan x$ using the first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\tan x$. Then $f(x + h) - f(x) = \\frac{\\sin(x + h)}{\\cos(x + h)} - \\frac{\\sin x}{\\cos x} = \\frac{\\sin(x + h)\\cos x - \\cos(x + h)\\sin x}{\\cos(x + h)\\cos x} = \\frac{\\sin h}{\\cos(x + h)\\cos x}$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\frac{\\sin h}{h} \\cdot \\frac{1}{\\cos(x + h)\\cos x}\\right] = 1 \\cdot \\frac{1}{\\cos^2 x} = \\sec^2 x$."
+      ],
+      "finalAnswer": "<p>$\\sec^2 x$</p>",
+      "boardTip": "Use $\\sin(A - B)$ with $A = x + h$ and $B = x$ to collapse the numerator straight to $\\sin h$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2015, "number": 36, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q087",
+      "marks": "3",
+      "examTags": ["March 2015"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>Match the following limits with their values:</p><ul><li>i) $\\lim_{x \\to 2} \\frac{x^4 - 16}{x - 2}$</li><li>ii) $\\lim_{x \\to 0} \\frac{\\sin \\pi x}{\\cos 2x}$</li><li>iii) $\\lim_{r \\to 1} \\pi r^2$</li></ul><p>Values: 1) $0$, &nbsp; 2) $32$, &nbsp; 3) $3.0$, &nbsp; 4) $\\pi$.</p>",
+      "steps": [
+        "i) $\\lim_{x \\to 2} \\frac{x^4 - 2^4}{x - 2} = 4 \\cdot 2^{4 - 1} = 4 \\cdot 8 = 32$, which matches 2).",
+        "ii) $\\lim_{x \\to 0} \\frac{\\sin \\pi x}{\\cos 2x} = \\frac{\\sin 0}{\\cos 0} = \\frac{0}{1} = 0$, which matches 1).",
+        "iii) $\\lim_{r \\to 1} \\pi r^2 = \\pi (1)^2 = \\pi$, which matches 4)."
+      ],
+      "finalAnswer": "<p>i) $\\to$ 2) $32$, &nbsp; ii) $\\to$ 1) $0$, &nbsp; iii) $\\to$ 4) $\\pi$</p>",
+      "boardTip": "In ii), direct substitution gives $\\frac{0}{1} = 0$, not $\\frac{0}{0}$ — do not force $\\frac{\\sin u}{u}$ when there is no $x$ in the denominator.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2015, "number": 36, "part": "a-or", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q088",
+      "marks": "3",
+      "examTags": ["March 2015"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>If $f(x) = \\frac{x^{100}}{100} + \\frac{x^{99}}{99} + \\dots + \\frac{x^2}{2} + x + 1$, prove that $f'(1) = 100 f'(0)$.</p>",
+      "steps": [
+        "Differentiate term by term using the power rule: $f'(x) = \\frac{100x^{99}}{100} + \\frac{99x^{98}}{99} + \\dots + \\frac{2x}{2} + 1 + 0 = x^{99} + x^{98} + \\dots + x + 1$.",
+        "Notice $f'(x)$ has $100$ terms (powers $x^{99}$ down to $x^0$). At $x = 1$, $\\text{LHS} = f'(1) = 1 + 1 + \\dots + 1\\ (100\\text{ times}) = 100$.",
+        "At $x = 0$, every positive power of $x$ vanishes, leaving $f'(0) = 1$, so $\\text{RHS} = 100 f'(0) = 100(1) = 100$. Hence $f'(1) = 100 f'(0)$."
+      ],
+      "finalAnswer": "<p>$f'(1) = 100 = 100 f'(0)$. Proved.</p>",
+      "boardTip": "Count the terms in $x^{99} + \\dots + x + 1$ carefully: $99$ terms with $x$ plus the constant $1$ equals $100$ terms.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2015, "number": 36, "part": "b-or", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q089",
+      "marks": "3",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\sin ax}{bx}$ ($b \\neq 0$).</p>",
+      "steps": [
+        "Multiply and divide by $a$ (if $a = 0$, the expression is identically $0$): $\\lim_{x \\to 0} \\frac{\\sin ax}{bx} = \\lim_{x \\to 0} \\left(\\frac{\\sin ax}{ax} \\cdot \\frac{ax}{bx}\\right) = \\frac{a}{b} \\lim_{x \\to 0} \\frac{\\sin ax}{ax}$.",
+        "Using $\\lim_{ax \\to 0} \\frac{\\sin ax}{ax} = 1$, the limit equals $\\frac{a}{b} \\cdot 1 = \\frac{a}{b}$."
+      ],
+      "finalAnswer": "<p>$\\frac{a}{b}$</p>",
+      "boardTip": "Keep the coefficient $\\frac{a}{b}$ clearly outside the limit once you match $\\sin ax$ with $ax$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2014, "number": 37, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q090",
+      "marks": "3",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Using first principles, find the derivative of $\\cos x$.</p>",
+      "steps": [
+        "Let $f(x) = \\cos x$. Then $f(x + h) - f(x) = \\cos(x + h) - \\cos x = -2\\sin\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\sin\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -\\sin x$."
+      ],
+      "finalAnswer": "<p>$-\\sin x$</p>",
+      "boardTip": "State both trigonometric identities used: $\\cos C - \\cos D$ and $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2014, "number": 37, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q091",
+      "marks": "3",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{\\cos x}{2x + 3}$ with respect to $x$.</p>",
+      "steps": [
+        "Let $y = \\frac{\\cos x}{2x + 3}$. Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(2x + 3)\\frac{d}{dx}(\\cos x) - \\cos x \\frac{d}{dx}(2x + 3)}{(2x + 3)^2}$.",
+        "Substitute derivatives: $\\frac{dy}{dx} = \\frac{(2x + 3)(-\\sin x) - \\cos x(2)}{(2x + 3)^2} = -\\frac{(2x + 3)\\sin x + 2\\cos x}{(2x + 3)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{(2x + 3)\\sin x + 2\\cos x}{(2x + 3)^2}$</p>",
+      "boardTip": "Factor out the minus sign cleanly at the end so both terms in the numerator become positive inside the fraction.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2014, "number": 37, "part": "b-or", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q092",
+      "marks": "3",
+      "examTags": ["March 2014"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\sin x$, using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\sin x$. Then $f(x + h) - f(x) = \\sin(x + h) - \\sin x = 2\\cos\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\cos\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = \\cos x \\cdot 1 = \\cos x$."
+      ],
+      "finalAnswer": "<p>$\\cos x$</p>",
+      "boardTip": "Double-check the identity $\\sin C - \\sin D = 2\\cos\\frac{C+D}{2}\\sin\\frac{C-D}{2}$ so the derivative of $\\sin x$ is $+\\cos x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2014, "number": 38, "part": "", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q093",
+      "marks": "3",
+      "examTags": ["March 2014"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{x^5 - \\cos x}{\\sin x}$, using quotient rule.</p>",
+      "steps": [
+        "Let $y = \\frac{x^5 - \\cos x}{\\sin x}$. By the quotient rule, $\\frac{dy}{dx} = \\frac{\\sin x \\frac{d}{dx}(x^5 - \\cos x) - (x^5 - \\cos x)\\frac{d}{dx}(\\sin x)}{\\sin^2 x}$.",
+        "Differentiate and expand: $\\frac{dy}{dx} = \\frac{\\sin x(5x^4 + \\sin x) - (x^5 - \\cos x)\\cos x}{\\sin^2 x} = \\frac{5x^4 \\sin x + \\sin^2 x - x^5 \\cos x + \\cos^2 x}{\\sin^2 x}$.",
+        "Since $\\sin^2 x + \\cos^2 x = 1$, $\\frac{dy}{dx} = \\frac{5x^4 \\sin x - x^5 \\cos x + 1}{\\sin^2 x}$."
+      ],
+      "finalAnswer": "<p>$\\frac{5x^4 \\sin x - x^5 \\cos x + 1}{\\sin^2 x}$</p>",
+      "boardTip": "Watch the double negative in $\\frac{d}{dx}(x^5 - \\cos x) = 5x^4 - (-\\sin x) = 5x^4 + \\sin x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2014, "number": 38, "part": "or", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q094",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>The value of $\\lim_{x \\to 0} \\frac{\\sin 5x}{5x}$ is $\\dots$</p>",
+      "steps": [
+        "Let $u = 5x$; as $x \\to 0$, $u \\to 0$.",
+        "Using $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$, we get $\\lim_{5x \\to 0} \\frac{\\sin 5x}{5x} = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "Since $5x$ is already in the denominator, no extra factor of $5$ is needed — the limit is $1$, not $5$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2014, "number": 39, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q095",
+      "marks": "2",
+      "examTags": ["March 2014"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\sin ax}{\\sin bx}$, $ab \\neq 0$.</p>",
+      "steps": [
+        "Rewrite as $\\lim_{x \\to 0} \\left(\\frac{\\sin ax}{ax} \\cdot \\frac{bx}{\\sin bx} \\cdot \\frac{ax}{bx}\\right) = \\frac{a}{b} \\lim_{x \\to 0} \\left(\\frac{\\sin ax}{ax} \\cdot \\frac{bx}{\\sin bx}\\right)$.",
+        "Since $ax \\to 0$ and $bx \\to 0$ as $x \\to 0$, both trigonometric factors tend to $1$, yielding $\\frac{a}{b} \\cdot 1 = \\frac{a}{b}$."
+      ],
+      "finalAnswer": "<p>$\\frac{a}{b}$</p>",
+      "boardTip": "Write out the $ax$ and $bx$ balancing factors explicitly rather than jumping straight to $\\frac{a}{b}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2014, "number": 39, "part": "b", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m12-q096",
+      "marks": "3",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m12-t02"],
+      "question": "<p>If $f(x) = \\begin{cases} a + bx ; & x < 1 \\\\ 4 ; & x = 1 \\\\ b - ax ; & x > 1 \\end{cases}$ and $\\lim_{x \\to 1} f(x) = 1$, then find the values of $a$ and $b$.</p>",
+      "steps": [
+        "Compute the one-sided limits at $x = 1$: $\\text{LHL} = \\lim_{x \\to 1^-}(a + bx) = a + b$ and $\\text{RHL} = \\lim_{x \\to 1^+}(b - ax) = b - a$.",
+        "Since $\\lim_{x \\to 1} f(x) = 1$, both one-sided limits must equal $1$: $a + b = 1$ and $b - a = 1$.",
+        "Add the two equations: $(a + b) + (b - a) = 2 \\implies 2b = 2 \\implies b = 1$, and substituting back gives $a = 1 - b = 0$."
+      ],
+      "finalAnswer": "<p>$a = 0$, $b = 1$</p>",
+      "boardTip": "Read the given limit condition carefully: when $\\lim_{x \\to 1} f(x) = 1$ is stated, equate LHL and RHL to $1$ (not to $f(1) = 4$).",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2013, "number": 40, "part": "", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q097",
+      "marks": "3",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $y = \\operatorname{cosec} x$, using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\operatorname{cosec} x = \\frac{1}{\\sin x}$ ($\\sin x \\neq 0$). Then $f(x + h) - f(x) = \\frac{1}{\\sin(x + h)} - \\frac{1}{\\sin x} = \\frac{\\sin x - \\sin(x + h)}{\\sin(x + h)\\sin x}$.",
+        "Apply $\\sin C - \\sin D = 2\\cos\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$: $\\sin x - \\sin(x + h) = -2\\cos\\left(x + \\frac{h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\frac{\\cos(x + h/2)}{\\sin(x + h)\\sin x} \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = -\\frac{\\cos x}{\\sin^2 x} = -\\operatorname{cosec} x \\cot x$."
+      ],
+      "finalAnswer": "<p>$-\\operatorname{cosec} x \\cot x$</p>",
+      "boardTip": "Notice $\\sin x - \\sin(x + h)$ has $(x) - (x + h) = -h$, which brings out the minus sign in $-\\operatorname{cosec} x \\cot x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2013, "number": 41, "part": "", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q098",
+      "marks": "3",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $\\frac{x + 1}{x - 1}$, using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\frac{x + 1}{x - 1}$ ($x \\neq 1$). Compute $f(x + h) - f(x) = \\frac{x + h + 1}{x + h - 1} - \\frac{x + 1}{x - 1} = \\frac{(x + h + 1)(x - 1) - (x + 1)(x + h - 1)}{(x + h - 1)(x - 1)}$.",
+        "Expand the numerator: $(x^2 + hx + x - x - h - 1) - (x^2 + hx - x + x + h - 1) = -2h$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\frac{-2}{(x + h - 1)(x - 1)} = -\\frac{2}{(x - 1)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{2}{(x - 1)^2}$</p>",
+      "boardTip": "Verify your first-principle answer quickly using the quotient rule: $\\frac{(x-1)(1) - (x+1)(1)}{(x-1)^2} = -\\frac{2}{(x-1)^2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2013, "number": 41, "part": "or", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q099",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>The value of $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a}$ is $\\dots$</p>",
+      "steps": [
+        "This is the standard algebraic limit formula for $\\frac{0}{0}$ form as $x \\to a$.",
+        "$\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n - 1}$."
+      ],
+      "finalAnswer": "<p>$n a^{n - 1}$</p>",
+      "boardTip": "The formula requires both terms in the numerator to have exponent $n$ and the limit variable $x$ to approach $a$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2013, "number": 42, "part": "a", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q100",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>Evaluate $\\lim_{x \\to 1} \\left(\\frac{x^{15} - 1}{x^{10} - 1}\\right)$.</p>",
+      "steps": [
+        "Divide both numerator and denominator by $(x - 1)$ (for $x \\neq 1$): $\\lim_{x \\to 1} \\frac{\\frac{x^{15} - 1^{15}}{x - 1}}{\\frac{x^{10} - 1^{10}}{x - 1}}$.",
+        "Apply $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n - 1}$ to both numerator and denominator: $\\frac{15 \\cdot 1^{14}}{10 \\cdot 1^9} = \\frac{15}{10} = \\frac{3}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{2}$</p>",
+      "boardTip": "Never attempt to expand $x^{15} - 1$; dividing top and bottom by $(x - 1)$ solves it in two lines.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2013, "number": 42, "part": "b", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q101",
+      "marks": "3",
+      "examTags": ["March 2013"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $y = \\sin x$, using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\sin x$. Then $f(x + h) - f(x) = \\sin(x + h) - \\sin x = 2\\cos\\left(\\frac{2x + h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\cos\\left(\\frac{2x + h}{2}\\right) \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = \\cos x \\cdot 1 = \\cos x$."
+      ],
+      "finalAnswer": "<p>$\\cos x$</p>",
+      "boardTip": "Check that the two angles in $\\sin C - \\sin D$ are $\\frac{C+D}{2} = x + \\frac{h}{2}$ and $\\frac{C-D}{2} = \\frac{h}{2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2013, "number": 43, "part": "", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q102",
+      "marks": "3",
+      "examTags": ["March 2013"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $\\frac{x + \\cos x}{x - 1}$ with respect to $x$.</p>",
+      "steps": [
+        "Let $y = \\frac{x + \\cos x}{x - 1}$. Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(x - 1)\\frac{d}{dx}(x + \\cos x) - (x + \\cos x)\\frac{d}{dx}(x - 1)}{(x - 1)^2}$.",
+        "Substitute derivatives: $\\frac{dy}{dx} = \\frac{(x - 1)(1 - \\sin x) - (x + \\cos x)(1)}{(x - 1)^2}$.",
+        "Expand and simplify the numerator: $\\frac{x - x\\sin x - 1 + \\sin x - x - \\cos x}{(x - 1)^2} = \\frac{(1 - x)\\sin x - \\cos x - 1}{(x - 1)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{(1 - x)\\sin x - \\cos x - 1}{(x - 1)^2}$</p>",
+      "boardTip": "Notice $x$ and $-x$ cancel in the numerator, leaving $(1 - x)\\sin x - \\cos x - 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2013, "number": 43, "part": "or", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q103",
+      "marks": "2",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{(x + 5)^2 - 25}{x}$.</p>",
+      "steps": [
+        "Direct substitution at $x = 0$ gives $\\frac{5^2 - 25}{0} = \\frac{0}{0}$.",
+        "Expand $(x + 5)^2 = x^2 + 10x + 25$, so the numerator becomes $x^2 + 10x = x(x + 10)$.",
+        "Cancel $x$ (for $x \\neq 0$): $\\lim_{x \\to 0}(x + 10) = 0 + 10 = 10$."
+      ],
+      "finalAnswer": "<p>$10$</p>",
+      "boardTip": "You can cross-check using the standard limit with $u = x + 5 \\to 5$: $\\lim_{u \\to 5} \\frac{u^2 - 5^2}{u - 5} = 2 \\cdot 5 = 10$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2012, "number": 44, "part": "", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q104",
+      "marks": "2",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Find the derivative of $f(x) = \\frac{2x + 3}{x - 1}$.</p>",
+      "steps": [
+        "Apply the quotient rule: $f'(x) = \\frac{(x - 1)\\frac{d}{dx}(2x + 3) - (2x + 3)\\frac{d}{dx}(x - 1)}{(x - 1)^2}$.",
+        "Substitute derivatives and simplify: $f'(x) = \\frac{(x - 1)(2) - (2x + 3)(1)}{(x - 1)^2} = \\frac{2x - 2 - 2x - 3}{(x - 1)^2} = -\\frac{5}{(x - 1)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{5}{(x - 1)^2}$</p>",
+      "boardTip": "Keep $- (2x + 3)$ bracketed so $-3$ is not accidentally written as $+3$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2012, "number": 45, "part": "i", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q105",
+      "marks": "2",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m12-t10"],
+      "question": "<p>Find the derivative of $f(x) = \\cos(x - 5)$.</p>",
+      "steps": [
+        "Expand using $\\cos(A - B) = \\cos A \\cos B + \\sin A \\sin B$: $f(x) = \\cos x \\cos 5 + \\sin x \\sin 5$.",
+        "Differentiate treating $\\cos 5$ and $\\sin 5$ as constants: $f'(x) = (-\\sin x)\\cos 5 + (\\cos x)\\sin 5 = -(\\sin x \\cos 5 - \\cos x \\sin 5) = -\\sin(x - 5)$."
+      ],
+      "finalAnswer": "<p>$-\\sin(x - 5)$</p>",
+      "boardTip": "Expanding $\\cos(x - 5)$ via $\\cos(A - B)$ solves this cleanly using only Class XI rules.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2012, "number": 45, "part": "ii", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q106",
+      "marks": "4",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Compute the derivative of $\\sec x$ with respect to $x$ from first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\sec x = \\frac{1}{\\cos x}$ ($\\cos x \\neq 0$). Then $f(x + h) - f(x) = \\frac{1}{\\cos(x + h)} - \\frac{1}{\\cos x} = \\frac{\\cos x - \\cos(x + h)}{\\cos(x + h)\\cos x}$.",
+        "Use $\\cos C - \\cos D = -2\\sin\\left(\\frac{C+D}{2}\\right)\\sin\\left(\\frac{C-D}{2}\\right)$: $\\cos x - \\cos(x + h) = -2\\sin\\left(x + \\frac{h}{2}\\right)\\sin\\left(-\\frac{h}{2}\\right) = 2\\sin\\left(x + \\frac{h}{2}\\right)\\sin\\left(\\frac{h}{2}\\right)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\frac{\\sin(x + h/2)}{\\cos(x + h)\\cos x} \\cdot \\frac{\\sin(h/2)}{h/2}\\right] = \\frac{\\sin x}{\\cos^2 x} \\cdot 1 = \\sec x \\tan x$."
+      ],
+      "finalAnswer": "<p>$\\sec x \\tan x$</p>",
+      "boardTip": "Since $\\sin(-h/2) = -\\sin(h/2)$, the two minus signs cancel, giving $+\\sec x \\tan x$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2012, "number": 45, "part": "or", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q107",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 3} \\left(\\frac{x^3 - 27}{x^2 - 9}\\right)$.</p>",
+      "steps": [
+        "At $x = 3$, the fraction is $\\frac{0}{0}$. Factor numerator and denominator: $x^3 - 27 = (x - 3)(x^2 + 3x + 9)$ and $x^2 - 9 = (x - 3)(x + 3)$.",
+        "Cancel $(x - 3)$ for $x \\neq 3$: $\\lim_{x \\to 3} \\frac{x^2 + 3x + 9}{x + 3} = \\frac{9 + 9 + 9}{3 + 3} = \\frac{27}{6} = \\frac{9}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{9}{2}$</p>",
+      "boardTip": "Reduce $\\frac{27}{6}$ to lowest terms $\\frac{9}{2}$; you can also check using $\\frac{3 \\cdot 3^2}{2 \\cdot 3^1} = \\frac{9}{2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2012, "number": 46, "part": "a", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q108",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\left(\\frac{\\tan x - \\sin x}{\\sin^3 x}\\right)$.</p>",
+      "steps": [
+        "Write $\\tan x - \\sin x = \\frac{\\sin x}{\\cos x} - \\sin x = \\frac{\\sin x(1 - \\cos x)}{\\cos x}$.",
+        "Substitute into the limit and simplify using $\\sin^2 x = 1 - \\cos^2 x = (1 - \\cos x)(1 + \\cos x)$: $\\frac{\\sin x(1 - \\cos x)}{\\cos x \\cdot \\sin^3 x} = \\frac{1 - \\cos x}{\\cos x(1 - \\cos x)(1 + \\cos x)} = \\frac{1}{\\cos x(1 + \\cos x)}$ ($x \\neq 0$).",
+        "Take $x \\to 0$: $\\frac{1}{\\cos 0 (1 + \\cos 0)} = \\frac{1}{1(1 + 1)} = \\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2}$</p>",
+      "boardTip": "Replacing $\\sin^2 x$ by $(1 - \\cos x)(1 + \\cos x)$ cancels $(1 - \\cos x)$ cleanly in one step.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2012, "number": 46, "part": "b", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q109",
+      "marks": "3",
+      "examTags": ["March 2012"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Prove that $\\frac{d}{dx}\\left(\\frac{\\cos x}{1 + \\sin x}\\right) = \\frac{-1}{1 + \\sin x}$.</p>",
+      "steps": [
+        "Apply the quotient rule to $y = \\frac{\\cos x}{1 + \\sin x}$: $\\frac{dy}{dx} = \\frac{(1 + \\sin x)\\frac{d}{dx}(\\cos x) - \\cos x \\frac{d}{dx}(1 + \\sin x)}{(1 + \\sin x)^2}$.",
+        "Compute derivatives: $\\frac{dy}{dx} = \\frac{(1 + \\sin x)(-\\sin x) - \\cos x(\\cos x)}{(1 + \\sin x)^2} = \\frac{-\\sin x - (\\sin^2 x + \\cos^2 x)}{(1 + \\sin x)^2}$.",
+        "Substitute $\\sin^2 x + \\cos^2 x = 1$: $\\frac{-(1 + \\sin x)}{(1 + \\sin x)^2} = \\frac{-1}{1 + \\sin x}$."
+      ],
+      "finalAnswer": "<p>$\\frac{d}{dx}\\left(\\frac{\\cos x}{1 + \\sin x}\\right) = \\frac{-1}{1 + \\sin x}$. Proved.</p>",
+      "boardTip": "Show the grouping $-(\\sin^2 x + \\cos^2 x) = -1$ explicitly before cancelling $(1 + \\sin x)$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2012, "number": 47, "part": "", "page": 8, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q110",
+      "marks": "3",
+      "examTags": ["March 2012"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\cot x$, using first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\cot x = \\frac{\\cos x}{\\sin x}$ ($\\sin x \\neq 0$). Then $f(x + h) - f(x) = \\frac{\\cos(x + h)}{\\sin(x + h)} - \\frac{\\cos x}{\\sin x} = \\frac{\\cos(x + h)\\sin x - \\sin(x + h)\\cos x}{\\sin(x + h)\\sin x}$.",
+        "Use $\\sin(A - B) = \\sin A \\cos B - \\cos A \\sin B$ with $A = x, B = x + h$: the numerator equals $\\sin(x - (x + h)) = \\sin(-h) = -\\sin h$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[-\\frac{\\sin h}{h} \\cdot \\frac{1}{\\sin(x + h)\\sin x}\\right] = -1 \\cdot \\frac{1}{\\sin^2 x} = -\\operatorname{cosec}^2 x$."
+      ],
+      "finalAnswer": "<p>$-\\operatorname{cosec}^2 x$</p>",
+      "boardTip": "Keep the order in the numerator as $\\sin x \\cos(x + h) - \\cos x \\sin(x + h) = \\sin(x - (x + h)) = -\\sin h$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2012, "number": 47, "part": "or", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q111",
+      "marks": "1",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>Evaluate $\\lim_{x \\to -1} \\frac{x^5 + 1}{x + 1}$.</p>",
+      "steps": [
+        "Write $+1$ as $-(-1)^5$ and $x + 1$ as $x - (-1)$: $\\lim_{x \\to -1} \\frac{x^5 - (-1)^5}{x - (-1)}$.",
+        "Apply $\\lim_{x \\to a} \\frac{x^n - a^n}{x - a} = n a^{n-1}$ with $a = -1$ and $n = 5$: $5(-1)^{5 - 1} = 5(-1)^4 = 5$."
+      ],
+      "finalAnswer": "<p>$5$</p>",
+      "boardTip": "Because $n - 1 = 4$ is even, $(-1)^4 = +1$, so the limit is $+5$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2011, "number": 48, "part": "a", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q112",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Find the derivative of $f(x) = x^2 + x + 1$ (and evaluate at $x = -1$) from first principle.</p>",
+      "steps": [
+        "Compute $f(x + h) - f(x) = [(x + h)^2 + (x + h) + 1] - (x^2 + x + 1) = 2xh + h^2 + h = h(2x + h + 1)$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} (2x + h + 1) = 2x + 1$.",
+        "Evaluating at $x = -1$ gives $f'(-1) = 2(-1) + 1 = -1$."
+      ],
+      "finalAnswer": "<p>$f'(x) = 2x + 1$ (and $f'(-1) = -1$)</p>",
+      "boardTip": "Computing $f'(x)$ first and then substituting $x = -1$ covers both the general derivative and the value at $x = -1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2011, "number": 48, "part": "b", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q113",
+      "marks": "3",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Differentiate $\\frac{x^2 \\tan x}{1 + x}$ with respect to $x$.</p>",
+      "steps": [
+        "Let $y = \\frac{u}{v}$ with $u = x^2 \\tan x$ and $v = 1 + x$. First use the product rule for $u'$: $u' = x^2 \\sec^2 x + 2x \\tan x$, while $v' = 1$.",
+        "Apply the quotient rule: $\\frac{dy}{dx} = \\frac{(1 + x)(x^2 \\sec^2 x + 2x \\tan x) - x^2 \\tan x(1)}{(1 + x)^2}$.",
+        "Combine the $\\tan x$ terms in the numerator: $2x(1 + x)\\tan x - x^2 \\tan x = (x^2 + 2x)\\tan x$, giving $\\frac{x^2(1 + x)\\sec^2 x + (x^2 + 2x)\\tan x}{(1 + x)^2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{x^2(1 + x)\\sec^2 x + (x^2 + 2x)\\tan x}{(1 + x)^2}$</p>",
+      "boardTip": "Compute the derivative of the product $x^2 \\tan x$ separately first so the quotient rule stays clean.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2011, "number": 49, "part": "a", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q114",
+      "marks": "3",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Differentiate $\\frac{x + 2\\cos x}{3x + 4\\sin x}$ with respect to $x$.</p>",
+      "steps": [
+        "Apply the quotient rule with $u = x + 2\\cos x$ ($u' = 1 - 2\\sin x$) and $v = 3x + 4\\sin x$ ($v' = 3 + 4\\cos x$): $\\frac{dy}{dx} = \\frac{(3x + 4\\sin x)(1 - 2\\sin x) - (x + 2\\cos x)(3 + 4\\cos x)}{(3x + 4\\sin x)^2}$.",
+        "Expand both products: $(3x - 6x\\sin x + 4\\sin x - 8\\sin^2 x) - (3x + 4x\\cos x + 6\\cos x + 8\\cos^2 x)$.",
+        "Cancel $3x - 3x$ and use $-8(\\sin^2 x + \\cos^2 x) = -8$: $\\frac{-6x\\sin x - 4x\\cos x + 4\\sin x - 6\\cos x - 8}{(3x + 4\\sin x)^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{6x\\sin x + 4x\\cos x - 4\\sin x + 6\\cos x + 8}{(3x + 4\\sin x)^2}$</p>",
+      "boardTip": "Group $-8\\sin^2 x - 8\\cos^2 x = -8$ using the Pythagorean identity to simplify the numerator completely.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2011, "number": 49, "part": "b", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q115",
+      "marks": "3",
+      "examTags": ["March 2011"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Evaluate $\\lim_{x \\to -1} \\frac{x^2 - 5x + 6}{x - 1}$.</p>",
+      "steps": [
+        "Check direct substitution at $x = -1$: the denominator is $-1 - 1 = -2 \\neq 0$, so this is NOT an indeterminate form.",
+        "Substitute $x = -1$: $\\lim_{x \\to -1} \\frac{x^2 - 5x + 6}{x - 1} = \\frac{(-1)^2 - 5(-1) + 6}{-1 - 1} = \\frac{1 + 5 + 6}{-2} = \\frac{12}{-2} = -6$."
+      ],
+      "finalAnswer": "<p>$-6$</p>",
+      "boardTip": "Always check the denominator at the limit point first! Factoring $(x - 2)(x - 3)$ is unnecessary here because $x - 1 \\neq 0$ at $x = -1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2011, "number": 50, "part": "i", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q116",
+      "marks": "3",
+      "examTags": ["March 2011"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to \\pi} \\frac{\\sin(\\pi - x)}{\\pi(\\pi - x)}$.</p>",
+      "steps": [
+        "Substitute $u = \\pi - x$. As $x \\to \\pi$, we have $u \\to 0$.",
+        "Rewrite the limit: $\\frac{1}{\\pi} \\lim_{u \\to 0} \\frac{\\sin u}{u} = \\frac{1}{\\pi} \\cdot 1 = \\frac{1}{\\pi}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{\\pi}$</p>",
+      "boardTip": "Factor out the constant $\\frac{1}{\\pi}$ and substitute $u = \\pi - x \\to 0$ to match $\\lim_{u \\to 0} \\frac{\\sin u}{u} = 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2011, "number": 50, "part": "ii", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q117",
+      "marks": "3",
+      "examTags": ["March 2011"],
+      "topicIds": ["m12-t07"],
+      "question": "<p>Using first principle, find the derivative of $f(x) = \\frac{1}{x}$.</p>",
+      "steps": [
+        "Compute $f(x + h) - f(x) = \\frac{1}{x + h} - \\frac{1}{x} = \\frac{x - (x + h)}{x(x + h)} = \\frac{-h}{x(x + h)}$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\frac{-1}{x(x + h)} = -\\frac{1}{x^2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{x^2}$</p>",
+      "boardTip": "Keep the minus sign in $x - (x + h) = -h$ carefully when combining the two fractions.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2011, "number": 51, "part": "", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q118",
+      "marks": "3",
+      "examTags": ["March 2011"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>Using quotient rule, find the derivative of $f(x) = \\cot x$.</p>",
+      "steps": [
+        "Write $f(x) = \\frac{\\cos x}{\\sin x}$. By the quotient rule, $f'(x) = \\frac{\\sin x \\frac{d}{dx}(\\cos x) - \\cos x \\frac{d}{dx}(\\sin x)}{\\sin^2 x}$.",
+        "Simplify: $f'(x) = \\frac{\\sin x(-\\sin x) - \\cos x(\\cos x)}{\\sin^2 x} = \\frac{-(\\sin^2 x + \\cos^2 x)}{\\sin^2 x} = -\\frac{1}{\\sin^2 x} = -\\operatorname{cosec}^2 x$."
+      ],
+      "finalAnswer": "<p>$-\\operatorname{cosec}^2 x$</p>",
+      "boardTip": "Using $\\cot x = \\frac{\\cos x}{\\sin x}$ with the quotient rule is much faster than first principles when the quotient rule is asked.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2011, "number": 51, "part": "or", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q119",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>If $\\lim_{x \\to 2} \\frac{x^p - 2^p}{x - 2} = 192$, then $p = \\dots$ (choose from $2, 4, 6, 10$)</p>",
+      "steps": [
+        "Apply $\\lim_{x \\to a} \\frac{x^p - a^p}{x - a} = p a^{p-1}$ with $a = 2$: $p \\cdot 2^{p - 1} = 192$.",
+        "Factor $192 = 6 \\times 32 = 6 \\times 2^5 = 6 \\times 2^{6 - 1}$, so $p = 6$."
+      ],
+      "finalAnswer": "<p>$p = 6$</p>",
+      "boardTip": "Test the given choices if needed: for $p = 6$, $6 \\times 2^5 = 6 \\times 32 = 192$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2010, "number": 52, "part": "a", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q120",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Choose the correct value of $\\lim_{x \\to 0} \\frac{\\sqrt{1 - x - 1}}{x}$ from $[0, 1, \\frac{1}{2}, \\text{not defined}]$.</p>",
+      "steps": [
+        "Simplify the expression under the radical as printed: $\\sqrt{1 - x - 1} = \\sqrt{-x}$.",
+        "For $x > 0$, $\\sqrt{-x}$ is not real; for $x < 0$, $\\frac{\\sqrt{-x}}{x} = -\\frac{1}{\\sqrt{-x}} \\to -\\infty$ as $x \\to 0^-$. Hence the limit is not defined."
+      ],
+      "finalAnswer": "<p>not defined</p>",
+      "boardTip": "Read the square-root bar carefully: if the expression is $\\frac{\\sqrt{1 - x} - 1}{x}$, rationalising gives $-\\frac{1}{2}$; if $\\frac{\\sqrt{1 + x} - 1}{x}$, it gives $\\frac{1}{2}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2010, "number": 52, "part": "b", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q121",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>$\\lim_{x \\to 0} \\frac{\\sin ax}{x \\cos bx} = \\dots$ (choose from $0, a, b, \\text{not defined}$)</p>",
+      "steps": [
+        "Rewrite as $\\lim_{x \\to 0} \\left(a \\cdot \\frac{\\sin ax}{ax} \\cdot \\frac{1}{\\cos bx}\\right)$.",
+        "Using $\\lim_{x \\to 0} \\frac{\\sin ax}{ax} = 1$ and $\\cos 0 = 1$, the limit equals $a \\cdot 1 \\cdot \\frac{1}{1} = a$."
+      ],
+      "finalAnswer": "<p>$a$</p>",
+      "boardTip": "Since $\\cos(0) = 1 \\neq 0$, the cosine factor in the denominator does not cause division by zero.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2010, "number": 52, "part": "c", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q122",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>$\\lim_{z \\to 1} \\frac{\\sqrt{z} - 1}{1 - z} = \\dots$ (choose from $0, -\\frac{1}{2}, \\frac{1}{2}, 1$)</p>",
+      "steps": [
+        "Direct substitution at $z = 1$ gives $\\frac{0}{0}$. Factor $1 - z = -(z - 1) = -(\\sqrt{z} - 1)(\\sqrt{z} + 1)$.",
+        "Cancel $(\\sqrt{z} - 1)$ for $z \\neq 1$: $\\lim_{z \\to 1} \\frac{-1}{\\sqrt{z} + 1} = \\frac{-1}{\\sqrt{1} + 1} = -\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{2}$</p>",
+      "boardTip": "Watch the reversed subtraction in the denominator ($1 - z$ vs $\\sqrt{z} - 1$), which introduces a minus sign.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2010, "number": 52, "part": "d", "page": 9, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q123",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>$\\lim_{x \\to \\frac{\\pi}{4}} \\frac{\\tan\\left(\\frac{\\pi}{4} - x\\right)}{\\left(\\frac{\\pi}{4} - x\\right)}$ is (choose from $0, 1, \\frac{\\pi}{4}, \\text{not defined}$)</p>",
+      "steps": [
+        "Let $u = \\frac{\\pi}{4} - x$. As $x \\to \\frac{\\pi}{4}$, we have $u \\to 0$.",
+        "The limit becomes $\\lim_{u \\to 0} \\frac{\\tan u}{u} = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "Check that the argument $\\frac{\\pi}{4} - x$ approaches $0$ as $x \\to \\frac{\\pi}{4}$, allowing $\\lim_{u \\to 0} \\frac{\\tan u}{u} = 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2010, "number": 52, "part": "e", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q124",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>If $\\lim_{x \\to 0} \\frac{f(x)}{x^2} = k \\neq 0$, find $\\lim_{x \\to 0} f(x)$ (choose from $0, 1, k, \\text{not defined}$).</p>",
+      "steps": [
+        "Write $f(x) = \\frac{f(x)}{x^2} \\cdot x^2$ for $x \\neq 0$.",
+        "Use the product rule for limits: $\\lim_{x \\to 0} f(x) = \\left(\\lim_{x \\to 0} \\frac{f(x)}{x^2}\\right)\\left(\\lim_{x \\to 0} x^2\\right) = k \\cdot 0 = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "If $\\frac{f(x)}{x^2}$ approaches a finite number $k$ while the denominator $x^2 \\to 0$, the numerator $f(x)$ must tend to $0$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2010, "number": 52, "part": "f", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q125",
+      "marks": "1",
+      "examTags": ["March 2010"],
+      "topicIds": ["m12-t04"],
+      "question": "<p>Evaluate $\\lim_{x \\to 1} \\frac{x^7 - 1}{x^4 - 1}$.</p>",
+      "steps": [
+        "Divide numerator and denominator by $(x - 1)$: $\\lim_{x \\to 1} \\frac{\\frac{x^7 - 1^7}{x - 1}}{\\frac{x^4 - 1^4}{x - 1}}$.",
+        "Apply $\\lim_{x \\to 1} \\frac{x^n - 1}{x - 1} = n$: $\\frac{7}{4}$."
+      ],
+      "finalAnswer": "<p>$\\frac{7}{4}$</p>",
+      "boardTip": "For any integers $m, n$, $\\lim_{x \\to 1} \\frac{x^m - 1}{x^n - 1} = \\frac{m}{n}$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2010, "number": 53, "part": "i", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q126",
+      "marks": "2",
+      "examTags": ["March 2010"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\frac{\\cos 2x - 1}{\\cos x - 1}$.</p>",
+      "steps": [
+        "Use $\\cos 2x - 1 = 2\\cos^2 x - 2 = 2(\\cos^2 x - 1) = 2(\\cos x - 1)(\\cos x + 1)$.",
+        "Cancel $(\\cos x - 1)$ for $x \\neq 0$ near $0$: $\\lim_{x \\to 0} 2(\\cos x + 1) = 2(1 + 1) = 4$."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "Alternatively, write $\\frac{-2\\sin^2 x}{-2\\sin^2(x/2)} = \\left(\\frac{\\sin x}{\\sin(x/2)}\\right)^2 \\to 2^2 = 4$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2010, "number": 53, "part": "ii", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q127",
+      "marks": "3",
+      "examTags": ["March 2010"],
+      "topicIds": ["m12-t09"],
+      "question": "<p>If $xy = c^2$, prove that $x^2 \\frac{dy}{dx} + c^2 = 0$.</p>",
+      "steps": [
+        "Differentiate $xy = c^2$ with respect to $x$ by the product rule: $x \\frac{dy}{dx} + y = 0 \\implies x \\frac{dy}{dx} = -y$.",
+        "Multiply by $x$ and substitute $xy = c^2$: $x^2 \\frac{dy}{dx} = -xy = -c^2 \\implies x^2 \\frac{dy}{dx} + c^2 = 0$."
+      ],
+      "finalAnswer": "<p>$x^2 \\frac{dy}{dx} + c^2 = 0$. Proved.</p>",
+      "boardTip": "Remember $c$ is a constant, so $\\frac{d}{dx}(c^2) = 0$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2010, "number": 54, "part": "", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q128",
+      "marks": "3",
+      "examTags": ["March 2010"],
+      "topicIds": ["m12-t08"],
+      "question": "<p>Find the derivative of $\\tan x$ from first principle.</p>",
+      "steps": [
+        "Let $f(x) = \\tan x$. Then $f(x + h) - f(x) = \\frac{\\sin(x + h)}{\\cos(x + h)} - \\frac{\\sin x}{\\cos x} = \\frac{\\sin h}{\\cos(x + h)\\cos x}$.",
+        "Divide by $h$ and take $h \\to 0$: $f'(x) = \\lim_{h \\to 0} \\left[\\frac{\\sin h}{h} \\cdot \\frac{1}{\\cos(x + h)\\cos x}\\right] = \\frac{1}{\\cos^2 x} = \\sec^2 x$."
+      ],
+      "finalAnswer": "<p>$\\sec^2 x$</p>",
+      "boardTip": "Do not try to apply $\\tan(A + B)$ directly; converting $\\tan$ to $\\frac{\\sin}{\\cos}$ is much shorter.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2010, "number": 54, "part": "or", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q129",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Evaluate $\\lim_{x \\to a} \\frac{\\sqrt{x} + \\sqrt{a}}{x + a}$ ($a > 0$).</p>",
+      "steps": [
+        "Since $a > 0$, direct substitution at $x = a$ gives denominator $a + a = 2a \\neq 0$ (not indeterminate).",
+        "$\\lim_{x \\to a} \\frac{\\sqrt{x} + \\sqrt{a}}{x + a} = \\frac{\\sqrt{a} + \\sqrt{a}}{a + a} = \\frac{2\\sqrt{a}}{2a} = \\frac{\\sqrt{a}}{a} = \\frac{1}{\\sqrt{a}}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{\\sqrt{a}}$</p>",
+      "boardTip": "Watch the plus signs! Unlike $\\frac{\\sqrt{x} - \\sqrt{a}}{x - a}$, here direct substitution works immediately.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2009, "number": 55, "part": "i", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q130",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m12-t03"],
+      "question": "<p>Evaluate $\\lim_{x \\to 2} \\frac{x^3 - 8}{x^2 - 4}$.</p>",
+      "steps": [
+        "Substitution at $x = 2$ yields $\\frac{0}{0}$. Factor $x^3 - 8 = (x - 2)(x^2 + 2x + 4)$ and $x^2 - 4 = (x - 2)(x + 2)$.",
+        "Cancel $(x - 2)$ for $x \\neq 2$: $\\lim_{x \\to 2} \\frac{x^2 + 2x + 4}{x + 2} = \\frac{4 + 4 + 4}{2 + 2} = \\frac{12}{4} = 3$."
+      ],
+      "finalAnswer": "<p>$3$</p>",
+      "boardTip": "Check with the standard limit ratio: $\\frac{3 \\cdot 2^2}{2 \\cdot 2^1} = \\frac{12}{4} = 3$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2009, "number": 55, "part": "ii", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q131",
+      "marks": "3",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} (\\operatorname{cosec} x - \\cot x)$.</p>",
+      "steps": [
+        "Rewrite in terms of $\\sin x$ and $\\cos x$: $\\operatorname{cosec} x - \\cot x = \\frac{1}{\\sin x} - \\frac{\\cos x}{\\sin x} = \\frac{1 - \\cos x}{\\sin x}$.",
+        "Use half-angle identities $1 - \\cos x = 2\\sin^2\\left(\\frac{x}{2}\\right)$ and $\\sin x = 2\\sin\\left(\\frac{x}{2}\\right)\\cos\\left(\\frac{x}{2}\\right)$: $\\frac{2\\sin^2(x/2)}{2\\sin(x/2)\\cos(x/2)} = \\tan\\left(\\frac{x}{2}\\right)$ ($x \\neq 0$).",
+        "Take $x \\to 0$: $\\lim_{x \\to 0} \\tan\\left(\\frac{x}{2}\\right) = \\tan 0 = 0$."
+      ],
+      "finalAnswer": "<p>$0$</p>",
+      "boardTip": "Alternatively, multiply $\\frac{1 - \\cos x}{\\sin x}$ by $\\frac{1 + \\cos x}{1 + \\cos x}$ to get $\\frac{\\sin x}{1 + \\cos x} \\to \\frac{0}{2} = 0$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "improvement", "year": 2009, "number": 55, "part": "iii", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q132",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Choose the correct value of $\\lim_{x \\to -1} \\left[\\frac{x^{10} + x^5 + 1}{x - 1}\\right]$ from the bracket $\\left[\\frac{1}{2}, -\\frac{1}{2}, \\frac{1}{3}, 0\\right]$.</p>",
+      "steps": [
+        "Substitute $x = -1$ directly, as the denominator $(-1) - 1 = -2 \\neq 0$.",
+        "$\\frac{(-1)^{10} + (-1)^5 + 1}{-1 - 1} = \\frac{1 - 1 + 1}{-2} = -\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$-\\frac{1}{2}$</p>",
+      "boardTip": "Carefully evaluate $(-1)^{10} = +1$ and $(-1)^5 = -1$, and check the denominator is $x - 1 = -2$ (not $0$).",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2009, "number": 56, "part": "a", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q133",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m12-t01"],
+      "question": "<p>Evaluate $\\lim_{x \\to 1} \\left[\\frac{\\sqrt{1 + x} - 1}{x}\\right]$.</p>",
+      "steps": [
+        "Check direct substitution at $x = 1$: the denominator is $1 \\neq 0$, so there is no $\\frac{0}{0}$ indeterminate form.",
+        "Substitute $x = 1$: $\\lim_{x \\to 1} \\frac{\\sqrt{1 + x} - 1}{x} = \\frac{\\sqrt{1 + 1} - 1}{1} = \\sqrt{2} - 1$."
+      ],
+      "finalAnswer": "<p>$\\sqrt{2} - 1$</p>",
+      "boardTip": "Read the limit point carefully! Unlike $x \\to 0$ (which gives $\\frac{1}{2}$), here $x \\to 1$, so direct substitution gives $\\sqrt{2} - 1$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2009, "number": 56, "part": "b", "page": 10, "keyStatus": "authored"}
+    },
+    {
+      "id": "m12-q134",
+      "marks": "3",
+      "examTags": ["March 2009"],
+      "topicIds": ["m12-t05"],
+      "question": "<p>Evaluate $\\lim_{x \\to 0} \\left[\\frac{\\sqrt{1 - \\cos 4x}}{x^2}\\right]$.</p>",
+      "steps": [
+        "Use $1 - \\cos 4x = 2\\sin^2 2x \\ge 0$, so $\\sqrt{1 - \\cos 4x} = \\sqrt{2}\\,|\\sin 2x|$.",
+        "Divide by $x^2$: $\\frac{\\sqrt{2}\\,|\\sin 2x|}{x^2} = \\frac{2\\sqrt{2}}{|x|} \\cdot \\left|\\frac{\\sin 2x}{2x}\\right|$.",
+        "As $x \\to 0$, $\\left|\\frac{\\sin 2x}{2x}\\right| \\to 1$ while $\\frac{2\\sqrt{2}}{|x|} \\to +\\infty$, so the finite limit does not exist."
+      ],
+      "finalAnswer": "<p>Does not exist (tends to $+\\infty$).</p>",
+      "boardTip": "Check whether a square root is present: $\\frac{\\sqrt{1 - \\cos 4x}}{x^2} \\to +\\infty$, whereas without the radical, $\\lim_{x \\to 0} \\frac{1 - \\cos 4x}{x^2} = 8$.",
+      "figures": [],
+      "source": {"chapter": 12, "kind": "march", "year": 2009, "number": 56, "part": "c", "page": 10, "keyStatus": "authored"}
+    }
+  ]
+}

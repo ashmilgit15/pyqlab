@@ -1,0 +1,1778 @@
+{
+  "number": 1,
+  "title": "Sets",
+  "blurb": "Roster and set-builder forms, intervals of real numbers, subsets and power sets, Venn diagrams, set operations, De Morgan's laws, and cardinality — 112 board questions from 2008 to 2026.",
+  "questions": [
+    {
+      "id": "m01-q001",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>If $A$ and $B$ are two sets such that $A - B = \\{1, 2\\}$, $B - A = \\{4, 5\\}$ and $A \\cap B = \\{7, 8\\}$, then the set $B$ is ……….</p><ul><li>a) $\\{1, 2, 3, 4\\}$</li><li>b) $\\{4, 5, 7, 8\\}$</li><li>c) $\\{1, 2, 7, 8\\}$</li><li>d) $\\{1, 4, 5, 8\\}$</li></ul>",
+      "steps": [
+        "Every set $B$ splits into two disjoint parts: the elements in $B$ alone ($B - A$) and the elements common to both $A$ and $B$ ($A \\cap B$).",
+        "Substitute the given sets: $B = (B - A) \\cup (A \\cap B) = \\{4, 5\\} \\cup \\{7, 8\\} = \\{4, 5, 7, 8\\}$."
+      ],
+      "finalAnswer": "<p>b) $\\{4, 5, 7, 8\\}$</p>",
+      "boardTip": "Do not confuse $B = (B - A) \\cup (A \\cap B)$ with $A = (A - B) \\cup (A \\cap B)$. Check which difference is $B - A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2026, "number": 1, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q002",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m01-t10"],
+      "question": "<p>$L = \\{a, b, c, d\\}$, $M = \\{c, d, e, f\\}$ and $N = \\{a, c\\}$ are three sets. Verify that $L - (M \\cup N) = (L - M) \\cap (L - N)$.</p>",
+      "steps": [
+        "Compute the union $M \\cup N = \\{c, d, e, f\\} \\cup \\{a, c\\} = \\{a, c, d, e, f\\}$.",
+        "Find the left-hand side: $L - (M \\cup N) = \\{a, b, c, d\\} - \\{a, c, d, e, f\\} = \\{b\\}$.",
+        "Find the individual differences: $L - M = \\{a, b\\}$ and $L - N = \\{b, d\\}$.",
+        "Find the right-hand side: $(L - M) \\cap (L - N) = \\{a, b\\} \\cap \\{b, d\\} = \\{b\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$L - (M \\cup N) = \\{b\\} = (L - M) \\cap (L - N)$. Verified.</p>",
+      "boardTip": "Evaluate LHS and RHS in separate clearly labelled steps so the examiner can award full marks for each intermediate set.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2026, "number": 1, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q003",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>If $U = \\{0, 1, 2, 3, 4, 5, 6\\}$, $A = \\{0, 1, 2, 3, 4\\}$ and $B = \\{x : x \\text{ is a prime number less than } 5\\}$, write $B$ in roster form.</p>",
+      "steps": [
+        "A prime number is a natural number greater than $1$ having exactly two positive divisors ($1$ and itself).",
+        "Checking natural numbers less than $5$: $1$ is not prime, $2$ and $3$ are prime, and $4$ is composite. So $B = \\{2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$B = \\{2, 3\\}$</p>",
+      "boardTip": "Remember that $0$ and $1$ are not prime numbers, and “less than $5$” excludes $5$ itself.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2026, "number": 2, "part": "a", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q004",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{0, 1, 2, 3, 4, 5, 6\\}$, $A = \\{0, 1, 2, 3, 4\\}$ and $B = \\{2, 3\\}$, find $A' \\cap B'$.</p>",
+      "steps": [
+        "Find the complements relative to $U$: $A' = U - A = \\{5, 6\\}$ and $B' = U - B = \\{0, 1, 4, 5, 6\\}$.",
+        "Take the intersection of $A'$ and $B'$: $A' \\cap B' = \\{5, 6\\} \\cap \\{0, 1, 4, 5, 6\\} = \\{5, 6\\}$."
+      ],
+      "finalAnswer": "<p>$A' \\cap B' = \\{5, 6\\}$</p>",
+      "boardTip": "Watch out for $0$ in $U = \\{0, 1, 2, 3, 4, 5, 6\\}$ when taking complements; do not accidentally skip $0$ in $B'$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2026, "number": 2, "part": "b", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q005",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{0, 1, 2, 3, 4, 5, 6\\}$, $A = \\{0, 1, 2, 3, 4\\}$ and $B = \\{2, 3\\}$, verify that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Compute the union: $A \\cup B = \\{0, 1, 2, 3, 4\\} \\cup \\{2, 3\\} = \\{0, 1, 2, 3, 4\\}$.",
+        "Take its complement in $U$: $(A \\cup B)' = U - (A \\cup B) = \\{5, 6\\}$.",
+        "Using $A' = \\{5, 6\\}$ and $B' = \\{0, 1, 4, 5, 6\\}$, we get $A' \\cap B' = \\{5, 6\\}$. Thus $(A \\cup B)' = A' \\cap B'$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{5, 6\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Always write out $(A \\cup B)$ explicitly before taking its complement when verifying De Morgan's law.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2026, "number": 2, "part": "c", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q006",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m01-t05"],
+      "question": "<p>The shaded region in the given Venn diagram is</p><ul><li>a) $A'$</li><li>b) $B - A$</li><li>c) $A - B$</li><li>d) $B'$</li></ul>",
+      "steps": [
+        "Observe that only the part of circle $A$ lying strictly outside circle $B$ is shaded.",
+        "The set of elements belonging to $A$ and not belonging to $B$ is $A - B$."
+      ],
+      "finalAnswer": "<p>c) $A - B$</p>",
+      "boardTip": "Left crescent of $A$ is $A - B$; right crescent of $B$ is $B - A$; the middle lens is $A \\cap B$.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-a-minus-b.svg",
+          "placement": "question",
+          "alt": "Venn diagram of overlapping sets A and B inside universal set U with the region A minus B shaded.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 3, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q007",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>If $A = \\{-1, 0, 1\\}$, write all subsets of the set $A$.</p>",
+      "steps": [
+        "Since $n(A) = 3$, the set $A$ has $2^3 = 8$ subsets.",
+        "List them systematically by size: $0$-element: $\\emptyset$; $1$-element: $\\{-1\\}, \\{0\\}, \\{1\\}$; $2$-element: $\\{-1, 0\\}, \\{-1, 1\\}, \\{0, 1\\}$; $3$-element: $\\{-1, 0, 1\\}$."
+      ],
+      "finalAnswer": "<p>$\\emptyset,\\ \\{-1\\},\\ \\{0\\},\\ \\{1\\},\\ \\{-1, 0\\},\\ \\{-1, 1\\},\\ \\{0, 1\\},\\ \\{-1, 0, 1\\}$</p>",
+      "boardTip": "Group subsets by cardinality ($0, 1, 2, 3$) and count $2^n$ at the end so you do not drop $\\emptyset$ or the set itself.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 3, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q008",
+      "marks": "1",
+      "examTags": ["March 2025"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>$A \\cup A' = \\dots$</p>",
+      "steps": [
+        "$A'$ consists of all elements of the universal set $U$ that are not in $A$.",
+        "Combining $A$ with everything in $U$ outside $A$ gives the entire universal set $U$."
+      ],
+      "finalAnswer": "<p>$U$</p>",
+      "boardTip": "Complement laws: $A \\cup A' = U$ and $A \\cap A' = \\emptyset$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 4, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q009",
+      "marks": "3",
+      "examTags": ["March 2025"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{2, 3, 4\\}$ and $B = \\{3, 4, 6\\}$, then prove that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find $A \\cup B = \\{2, 3, 4, 6\\}$, so $\\text{LHS} = (A \\cup B)' = U - \\{2, 3, 4, 6\\} = \\{1, 5\\}$.",
+        "Find the complements: $A' = U - A = \\{1, 5, 6\\}$ and $B' = U - B = \\{1, 2, 5\\}$.",
+        "Take their intersection: $\\text{RHS} = A' \\cap B' = \\{1, 5, 6\\} \\cap \\{1, 2, 5\\} = \\{1, 5\\}$. Since $\\text{LHS} = \\text{RHS}$, the identity holds."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 5\\} = A' \\cap B'$. Proved.</p>",
+      "boardTip": "For a 3-mark proof, explicitly list $A \\cup B$, $(A \\cup B)'$, $A'$, $B'$, and $A' \\cap B'$ before concluding $\\text{LHS} = \\text{RHS}$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2025, "number": 4, "part": "ii", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q010",
+      "marks": "1",
+      "examTags": ["March 2024"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>$A \\cap A' = \\dots$</p>",
+      "steps": [
+        "By definition, $A' = U - A$ contains no elements of $A$.",
+        "Therefore, $A$ and $A'$ have no elements in common, so $A \\cap A' = \\emptyset$."
+      ],
+      "finalAnswer": "<p>$\\emptyset$</p>",
+      "boardTip": "Write $\\emptyset$ (not $\\{\\emptyset\\}$, which is a singleton set containing the empty set).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 5, "part": "i", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q011",
+      "marks": "3",
+      "examTags": ["March 2024"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{2, 3, 4\\}$, $B = \\{2, 3, 4, 6\\}$, then prove that $(A \\cap B)' = A' \\cup B'$.</p>",
+      "steps": [
+        "Find $A \\cap B = \\{2, 3, 4\\}$, so $\\text{LHS} = (A \\cap B)' = U - \\{2, 3, 4\\} = \\{1, 5, 6\\}$.",
+        "Find $A' = U - A = \\{1, 5, 6\\}$ and $B' = U - B = \\{1, 5\\}$.",
+        "Find $\\text{RHS} = A' \\cup B' = \\{1, 5, 6\\} \\cup \\{1, 5\\} = \\{1, 5, 6\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$(A \\cap B)' = \\{1, 5, 6\\} = A' \\cup B'$. Proved.</p>",
+      "boardTip": "Notice that intersection flips to union under complementation: $(A \\cap B)' = A' \\cup B'$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2024, "number": 5, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q012",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>$A \\cap A' = \\dots$</p><ul><li>a) $U$</li><li>b) $A$</li><li>c) $\\emptyset$</li><li>d) $A'$</li></ul>",
+      "steps": [
+        "The sets $A$ and $A'$ are disjoint because no element can belong to both $A$ and its complement $U - A$.",
+        "Hence $A \\cap A' = \\emptyset$, which is option c)."
+      ],
+      "finalAnswer": "<p>c) $\\emptyset$</p>",
+      "boardTip": "A set and its complement are always disjoint: $A \\cap A' = \\emptyset$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2023, "number": 6, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q013",
+      "marks": "2",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A = \\{x : x \\text{ is a factor of } 6\\}$, $B = \\{x : x \\text{ is an even integer}, 2 \\le x < 9\\}$, then find $A \\cap B$.</p>",
+      "steps": [
+        "Write both sets in roster form: the positive factors of $6$ are $A = \\{1, 2, 3, 6\\}$, and the even integers in $2 \\le x < 9$ are $B = \\{2, 4, 6, 8\\}$.",
+        "Take the common elements: $A \\cap B = \\{2, 6\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cap B = \\{2, 6\\}$</p>",
+      "boardTip": "Convert set-builder definitions into roster form first, checking strict ($< 9$) vs inclusive ($2 \\le$) bounds carefully.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2023, "number": 6, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q014",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $A = \\{2, 3, 4, 6\\}$, $B = \\{2, 3, 5, 7\\}$ and $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$. Find $A'$ and $B'$.</p>",
+      "steps": [
+        "Remove the elements of $A = \\{2, 3, 4, 6\\}$ from $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$: $A' = \\{1, 5, 7, 8\\}$.",
+        "Remove the elements of $B = \\{2, 3, 5, 7\\}$ from $U$: $B' = \\{1, 4, 6, 8\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{1, 5, 7, 8\\}$, $B' = \\{1, 4, 6, 8\\}$</p>",
+      "boardTip": "Double-check that $n(A) + n(A') = n(U)$ ($4 + 4 = 8$) so no element is missed.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2023, "number": 7, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q015",
+      "marks": "3",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 3, 4, 6\\}$ and $B = \\{2, 3, 5, 7\\}$, verify that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find $A \\cup B = \\{2, 3, 4, 5, 6, 7\\}$, so $\\text{LHS} = (A \\cup B)' = U - (A \\cup B) = \\{1, 8\\}$.",
+        "From the complements $A' = \\{1, 5, 7, 8\\}$ and $B' = \\{1, 4, 6, 8\\}$, compute $\\text{RHS} = A' \\cap B' = \\{1, 8\\}$.",
+        "Since $\\text{LHS} = \\text{RHS} = \\{1, 8\\}$, De Morgan's law is verified."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 8\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Reuse $A'$ and $B'$ from part (a) cleanly in the RHS step.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2023, "number": 7, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q016",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A$ and $B$ are two sets such that $A \\subset B$, then $A \\cup B = \\dots$</p>",
+      "steps": [
+        "Since $A \\subset B$, every element of $A$ already belongs to $B$.",
+        "Combining $A$ with $B$ adds no new elements to $B$, so $A \\cup B = B$."
+      ],
+      "finalAnswer": "<p>$B$</p>",
+      "boardTip": "When $A \\subset B$: the union gives the larger set ($A \\cup B = B$) and the intersection gives the smaller set ($A \\cap B = A$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 8, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q017",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Write the set $\\{x : x \\text{ is a positive integer and } x^2 < 40\\}$ in the roster form.</p>",
+      "steps": [
+        "Test squares of positive integers: $1^2 = 1$, $2^2 = 4$, $3^2 = 9$, $4^2 = 16$, $5^2 = 25$, $6^2 = 36$, and $7^2 = 49$.",
+        "Only $x = 1, 2, 3, 4, 5, 6$ satisfy $x^2 < 40$, so the set is $\\{1, 2, 3, 4, 5, 6\\}$."
+      ],
+      "finalAnswer": "<p>$\\{1, 2, 3, 4, 5, 6\\}$</p>",
+      "boardTip": "Notice the condition says “positive integer”, so negative integers and $0$ are excluded.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 8, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q018",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>Write all subsets of $\\{2\\}$.</p>",
+      "steps": [
+        "A singleton set has $n = 1$ element, so it has $2^1 = 2$ subsets.",
+        "The subsets of $\\{2\\}$ are the empty set $\\emptyset$ and the set itself $\\{2\\}$."
+      ],
+      "finalAnswer": "<p>$\\emptyset,\\ \\{2\\}$</p>",
+      "boardTip": "Every set has at least two subsets if $n \\ge 1$: $\\emptyset$ and itself.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 8, "part": "iii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q019",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 3\\}$, $B = \\{3, 4, 5\\}$. Find $A \\cup B$.</p>",
+      "steps": [
+        "Collect every element appearing in $A = \\{2, 3\\}$ or $B = \\{3, 4, 5\\}$.",
+        "List distinct elements once: $A \\cup B = \\{2, 3, 4, 5\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cup B = \\{2, 3, 4, 5\\}$</p>",
+      "boardTip": "Never repeat shared elements like $3$ inside a set listing.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 9, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q020",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 3\\}$, $B = \\{3, 4, 5\\}$. Find $A'$ and $B'$.</p>",
+      "steps": [
+        "Compute $A' = U - A = \\{1, 4, 5, 6, 7, 8\\}$.",
+        "Compute $B' = U - B = \\{1, 2, 6, 7, 8\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{1, 4, 5, 6, 7, 8\\}$, $B' = \\{1, 2, 6, 7, 8\\}$</p>",
+      "boardTip": "Check set sizes against $n(U) = 8$: $n(A') = 6$ and $n(B') = 5$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 9, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q021",
+      "marks": "2",
+      "examTags": ["March 2023"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 3\\}$, $B = \\{3, 4, 5\\}$. Verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Since $A \\cup B = \\{2, 3, 4, 5\\}$, we have $(A \\cup B)' = U - \\{2, 3, 4, 5\\} = \\{1, 6, 7, 8\\}$.",
+        "Using $A' = \\{1, 4, 5, 6, 7, 8\\}$ and $B' = \\{1, 2, 6, 7, 8\\}$, we obtain $A' \\cap B' = \\{1, 6, 7, 8\\}$.",
+        "Both sides equal $\\{1, 6, 7, 8\\}$, so $(A \\cup B)' = A' \\cap B'$ is verified."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 6, 7, 8\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Show both $\\text{LHS}$ and $\\text{RHS}$ explicitly even when you found $A \\cup B$, $A'$, and $B'$ in earlier parts.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2023, "number": 9, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q022",
+      "marks": "1",
+      "examTags": ["October 2022"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a prime number } < 6\\}$. Write $A$ in roster form.</p>",
+      "steps": [
+        "List the natural numbers strictly less than $6$: $1, 2, 3, 4, 5$.",
+        "Select the prime numbers among them: $2, 3, 5$. Hence $A = \\{2, 3, 5\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{2, 3, 5\\}$</p>",
+      "boardTip": "$2$ is the smallest and only even prime; $1$ is neither prime nor composite.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2022, "number": 10, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q023",
+      "marks": "1",
+      "examTags": ["October 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{2, 3\\}$, $B = \\{3, 4, 5\\}$. Find $A'$ and $B'$.</p>",
+      "steps": [
+        "Compute $A' = U - A = \\{1, 4, 5, 6\\}$.",
+        "Compute $B' = U - B = \\{1, 2, 6\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{1, 4, 5, 6\\}$, $B' = \\{1, 2, 6\\}$</p>",
+      "boardTip": "A' contains everything in $U$ except $2$ and $3$; B' contains everything in $U$ except $3, 4, 5$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2022, "number": 11, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q024",
+      "marks": "3",
+      "examTags": ["October 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6\\}$, $A = \\{2, 3\\}$, $B = \\{3, 4, 5\\}$. Verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find $A \\cup B = \\{2, 3, 4, 5\\}$, so $\\text{LHS} = (A \\cup B)' = U - \\{2, 3, 4, 5\\} = \\{1, 6\\}$.",
+        "Using $A' = \\{1, 4, 5, 6\\}$ and $B' = \\{1, 2, 6\\}$, find $\\text{RHS} = A' \\cap B' = \\{1, 6\\}$.",
+        "Since $\\text{LHS} = \\text{RHS} = \\{1, 6\\}$, the identity $(A \\cup B)' = A' \\cap B'$ is verified."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 6\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Write out $\\text{LHS}$ and $\\text{RHS}$ cleanly as separate lines before concluding.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "october", "year": 2022, "number": 11, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q025",
+      "marks": "1",
+      "examTags": ["June 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $A$ is any set, then $A \\cap A' = \\dots$</p><ul><li>a) $A$</li><li>b) $\\emptyset$</li><li>c) $A'$</li><li>d) $U$</li></ul>",
+      "steps": [
+        "By definition, $A'$ contains only elements of $U$ that are not in $A$.",
+        "Hence $A$ and $A'$ share no elements, giving $A \\cap A' = \\emptyset$."
+      ],
+      "finalAnswer": "<p>b) $\\emptyset$</p>",
+      "boardTip": "Recall the pair of complement laws: $A \\cap A' = \\emptyset$ and $A \\cup A' = U$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "june", "year": 2022, "number": 12, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q026",
+      "marks": "1",
+      "examTags": ["June 2022"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a natural number } < 3\\}$. Write $A$ in roster form.</p>",
+      "steps": [
+        "The natural numbers are $1, 2, 3, \\dots$",
+        "Those strictly less than $3$ are $1$ and $2$, so $A = \\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{1, 2\\}$</p>",
+      "boardTip": "In NCERT/Kerala +1 textbooks, natural numbers $\\mathbb{N}$ start at $1$ (not $0$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "june", "year": 2022, "number": 12, "part": "ii-i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q027",
+      "marks": "1",
+      "examTags": ["June 2022"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>For $A = \\{1, 2\\}$, write all the subsets of $A$.</p>",
+      "steps": [
+        "Since $n(A) = 2$, there are $2^2 = 4$ subsets.",
+        "List them by number of elements: $\\emptyset$, $\\{1\\}$, $\\{2\\}$, and $\\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>$\\emptyset,\\ \\{1\\},\\ \\{2\\},\\ \\{1, 2\\}$</p>",
+      "boardTip": "Do not put outer braces around the list when asked for “all subsets” (outer braces give the power set $P(A)$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "june", "year": 2022, "number": 12, "part": "ii-ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q028",
+      "marks": "1",
+      "examTags": ["June 2022"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>Which one of the following is equal to $\\{x : x \\in \\mathbb{R},\\ -4 < x \\le 5\\}$?</p><ul><li>a) $(-4, 5]$</li><li>b) $(-4, 5)$</li><li>c) $[-4, -5]$</li><li>d) $[-4, 5)$</li></ul>",
+      "steps": [
+        "Strict inequality $-4 < x$ excludes $-4$, so the left endpoint uses a parenthesis: $(-4$.",
+        "Non-strict inequality $x \\le 5$ includes $5$, so the right endpoint uses a square bracket: $5]$. Thus the interval is $(-4, 5]$."
+      ],
+      "finalAnswer": "<p>a) $(-4, 5]$</p>",
+      "boardTip": "Strict inequality ($<$) maps to round bracket $($; inclusive inequality ($\\le$) maps to square bracket $]$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "june", "year": 2022, "number": 13, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q029",
+      "marks": "3",
+      "examTags": ["June 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6, 7\\}$, $A = \\{2, 3, 4, 6\\}$ and $B = \\{3, 4, 5\\}$, then verify that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Compute $A \\cup B = \\{2, 3, 4, 5, 6\\}$, so $\\text{LHS} = (A \\cup B)' = U - \\{2, 3, 4, 5, 6\\} = \\{1, 7\\}$.",
+        "Compute the complements: $A' = U - A = \\{1, 5, 7\\}$ and $B' = U - B = \\{1, 2, 6, 7\\}$.",
+        "Compute $\\text{RHS} = A' \\cap B' = \\{1, 5, 7\\} \\cap \\{1, 2, 6, 7\\} = \\{1, 7\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 7\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Verify that $n(U) = 7$ is respected in both $A'$ ($4+3=7$) and $B'$ ($3+4=7$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "june", "year": 2022, "number": 13, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q030",
+      "marks": "1",
+      "examTags": ["January 2022"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a natural number less than } 3\\}$. Represent the set $A$ in roster form.</p>",
+      "steps": [
+        "Natural numbers start from $1$: $1, 2, 3, \\dots$",
+        "Taking those strictly less than $3$ gives $A = \\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{1, 2\\}$</p>",
+      "boardTip": "Do not include $0$ (whole number) or $3$ (since “less than $3$” is strict).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "january", "year": 2022, "number": 14, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q031",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>For $A = \\{1, 2\\}$, write all subsets of $A$.</p>",
+      "steps": [
+        "Since $n(A) = 2$, the total number of subsets is $2^2 = 4$.",
+        "The four subsets are $\\emptyset$, $\\{1\\}$, $\\{2\\}$, and $\\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>$\\emptyset,\\ \\{1\\},\\ \\{2\\},\\ \\{1, 2\\}$</p>",
+      "boardTip": "Always include both $\\emptyset$ and the full set $A$ in the subset list.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "january", "year": 2022, "number": 14, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q032",
+      "marks": "1",
+      "examTags": ["January 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$. Find $A'$ and $B'$.</p>",
+      "steps": [
+        "Compute $A' = U - A = \\{1, 3, 5, 7\\}$.",
+        "Compute $B' = U - B = \\{1, 3, 5, 6, 7\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{1, 3, 5, 7\\}$, $B' = \\{1, 3, 5, 6, 7\\}$</p>",
+      "boardTip": "Since $B \\subset A$, notice that $A' \\subset B'$ (here $6 \\in A$ so $6 \\notin A'$, while $6 \\in B'$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "january", "year": 2022, "number": 15, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q033",
+      "marks": "2",
+      "examTags": ["January 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$. Find $(A \\cup B)'$.</p>",
+      "steps": [
+        "First compute $A \\cup B = \\{2, 4, 6, 8\\} \\cup \\{2, 4, 8\\} = \\{2, 4, 6, 8\\}$.",
+        "Subtract $A \\cup B$ from $U$: $(A \\cup B)' = U - \\{2, 4, 6, 8\\} = \\{1, 3, 5, 7\\}$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 3, 5, 7\\}$</p>",
+      "boardTip": "Because $B \\subset A$, $A \\cup B$ simply equals $A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "january", "year": 2022, "number": 15, "part": "b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q034",
+      "marks": "1",
+      "examTags": ["January 2022"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Using $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$, verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "From $(A \\cup B) = \\{2, 4, 6, 8\\}$, we have $\\text{LHS} = (A \\cup B)' = \\{1, 3, 5, 7\\}$.",
+        "From $A' = \\{1, 3, 5, 7\\}$ and $B' = \\{1, 3, 5, 6, 7\\}$, we get $\\text{RHS} = A' \\cap B' = \\{1, 3, 5, 7\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 3, 5, 7\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Even for 1 mark, write both $\\text{LHS}$ and $\\text{RHS}$ explicitly so the verification is complete.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "january", "year": 2022, "number": 15, "part": "c", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q035",
+      "marks": "1",
+      "examTags": ["September 2021"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a natural number less than } 6\\}$ and $B = \\{1, 2\\}$. Write $A$ in roster form.</p>",
+      "steps": [
+        "Natural numbers start at $1$: $1, 2, 3, 4, 5, 6, \\dots$",
+        "Listing those strictly less than $6$ gives $A = \\{1, 2, 3, 4, 5\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{1, 2, 3, 4, 5\\}$</p>",
+      "boardTip": "“Less than $6$” excludes $6$, so stop at $5$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2021, "number": 16, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q036",
+      "marks": "1",
+      "examTags": ["September 2021"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>For $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{1, 2\\}$, find $A \\cap B$.</p>",
+      "steps": [
+        "Identify the elements common to both $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{1, 2\\}$.",
+        "Both $1$ and $2$ belong to both sets, so $A \\cap B = \\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cap B = \\{1, 2\\}$</p>",
+      "boardTip": "Since $B \\subset A$, $A \\cap B = B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2021, "number": 16, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q037",
+      "marks": "1",
+      "examTags": ["September 2021"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>For $A = \\{1, 2, 3, 4, 5\\}$ and $B = \\{1, 2\\}$, find $A - B$.</p>",
+      "steps": [
+        "List the elements of $A = \\{1, 2, 3, 4, 5\\}$ and remove those present in $B = \\{1, 2\\}$.",
+        "Removing $1$ and $2$ leaves $A - B = \\{3, 4, 5\\}$."
+      ],
+      "finalAnswer": "<p>$A - B = \\{3, 4, 5\\}$</p>",
+      "boardTip": "$A - B$ keeps only elements that are in $A$ and not in $B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2021, "number": 16, "part": "iii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q038",
+      "marks": "1",
+      "examTags": ["September 2021"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>Let $A = \\{1, 2, 3\\}$. The number of subsets of $A$ is ……….</p><ul><li>a) $3$</li><li>b) $6$</li><li>c) $8$</li><li>d) $9$</li></ul>",
+      "steps": [
+        "A finite set with $n$ elements has $2^n$ subsets.",
+        "Here $n(A) = 3$, so the number of subsets is $2^3 = 8$."
+      ],
+      "finalAnswer": "<p>c) $8$</p>",
+      "boardTip": "Total subsets $= 2^n$; proper subsets $= 2^n - 1$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2021, "number": 17, "part": "i", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q039",
+      "marks": "2",
+      "examTags": ["September 2021"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>Let $A = \\{1, 2, 3\\}$. Write all subsets of $A$ having $2$ elements.</p>",
+      "steps": [
+        "Choose pairs of distinct elements from $\\{1, 2, 3\\}$; there are $\\binom{3}{2} = 3$ such subsets.",
+        "Listing every $2$-element combination gives $\\{1, 2\\}$, $\\{1, 3\\}$, and $\\{2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$\\{1, 2\\},\\ \\{1, 3\\},\\ \\{2, 3\\}$</p>",
+      "boardTip": "Use $\\binom{n}{2} = \\frac{n(n-1)}{2}$ to verify you haven't missed any $2$-element subset.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2021, "number": 17, "part": "ii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q040",
+      "marks": "1",
+      "examTags": ["September 2021"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $A = \\{1, 2, 3\\}$ is a subset of the universal set $U = \\{1, 2, 3, 4, 5, 6\\}$, then write $A'$.</p>",
+      "steps": [
+        "The complement $A'$ is $U - A$.",
+        "Removing $1, 2, 3$ from $\\{1, 2, 3, 4, 5, 6\\}$ leaves $A' = \\{4, 5, 6\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{4, 5, 6\\}$</p>",
+      "boardTip": "Always check that $A \\cup A' = U$ and $A \\cap A' = \\emptyset$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "september", "year": 2021, "number": 17, "part": "iii", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q041",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$, $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6, 7\\}$, find $A \\cup B$.</p>",
+      "steps": [
+        "Take all elements present in either $A = \\{1, 2, 3, 4\\}$ or $B = \\{3, 4, 5, 6, 7\\}$.",
+        "Writing each distinct element once gives $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cup B = \\{1, 2, 3, 4, 5, 6, 7\\}$</p>",
+      "boardTip": "List elements in ascending order and avoid duplicating $3$ and $4$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 18, "part": "i-a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q042",
+      "marks": "2",
+      "examTags": ["December 2020"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$, $A = \\{1, 2, 3, 4\\}$ and $B = \\{3, 4, 5, 6, 7\\}$, find $(A \\cup B)'$.</p>",
+      "steps": [
+        "First determine $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7\\}$.",
+        "Subtract $A \\cup B$ from $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$: $(A \\cup B)' = U - (A \\cup B) = \\{8, 9\\}$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{8, 9\\}$</p>",
+      "boardTip": "Show the intermediate set $A \\cup B$ as well as $U - (A \\cup B)$ to earn full 2 marks.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 18, "part": "i-b", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q043",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m01-t09"],
+      "question": "<p>If $P$ and $Q$ are two sets such that $n(P) = 12$, $n(Q - P) = 7$, then which among the following is the value of $n(P \\cup Q)$?</p><ul><li>A) $12$</li><li>B) $7$</li><li>C) $19$</li><li>D) $5$</li></ul>",
+      "steps": [
+        "The union $P \\cup Q$ is the disjoint union of $P$ and $Q - P$: $P \\cup Q = P \\cup (Q - P)$ with $P \\cap (Q - P) = \\emptyset$.",
+        "Therefore $n(P \\cup Q) = n(P) + n(Q - P) = 12 + 7 = 19$."
+      ],
+      "finalAnswer": "<p>C) $19$</p>",
+      "boardTip": "Remember the identity $n(P \\cup Q) = n(P) + n(Q - P)$ because $P$ and $Q - P$ never overlap.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 18, "part": "ii", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m01-q044",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>If $P = \\{1, 2\\}$, write all subsets of $P$.</p>",
+      "steps": [
+        "Since $n(P) = 2$, $P$ has $2^2 = 4$ subsets.",
+        "They are $\\emptyset$, $\\{1\\}$, $\\{2\\}$, and $\\{1, 2\\}$."
+      ],
+      "finalAnswer": "<p>$\\emptyset,\\ \\{1\\},\\ \\{2\\},\\ \\{1, 2\\}$</p>",
+      "boardTip": "Check that your count matches $2^{n(P)} = 4$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 19, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q045",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m01-t05"],
+      "question": "<p>If $M \\subset N$, then draw the Venn diagram of $N - M$.</p>",
+      "steps": [
+        "Since $M \\subset N$, draw circle $M$ completely inside circle $N$, both inside the universal rectangle $U$.",
+        "The difference $N - M$ consists of elements inside $N$ that lie outside $M$, which is the outer ring between $M$ and $N$."
+      ],
+      "finalAnswer": "<p>Draw circle $M$ inside circle $N$ within $U$, and shade the annular region inside $N$ outside $M$.</p>",
+      "boardTip": "When one set is a proper subset of another, draw nested circles rather than overlapping circles.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-subset-n-minus-m.svg",
+          "placement": "answer",
+          "alt": "Venn diagram of M subset N inside universal set U with the outer ring N minus M shaded.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 19, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q046",
+      "marks": "1",
+      "examTags": ["December 2020"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>If $A = \\{x : x \\in \\mathbb{R},\\ -2 \\le x \\le 5\\}$ and $B = \\{x : x \\in \\mathbb{R},\\ 2 < x \\le 6\\}$, then which among the following is $A \\cap B$?</p><ul><li>A) $[2, 5]$</li><li>B) $(2, 5]$</li><li>C) $[2, 5)$</li><li>D) $[-2, 6]$</li></ul>",
+      "steps": [
+        "Write both sets as intervals: $A = [-2, 5]$ and $B = (2, 6]$.",
+        "The overlap is the maximum of the left endpoints ($2$, excluded because $2 \\notin B$) to the minimum of the right endpoints ($5$, included in both): $A \\cap B = (2, 5]$."
+      ],
+      "finalAnswer": "<p>B) $(2, 5]$</p>",
+      "boardTip": "An endpoint is included in $A \\cap B$ only if it belongs to BOTH intervals; here $2 \\notin B$, so $2$ is open.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "december", "year": 2020, "number": 19, "part": "iii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q047",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m01-t02"],
+      "question": "<p>If $A = \\{x : x \\text{ is a natural number, } x < 5 \\text{ and } x > 7\\}$, then $n(A)$ is</p><ul><li>a) $1$</li><li>b) $0$</li><li>c) $2$</li><li>d) $3$</li></ul>",
+      "steps": [
+        "No number can simultaneously be less than $5$ and greater than $7$.",
+        "Hence $A = \\emptyset$, so its cardinality is $n(A) = 0$."
+      ],
+      "finalAnswer": "<p>b) $0$</p>",
+      "boardTip": "Pay attention to “and” versus “or”: “$x < 5$ and $x > 7$” is impossible, giving the empty set.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 20, "part": "i", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q048",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>The set-builder form of $(6, 12)$ is</p><ul><li>a) $\\{x : x \\in \\mathbb{R},\\ 6 < x \\le 12\\}$</li><li>b) $\\{x : x \\in \\mathbb{R},\\ 6 < x < 12\\}$</li><li>c) $\\{x : x \\in \\mathbb{R},\\ 6 \\le x \\le 12\\}$</li><li>d) $\\{x : x \\in \\mathbb{R},\\ 6 \\le x < 12\\}$</li></ul>",
+      "steps": [
+        "Both endpoints of $(6, 12)$ have round parentheses, meaning it is an open interval.",
+        "Therefore both inequalities are strict: $\\{x : x \\in \\mathbb{R},\\ 6 < x < 12\\}$."
+      ],
+      "finalAnswer": "<p>b) $\\{x : x \\in \\mathbb{R},\\ 6 < x < 12\\}$</p>",
+      "boardTip": "Open interval $(a, b)$ corresponds to $a < x < b$ with $x \\in \\mathbb{R}$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 20, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q049",
+      "marks": "1",
+      "examTags": ["March 2020"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A$ and $B$ are two sets such that $A \\subset B$, then $A \\cup B$ is</p><ul><li>a) $A$</li><li>b) Null set</li><li>c) $B$</li><li>d) $\\{\\emptyset\\}$</li></ul>",
+      "steps": [
+        "Because $A \\subset B$, every element of $A$ is already in $B$.",
+        "Thus taking the union with $A$ gives $A \\cup B = B$."
+      ],
+      "finalAnswer": "<p>c) $B$</p>",
+      "boardTip": "If $A \\subset B$, then $A \\cup B = B$ and $A \\cap B = A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2020, "number": 20, "part": "iii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q050",
+      "marks": "1",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>If the number of proper subsets of a set is $63$, then the number of elements of the set is ……….</p>",
+      "steps": [
+        "A set with $n$ elements has $2^n$ subsets in total, of which $2^n - 1$ are proper subsets (all subsets except the set itself).",
+        "Set $2^n - 1 = 63 \\implies 2^n = 64 = 2^6 \\implies n = 6$."
+      ],
+      "finalAnswer": "<p>$6$</p>",
+      "boardTip": "Always check whether the question says “subsets” ($2^n$) or “proper subsets” ($2^n - 1$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2019, "number": 21, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q051",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>If $A = \\{x : x \\text{ is a letter in the word ``MATHEMATICS''}\\}$ and $B = \\{y : y \\text{ is a letter in the word ``STATISTICS''}\\}$, then find:</p><p>i) $A - B$ &nbsp;&nbsp; ii) $A \\cap B$</p>",
+      "steps": [
+        "Write both sets in roster form without repeating letters: $A = \\{M, A, T, H, E, I, C, S\\}$ and $B = \\{S, T, A, I, C\\}$.",
+        "Remove the letters of $B$ from $A$: $A - B = \\{M, H, E\\}$.",
+        "List the letters common to $A$ and $B$: $A \\cap B = \\{A, T, I, C, S\\}$."
+      ],
+      "finalAnswer": "<p>i) $A - B = \\{M, H, E\\}$ &nbsp;&nbsp; ii) $A \\cap B = \\{A, T, I, C, S\\}$</p>",
+      "boardTip": "First convert each word to a set of distinct letters; notice all letters of “STATISTICS” are in “MATHEMATICS”, so $B \\subset A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2019, "number": 21, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q052",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m01-t05"],
+      "question": "<p>Draw Venn diagrams which represent: i) $(A \\cup B)'$ &nbsp;&nbsp; ii) $A' \\cup B'$</p>",
+      "steps": [
+        "For i) $(A \\cup B)'$: draw two overlapping circles $A$ and $B$ inside $U$, and shade the exterior region outside both $A$ and $B$.",
+        "For ii) $A' \\cup B'$: by De Morgan's law, $A' \\cup B' = (A \\cap B)'$, so shade the entire universal set $U$ except the central intersection $A \\cap B$."
+      ],
+      "finalAnswer": "<p>i) Exterior of $A \\cup B$ shaded. &nbsp;&nbsp; ii) Everything in $U$ except $A \\cap B$ shaded.</p>",
+      "boardTip": "Do not confuse $A' \\cup B' = (A \\cap B)'$ with $A' \\cap B' = (A \\cup B)'$; the two diagrams have different shaded regions.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-a-union-b-comp.svg",
+          "placement": "answer",
+          "alt": "Venn diagram of overlapping sets A and B inside universal set U with the exterior region (A union B)' shaded.",
+          "caption": "Diagram by PYQ Lab"
+        },
+        {
+          "src": "assets/maths/venn-a-comp-union-b-comp.svg",
+          "placement": "answer",
+          "alt": "Venn diagram of overlapping sets A and B inside universal set U with the entire universal set shaded except the central intersection A intersect B, representing A' union B'.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2019, "number": 22, "part": "", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q053",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>Let $A = \\{x : x \\text{ is a prime number less than } 11\\}$ and $B = \\{x : x \\text{ is an integer such that } 2 \\le x \\le 8\\}$. Write $C = A \\cap B$.</p>",
+      "steps": [
+        "List $A = \\{2, 3, 5, 7\\}$ and $B = \\{2, 3, 4, 5, 6, 7, 8\\}$.",
+        "Every element of $A$ lies between $2$ and $8$, so $C = A \\cap B = \\{2, 3, 5, 7\\}$."
+      ],
+      "finalAnswer": "<p>$C = \\{2, 3, 5, 7\\}$</p>",
+      "boardTip": "Check that $11$ is excluded from $A$ because “less than $11$” is strict.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2019, "number": 23, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q054",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>For $C = \\{2, 3, 5, 7\\}$, find the number of subsets of $C$ which have $3$ elements.</p>",
+      "steps": [
+        "Since $n(C) = 4$, the number of $3$-element subsets is $\\binom{4}{3}$.",
+        "Compute $\\binom{4}{3} = \\frac{4!}{3!\\,1!} = 4$ (namely $\\{2,3,5\\}, \\{2,3,7\\}, \\{2,5,7\\}, \\{3,5,7\\}$)."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "Picking a $3$-element subset out of $4$ elements is equivalent to choosing which $1$ element to leave out, giving $4$ subsets.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2019, "number": 23, "part": "b", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q055",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>For $C = \\{2, 3, 5, 7\\}$, what is the probability of getting a subset of $3$ elements from the power set of $C$?</p>",
+      "steps": [
+        "The total number of subsets in $P(C)$ is $n(P(C)) = 2^4 = 16$.",
+        "From part (b), $4$ of these subsets have $3$ elements, so the required probability is $\\frac{4}{16} = \\frac{1}{4}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{4}$</p>",
+      "boardTip": "Always reduce the fraction $\\frac{4}{16}$ to lowest terms $\\frac{1}{4}$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2019, "number": 23, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q056",
+      "marks": "2",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A = \\{2, 3, 4, 5\\}$ and $B = \\{4, 5, 6, 7\\}$, then write:</p><p>i) $A \\cup B$ &nbsp;&nbsp; ii) $A \\cap B$</p>",
+      "steps": [
+        "Combine all elements from $A$ and $B$ without repetition: $A \\cup B = \\{2, 3, 4, 5, 6, 7\\}$.",
+        "Select the common elements in both $A$ and $B$: $A \\cap B = \\{4, 5\\}$."
+      ],
+      "finalAnswer": "<p>i) $A \\cup B = \\{2, 3, 4, 5, 6, 7\\}$ &nbsp;&nbsp; ii) $A \\cap B = \\{4, 5\\}$</p>",
+      "boardTip": "Verify with the cardinality identity: $n(A \\cup B) = n(A) + n(B) - n(A \\cap B) = 4 + 4 - 2 = 6$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 24, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q057",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t03"],
+      "question": "<p>Which one of the following is equal to $\\{x : x \\in \\mathbb{R},\\ 2 < x \\le 4\\}$?</p><ul><li>i) $\\{2, 3, 4\\}$</li><li>ii) $\\{3, 4\\}$</li><li>iii) $[2, 4]$</li><li>iv) $(2, 4]$</li></ul>",
+      "steps": [
+        "Since $x \\in \\mathbb{R}$, the set represents a continuous interval of real numbers, not just discrete integers.",
+        "Strict inequality $2 < x$ uses $($ and inclusive $x \\le 4$ uses $]$, giving $(2, 4]$."
+      ],
+      "finalAnswer": "<p>iv) $(2, 4]$</p>",
+      "boardTip": "Always check the domain ($x \\in \\mathbb{R}$ vs $x \\in \\mathbb{Z}$); $x \\in \\mathbb{R}$ gives an interval, never a finite set like $\\{3, 4\\}$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 24, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q058",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Consider the set $A = \\{x : x \\text{ is an integer},\\ 0 \\le x < 4\\}$. Write $A$ in roster form.</p>",
+      "steps": [
+        "The inequality $0 \\le x < 4$ includes $0$ and excludes $4$.",
+        "The integers satisfying this condition are $0, 1, 2, 3$, so $A = \\{0, 1, 2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{0, 1, 2, 3\\}$</p>",
+      "boardTip": "Because the condition says “integer” (not natural number) and $0 \\le x$, make sure $0$ is included.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 25, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q059",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>For $A = \\{0, 1, 2, 3\\}$ and $B = \\{5, 6\\}$, write $A \\times B$.</p>",
+      "steps": [
+        "Form all ordered pairs $(a, b)$ with $a \\in A$ and $b \\in B$.",
+        "Since $n(A) = 4$ and $n(B) = 2$, there are $4 \\times 2 = 8$ ordered pairs: $\\{(0, 5), (0, 6), (1, 5), (1, 6), (2, 5), (2, 6), (3, 5), (3, 6)\\}$."
+      ],
+      "finalAnswer": "<p>$A \\times B = \\{(0, 5), (0, 6), (1, 5), (1, 6), (2, 5), (2, 6), (3, 5), (3, 6)\\}$</p>",
+      "boardTip": "This cross-chapter sub-part appears inside Ch 1 in the 2018 paper; keep order $(a, b)$ with the first coordinate from $A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 25, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q060",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>For $A = \\{0, 1, 2, 3\\}$ and $B = \\{5, 6\\}$, write the number of possible relations from $A$ to $B$.</p>",
+      "steps": [
+        "Every relation from $A$ to $B$ is a subset of $A \\times B$.",
+        "Since $n(A) = 4$ and $n(B) = 2$, we have $n(A \\times B) = 4 \\times 2 = 8$, so the number of subsets (relations) is $2^8 = 256$."
+      ],
+      "finalAnswer": "<p>$2^8 = 256$</p>",
+      "boardTip": "Number of relations from $A$ to $B$ equals the size of the power set $P(A \\times B)$, i.e. $2^{n(A) \\cdot n(B)} = 2^{4 \\times 2} = 2^8 = 256$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 25, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q061",
+      "marks": "3",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 3, 5, 7\\}$, verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Compute $A \\cup B = \\{2, 3, 4, 5, 6, 7, 8\\}$, so $\\text{LHS} = (A \\cup B)' = U - (A \\cup B) = \\{1, 9\\}$.",
+        "Compute the complements: $A' = U - A = \\{1, 3, 5, 7, 9\\}$ and $B' = U - B = \\{1, 4, 6, 8, 9\\}$.",
+        "Compute $\\text{RHS} = A' \\cap B' = \\{1, 9\\}$. Since $\\text{LHS} = \\text{RHS}$, the identity is verified."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 9\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Here $A$ is even numbers and $B$ is primes in $U$, leaving only $1$ and $9$ outside $A \\cup B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 26, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q062",
+      "marks": "1",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m01-t09"],
+      "question": "<p>If $A$ and $B$ are two disjoint sets with $n(A) = 4$ and $n(B) = 2$, then $n(A - B) = \\dots$</p>",
+      "steps": [
+        "Because $A$ and $B$ are disjoint, $A \\cap B = \\emptyset$, so $n(A \\cap B) = 0$.",
+        "Therefore $n(A - B) = n(A) - n(A \\cap B) = 4 - 0 = 4$."
+      ],
+      "finalAnswer": "<p>$4$</p>",
+      "boardTip": "When two sets are disjoint, removing $B$ from $A$ removes nothing: $A - B = A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2018, "number": 26, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q063",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>If the number of subsets with two elements of a set $P$ is $10$, then find the total number of elements in the set $P$.</p>",
+      "steps": [
+        "Let $n(P) = n$. The number of $2$-element subsets of $P$ is $\\binom{n}{2} = \\frac{n(n - 1)}{2}$.",
+        "Equate to $10$: $\\frac{n(n - 1)}{2} = 10 \\implies n(n - 1) = 20 \\implies n^2 - n - 20 = 0$.",
+        "Factorise: $(n - 5)(n + 4) = 0 \\implies n = 5$ or $n = -4$. Since cardinality cannot be negative, $n = 5$."
+      ],
+      "finalAnswer": "<p>$n(P) = 5$</p>",
+      "boardTip": "Explicitly state why $n = -4$ is rejected (number of elements must be non-negative).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 27, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q064",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m01-t05"],
+      "question": "<p>Consider the Venn diagram of the universal set $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13\\}$. Write sets $A$ and $B$ in roster form.</p>",
+      "steps": [
+        "Read all elements inside circle $A$ (both $A - B$ and $A \\cap B$): $6, 10$ and $3, 4$, so $A = \\{3, 4, 6, 10\\}$.",
+        "Read all elements inside circle $B$ (both $A \\cap B$ and $B - A$): $3, 4$ and $2, 5, 11$, so $B = \\{2, 3, 4, 5, 11\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{3, 4, 6, 10\\}$, $B = \\{2, 3, 4, 5, 11\\}$</p>",
+      "boardTip": "Do not forget to include the overlap elements ($3$ and $4$) in BOTH $A$ and $B$.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-m01-march2018-q28.svg",
+          "placement": "question",
+          "alt": "Venn diagram of universal set U = {1..13} showing A = {3, 4, 6, 10}, B = {2, 3, 4, 5, 11}, overlap A intersect B = {3, 4}, and remaining elements {1, 7, 8, 9, 12, 13} outside A union B.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 28, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q065",
+      "marks": "2",
+      "examTags": ["March 2018"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Using the given Venn diagram of $U = \\{1, 2, 3, \\dots, 13\\}$, verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "From the diagram, $A = \\{3, 4, 6, 10\\}$ and $B = \\{2, 3, 4, 5, 11\\}$, so $A \\cup B = \\{2, 3, 4, 5, 6, 10, 11\\}$ and $\\text{LHS} = (A \\cup B)' = \\{1, 7, 8, 9, 12, 13\\}$.",
+        "Find $A' = \\{1, 2, 5, 7, 8, 9, 11, 12, 13\\}$ and $B' = \\{1, 6, 7, 8, 9, 10, 12, 13\\}$.",
+        "Intersect $A'$ and $B'$: $\\text{RHS} = A' \\cap B' = \\{1, 7, 8, 9, 12, 13\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 7, 8, 9, 12, 13\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Notice $(A \\cup B)'$ is simply the set of elements lying outside both circles in the Venn diagram.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-m01-march2018-q28.svg",
+          "placement": "question",
+          "alt": "Venn diagram of universal set U = {1..13} showing A = {3, 4, 6, 10}, B = {2, 3, 4, 5, 11}, overlap A intersect B = {3, 4}, and remaining elements {1, 7, 8, 9, 12, 13} outside A union B.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 28, "part": "b", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q066",
+      "marks": "1",
+      "examTags": ["March 2018"],
+      "topicIds": ["m01-t09"],
+      "question": "<p>From the given Venn diagram of $U = \\{1, 2, 3, \\dots, 13\\}$, find $n(A \\cap B)'$.</p>",
+      "steps": [
+        "From the diagram, $A \\cap B = \\{3, 4\\}$, so $n(A \\cap B) = 2$.",
+        "Using $n(U) = 13$, we get $n(A \\cap B)' = n(U) - n(A \\cap B) = 13 - 2 = 11$."
+      ],
+      "finalAnswer": "<p>$11$</p>",
+      "boardTip": "Subtracting $n(A \\cap B)$ from $n(U)$ is much faster and less error-prone than listing all $11$ elements of $(A \\cap B)'$.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-m01-march2018-q28.svg",
+          "placement": "question",
+          "alt": "Venn diagram of universal set U = {1..13} showing A = {3, 4, 6, 10}, B = {2, 3, 4, 5, 11}, overlap A intersect B = {3, 4}, and remaining elements {1, 7, 8, 9, 12, 13} outside A union B.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "march", "year": 2018, "number": 28, "part": "c", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q067",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m01-t09"],
+      "question": "<p>Let $A = \\{x : x \\in \\mathbb{N},\\ 1 \\le x \\le 5\\}$, $B = \\{2, 3, 6, 9\\}$ and $C = \\{1, 4, 5, 8, 9, 10\\}$. Find the number of elements of $A$.</p>",
+      "steps": [
+        "Write $A$ in roster form: $A = \\{1, 2, 3, 4, 5\\}$.",
+        "Count the elements: $n(A) = 5$."
+      ],
+      "finalAnswer": "<p>$n(A) = 5$</p>",
+      "boardTip": "Include both endpoints $1$ and $5$ because $1 \\le x \\le 5$ is inclusive.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2017, "number": 29, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q068",
+      "marks": "2",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m01-t10"],
+      "question": "<p>For $A = \\{1, 2, 3, 4, 5\\}$, $B = \\{2, 3, 6, 9\\}$ and $C = \\{1, 4, 5, 8, 9, 10\\}$, verify $A \\cap (B \\cup C) = (A \\cap B) \\cup (A \\cap C)$.</p>",
+      "steps": [
+        "Compute $B \\cup C = \\{1, 2, 3, 4, 5, 6, 8, 9, 10\\}$, so $\\text{LHS} = A \\cap (B \\cup C) = \\{1, 2, 3, 4, 5\\}$.",
+        "Compute $A \\cap B = \\{2, 3\\}$ and $A \\cap C = \\{1, 4, 5\\}$.",
+        "Take their union: $\\text{RHS} = (A \\cap B) \\cup (A \\cap C) = \\{2, 3\\} \\cup \\{1, 4, 5\\} = \\{1, 2, 3, 4, 5\\}$. Thus $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$A \\cap (B \\cup C) = \\{1, 2, 3, 4, 5\\} = (A \\cap B) \\cup (A \\cap C)$. Verified.</p>",
+      "boardTip": "This is the distributive law of intersection over union; compute both brackets carefully.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2017, "number": 29, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q069",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $U$ is the universal set and $A$ is any set then $U \\cap A = \\dots$</p><ul><li>i) $U$</li><li>ii) $A$</li><li>iii) $\\emptyset$</li><li>iv) $A'$</li></ul>",
+      "steps": [
+        "Every set $A$ is a subset of the universal set $U$ ($A \\subseteq U$).",
+        "Hence the elements common to $U$ and $A$ are precisely the elements of $A$: $U \\cap A = A$."
+      ],
+      "finalAnswer": "<p>ii) $A$</p>",
+      "boardTip": "Universal set acts as the identity for intersection ($U \\cap A = A$), just as $\\emptyset$ acts as the identity for union ($\\emptyset \\cup A = A$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2017, "number": 30, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q070",
+      "marks": "2",
+      "examTags": ["March 2017"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Consider the set $U = \\{a, b, c, d, e, f, g\\}$, $A = \\{b, c, d, e\\}$ and $B = \\{a, c, g\\}$. Find $A'$ and $B'$ and then verify that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find the complements: $A' = U - A = \\{a, f, g\\}$ and $B' = U - B = \\{b, d, e, f\\}$.",
+        "Find $A \\cup B = \\{a, b, c, d, e, g\\}$, so $\\text{LHS} = (A \\cup B)' = \\{f\\}$.",
+        "Intersect the complements: $\\text{RHS} = A' \\cap B' = \\{a, f, g\\} \\cap \\{b, d, e, f\\} = \\{f\\}$. Hence $(A \\cup B)' = A' \\cap B'$."
+      ],
+      "finalAnswer": "<p>$A' = \\{a, f, g\\}$, $B' = \\{b, d, e, f\\}$; $(A \\cup B)' = \\{f\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "There are three items asked ($A'$, $B'$, and verification) — write each one explicitly.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2017, "number": 30, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q071",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>If $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$, then write $A'$ and $B'$.</p>",
+      "steps": [
+        "Remove $A = \\{2, 4, 6, 8\\}$ from $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$ to get $A' = \\{1, 3, 5, 7\\}$.",
+        "Remove $B = \\{2, 4, 8\\}$ from $U$ to get $B' = \\{1, 3, 5, 6, 7\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{1, 3, 5, 7\\}$, $B' = \\{1, 3, 5, 6, 7\\}$</p>",
+      "boardTip": "Since $6 \\in A$ and $6 \\notin B$, $6$ belongs to $B'$ only.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2016, "number": 31, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q072",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$, prove that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find $A \\cup B = \\{2, 4, 6, 8\\}$, so $\\text{LHS} = (A \\cup B)' = \\{1, 3, 5, 7\\}$.",
+        "Using $A' = \\{1, 3, 5, 7\\}$ and $B' = \\{1, 3, 5, 6, 7\\}$, we obtain $\\text{RHS} = A' \\cap B' = \\{1, 3, 5, 7\\}$.",
+        "Hence $\\text{LHS} = \\text{RHS}$, proving $(A \\cup B)' = A' \\cap B'$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 3, 5, 7\\} = A' \\cap B'$. Proved.</p>",
+      "boardTip": "Write the intermediate union $A \\cup B$ clearly before taking the complement.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2016, "number": 31, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q073",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$, check whether $(A \\cap B)' = A' \\cup B'$.</p>",
+      "steps": [
+        "Compute $A \\cap B = \\{2, 4, 8\\}$, so $\\text{LHS} = (A \\cap B)' = U - \\{2, 4, 8\\} = \\{1, 3, 5, 6, 7\\}$.",
+        "Compute $\\text{RHS} = A' \\cup B' = \\{1, 3, 5, 7\\} \\cup \\{1, 3, 5, 6, 7\\} = \\{1, 3, 5, 6, 7\\}$.",
+        "Since $\\text{LHS} = \\text{RHS}$, yes, $(A \\cap B)' = A' \\cup B'$ holds."
+      ],
+      "finalAnswer": "<p>Yes, $(A \\cap B)' = \\{1, 3, 5, 6, 7\\} = A' \\cup B'$.</p>",
+      "boardTip": "Questions phrased “check whether” still expect you to compute both LHS and RHS and state a clear yes/no conclusion.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2016, "number": 31, "part": "c", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q074",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A$ is a subset of the set $B$, then $A \\cap B = \\dots$</p>",
+      "steps": [
+        "Since $A \\subseteq B$, every element of $A$ also belongs to $B$.",
+        "Therefore all elements of $A$ are common to both $A$ and $B$, so $A \\cap B = A$."
+      ],
+      "finalAnswer": "<p>$A$</p>",
+      "boardTip": "For $A \\subseteq B$: $A \\cap B = A$ (smaller set) and $A \\cup B = B$ (larger set).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2016, "number": 32, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q075",
+      "marks": "2",
+      "examTags": ["March 2016"],
+      "topicIds": ["m01-t05"],
+      "question": "<p>If $A$ is a subset of the set $B$, represent the set $A \\cap B$ by a Venn diagram.</p>",
+      "steps": [
+        "Since $A \\subseteq B$, draw circle $A$ completely inside circle $B$, enclosed inside the universal rectangle $U$.",
+        "Since $A \\cap B = A$, shade the entire inner circle $A$."
+      ],
+      "finalAnswer": "<p>Draw circle $A$ inside circle $B$ within $U$, and shade the inner circle $A$.</p>",
+      "boardTip": "Because the question specifies $A \\subseteq B$, draw nested circles ($A$ inside $B$) rather than partially overlapping circles.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-subset-a-intersect-b.svg",
+          "placement": "answer",
+          "alt": "Venn diagram of A subset B inside universal set U with inner circle A shaded, representing A intersect B = A.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "march", "year": 2016, "number": 32, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q076",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>$A = \\{x : x \\text{ is a prime number},\\ x \\le 6\\}$. Represent $A$ in roster form.</p>",
+      "steps": [
+        "Check integers up to $6$ for primality: $2, 3, 5$ are prime ($1, 4, 6$ are not).",
+        "Thus $A = \\{2, 3, 5\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{2, 3, 5\\}$</p>",
+      "boardTip": "Even though $x \\le 6$ allows $6$, $6$ is composite and is not included.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2015, "number": 33, "part": "i", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q077",
+      "marks": "2",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>For $A = \\{2, 3, 5\\}$, write the power set of $A$.</p>",
+      "steps": [
+        "The power set $P(A)$ is the set of all subsets of $A$. Since $n(A) = 3$, $P(A)$ contains $2^3 = 8$ elements.",
+        "List every subset inside outer braces: $P(A) = \\{\\emptyset,\\ \\{2\\},\\ \\{3\\},\\ \\{5\\},\\ \\{2, 3\\},\\ \\{2, 5\\},\\ \\{3, 5\\},\\ \\{2, 3, 5\\}\\}$."
+      ],
+      "finalAnswer": "<p>$P(A) = \\{\\emptyset,\\ \\{2\\},\\ \\{3\\},\\ \\{5\\},\\ \\{2, 3\\},\\ \\{2, 5\\},\\ \\{3, 5\\},\\ \\{2, 3, 5\\}\\}$</p>",
+      "boardTip": "Because the power set is a set of sets, remember the outer curly braces around the 8 subsets.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2015, "number": 33, "part": "ii", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q078",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\in W,\\ x < 5\\}$ and $B = \\{x : x \\text{ is a prime number less than } 5\\}$, with $U = \\{x : x \\text{ is an integer},\\ 0 \\le x \\le 6\\}$. Write $A$ and $B$ in roster form.</p>",
+      "steps": [
+        "Here $W = \\{0, 1, 2, 3, \\dots\\}$ denotes the set of whole numbers, so $A = \\{0, 1, 2, 3, 4\\}$.",
+        "The prime numbers less than $5$ are $2$ and $3$, so $B = \\{2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{0, 1, 2, 3, 4\\}$, $B = \\{2, 3\\}$</p>",
+      "boardTip": "Watch the symbol $W$ (whole numbers, starting at $0$) vs $\\mathbb{N}$ (natural numbers, starting at $1$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2015, "number": 34, "part": "a", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q079",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>For $A = \\{0, 1, 2, 3, 4\\}$ and $B = \\{2, 3\\}$, find $(A - B) \\cup (B - A)$.</p>",
+      "steps": [
+        "Find $A - B = \\{0, 1, 2, 3, 4\\} - \\{2, 3\\} = \\{0, 1, 4\\}$.",
+        "Find $B - A = \\{2, 3\\} - \\{0, 1, 2, 3, 4\\} = \\emptyset$.",
+        "Take their union: $(A - B) \\cup (B - A) = \\{0, 1, 4\\} \\cup \\emptyset = \\{0, 1, 4\\}$."
+      ],
+      "finalAnswer": "<p>$(A - B) \\cup (B - A) = \\{0, 1, 4\\}$</p>",
+      "boardTip": "$(A - B) \\cup (B - A)$ is the symmetric difference $A \\Delta B$; write $B - A = \\emptyset$ explicitly before taking the union.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2015, "number": 34, "part": "b", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q080",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{0, 1, 2, 3, 4, 5, 6\\}$, $A = \\{0, 1, 2, 3, 4\\}$ and $B = \\{2, 3\\}$, verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Compute $A \\cup B = \\{0, 1, 2, 3, 4\\}$, so $\\text{LHS} = (A \\cup B)' = U - \\{0, 1, 2, 3, 4\\} = \\{5, 6\\}$.",
+        "Find the complements in $U$: $A' = \\{5, 6\\}$ and $B' = \\{0, 1, 4, 5, 6\\}$.",
+        "Intersect them: $\\text{RHS} = A' \\cap B' = \\{5, 6\\}$. Hence $(A \\cup B)' = A' \\cap B'$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{5, 6\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Remember $U = \\{0, 1, 2, 3, 4, 5, 6\\}$ includes $0$, so $0 \\in B'$ and $0 \\in A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2015, "number": 34, "part": "c", "page": 6, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q081",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m01-t02"],
+      "question": "<p>If two sets $A$ and $B$ are disjoint, which one among the following is true?</p><ul><li>i) $A \\cup B = A$</li><li>ii) $A \\cup B = B$</li><li>iii) $A \\cap B = B$</li><li>iv) $A \\cap B = \\emptyset$</li></ul>",
+      "steps": [
+        "By definition, two sets are disjoint when they have no elements in common.",
+        "Therefore their intersection is the empty set: $A \\cap B = \\emptyset$."
+      ],
+      "finalAnswer": "<p>iv) $A \\cap B = \\emptyset$</p>",
+      "boardTip": "Disjoint $\\iff A \\cap B = \\emptyset$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2014, "number": 35, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q082",
+      "marks": "1",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Find the solution set of the equation $x^2 + x - 2 = 0$ in roster form.</p>",
+      "steps": [
+        "Factorise the quadratic: $x^2 + x - 2 = (x + 2)(x - 1) = 0$.",
+        "The roots are $x = -2$ and $x = 1$, so the solution set is $\\{-2, 1\\}$."
+      ],
+      "finalAnswer": "<p>$\\{-2, 1\\}$</p>",
+      "boardTip": "Check both roots by substitution: $(-2)^2 + (-2) - 2 = 0$ and $1^2 + 1 - 2 = 0$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2014, "number": 35, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q083",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>Consider the sets $A = \\{2, 3, 5, 7\\}$ and $B = \\{1, 2, 3, 4, 6, 12\\}$. Find $A \\cap B$.</p>",
+      "steps": [
+        "Compare the elements of $A = \\{2, 3, 5, 7\\}$ and $B = \\{1, 2, 3, 4, 6, 12\\}$.",
+        "Only $2$ and $3$ appear in both sets, so $A \\cap B = \\{2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cap B = \\{2, 3\\}$</p>",
+      "boardTip": "Scan each element of the smaller set $A$ against $B$ so nothing is missed.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2014, "number": 36, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q084",
+      "marks": "3",
+      "examTags": ["March 2014"],
+      "topicIds": ["m01-t10"],
+      "question": "<p>For $A = \\{2, 3, 5, 7\\}$ and $B = \\{1, 2, 3, 4, 6, 12\\}$, find $A - B$, $B - A$ and hence show that $(A \\cap B) \\cup (A - B) \\cup (B - A) = A \\cup B$.</p>",
+      "steps": [
+        "Compute the differences: $A - B = \\{5, 7\\}$ and $B - A = \\{1, 4, 6, 12\\}$.",
+        "Using $A \\cap B = \\{2, 3\\}$, take the union of the three disjoint parts: $\\text{LHS} = \\{2, 3\\} \\cup \\{5, 7\\} \\cup \\{1, 4, 6, 12\\} = \\{1, 2, 3, 4, 5, 6, 7, 12\\}$.",
+        "Compute $\\text{RHS} = A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 12\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$A - B = \\{5, 7\\}$, $B - A = \\{1, 4, 6, 12\\}$; $(A \\cap B) \\cup (A - B) \\cup (B - A) = \\{1, 2, 3, 4, 5, 6, 7, 12\\} = A \\cup B$.</p>",
+      "boardTip": "Notice that $(A \\cap B)$, $(A - B)$, and $(B - A)$ partition $A \\cup B$ into three disjoint regions.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2014, "number": 36, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q085",
+      "marks": "1",
+      "examTags": ["March 2014"],
+      "topicIds": ["m01-t04"],
+      "question": "<p>For $A = \\{2, 3, 5, 7\\}$ and $B = \\{1, 2, 3, 4, 6, 12\\}$, write the power set of $A \\cap B$.</p>",
+      "steps": [
+        "Since $A \\cap B = \\{2, 3\\}$ has $2$ elements, its power set has $2^2 = 4$ subsets.",
+        "List all subsets inside outer braces: $P(A \\cap B) = \\{\\emptyset, \\{2\\}, \\{3\\}, \\{2, 3\\}\\}$."
+      ],
+      "finalAnswer": "<p>$P(A \\cap B) = \\{\\emptyset,\\ \\{2\\},\\ \\{3\\},\\ \\{2, 3\\}\\}$</p>",
+      "boardTip": "Do not omit the outer braces when writing a power set.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2014, "number": 36, "part": "c", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q086",
+      "marks": "1",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A$ and $B$ are two sets such that $A \\subset B$, then $A \\cup B$ is ……….</p>",
+      "steps": [
+        "Since $A \\subset B$, every element of $A$ already belongs to $B$.",
+        "Combining $A$ and $B$ yields $B$: $A \\cup B = B$."
+      ],
+      "finalAnswer": "<p>$B$</p>",
+      "boardTip": "Draw a quick nested Venn diagram mentally to confirm $A \\cup B = B$ when $A \\subset B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2013, "number": 37, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q087",
+      "marks": "2",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m01-t05"],
+      "question": "<p>If $A$ and $B$ are two sets such that $A \\subset B$, draw the Venn diagram of $B - A$.</p>",
+      "steps": [
+        "Since $A \\subset B$, draw circle $A$ completely inside circle $B$, inside the universal set rectangle $U$.",
+        "Shade the region inside $B$ that lies outside $A$ (the outer ring), which represents $B - A$."
+      ],
+      "finalAnswer": "<p>Draw circle $A$ inside circle $B$ within $U$, and shade the outer ring between $A$ and $B$.</p>",
+      "boardTip": "Label all three boundaries ($U$, $B$, and inner circle $A$) cleanly on your Venn diagram.",
+      "figures": [
+        {
+          "src": "assets/maths/venn-subset-b-minus-a.svg",
+          "placement": "answer",
+          "alt": "Venn diagram of A subset B inside universal set U with the outer ring B minus A shaded.",
+          "caption": "Diagram by PYQ Lab"
+        }
+      ],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2013, "number": 37, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q088",
+      "marks": "1",
+      "examTags": ["March 2013"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$, $A = \\{1, 2, 4, 7\\}$ and $B = \\{1, 3, 5, 7\\}$. Find $A \\cup B$.</p>",
+      "steps": [
+        "Combine all elements from $A = \\{1, 2, 4, 7\\}$ and $B = \\{1, 3, 5, 7\\}$.",
+        "Writing shared elements ($1$ and $7$) once gives $A \\cup B = \\{1, 2, 3, 4, 5, 7\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cup B = \\{1, 2, 3, 4, 5, 7\\}$</p>",
+      "boardTip": "Check that $n(A \\cup B) = 4 + 4 - 2 = 6$ elements.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2013, "number": 38, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q089",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8, 9\\}$, $A = \\{1, 2, 4, 7\\}$ and $B = \\{1, 3, 5, 7\\}$. Find $A'$, $B'$ and hence show that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find the complements in $U$: $A' = \\{3, 5, 6, 8, 9\\}$ and $B' = \\{2, 4, 6, 8, 9\\}$.",
+        "From $A \\cup B = \\{1, 2, 3, 4, 5, 7\\}$, compute $\\text{LHS} = (A \\cup B)' = \\{6, 8, 9\\}$.",
+        "Compute $\\text{RHS} = A' \\cap B' = \\{6, 8, 9\\}$. Since $\\text{LHS} = \\text{RHS}$, the identity holds."
+      ],
+      "finalAnswer": "<p>$A' = \\{3, 5, 6, 8, 9\\}$, $B' = \\{2, 4, 6, 8, 9\\}$; $(A \\cup B)' = \\{6, 8, 9\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Make sure to state $A'$ and $B'$ explicitly before intersecting them for the RHS.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2013, "number": 38, "part": "b", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q090",
+      "marks": "3",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>$U = \\{1, 2, 3, 4, 5, 6, 7\\}$, $A = \\{1, 4, 6, 7\\}$ and $B = \\{1, 2, 3\\}$. Find $A'$, $B'$, $A' \\cap B'$, $A \\cup B$. Hence show that $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Find $A' = U - A = \\{2, 3, 5\\}$ and $B' = U - B = \\{4, 5, 6, 7\\}$.",
+        "Compute $A' \\cap B' = \\{5\\}$ and $A \\cup B = \\{1, 2, 3, 4, 6, 7\\}$.",
+        "Take the complement of $A \\cup B$: $(A \\cup B)' = U - \\{1, 2, 3, 4, 6, 7\\} = \\{5\\}$. Thus $(A \\cup B)' = A' \\cap B'$."
+      ],
+      "finalAnswer": "<p>$A' = \\{2, 3, 5\\}$, $B' = \\{4, 5, 6, 7\\}$, $A' \\cap B' = \\{5\\}$, $A \\cup B = \\{1, 2, 3, 4, 6, 7\\}$, and $(A \\cup B)' = \\{5\\} = A' \\cap B'$.</p>",
+      "boardTip": "Answer every sub-expression requested ($A'$, $B'$, $A' \\cap B'$, $A \\cup B$, and $(A \\cup B)'$) clearly for full 3 marks.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2012, "number": 39, "part": "ii", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q091",
+      "marks": "1",
+      "examTags": ["Improvement 2012"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A$ and $B$ are two sets such that $A \\subset B$, then what is $A \\cap B$?</p>",
+      "steps": [
+        "Because $A \\subset B$, every element of $A$ also lies in $B$.",
+        "Therefore the intersection of $A$ and $B$ is $A$."
+      ],
+      "finalAnswer": "<p>$A$</p>",
+      "boardTip": "Keep the pair straight: $A \\subset B \\implies A \\cap B = A$ and $A \\cup B = B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2012, "number": 39, "part": "iii", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q092",
+      "marks": "1",
+      "examTags": ["March 2012"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\text{ is an integer},\\ \\frac{1}{2} < x < \\frac{7}{2}\\}$, $B = \\{2, 3, 4\\}$. Write $A$ in the roster form.</p>",
+      "steps": [
+        "Express the bounds as decimals: $0.5 < x < 3.5$.",
+        "The integers lying strictly between $0.5$ and $3.5$ are $1, 2, 3$, so $A = \\{1, 2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{1, 2, 3\\}$</p>",
+      "boardTip": "Convert fractional bounds to decimals ($\\frac{1}{2} = 0.5$, $\\frac{7}{2} = 3.5$) so you never miscount the endpoint integers.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2012, "number": 40, "part": "a", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q093",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["m01-t10"],
+      "question": "<p>For $A = \\{1, 2, 3\\}$ and $B = \\{2, 3, 4\\}$, verify that $(A - B) \\cup (A \\cap B) = A$.</p>",
+      "steps": [
+        "Compute $A - B = \\{1, 2, 3\\} - \\{2, 3, 4\\} = \\{1\\}$.",
+        "Compute $A \\cap B = \\{1, 2, 3\\} \\cap \\{2, 3, 4\\} = \\{2, 3\\}$.",
+        "Take their union: $(A - B) \\cup (A \\cap B) = \\{1\\} \\cup \\{2, 3\\} = \\{1, 2, 3\\} = A$. Verified."
+      ],
+      "finalAnswer": "<p>$(A - B) \\cup (A \\cap B) = \\{1, 2, 3\\} = A$. Verified.</p>",
+      "boardTip": "Every set $A$ partitions cleanly into $A - B$ and $A \\cap B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2012, "number": 40, "part": "c", "page": 7, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q094",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $U = \\{x : x \\text{ is an integer},\\ -4 < x < 4\\}$ be the universal set. $A = \\{x : x \\text{ is an integer},\\ 0 \\le x \\le 3\\}$ and $B = \\{x : x \\text{ is an integer},\\ -3 < x < 1\\}$ are subsets of $U$. Write $A$ and $B$ in the roster form.</p>",
+      "steps": [
+        "For $A$, the inequality $0 \\le x \\le 3$ includes both $0$ and $3$, giving $A = \\{0, 1, 2, 3\\}$.",
+        "For $B$, the strict inequality $-3 < x < 1$ excludes $-3$ and $1$, giving $B = \\{-2, -1, 0\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{0, 1, 2, 3\\}$, $B = \\{-2, -1, 0\\}$</p>",
+      "boardTip": "Be careful with strict ($<$) vs non-strict ($\\le$) signs on negative integers; $-3 < x < 1$ starts at $-2$ and ends at $0$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2011, "number": 41, "part": "a", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q095",
+      "marks": "2",
+      "examTags": ["Improvement 2011"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{-3, -2, -1, 0, 1, 2, 3\\}$, $A = \\{0, 1, 2, 3\\}$ and $B = \\{-2, -1, 0\\}$, verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "Compute $A \\cup B = \\{-2, -1, 0, 1, 2, 3\\}$, so $\\text{LHS} = (A \\cup B)' = U - (A \\cup B) = \\{-3\\}$.",
+        "Compute $A' = U - A = \\{-3, -2, -1\\}$ and $B' = U - B = \\{-3, 1, 2, 3\\}$.",
+        "Compute $\\text{RHS} = A' \\cap B' = \\{-3\\}$. Since $\\text{LHS} = \\text{RHS}$, the identity holds."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{-3\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "Write $U = \\{-3, -2, -1, 0, 1, 2, 3\\}$ in roster form first so you don't miss $-3$ when taking complements.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2011, "number": 41, "part": "b", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q096",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Consider the sets $A$ and $B$ given by $A = \\{x : x \\text{ is a prime number } < 10\\}$ and $B = \\{x : x \\text{ is a natural number which divides } 12\\}$. Write $A$ and $B$ in the roster form.</p>",
+      "steps": [
+        "The prime numbers less than $10$ are $A = \\{2, 3, 5, 7\\}$.",
+        "The positive divisors of $12$ are $B = \\{1, 2, 3, 4, 6, 12\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{2, 3, 5, 7\\}$, $B = \\{1, 2, 3, 4, 6, 12\\}$</p>",
+      "boardTip": "List divisor pairs of $12$ ($1\\times 12$, $2\\times 6$, $3\\times 4$) so you don't drop $1$, $4$, or $12$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2011, "number": 42, "part": "a", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q097",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>For $A = \\{2, 3, 5, 7\\}$ and $B = \\{1, 2, 3, 4, 6, 12\\}$, find $A \\cup B$ and $B - A$.</p>",
+      "steps": [
+        "Take the union of $A$ and $B$: $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 12\\}$.",
+        "Remove the elements of $A$ ($2, 3, 5, 7$) from $B$ ($1, 2, 3, 4, 6, 12$): $B - A = \\{1, 4, 6, 12\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 12\\}$, $B - A = \\{1, 4, 6, 12\\}$</p>",
+      "boardTip": "Watch the order of subtraction: $B - A$ keeps elements in $B$ not in $A$, NOT elements in $A$ not in $B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2011, "number": 42, "part": "b", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q098",
+      "marks": "1",
+      "examTags": ["March 2011"],
+      "topicIds": ["m01-t10"],
+      "question": "<p>For $A = \\{2, 3, 5, 7\\}$ and $B = \\{1, 2, 3, 4, 6, 12\\}$, verify that $(A \\cup B) - A = B - A$.</p>",
+      "steps": [
+        "Using $A \\cup B = \\{1, 2, 3, 4, 5, 6, 7, 12\\}$, remove the elements of $A = \\{2, 3, 5, 7\\}$: $(A \\cup B) - A = \\{1, 4, 6, 12\\}$.",
+        "From part (b), $B - A = \\{1, 4, 6, 12\\}$. Hence $(A \\cup B) - A = B - A$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B) - A = \\{1, 4, 6, 12\\} = B - A$. Verified.</p>",
+      "boardTip": "Removing $A$ from $A \\cup B$ always leaves only the elements of $B$ that were not in $A$, i.e. $B - A$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2011, "number": 42, "part": "c", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q099",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m01-t02"],
+      "question": "<p>Which among the following is a finite set?</p><ul><li>a) $\\{x : x \\text{ is an integer less than } 1\\}$</li><li>b) $\\{x : x \\text{ is an integer, which is divisible by } 7\\}$</li><li>c) $\\{x : x \\text{ is a prime number less than } 9^{10}\\}$</li><li>d) $\\{x : x \\in \\mathbb{R} \\cap \\mathbb{Q};\\ \\mathbb{R},\\text{ set of real numbers};\\ \\mathbb{Q},\\text{ set of rational numbers}\\}$</li></ul>",
+      "steps": [
+        "Sets a), b), and d) have infinitely many elements ($0, -1, -2, \\dots$; multiples of $7$; and $\\mathbb{R} \\cap \\mathbb{Q} = \\mathbb{Q}$).",
+        "In c), every prime number is $\\ge 2$, and there are only finitely many integers between $2$ and $9^{10}$, so it is a finite set."
+      ],
+      "finalAnswer": "<p>c) $\\{x : x \\text{ is a prime number less than } 9^{10}\\}$</p>",
+      "boardTip": "Even though $9^{10}$ is huge, it is a fixed finite upper bound and primes are $\\ge 2$, so the set is finite.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2010, "number": 43, "part": "", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q100",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A = \\{1\\}$, $B = \\{\\{1\\}, 2\\}$, $C = \\{\\{1\\}, 3\\}$ and $U = \\{\\{1\\}, \\{2\\}, \\{3\\}, 1, 2, 3\\}$, then find $A \\cap B$.</p>",
+      "steps": [
+        "The sole element of $A$ is the number $1$, whereas the elements of $B$ are the set $\\{1\\}$ and the number $2$.",
+        "Since $1 \\neq \\{1\\}$, $A$ and $B$ have no common elements, so $A \\cap B = \\emptyset$."
+      ],
+      "finalAnswer": "<p>$A \\cap B = \\emptyset$</p>",
+      "boardTip": "Carefully distinguish an element $1$ from a singleton set $\\{1\\}$ as an element: $1 \\in A$ and $\\{1\\} \\in B$, so $A \\cap B = \\emptyset$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2010, "number": 44, "part": "a", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q101",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>If $A = \\{1\\}$, $B = \\{\\{1\\}, 2\\}$, $C = \\{\\{1\\}, 3\\}$ and $U = \\{\\{1\\}, \\{2\\}, \\{3\\}, 1, 2, 3\\}$, then find $B \\cap C$.</p>",
+      "steps": [
+        "Compare the elements of $B = \\{\\{1\\}, 2\\}$ and $C = \\{\\{1\\}, 3\\}$.",
+        "Both contain the object $\\{1\\}$, so $B \\cap C = \\{\\{1\\}\\}$."
+      ],
+      "finalAnswer": "<p>$B \\cap C = \\{\\{1\\}\\}$</p>",
+      "boardTip": "Remember the outer braces: the intersection is a set containing the common element $\\{1\\}$, namely $\\{\\{1\\}\\}$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2010, "number": 44, "part": "b", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q102",
+      "marks": "2",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m01-t09"],
+      "question": "<p>If $A = \\{1\\}$, $B = \\{\\{1\\}, 2\\}$, $C = \\{\\{1\\}, 3\\}$ and $U = \\{\\{1\\}, \\{2\\}, \\{3\\}, 1, 2, 3\\}$, then find $n[(A \\cap B)' \\cup (B \\cap C)']$.</p>",
+      "steps": [
+        "From part (a), $A \\cap B = \\emptyset$, so $(A \\cap B)' = U$.",
+        "From part (b), $B \\cap C = \\{\\{1\\}\\}$, so $(B \\cap C)' = \\{\\{2\\}, \\{3\\}, 1, 2, 3\\}$.",
+        "Therefore $(A \\cap B)' \\cup (B \\cap C)' = U \\cup (B \\cap C)' = U$, which has $n(U) = 6$ elements."
+      ],
+      "finalAnswer": "<p>$6$</p>",
+      "boardTip": "Count the distinct objects in $U = \\{\\{1\\}, \\{2\\}, \\{3\\}, 1, 2, 3\\}$: there are $6$, not $3$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2010, "number": 44, "part": "c", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q103",
+      "marks": "3",
+      "examTags": ["March 2010"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Consider $A = \\{x : x \\text{ is a natural number},\\ 2 \\le x \\le 6\\}$, $B = \\{x : x \\text{ is a prime number},\\ x \\le 7\\}$, $C = \\{x : x^2 - 5x + 6 = 0\\}$. Write $A, B, C$ in the roster form.</p>",
+      "steps": [
+        "For $A$, the natural numbers with $2 \\le x \\le 6$ are $A = \\{2, 3, 4, 5, 6\\}$.",
+        "For $B$, the prime numbers $\\le 7$ are $B = \\{2, 3, 5, 7\\}$.",
+        "For $C$, factorise $x^2 - 5x + 6 = (x - 2)(x - 3) = 0 \\implies x = 2, 3$, so $C = \\{2, 3\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{2, 3, 4, 5, 6\\}$, $B = \\{2, 3, 5, 7\\}$, $C = \\{2, 3\\}$</p>",
+      "boardTip": "Check $x^2 - 5x + 6 = 0$ carefully: the sum of roots is $+5$ and product is $+6$, giving $2$ and $3$ (not $-2$ and $3$).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2010, "number": 45, "part": "a", "page": 8, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q104",
+      "marks": "2",
+      "examTags": ["March 2010"],
+      "topicIds": ["m01-t10"],
+      "question": "<p>For $A = \\{2, 3, 4, 5, 6\\}$, $B = \\{2, 3, 5, 7\\}$ and $C = \\{2, 3\\}$, verify that $(A \\cup B) \\cup C = A \\cup (B \\cup C)$.</p>",
+      "steps": [
+        "Compute $A \\cup B = \\{2, 3, 4, 5, 6, 7\\}$, so $\\text{LHS} = (A \\cup B) \\cup C = \\{2, 3, 4, 5, 6, 7\\}$.",
+        "Compute $B \\cup C = \\{2, 3, 5, 7\\}$, so $\\text{RHS} = A \\cup (B \\cup C) = \\{2, 3, 4, 5, 6, 7\\}$.",
+        "Since $\\text{LHS} = \\text{RHS}$, the associative law of union is verified."
+      ],
+      "finalAnswer": "<p>$(A \\cup B) \\cup C = \\{2, 3, 4, 5, 6, 7\\} = A \\cup (B \\cup C)$. Verified.</p>",
+      "boardTip": "Show the intermediate union inside the brackets on each side ($A \\cup B$ on LHS, $B \\cup C$ on RHS).",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2010, "number": 45, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q105",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m01-t01"],
+      "question": "<p>Let $A = \\{x : x \\in \\mathbb{R},\\ x^2 - 5x + 6 = 0\\}$ and $B = \\{x : x \\in \\mathbb{R},\\ x^2 = 9\\}$. Write $A$ and $B$ in roster form.</p>",
+      "steps": [
+        "Solve $x^2 - 5x + 6 = (x - 2)(x - 3) = 0 \\implies x = 2, 3$, so $A = \\{2, 3\\}$.",
+        "Solve $x^2 = 9$ over $\\mathbb{R}$: $x = \\pm 3$, so $B = \\{-3, 3\\}$."
+      ],
+      "finalAnswer": "<p>$A = \\{2, 3\\}$, $B = \\{-3, 3\\}$</p>",
+      "boardTip": "Since $x \\in \\mathbb{R}$, $x^2 = 9$ has TWO solutions: $+3$ and $-3$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2009, "number": 46, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q106",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>For $A = \\{2, 3\\}$ and $B = \\{-3, 3\\}$, find $A \\cup B$ and $A \\cap B$.</p>",
+      "steps": [
+        "Take all elements in either $A$ or $B$: $A \\cup B = \\{-3, 2, 3\\}$.",
+        "Take the common element in both $A$ and $B$: $A \\cap B = \\{3\\}$."
+      ],
+      "finalAnswer": "<p>$A \\cup B = \\{-3, 2, 3\\}$, $A \\cap B = \\{3\\}$</p>",
+      "boardTip": "Do not confuse $3$ and $-3$; only $+3$ is common to $A$ and $B$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2009, "number": 46, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q107",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>For $A = \\{2, 3\\}$ and $B = \\{-3, 3\\}$, find $A - B$, $B - A$ and verify that $(A - B) \\cup (B - A) = (A \\cup B) - (A \\cap B)$.</p>",
+      "steps": [
+        "Compute $A - B = \\{2\\}$ and $B - A = \\{-3\\}$.",
+        "Compute $\\text{LHS} = (A - B) \\cup (B - A) = \\{-3, 2\\}$.",
+        "Using $A \\cup B = \\{-3, 2, 3\\}$ and $A \\cap B = \\{3\\}$, compute $\\text{RHS} = (A \\cup B) - (A \\cap B) = \\{-3, 2\\}$. Hence $\\text{LHS} = \\text{RHS}$."
+      ],
+      "finalAnswer": "<p>$A - B = \\{2\\}$, $B - A = \\{-3\\}$; $(A - B) \\cup (B - A) = \\{-3, 2\\} = (A \\cup B) - (A \\cap B)$. Verified.</p>",
+      "boardTip": "This identity expresses the symmetric difference $A \\Delta B$ in two equivalent ways.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "improvement", "year": 2009, "number": 46, "part": "c", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q108",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>Let $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$. Find $A'$ and $B'$.</p>",
+      "steps": [
+        "Compute $A' = U - A = \\{1, 3, 5, 7\\}$.",
+        "Compute $B' = U - B = \\{1, 3, 5, 6, 7\\}$."
+      ],
+      "finalAnswer": "<p>$A' = \\{1, 3, 5, 7\\}$, $B' = \\{1, 3, 5, 6, 7\\}$</p>",
+      "boardTip": "Check that $n(A) + n(A') = 4 + 4 = 8$ and $n(B) + n(B') = 3 + 5 = 8$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2009, "number": 47, "part": "a", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q109",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$, also find $(A \\cup B)'$.</p>",
+      "steps": [
+        "First find $A \\cup B = \\{2, 4, 6, 8\\}$.",
+        "Subtract from $U$: $(A \\cup B)' = U - \\{2, 4, 6, 8\\} = \\{1, 3, 5, 7\\}$."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 3, 5, 7\\}$</p>",
+      "boardTip": "State $A \\cup B$ before taking its complement.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2009, "number": 47, "part": "b", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q110",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m01-t08"],
+      "question": "<p>For $U = \\{1, 2, 3, 4, 5, 6, 7, 8\\}$, $A = \\{2, 4, 6, 8\\}$ and $B = \\{2, 4, 8\\}$, verify $(A \\cup B)' = A' \\cap B'$.</p>",
+      "steps": [
+        "From part (b), $\\text{LHS} = (A \\cup B)' = \\{1, 3, 5, 7\\}$.",
+        "From part (a), $\\text{RHS} = A' \\cap B' = \\{1, 3, 5, 7\\} \\cap \\{1, 3, 5, 6, 7\\} = \\{1, 3, 5, 7\\}$.",
+        "Since $\\text{LHS} = \\text{RHS}$, De Morgan's law is verified."
+      ],
+      "finalAnswer": "<p>$(A \\cup B)' = \\{1, 3, 5, 7\\} = A' \\cap B'$. Verified.</p>",
+      "boardTip": "This is the most frequently repeated 2–3 mark question in Chapter 1 — verify both sides clearly.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2009, "number": 47, "part": "c", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q111",
+      "marks": "2",
+      "examTags": ["March 2008"],
+      "topicIds": ["m01-t07"],
+      "question": "<p>If $X = \\{a, b, c, d\\}$ and $Y = \\{f, b, d, g\\}$, then find $X - Y$ and $X \\cap Y$.</p>",
+      "steps": [
+        "For $X - Y$, take the elements of $X$ that are not in $Y$: removing $b$ and $d$ leaves $X - Y = \\{a, c\\}$.",
+        "For $X \\cap Y$, take the elements common to both $X$ and $Y$: $X \\cap Y = \\{b, d\\}$."
+      ],
+      "finalAnswer": "<p>$X - Y = \\{a, c\\}$, $X \\cap Y = \\{b, d\\}$</p>",
+      "boardTip": "Notice that $(X - Y)$ and $(X \\cap Y)$ are disjoint and together reconstruct $X = \\{a, c\\} \\cup \\{b, d\\}$.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2008, "number": 48, "part": "i", "page": 9, "keyStatus": "key"}
+    },
+    {
+      "id": "m01-q112",
+      "marks": "2",
+      "examTags": ["March 2008"],
+      "topicIds": ["m01-t06"],
+      "question": "<p>State whether the following is True or False: If $A \\subset B$ then $A \\cup B = B$.</p>",
+      "steps": [
+        "If $A \\subset B$, every element $x \\in A$ also satisfies $x \\in B$.",
+        "Hence $x \\in A \\cup B \\iff x \\in A \\text{ or } x \\in B \\iff x \\in B$, so $A \\cup B = B$ is always true."
+      ],
+      "finalAnswer": "<p>True</p>",
+      "boardTip": "State “True” clearly first, then give the 1-line justification if the question carries 2 marks.",
+      "figures": [],
+      "source": {"chapter": 1, "kind": "march", "year": 2008, "number": 48, "part": "ii", "page": 9, "keyStatus": "key"}
+    }
+  ]
+}

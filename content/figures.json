@@ -1,0 +1,2621 @@
+[
+  {
+    "id": "ch02-q07-x-t",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 8,
+    "xref": 60,
+    "out": "assets/figures/ch02-q07-x-t.png",
+    "src": "assets/figures/ch02-q07-x-t.png",
+    "placement": "question",
+    "preserveExisting": true,
+    "alt": "Position-time graph rising linearly from 0 to 6 m at t = 3 s and falling linearly back to 0 at t = 5 s.",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch02-q07-v-t",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 8,
+    "xref": 61,
+    "out": "assets/figures/ch02-q07-v-t.png",
+    "src": "assets/figures/ch02-q07-v-t.png",
+    "placement": "answer",
+    "preserveExisting": true,
+    "alt": "Velocity-time graph showing +2 m/s from t = 0 to 3 s and -3 m/s from t = 3 to 5 s.",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch02-q19-graphs",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 10,
+    "xrefs": [
+      68,
+      69,
+      70
+    ],
+    "gap": 14,
+    "out": "assets/figures/ch02-q19-graphs.png",
+    "src": "assets/figures/ch02-q19-graphs.png",
+    "placement": "answer",
+    "preserveExisting": true,
+    "alt": "Three graphs for a freely falling body: downward-opening parabola of position -x vs time, straight line of velocity -v vs time, and horizontal line at -9.8 m/s^2 for acceleration vs time.",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch10-q02-cooling",
+    "chapter": 10,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 43,
+    "xref": 180,
+    "out": "assets/figures/ch10-q02-cooling.png",
+    "src": "assets/figures/ch10-q02-cooling.png",
+    "placement": "answer",
+    "preserveExisting": true,
+    "alt": "Cooling curve plotting temperature difference ΔT (°C) against time (minutes), decaying steeply at first and flattening towards zero.",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch10-q06-modes",
+    "chapter": 10,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 43,
+    "xref": 181,
+    "out": "assets/figures/ch10-q06-modes.png",
+    "src": "assets/figures/ch10-q06-modes.png",
+    "placement": "question",
+    "preserveExisting": true,
+    "alt": "Diagram showing a hand holding a metal rod over a fire: arrow A indicates heat flowing along the rod (conduction) and arrows B show hot air rising above the fire (convection).",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch13-q06-velocity",
+    "chapter": 13,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 52,
+    "xref": 225,
+    "out": "assets/figures/ch13-q06-velocity.png",
+    "src": "assets/figures/ch13-q06-velocity.png",
+    "placement": "answer",
+    "preserveExisting": true,
+    "alt": "Velocity-time graph for simple harmonic motion oscillating sinusoidally between +ωA and -ωA.",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch13-q07-pendulum",
+    "chapter": 13,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 51,
+    "xref": 222,
+    "out": "assets/figures/ch13-q07-pendulum.png",
+    "src": "assets/figures/ch13-q07-pendulum.png",
+    "placement": "answer",
+    "preserveExisting": true,
+    "alt": "Free-body diagram of a simple pendulum of length L and mass m displaced by angle θ, showing tension T and weight mg resolved into mg cos θ and mg sin θ.",
+    "caption": "Source: HSSLive (APT Kozhikode)"
+  },
+  {
+    "id": "ch01-imp2016-q12-parallax",
+    "chapter": 1,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 5,
+    "xref": 1203,
+    "out": "assets/figures/ch01-imp2016-q12-parallax.png",
+    "src": "assets/figures/ch01-imp2016-q12-parallax.png",
+    "placement": "question",
+    "alt": "Parallax triangle with planet S at apex, two Earth observation points A and B separated by baseline b, and distance D along sides SA and SB.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2016 / March 2017",
+    "sourceQuestion": "Aneesh G Ch02 Q12(a)",
+    "smask": 1324
+  },
+  {
+    "id": "ch02-march2021-q37-vt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 12,
+    "xref": 129,
+    "out": "assets/figures/ch02-march2021-q37-vt.png",
+    "src": "assets/figures/ch02-march2021-q37-vt.png",
+    "placement": "question",
+    "alt": "Velocity-time graph for uniformly accelerated motion from initial velocity v0 at A to final velocity v at B over time t, showing rectangle OACD and triangle ABC of height (v - v0).",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q37",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 6,
+        "xref": 53
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2022-q08-xt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2022_qp.pdf",
+    "page": 4,
+    "xref": 93,
+    "out": "assets/figures/ch02-march2022-q08-xt.png",
+    "src": "assets/figures/ch02-march2022-q08-xt.png",
+    "placement": "question",
+    "alt": "Position-time graph rising linearly from 0 to 6 m at t = 3 s and returning linearly to 0 at t = 5 s.",
+    "caption": "Source: HSSLive (DHSE March 2022)",
+    "examTag": "March 2022",
+    "sourceQuestion": "March 2022 Q8",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 8,
+        "xref": 60
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+        "page": 5,
+        "xref": 80
+      }
+    ]
+  },
+  {
+    "id": "ch02-sep2021-q02-vt-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 6,
+    "xref": 52,
+    "out": "assets/figures/ch02-sep2021-q02-vt-ans.png",
+    "src": "assets/figures/ch02-sep2021-q02-vt-ans.png",
+    "placement": "answer",
+    "alt": "Velocity-time plot constructed from shuttle telemetry data for t = 2 s to 16 s showing positive velocity rising to 6 m/s at 6 s then dropping linearly through zero at 10 s to negative values.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "September 2021",
+    "sourceQuestion": "APT Kozhikode Ch02 Q2 Ans"
+  },
+  {
+    "id": "ch02-jan2022-q05-xt-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 7,
+    "xref": 56,
+    "out": "assets/figures/ch02-jan2022-q05-xt-ans.png",
+    "src": "assets/figures/ch02-jan2022-q05-xt-ans.png",
+    "placement": "answer",
+    "alt": "Two position-time graphs showing straight lines with positive slope for uniform positive velocity, starting from the origin or from a positive initial position.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "January 2022",
+    "sourceQuestion": "APT Kozhikode Ch02 Q5 Ans"
+  },
+  {
+    "id": "ch02-jan2022-q06-vt-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 7,
+    "xref": 57,
+    "out": "assets/figures/ch02-jan2022-q06-vt-ans.png",
+    "src": "assets/figures/ch02-jan2022-q06-vt-ans.png",
+    "placement": "answer",
+    "alt": "Velocity-time graph for uniform acceleration rising linearly from v0 to vt over time t, partitioned into a rectangle and triangle.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "January 2022",
+    "sourceQuestion": "APT Kozhikode Ch02 Q6 Ans",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 8,
+        "xref": 62
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2025-q02-xt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 9,
+    "xref": 65,
+    "out": "assets/figures/ch02-march2025-q02-xt.png",
+    "src": "assets/figures/ch02-march2025-q02-xt.png",
+    "placement": "question",
+    "alt": "Position-time graph showing a straight line passing through the origin with constant positive slope.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2025",
+    "sourceQuestion": "March 2025 Q2 / APT Ch02 Q16",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+        "page": 6,
+        "xref": 95
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2026-q09-vt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+    "page": 6,
+    "xref": 96,
+    "out": "assets/figures/ch02-march2026-q09-vt.png",
+    "src": "assets/figures/ch02-march2026-q09-vt.png",
+    "placement": "question",
+    "alt": "Velocity-time graph for uniformly accelerated motion from initial velocity u at A to final velocity v at B over time t, with perpendiculars to C and E and point D at height u.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "examTag": "March 2026",
+    "sourceQuestion": "March 2026 Q9 / Kamil Ch02 PYQ Q10",
+    "smask": 99
+  },
+  {
+    "id": "ch02-march2026-q25-school",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+    "page": 6,
+    "xref": 97,
+    "out": "assets/figures/ch02-march2026-q25-school.png",
+    "src": "assets/figures/ch02-march2026-q25-school.png",
+    "placement": "question",
+    "alt": "Schematic diagram showing a house and school separated by 2 km with arrows indicating morning travel to school and evening return home.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "examTag": "March 2026",
+    "sourceQuestion": "March 2026 Q25 / Kamil Ch02 PYQ Q19"
+  },
+  {
+    "id": "ch02-imp2020-q01-vt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 9,
+    "xref": 1264,
+    "out": "assets/figures/ch02-imp2020-q01-vt.png",
+    "src": "assets/figures/ch02-imp2020-q01-vt.png",
+    "placement": "question",
+    "alt": "Velocity-time graph for a ball thrown vertically upwards starting at +100, crossing zero at t = 10 s at B, and reaching -100 at t = 20 s at D.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2020",
+    "sourceQuestion": "Aneesh G Ch03 Q3",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+        "page": 5,
+        "xref": 78
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 26,
+        "xref": 181
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2020-q05-xt-ab",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 9,
+    "xref": 1261,
+    "out": "assets/figures/ch02-march2020-q05-xt-ab.png",
+    "src": "assets/figures/ch02-march2020-q05-xt-ab.png",
+    "placement": "question",
+    "alt": "Position-time graph of two objects A and B starting from the origin, with line A inclined at 60 degrees and line B inclined at 30 degrees to the time axis.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch03 Q5",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 20,
+        "xref": 171
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2019-q06-vt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 10,
+    "xref": 1274,
+    "out": "assets/figures/ch02-imp2019-q06-vt.png",
+    "src": "assets/figures/ch02-imp2019-q06-vt.png",
+    "placement": "question",
+    "alt": "Velocity-time graph showing a straight line starting from initial velocity v0 on the velocity axis with positive slope.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2019",
+    "sourceQuestion": "Aneesh G Ch03 Q6",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 27,
+        "xref": 162
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2019-q08-rt-meet",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 10,
+    "xref": 1277,
+    "out": "assets/figures/ch02-march2019-q08-rt-meet.png",
+    "src": "assets/figures/ch02-march2019-q08-rt-meet.png",
+    "placement": "question",
+    "alt": "Position-time graphs of objects A and B intersecting at t = 3 s and position 80 m; A starts at 0 m and B starts at 40 m.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2019",
+    "sourceQuestion": "Aneesh G Ch03 Q8",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 15,
+        "xref": 182
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2018-q12-four-graphs",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 11,
+    "xref": 1280,
+    "out": "assets/figures/ch02-march2018-q12-four-graphs.png",
+    "src": "assets/figures/ch02-march2018-q12-four-graphs.png",
+    "placement": "question",
+    "alt": "Four motion graphs: fig (1) horizontal position-time, fig (2) inclined position-time, fig (3) inclined velocity-time, and fig (4) inclined acceleration-time.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2018",
+    "sourceQuestion": "Aneesh G Ch03 Q12(c)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 22,
+        "xref": 164
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2016-q15-vt-trap",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 12,
+    "xref": 1282,
+    "out": "assets/figures/ch02-imp2016-q15-vt-trap.png",
+    "src": "assets/figures/ch02-imp2016-q15-vt-trap.png",
+    "placement": "question",
+    "alt": "Velocity-time trapezoid graph OABC rising from 0 to 6 m/s in 2 s, staying constant until 7 s, and falling to 0 at 10 s.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2016",
+    "sourceQuestion": "Aneesh G Ch03 Q15",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 29,
+        "xref": 177
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2016-q16-vt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 12,
+    "xref": 1283,
+    "out": "assets/figures/ch02-march2016-q16-vt.png",
+    "src": "assets/figures/ch02-march2016-q16-vt.png",
+    "placement": "question",
+    "alt": "Velocity-time graph showing a straight line starting from the origin with uniform positive slope.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2016",
+    "sourceQuestion": "Aneesh G Ch03 Q16",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 29,
+        "xref": 178
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2015-q17-runners",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 13,
+    "xref": 1284,
+    "out": "assets/figures/ch02-imp2015-q17-runners.png",
+    "src": "assets/figures/ch02-imp2015-q17-runners.png",
+    "placement": "question",
+    "alt": "Two graphs: Figure 1 displacement-time graph of runner A inclined at θ1, and Figure 2 velocity-time graph of runner B inclined at θ2.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2015",
+    "sourceQuestion": "Aneesh G Ch03 Q17",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 30,
+        "xref": 161
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2015-q18-xt-curve",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 13,
+    "xref": 1285,
+    "out": "assets/figures/ch02-march2015-q18-xt-curve.png",
+    "src": "assets/figures/ch02-march2015-q18-xt-curve.png",
+    "placement": "question",
+    "alt": "Curved position-time graph starting at x = 5 m at t = 0, rising through 10 m at t = 2 s and 35 m at t = 3 s, then flattening near 40 m at t = 4 s.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2015",
+    "sourceQuestion": "Aneesh G Ch03 Q18",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 23,
+        "xref": 184
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2013-q21-at-const",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 14,
+    "xref": 1287,
+    "out": "assets/figures/ch02-imp2013-q21-at-const.png",
+    "src": "assets/figures/ch02-imp2013-q21-at-const.png",
+    "placement": "question",
+    "alt": "Acceleration-time graph showing a horizontal line at positive constant acceleration.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2013",
+    "sourceQuestion": "Aneesh G Ch03 Q21",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 32,
+        "xref": 172
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2013-q22-bus",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 14,
+    "xref": 1286,
+    "out": "assets/figures/ch02-imp2013-q22-bus.png",
+    "src": "assets/figures/ch02-imp2013-q22-bus.png",
+    "placement": "question",
+    "alt": "Diagram of a school bus moving along a straight line past markers O to G at 10 m intervals every 2 s from 0 s to 14 s.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2013",
+    "sourceQuestion": "Aneesh G Ch03 Q22",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 25,
+        "xref": 165
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2012-q23-non1d-xt",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 15,
+    "xref": 1289,
+    "out": "assets/figures/ch02-imp2012-q23-non1d-xt.png",
+    "src": "assets/figures/ch02-imp2012-q23-non1d-xt.png",
+    "placement": "question",
+    "alt": "Two position-time graphs fig. (a) and fig. (b) that are multi-valued in x for a single instant of time t.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2012",
+    "sourceQuestion": "Aneesh G Ch03 Q23(c)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 18,
+        "xref": 167
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2012-q25-at-step",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 15,
+    "xref": 1290,
+    "out": "assets/figures/ch02-march2012-q25-at-step.png",
+    "src": "assets/figures/ch02-march2012-q25-at-step.png",
+    "placement": "question",
+    "alt": "Acceleration-time step graph showing +4 m/s^2 from t = 0 to 3 s and -4 m/s^2 from t = 3 to 6 s.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2012",
+    "sourceQuestion": "Aneesh G Ch03 Q25",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 24,
+        "xref": 163
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+        "page": 7,
+        "xref": 107
+      }
+    ]
+  },
+  {
+    "id": "ch02-imp2011-q27-non1d-vt-len",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 15,
+    "xref": 1291,
+    "out": "assets/figures/ch02-imp2011-q27-non1d-vt-len.png",
+    "src": "assets/figures/ch02-imp2011-q27-non1d-vt-len.png",
+    "placement": "question",
+    "alt": "Two graphs representing impossible 1D motion: a circle in the v-t plane and a total path length vs time graph that decreases.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2011",
+    "sourceQuestion": "Aneesh G Ch03 Q27",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 18,
+        "xref": 170
+      }
+    ]
+  },
+  {
+    "id": "ch02-march2011-q28-xt-trap",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 16,
+    "xref": 1292,
+    "out": "assets/figures/ch02-march2011-q28-xt-trap.png",
+    "src": "assets/figures/ch02-march2011-q28-xt-trap.png",
+    "placement": "question",
+    "alt": "Position-time trapezoid graph rising linearly from 0 to 10 m at t = 5 s, staying at 10 m until t = 15 s, and returning to 0 at t = 20 s.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2011",
+    "sourceQuestion": "Aneesh G Ch03 Q28(a)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 33,
+        "xref": 179
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+        "page": 11,
+        "xref": 91
+      }
+    ]
+  },
+  {
+    "id": "ch02-kamil-q02-xt-6m",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+    "page": 7,
+    "xref": 106,
+    "out": "assets/figures/ch02-kamil-q02-xt-6m.png",
+    "src": "assets/figures/ch02-kamil-q02-xt-6m.png",
+    "placement": "question",
+    "alt": "Position-time graph rising linearly from 0 to 6 m at t = 3 s and returning to 0 at t = 5 s (variation with 0-3-5 s ticks).",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "sourceQuestion": "Kamil Ch02 PYQ Q2(untagged)",
+    "smask": 113
+  },
+  {
+    "id": "ch02-kamil-q01-vt-12",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/08_kamil_ch02.pdf",
+    "page": 7,
+    "xref": 108,
+    "out": "assets/figures/ch02-kamil-q01-vt-12.png",
+    "src": "assets/figures/ch02-kamil-q01-vt-12.png",
+    "placement": "question",
+    "alt": "Velocity-time graph rising from 0 to 12 m/s at t = 3 s, jumping to -12 m/s at t = 3 s, and rising back to 0 at t = 6 s.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "sourceQuestion": "Kamil Ch02 PYQ Q1(c) (derived from a-t step)",
+    "smask": 109
+  },
+  {
+    "id": "ch02-aptnum-q03-xt-40m",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+    "page": 9,
+    "xref": 83,
+    "out": "assets/figures/ch02-aptnum-q03-xt-40m.png",
+    "src": "assets/figures/ch02-aptnum-q03-xt-40m.png",
+    "placement": "question",
+    "alt": "Position-time graph constant at 5 m for 0-1 s, rising linearly to 40 m at 4 s, and flat afterwards.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Numerical Ch02 Q3"
+  },
+  {
+    "id": "ch02-aptnum-q05-vt-step-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+    "page": 11,
+    "xref": 92,
+    "out": "assets/figures/ch02-aptnum-q05-vt-step-ans.png",
+    "src": "assets/figures/ch02-aptnum-q05-vt-step-ans.png",
+    "placement": "answer",
+    "alt": "Velocity-time step graph showing +2 m/s from 0 to 5 s, 0 from 5 to 15 s, and -2 m/s from 15 to 20 s.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Numerical Ch02 Q5 Ans"
+  },
+  {
+    "id": "ch02-hspta-q02a-rest-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 17,
+    "xref": 173,
+    "out": "assets/figures/ch02-hspta-q02a-rest-ans.png",
+    "src": "assets/figures/ch02-hspta-q02a-rest-ans.png",
+    "placement": "answer",
+    "alt": "Position-time graph showing a horizontal straight line for an object at rest.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch03 Q2(a) Ans",
+    "smask": 218
+  },
+  {
+    "id": "ch02-hspta-q05a-freefall-vt-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 23,
+    "xref": 183,
+    "out": "assets/figures/ch02-hspta-q05a-freefall-vt-ans.png",
+    "src": "assets/figures/ch02-hspta-q05a-freefall-vt-ans.png",
+    "placement": "answer",
+    "alt": "Velocity-time graph for a freely falling object starting from rest with downward linear slope -9.8 m/s^2.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "examTag": "March 2018",
+    "sourceQuestion": "HSPTA Ch03 Q5(a) Ans",
+    "smask": 228
+  },
+  {
+    "id": "ch02-hspta-q15-vt-rect-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 19,
+    "xref": 155,
+    "out": "assets/figures/ch02-hspta-q15-vt-rect-ans.png",
+    "src": "assets/figures/ch02-hspta-q15-vt-rect-ans.png",
+    "placement": "answer",
+    "alt": "Velocity-time graph for uniform motion showing a horizontal line and shaded rectangular area OABC.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch03 Q15 Ans",
+    "smask": 194
+  },
+  {
+    "id": "ch02-hspta-q16-vt-slope-ans",
+    "chapter": 2,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 19,
+    "xref": 157,
+    "out": "assets/figures/ch02-hspta-q16-vt-slope-ans.png",
+    "src": "assets/figures/ch02-hspta-q16-vt-slope-ans.png",
+    "placement": "answer",
+    "alt": "Velocity-time graph for uniformly accelerated motion showing slope triangle ADE between times t1 and t2.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch03 Q16 Ans",
+    "smask": 196
+  },
+  {
+    "id": "ch03-march2021-q08-vectors",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 2,
+    "xref": 79,
+    "out": "assets/figures/ch03-march2021-q08-vectors.png",
+    "src": "assets/figures/ch03-march2021-q08-vectors.png",
+    "placement": "question",
+    "alt": "Two vectors OP = A (horizontal) and OQ = B (inclined upward) originating from common point O.",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q8",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 11,
+        "xref": 74
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/09_kamil_ch03.pdf",
+        "page": 8,
+        "xref": 153
+      }
+    ]
+  },
+  {
+    "id": "ch03-march2021-q08-parallelogram-ans",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 11,
+    "xref": 75,
+    "out": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+    "src": "assets/figures/ch03-march2021-q08-parallelogram-ans.png",
+    "placement": "answer",
+    "alt": "Parallelogram law diagram showing vectors A and B at angle θ, diagonal resultant R at angle α, and right triangle OCD with AD = B cos θ and CD = B sin θ.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2021",
+    "sourceQuestion": "APT Kozhikode Ch03 Q2 Ans"
+  },
+  {
+    "id": "ch03-march2021-q25-projectile",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 8,
+    "xref": 107,
+    "out": "assets/figures/ch03-march2021-q25-projectile.png",
+    "src": "assets/figures/ch03-march2021-q25-projectile.png",
+    "placement": "question",
+    "alt": "Parabolic trajectory of a projectile launched with velocity v0 at angle θ, showing components v0 cos θ and v0 sin θ, maximum height H, and horizontal range R.",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q25",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/09_kamil_ch03.pdf",
+        "page": 8,
+        "xref": 154
+      }
+    ]
+  },
+  {
+    "id": "ch03-march2024-q27-projectile",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2024_qp.pdf",
+    "page": 6,
+    "xref": 56,
+    "out": "assets/figures/ch03-march2024-q27-projectile.png",
+    "src": "assets/figures/ch03-march2024-q27-projectile.png",
+    "placement": "question",
+    "alt": "Parabolic trajectory of a projectile launched with initial speed u at angle θ to the horizontal, reaching maximum height H.",
+    "caption": "Source: HSSLive (DHSE March 2024)",
+    "examTag": "March 2024",
+    "sourceQuestion": "March 2024 Q27(a)",
+    "smask": 55
+  },
+  {
+    "id": "ch03-march2026-q27-projectile-pqrs",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/09_kamil_ch03.pdf",
+    "page": 9,
+    "xref": 166,
+    "out": "assets/figures/ch03-march2026-q27-projectile-pqrs.png",
+    "src": "assets/figures/ch03-march2026-q27-projectile-pqrs.png",
+    "placement": "question",
+    "alt": "Projectile trajectory with initial velocity u at angle θ and four points p, q (apex), r, and s marked along the curve, plus downward g arrow.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "examTag": "March 2026",
+    "sourceQuestion": "March 2026 Q27(b) / Kamil Ch03 PYQ Q3"
+  },
+  {
+    "id": "ch03-apt21-centripetal-ans",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 12,
+    "xref": 78,
+    "out": "assets/figures/ch03-apt21-centripetal-ans.png",
+    "src": "assets/figures/ch03-apt21-centripetal-ans.png",
+    "placement": "answer",
+    "alt": "Uniform circular motion diagram showing position vectors r1, r2, velocity vectors v1, v2 swept through Δφ, and similar velocity triangle with Δv.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Kozhikode Ch03 Q7(b) Ans"
+  },
+  {
+    "id": "ch03-march2020-q03-posvec",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 18,
+    "xref": 1295,
+    "out": "assets/figures/ch03-march2020-q03-posvec.png",
+    "src": "assets/figures/ch03-march2020-q03-posvec.png",
+    "placement": "question",
+    "alt": "Position vector r of particle P in the first quadrant of the x-y plane.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch04 Q3",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/09_kamil_ch03.pdf",
+        "page": 7,
+        "xref": 137
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 45,
+        "xref": 383
+      }
+    ]
+  },
+  {
+    "id": "ch03-march2020-q03-posvec-ans",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 45,
+    "xref": 381,
+    "out": "assets/figures/ch03-march2020-q03-posvec-ans.png",
+    "src": "assets/figures/ch03-march2020-q03-posvec-ans.png",
+    "placement": "answer",
+    "alt": "Position vector r of point P(x, y) resolved into horizontal component x i-hat and vertical component y j-hat.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "examTag": "March 2020",
+    "sourceQuestion": "HSPTA Ch04 Q2 Ans",
+    "smask": 405
+  },
+  {
+    "id": "ch03-march2020-q04-three-paths",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 18,
+    "xref": 1296,
+    "out": "assets/figures/ch03-march2020-q04-three-paths.png",
+    "src": "assets/figures/ch03-march2020-q04-three-paths.png",
+    "placement": "question",
+    "alt": "Three parabolic trajectories 1, 2, and 3 of a football kicked from ground level reaching the same maximum height.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch04 Q4",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/09_kamil_ch03.pdf",
+        "page": 7,
+        "xref": 138
+      }
+    ]
+  },
+  {
+    "id": "ch03-imp2019-q06-projectile",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 18,
+    "xref": 1293,
+    "out": "assets/figures/ch03-imp2019-q06-projectile.png",
+    "src": "assets/figures/ch03-imp2019-q06-projectile.png",
+    "placement": "question",
+    "alt": "Parabolic trajectory of a projectile launched with initial velocity v0 at angle θ to the horizontal.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2019",
+    "sourceQuestion": "Aneesh G Ch04 Q6",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 48,
+        "xref": 388
+      }
+    ]
+  },
+  {
+    "id": "ch03-march2019-q08-ucm",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 18,
+    "xref": 1294,
+    "out": "assets/figures/ch03-march2019-q08-ucm.png",
+    "src": "assets/figures/ch03-march2019-q08-ucm.png",
+    "placement": "question",
+    "alt": "Circular path with centre O and point P on the circumference for uniform circular motion.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2019",
+    "sourceQuestion": "Aneesh G Ch04 Q8(a)"
+  },
+  {
+    "id": "ch03-imp2016-q17-stone-pulleys",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 20,
+    "xref": 1297,
+    "out": "assets/figures/ch03-imp2016-q17-stone-pulleys.png",
+    "src": "assets/figures/ch03-imp2016-q17-stone-pulleys.png",
+    "placement": "question",
+    "alt": "A stone suspended by three concurrent forces F1, F2 (at 90 degrees to each other over two pulleys carrying 150 g and 100 g masses), and vertical F3.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2016",
+    "sourceQuestion": "Aneesh G Ch04 Q17",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/09_kamil_ch03.pdf",
+        "page": 10,
+        "xref": 172
+      }
+    ]
+  },
+  {
+    "id": "ch03-march2015-q21-sling",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 21,
+    "xref": 1298,
+    "out": "assets/figures/ch03-march2015-q21-sling.png",
+    "src": "assets/figures/ch03-march2015-q21-sling.png",
+    "placement": "question",
+    "alt": "Diagram of a stone in a Y-shaped sling being pulled back to launch.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2015",
+    "sourceQuestion": "Aneesh G Ch04 Q21",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 46,
+        "xref": 377
+      }
+    ]
+  },
+  {
+    "id": "ch03-march2012-q30-two-angles",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 23,
+    "xref": 1177,
+    "out": "assets/figures/ch03-march2012-q30-two-angles.png",
+    "src": "assets/figures/ch03-march2012-q30-two-angles.png",
+    "placement": "question",
+    "alt": "Two parabolic projectile paths launched with the same speed u at complementary angles θ1 and θ2 achieving the same horizontal range.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2012",
+    "sourceQuestion": "Aneesh G Ch04 Q30"
+  },
+  {
+    "id": "ch03-imp2011-q33-wheel",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 23,
+    "xref": 1178,
+    "out": "assets/figures/ch03-imp2011-q33-wheel.png",
+    "src": "assets/figures/ch03-imp2011-q33-wheel.png",
+    "placement": "question",
+    "alt": "Wheel of radius R resting on level ground with point P marked at the bottom point of contact.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2011 / March 2011",
+    "sourceQuestion": "Aneesh G Ch04 Q33(c)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 17,
+        "xref": 174
+      }
+    ]
+  },
+  {
+    "id": "ch03-aptnum-q03-vectors-120",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+    "page": 15,
+    "xref": 106,
+    "out": "assets/figures/ch03-aptnum-q03-vectors-120.png",
+    "src": "assets/figures/ch03-aptnum-q03-vectors-120.png",
+    "placement": "answer",
+    "alt": "Vector parallelogram with F1 along AB, F2 along AD at 120 degrees to F1, and resultant FR perpendicular to F1 along AC.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Numerical Ch03 Q3"
+  },
+  {
+    "id": "ch03-aptnum-q07-forces-60",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+    "page": 16,
+    "xref": 111,
+    "out": "assets/figures/ch03-aptnum-q07-forces-60.png",
+    "src": "assets/figures/ch03-aptnum-q07-forces-60.png",
+    "placement": "question",
+    "alt": "Two forces of 60 N and 80 N acting on a block at an angle of 60 degrees to each other.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Numerical Ch03 Q7"
+  },
+  {
+    "id": "ch03-aptnum-q08-boat-river",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+    "page": 16,
+    "xref": 109,
+    "out": "assets/figures/ch03-aptnum-q08-boat-river.png",
+    "src": "assets/figures/ch03-aptnum-q08-boat-river.png",
+    "placement": "answer",
+    "alt": "Compass vector diagram showing motorboat velocity 25 km/h North and water current 10 km/h at 60 degrees East of South, forming resultant R.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Numerical Ch03 Q8"
+  },
+  {
+    "id": "ch03-hspta-q04-bird-ans",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 46,
+    "xref": 379,
+    "out": "assets/figures/ch03-hspta-q04-bird-ans.png",
+    "src": "assets/figures/ch03-hspta-q04-bird-ans.png",
+    "placement": "answer",
+    "alt": "Flying bird illustrating parallelogram law of vector addition with wing push vectors W and reaction vectors AO, BO summing to lift OC.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch04 Q4 Ans"
+  },
+  {
+    "id": "ch03-hspta-q05-skaters",
+    "chapter": 3,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 47,
+    "xref": 373,
+    "out": "assets/figures/ch03-hspta-q05-skaters.png",
+    "src": "assets/figures/ch03-hspta-q05-skaters.png",
+    "placement": "question",
+    "alt": "Three girls skating along paths A, B (straight diameter), and C from point P to diametrically opposite point Q on a circular ice ground.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch04 Q5"
+  },
+  {
+    "id": "ch04-march2021-q38-banked-ab",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 12,
+    "xref": 130,
+    "out": "assets/figures/ch04-march2021-q38-banked-ab.png",
+    "src": "assets/figures/ch04-march2021-q38-banked-ab.png",
+    "placement": "question",
+    "alt": "Free-body diagram of a car on a banked road at angle θ showing normal force A (with vertical component N cos θ), horizontal force B, friction f, weight mg, and f sin θ.",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q38",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 18,
+        "xref": 97
+      }
+    ]
+  },
+  {
+    "id": "ch04-march2020-q05-banked-abcd",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 25,
+    "xref": 1179,
+    "out": "assets/figures/ch04-march2020-q05-banked-abcd.png",
+    "src": "assets/figures/ch04-march2020-q05-banked-abcd.png",
+    "placement": "question",
+    "alt": "Car on a banked road at angle θ with unknown forces labelled A (normal), B (weight), C (horizontal), and D (along slope).",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020 / Imp 2020",
+    "sourceQuestion": "Aneesh G Ch05 Q5",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 65,
+        "xref": 513
+      }
+    ]
+  },
+  {
+    "id": "ch04-march2025-q27-level-car-ans",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 14,
+    "xref": 83,
+    "out": "assets/figures/ch04-march2025-q27-level-car-ans.png",
+    "src": "assets/figures/ch04-march2025-q27-level-car-ans.png",
+    "placement": "answer",
+    "alt": "Free-body diagram of a car turning on a level circular road showing normal force N upward, weight mg downward, and static friction fs radially inward.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2025",
+    "sourceQuestion": "APT Kozhikode Ch04 Q2(a) Ans"
+  },
+  {
+    "id": "ch04-banked-car-fbd-clean",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/10_kamil_ch04.pdf",
+    "page": 5,
+    "xref": 63,
+    "out": "assets/figures/ch04-banked-car-fbd-clean.png",
+    "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+    "placement": "answer",
+    "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "sourceQuestion": "Kamil Ch04 Notes/Banked Road FBD",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 64,
+        "xref": 520
+      }
+    ],
+    "smask": 65
+  },
+  {
+    "id": "ch04-march2018-q15-rope-6kg",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 27,
+    "xref": 1180,
+    "out": "assets/figures/ch04-march2018-q15-rope-6kg.png",
+    "src": "assets/figures/ch04-march2018-q15-rope-6kg.png",
+    "placement": "question",
+    "alt": "A 6 kg weight W (60 N) suspended from the ceiling by a rope with a horizontal 50 N force applied at midpoint P, upper segment tilted at θ with tension T1.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2018",
+    "sourceQuestion": "Aneesh G Ch05 Q15(b)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 60,
+        "xref": 523
+      }
+    ]
+  },
+  {
+    "id": "ch04-imp2017-q16-man-rope",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 27,
+    "xref": 1181,
+    "out": "assets/figures/ch04-imp2017-q16-man-rope.png",
+    "src": "assets/figures/ch04-imp2017-q16-man-rope.png",
+    "placement": "question",
+    "alt": "Illustration of a man with non-slip shoes pulling a rope of negligible mass attached to a block.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2017",
+    "sourceQuestion": "Aneesh G Ch05 Q16"
+  },
+  {
+    "id": "ch04-imp2016-q17-banked-formula",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 28,
+    "xref": 1182,
+    "out": "assets/figures/ch04-imp2016-q17-banked-formula.png",
+    "src": "assets/figures/ch04-imp2016-q17-banked-formula.png",
+    "placement": "question",
+    "alt": "Schematic diagram of a car on a banked road at angle θ with N, N cos θ, f, mg, f sin θ, and centripetal acceleration a = v^2 / R.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2016 / March 2016",
+    "sourceQuestion": "Aneesh G Ch05 Q17"
+  },
+  {
+    "id": "ch04-imp2016-q20-force-time",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 28,
+    "xref": 1183,
+    "out": "assets/figures/ch04-imp2016-q20-force-time.png",
+    "src": "assets/figures/ch04-imp2016-q20-force-time.png",
+    "placement": "question",
+    "alt": "Force-time graph ABCD showing constant positive force from A to B dropping vertically at B to C and remaining zero to D.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2016",
+    "sourceQuestion": "Aneesh G Ch05 Q20",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 68,
+        "xref": 514
+      }
+    ]
+  },
+  {
+    "id": "ch04-imp2011-q36-block-cords",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 31,
+    "xref": 1185,
+    "out": "assets/figures/ch04-imp2011-q36-block-cords.png",
+    "src": "assets/figures/ch04-imp2011-q36-block-cords.png",
+    "placement": "question",
+    "alt": "Block of mass M suspended from ceiling by upper cord C with lower cord D attached underneath and pulled by downward force F.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2011",
+    "sourceQuestion": "Aneesh G Ch05 Q36"
+  },
+  {
+    "id": "ch04-hspta-q10-impulse-bell",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 59,
+    "xref": 515,
+    "out": "assets/figures/ch04-hspta-q10-impulse-bell.png",
+    "src": "assets/figures/ch04-hspta-q10-impulse-bell.png",
+    "placement": "question",
+    "alt": "Bell-shaped force-time curve for an impulsive force.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch05 Q10"
+  },
+  {
+    "id": "ch04-hspta-incline-fbd-ans",
+    "chapter": 4,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 67,
+    "xref": 509,
+    "out": "assets/figures/ch04-hspta-incline-fbd-ans.png",
+    "src": "assets/figures/ch04-hspta-incline-fbd-ans.png",
+    "placement": "answer",
+    "alt": "Free-body diagram of a block on an inclined plane at angle θ showing normal force N, friction f up the slope, weight mg downward, and components mg sin θ and mg cos θ.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch05 Incline FBD Ans",
+    "smask": 527
+  },
+  {
+    "id": "ch05-march2025-q23-freefall-ans",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 19,
+    "xref": 102,
+    "out": "assets/figures/ch05-march2025-q23-freefall-ans.png",
+    "src": "assets/figures/ch05-march2025-q23-freefall-ans.png",
+    "placement": "answer",
+    "alt": "Diagram of a ball of mass m dropped from height h showing top position A, intermediate position B at distance x below A and (h - x) above ground, and ground C.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2025",
+    "sourceQuestion": "APT Kozhikode Ch05 Q1(a) Ans"
+  },
+  {
+    "id": "ch05-sep2021-energy-height-ans",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 21,
+    "xref": 113,
+    "out": "assets/figures/ch05-sep2021-energy-height-ans.png",
+    "src": "assets/figures/ch05-sep2021-energy-height-ans.png",
+    "placement": "answer",
+    "alt": "Graph of energy versus height h showing potential energy rising linearly from 0 to E, kinetic energy falling linearly from E to 0, and constant total energy E.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "September 2021",
+    "sourceQuestion": "APT Kozhikode Ch05 Q10 Ans",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 85,
+        "xref": 643
+      }
+    ]
+  },
+  {
+    "id": "ch05-imp2020-q01-drop",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 32,
+    "xref": 1186,
+    "out": "assets/figures/ch05-imp2020-q01-drop.png",
+    "src": "assets/figures/ch05-imp2020-q01-drop.png",
+    "placement": "question",
+    "alt": "Ball falling from point A at total height H through point B at height h above ground level C.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2020",
+    "sourceQuestion": "Aneesh G Ch06 Q1",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 78,
+        "xref": 654
+      }
+    ],
+    "smask": 1318
+  },
+  {
+    "id": "ch05-march2020-q04-spring-energy",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 33,
+    "xref": 1187,
+    "out": "assets/figures/ch05-march2020-q04-spring-energy.png",
+    "src": "assets/figures/ch05-march2020-q04-spring-energy.png",
+    "placement": "question",
+    "alt": "Energy vs displacement graph between -xm and +xm showing upward parabola B, inverted parabola C, and constant horizontal line A.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch06 Q4",
+    "smask": 1319
+  },
+  {
+    "id": "ch05-march2016-q16-abc",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 35,
+    "xref": 1188,
+    "out": "assets/figures/ch05-march2016-q16-abc.png",
+    "src": "assets/figures/ch05-march2016-q16-abc.png",
+    "placement": "question",
+    "alt": "Vertical trajectory of a body of mass m over height h showing top point A, intermediate point B, and ground point C.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2016",
+    "sourceQuestion": "Aneesh G Ch06 Q16",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 83,
+        "xref": 651
+      }
+    ]
+  },
+  {
+    "id": "ch05-imp2014-q19-collision",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 35,
+    "xref": 1189,
+    "out": "assets/figures/ch05-imp2014-q19-collision.png",
+    "src": "assets/figures/ch05-imp2014-q19-collision.png",
+    "placement": "question",
+    "alt": "Two point masses m1 and m2 approaching each other with speeds u1 and u2 along a line before 1D elastic collision.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2014",
+    "sourceQuestion": "Aneesh G Ch06 Q19"
+  },
+  {
+    "id": "ch05-march2014-q20d-vt-track",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 36,
+    "xref": 1190,
+    "out": "assets/figures/ch05-march2014-q20d-vt-track.png",
+    "src": "assets/figures/ch05-march2014-q20d-vt-track.png",
+    "placement": "question",
+    "alt": "Velocity-time graph rising linearly from 0 to 0.50 m/s in 2.0 s and remaining constant at 0.50 m/s until 7.0 s.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2014",
+    "sourceQuestion": "Aneesh G Ch06 Q20(d)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 84,
+        "xref": 646
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/11_kamil_ch05.pdf",
+        "page": 8,
+        "xref": 80
+      }
+    ]
+  },
+  {
+    "id": "ch05-imp2009-q34c-bullet-plates",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 38,
+    "xref": 1194,
+    "out": "assets/figures/ch05-imp2009-q34c-bullet-plates.png",
+    "src": "assets/figures/ch05-imp2009-q34c-bullet-plates.png",
+    "placement": "question",
+    "alt": "A bullet piercing sequentially through two parallel plates with velocity v.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2009",
+    "sourceQuestion": "Aneesh G Ch06 Q34(c)"
+  },
+  {
+    "id": "ch05-kamil-2d-collision",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/11_kamil_ch05.pdf",
+    "page": 6,
+    "xref": 64,
+    "out": "assets/figures/ch05-kamil-2d-collision.png",
+    "src": "assets/figures/ch05-kamil-2d-collision.png",
+    "placement": "question",
+    "alt": "Two-dimensional elastic collision diagram showing mass m1 striking stationary mass m2 along the x-axis and both scattering at angles θ1 and θ2 with velocities v1 and v2.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "sourceQuestion": "Kamil Ch05 PYQ 2D collision",
+    "smask": 68
+  },
+  {
+    "id": "ch05-hspta-q09-work-angle",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 75,
+    "xref": 650,
+    "out": "assets/figures/ch05-hspta-q09-work-angle.png",
+    "src": "assets/figures/ch05-hspta-q09-work-angle.png",
+    "placement": "question",
+    "alt": "Block pulled through horizontal displacement d by a force F acting at angle θ with horizontal component F cos θ.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch06 Q9"
+  },
+  {
+    "id": "ch05-hspta-q04a-fx-ans",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 79,
+    "xref": 649,
+    "out": "assets/figures/ch05-hspta-q04a-fx-ans.png",
+    "src": "assets/figures/ch05-hspta-q04a-fx-ans.png",
+    "placement": "answer",
+    "alt": "Force-displacement graph showing constant force F = 5 N over displacement S = 0 to 8 m.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch06 Q4(a) Ans"
+  },
+  {
+    "id": "ch05-hspta-q04c-st-ans",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 79,
+    "xref": 647,
+    "out": "assets/figures/ch05-hspta-q04c-st-ans.png",
+    "src": "assets/figures/ch05-hspta-q04c-st-ans.png",
+    "placement": "answer",
+    "alt": "Displacement-time straight line graph passing through origin and (t = 2 s, s = 4 m).",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch06 Q4(c) Ans"
+  },
+  {
+    "id": "ch05-hspta-q05a-fx-ans",
+    "chapter": 5,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 84,
+    "xref": 644,
+    "out": "assets/figures/ch05-hspta-q05a-fx-ans.png",
+    "src": "assets/figures/ch05-hspta-q05a-fx-ans.png",
+    "placement": "answer",
+    "alt": "Force-displacement linear graph from table data rising uniformly through origin.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "examTag": "Imp 2013",
+    "sourceQuestion": "HSPTA Ch06 Q5(a) Ans"
+  },
+  {
+    "id": "ch06-march2021-q39-disc-axes",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 14,
+    "xref": 137,
+    "out": "assets/figures/ch06-march2021-q39-disc-axes.png",
+    "src": "assets/figures/ch06-march2021-q39-disc-axes.png",
+    "placement": "question",
+    "alt": "Thin circular disc centered at O with mutually perpendicular x and y axes in the plane of the disc and z axis perpendicular to the disc.",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q39"
+  },
+  {
+    "id": "ch06-march2023-q27b-dancer",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2023_qp.pdf",
+    "page": 12,
+    "xref": 128,
+    "out": "assets/figures/ch06-march2023-q27b-dancer.png",
+    "src": "assets/figures/ch06-march2023-q27b-dancer.png",
+    "placement": "question",
+    "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
+    "caption": "Source: HSSLive (DHSE March 2023)",
+    "examTag": "March 2023",
+    "sourceQuestion": "March 2023 Q27(b)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/12_kamil_ch06.pdf",
+        "page": 9,
+        "xref": 101
+      }
+    ]
+  },
+  {
+    "id": "ch06-march2020-q05-flywheel",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 39,
+    "xref": 1195,
+    "out": "assets/figures/ch06-march2020-q05-flywheel.png",
+    "src": "assets/figures/ch06-march2020-q05-flywheel.png",
+    "placement": "question",
+    "alt": "Flywheel of mass M = 20 kg and radius R = 20 cm mounted on a horizontal axle with a cord wound around its rim pulled downward by force F = 25 N.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch07 Q5",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 91,
+        "xref": 773
+      }
+    ]
+  },
+  {
+    "id": "ch06-imp2018-q12-sphere-incline",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 41,
+    "xref": 1198,
+    "out": "assets/figures/ch06-imp2018-q12-sphere-incline.png",
+    "src": "assets/figures/ch06-imp2018-q12-sphere-incline.png",
+    "placement": "question",
+    "alt": "Solid sphere of mass m and radius R rolling down an inclined plane of height h and angle θ.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2018",
+    "sourceQuestion": "Aneesh G Ch07 Q12"
+  },
+  {
+    "id": "ch06-imp2018-q13-swivel-chair",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 41,
+    "xref": 1199,
+    "out": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
+    "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
+    "placement": "question",
+    "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2018",
+    "sourceQuestion": "Aneesh G Ch07 Q13",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 95,
+        "xref": 766
+      }
+    ]
+  },
+  {
+    "id": "ch06-march2017-q17-turntable",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 42,
+    "xref": 1200,
+    "out": "assets/figures/ch06-march2017-q17-turntable.png",
+    "src": "assets/figures/ch06-march2017-q17-turntable.png",
+    "placement": "question",
+    "alt": "Two schematic figures showing a person on a rotating turntable: FIGURE.1 with arms stretched horizontally outward and FIGURE.2 with arms folded inward.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2017",
+    "sourceQuestion": "Aneesh G Ch07 Q17",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 88,
+        "xref": 765
+      }
+    ],
+    "smask": 1321
+  },
+  {
+    "id": "ch06-march2014-q29-bicycle-rim",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 44,
+    "xref": 1205,
+    "out": "assets/figures/ch06-march2014-q29-bicycle-rim.png",
+    "src": "assets/figures/ch06-march2014-q29-bicycle-rim.png",
+    "placement": "question",
+    "alt": "Bicycle wheel rim held vertically in rotation with strings A and B attached to opposite ends of its axle.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2014",
+    "sourceQuestion": "Aneesh G Ch07 Q29",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 100,
+        "xref": 774
+      }
+    ]
+  },
+  {
+    "id": "ch06-imp2014-q26-ring-axes",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 44,
+    "xref": 1206,
+    "out": "assets/figures/ch06-imp2014-q26-ring-axes.png",
+    "src": "assets/figures/ch06-imp2014-q26-ring-axes.png",
+    "placement": "question",
+    "alt": "Thin circular ring showing perpendicular axis Iz = MR^2 through its centre and in-plane diameter axes Ix and Iy.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2014",
+    "sourceQuestion": "Aneesh G Ch07 Q26"
+  },
+  {
+    "id": "ch06-imp2012-q30-sphere-incline-abc",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 45,
+    "xref": 1207,
+    "out": "assets/figures/ch06-imp2012-q30-sphere-incline-abc.png",
+    "src": "assets/figures/ch06-imp2012-q30-sphere-incline-abc.png",
+    "placement": "question",
+    "alt": "Solid sphere rolling down right-angled inclined plane ABC of height h and angle θ.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2012",
+    "sourceQuestion": "Aneesh G Ch07 Q30"
+  },
+  {
+    "id": "ch06-march2012-q31c-dancer",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 45,
+    "xref": 1208,
+    "out": "assets/figures/ch06-march2012-q31c-dancer.png",
+    "src": "assets/figures/ch06-march2012-q31c-dancer.png",
+    "placement": "question",
+    "alt": "Two spinning poses of a ballet dancer: Fig (a) with arms outstretched and Fig (b) with arms folded across the chest.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2012",
+    "sourceQuestion": "Aneesh G Ch07 Q31(c)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 92,
+        "xref": 772
+      }
+    ]
+  },
+  {
+    "id": "ch06-imp2009-q37c-dumbbell",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 47,
+    "xref": 1209,
+    "out": "assets/figures/ch06-imp2009-q37c-dumbbell.png",
+    "src": "assets/figures/ch06-imp2009-q37c-dumbbell.png",
+    "placement": "question",
+    "alt": "Two circular discs fixed at opposite ends of a metre scale rotating about a perpendicular axis through its midpoint.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2009",
+    "sourceQuestion": "Aneesh G Ch07 Q37(c)"
+  },
+  {
+    "id": "ch06-kamil-l-lamina-cm",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/12_kamil_ch06.pdf",
+    "page": 10,
+    "xref": 109,
+    "out": "assets/figures/ch06-kamil-l-lamina-cm.png",
+    "src": "assets/figures/ch06-kamil-l-lamina-cm.png",
+    "placement": "question",
+    "alt": "L-shaped uniform lamina in the x-y plane partitioned into three 1 m by 1 m squares with vertices O(0,0), A(2,0), D(2,1), E(1,2), and F(0,2).",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "sourceQuestion": "Kamil Ch06 PYQ L-lamina COM",
+    "smask": 119
+  },
+  {
+    "id": "ch06-aptnum-q06-explode-cm",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+    "page": 28,
+    "xref": 166,
+    "out": "assets/figures/ch06-aptnum-q06-explode-cm.png",
+    "src": "assets/figures/ch06-aptnum-q06-explode-cm.png",
+    "placement": "answer",
+    "alt": "Projectile of range R exploding mid-air into 3 kg and 2 kg fragments, showing landing positions at 3R/4 and R+d relative to the centre of mass.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Numerical Ch06 Q6 Ans"
+  },
+  {
+    "id": "ch06-hspta-q14-rod-axes-ans",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 92,
+    "xref": 771,
+    "out": "assets/figures/ch06-hspta-q14-rod-axes-ans.png",
+    "src": "assets/figures/ch06-hspta-q14-rod-axes-ans.png",
+    "placement": "answer",
+    "alt": "Thin uniform rod of length L with perpendicular axis I through its midpoint and parallel axis I' at distance L/2 through one end.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch07 Q14 Ans",
+    "smask": 793
+  },
+  {
+    "id": "ch06-hspta-ring-tangent-ans",
+    "chapter": 6,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 99,
+    "xref": 763,
+    "out": "assets/figures/ch06-hspta-ring-tangent-ans.png",
+    "src": "assets/figures/ch06-hspta-ring-tangent-ans.png",
+    "placement": "answer",
+    "alt": "Circular ring of radius R and centre C showing a diameter axis and a parallel tangent axis in the plane of the ring.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch07 Ring Tangent Ans",
+    "smask": 778
+  },
+  {
+    "id": "ch07-march2023-q12-kepler",
+    "chapter": 7,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2023_qp.pdf",
+    "page": 4,
+    "xref": 86,
+    "out": "assets/figures/ch07-march2023-q12-kepler.png",
+    "src": "assets/figures/ch07-march2023-q12-kepler.png",
+    "placement": "question",
+    "alt": "Elliptical planetary orbit around the Sun at one focus, showing two equal shaded sector areas swept between P1-P2 and P3-P4.",
+    "caption": "Source: HSSLive (DHSE March 2023)",
+    "examTag": "March 2023",
+    "sourceQuestion": "March 2023 Q12(a)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 30,
+        "xref": 139
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/13_kamil_ch07.pdf",
+        "page": 6,
+        "xref": 67
+      }
+    ]
+  },
+  {
+    "id": "ch07-sep2021-q03-altitude-ans",
+    "chapter": 7,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 28,
+    "xref": 133,
+    "out": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+    "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+    "placement": "answer",
+    "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "September 2021",
+    "sourceQuestion": "APT Kozhikode Ch07 Q3 Ans"
+  },
+  {
+    "id": "ch07-sep2021-q06-depth-ans",
+    "chapter": 7,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 29,
+    "xref": 136,
+    "out": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+    "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+    "placement": "answer",
+    "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "September 2021",
+    "sourceQuestion": "APT Kozhikode Ch07 Q6 Ans",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 108,
+        "xref": 916
+      }
+    ]
+  },
+  {
+    "id": "ch07-hspta-q23-points-earth",
+    "chapter": 7,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 103,
+    "xref": 917,
+    "out": "assets/figures/ch07-hspta-q23-points-earth.png",
+    "src": "assets/figures/ch07-hspta-q23-points-earth.png",
+    "placement": "question",
+    "alt": "Four points A (pole), B (equator), C (above surface), and D (inside Earth) marked on an oblate Earth cross-section.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch08 Q23"
+  },
+  {
+    "id": "ch07-hspta-q08-g-vs-r-ans",
+    "chapter": 7,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 105,
+    "xref": 924,
+    "out": "assets/figures/ch07-hspta-q08-g-vs-r-ans.png",
+    "src": "assets/figures/ch07-hspta-q08-g-vs-r-ans.png",
+    "placement": "answer",
+    "alt": "Graph of acceleration due to gravity g versus distance r from Earth's centre, rising linearly to gs at r = R and falling as 1/r^2 for r > R.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch08 Q8 Ans",
+    "smask": 939
+  },
+  {
+    "id": "ch07-hspta-q25-ellipse-axes",
+    "chapter": 7,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 107,
+    "xref": 923,
+    "out": "assets/figures/ch07-hspta-q25-ellipse-axes.png",
+    "src": "assets/figures/ch07-hspta-q25-ellipse-axes.png",
+    "placement": "answer",
+    "alt": "Elliptical orbit with semi-major axis 2a along PA, semi-minor axis 2b along BC, and foci S and S'.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch08 Q25/26 Ans"
+  },
+  {
+    "id": "ch08-march2021-q14-stress-strain",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 4,
+    "xref": 86,
+    "out": "assets/figures/ch08-march2021-q14-stress-strain.png",
+    "src": "assets/figures/ch08-march2021-q14-stress-strain.png",
+    "placement": "question",
+    "alt": "Typical stress-strain curve for a metal marking points A (proportional limit), B (elastic/yield point), C, D (ultimate tensile strength), E (fracture point), and permanent set.",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q14",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/14_kamil_ch08.pdf",
+        "page": 5,
+        "xref": 76
+      }
+    ]
+  },
+  {
+    "id": "ch08-march2022-q12-stress-strain",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2022_qp.pdf",
+    "page": 6,
+    "xref": 100,
+    "out": "assets/figures/ch08-march2022-q12-stress-strain.png",
+    "src": "assets/figures/ch08-march2022-q12-stress-strain.png",
+    "placement": "question",
+    "alt": "Stress-strain curve of a steel wire marking points A, B, C, D, E and residual strain OO'.",
+    "caption": "Source: HSSLive (DHSE March 2022)",
+    "examTag": "March 2022",
+    "sourceQuestion": "March 2022 Q12"
+  },
+  {
+    "id": "ch08-say2021-q13-stress-strain",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 34,
+    "xref": 152,
+    "out": "assets/figures/ch08-say2021-q13-stress-strain.png",
+    "src": "assets/figures/ch08-say2021-q13-stress-strain.png",
+    "placement": "question",
+    "alt": "Stress-strain curve for a metal marking proportional limit A, yield point B, C, D, fracture point E, elastic/plastic behaviour, and permanent set.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "SAY 2021",
+    "sourceQuestion": "APT Kozhikode Ch08 Q13"
+  },
+  {
+    "id": "ch08-say2023-q10-two-materials",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 34,
+    "xref": 150,
+    "out": "assets/figures/ch08-say2023-q10-two-materials.png",
+    "src": "assets/figures/ch08-say2023-q10-two-materials.png",
+    "placement": "question",
+    "alt": "Stress-strain graph showing steeper linear curve A and shallower curve B for two different materials.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "SAY 2023",
+    "sourceQuestion": "APT Kozhikode Ch08 Q10"
+  },
+  {
+    "id": "ch08-say2022-q11-steel-brass",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 34,
+    "xref": 151,
+    "out": "assets/figures/ch08-say2022-q11-steel-brass.png",
+    "src": "assets/figures/ch08-say2022-q11-steel-brass.png",
+    "placement": "question",
+    "alt": "A 1.5 m steel wire carrying a 4 kg mass connected in series below to a 1 m brass wire carrying a 6 kg mass suspended from a rigid support.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "SAY 2022",
+    "sourceQuestion": "APT Kozhikode Ch08 Q11"
+  },
+  {
+    "id": "ch08-march2020-q04-beams",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 54,
+    "xref": 1214,
+    "out": "assets/figures/ch08-march2020-q04-beams.png",
+    "src": "assets/figures/ch08-march2020-q04-beams.png",
+    "placement": "question",
+    "alt": "Cross-sectional shapes of two beams: rectangular beam A and I-shaped girder beam B.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch09 Q4",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/14_kamil_ch08.pdf",
+        "page": 5,
+        "xref": 75
+      }
+    ]
+  },
+  {
+    "id": "ch08-march2020-q05-ab-curves",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 54,
+    "xref": 1213,
+    "out": "assets/figures/ch08-march2020-q05-ab-curves.png",
+    "src": "assets/figures/ch08-march2020-q05-ab-curves.png",
+    "placement": "question",
+    "alt": "Two separate stress-strain graphs for materials A and B, with A having a larger plastic region and B fracturing closer to its peak.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch09 Q5",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 116,
+        "xref": 1030
+      }
+    ]
+  },
+  {
+    "id": "ch08-march2019-q06-numeric-curve",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 55,
+    "xref": 1215,
+    "out": "assets/figures/ch08-march2019-q06-numeric-curve.png",
+    "src": "assets/figures/ch08-march2019-q06-numeric-curve.png",
+    "placement": "question",
+    "alt": "Linear stress-strain graph with stress in 10^6 N/m^2 from 0 to 250 against strain from 0 to 0.004, passing through (0.002, 150).",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2019",
+    "sourceQuestion": "Aneesh G Ch09 Q6(a)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/06_apt_numerical_qa_2026.pdf",
+        "page": 36,
+        "xref": 197
+      }
+    ]
+  },
+  {
+    "id": "ch08-imp2018-q09-metal-wire",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 55,
+    "xref": 1216,
+    "out": "assets/figures/ch08-imp2018-q09-metal-wire.png",
+    "src": "assets/figures/ch08-imp2018-q09-metal-wire.png",
+    "placement": "question",
+    "alt": "Stress-strain curve marking points A, B, C, D, E and permanent set up to 30% strain.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2018",
+    "sourceQuestion": "Aneesh G Ch09 Q9",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 116,
+        "xref": 1028
+      }
+    ]
+  },
+  {
+    "id": "ch08-imp2017-q10-ab-ductile",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 55,
+    "xref": 1217,
+    "out": "assets/figures/ch08-imp2017-q10-ab-ductile.png",
+    "src": "assets/figures/ch08-imp2017-q10-ab-ductile.png",
+    "placement": "question",
+    "alt": "Two stress-strain plots A (extended plastic range) and B (short range before fracture).",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2017",
+    "sourceQuestion": "Aneesh G Ch09 Q10",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 116,
+        "xref": 1026
+      }
+    ]
+  },
+  {
+    "id": "ch08-march2016-q13-ab-overlay",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 56,
+    "xref": 1218,
+    "out": "assets/figures/ch08-march2016-q13-ab-overlay.png",
+    "src": "assets/figures/ch08-march2016-q13-ab-overlay.png",
+    "placement": "question",
+    "alt": "Overlaid stress-strain curves for wires A and B, where A reaches higher stress and larger strain before fracture than B.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2016",
+    "sourceQuestion": "Aneesh G Ch09 Q13",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 119,
+        "xref": 1034
+      }
+    ]
+  },
+  {
+    "id": "ch08-march2015-q16b-beam-sag",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 57,
+    "xref": 1220,
+    "out": "assets/figures/ch08-march2015-q16b-beam-sag.png",
+    "src": "assets/figures/ch08-march2015-q16b-beam-sag.png",
+    "placement": "question",
+    "alt": "Rigid horizontal beam supported near both ends with a central load W causing downward sagging.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2015",
+    "sourceQuestion": "Aneesh G Ch09 Q16(b)"
+  },
+  {
+    "id": "ch08-imp2014-q17-spring-load",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 57,
+    "xref": 1221,
+    "out": "assets/figures/ch08-imp2014-q17-spring-load.png",
+    "src": "assets/figures/ch08-imp2014-q17-spring-load.png",
+    "placement": "question",
+    "alt": "Unloaded spring of length l beside the same spring extended by Δx when loaded with mass m (weight mg).",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2014",
+    "sourceQuestion": "Aneesh G Ch09 Q17"
+  },
+  {
+    "id": "ch08-march2014-q18-force-ext",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 57,
+    "xref": 1222,
+    "out": "assets/figures/ch08-march2014-q18-force-ext.png",
+    "src": "assets/figures/ch08-march2014-q18-force-ext.png",
+    "placement": "question",
+    "alt": "Force (N) versus extension (mm) grid plot for a metal wire with points A, B, C, D, and E marked.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2014",
+    "sourceQuestion": "Aneesh G Ch09 Q18",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 117,
+        "xref": 1029
+      }
+    ]
+  },
+  {
+    "id": "ch08-imp2013-q19-ab-slope",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 58,
+    "xref": 1223,
+    "out": "assets/figures/ch08-imp2013-q19-ab-slope.png",
+    "src": "assets/figures/ch08-imp2013-q19-ab-slope.png",
+    "placement": "question",
+    "alt": "Stress-strain graph showing curves A (higher slope and peak) and B (lower slope and peak).",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2013",
+    "sourceQuestion": "Aneesh G Ch09 Q19"
+  },
+  {
+    "id": "ch08-imp2011-q23b-numeric-angle",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 59,
+    "xref": 1225,
+    "out": "assets/figures/ch08-imp2011-q23b-numeric-angle.png",
+    "src": "assets/figures/ch08-imp2011-q23b-numeric-angle.png",
+    "placement": "question",
+    "alt": "Stress (x 10^10 Pa) versus strain plot inclined at 60 degrees with plateau near 7-8 x 10^10 Pa.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2011",
+    "sourceQuestion": "Aneesh G Ch09 Q23(b)"
+  },
+  {
+    "id": "ch08-march2010-q27-abc-lines",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 59,
+    "xref": 1224,
+    "out": "assets/figures/ch08-march2010-q27-abc-lines.png",
+    "src": "assets/figures/ch08-march2010-q27-abc-lines.png",
+    "placement": "question",
+    "alt": "Three straight stress-strain lines A, B, and C from the origin, with A steepest and C shallowest.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2010",
+    "sourceQuestion": "Aneesh G Ch09 Q27",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 117,
+        "xref": 1027
+      }
+    ]
+  },
+  {
+    "id": "ch08-hspta-q18a-rubber-ans",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 117,
+    "xref": 1032,
+    "out": "assets/figures/ch08-hspta-q18a-rubber-ans.png",
+    "src": "assets/figures/ch08-hspta-q18a-rubber-ans.png",
+    "placement": "answer",
+    "alt": "Upward-curving non-linear strain-stress graph for a rubber band showing large elastic strain without a plastic region.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "examTag": "Imp 2015",
+    "sourceQuestion": "HSPTA Ch09 Q18(a) Ans",
+    "smask": 1047
+  },
+  {
+    "id": "ch08-kamil-buckling-girder",
+    "chapter": 8,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/14_kamil_ch08.pdf",
+    "page": 5,
+    "xref": 74,
+    "out": "assets/figures/ch08-kamil-buckling-girder.png",
+    "src": "assets/figures/ch08-kamil-buckling-girder.png",
+    "placement": "answer",
+    "alt": "Beam bending diagrams showing (a) rectangular cross-section b x d, (b) buckling under load, and (c) I-section girder design.",
+    "caption": "Source: HSSLive (Kamil Katil Veetil)",
+    "sourceQuestion": "Kamil Ch08 Girder buckling Ans",
+    "smask": 84
+  },
+  {
+    "id": "ch09-march2021-q32-bernoulli",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2021_qp.pdf",
+    "page": 10,
+    "xref": 114,
+    "out": "assets/figures/ch09-march2021-q32-bernoulli.png",
+    "src": "assets/figures/ch09-march2021-q32-bernoulli.png",
+    "placement": "question",
+    "alt": "Flow of an ideal fluid through a pipe of varying cross-section from lower region BC (area A1, pressure P1, height h1) to upper region DE (area A2, pressure P2, height h2).",
+    "caption": "Source: HSSLive (DHSE March 2021)",
+    "examTag": "March 2021",
+    "sourceQuestion": "March 2021 Q32",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 40,
+        "xref": 169
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 40,
+        "xref": 171
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2022-q19b-hydraulic",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2022_qp.pdf",
+    "page": 8,
+    "xref": 107,
+    "out": "assets/figures/ch09-march2022-q19b-hydraulic.png",
+    "src": "assets/figures/ch09-march2022-q19b-hydraulic.png",
+    "placement": "question",
+    "alt": "Schematic diagram of a hydraulic lift with small piston of area A1 under downward force F1 and large piston of area A2 experiencing upward force F2.",
+    "caption": "Source: HSSLive (DHSE March 2022)",
+    "examTag": "March 2022",
+    "sourceQuestion": "March 2022 Q19(b)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+        "page": 39,
+        "xref": 166
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2022-q30-bernoulli",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/march_papers/march_2022_qp.pdf",
+    "page": 14,
+    "xref": 126,
+    "out": "assets/figures/ch09-march2022-q30-bernoulli.png",
+    "src": "assets/figures/ch09-march2022-q30-bernoulli.png",
+    "placement": "question",
+    "alt": "Pipe of varying cross-section rising from area A1, pressure P1, velocity V1 at height h1 to area A2, pressure P2, velocity V2 at height h2.",
+    "caption": "Source: HSSLive (DHSE March 2022)",
+    "examTag": "March 2022",
+    "sourceQuestion": "March 2022 Q30"
+  },
+  {
+    "id": "ch09-march2025-q04-vessels",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 35,
+    "xref": 155,
+    "out": "assets/figures/ch09-march2025-q04-vessels.png",
+    "src": "assets/figures/ch09-march2025-q04-vessels.png",
+    "placement": "question",
+    "alt": "Three connected vessels C (narrow), A (diverging), and B (converging) filled with different volumes of liquid to the exact same horizontal level.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2025",
+    "sourceQuestion": "March 2025 Q4 / APT Ch09 Q1",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/15_kamil_ch09.pdf",
+        "page": 10,
+        "xref": 129
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2025-q29b-hydraulic-ans",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 35,
+    "xref": 156,
+    "out": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+    "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+    "placement": "answer",
+    "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2025",
+    "sourceQuestion": "APT Kozhikode Ch09 Q2 Ans",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 130,
+        "xref": 1133
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2023-capillary-ans",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 37,
+    "xref": 161,
+    "out": "assets/figures/ch09-march2023-capillary-ans.png",
+    "src": "assets/figures/ch09-march2023-capillary-ans.png",
+    "placement": "answer",
+    "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "March 2023",
+    "sourceQuestion": "APT Kozhikode Ch09 Capillary Ans",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 138,
+        "xref": 1140
+      }
+    ]
+  },
+  {
+    "id": "ch09-terminal-vel-sphere-ans",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 40,
+    "xref": 170,
+    "out": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+    "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+    "placement": "answer",
+    "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "sourceQuestion": "APT Kozhikode Ch09 Terminal Velocity Ans"
+  },
+  {
+    "id": "ch09-imp2022-contact-acute",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 41,
+    "xref": 174,
+    "out": "assets/figures/ch09-imp2022-contact-acute.png",
+    "src": "assets/figures/ch09-imp2022-contact-acute.png",
+    "placement": "answer",
+    "alt": "Liquid droplet on a solid surface making an acute angle of contact θ (wetting liquid).",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "Imp 2022",
+    "sourceQuestion": "APT Kozhikode Ch09 Q18 Ans (acute)"
+  },
+  {
+    "id": "ch09-imp2022-contact-obtuse",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/05_apt_kozhikode_solved_pyq_2021_2025.pdf",
+    "page": 41,
+    "xref": 175,
+    "out": "assets/figures/ch09-imp2022-contact-obtuse.png",
+    "src": "assets/figures/ch09-imp2022-contact-obtuse.png",
+    "placement": "answer",
+    "alt": "Liquid droplet on a solid surface making an obtuse angle of contact θ (non-wetting liquid such as mercury on glass).",
+    "caption": "Source: HSSLive (APT Kozhikode)",
+    "examTag": "Imp 2022",
+    "sourceQuestion": "APT Kozhikode Ch09 Q18 Ans (obtuse)"
+  },
+  {
+    "id": "ch09-imp2020-q04-bernoulli",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 60,
+    "xref": 1226,
+    "out": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+    "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+    "placement": "question",
+    "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2020",
+    "sourceQuestion": "Aneesh G Ch10 Q4",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/15_kamil_ch09.pdf",
+        "page": 9,
+        "xref": 113
+      },
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 131,
+        "xref": 1130
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2020-q05-hydraulic",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 60,
+    "xref": 1227,
+    "out": "assets/figures/ch09-march2020-q05-hydraulic.png",
+    "src": "assets/figures/ch09-march2020-q05-hydraulic.png",
+    "placement": "question",
+    "alt": "Hydraulic lift diagram showing downward force F on a small left piston lifting a car on the wide right piston.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2020",
+    "sourceQuestion": "Aneesh G Ch10 Q5",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/15_kamil_ch09.pdf",
+        "page": 9,
+        "xref": 112
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2019-q09b-venturi",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 61,
+    "xref": 1228,
+    "out": "assets/figures/ch09-march2019-q09b-venturi.png",
+    "src": "assets/figures/ch09-march2019-q09b-venturi.png",
+    "placement": "question",
+    "alt": "Two horizontal constricted pipes figure (a) and figure (b) with vertical pressure standpipes showing liquid levels at wide and narrow sections.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2019",
+    "sourceQuestion": "Aneesh G Ch10 Q9(b)"
+  },
+  {
+    "id": "ch09-imp2019-q08-bernoulli",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 61,
+    "xref": 1229,
+    "out": "assets/figures/ch09-imp2019-q08-bernoulli.png",
+    "src": "assets/figures/ch09-imp2019-q08-bernoulli.png",
+    "placement": "question",
+    "alt": "Pipe of varying cross-section from BC (area A1, P1, h1) to DE (area A2, P2, h2) for Bernoulli derivation.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2019",
+    "sourceQuestion": "Aneesh G Ch10 Q8"
+  },
+  {
+    "id": "ch09-imp2018-q12-bernoulli",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 61,
+    "xref": 1230,
+    "out": "assets/figures/ch09-imp2018-q12-bernoulli.png",
+    "src": "assets/figures/ch09-imp2018-q12-bernoulli.png",
+    "placement": "question",
+    "alt": "Uniformly expanding inclined pipe BC to DE with fluid displacements v1Δt and v2Δt at heights h1 and h2.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2018",
+    "sourceQuestion": "Aneesh G Ch10 Q12"
+  },
+  {
+    "id": "ch09-march2018-q15-hydraulic-car",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 62,
+    "xref": 1231,
+    "out": "assets/figures/ch09-march2018-q15-hydraulic-car.png",
+    "src": "assets/figures/ch09-march2018-q15-hydraulic-car.png",
+    "placement": "question",
+    "alt": "Hydraulic lift with piston areas A1 and A2, downward force F1 on left piston, and upward force F2 lifting a car.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2018",
+    "sourceQuestion": "Aneesh G Ch10 Q15"
+  },
+  {
+    "id": "ch09-imp2017-q18-tube-pq",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 63,
+    "xref": 1232,
+    "out": "assets/figures/ch09-imp2017-q18-tube-pq.png",
+    "src": "assets/figures/ch09-imp2017-q18-tube-pq.png",
+    "placement": "question",
+    "alt": "Horizontal tube with wide section P and narrow section Q, each fitted with vertical capillary standpipes showing higher column in P.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2017",
+    "sourceQuestion": "Aneesh G Ch10 Q18"
+  },
+  {
+    "id": "ch09-march2017-q20-continuity",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 63,
+    "xref": 1234,
+    "out": "assets/figures/ch09-march2017-q20-continuity.png",
+    "src": "assets/figures/ch09-march2017-q20-continuity.png",
+    "placement": "question",
+    "alt": "Converging-diverging streamtube showing cross-sections P, R (narrowest), and Q.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2017",
+    "sourceQuestion": "Aneesh G Ch10 Q20"
+  },
+  {
+    "id": "ch09-march2017-q21-capillary",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 63,
+    "xref": 1233,
+    "out": "assets/figures/ch09-march2017-q21-capillary.png",
+    "src": "assets/figures/ch09-march2017-q21-capillary.png",
+    "placement": "question",
+    "alt": "Capillary tube dipped in liquid showing capillary rise h and pressure Pa above the meniscus.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2017",
+    "sourceQuestion": "Aneesh G Ch10 Q21"
+  },
+  {
+    "id": "ch09-imp2015-q26b-fig1",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 64,
+    "xref": 1235,
+    "out": "assets/figures/ch09-imp2015-q26b-fig1.png",
+    "src": "assets/figures/ch09-imp2015-q26b-fig1.png",
+    "placement": "question",
+    "alt": "Horizontal constricted pipe Figure 1 showing higher liquid level in the vertical standpipe over the constricted narrow section.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2015",
+    "sourceQuestion": "Aneesh G Ch10 Q26(b) Fig 1",
+    "smask": 1327
+  },
+  {
+    "id": "ch09-imp2015-q26b-fig2",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 64,
+    "xref": 1236,
+    "out": "assets/figures/ch09-imp2015-q26b-fig2.png",
+    "src": "assets/figures/ch09-imp2015-q26b-fig2.png",
+    "placement": "question",
+    "alt": "Horizontal constricted pipe Figure 2 showing lower liquid level in the vertical standpipe over the constricted narrow section.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2015",
+    "sourceQuestion": "Aneesh G Ch10 Q26(b) Fig 2",
+    "smask": 1328
+  },
+  {
+    "id": "ch09-march2015-q28-barometer",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 65,
+    "xref": 1237,
+    "out": "assets/figures/ch09-march2015-q28-barometer.png",
+    "src": "assets/figures/ch09-march2015-q28-barometer.png",
+    "placement": "question",
+    "alt": "Torricelli mercury barometer: closed inverted vertical glass tube standing in a dish of mercury.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2015",
+    "sourceQuestion": "Aneesh G Ch10 Q28"
+  },
+  {
+    "id": "ch09-imp2014-q29-contact-angle",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 65,
+    "xref": 1238,
+    "out": "assets/figures/ch09-imp2014-q29-contact-angle.png",
+    "src": "assets/figures/ch09-imp2014-q29-contact-angle.png",
+    "placement": "question",
+    "alt": "Liquid drop resting on a solid surface showing acute contact angle θ and interfacial surface tension vectors Sla, Ssa, Ssl.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2014",
+    "sourceQuestion": "Aneesh G Ch10 Q29"
+  },
+  {
+    "id": "ch09-march2014-q34-soap-bubbles",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 66,
+    "xref": 1239,
+    "out": "assets/figures/ch09-march2014-q34-soap-bubbles.png",
+    "src": "assets/figures/ch09-march2014-q34-soap-bubbles.png",
+    "placement": "question",
+    "alt": "Large soap bubble A and small soap bubble B connected through a horizontal tube with stopcock C in the middle.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2014",
+    "sourceQuestion": "Aneesh G Ch10 Q34(c)",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 128,
+        "xref": 1137
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2014-q33c-skydiver",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 66,
+    "xref": 1241,
+    "out": "assets/figures/ch09-march2014-q33c-skydiver.png",
+    "src": "assets/figures/ch09-march2014-q33c-skydiver.png",
+    "placement": "question",
+    "alt": "Speed-time graph of a falling skydiver showing acceleration A, plateau B before parachute opens, sharp deceleration C, and lower terminal velocity D.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2014",
+    "sourceQuestion": "Aneesh G Ch10 Q33(c)"
+  },
+  {
+    "id": "ch09-imp2013-q36-two-balls",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 66,
+    "xref": 1242,
+    "out": "assets/figures/ch09-imp2013-q36-two-balls.png",
+    "src": "assets/figures/ch09-imp2013-q36-two-balls.png",
+    "placement": "question",
+    "alt": "Two light balls suspended side by side by vertical strings.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2013",
+    "sourceQuestion": "Aneesh G Ch10 Q36"
+  },
+  {
+    "id": "ch09-imp2013-q37-capillary-cut",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 67,
+    "xref": 1243,
+    "out": "assets/figures/ch09-imp2013-q37-capillary-cut.png",
+    "src": "assets/figures/ch09-imp2013-q37-capillary-cut.png",
+    "placement": "question",
+    "alt": "Thin capillary tube dipped in water showing water rising to height h and intermediate level A.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "Imp 2013",
+    "sourceQuestion": "Aneesh G Ch10 Q37"
+  },
+  {
+    "id": "ch09-march2013-q39-three-vessels",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 67,
+    "xref": 1244,
+    "out": "assets/figures/ch09-march2013-q39-three-vessels.png",
+    "src": "assets/figures/ch09-march2013-q39-three-vessels.png",
+    "placement": "question",
+    "alt": "Three vessels A (flaring outward), B (tapering upward), and C (cylindrical) filled to the same liquid height.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2013",
+    "sourceQuestion": "Aneesh G Ch10 Q39",
+    "alsoUsedIn": [
+      {
+        "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+        "page": 127,
+        "xref": 1131
+      }
+    ]
+  },
+  {
+    "id": "ch09-march2013-q40-bernoulli",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 67,
+    "xref": 1245,
+    "out": "assets/figures/ch09-march2013-q40-bernoulli.png",
+    "src": "assets/figures/ch09-march2013-q40-bernoulli.png",
+    "placement": "question",
+    "alt": "Curved pipe of varying cross-section from BC (height h1) to DE (height h2) illustrating Bernoulli's principle.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2013",
+    "sourceQuestion": "Aneesh G Ch10 Q40"
+  },
+  {
+    "id": "ch09-march2011-q50-two-discs",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/03_aneesh_g_pyqs.pdf",
+    "page": 69,
+    "xref": 1247,
+    "out": "assets/figures/ch09-march2011-q50-two-discs.png",
+    "src": "assets/figures/ch09-march2011-q50-two-discs.png",
+    "placement": "question",
+    "alt": "Two parallel horizontal discs BC (upper, fixed) and DE (lower) with air blown downward through a central hole in BC.",
+    "caption": "Source: HSSLive (Aneesh G)",
+    "examTag": "March 2011",
+    "sourceQuestion": "Aneesh G Ch10 Q50"
+  },
+  {
+    "id": "ch09-hspta-q07-torricelli-ans",
+    "chapter": 9,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 134,
+    "xref": 1132,
+    "out": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+    "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+    "placement": "answer",
+    "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "sourceQuestion": "HSPTA Ch10 Q7 Ans",
+    "smask": 1146
+  }
+]

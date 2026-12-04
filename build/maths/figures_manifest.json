@@ -1,0 +1,314 @@
+[
+  {
+    "src": "assets/maths/venn-a-minus-b.svg",
+    "alt": "Venn diagram of overlapping sets A and B inside universal set U with the region A minus B shaded.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "question",
+    "chapter": 1,
+    "questionsHint": ["March 2025 Q3(i)"]
+  },
+  {
+    "src": "assets/maths/venn-m01-march2018-q28.svg",
+    "alt": "Venn diagram of universal set U = {1..13} showing A = {3, 4, 6, 10}, B = {2, 3, 4, 5, 11}, overlap A intersect B = {3, 4}, and remaining elements {1, 7, 8, 9, 12, 13} outside A union B.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "question",
+    "chapter": 1,
+    "questionsHint": ["March 2018 Q28"]
+  },
+  {
+    "src": "assets/maths/venn-subset-n-minus-m.svg",
+    "alt": "Venn diagram of M subset N inside universal set U with the outer ring N minus M shaded.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 1,
+    "questionsHint": ["December 2020 Q19(ii)"]
+  },
+  {
+    "src": "assets/maths/venn-a-union-b-comp.svg",
+    "alt": "Venn diagram of overlapping sets A and B inside universal set U with the exterior region (A union B)' shaded.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 1,
+    "questionsHint": ["Improvement 2019 Q22(i)"]
+  },
+  {
+    "src": "assets/maths/venn-a-comp-union-b-comp.svg",
+    "alt": "Venn diagram of overlapping sets A and B inside universal set U with the entire universal set shaded except the central intersection A intersect B, representing A' union B'.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 1,
+    "questionsHint": ["Improvement 2019 Q22(ii)"]
+  },
+  {
+    "src": "assets/maths/venn-subset-a-intersect-b.svg",
+    "alt": "Venn diagram of A subset B inside universal set U with inner circle A shaded, representing A intersect B = A.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 1,
+    "questionsHint": ["March 2016 Q32(b)"]
+  },
+  {
+    "src": "assets/maths/venn-a-intersect-b.svg",
+    "alt": "Venn diagram of overlapping sets A and B inside universal set U with the central intersection region A intersect B shaded.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 1,
+    "questionsHint": ["General two-set intersection template"]
+  },
+  {
+    "src": "assets/maths/venn-subset-b-minus-a.svg",
+    "alt": "Venn diagram of A subset B inside universal set U with the outer ring B minus A shaded.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 1,
+    "questionsHint": ["Improvement 2013 Q37(b)"]
+  },
+  {
+    "src": "assets/maths/graph-abs-x.svg",
+    "alt": "Graph of f(x) = |x|, a V-shaped curve with vertex at (0, 0) passing through (-2, 2), (-1, 1), (1, 1), and (2, 2).",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 2,
+    "questionsHint": ["March 2023 Q9(ii)", "January 2022 Q15(b)", "September 2021 Q17(i)", "March 2017 Q29(c)", "Improvement 2014 Q35(b)"]
+  },
+  {
+    "src": "assets/maths/graph-abs-x-plus-1.svg",
+    "alt": "Graph of f(x) = |x| + 1, a V-shaped curve with vertex at (0, 1) passing through (-2, 3), (-1, 2), (1, 2), and (2, 3).",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "question",
+    "chapter": 2,
+    "questionsHint": ["December 2020 Q19(ii) (question graph)", "June 2022 Q13(ii) (answer)", "March 2013 Q40 (answer)"]
+  },
+  {
+    "src": "assets/maths/graph-abs-x-minus-2.svg",
+    "alt": "Graph of f(x) = |x - 2|, a V-shaped curve with vertex at (2, 0) passing through (0, 2), (1, 1), (3, 1), and (4, 2).",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 2,
+    "questionsHint": ["March 2025 Q3(i)"]
+  },
+  {
+    "src": "assets/maths/graph-reciprocal.svg",
+    "alt": "Graph of f(x) = 1/x for x != 0, showing a rectangular hyperbola in quadrants I and III passing through (1, 1) and (-1, -1).",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 2,
+    "questionsHint": ["March 2024 Q5(i)"]
+  },
+  {
+    "src": "assets/maths/graph-signum.svg",
+    "alt": "Graph of the signum function: horizontal ray y = 1 for x > 0 with open circle at (0, 1), point (0, 0), and horizontal ray y = -1 for x < 0 with open circle at (0, -1).",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 2,
+    "questionsHint": ["March 2014 Q37(a) (answer)", "March 2009 Q52(c) (question)"]
+  },
+  {
+    "src": "assets/figures-maths/ch02-march2020-q20a-match.png",
+    "alt": "Matching table pairing four function graphs (a) cubic y = x^3, (b) signum function, (c) identity line y = x, and (d) reciprocal hyperbola y = 1/x with five algebraic definitions.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 2,
+    "questionsHint": ["March 2020 Q20(a)"]
+  },
+  {
+    "src": "assets/figures-maths/ch02-march2019-q22-trig.png",
+    "alt": "Graph of the sine function y = sin x on [-3pi, 3pi], oscillating between -1 and 1 and passing through the origin (0, 0).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 2,
+    "questionsHint": ["Ch02 March 2019 Q22", "Ch03 March 2019 Q22", "Ch12 March 2019 Q25"]
+  },
+  {
+    "src": "assets/figures-maths/ch02-march2019-q23-piecewise.png",
+    "alt": "Graph of a piecewise function f(x) with ray y = x for x < 0 (open circle at (0, 0)) and constant ray y = 1 for x >= 0 (closed dot at (0, 1)).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 2,
+    "questionsHint": ["March 2019 Q23"]
+  },
+  {
+    "src": "assets/figures-maths/ch02-march2018-q26-graphs.png",
+    "alt": "Three side-by-side graphs: (a) hyperbola y = 1/x through (1, 1) and (-1, -1), (b) greatest integer step function, and (c) rightward parabola failing the vertical line test.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 2,
+    "questionsHint": ["March 2018 Q26"]
+  },
+  {
+    "src": "assets/figures-maths/ch02-march2018-q27-semicircle.png",
+    "alt": "Upper semicircle centred at the origin (0, 0) passing through (-4, 0), (0, 4), and (4, 0).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 2,
+    "questionsHint": ["March 2018 Q27"]
+  },
+  {
+    "src": "assets/figures-maths/ch03-imp2018-q25b-chord.png",
+    "alt": "Circle with centre O and chord AB subtending angle AOB = 30 degrees, with base angles OAB = OBA = 75 degrees and point P on minor arc AB.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 3,
+    "questionsHint": ["Improvement 2018 Q25(b)/(c)"]
+  },
+  {
+    "src": "assets/maths/graph-sin-2x.svg",
+    "alt": "Graph of f(x) = sin 2x on [-3pi/2, 3pi/2], oscillating between -1 and 1 with zeros at integer multiples of pi/2.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 3,
+    "questionsHint": ["March 2008 Q55(ii)"]
+  },
+  {
+    "src": "assets/maths/numline-ge-2.svg",
+    "alt": "Real number line showing x >= 2 with a closed dot at 2 and shaded ray extending right toward +infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["March 2025 Q2(ii)"]
+  },
+  {
+    "src": "assets/maths/numline-le-6.svg",
+    "alt": "Real number line showing x <= 6 with a closed dot at 6 and shaded ray extending left toward -infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["March 2024 Q4(ii)"]
+  },
+  {
+    "src": "assets/maths/numline-gt-neg1.svg",
+    "alt": "Real number line showing x > -1 with an open circle at -1 and shaded ray extending right toward +infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["March 2023 Q6"]
+  },
+  {
+    "src": "assets/maths/numline-gt-neg3.svg",
+    "alt": "Real number line showing x > -3 with an open circle at -3 and shaded ray extending right toward +infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["March 2021 Q9(i)", "Improvement 2014 Q21"]
+  },
+  {
+    "src": "assets/maths/numline-le-2.svg",
+    "alt": "Real number line showing x <= 2 with a closed dot at 2 and shaded ray extending left toward -infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["March 2018 Q14(b)"]
+  },
+  {
+    "src": "assets/maths/numline-lt-3.svg",
+    "alt": "Real number line showing x < 3 with an open circle at 3 and shaded ray extending left toward -infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["Improvement 2015 Q19", "March 2014 Q22"]
+  },
+  {
+    "src": "assets/maths/numline-lt-4.svg",
+    "alt": "Real number line showing x < 4 with an open circle at 4 and shaded ray extending left toward -infinity.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 5,
+    "questionsHint": ["March 2013 Q24"]
+  },
+  {
+    "src": "assets/figures-maths/ch09-imp2023-q06-triangle.png",
+    "alt": "Triangle with vertices P = (2, 3), B = (0, 2), and A = (2, 0), showing dashed altitude PC perpendicular to AB.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 9,
+    "questionsHint": ["Improvement 2023 Q6"]
+  },
+  {
+    "src": "assets/figures-maths/ch09-imp2020-q16-circle.png",
+    "alt": "Unit circle centred at O with radius OP making 30 degrees with the positive x-axis and a tangent line at P.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 9,
+    "questionsHint": ["Improvement 2020 Q16"]
+  },
+  {
+    "src": "assets/figures-maths/ch09-march2020-q17-segment.png",
+    "alt": "First-quadrant XY plane showing line segment AB joining A = (2, 3) and B = (4, 1).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 9,
+    "questionsHint": ["March 2020 Q17"]
+  },
+  {
+    "src": "assets/figures-maths/ch09-march2019-q21-circle.png",
+    "alt": "Unit circle centred at origin intersected by line L making 30 degrees with the positive x-axis at points A and B.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 9,
+    "questionsHint": ["March 2019 Q21"]
+  },
+  {
+    "src": "assets/figures-maths/ch10-march2025-q03-circle.png",
+    "alt": "Circle in the first quadrant touching the x-axis at (2, 0) and the y-axis at (0, 2).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 10,
+    "questionsHint": ["March 2025 Q3"]
+  },
+  {
+    "src": "assets/figures-maths/ch10-imp2020-q20-ellipse.png",
+    "alt": "Horizontal ellipse centred at the origin with foci A and B on the x-axis and right-angled triangle ABC where BC is perpendicular to AB.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 10,
+    "questionsHint": ["Improvement 2020 Q20"]
+  },
+  {
+    "src": "assets/figures-maths/ch10-march2020-q22-ellipse.png",
+    "alt": "Vertical ellipse centred at the origin with x-intercepts A(-2, 0), B(2, 0) and vertices C(0, -3), D(0, 3).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 10,
+    "questionsHint": ["March 2020 Q22"]
+  },
+  {
+    "src": "assets/figures-maths/ch10-imp2018-q26-ellipse-circle.png",
+    "alt": "Ellipse centred at the origin with major-axis vertices A and B and a smaller inscribed circle passing through A, B, and lower co-vertex C.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 10,
+    "questionsHint": ["Improvement 2018 Q26"]
+  },
+  {
+    "src": "assets/figures-maths/ch10-march2018-q28-ellipse-line.png",
+    "alt": "Horizontal ellipse x^2/25 + y^2/9 = 1 with line L passing through its positive x-vertex and positive y-co-vertex.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 10,
+    "questionsHint": ["March 2018 Q28"]
+  },
+  {
+    "src": "assets/figures-maths/ch11-march2020-q10-cuboid.png",
+    "alt": "Rectangular cuboid in the first octant with one corner at origin O, edge lengths 3 along X, 4 along Y, and 5 along Z, and vertices P, Q, R, S.",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 11,
+    "questionsHint": ["March 2020 Q10"]
+  },
+  {
+    "src": "assets/maths/axes-3d-octants.svg",
+    "alt": "Three-dimensional Cartesian coordinate axes X'OX, Y'OY, and Z'OZ intersecting at origin O with octant I (+, +, +) labelled.",
+    "caption": "Diagram by PYQ Lab",
+    "placement": "answer",
+    "chapter": 11,
+    "questionsHint": ["Octant sign-convention questions"]
+  },
+  {
+    "src": "assets/figures-maths/ch12-imp2020-q19-graph.png",
+    "alt": "Piecewise function graph f(x): parabola y = x^2 for x <= 1 ending at closed dot (1, 1), and line y = x + 1 for x > 1 starting at open circle (1, 2).",
+    "caption": "Source: HSSLIVE",
+    "placement": "question",
+    "chapter": 12,
+    "questionsHint": ["Improvement 2020 Q19"]
+  }
+]

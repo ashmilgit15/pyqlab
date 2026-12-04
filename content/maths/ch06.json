@@ -1,0 +1,4099 @@
+{
+  "number": 6,
+  "title": "Permutations and Combinations",
+  "blurb": "Fundamental principle of counting, factorials, permutations, word and digit arrangements, combinations, Pascal's identity, and geometric counting — 150 board questions from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "m06-q001",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of arrangements of the letters of the word ‘MATHEMATICS’. How many of these start with H?</p>",
+      "steps": [
+        "The word MATHEMATICS has $11$ letters: M appears $2$ times, A appears $2$ times, T appears $2$ times, and H, E, I, C, S appear $1$ time each.",
+        "Total arrangements $= \\frac{11!}{2!\\,2!\\,2!} = \\frac{39916800}{8} = 4989600$.",
+        "If H is fixed at the first place, the remaining $10$ letters (with $2$ M's, $2$ A's, $2$ T's) can be arranged in $\\frac{10!}{2!\\,2!\\,2!} = \\frac{3628800}{8} = 453600$ ways."
+      ],
+      "finalAnswer": "<p>Total arrangements $= 4989600$; arrangements starting with H $= 453600$</p>",
+      "boardTip": "Check every letter frequency first ($2+2+2+1+1+1+1+1 = 11$). Fixing H removes $1$ non-repeated letter, leaving the $2!\\,2!\\,2!$ denominator unchanged.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 1,
+        "part": "",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q002",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^nC_r = \\dots$</p><ul><li>a) $\\frac{n!}{r!}$</li><li>b) $\\frac{n!}{r!(n-r)!}$</li><li>c) $\\frac{n!}{(n-r)!}$</li><li>d) $\\frac{(n-r)!}{r!}$</li></ul>",
+      "steps": [
+        "The number of combinations of $n$ distinct objects taken $r$ at a time is defined as ${}^nC_r = \\frac{{}^nP_r}{r!}$.",
+        "Since ${}^nP_r = \\frac{n!}{(n-r)!}$, substituting gives ${}^nC_r = \\frac{n!}{r!(n-r)!}$, which is option b)."
+      ],
+      "finalAnswer": "<p>b) $\\frac{n!}{r!(n-r)!}$</p>",
+      "boardTip": "Distinguish ${}^nP_r = \\frac{n!}{(n-r)!}$ (option c) from ${}^nC_r = \\frac{n!}{r!(n-r)!}$ (option b) by the extra $r!$ in the denominator.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 2,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q003",
+      "marks": "3",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can one select a cricket team of eleven from $17$ players in which only $5$ players can bowl if each cricket team of $11$ must include exactly $4$ bowlers?</p>",
+      "steps": [
+        "Out of $17$ players, $5$ are bowlers and $17 - 5 = 12$ are non-bowlers.",
+        "We must choose $4$ bowlers from $5$ and the remaining $11 - 4 = 7$ players from the $12$ non-bowlers.",
+        "Number of ways $= {}^5C_4 \\times {}^{12}C_7 = 5 \\times \\frac{12 \\times 11 \\times 10 \\times 9 \\times 8}{5 \\times 4 \\times 3 \\times 2 \\times 1} = 5 \\times 792 = 3960$."
+      ],
+      "finalAnswer": "<p>$3960$</p>",
+      "boardTip": "Split the pool into bowlers ($5$) and others ($12$) first, then check that $4 + 7 = 11$ players are selected.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2025,
+        "number": 2,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^nC_r = \\dots$</p><ul><li>A) $\\frac{n(n-1)!}{r!}$</li><li>B) $\\frac{n!}{r!(n-r)!}$</li><li>C) $\\frac{n!}{r!(n-r)!}$</li><li>D) $\\frac{n!}{r!}$</li></ul>",
+      "steps": [
+        "By definition, the number of combinations of $n$ distinct objects taken $r$ at a time is ${}^nC_r = \\frac{n!}{r!(n-r)!}$.",
+        "In the printed question paper, options B) and C) are both printed identically as $\\frac{n!}{r!(n-r)!}$; the published answer key selects B)."
+      ],
+      "finalAnswer": "<p>B) $\\frac{n!}{r!(n-r)!}$</p>",
+      "boardTip": "Remember ${}^nC_r = \\frac{n!}{r!(n-r)!}$ for $0 \\le r \\le n$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 3,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways a committee consisting of $3$ men and $2$ women, can be chosen from $7$ men and $5$ women?</p>",
+      "steps": [
+        "$3$ men can be chosen from $7$ men in ${}^7C_3 = \\frac{7 \\times 6 \\times 5}{3 \\times 2 \\times 1} = 35$ ways, and $2$ women from $5$ women in ${}^5C_2 = \\frac{5 \\times 4}{2 \\times 1} = 10$ ways.",
+        "By the multiplication principle, total committees $= {}^7C_3 \\times {}^5C_2 = 35 \\times 10 = 350$."
+      ],
+      "finalAnswer": "<p>$350$</p>",
+      "boardTip": "Use multiplication when selections from two disjoint groups are combined into one committee.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 3,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>If ${}^nP_r = 840$ and ${}^nC_r = 35$, then find the value of $r$.</p>",
+      "steps": [
+        "Use the relation ${}^nP_r = r! \\times {}^nC_r$.",
+        "Substitute the given values: $840 = r! \\times 35 \\implies r! = \\frac{840}{35} = 24 = 4!$, so $r = 4$."
+      ],
+      "finalAnswer": "<p>$r = 4$</p>",
+      "boardTip": "Whenever both ${}^nP_r$ and ${}^nC_r$ are given, divide ${}^nP_r$ by ${}^nC_r$ directly to get $r!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 4,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q007",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of permutations of the letters of the word ATTITTUDE.</p>",
+      "steps": [
+        "As printed in the question paper, the word ATTITTUDE has $9$ letters in which T appears $4$ times and A, I, U, D, E appear $1$ time each.",
+        "Number of permutations $= \\frac{9!}{4!} = 9 \\times 8 \\times 7 \\times 6 \\times 5 = 15120$."
+      ],
+      "finalAnswer": "<p>$15120$</p>",
+      "boardTip": "Count the exact letters printed in the question before dividing by the factorials of repeated letters.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2024,
+        "number": 4,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q008",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>${}^nP_r = \\dots$</p><ul><li>A) $\\frac{(n-r)!}{n!}$</li><li>B) $\\frac{n!}{(n-r)!}$</li><li>C) $\\frac{n!}{r!(n-r)!}$</li><li>D) $\\frac{n!}{r!}$</li></ul>",
+      "steps": [
+        "The number of permutations of $n$ distinct objects taken $r$ at a time ($0 \\le r \\le n$) is ${}^nP_r = n(n-1)\\cdots(n-r+1)$.",
+        "Multiplying and dividing by $(n-r)!$ gives ${}^nP_r = \\frac{n!}{(n-r)!}$, which is option B)."
+      ],
+      "finalAnswer": "<p>B) $\\frac{n!}{(n-r)!}$</p>",
+      "boardTip": "Do not divide by $r!$ in ${}^nP_r$; order matters in permutations, unlike ${}^nC_r$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 5,
+        "part": "i",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q009",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $n$ if ${}^{n-1}P_3 : {}^nP_4 = 1 : 9$.</p>",
+      "steps": [
+        "Write the ratio in factor form (for $n \\ge 4$): $\\frac{{}^{n-1}P_3}{{}^nP_4} = \\frac{(n-1)(n-2)(n-3)}{n(n-1)(n-2)(n-3)} = \\frac{1}{n}$.",
+        "Equating to $\\frac{1}{9}$ gives $\\frac{1}{n} = \\frac{1}{9} \\implies n = 9$."
+      ],
+      "finalAnswer": "<p>$n = 9$</p>",
+      "boardTip": "Expand ${}^{n-1}P_3$ and ${}^nP_4$ into products rather than factorials so $(n-1)(n-2)(n-3)$ cancels immediately.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 5,
+        "part": "ii",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q010",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A bag contains $6$ red balls and $8$ green balls. Determine the number of ways in which $4$ red balls and $5$ green balls can be selected.</p>",
+      "steps": [
+        "$4$ red balls can be selected from $6$ red balls in ${}^6C_4 = {}^6C_2 = \\frac{6 \\times 5}{2} = 15$ ways.",
+        "$5$ green balls can be selected from $8$ green balls in ${}^8C_5 = {}^8C_3 = \\frac{8 \\times 7 \\times 6}{3 \\times 2 \\times 1} = 56$ ways.",
+        "Total number of selections $= {}^6C_4 \\times {}^8C_5 = 15 \\times 56 = 840$."
+      ],
+      "finalAnswer": "<p>$840$</p>",
+      "boardTip": "Use ${}^nC_r = {}^nC_{n-r}$ to simplify ${}^6C_4 = {}^6C_2$ and ${}^8C_5 = {}^8C_3$ quickly without arithmetic slips.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 6,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q011",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of arrangements of the letters of the word ‘INSTITUTE’. How many of them begin with N?</p>",
+      "steps": [
+        "The word INSTITUTE has $9$ letters: I appears $2$ times, T appears $3$ times, and N, S, U, E appear $1$ time each.",
+        "Total arrangements $= \\frac{9!}{2!\\,3!} = \\frac{362880}{12} = 30240$.",
+        "Fixing N in the first position leaves $8$ letters (with $2$ I's and $3$ T's), giving $\\frac{8!}{2!\\,3!} = \\frac{40320}{12} = 3360$ arrangements."
+      ],
+      "finalAnswer": "<p>Total arrangements $= 30240$; beginning with N $= 3360$</p>",
+      "boardTip": "Note that fixing N leaves all $2$ I's and $3$ T's in the remaining $8$ positions, so divide by $2!\\,3!$ in both parts.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 7,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q012",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>Four cards are drawn from a pack of $52$ playing cards. In how many ways can it be done?</p>",
+      "steps": [
+        "Drawing $4$ cards out of $52$ playing cards is a selection where order does not matter.",
+        "Number of ways $= {}^{52}C_4 = \\frac{52 \\times 51 \\times 50 \\times 49}{4 \\times 3 \\times 2 \\times 1} = 270725$."
+      ],
+      "finalAnswer": "<p>${}^{52}C_4 = 270725$</p>",
+      "boardTip": "Card-hand questions are combinations (${}^{52}C_r$), not permutations.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q013",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>Four cards are drawn from a pack of $52$ playing cards. In how many ways do these $4$ cards contain $2$ red and $2$ black cards?</p>",
+      "steps": [
+        "A standard deck of $52$ cards has $26$ red cards and $26$ black cards.",
+        "Selecting $2$ red cards from $26$ and $2$ black cards from $26$ can be done in ${}^{26}C_2 \\times {}^{26}C_2$ ways.",
+        "Compute ${}^{26}C_2 = \\frac{26 \\times 25}{2} = 325$, so total ways $= 325 \\times 325 = 105625$."
+      ],
+      "finalAnswer": "<p>$105625$</p>",
+      "boardTip": "Remember a $52$-card deck splits into $26$ red ($13$ hearts $+\\ 13$ diamonds) and $26$ black ($13$ spades $+\\ 13$ clubs).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q014",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_9 = {}^nC_8$, find ${}^nC_{17}$.</p>",
+      "steps": [
+        "Using the property ${}^nC_a = {}^nC_b \\implies a = b$ or $a + b = n$, since $9 \\neq 8$, we have $n = 9 + 8 = 17$.",
+        "Therefore ${}^nC_{17} = {}^{17}C_{17} = 1$."
+      ],
+      "finalAnswer": "<p>${}^{17}C_{17} = 1$</p>",
+      "boardTip": "Remember both ${}^nC_n = 1$ and ${}^nC_0 = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 9,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q015",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of arrangements of the letters of the word INDEPENDENCE, taken all at a time, which starts with the letter P.</p>",
+      "steps": [
+        "The word INDEPENDENCE has $12$ letters: N appears $3$ times, E appears $4$ times, D appears $2$ times, and I, P, C appear $1$ time each.",
+        "Fixing P at the first place leaves $11$ letters (with $3$ N's, $4$ E's, $2$ D's) to arrange in the remaining $11$ positions.",
+        "Number of arrangements $= \\frac{11!}{3!\\,4!\\,2!} = \\frac{39916800}{6 \\times 24 \\times 2} = \\frac{39916800}{288} = 138600$."
+      ],
+      "finalAnswer": "<p>$138600$</p>",
+      "boardTip": "When P is fixed first, use $11!$ in the numerator, not $12!$ (total arrangements without fixing P would be $12!/(3!\\,4!\\,2!) = 1663200$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 9,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q016",
+      "marks": "1",
+      "examTags": [
+        "June 2022"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_9 = {}^nC_8$, then $n = \\dots$</p>",
+      "steps": [
+        "Since ${}^nC_a = {}^nC_b$ with $a \\neq b$ implies $n = a + b$, here $n = 9 + 8$.",
+        "Thus $n = 17$."
+      ],
+      "finalAnswer": "<p>$n = 17$</p>",
+      "boardTip": "State the identity ${}^nC_r = {}^nC_{n-r}$ before writing $n = 9 + 8 = 17$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "june",
+        "year": 2022,
+        "number": 10,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q017",
+      "marks": "1",
+      "examTags": [
+        "June 2022"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>${}^nP_r = \\dots$</p>",
+      "steps": [
+        "The number of permutations of $n$ distinct objects taken $r$ at a time ($0 \\le r \\le n$) is ${}^nP_r$.",
+        "Its factorial formula is ${}^nP_r = \\frac{n!}{(n-r)!}$."
+      ],
+      "finalAnswer": "<p>$\\frac{n!}{(n-r)!}$</p>",
+      "boardTip": "Include the domain $0 \\le r \\le n$ when writing the formula.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "june",
+        "year": 2022,
+        "number": 10,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q018",
+      "marks": "2",
+      "examTags": [
+        "June 2022"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of permutations using all the letters of the word “MATHEMATICS”.</p>",
+      "steps": [
+        "MATHEMATICS has $11$ letters with M repeated $2$ times, A repeated $2$ times, T repeated $2$ times, and H, E, I, C, S appearing once each.",
+        "Number of permutations $= \\frac{11!}{2!\\,2!\\,2!} = \\frac{39916800}{8} = 4989600$."
+      ],
+      "finalAnswer": "<p>$4989600$</p>",
+      "boardTip": "Simplify $\\frac{11!}{8}$ as $11 \\times 10 \\times 9 \\times 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2$ after cancelling $8$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "june",
+        "year": 2022,
+        "number": 10,
+        "part": "iii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q019",
+      "marks": "2",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many $3$-digit numbers can be formed from the digits $1, 2, 3, 4, 5$, assuming that repetition of digits is allowed?</p>",
+      "steps": [
+        "There are $5$ available digits ($1, 2, 3, 4, 5$), and repetition is allowed.",
+        "Each of the units, tens, and hundreds places can be filled in $5$ ways, so the number of $3$-digit numbers is $5 \\times 5 \\times 5 = 125$."
+      ],
+      "finalAnswer": "<p>$125$</p>",
+      "boardTip": "Check carefully whether repetition is allowed ($5^3 = 125$) or not allowed ($5 \\times 4 \\times 3 = 60$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "january",
+        "year": 2022,
+        "number": 11,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q020",
+      "marks": "2",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A bag contains $5$ black and $6$ red balls. Determine the number of ways in which $2$ black and $3$ red balls can be selected.</p>",
+      "steps": [
+        "$2$ black balls can be selected from $5$ in ${}^5C_2 = \\frac{5 \\times 4}{2} = 10$ ways, and $3$ red balls from $6$ in ${}^6C_3 = \\frac{6 \\times 5 \\times 4}{3 \\times 2 \\times 1} = 20$ ways.",
+        "By the multiplication principle, total selections $= {}^5C_2 \\times {}^6C_3 = 10 \\times 20 = 200$."
+      ],
+      "finalAnswer": "<p>$200$</p>",
+      "boardTip": "Compute each combination separately and multiply.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "january",
+        "year": 2022,
+        "number": 11,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q021",
+      "marks": "2",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $n$, if ${}^{n-1}P_3 : {}^nP_4 = 1 : 9$.</p>",
+      "steps": [
+        "Express the ratio using ${}^mP_r$: $\\frac{(n-1)(n-2)(n-3)}{n(n-1)(n-2)(n-3)} = \\frac{1}{9}$ (for $n \\ge 4$).",
+        "Cancelling $(n-1)(n-2)(n-3)$ gives $\\frac{1}{n} = \\frac{1}{9}$, hence $n = 9$."
+      ],
+      "finalAnswer": "<p>$n = 9$</p>",
+      "boardTip": "Expanding $P$-terms directly cancels common factors faster than writing out factorials.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "january",
+        "year": 2022,
+        "number": 12,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q022",
+      "marks": "2",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "m06-t02"
+      ],
+      "question": "<p>If $\\frac{1}{8!} + \\frac{1}{9!} = \\frac{x}{10!}$, find $x$.</p>",
+      "steps": [
+        "Rewrite $9! = 9 \\times 8!$ and $10! = 10 \\times 9 \\times 8!$, then multiply every term by $8!$: $1 + \\frac{1}{9} = \\frac{x}{9 \\times 10}$.",
+        "Simplify the LHS: $\\frac{10}{9} = \\frac{x}{90} \\implies x = \\frac{10 \\times 90}{9} = 100$."
+      ],
+      "finalAnswer": "<p>$x = 100$</p>",
+      "boardTip": "Factor out the smallest factorial ($8!$) from all denominators instead of expanding large numbers.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "january",
+        "year": 2022,
+        "number": 12,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q023",
+      "marks": "1",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_8 = {}^nC_2$ then $n$ is $\\dots$</p><ul><li>(a) $6$</li><li>(b) $16$</li><li>(c) $1$</li><li>(d) $10$</li></ul>",
+      "steps": [
+        "Using ${}^nC_a = {}^nC_b$ with $a \\neq b \\implies n = a + b$, we get $n = 8 + 2 = 10$.",
+        "This matches option (d)."
+      ],
+      "finalAnswer": "<p>(d) $10$</p>",
+      "boardTip": "Add the two lower indices ($8 + 2 = 10$) whenever ${}^nC_a = {}^nC_b$ and $a \\neq b$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2021,
+        "number": 13,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q024",
+      "marks": "3",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>How many chords can be drawn through $21$ points on a circle?</p>",
+      "steps": [
+        "A chord is uniquely determined by joining any $2$ distinct points on the circle.",
+        "Number of chords $= {}^{21}C_2 = \\frac{21 \\times 20}{2 \\times 1} = 210$."
+      ],
+      "finalAnswer": "<p>$210$</p>",
+      "boardTip": "No three points on a circle are collinear, so every pair of points forms a unique chord.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2021,
+        "number": 13,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q025",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many $3$-digit numbers can be formed using the digits $1, 2, 3, 4$ and $5$ assuming that the repetition of the digits is not allowed?</p>",
+      "steps": [
+        "Since repetition is not allowed, the $3$ places can be filled from $5$ digits in $5$, $4$, and $3$ ways respectively.",
+        "Number of $3$-digit numbers $= {}^5P_3 = 5 \\times 4 \\times 3 = 60$."
+      ],
+      "finalAnswer": "<p>$60$</p>",
+      "boardTip": "Without repetition, the choices decrease by $1$ at each position: $5 \\times 4 \\times 3 = 60$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2021,
+        "number": 14,
+        "part": "i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q026",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of permutations using all the letters of the word ALLAHABAD.</p>",
+      "steps": [
+        "The word ALLAHABAD has $9$ letters: A appears $4$ times, L appears $2$ times, and H, B, D appear $1$ time each.",
+        "Number of permutations $= \\frac{9!}{4!\\,2!} = \\frac{9 \\times 8 \\times 7 \\times 6 \\times 5}{2} = 7560$."
+      ],
+      "finalAnswer": "<p>$7560$</p>",
+      "boardTip": "Verify the letter counts of ALLAHABAD: $4$ A's $+\\ 2$ L's $+\\ 1$ H $+\\ 1$ B $+\\ 1$ D $= 9$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "september",
+        "year": 2021,
+        "number": 14,
+        "part": "ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q027",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of arrangements of the letters of the word ‘INDEPENDENCE’.</p>",
+      "steps": [
+        "The $12$ letters of INDEPENDENCE consist of N ($3$ times), D ($2$ times), E ($4$ times), and I, P, C ($1$ time each).",
+        "Number of arrangements $= \\frac{12!}{3!\\,2!\\,4!} = 1663200$."
+      ],
+      "finalAnswer": "<p>$1663200$</p>",
+      "boardTip": "INDEPENDENCE is a frequent board word: $12$ letters, with repeats $3!$ (N), $2!$ (D), and $4!$ (E).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 15,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q028",
+      "marks": "2",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_8 = {}^nC_2$, find ${}^nC_3$.</p>",
+      "steps": [
+        "From ${}^nC_8 = {}^nC_2$ and $8 \\neq 2$, we obtain $n = 8 + 2 = 10$.",
+        "Hence ${}^nC_3 = {}^{10}C_3 = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$."
+      ],
+      "finalAnswer": "<p>${}^{10}C_3 = 120$</p>",
+      "boardTip": "First solve for $n = 8 + 2 = 10$, then substitute $n = 10$ into ${}^nC_3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 15,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q029",
+      "marks": "1",
+      "examTags": [
+        "December 2020"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>How many triangles can be drawn by joining $10$ points on a circle?</p>",
+      "steps": [
+        "Any $3$ points on a circle are non-collinear and therefore determine a unique triangle.",
+        "Number of triangles $= {}^{10}C_3 = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$."
+      ],
+      "finalAnswer": "<p>$120$</p>",
+      "boardTip": "Chords use ${}^nC_2$; triangles from points on a circle use ${}^nC_3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "december",
+        "year": 2020,
+        "number": 15,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q030",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of different $8$-letter arrangements that can be made from the letters of the word ‘DAUGHTER’ so that all vowels occur together.</p>",
+      "steps": [
+        "DAUGHTER has $8$ distinct letters: $3$ vowels (A, U, E) and $5$ consonants (D, G, H, T, R).",
+        "Treat the $3$ vowels as a single block. This block together with the $5$ consonants gives $6$ units, which can be arranged in $6! = 720$ ways, and the $3$ vowels inside the block can be arranged in $3! = 6$ ways.",
+        "Total arrangements $= 6! \\times 3! = 720 \\times 6 = 4320$."
+      ],
+      "finalAnswer": "<p>$4320$</p>",
+      "boardTip": "Never forget to multiply by $3!$ for the internal arrangements of the vowels inside their block.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 16,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q031",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>Find the number of ways of choosing $4$ cards from a pack of $52$ playing cards.</p>",
+      "steps": [
+        "We are selecting $4$ cards out of $52$ playing cards without regard to order.",
+        "Number of ways $= {}^{52}C_4 = \\frac{52 \\times 51 \\times 50 \\times 49}{24} = 270725$."
+      ],
+      "finalAnswer": "<p>${}^{52}C_4 = 270725$</p>",
+      "boardTip": "Write both ${}^{52}C_4$ and its evaluated value $270725$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 16,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q032",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In choosing $4$ cards from a pack of $52$ playing cards, how many ways have four cards of the same suit?</p>",
+      "steps": [
+        "There are $4$ suits (clubs, diamonds, hearts, spades), each with $13$ cards; all $4$ cards can be chosen from one suit in ${}^{13}C_4$ ways.",
+        "Adding across the $4$ mutually exclusive suits gives $4 \\times {}^{13}C_4 = 4 \\times \\frac{13 \\times 12 \\times 11 \\times 10}{24} = 4 \\times 715 = 2860$."
+      ],
+      "finalAnswer": "<p>$2860$</p>",
+      "boardTip": "Same suit uses addition across the $4$ suits (${}^{13}C_4 + {}^{13}C_4 + {}^{13}C_4 + {}^{13}C_4 = 4 \\times {}^{13}C_4$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 16,
+        "part": "b-i",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q033",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In choosing $4$ cards from a pack of $52$ playing cards, how many ways have four cards belonging to different suits?</p>",
+      "steps": [
+        "To belong to different suits, we must choose $1$ card from each of the $4$ suits of $13$ cards.",
+        "Number of ways $= {}^{13}C_1 \\times {}^{13}C_1 \\times {}^{13}C_1 \\times {}^{13}C_1 = 13^4 = 28561$."
+      ],
+      "finalAnswer": "<p>$13^4 = 28561$</p>",
+      "boardTip": "Different suits means $1$ from each suit, so multiply: $13 \\times 13 \\times 13 \\times 13 = 13^4$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 16,
+        "part": "b-ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q034",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In choosing $4$ cards from a pack of $52$ playing cards, how many ways have two red cards and two black cards?</p>",
+      "steps": [
+        "There are $26$ red cards and $26$ black cards in the deck.",
+        "Number of ways $= {}^{26}C_2 \\times {}^{26}C_2 = 325 \\times 325 = 105625$."
+      ],
+      "finalAnswer": "<p>$105625$</p>",
+      "boardTip": "Compute ${}^{26}C_2 = 325$ carefully and square it: $325^2 = 105625$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2020,
+        "number": 16,
+        "part": "b-iii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q035",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>A set of $5$ parallel lines are intersected with another set of $3$ parallel lines, then the number of parallelograms so formed is $\\dots$</p>",
+      "steps": [
+        "A parallelogram is formed by choosing $2$ lines from the first set of parallel lines and $2$ lines from the second intersecting set. (Note: the source PDF omits the numeral $5$ before the first “parallel lines”; the published answer key solves this standard problem for $5$ lines intersecting $3$ lines.)",
+        "Number of parallelograms $= {}^5C_2 \\times {}^3C_2 = 10 \\times 3 = 30$."
+      ],
+      "finalAnswer": "<p>$30$</p>",
+      "boardTip": "Any $2$ lines from set $1$ and $2$ lines from set $2$ form a unique parallelogram, so multiply ${}^mC_2 \\times {}^nC_2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 17,
+        "part": "",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q036",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>How many words with or without meaning each of $2$ vowels and $4$ consonants can be formed from the letters of the word ‘DAUGHTER’?</p>",
+      "steps": [
+        "DAUGHTER has $3$ vowels (A, U, E) and $5$ consonants (D, G, H, T, R). Select $2$ vowels and $4$ consonants in ${}^3C_2 \\times {}^5C_4 = 3 \\times 5 = 15$ ways.",
+        "Each selection of $6$ distinct letters can then be arranged in $6! = 720$ ways, giving $15 \\times 720 = 10800$ words."
+      ],
+      "finalAnswer": "<p>$10800$</p>",
+      "boardTip": "First choose the letters (${}^3C_2 \\times {}^5C_4$), then arrange all $6$ chosen letters ($\\times 6!$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 18,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q037",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find the value of $n$, if ${}^{n-1}P_3 : {}^nP_4 = 1 : 9$.</p>",
+      "steps": [
+        "Write $\\frac{{}^{n-1}P_3}{{}^nP_4} = \\frac{(n-1)(n-2)(n-3)}{n(n-1)(n-2)(n-3)} = \\frac{1}{n}$ for $n \\ge 4$.",
+        "Setting $\\frac{1}{n} = \\frac{1}{9}$ gives $n = 9$."
+      ],
+      "finalAnswer": "<p>$n = 9$</p>",
+      "boardTip": "Cancel the common block $(n-1)(n-2)(n-3)$ before cross-multiplying.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 18,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q038",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Consider the word ASSASSINATION. How many different ways can the letters of the word be arranged?</p>",
+      "steps": [
+        "ASSASSINATION has $13$ letters: A ($3$), S ($4$), I ($2$), N ($2$), T ($1$), O ($1$).",
+        "Number of arrangements $= \\frac{13!}{3!\\,4!\\,2!\\,2!} = \\frac{6227020800}{6 \\times 24 \\times 2 \\times 2} = 10810800$."
+      ],
+      "finalAnswer": "<p>$10810800$</p>",
+      "boardTip": "Check that the letter counts of ASSASSINATION sum to $13$: $3+4+2+2+1+1 = 13$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 19,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q039",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Consider the word ASSASSINATION. How many of these words have all vowels together?</p>",
+      "steps": [
+        "Group the $6$ vowels (A, A, A, I, I, O) as $1$ unit. Together with the $7$ consonants (S-$4$, N-$2$, T-$1$), there are $8$ units arrangeable in $\\frac{8!}{4!\\,2!} = 840$ ways.",
+        "Inside the vowel unit, the $6$ vowels ($3$ A's, $2$ I's, $1$ O) can be arranged in $\\frac{6!}{3!\\,2!} = 60$ ways.",
+        "Total arrangements $= 840 \\times 60 = 50400$."
+      ],
+      "finalAnswer": "<p>$50400$</p>",
+      "boardTip": "When vowels themselves repeat, divide the internal vowel permutation $6!$ by $3!\\,2!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2019,
+        "number": 19,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q040",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of words with or without meaning, which can be made by using all the letters of the word “GANGA”.</p>",
+      "steps": [
+        "GANGA has $5$ letters: G appears $2$ times, A appears $2$ times, and N appears $1$ time.",
+        "Number of words $= \\frac{5!}{2!\\,2!} = \\frac{120}{4} = 30$."
+      ],
+      "finalAnswer": "<p>$30$</p>",
+      "boardTip": "Count repeats carefully: G ($2$) and A ($2$) give $5!/(2!\\,2!) = 30$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 20,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q041",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>If the words formed by all the letters of the word “GANGA” are written as in a dictionary, what will be the $26^{\\text{th}}$ word?</p>",
+      "steps": [
+        "Write the letters of GANGA in alphabetical order: A, A, G, G, N.",
+        "Words starting with A (remaining A, G, G, N): $\\frac{4!}{2!} = 12$ words (positions $1$ to $12$). Words starting with G (remaining A, A, G, N): $\\frac{4!}{2!} = 12$ words (positions $13$ to $24$).",
+        "The next words start with N followed by A, A, G, G in alphabetical order: the $25^{\\text{th}}$ word is NAAGG, and the $26^{\\text{th}}$ word is NAGAG."
+      ],
+      "finalAnswer": "<p>NAGAG</p>",
+      "boardTip": "Account for repeated letters when counting words starting with A ($4!/2!$) and G ($4!/2!$), then list the next two words explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 20,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q042",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A group consists of $4$ girls and $7$ boys. In how many ways can a team of $5$ members be selected if the team should have at least $3$ girls?</p>",
+      "steps": [
+        "“At least $3$ girls” in a team of $5$ means either ($3$ girls and $2$ boys) or ($4$ girls and $1$ boy).",
+        "Number of ways $= {}^4C_3 \\times {}^7C_2 + {}^4C_4 \\times {}^7C_1 = 4 \\times 21 + 1 \\times 7 = 84 + 7 = 91$."
+      ],
+      "finalAnswer": "<p>$91$</p>",
+      "boardTip": "Break “at least $3$” into mutually exclusive cases up to the maximum available ($4$ girls) and add.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 20,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q043",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $n$ if $12 \\times {}^{n-1}P_3 = 5 \\times {}^{n+1}P_3$.</p>",
+      "steps": [
+        "Expand both sides (valid for $n \\ge 4$): $12(n-1)(n-2)(n-3) = 5(n+1)n(n-1)$.",
+        "Divide by $(n-1)$ and expand: $12(n^2 - 5n + 6) = 5(n^2 + n) \\implies 7n^2 - 65n + 72 = 0$.",
+        "Factorise: $(n - 8)(7n - 9) = 0 \\implies n = 8$ or $n = \\frac{9}{7}$. Since $n$ is a natural number ($n \\ge 4$), $n = 8$."
+      ],
+      "finalAnswer": "<p>$n = 8$</p>",
+      "boardTip": "Always reject fractional or small roots ($n < 4$) after solving the quadratic because $n$ must be an integer with $n - 1 \\ge 3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 21,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q044",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>If ${}^nP_r = 840$ and ${}^nC_r = 35$, find $r$.</p>",
+      "steps": [
+        "Use ${}^nP_r = r! \\times {}^nC_r$.",
+        "Thus $r! = \\frac{840}{35} = 24 = 4!$, giving $r = 4$."
+      ],
+      "finalAnswer": "<p>$r = 4$</p>",
+      "boardTip": "Remember ${}^nP_r / {}^nC_r = r!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 21,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q045",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>English alphabet has $5$ vowels and $21$ consonants. How many $4$-letter words with two different vowels and two different consonants can be formed without repetition of letters?</p>",
+      "steps": [
+        "Choose $2$ different vowels from $5$ in ${}^5C_2 = 10$ ways and $2$ different consonants from $21$ in ${}^{21}C_2 = 210$ ways.",
+        "Arrange the $4$ distinct chosen letters in $4! = 24$ ways.",
+        "Total words $= {}^{5}C_2 \\times {}^{21}C_2 \\times 4! = 10 \\times 210 \\times 24 = 50400$."
+      ],
+      "finalAnswer": "<p>$50400$</p>",
+      "boardTip": "Since “words” are arrangements, multiply the combination counts by $4!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2018,
+        "number": 21,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "m06-q046",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many three-digit numbers can be formed by using the digits $1, 2, 3, 4, 5, 6$?</p>",
+      "steps": [
+        "There are $6$ non-zero digits available; when repetition is allowed, each of the hundreds, tens, and units places can be filled in $6$ ways.",
+        "Number of $3$-digit numbers $= 6 \\times 6 \\times 6 = 216$. (If repetition is not allowed, the count is $6 \\times 5 \\times 4 = 120$.)"
+      ],
+      "finalAnswer": "<p>$216$ (with repetition allowed; $120$ without repetition)</p>",
+      "boardTip": "When a paper omits “without repetition”, state the repetition-allowed answer ($6^3 = 216$) and mention $6 \\times 5 \\times 4 = 120$ as well.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 22,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q047",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of arrangements of the letters of the word INDEPENDENCE.</p>",
+      "steps": [
+        "INDEPENDENCE has $12$ letters: N ($3$), D ($2$), E ($4$), I ($1$), P ($1$), C ($1$).",
+        "Total arrangements $= \\frac{12!}{3!\\,2!\\,4!} = 1663200$."
+      ],
+      "finalAnswer": "<p>$1663200$</p>",
+      "boardTip": "Double-check the three repeated letters: $3$ N's, $2$ D's, $4$ E's.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 22,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q048",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>In how many arrangements of the letters of the word INDEPENDENCE do the vowels never occur together?</p>",
+      "steps": [
+        "The $5$ vowels are E, E, E, E, I ($4$ E's and $1$ I) and the $7$ consonants are N, N, N, D, D, P, C ($3$ N's and $2$ D's).",
+        "If all $5$ vowels occur together, treat them as $1$ block with $7$ consonants ($8$ units total). Number of such arrangements $= \\frac{8!}{3!\\,2!} \\times \\frac{5!}{4!} = 3360 \\times 5 = 16800$.",
+        "Subtract from the total arrangements: $1663200 - 16800 = 1646400$."
+      ],
+      "finalAnswer": "<p>$1646400$</p>",
+      "boardTip": "“Vowels never occur together” means not all vowels together: compute Total $-$ (All vowels together).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 22,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q049",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^nC_2 = {}^nC_5$, then $n = \\dots$</p>",
+      "steps": [
+        "Since ${}^nC_a = {}^nC_b$ and $2 \\neq 5$, we have $n = a + b$.",
+        "Therefore $n = 2 + 5 = 7$."
+      ],
+      "finalAnswer": "<p>$n = 7$</p>",
+      "boardTip": "Check: ${}^7C_2 = 21 = {}^7C_5$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 22,
+        "part": "or-a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q050",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>How many chords can be drawn through $21$ points on a circle?</p>",
+      "steps": [
+        "Every pair of points on a circle gives a distinct chord.",
+        "Number of chords $= {}^{21}C_2 = \\frac{21 \\times 20}{2} = 210$."
+      ],
+      "finalAnswer": "<p>$210$</p>",
+      "boardTip": "Choosing $2$ endpoints from $21$ points does not depend on order, so use ${}^{21}C_2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 22,
+        "part": "or-b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q051",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A committee of $7$ has to be formed from $9$ boys and $4$ girls. In how many ways can this be done if the committee consists of at least $3$ girls?</p>",
+      "steps": [
+        "“At least $3$ girls” in a committee of $7$ allows two cases: ($3$ girls and $4$ boys) or ($4$ girls and $3$ boys).",
+        "Case 1: ${}^4C_3 \\times {}^9C_4 = 4 \\times 126 = 504$. Case 2: ${}^4C_4 \\times {}^9C_3 = 1 \\times 84 = 84$.",
+        "Total ways $= 504 + 84 = 588$."
+      ],
+      "finalAnswer": "<p>$588$</p>",
+      "boardTip": "Check that boys $+$ girls $= 7$ in every case.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 22,
+        "part": "or-c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q052",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m06-t02"
+      ],
+      "question": "<p>If $\\frac{1}{6!} + \\frac{1}{7!} = \\frac{x}{8!}$, then $x$ is $\\dots$</p><ul><li>i) $32$</li><li>ii) $16$</li><li>iii) $64$</li><li>iv) $8$</li></ul>",
+      "steps": [
+        "Multiply both sides by $6!$: $1 + \\frac{1}{7} = \\frac{x}{7 \\times 8}$.",
+        "Simplify: $\\frac{8}{7} = \\frac{x}{56} \\implies x = 8 \\times 8 = 64$, which is option iii)."
+      ],
+      "finalAnswer": "<p>iii) $64$</p>",
+      "boardTip": "Quick shortcut: $\\frac{1}{n!} + \\frac{1}{(n+1)!} = \\frac{x}{(n+2)!}$ always gives $x = (n+2)^2$, here $8^2 = 64$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q053",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m06-t01"
+      ],
+      "question": "<p>Given $5$ flags of different colours, how many different signals can be generated if each signal requires the use of $2$ flags one below the other?</p>",
+      "steps": [
+        "The upper flag can be chosen in $5$ ways, and after using one flag, the lower flag can be chosen from the remaining $4$ flags in $4$ ways.",
+        "By the multiplication principle, total signals $= 5 \\times 4 = 20$."
+      ],
+      "finalAnswer": "<p>$20$</p>",
+      "boardTip": "Since a signal uses $2$ distinct flags one below the other, order matters: $5 \\times 4 = 20$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q054",
+      "marks": "3",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $r$ if ${}^5P_r = 2 \\cdot {}^6P_{r-1}$.</p>",
+      "steps": [
+        "Write in factorial form (for $1 \\le r \\le 5$): $\\frac{5!}{(5-r)!} = 2 \\cdot \\frac{6!}{(7-r)!}$.",
+        "Since $6! = 6 \\times 5!$ and $(7-r)! = (7-r)(6-r)(5-r)!$, cancel $5!$ and $(5-r)!$: $(7-r)(6-r) = 12$.",
+        "Expand: $r^2 - 13r + 42 = 12 \\implies r^2 - 13r + 30 = 0 \\implies (r - 3)(r - 10) = 0$. Since $r \\le 5$, $r = 3$."
+      ],
+      "finalAnswer": "<p>$r = 3$</p>",
+      "boardTip": "Note $(6 - (r - 1))! = (7 - r)!$; forgetting the sign inside $6 - (r - 1)$ is the commonest mistake.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q055",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_9 = {}^nC_8$, then $n = \\dots$</p><ul><li>i) $9$</li><li>ii) $8$</li><li>iii) $17$</li><li>iv) $1$</li></ul>",
+      "steps": [
+        "Since ${}^nC_a = {}^nC_b$ with $9 \\neq 8$ implies $n = 9 + 8$, we get $n = 17$.",
+        "This corresponds to option iii)."
+      ],
+      "finalAnswer": "<p>iii) $17$</p>",
+      "boardTip": "Use $n = 9 + 8 = 17$ directly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "or-a",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q056",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>How many chords can be drawn through $12$ points on a circle?</p>",
+      "steps": [
+        "Joining any $2$ of the $12$ points on the circle forms a chord.",
+        "Number of chords $= {}^{12}C_2 = \\frac{12 \\times 11}{2} = 66$."
+      ],
+      "finalAnswer": "<p>$66$</p>",
+      "boardTip": "Check the point count carefully: $12$ points give ${}^{12}C_2 = 66$, whereas $21$ points give $210$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "or-b",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q057",
+      "marks": "3",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>What is the number of ways of choosing $4$ cards from a pack of $52$ playing cards? In how many of these: i) Four cards are of the same suit? ii) Cards are of the same colour?</p>",
+      "steps": [
+        "Total ways of choosing $4$ cards from $52$: ${}^{52}C_4 = 270725$.",
+        "i) Four cards of the same suit: choose $4$ cards from any of the $4$ suits of $13$ cards, giving $4 \\times {}^{13}C_4 = 4 \\times 715 = 2860$.",
+        "ii) Cards of the same colour: either all $4$ are red ($26$ cards) or all $4$ are black ($26$ cards), giving $2 \\times {}^{26}C_4 = 2 \\times 14950 = 29900$."
+      ],
+      "finalAnswer": "<p>Total $= 270725$; i) $2860$; ii) $29900$</p>",
+      "boardTip": "Distinguish same suit ($4 \\times {}^{13}C_4 = 2860$) from same colour ($2 \\times {}^{26}C_4 = 29900$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2017,
+        "number": 23,
+        "part": "or-c",
+        "page": 4,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q058",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many four-digit numbers can be formed using the digits $9, 8, 7, 6, 5, 4$, if no digits are repeated?</p><ul><li>i) $630$</li><li>ii) $603$</li><li>iii) $306$</li><li>iv) $360$</li></ul>",
+      "steps": [
+        "There are $6$ non-zero digits ($4, 5, 6, 7, 8, 9$) and repetition is not allowed.",
+        "Number of $4$-digit numbers $= {}^6P_4 = 6 \\times 5 \\times 4 \\times 3 = 360$, which is option iv)."
+      ],
+      "finalAnswer": "<p>iv) $360$</p>",
+      "boardTip": "Since $0$ is not among the $6$ digits, there is no zero-restriction at the thousands place.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 22,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q059",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can a committee of $3$ persons be formed from a group of $2$ men and $3$ women?</p>",
+      "steps": [
+        "Since no gender restriction is placed on the committee, we simply choose $3$ persons from $2 + 3 = 5$ people.",
+        "Number of ways $= {}^5C_3 = {}^5C_2 = \\frac{5 \\times 4}{2} = 10$."
+      ],
+      "finalAnswer": "<p>$10$</p>",
+      "boardTip": "If no condition on men or women is given, pool everyone together ($2 + 3 = 5$) and compute ${}^5C_3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 22,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q060",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>Find the value of $n$, if ${}^{2n}C_3 = 11 \\times {}^nC_3$.</p>",
+      "steps": [
+        "Expand both sides (for $n \\ge 3$): $\\frac{2n(2n-1)(2n-2)}{3!} = 11 \\cdot \\frac{n(n-1)(n-2)}{3!}$.",
+        "Since $2n - 2 = 2(n - 1)$, cancel $n(n-1)/3!$: $4(2n - 1) = 11(n - 2)$.",
+        "Solve: $8n - 4 = 11n - 22 \\implies 3n = 18 \\implies n = 6$."
+      ],
+      "finalAnswer": "<p>$n = 6$</p>",
+      "boardTip": "Factor $2$ out of $(2n - 2)$ immediately so $(n - 1)$ cancels from both sides.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 22,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q061",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^{569}C_{569} = \\dots$</p>",
+      "steps": [
+        "By the identity ${}^nC_n = \\frac{n!}{n!\\,0!} = 1$ for any non-negative integer $n$.",
+        "Hence ${}^{569}C_{569} = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "Regardless of how large $n$ is, ${}^nC_n = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 22,
+        "part": "or-a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q062",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>If ${}^{2n}C_3 : {}^nC_3 = 12 : 1$, then find $n$.</p>",
+      "steps": [
+        "Write the ratio (for $n \\ge 3$): $\\frac{2n(2n-1)\\cdot 2(n-1)}{n(n-1)(n-2)} = 12 \\implies \\frac{4(2n-1)}{n-2} = 12$.",
+        "Divide by $4$: $\\frac{2n-1}{n-2} = 3 \\implies 2n - 1 = 3n - 6 \\implies n = 5$."
+      ],
+      "finalAnswer": "<p>$n = 5$</p>",
+      "boardTip": "Divide both sides by $4$ before cross-multiplying to keep the algebra clean.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 22,
+        "part": "or-b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q063",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>If the letters of the word EQUATION are arranged, find the number of arrangements in which no two consonants occur together.</p>",
+      "steps": [
+        "EQUATION has $8$ distinct letters: $5$ vowels (E, U, A, I, O) and $3$ consonants (Q, T, N).",
+        "First arrange the $5$ vowels in $5! = 120$ ways. This creates $6$ gaps (before, between, and after the vowels): $\\_\\ V\\ \\_\\ V\\ \\_\\ V\\ \\_\\ V\\ \\_\\ V\\ \\_$.",
+        "Place the $3$ consonants in $3$ of these $6$ gaps in ${}^6P_3 = 6 \\times 5 \\times 4 = 120$ ways. Total arrangements $= 120 \\times 120 = 14400$."
+      ],
+      "finalAnswer": "<p>$14400$</p>",
+      "boardTip": "For “no two consonants together”, use the gap method: arrange the vowels first, then place consonants into the $5+1 = 6$ gaps.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 22,
+        "part": "or-c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q064",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>Write the value of ${}^7C_5$.</p>",
+      "steps": [
+        "Use ${}^7C_5 = {}^7C_{7-5} = {}^7C_2$.",
+        "Evaluate: ${}^7C_2 = \\frac{7 \\times 6}{2 \\times 1} = 21$."
+      ],
+      "finalAnswer": "<p>$21$</p>",
+      "boardTip": "Always switch ${}^nC_r$ to ${}^nC_{n-r}$ when $r > n/2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 23,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q065",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find the value of $n$ if $3 \\cdot {}^nP_4 = 5 \\cdot {}^{n-1}P_4$.</p>",
+      "steps": [
+        "Expand both sides (for $n \\ge 5$): $3n(n-1)(n-2)(n-3) = 5(n-1)(n-2)(n-3)(n-4)$.",
+        "Cancel $(n-1)(n-2)(n-3)$: $3n = 5(n - 4) \\implies 3n = 5n - 20 \\implies 2n = 20 \\implies n = 10$."
+      ],
+      "finalAnswer": "<p>$n = 10$</p>",
+      "boardTip": "Check $n = 10 > 4$ so both ${}^{10}P_4$ and ${}^9P_4$ are defined.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 23,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q066",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>What is the number of ways of choosing four cards from a pack of $52$ cards, provided all four cards belong to four different suits?</p>",
+      "steps": [
+        "To get one card from each of the $4$ suits (each having $13$ cards), select $1$ card per suit.",
+        "Number of ways $= {}^{13}C_1 \\times {}^{13}C_1 \\times {}^{13}C_1 \\times {}^{13}C_1 = 13^4 = 28561$."
+      ],
+      "finalAnswer": "<p>$13^4 = 28561$</p>",
+      "boardTip": "One card from each suit means $13^4 = 28561$, not $4 \\times {}^{13}C_4 = 2860$ (which is all $4$ from the same suit).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 23,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q067",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^{29}C_{29} = \\dots$</p>",
+      "steps": [
+        "By the identity ${}^nC_n = 1$ for any non-negative integer $n$.",
+        "Thus ${}^{29}C_{29} = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "Recall ${}^nC_n = {}^nC_0 = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 23,
+        "part": "or-a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q068",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find the value of $n$ if $12 \\cdot {}^{n-1}P_3 = 5 \\cdot {}^{n+1}P_3$.</p>",
+      "steps": [
+        "Expand both sides (for $n \\ge 4$): $12(n-1)(n-2)(n-3) = 5(n+1)n(n-1)$.",
+        "Cancel $(n-1)$ and simplify: $12(n^2 - 5n + 6) = 5(n^2 + n) \\implies 7n^2 - 65n + 72 = 0 \\implies (n - 8)(7n - 9) = 0$.",
+        "Since $n$ must be a natural number, $n = 8$."
+      ],
+      "finalAnswer": "<p>$n = 8$</p>",
+      "boardTip": "Factor $7n^2 - 65n + 72 = (n - 8)(7n - 9)$ using $7 \\times 72 = 504 = (-56)(-9)$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 23,
+        "part": "or-b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q069",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A group consists of $4$ girls and $7$ boys. In how many ways can a team of $5$ members be selected if the team has at least one boy and one girl?</p>",
+      "steps": [
+        "Total ways of choosing any $5$ members from $11$ people $= {}^{11}C_5 = 462$.",
+        "Since there are only $4$ girls, an all-girl team of $5$ is impossible. The only invalid selection is an all-boy team of $5$, which can be chosen in ${}^7C_5 = {}^7C_2 = 21$ ways.",
+        "Valid teams $= 462 - 21 = 441$ (equivalently ${}^4C_1{}^7C_4 + {}^4C_2{}^7C_3 + {}^4C_3{}^7C_2 + {}^4C_4{}^7C_1 = 140 + 210 + 84 + 7 = 441$)."
+      ],
+      "finalAnswer": "<p>$441$</p>",
+      "boardTip": "Subtracting the invalid all-boys case (${}^{11}C_5 - {}^7C_5$) is much faster than summing four separate cases.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2016,
+        "number": 23,
+        "part": "or-c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q070",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>${}^7P_7 = \\dots$</p><ul><li>i) $7$</li><li>ii) $7!$</li><li>iii) $1$</li><li>iv) $7^7$</li></ul>",
+      "steps": [
+        "Note: the source PDF prints ${}^nP_7$, which is a typographical slip for ${}^7P_7$ matching the given options.",
+        "Using ${}^nP_n = \\frac{n!}{0!} = n!$, we get ${}^7P_7 = 7!$, which is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $7!$</p>",
+      "boardTip": "Remember ${}^nP_n = n!$ whereas ${}^nC_n = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "a",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q071",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of words that can be formed from the letters of the word ‘MALAYALAM’. How many of these start with ‘Y’?</p>",
+      "steps": [
+        "MALAYALAM has $9$ letters: M ($2$), A ($4$), L ($2$), Y ($1$). Total words $= \\frac{9!}{2!\\,4!\\,2!} = \\frac{362880}{96} = 3780$.",
+        "Fixing Y at the start leaves $8$ letters ($2$ M's, $4$ A's, $2$ L's), giving $\\frac{8!}{2!\\,4!\\,2!} = \\frac{40320}{96} = 420$ words."
+      ],
+      "finalAnswer": "<p>Total words $= 3780$; starting with Y $= 420$</p>",
+      "boardTip": "Since Y appears once, fixing Y divides the total count by $9$: $3780 / 9 = 420$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "b",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q072",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>If ${}^{2n}C_3 = 11\\,{}^nC_3$, find $n$.</p>",
+      "steps": [
+        "Expand both sides (for $n \\ge 3$): $\\frac{2n(2n-1)\\cdot 2(n-1)}{6} = 11 \\cdot \\frac{n(n-1)(n-2)}{6}$.",
+        "Cancel $n(n-1)/6$: $4(2n - 1) = 11(n - 2) \\implies 8n - 4 = 11n - 22 \\implies 3n = 18 \\implies n = 6$."
+      ],
+      "finalAnswer": "<p>$n = 6$</p>",
+      "boardTip": "Verify by substitution: ${}^{12}C_3 = 220 = 11 \\times 20 = 11 \\times {}^6C_3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "c",
+        "page": 5,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q073",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>${}^nC_r + {}^nC_{r-1} = \\dots$</p><ul><li>i) ${}^nC_{r+1}$</li><li>ii) ${}^{n+1}C_r$</li><li>iii) ${}^{n-1}C_r$</li><li>iv) ${}^{n-1}C_{r-1}$</li></ul>",
+      "steps": [
+        "By Pascal's identity for binomial coefficients, ${}^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$.",
+        "This matches option ii)."
+      ],
+      "finalAnswer": "<p>ii) ${}^{n+1}C_r$</p>",
+      "boardTip": "In Pascal's rule ${}^nC_r + {}^nC_{r-1} = {}^{n+1}C_r$, the upper index increases by $1$ and the larger lower index ($r$) is kept.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "or-a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q074",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>Prove that ${}^{61}C_{57} - {}^{60}C_{56} = {}^{60}C_3$.</p>",
+      "steps": [
+        "Apply Pascal's identity ${}^{n+1}C_r = {}^nC_r + {}^nC_{r-1}$ with $n = 60$ and $r = 57$: ${}^{61}C_{57} = {}^{60}C_{57} + {}^{60}C_{56}$.",
+        "Subtract ${}^{60}C_{56}$ from both sides: ${}^{61}C_{57} - {}^{60}C_{56} = {}^{60}C_{57}$.",
+        "Using ${}^nC_r = {}^nC_{n-r}$, we have ${}^{60}C_{57} = {}^{60}C_{60-57} = {}^{60}C_3$."
+      ],
+      "finalAnswer": "<p>${}^{61}C_{57} - {}^{60}C_{56} = {}^{60}C_3$. Proved.</p>",
+      "boardTip": "Combine Pascal's identity with the symmetry rule ${}^{60}C_{57} = {}^{60}C_3$ — never expand $61!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "or-b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q075",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>In how many ways can the letters of the word ‘ARRANGE’ be arranged such that two A's do not occur together?</p>",
+      "steps": [
+        "ARRANGE has $7$ letters: A ($2$), R ($2$), N ($1$), G ($1$), E ($1$). Total arrangements $= \\frac{7!}{2!\\,2!} = \\frac{5040}{4} = 1260$.",
+        "If the two A's occur together, treat AA as $1$ unit along with the remaining $5$ letters ($6$ units with $2$ R's): arrangements $= \\frac{6!}{2!} = 360$.",
+        "Arrangements where the two A's do not occur together $= 1260 - 360 = 900$."
+      ],
+      "finalAnswer": "<p>$900$</p>",
+      "boardTip": "Equivalently, arrange R, R, N, G, E in $5!/2! = 60$ ways and choose $2$ of the $6$ gaps for the identical A's in ${}^6C_2 = 15$ ways: $60 \\times 15 = 900$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 24,
+        "part": "or-c",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q076",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m06-t02"
+      ],
+      "question": "<p>$\\frac{0!}{1!} = \\dots$</p><ul><li>i) $0$</li><li>ii) $1$</li><li>iii) $2$</li><li>iv) $3$</li></ul>",
+      "steps": [
+        "By definition, $0! = 1$ and $1! = 1$.",
+        "Therefore $\\frac{0!}{1!} = \\frac{1}{1} = 1$, which is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $1$</p>",
+      "boardTip": "Never confuse $0! = 1$ with $0$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q077",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $r$, if $5 \\times {}^4P_r = 6 \\times {}^5P_{r-1}$.</p>",
+      "steps": [
+        "Write in factorial form (for $1 \\le r \\le 4$): $5 \\cdot \\frac{4!}{(4-r)!} = 6 \\cdot \\frac{5!}{(6-r)!}$.",
+        "Since $5 \\cdot 4! = 5!$ and $(6-r)! = (6-r)(5-r)(4-r)!$, cancelling $5!/(4-r)!$ leaves $(6-r)(5-r) = 6$.",
+        "Solve: $r^2 - 11r + 30 = 6 \\implies r^2 - 11r + 24 = 0 \\implies (r - 3)(r - 8) = 0$. Since $r \\le 4$, $r = 3$."
+      ],
+      "finalAnswer": "<p>$r = 3$</p>",
+      "boardTip": "Notice $5 \\times 4! = 5!$ cancels immediately with the $5!$ on the right-hand side.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q078",
+      "marks": "3",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of $8$-letter arrangements that can be made from the letters of the word DAUGHTER so that all vowels do not occur together.</p>",
+      "steps": [
+        "DAUGHTER has $8$ distinct letters ($3$ vowels and $5$ consonants), so total arrangements $= 8! = 40320$.",
+        "Arrangements with all $3$ vowels together $= 6! \\times 3! = 720 \\times 6 = 4320$.",
+        "Arrangements where all vowels do not occur together $= 40320 - 4320 = 36000$."
+      ],
+      "finalAnswer": "<p>$36000$</p>",
+      "boardTip": "“All vowels do not occur together” equals Total $-$ (All vowels together).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^nC_{n-1} = \\dots$</p><ul><li>i) $n - 1$</li><li>ii) $n$</li><li>iii) $0$</li><li>iv) $1$</li></ul>",
+      "steps": [
+        "Using ${}^nC_{n-1} = {}^nC_{n-(n-1)} = {}^nC_1 = n$.",
+        "This is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $n$</p>",
+      "boardTip": "Choosing $n - 1$ objects out of $n$ is the same as leaving $1$ object behind, so ${}^nC_{n-1} = {}^nC_1 = n$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "or-a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q080",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_9 = {}^nC_8$, find ${}^nC_2$.</p>",
+      "steps": [
+        "From ${}^nC_9 = {}^nC_8$ ($9 \\neq 8$), we get $n = 9 + 8 = 17$.",
+        "Hence ${}^{17}C_2 = \\frac{17 \\times 16}{2} = 136$."
+      ],
+      "finalAnswer": "<p>$136$</p>",
+      "boardTip": "Find $n$ first, then compute ${}^{17}C_2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "or-b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q081",
+      "marks": "3",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>How many ways can a team of $5$ persons be selected out of a group of $4$ men and $7$ women, if the team has at least one man and one woman?</p>",
+      "steps": [
+        "Total ways of choosing any $5$ persons from $4 + 7 = 11$ people $= {}^{11}C_5 = 462$.",
+        "An all-men team of $5$ is impossible because there are only $4$ men; an all-women team of $5$ can be chosen in ${}^7C_5 = {}^7C_2 = 21$ ways.",
+        "Teams with at least $1$ man and $1$ woman $= 462 - 21 = 441$."
+      ],
+      "finalAnswer": "<p>$441$</p>",
+      "boardTip": "Note that the source PDF has a typo “4 mean”; it means $4$ men.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2015,
+        "number": 25,
+        "part": "or-c",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q082",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of permutations of the letters of the word ‘ALLAHABAD’.</p>",
+      "steps": [
+        "ALLAHABAD has $9$ letters: $4$ A's, $2$ L's, and H, B, D once each.",
+        "Number of permutations $= \\frac{9!}{4!\\,2!} = 7560$."
+      ],
+      "finalAnswer": "<p>$7560$</p>",
+      "boardTip": "Divide $9!$ by both $4!$ (for A) and $2!$ (for L).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 26,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q083",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $r$, if ${}^5P_r = 2\\,{}^6P_{r-1}$.</p>",
+      "steps": [
+        "Write in factorial form (for $1 \\le r \\le 5$): $\\frac{5!}{(5-r)!} = 2 \\cdot \\frac{6!}{(7-r)!}$.",
+        "Cancel $5!$ and $(5-r)!$: $(7-r)(6-r) = 12 \\implies r^2 - 13r + 30 = 0 \\implies (r - 3)(r - 10) = 0$.",
+        "Since $r \\le 5$, $r = 3$."
+      ],
+      "finalAnswer": "<p>$r = 3$</p>",
+      "boardTip": "Reject $r = 10$ since $r$ cannot exceed $5$ in ${}^5P_r$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 26,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q084",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_9 = {}^nC_8$, find $n$ and ${}^nC_{17}$.</p>",
+      "steps": [
+        "Using ${}^nC_a = {}^nC_b$ with $9 \\neq 8$, we obtain $n = 9 + 8 = 17$.",
+        "Substituting $n = 17$ gives ${}^{17}C_{17} = 1$."
+      ],
+      "finalAnswer": "<p>$n = 17$, ${}^nC_{17} = 1$</p>",
+      "boardTip": "Read the question carefully—this asks for both $n$ and ${}^nC_{17}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 26,
+        "part": "or-a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q085",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>How many chords can be drawn through $23$ points on a circle?</p>",
+      "steps": [
+        "Every pair of distinct points on a circle determines one chord.",
+        "Number of chords $= {}^{23}C_2 = \\frac{23 \\times 22}{2} = 253$."
+      ],
+      "finalAnswer": "<p>$253$</p>",
+      "boardTip": "Be careful not to confuse $23$ points ($253$ chords) with the more common $21$ points ($210$ chords).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 26,
+        "part": "or-b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q086",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>In how many ways can the letters of the word PERMUTATIONS be arranged if the words start with P and end with S?</p>",
+      "steps": [
+        "PERMUTATIONS has $12$ letters, with T repeated $2$ times and all other letters distinct.",
+        "Fixing P at the start and S at the end leaves $10$ letters (still containing $2$ T's), so arrangements $= \\frac{10!}{2!} = \\frac{3628800}{2} = 1814400$."
+      ],
+      "finalAnswer": "<p>$1814400$</p>",
+      "boardTip": "P and S are each single letters, so fixing them at the ends leaves both T's free in the middle $10$ positions.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "a-i",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q087",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>In how many ways can the letters of the word PERMUTATIONS be arranged if there are always $4$ letters between P and S?</p>",
+      "steps": [
+        "Number the $12$ positions $1, 2, \\dots, 12$. For P and S to have $4$ letters between them, their positions must be $(1,6), (2,7), (3,8), (4,9), (5,10), (6,11),$ or $(7,12)$ — that is, $7$ position pairs.",
+        "In each pair, P and S can swap places in $2$ ways (P before S or S before P), giving $7 \\times 2 = 14$ ways to place P and S.",
+        "The remaining $10$ letters ($2$ T's) can be arranged in $\\frac{10!}{2!} = 1814400$ ways, so total arrangements $= 14 \\times 1814400 = 25401600$."
+      ],
+      "finalAnswer": "<p>$25401600$</p>",
+      "boardTip": "Remember to multiply by $2$ because the problem allows either P first or S first ($7 \\times 2 = 14$ placements).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "a-ii",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q088",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>In how many ways can $5$ girls and $3$ boys be seated in a row so that no two boys are together?</p>",
+      "steps": [
+        "Seat the $5$ girls first in $5! = 120$ ways; this leaves $6$ gaps (between and at the ends of the girls).",
+        "Place the $3$ boys into $3$ of these $6$ gaps in ${}^6P_3 = 6 \\times 5 \\times 4 = 120$ ways.",
+        "Total seating arrangements $= 120 \\times 120 = 14400$."
+      ],
+      "finalAnswer": "<p>$14400$</p>",
+      "boardTip": "Use the gap method whenever “no two … are together” appears.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q089",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>How many chords can be drawn through $21$ points on a circle?</p>",
+      "steps": [
+        "Any $2$ distinct points determine a chord.",
+        "Number of chords $= {}^{21}C_2 = \\frac{21 \\times 20}{2} = 210$."
+      ],
+      "finalAnswer": "<p>$210$</p>",
+      "boardTip": "Use ${}^{21}C_2 = 210$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "c",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q090",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>What is the number of ways of choosing $4$ cards from a pack of $52$ playing cards? In how many of these are $4$ cards of the same suit?</p>",
+      "steps": [
+        "Total ways of choosing $4$ cards from $52$ cards $= {}^{52}C_4 = 270725$.",
+        "For all $4$ cards to be of the same suit, choose $4$ cards from any one of the $4$ suits of $13$ cards: $4 \\times {}^{13}C_4 = 4 \\times 715 = 2860$."
+      ],
+      "finalAnswer": "<p>Total $= 270725$; same suit $= 2860$</p>",
+      "boardTip": "Note that the printed PDF writes “minimum numbers of ways” and “paying cards” for “number of ways” and “playing cards”.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "or-a-i",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q091",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In choosing $4$ cards from a pack of $52$ playing cards, in how many ways do $4$ cards belong to $4$ different suits?</p>",
+      "steps": [
+        "Choose $1$ card from each of the $4$ suits ($13$ cards each).",
+        "Number of ways $= ({}^{13}C_1)^4 = 13^4 = 28561$."
+      ],
+      "finalAnswer": "<p>$13^4 = 28561$</p>",
+      "boardTip": "Four different suits means $1$ spade $\\times\\ 1$ heart $\\times\\ 1$ diamond $\\times\\ 1$ club $= 13^4$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "or-a-ii",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q092",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of permutations of the letters of the word ALLAHABAD.</p>",
+      "steps": [
+        "ALLAHABAD has $9$ letters with $4$ A's and $2$ L's.",
+        "Number of permutations $= \\frac{9!}{4!\\,2!} = 7560$."
+      ],
+      "finalAnswer": "<p>$7560$</p>",
+      "boardTip": "Double-check $4$ A's and $2$ L's in ALLAHABAD.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "or-b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q093",
+      "marks": "3",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many $5$-digit telephone numbers can be constructed using the digits $0$ to $9$ if each number starts with $67$ and no digit appears more than once?</p>",
+      "steps": [
+        "The first two digits are fixed as $6$ and $7$. Since no digit can repeat, $8$ digits remain from the $10$ digits ($0$–$9$).",
+        "The remaining $3$ positions can be filled in $8 \\times 7 \\times 6 = 336$ ways."
+      ],
+      "finalAnswer": "<p>$336$</p>",
+      "boardTip": "Exclude both $6$ and $7$ from the remaining $10$ digits, leaving $8$, $7$, and $6$ choices for the last $3$ digits.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "or-c",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q094",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>The number of $3$-digit numbers that can be formed from the digits $1, 2, 3, 4, 5$ assuming that repetition of the digits is not allowed is $\\dots$</p>",
+      "steps": [
+        "With $5$ distinct digits and no repetition, the $3$ places are filled in $5$, $4$, and $3$ ways.",
+        "Total numbers $= 5 \\times 4 \\times 3 = 60$."
+      ],
+      "finalAnswer": "<p>$60$</p>",
+      "boardTip": "No repetition from $5$ digits gives ${}^5P_3 = 60$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q095",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m06-t02"
+      ],
+      "question": "<p>If $\\frac{1}{6!} + \\frac{1}{7!} = \\frac{x}{8!}$, find $x$.</p>",
+      "steps": [
+        "Multiply by $6!$: $1 + \\frac{1}{7} = \\frac{x}{7 \\times 8}$.",
+        "Simplify: $\\frac{8}{7} = \\frac{x}{56} \\implies x = 64$."
+      ],
+      "finalAnswer": "<p>$x = 64$</p>",
+      "boardTip": "Pull out $6!$ as common factor rather than expanding $8! = 40320$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q096",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>How many words, with or without meaning, can be formed using all the letters of the word ‘FRIDAY’, using each letter exactly once? How many of them have the first letter as a vowel?</p>",
+      "steps": [
+        "FRIDAY has $6$ distinct letters, so total words $= 6! = 720$.",
+        "There are $2$ vowels (I and A). If the first letter is a vowel, there are $2$ choices for the first place and $5! = 120$ ways for the remaining $5$ letters, giving $2 \\times 120 = 240$ words."
+      ],
+      "finalAnswer": "<p>Total words $= 720$; first letter a vowel $= 240$</p>",
+      "boardTip": "Identify the vowels in FRIDAY carefully (I and A: $2$ out of $6$ letters).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "c",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q097",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>${}^nC_7 = {}^nC_5 \\implies n = \\dots$</p>",
+      "steps": [
+        "Since ${}^nC_a = {}^nC_b$ with $7 \\neq 5$ implies $n = a + b$,",
+        "$n = 7 + 5 = 12$."
+      ],
+      "finalAnswer": "<p>$n = 12$</p>",
+      "boardTip": "Check: ${}^{12}C_7 = 792 = {}^{12}C_5$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "or-a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q098",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A bag contains $5$ blue and $6$ white balls. Determine the number of ways in which $3$ blue and $4$ white balls can be selected.</p>",
+      "steps": [
+        "Select $3$ blue balls from $5$ in ${}^5C_3 = {}^5C_2 = 10$ ways and $4$ white balls from $6$ in ${}^6C_4 = {}^6C_2 = 15$ ways.",
+        "Total selections $= 10 \\times 15 = 150$."
+      ],
+      "finalAnswer": "<p>$150$</p>",
+      "boardTip": "Use ${}^6C_4 = {}^6C_2 = 15$ to avoid unnecessary arithmetic.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "or-b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q099",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>What is the number of ways of choosing $3$ cards from a pack of $52$ playing cards? In how many of these are $3$ cards of the same colour?</p>",
+      "steps": [
+        "Total ways of choosing $3$ cards from $52$: ${}^{52}C_3 = \\frac{52 \\times 51 \\times 50}{3 \\times 2 \\times 1} = 22100$.",
+        "For all $3$ cards to have the same colour, either all $3$ are red ($26$ cards) or all $3$ are black ($26$ cards): $2 \\times {}^{26}C_3 = 2 \\times \\frac{26 \\times 25 \\times 24}{6} = 2 \\times 2600 = 5200$."
+      ],
+      "finalAnswer": "<p>Total $= 22100$; same colour $= 5200$</p>",
+      "boardTip": "Same colour has $2$ cases (red or black, $26$ each), NOT $4$ cases.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "or-c",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q100",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find the value of $n$ such that $3\\,{}^nP_4 = 5\\,{}^{n-1}P_4,\\ n > 4$.</p>",
+      "steps": [
+        "Expand both sides: $3n(n-1)(n-2)(n-3) = 5(n-1)(n-2)(n-3)(n-4)$.",
+        "Cancelling $(n-1)(n-2)(n-3)$ gives $3n = 5(n - 4) \\implies 2n = 20 \\implies n = 10$."
+      ],
+      "finalAnswer": "<p>$n = 10$</p>",
+      "boardTip": "Notice the condition $n > 4$ ensures $(n - 4) \\ge 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q101",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t01"
+      ],
+      "question": "<p>In how many ways can $5$ students be seated on a bench?</p>",
+      "steps": [
+        "There are $5$ distinct students to arrange in $5$ seats in a row.",
+        "Number of seating arrangements $= 5! = 5 \\times 4 \\times 3 \\times 2 \\times 1 = 120$."
+      ],
+      "finalAnswer": "<p>$120$</p>",
+      "boardTip": "Linear arrangement of $n$ distinct people in $n$ seats is $n!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q102",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of different $8$-letter arrangements that can be made from the letters of the word ‘DAUGHTER’ so that all vowels occur together.</p>",
+      "steps": [
+        "Group the $3$ vowels (A, U, E) as $1$ block with the $5$ consonants ($6$ units total).",
+        "Number of arrangements $= 6! \\times 3! = 720 \\times 6 = 4320$."
+      ],
+      "finalAnswer": "<p>$4320$</p>",
+      "boardTip": "Multiply block permutations ($6!$) by internal vowel permutations ($3!$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "c-i",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q103",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of different $8$-letter arrangements that can be made from the letters of the word ‘DAUGHTER’ so that all vowels do not occur together.</p>",
+      "steps": [
+        "Total $8$-letter arrangements of DAUGHTER $= 8! = 40320$.",
+        "Subtract the arrangements where all vowels occur together ($4320$): $40320 - 4320 = 36000$."
+      ],
+      "finalAnswer": "<p>$36000$</p>",
+      "boardTip": "Subtract the answer of part (i) from $8! = 40320$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "c-ii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q104",
+      "marks": "2",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>Determine $n$ if ${}^{2n}C_3 = 11 \\cdot {}^nC_3$.</p>",
+      "steps": [
+        "Expand both sides (for $n \\ge 3$): $\\frac{2n(2n-1)\\cdot 2(n-1)}{6} = 11 \\cdot \\frac{n(n-1)(n-2)}{6}$.",
+        "Cancel $n(n-1)/6$: $4(2n - 1) = 11(n - 2) \\implies 8n - 4 = 11n - 22 \\implies 3n = 18 \\implies n = 6$."
+      ],
+      "finalAnswer": "<p>$n = 6$</p>",
+      "boardTip": "Note the printed PDF omits “$n$” in “Determine if”; it asks to determine $n$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "or-a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q105",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can a cricket team of $11$ players be selected from $15$ players?</p>",
+      "steps": [
+        "Selecting $11$ players out of $15$ is a combination: ${}^{15}C_{11} = {}^{15}C_4$.",
+        "Evaluate: ${}^{15}C_4 = \\frac{15 \\times 14 \\times 13 \\times 12}{4 \\times 3 \\times 2 \\times 1} = 1365$."
+      ],
+      "finalAnswer": "<p>$1365$</p>",
+      "boardTip": "Replace ${}^{15}C_{11}$ by ${}^{15}C_4$ to simplify quickly.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "or-b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q106",
+      "marks": "3",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A bag contains $5$ white, $6$ red and $4$ blue balls. Determine the number of ways in which $2$ white, $3$ red and $2$ blue balls can be selected.</p>",
+      "steps": [
+        "Compute each colour selection separately: ${}^5C_2 = 10$ ways for white, ${}^6C_3 = 20$ ways for red, and ${}^4C_2 = 6$ ways for blue.",
+        "By the multiplication principle, total selections $= 10 \\times 20 \\times 6 = 1200$."
+      ],
+      "finalAnswer": "<p>$1200$</p>",
+      "boardTip": "Multiply the three independent combination counts.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2013,
+        "number": 29,
+        "part": "or-c",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q107",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find the value of $n$ if ${}^nP_5 = 42\\,{}^nP_3,\\ n > 4$.</p>",
+      "steps": [
+        "Expand both sides: $n(n-1)(n-2)(n-3)(n-4) = 42\\,n(n-1)(n-2)$.",
+        "Since $n > 4$, divide by $n(n-1)(n-2)$: $(n-3)(n-4) = 42 \\implies n^2 - 7n - 30 = 0$.",
+        "Factorise: $(n - 10)(n + 3) = 0 \\implies n = 10$ (reject $n = -3$)."
+      ],
+      "finalAnswer": "<p>$n = 10$</p>",
+      "boardTip": "Equivalently, notice $(n-3)(n-4) = 7 \\times 6$, so $n - 3 = 7 \\implies n = 10$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "i",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q108",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>How many words, with or without meaning, can be formed using all the letters of the word CHEMISTRY, using each letter exactly once? How many of them start with C and end with Y?</p>",
+      "steps": [
+        "CHEMISTRY has $9$ distinct letters, so total words $= 9! = 362880$.",
+        "Fixing C at the start and Y at the end leaves $7$ distinct letters in the middle, giving $7! = 5040$ words."
+      ],
+      "finalAnswer": "<p>Total words $= 362880$; starting with C and ending with Y $= 5040$</p>",
+      "boardTip": "Verify that no letter repeats in CHEMISTRY ($9$ distinct letters).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "ii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q109",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>If ${}^{2n}C_3 : {}^nC_3 = 12 : 1$, find $n$.</p>",
+      "steps": [
+        "Cancel common factors in the ratio (for $n \\ge 3$): $\\frac{4(2n-1)}{n-2} = 12 \\implies \\frac{2n-1}{n-2} = 3$.",
+        "Solve: $2n - 1 = 3n - 6 \\implies n = 5$."
+      ],
+      "finalAnswer": "<p>$n = 5$</p>",
+      "boardTip": "Note the printed PDF has a typo “$=$” before “$12:1$”; the ratio is ${}^{2n}C_3 : {}^nC_3 = 12 : 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "or-i",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q110",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>What is the total number of ways of choosing $4$ cards from a pack of $52$ playing cards? In how many of these are four cards of the same suit?</p>",
+      "steps": [
+        "Total ways of choosing $4$ cards from $52$: ${}^{52}C_4 = 270725$.",
+        "Ways with all $4$ cards of the same suit: $4 \\times {}^{13}C_4 = 4 \\times 715 = 2860$."
+      ],
+      "finalAnswer": "<p>Total $= 270725$; same suit $= 2860$</p>",
+      "boardTip": "Show the evaluation of both ${}^{52}C_4$ and $4 \\times {}^{13}C_4$ explicitly for full $4$ marks.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 30,
+        "part": "or-ii",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q111",
+      "marks": "3",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Solve for the natural number $n$: $12 \\times {}^{n-1}P_3 = 5 \\times {}^{n+1}P_3$.</p>",
+      "steps": [
+        "Note: the source PDF truncates the equation after $12 \\times {}^{n-1}P_3$; the standard Kerala board equation (as in March 2016 and March 2018) is $12 \\times {}^{n-1}P_3 = 5 \\times {}^{n+1}P_3$.",
+        "Expand both sides for $n \\ge 4$: $12(n-1)(n-2)(n-3) = 5(n+1)n(n-1)$.",
+        "Divide by $(n-1)$: $12(n^2 - 5n + 6) = 5(n^2 + n) \\implies 7n^2 - 65n + 72 = 0 \\implies (n - 8)(7n - 9) = 0$. Since $n \\in \\mathbb{N}$, $n = 8$."
+      ],
+      "finalAnswer": "<p>$n = 8$</p>",
+      "boardTip": "Check $n = 8$: $12 \\times {}^7P_3 = 12 \\times 210 = 2520$ and $5 \\times {}^9P_3 = 5 \\times 504 = 2520$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q112",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can $7$ athletes be chosen out of $12$?</p>",
+      "steps": [
+        "Selecting $7$ athletes out of $12$ is a combination: ${}^{12}C_7 = {}^{12}C_5$.",
+        "Evaluate: ${}^{12}C_5 = \\frac{12 \\times 11 \\times 10 \\times 9 \\times 8}{5 \\times 4 \\times 3 \\times 2 \\times 1} = 792$."
+      ],
+      "finalAnswer": "<p>$792$</p>",
+      "boardTip": "Simplify ${}^{12}C_7$ to ${}^{12}C_5$ using ${}^nC_r = {}^nC_{n-r}$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q113",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>The English alphabet has $5$ vowels and $21$ consonants. How many words with two different vowels and two different consonants can be formed without repetition of letters?</p>",
+      "steps": [
+        "Choose $2$ vowels from $5$ in ${}^5C_2 = 10$ ways and $2$ consonants from $21$ in ${}^{21}C_2 = 210$ ways.",
+        "Arrange the $4$ chosen letters in $4! = 24$ ways, giving $10 \\times 210 \\times 24 = 50400$ words."
+      ],
+      "finalAnswer": "<p>$50400$</p>",
+      "boardTip": "Always multiply by $4!$ after choosing the $4$ distinct letters.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "c",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q114",
+      "marks": "3",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $r$ if ${}^5P_r = {}^6P_{r-1}$.</p>",
+      "steps": [
+        "Write in factorial form (for $1 \\le r \\le 5$): $\\frac{5!}{(5-r)!} = \\frac{6!}{(7-r)!}$.",
+        "Cancel $5!$ and $(5-r)!$: $(7-r)(6-r) = 6 \\implies r^2 - 13r + 36 = 0 \\implies (r - 4)(r - 9) = 0$.",
+        "Since $r \\le 5$, we obtain $r = 4$."
+      ],
+      "finalAnswer": "<p>$r = 4$</p>",
+      "boardTip": "Compare ${}^5P_r = {}^6P_{r-1}$ ($r = 4$) with ${}^5P_r = 2\\,{}^6P_{r-1}$ ($r = 3$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "or-a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q115",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>If there are $12$ persons in a party and each of them shakes hands with all others, what is the total number of handshakes?</p>",
+      "steps": [
+        "Each handshake involves exactly $2$ distinct persons.",
+        "Total handshakes $= {}^{12}C_2 = \\frac{12 \\times 11}{2} = 66$."
+      ],
+      "finalAnswer": "<p>$66$</p>",
+      "boardTip": "Handshake problems count unordered pairs, so use ${}^nC_2$, not ${}^nP_2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "or-b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q116",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can a committee of $3$ men and $2$ women be selected out of $7$ men and $5$ women?</p>",
+      "steps": [
+        "Select $3$ men from $7$ in ${}^7C_3 = 35$ ways and $2$ women from $5$ in ${}^5C_2 = 10$ ways.",
+        "Total committees $= 35 \\times 10 = 350$."
+      ],
+      "finalAnswer": "<p>$350$</p>",
+      "boardTip": "Multiply the two combination counts.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2012,
+        "number": 31,
+        "part": "or-c",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q117",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>If the letters of the word EQUATION are arranged, find the number of arrangements in which no two consonants are adjacent.</p>",
+      "steps": [
+        "Arrange the $5$ vowels (E, U, A, I, O) in $5! = 120$ ways, creating $6$ gaps.",
+        "Place the $3$ consonants (Q, T, N) into $3$ of the $6$ gaps in ${}^6P_3 = 120$ ways. Total $= 120 \\times 120 = 14400$."
+      ],
+      "finalAnswer": "<p>$14400$</p>",
+      "boardTip": "With $5$ vowels there are $5 + 1 = 6$ gaps, not $5$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q118",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>How many values of $r$ will satisfy ${}^{22}C_{r+2} = {}^{22}C_{2r-1}$?</p>",
+      "steps": [
+        "Using ${}^nC_a = {}^nC_b \\implies a = b$ or $a + b = n$, consider both cases.",
+        "Case 1: $r + 2 = 2r - 1 \\implies r = 3$ (valid: ${}^{22}C_5 = {}^{22}C_5$). Case 2: $(r + 2) + (2r - 1) = 22 \\implies 3r = 21 \\implies r = 7$ (valid: ${}^{22}C_9 = {}^{22}C_{13}$).",
+        "Since both $r = 3$ and $r = 7$ are valid integers with indices in $[0, 22]$, there are $2$ values of $r$."
+      ],
+      "finalAnswer": "<p>$2$ values ($r = 3$ and $r = 7$)</p>",
+      "boardTip": "Notice the question asks “how many values of $r$” ($2$), not only to list $3$ and $7$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q119",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can a committee of $3$ men and $2$ women be formed from a group of $5$ men and $4$ women if Mr. A is always included and Mrs. B is never included?</p>",
+      "steps": [
+        "Since Mr. A is always included, we need $3 - 1 = 2$ more men from the remaining $5 - 1 = 4$ men: ${}^4C_2 = 6$ ways.",
+        "Since Mrs. B is never included, we choose $2$ women from the remaining $4 - 1 = 3$ women: ${}^3C_2 = 3$ ways.",
+        "Total committees $= 6 \\times 3 = 18$."
+      ],
+      "finalAnswer": "<p>$18$</p>",
+      "boardTip": "An “always included” member reduces both $n$ and $r$ by $1$; a “never included” member reduces only $n$ by $1$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "c",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q120",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>When the letters of the word FATHER are arranged as in a dictionary, find the position in which the given word comes.</p>",
+      "steps": [
+        "Write the $6$ distinct letters of FATHER in alphabetical order: A, E, F, H, R, T.",
+        "Words starting with A: $5! = 120$. Words starting with E: $5! = 120$.",
+        "Next, words starting with FA: FAE\\_\\_\\_ gives $3! = 6$, FAH\\_\\_\\_ gives $3! = 6$, FAR\\_\\_\\_ gives $3! = 6$. Under FAT\\_, FATE\\_\\_ gives $2! = 2$, and the very next word (with H before R, then E before R) is FATHER.",
+        "Position $= 120 + 120 + 6 + 6 + 6 + 2 + 1 = 261$."
+      ],
+      "finalAnswer": "<p>$261^{\\text{st}}$ position</p>",
+      "boardTip": "Count blocks alphabetically: $A$ ($120$), $E$ ($120$), $FAE$ ($6$), $FAH$ ($6$), $FAR$ ($6$), $FATE$ ($2$), then $FATHER$ ($1$), summing to $261$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "or-a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q121",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>Given that ${}^nC_{11} = {}^nC_9$, where $n$ is a natural number, find the value of $r$ making ${}^nC_r$ the largest.</p>",
+      "steps": [
+        "From ${}^nC_{11} = {}^nC_9$ ($11 \\neq 9$), we get $n = 11 + 9 = 20$.",
+        "For even $n$, the central binomial coefficient ${}^nC_{n/2}$ is the largest, so $r = \\frac{20}{2} = 10$."
+      ],
+      "finalAnswer": "<p>$r = 10$</p>",
+      "boardTip": "For even $n$, ${}^nC_r$ peaks at $r = n/2$; for odd $n$, it peaks at $(n-1)/2$ and $(n+1)/2$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "or-b",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q122",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>A polygon has $10$ vertices lying on a circle. Find the number of its diagonals.</p>",
+      "steps": [
+        "Joining any $2$ of the $10$ vertices gives either a side or a diagonal of the polygon: ${}^{10}C_2 = 45$ segments.",
+        "Subtracting the $10$ sides of the $10$-gon leaves $45 - 10 = 35$ diagonals."
+      ],
+      "finalAnswer": "<p>$35$</p>",
+      "boardTip": "Remember the formula $\\frac{n(n-3)}{2} = {}^nC_2 - n$: for $n = 10$, $\\frac{10 \\times 7}{2} = 35$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "or-c",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q123",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Simplify $\\frac{{}^nP_4}{{}^{n-1}P_3}$.</p>",
+      "steps": [
+        "Expand numerator and denominator (for $n \\ge 4$): $\\frac{{}^nP_4}{{}^{n-1}P_3} = \\frac{n(n-1)(n-2)(n-3)}{(n-1)(n-2)(n-3)}$.",
+        "Cancel the common factor $(n-1)(n-2)(n-3)$ to get $n$."
+      ],
+      "finalAnswer": "<p>$n$</p>",
+      "boardTip": "Equivalently use $\\frac{n!/(n-4)!}{(n-1)!/(n-4)!} = \\frac{n!}{(n-1)!} = n$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "i",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q124",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>In how many different ways can the letters of the word HEXAGON be permuted?</p>",
+      "steps": [
+        "HEXAGON has $7$ distinct letters (H, E, X, A, G, O, N).",
+        "Number of permutations $= 7! = 5040$."
+      ],
+      "finalAnswer": "<p>$5040$</p>",
+      "boardTip": "Verify all $7$ letters are distinct before writing $7!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "ii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q125",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can a team of $3$ boys and $3$ girls be selected from $5$ boys and $4$ girls?</p>",
+      "steps": [
+        "Select $3$ boys from $5$ in ${}^5C_3 = 10$ ways and $3$ girls from $4$ in ${}^4C_3 = 4$ ways.",
+        "Total teams $= 10 \\times 4 = 40$."
+      ],
+      "finalAnswer": "<p>$40$</p>",
+      "boardTip": "Note the printed PDF has a typo “term” for “team”.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "iii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q126",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m06-t02"
+      ],
+      "question": "<p>If $\\frac{1}{8!} + \\frac{1}{9!} = \\frac{x}{10!}$, then find $x$.</p>",
+      "steps": [
+        "Multiply throughout by $8!$: $1 + \\frac{1}{9} = \\frac{x}{9 \\times 10}$.",
+        "Thus $\\frac{10}{9} = \\frac{x}{90} \\implies x = 100$."
+      ],
+      "finalAnswer": "<p>$x = 100$</p>",
+      "boardTip": "Using the shortcut $x = (n+2)^2$ for $\\frac{1}{n!} + \\frac{1}{(n+1)!} = \\frac{x}{(n+2)!}$ gives $10^2 = 100$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "or-i",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q127",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many $4$-digit numbers are there with no digit repeated?</p>",
+      "steps": [
+        "The $4$-digit number uses digits $0$–$9$, and the thousands digit cannot be $0$, leaving $9$ choices ($1$–$9$).",
+        "The hundreds digit has $9$ remaining choices (including $0$), the tens digit has $8$, and the units digit has $7$.",
+        "Total $4$-digit numbers $= 9 \\times 9 \\times 8 \\times 7 = 4536$."
+      ],
+      "finalAnswer": "<p>$4536$</p>",
+      "boardTip": "The first two positions both have $9$ choices ($1$–$9$ for the first, then $0$ plus the $8$ unused digits for the second).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "or-ii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q128",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>If ${}^nC_8 = {}^nC_2$, then find ${}^nC_3$.</p>",
+      "steps": [
+        "Since $8 \\neq 2$, ${}^nC_8 = {}^nC_2 \\implies n = 8 + 2 = 10$.",
+        "Therefore ${}^{10}C_3 = \\frac{10 \\times 9 \\times 8}{3 \\times 2 \\times 1} = 120$."
+      ],
+      "finalAnswer": "<p>$120$</p>",
+      "boardTip": "Find $n = 10$ first, then compute ${}^{10}C_3$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2011,
+        "number": 33,
+        "part": "or-iii",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q129",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>If $5 \\times {}^4P_r = 6 \\times {}^5P_{r-1}$, find $r$.</p>",
+      "steps": [
+        "Note: the source PDF omits the leading factor $5 \\times$ (printing ${}^4P_r = 6 \\times {}^5P_{r-1}$, which has no valid solution); this standard NCERT problem is $5 \\times {}^4P_r = 6 \\times {}^5P_{r-1}$.",
+        "Expand for $1 \\le r \\le 4$: $\\frac{5!}{(4-r)!} = 6 \\cdot \\frac{5!}{(6-r)!} \\implies (6-r)(5-r) = 6$.",
+        "Thus $r^2 - 11r + 24 = 0 \\implies (r - 3)(r - 8) = 0$. Since $r \\le 4$, $r = 3$."
+      ],
+      "finalAnswer": "<p>$r = 3$</p>",
+      "boardTip": "Check $r = 3$: $5 \\times {}^4P_3 = 5 \\times 24 = 120$ and $6 \\times {}^5P_2 = 6 \\times 20 = 120$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q130",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many $3$-digit numbers can be formed with the digits $0, 1, 2, 3$ and $4$?</p>",
+      "steps": [
+        "The hundreds place cannot be $0$, so it has $4$ choices ($1, 2, 3, 4$).",
+        "With repetition allowed, the tens and units places each have $5$ choices ($0, 1, 2, 3, 4$), giving $4 \\times 5 \\times 5 = 100$ numbers. (Without repetition, the count is $4 \\times 4 \\times 3 = 48$.)"
+      ],
+      "finalAnswer": "<p>$100$ (with repetition allowed; $48$ without repetition)</p>",
+      "boardTip": "Never put $0$ in the hundreds place of a $3$-digit number.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q131",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m06-t01"
+      ],
+      "question": "<p>In a Panchayath there are $10$ Panchayath members. Ladies contested only in the $50\\%$ reserved constituency. In how many ways can the posts of President and Vice-President be selected?</p>",
+      "steps": [
+        "Since $50\\%$ of the $10$ seats are reserved for ladies and ladies contested only in those seats, there are $5$ ladies and $5$ men among the $10$ members.",
+        "If the two distinct posts (President and Vice-President) are filled from the $10$ members without further gender restriction, there are ${}^{10}P_2 = 10 \\times 9 = 90$ ways.",
+        "(Note: the source PDF truncates the final clause as “If the post of president and Vice-president can select?”; if the intended constraint requires one post to go to a lady and the other to a man, the count is $2 \\times 5 \\times 5 = 50$, or $5 \\times 5 = 25$ if a specific post is reserved for ladies.)"
+      ],
+      "finalAnswer": "<p>$90$ ways unrestricted ($50$ if one lady and one man; $25$ if a specific post is reserved)</p>",
+      "boardTip": "Distinguish ordered posts (President, Vice-President $\\implies$ permutation) from an unordered committee of two.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "c",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q132",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m06-t06"
+      ],
+      "question": "<p>Prove that ${}^nC_r = {}^nC_{n-r}$.</p>",
+      "steps": [
+        "By definition, ${}^nC_{n-r} = \\frac{n!}{(n-r)!\\,[n - (n-r)]!}$.",
+        "Simplifying $n - (n-r) = r$ gives ${}^nC_{n-r} = \\frac{n!}{(n-r)!\\,r!} = {}^nC_r$."
+      ],
+      "finalAnswer": "<p>${}^nC_{n-r} = \\frac{n!}{(n-r)!\\,r!} = {}^nC_r$. Proved.</p>",
+      "boardTip": "Start from the RHS ${}^nC_{n-r}$ and simplify $[n - (n - r)]! = r!$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "or-a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q133",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m06-t09"
+      ],
+      "question": "<p>Twenty-eight matches were played in a volleyball tournament, each team playing once against every other team. How many teams were there?</p>",
+      "steps": [
+        "If there are $n$ teams, each pair of teams plays $1$ match, so total matches $= {}^nC_2 = 28$.",
+        "Thus $\\frac{n(n-1)}{2} = 28 \\implies n(n-1) = 56 = 8 \\times 7$, giving $n = 8$ teams."
+      ],
+      "finalAnswer": "<p>$8$ teams</p>",
+      "boardTip": "Factor $n(n-1) = 56$ as $8 \\times 7$ directly instead of expanding a quadratic.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "or-b",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q134",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>If the letters of the word ‘TUTOR’ be permuted among themselves and arranged as in a dictionary, then find the position of the word TUTOR.</p>",
+      "steps": [
+        "Alphabetical order of the letters of TUTOR: O, R, T, T, U ($5$ letters, T repeated twice).",
+        "Words starting with O: $\\frac{4!}{2!} = 12$. Words starting with R: $\\frac{4!}{2!} = 12$.",
+        "Words starting with T: TO\\_\\_\\_ gives $3! = 6$; TR\\_\\_\\_ gives $3! = 6$; TT\\_\\_\\_ gives $3! = 6$.",
+        "Under TU\\_: TUO\\_\\_ gives $2! = 2$; TUR\\_\\_ gives $2! = 2$; under TUT\\_, the remaining letters O, R in order form TUTOR first ($1$). Total position $= 12 + 12 + 6 + 6 + 6 + 2 + 2 + 1 = 47$."
+      ],
+      "finalAnswer": "<p>$47^{\\text{th}}$ position</p>",
+      "boardTip": "Be careful with repeated T: after fixing one T in TO\\_\\_\\_, TR\\_\\_\\_, or TT\\_\\_\\_, the remaining $3$ letters are distinct ($3! = 6$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 34,
+        "part": "or-c",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q135",
+      "marks": "3",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find the value of $n$ such that ${}^nP_5 = 42\\,{}^nP_3$ for $n > 4$.</p>",
+      "steps": [
+        "Expand both sides: $n(n-1)(n-2)(n-3)(n-4) = 42\\,n(n-1)(n-2)$.",
+        "Divide by $n(n-1)(n-2)$: $(n-3)(n-4) = 42 \\implies n^2 - 7n - 30 = 0 \\implies (n - 10)(n + 3) = 0$.",
+        "Since $n > 4$, $n = 10$."
+      ],
+      "finalAnswer": "<p>$n = 10$</p>",
+      "boardTip": "Reject $n = -3$ using the given condition $n > 4$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "i",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q136",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A committee of $3$ persons is to be constituted from a group of $2$ men and $3$ women. In how many ways can this be done?</p>",
+      "steps": [
+        "Select any $3$ persons from $2 + 3 = 5$ people.",
+        "Number of ways $= {}^5C_3 = {}^5C_2 = 10$."
+      ],
+      "finalAnswer": "<p>$10$</p>",
+      "boardTip": "Pool both groups together when there is no gender condition.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "ii-a",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q137",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A committee of $3$ persons is to be constituted from a group of $2$ men and $3$ women. How many of these committees would consist of $1$ man and $2$ women?</p>",
+      "steps": [
+        "Choose $1$ man from $2$ in ${}^2C_1 = 2$ ways and $2$ women from $3$ in ${}^3C_2 = 3$ ways.",
+        "Total committees $= 2 \\times 3 = 6$."
+      ],
+      "finalAnswer": "<p>$6$</p>",
+      "boardTip": "Multiply the selections for men and women.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "ii-b",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q138",
+      "marks": "3",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>If ${}^nC_2 : {}^{2n}C_1 = 3 : 2$, find $n$.</p>",
+      "steps": [
+        "Evaluate each combination: ${}^nC_2 = \\frac{n(n-1)}{2}$ and ${}^{2n}C_1 = 2n$.",
+        "Set up the ratio: $\\frac{n(n-1)/2}{2n} = \\frac{3}{2} \\implies \\frac{n-1}{4} = \\frac{3}{2} \\implies n - 1 = 6 \\implies n = 7$."
+      ],
+      "finalAnswer": "<p>$n = 7$</p>",
+      "boardTip": "Remember ${}^{2n}C_1 = 2n$ directly; there is no need to write factorials.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "or-i",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q139",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>Find the number of words that can be formed from the letters of the word MALAYALAM.</p>",
+      "steps": [
+        "MALAYALAM has $9$ letters: M ($2$), A ($4$), L ($2$), Y ($1$).",
+        "Number of words $= \\frac{9!}{2!\\,4!\\,2!} = 3780$."
+      ],
+      "finalAnswer": "<p>$3780$</p>",
+      "boardTip": "Check $2 + 4 + 2 + 1 = 9$ letters.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "or-ii-a",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q140",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>How many of the arrangements of the letters of the word MALAYALAM start with Y?</p>",
+      "steps": [
+        "Fix Y in the first place; the remaining $8$ letters have $2$ M's, $4$ A's, and $2$ L's.",
+        "Number of arrangements $= \\frac{8!}{2!\\,4!\\,2!} = 420$."
+      ],
+      "finalAnswer": "<p>$420$</p>",
+      "boardTip": "Notice $\\frac{3780}{9} = 420$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2010,
+        "number": 35,
+        "part": "or-ii-b",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q141",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $r$ if ${}^5P_r = {}^6P_{r-1}$.</p>",
+      "steps": [
+        "Write in factorial form (for $1 \\le r \\le 5$): $\\frac{5!}{(5-r)!} = \\frac{6!}{(7-r)!}$.",
+        "Cancelling $5!$ and $(5-r)!$ gives $(7-r)(6-r) = 6 \\implies r^2 - 13r + 36 = 0 \\implies (r - 4)(r - 9) = 0$.",
+        "Since $r \\le 5$, $r = 4$."
+      ],
+      "finalAnswer": "<p>$r = 4$</p>",
+      "boardTip": "Check $r = 4$: ${}^5P_4 = 120$ and ${}^6P_3 = 6 \\times 5 \\times 4 = 120$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 36,
+        "part": "i",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q142",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m06-t04"
+      ],
+      "question": "<p>How many $4$-digit numbers are there with distinct digits?</p>",
+      "steps": [
+        "Using digits $0$–$9$, the thousands digit cannot be $0$ ($9$ choices).",
+        "The remaining three positions can be filled without repetition in $9$, $8$, and $7$ ways, giving $9 \\times 9 \\times 8 \\times 7 = 4536$ numbers."
+      ],
+      "finalAnswer": "<p>$4536$</p>",
+      "boardTip": "Remember $0$ is excluded only at the first (thousands) place, not at the hundreds place.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 36,
+        "part": "or-i",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q143",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>In how many ways can a team of $3$ boys and $3$ girls be selected from $5$ boys and $4$ girls?</p>",
+      "steps": [
+        "Choose $3$ boys from $5$ in ${}^5C_3 = 10$ ways and $3$ girls from $4$ in ${}^4C_3 = 4$ ways.",
+        "Total ways $= 10 \\times 4 = 40$."
+      ],
+      "finalAnswer": "<p>$40$</p>",
+      "boardTip": "Multiply the two combination counts.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 36,
+        "part": "ii",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q144",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>If ${}^{2n}C_3 : {}^nC_3 = 11 : 1$, then find the value of $n$.</p>",
+      "steps": [
+        "Expand the ratio (for $n \\ge 3$): $\\frac{4(2n-1)}{n-2} = 11$.",
+        "Solve: $8n - 4 = 11n - 22 \\implies 3n = 18 \\implies n = 6$."
+      ],
+      "finalAnswer": "<p>$n = 6$</p>",
+      "boardTip": "Same ratio appears as $11:1$ ($n = 6$) and $12:1$ ($n = 5$) in board papers.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 36,
+        "part": "or-ii",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q145",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $n$ if ${}^{n-1}P_3 : {}^nP_4 = 1 : 9$.</p>",
+      "steps": [
+        "Expand both terms (for $n \\ge 4$): $\\frac{(n-1)(n-2)(n-3)}{n(n-1)(n-2)(n-3)} = \\frac{1}{9}$.",
+        "Cancel $(n-1)(n-2)(n-3)$ to obtain $\\frac{1}{n} = \\frac{1}{9} \\implies n = 9$."
+      ],
+      "finalAnswer": "<p>$n = 9$</p>",
+      "boardTip": "Cancel common factors immediately instead of expanding cubics.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 37,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q146",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m06-t03"
+      ],
+      "question": "<p>Find $r$, if ${}^5P_r = {}^6P_{r-1}$.</p>",
+      "steps": [
+        "Rewrite as $\\frac{5!}{(5-r)!} = \\frac{6!}{(7-r)!}$ for $1 \\le r \\le 5$.",
+        "Simplify to $(7-r)(6-r) = 6 \\implies r^2 - 13r + 36 = 0 \\implies (r - 4)(r - 9) = 0$, so $r = 4$."
+      ],
+      "finalAnswer": "<p>$r = 4$</p>",
+      "boardTip": "Check $r \\le 5$ to discard $r = 9$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 37,
+        "part": "or-a",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q147",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>A bag contains $5$ black and $6$ red balls. Determine the number of ways in which $2$ black and $3$ red balls can be selected from the lot.</p>",
+      "steps": [
+        "Select $2$ black balls from $5$ in ${}^5C_2 = 10$ ways and $3$ red balls from $6$ in ${}^6C_3 = 20$ ways.",
+        "Total selections $= 10 \\times 20 = 200$."
+      ],
+      "finalAnswer": "<p>$200$</p>",
+      "boardTip": "Use multiplication for simultaneous selections.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 37,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q148",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "m06-t08"
+      ],
+      "question": "<p>Determine the number of $5$-card combinations out of a deck of $52$ cards if there is exactly one ace in each combination.</p>",
+      "steps": [
+        "There are $4$ aces and $52 - 4 = 48$ non-ace cards in a standard deck.",
+        "Choose $1$ ace from $4$ in ${}^4C_1 = 4$ ways and the remaining $4$ cards from the $48$ non-aces in ${}^{48}C_4 = \\frac{48 \\times 47 \\times 46 \\times 45}{24} = 194580$ ways.",
+        "Total $5$-card combinations $= 4 \\times 194580 = 778320$."
+      ],
+      "finalAnswer": "<p>$778320$</p>",
+      "boardTip": "Do not pick the other $4$ cards from $51$ cards — exclude all $3$ remaining aces so “exactly one ace” holds.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "march",
+        "year": 2009,
+        "number": 37,
+        "part": "or-b",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q149",
+      "marks": "1",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "m06-t07"
+      ],
+      "question": "<p>${}^{10}C_4 + {}^{10}C_5 = \\dots$</p>",
+      "steps": [
+        "Apply Pascal's identity ${}^nC_{r-1} + {}^nC_r = {}^{n+1}C_r$ with $n = 10$ and $r = 5$.",
+        "Thus ${}^{10}C_4 + {}^{10}C_5 = {}^{11}C_5 = \\frac{11 \\times 10 \\times 9 \\times 8 \\times 7}{120} = 462$."
+      ],
+      "finalAnswer": "<p>${}^{11}C_5 = 462$</p>",
+      "boardTip": "Recall Pascal's rule: increase the upper index $10 \\to 11$ and keep the larger lower index $5$.",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "february",
+        "year": 2008,
+        "number": 38,
+        "part": "i",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "m06-q150",
+      "marks": "3",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "m06-t05"
+      ],
+      "question": "<p>How many words can be made from the letters in the word MONDAY without repetitions if $4$ letters are used at a time?</p>",
+      "steps": [
+        "MONDAY has $6$ distinct letters (M, O, N, D, A, Y).",
+        "Using $4$ letters at a time without repetition gives ${}^6P_4 = 6 \\times 5 \\times 4 \\times 3 = 360$ words."
+      ],
+      "finalAnswer": "<p>$360$</p>",
+      "boardTip": "Check the number of letters used ($4$ at a time out of $6$, giving ${}^6P_4 = 360$, not $6! = 720$).",
+      "figures": [],
+      "source": {
+        "chapter": 6,
+        "kind": "february",
+        "year": 2008,
+        "number": 38,
+        "part": "ii",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" role="img" aria-labelledby="title desc">
+  <title id="title">Variation of kinetic, potential and total energy with height for a freely falling body</title>
+  <desc id="desc">As height above the ground increases, potential energy rises linearly from zero to mgH, kinetic energy falls linearly from mgH to zero, and their sum stays constant at mgH.</desc>
+  <rect width="560" height="320" fill="#ffffff"/>
+  <!-- axes -->
+  <line x1="70" y1="265" x2="505" y2="265" stroke="#1e2328" stroke-width="1.6"/>
+  <line x1="70" y1="265" x2="70" y2="45" stroke="#1e2328" stroke-width="1.6"/>
+  <polygon points="505,265 496,261 496,269" fill="#1e2328"/>
+  <polygon points="70,45 66,54 74,54" fill="#1e2328"/>
+  <text x="285" y="300" font-family="Georgia, serif" font-size="14" text-anchor="middle" fill="#1e2328">height y above ground →</text>
+  <text x="26" y="155" font-family="Georgia, serif" font-size="14" text-anchor="middle" transform="rotate(-90 26 155)" fill="#1e2328">energy →</text>
+  <!-- gridlines -->
+  <line x1="70" y1="70" x2="490" y2="70" stroke="#e3d9c6" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="70" y1="250" x2="490" y2="250" stroke="#e3d9c6" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- total energy -->
+  <line x1="80" y1="70" x2="490" y2="70" stroke="#2f6b4f" stroke-width="2.6"/>
+  <!-- potential energy -->
+  <line x1="80" y1="250" x2="490" y2="70" stroke="#7b1e2b" stroke-width="2.6"/>
+  <!-- kinetic energy -->
+  <line x1="80" y1="70" x2="490" y2="250" stroke="#1f3a5f" stroke-width="2.6"/>
+  <!-- labels -->
+  <text x="78" y="60" font-family="Georgia, serif" font-size="13" fill="#5b6470">mgH</text>
+  <text x="500" y="262" font-family="Georgia, serif" font-size="13" fill="#5b6470">H</text>
+  <text x="72" y="270" font-family="Georgia, serif" font-size="13" fill="#5b6470" text-anchor="end">0</text>
+  <!-- legend -->
+  <g font-family="Segoe UI, sans-serif" font-size="12.5" fill="#1e2328">
+    <line x1="150" y1="110" x2="180" y2="110" stroke="#2f6b4f" stroke-width="3"/>
+    <text x="188" y="114">total energy (constant)</text>
+    <line x1="150" y1="134" x2="180" y2="134" stroke="#7b1e2b" stroke-width="3"/>
+    <text x="188" y="138">potential energy</text>
+    <line x1="150" y1="158" x2="180" y2="158" stroke="#1f3a5f" stroke-width="3"/>
+    <text x="188" y="162">kinetic energy</text>
+  </g>
+  <text x="285" y="30" font-family="Georgia, serif" font-size="15" text-anchor="middle" fill="#1e2328">Energy of a freely falling body</text>
+</svg>

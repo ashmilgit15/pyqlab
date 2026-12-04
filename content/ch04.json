@@ -1,0 +1,4009 @@
+{
+  "number": 4,
+  "title": "Laws of Motion",
+  "blurb": "Newton's three laws of motion, linear momentum conservation, recoil, impulse, equilibrium of concurrent forces, friction, banking of roads, and apparent weight in a lift — 141 board sub-parts from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "ch04-q001",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "A graph is drawn with time along the $x$-axis and force along the $y$-axis. The area under the graph represents:<br>(a) torque &nbsp; (b) impulse &nbsp; (c) momentum &nbsp; (d) couple",
+      "steps": [
+        "Impulse is defined as the integral of force over the time interval for which it acts: $J = \\int F\\,dt$ (or $J = F_{\\text{avg}}\\Delta t$ for constant force).",
+        "On a force–time ($F\\text{–}t$) graph with time on the $x$-axis and force on the $y$-axis, the area under the curve equals $\\int F\\,dt$, which is the impulse (equal to the change in linear momentum)."
+      ],
+      "finalAnswer": "(b) impulse",
+      "boardTip": "Distinguish carefully: area under an $F\\text{–}t$ graph gives impulse (change in momentum), whereas area under an $F\\text{–}x$ graph gives work.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2026,
+        "number": 2,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q002",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State Newton's second law of motion and hence define $1\\ \\mathrm{N}$ force.",
+      "steps": [
+        "<strong>Newton's second law of motion:</strong> The rate of change of momentum of a body is directly proportional to the applied external force, and the change takes place in the direction in which the force acts: $\\vec{F} \\propto \\frac{d\\vec{p}}{dt} \\implies \\vec{F} = m\\vec{a}$ (in SI units, for constant mass $m$).",
+        "<strong>Definition of $1\\ \\mathrm{N}$:</strong> Setting $m = 1\\ \\mathrm{kg}$ and $a = 1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ in $F = ma$ gives $F = 1\\ \\mathrm{N}$. Thus, $1\\ \\mathrm{newton}$ is the force required to produce an acceleration of $1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ in a body of mass $1\\ \\mathrm{kg}$."
+      ],
+      "finalAnswer": "Newton's second law: $\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$ ($\\vec{F} = m\\vec{a}$ for constant mass). One newton ($1\\ \\mathrm{N}$) is the force that produces an acceleration of $1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ in a body of mass $1\\ \\mathrm{kg}$.",
+      "boardTip": "Include both the momentum statement ($1$ mark) and the exact SI definition of $1\\ \\mathrm{N}$ ($1$ mark).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2026,
+        "number": 23,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A lift is going up with an acceleration equal to $2g$. A girl is inside the lift and her mass is $m$. What will be the reaction of the floor on the girl?",
+      "steps": [
+        "Two vertical forces act on the girl: her weight $mg$ downward and the normal reaction $R$ of the lift floor upward.",
+        "Since the lift accelerates upward with $a = 2g$, applying Newton's second law gives $R - mg = ma$.",
+        "Therefore, $R = m(g + a) = m(g + 2g) = 3mg$ (acting vertically upward)."
+      ],
+      "finalAnswer": "$R = 3mg$ (upward).",
+      "boardTip": "Draw a quick free-body diagram of the girl showing $R$ upward and $mg$ downward with upward acceleration $a = 2g$, then write $R - mg = ma$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2026,
+        "number": 23,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State Newton's second law of motion.",
+      "steps": [
+        "The rate of change of linear momentum of a body is directly proportional to the applied external force, and the change takes place in the direction in which the force acts.",
+        "Mathematically, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$."
+      ],
+      "finalAnswer": "The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction of the force ($\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$).",
+      "boardTip": "Mention both proportionality to rate of change of momentum and direction along the applied force.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 16,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "Derive the equation of force using Newton's second law of motion.",
+      "steps": [
+        "Let a body of constant mass $m$ move with velocity $\\vec{v}$, so its linear momentum is $\\vec{p} = m\\vec{v}$.",
+        "By Newton's second law, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt} \\implies \\vec{F} = k\\frac{d(m\\vec{v})}{dt}$.",
+        "Since mass $m$ is constant, $\\vec{F} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$, where $\\vec{a} = \\frac{d\\vec{v}}{dt}$.",
+        "In SI units, the proportionality constant is chosen as $k = 1$, giving $\\vec{F} = m\\vec{a}$."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "Explicitly state that mass $m$ is constant when pulling it out of the derivative, and state $k = 1$ in SI units.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 16,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q006",
+      "marks": "1.5",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A car is moving in a circular level road with uniform speed. Draw a diagram showing all forces acting on it.",
+      "steps": [
+        "Three forces act on the car moving along a flat circular curve of radius $R$:",
+        "1. Weight $mg$ acting vertically downward.<br>2. Normal reaction $N$ of the road acting vertically upward.<br>3. Static friction $f_s$ acting horizontally along the road toward the centre of the circular turn."
+      ],
+      "finalAnswer": "Free-body diagram showing weight $mg$ downward, normal reaction $N$ upward, and static friction $f_s$ directed radially inward toward the centre of the circular track.",
+      "boardTip": "Label all three arrows ($N$ up, $mg$ down, $f_s$ inward toward the centre of curvature).",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-march2025-q27-level-car-ans.png",
+          "placement": "answer",
+          "alt": "Free-body diagram of a car turning on a level circular road showing normal force N upward, weight mg downward, and static friction fs radially inward.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 27,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q007",
+      "marks": "2.5",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A car is moving in a circular level road with uniform speed. Obtain the equation for maximum velocity of the car.",
+      "steps": [
+        "Since there is no vertical acceleration, vertical forces balance: $N = mg$.",
+        "The static friction $f_s$ between the tyres and road provides the necessary centripetal force: $f_s = \\frac{mv^2}{R}$.",
+        "Static friction cannot exceed its limiting value $f_s \\le \\mu_s N = \\mu_s mg$, so $\\frac{mv^2}{R} \\le \\mu_s mg$.",
+        "Cancelling $m$ gives $v^2 \\le \\mu_s Rg$, so the maximum safe velocity is $v_{\\max} = \\sqrt{\\mu_s Rg}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{\\mu_s Rg}$$",
+      "boardTip": "State that static friction supplies the centripetal force and use $f_{s,\\max} = \\mu_s N$ before solving for $v_{\\max}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 27,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q008",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A car is moving in a circular level road with uniform speed. Comment on any method to increase the maximum safe velocity of the car.",
+      "steps": [
+        "From $v_{\\max} = \\sqrt{\\mu_s Rg}$ on a level road, the safe speed increases if either the radius $R$ of the curve or the coefficient of static friction $\\mu_s$ (e.g., rougher road surface or tyres with better grip) is increased.",
+        "More effectively, banking the outer edge of the curved road above the inner edge (making an angle $\\theta$) allows the horizontal component of normal reaction to supply centripetal force as well, raising the maximum safe speed."
+      ],
+      "finalAnswer": "Bank the curved road (raise the outer edge), increase the radius of curvature $R$, or increase friction $\\mu_s$ using better tyres/surface.",
+      "boardTip": "Banking of roads is the primary practical method used on highways; stating any valid physical method earns the $1$ mark.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2025,
+        "number": 27,
+        "part": "c",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q009",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State Newton's 2nd law of motion and show $F = ma$.",
+      "steps": [
+        "<strong>Statement:</strong> The rate of change of momentum of a body is directly proportional to the applied external force, and the change takes place in the direction of the force: $\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$.",
+        "<strong>Derivation:</strong> For a body of constant mass $m$ moving with velocity $\\vec{v}$, linear momentum is $\\vec{p} = m\\vec{v}$.",
+        "Thus $\\vec{F} = k\\frac{d(m\\vec{v})}{dt} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$.",
+        "Choosing SI units so that $k = 1$ gives $\\vec{F} = m\\vec{a}$ (or in magnitude, $F = ma$)."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "Per the March 2024 key, the statement carries $1$ mark and the derivation of $F = ma$ carries $2$ marks.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 16,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q010",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "State and prove the law of conservation of linear momentum.",
+      "steps": [
+        "<strong>Statement:</strong> When no net external force acts on an isolated system of particles, the total linear momentum of the system remains constant.",
+        "<strong>Proof:</strong> By Newton's second law applied to the system, $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$, where $\\vec{P}$ is the total linear momentum of the system.",
+        "If $\\vec{F}_{\\text{ext}} = \\vec{0}$, then $\\frac{d\\vec{P}}{dt} = \\vec{0}$, which implies $\\vec{P} = \\text{constant}$ (total initial momentum equals total final momentum)."
+      ],
+      "finalAnswer": "For an isolated system ($\\vec{F}_{\\text{ext}} = \\vec{0}$), total linear momentum $\\vec{P}$ remains constant.",
+      "boardTip": "Both the statement ($1$ mark) and the proof from $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt} = 0$ (or via Newton's third law for a collision, $1$ mark) are scored.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 28,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q011",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch04-t07"
+      ],
+      "question": "What is friction? Mention its different types.",
+      "steps": [
+        "<strong>Definition:</strong> Friction is the opposing tangential contact force that resists the relative motion, or the tendency of relative motion, between two surfaces in contact.",
+        "<strong>Types of friction:</strong><br>1. <em>Static friction</em> (acts when surfaces tend to slide but remain at rest relative to each other).<br>2. <em>Kinetic (sliding) friction</em> (acts during actual sliding motion).<br>3. <em>Rolling friction</em> (acts when one body rolls over another)."
+      ],
+      "finalAnswer": "Friction is the force opposing relative motion (or impending relative motion) between surfaces in contact. Its types are static friction, kinetic (sliding) friction, and rolling friction.",
+      "boardTip": "Name static, kinetic (sliding), and rolling friction clearly after defining friction.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 28,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q012",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "At equilibrium the net force acting on a body is ________.",
+      "steps": [
+        "A particle is in translational equilibrium when it remains at rest or moves with uniform velocity ($\\vec{a} = \\vec{0}$).",
+        "By Newton's second law, $\\vec{F}_{\\text{net}} = m\\vec{a} = \\vec{0}$, so the vector sum of all forces acting on the body is zero."
+      ],
+      "finalAnswer": "Zero",
+      "boardTip": "Write 'zero' clearly; equilibrium implies $\\sum \\vec{F} = \\vec{0}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2024,
+        "number": 28,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q013",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "Static friction opposes impending motion. Write the mathematical equation connecting the limiting value of static friction with normal reaction.",
+      "steps": [
+        "Experimentally, the maximum (limiting) static friction $f_{s,\\max}$ between two dry surfaces is directly proportional to the normal reaction $N$.",
+        "Introducing the coefficient of static friction $\\mu_s$ gives $(f_s)_{\\max} = \\mu_s N$."
+      ],
+      "finalAnswer": "$$(f_s)_{\\max} = \\mu_s N$$",
+      "boardTip": "Specify that $(f_s)_{\\max}$ is the limiting static friction, $\\mu_s$ is the coefficient of static friction, and $N$ is the normal reaction.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "a",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q014",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "Static friction opposes impending motion. Derive an expression for maximum safe speed on a level road.",
+      "steps": [
+        "On a level circular road of radius $R$, the vertical forces on a car of mass $m$ balance: $N = mg$.",
+        "Static friction supplies the centripetal force needed for the turn: $f_s = \\frac{mv^2}{R}$.",
+        "Since $f_s \\le \\mu_s N = \\mu_s mg$, we have $\\frac{mv^2}{R} \\le \\mu_s mg \\implies v_{\\max} = \\sqrt{\\mu_s Rg}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{\\mu_s Rg}$$",
+      "boardTip": "Show $N = mg$ and $f_s = mv^2/R \\le \\mu_s N$ explicitly rather than quoting the formula directly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "b",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q015",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A cyclist speeding at $18\\ \\mathrm{km\\,h}^{-1}$ on a level road takes a sharp circular turn of radius $3\\ \\mathrm{m}$ without reducing the speed. The coefficient of static friction between the tyre and the road is $0.1$. Will the cyclist slip while taking the turn? Why?",
+      "steps": [
+        "Convert speed to SI units: $v = 18\\ \\mathrm{km\\,h}^{-1} = 18 \\times \\frac{5}{18}\\ \\mathrm{m\\,s}^{-1} = 5\\ \\mathrm{m\\,s}^{-1}$.",
+        "The maximum safe speed on the level turn is $v_{\\max} = \\sqrt{\\mu_s Rg} = \\sqrt{0.1 \\times 3 \\times 9.8} = \\sqrt{2.94} \\approx 1.715\\ \\mathrm{m\\,s}^{-1}$ (or $1.73\\ \\mathrm{m\\,s}^{-1}$ if $g = 10\\ \\mathrm{m\\,s}^{-2}$).",
+        "Since the cyclist's speed $v = 5\\ \\mathrm{m\\,s}^{-1} > v_{\\max}$ (equivalently, $v^2 = 25 > \\mu_s Rg = 2.94$), static friction is insufficient to provide the required centripetal force, so the cyclist will slip."
+      ],
+      "finalAnswer": "Yes, the cyclist will slip because $v = 5\\ \\mathrm{m\\,s}^{-1} > v_{\\max} \\approx 1.715\\ \\mathrm{m\\,s}^{-1}$.",
+      "boardTip": "Always convert $\\mathrm{km\\,h}^{-1}$ to $\\mathrm{m\\,s}^{-1}$ by multiplying by $\\frac{5}{18}$ before comparing with $\\sqrt{\\mu_s Rg}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 7,
+        "part": "c",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q016",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "________ is the measure of inertia.",
+      "steps": [
+        "Inertia is the inherent property of a body by which it resists any change in its state of rest or uniform motion along a straight line.",
+        "A heavier body requires a larger force to produce the same acceleration, so mass is the quantitative measure of inertia."
+      ],
+      "finalAnswer": "Mass",
+      "boardTip": "Remember: mass measures translational inertia (in rotational motion, the analogue is moment of inertia).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 2,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q017",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "While firing a bullet the gun recoils. Which conservation law helps you to explain this phenomenon?",
+      "steps": [
+        "During firing, the forces between the gun and the bullet are internal to the gun–bullet system, with zero net external horizontal force.",
+        "Hence the recoil is explained by the law of conservation of linear momentum."
+      ],
+      "finalAnswer": "Law of conservation of linear momentum.",
+      "boardTip": "Write the full name: 'law of conservation of linear momentum' (not just conservation of energy).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 16,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q018",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "While firing a bullet the gun recoils. &ldquo;In the firing process, the speed of the gun is very low compared to the speed of bullet.&rdquo; Substantiate the above statement mathematically.",
+      "steps": [
+        "Let $M$ be the mass of the gun, $m$ be the mass of the bullet, $V$ be the recoil velocity of the gun, and $v$ be the muzzle velocity of the bullet.",
+        "Before firing, both are at rest, so total initial momentum is $0$. By conservation of linear momentum: $0 = MV + mv \\implies V = -\\frac{mv}{M}$.",
+        "Taking magnitudes, $|V| = \\frac{m}{M}|v|$ (so $V \\propto \\frac{1}{M}$). Since the gun is much heavier than the bullet ($M \\gg m$), $\\frac{m}{M} \\ll 1$, and hence $|V| \\ll |v|$."
+      ],
+      "finalAnswer": "From $0 = MV + mv$, the recoil speed is $|V| = \\frac{m}{M}|v|$. Since $M \\gg m$, the gun's recoil speed $|V|$ is very small compared to the bullet's speed $|v|$.",
+      "boardTip": "Show both the conservation equation $MV + mv = 0$ and the explicit inequality $M \\gg m \\implies |V| \\ll |v|$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 16,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q019",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Sketch the schematic diagram of a vehicle on a banked road and mark various forces acting on it.",
+      "steps": [
+        "Draw a road inclined at banking angle $\\theta$ to the horizontal with a vehicle moving on a circular turn of radius $R$ (centre to the left).",
+        "Mark the weight $mg$ acting vertically downward, the normal reaction $N$ perpendicular to the inclined surface, and (in general, when friction is present) static friction $f_s$ along the slope, along with the resolved components $N\\cos\\theta$ (vertical) and $N\\sin\\theta$ (horizontal toward the centre)."
+      ],
+      "finalAnswer": "Schematic diagram showing a car on an inclined banked road at angle $\\theta$, with weight $mg$ downward, normal reaction $N$ perpendicular to the road (resolved into $N\\cos\\theta$ upward and $N\\sin\\theta$ inward), and friction $f_s$ along the slope.",
+      "boardTip": "For the frictionless case in part (b), setting $f_s = 0$ leaves only $mg$ and $N$; draw $N$ strictly perpendicular to the road surface.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 23,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q020",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Obtain an expression for maximum safe speed for a vehicle on a banked road (without considering friction).",
+      "steps": [
+        "Neglecting friction ($f_s = 0$), only the weight $mg$ and normal reaction $N$ act on the vehicle on a road banked at angle $\\theta$.",
+        "Since there is no vertical acceleration, the vertical component of $N$ balances weight: $N\\cos\\theta = mg \\quad\\text{--- (1)}$.",
+        "The horizontal component of $N$ supplies the centripetal force: $N\\sin\\theta = \\frac{mv^2}{R} \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1) gives $\\tan\\theta = \\frac{v^2}{Rg}$, hence $v = \\sqrt{Rg\\tan\\theta}$."
+      ],
+      "finalAnswer": "$$v = \\sqrt{Rg\\tan\\theta}$$",
+      "boardTip": "Keep $N\\cos\\theta = mg$ and $N\\sin\\theta = \\frac{mv^2}{R}$ clear and divide the two equations cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2023,
+        "number": 23,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q021",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State and prove Newton's second law of motion.",
+      "steps": [
+        "<strong>Statement:</strong> The rate of change of momentum of a body is directly proportional to the applied external force, and the change takes place in the direction of the force.",
+        "<strong>Proof ($\\vec{F} = m\\vec{a}$):</strong> Let a body of constant mass $m$ move with velocity $\\vec{v}$, so $\\vec{p} = m\\vec{v}$.",
+        "By the second law, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt} \\implies \\vec{F} = k\\frac{d(m\\vec{v})}{dt} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$.",
+        "With SI units ($1\\ \\mathrm{N}$ defined for $m = 1\\ \\mathrm{kg}, a = 1\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$), $k = 1$, yielding $\\vec{F} = m\\vec{a}$."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "State the law in words first, then show the derivation from $\\vec{p} = m\\vec{v}$ with $k = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 1,
+        "part": "",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q022",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Derive the expression for maximum speed of a car on a banked road considering friction.",
+      "steps": [
+        "Let a car of mass $m$ move on a curved road of radius $R$ banked at angle $\\theta$, with coefficient of static friction $\\mu_s$. At maximum safe speed, the car tends to skid outward (up the slope), so limiting static friction $f_s = \\mu_s N$ acts down the incline.",
+        "Resolving vertically (no vertical acceleration): $N\\cos\\theta = mg + f_s\\sin\\theta \\implies mg = N\\cos\\theta - \\mu_s N\\sin\\theta \\quad\\text{--- (1)}$.",
+        "Resolving horizontally (centripetal force toward centre): $\\frac{mv_{\\max}^2}{R} = N\\sin\\theta + f_s\\cos\\theta = N\\sin\\theta + \\mu_s N\\cos\\theta \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1): $\\frac{v_{\\max}^2}{Rg} = \\frac{\\sin\\theta + \\mu_s\\cos\\theta}{\\cos\\theta - \\mu_s\\sin\\theta}$.",
+        "Dividing numerator and denominator by $\\cos\\theta$ gives $\\frac{v_{\\max}^2}{Rg} = \\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta}$, hence $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Check the signs carefully: at maximum speed friction points down the incline, so $f_s\\sin\\theta$ points downward (adding to $mg$) and $f_s\\cos\\theta$ points inward (adding to $N\\sin\\theta$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 2,
+        "part": "",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q023",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "When a bus suddenly moves forward, a passenger gets thrown backward with a jerk. Name the law used to explain the above situation.",
+      "steps": [
+        "When the bus starts suddenly, the passenger's feet move forward with the bus floor, while the upper body tends to stay at rest due to inertia of rest.",
+        "This tendency to maintain the state of rest unless acted upon by an external force is given by Newton's first law of motion (law of inertia)."
+      ],
+      "finalAnswer": "Newton's first law of motion (law of inertia).",
+      "boardTip": "Name 'Newton's first law of motion' explicitly; adding 'inertia of rest' makes the answer complete.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 12,
+        "part": "",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q024",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "Show that impulse is equal to change in momentum.",
+      "steps": [
+        "By Newton's second law of motion, the net force acting on a body equals the rate of change of its linear momentum: $\\vec{F} = \\frac{d\\vec{p}}{dt}$, so $\\vec{F}\\,dt = d\\vec{p}$.",
+        "Integrating from initial time $t_1$ (momentum $\\vec{p}_1$) to final time $t_2$ (momentum $\\vec{p}_2$): $\\vec{J} = \\int_{t_1}^{t_2} \\vec{F}\\,dt = \\int_{\\vec{p}_1}^{\\vec{p}_2} d\\vec{p} = \\vec{p}_2 - \\vec{p}_1$.",
+        "For a constant (or average) force $\\vec{F}_{\\text{avg}}$ over duration $\\Delta t$, $\\vec{J} = \\vec{F}_{\\text{avg}}\\Delta t = m(\\vec{v} - \\vec{u}) = \\Delta\\vec{p}$."
+      ],
+      "finalAnswer": "$$\\vec{J} = \\int_{t_1}^{t_2} \\vec{F}\\,dt = \\vec{p}_2 - \\vec{p}_1 = \\Delta\\vec{p}$$",
+      "boardTip": "Start directly from $\\vec{F} = \\frac{d\\vec{p}}{dt}$ so the proof takes only two clean lines.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 13,
+        "part": "",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q025",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch04-t09"
+      ],
+      "question": "A mass rests on a horizontal plane. The plane is gradually inclined with the horizontal until the mass just begins to slide. Find an equation of static friction ($\\mu_s$) between the block and the surface.",
+      "steps": [
+        "Let $\\theta$ be the angle of inclination (angle of repose) at which the block of mass $m$ is on the verge of sliding down.",
+        "Resolve the weight $mg$ along and perpendicular to the plane: $mg\\sin\\theta$ acts down the incline and $mg\\cos\\theta$ acts perpendicular to it.",
+        "At the point of impending sliding, limiting static friction $f_{s,\\max}$ up the slope balances $mg\\sin\\theta$, and normal reaction $N$ balances $mg\\cos\\theta$: $f_{s,\\max} = mg\\sin\\theta$ and $N = mg\\cos\\theta$.",
+        "Dividing the two equations gives $\\frac{f_{s,\\max}}{N} = \\frac{mg\\sin\\theta}{mg\\cos\\theta}$, and since $f_{s,\\max} = \\mu_s N$, we obtain $\\mu_s = \\tan\\theta$."
+      ],
+      "finalAnswer": "$$\\mu_s = \\tan\\theta$$",
+      "boardTip": "Draw the inclined-plane free-body diagram showing $N$, $f_s$, and the two components $mg\\sin\\theta$ and $mg\\cos\\theta$ before equating forces.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-hspta-incline-fbd-ans.png",
+          "placement": "answer",
+          "alt": "Free-body diagram of a block on an inclined plane at angle θ showing normal force N, friction f up the slope, weight mg downward, and components mg sin θ and mg cos θ.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 14,
+        "part": "",
+        "page": 7,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q026",
+      "marks": "½",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A person firing a bullet from a gun experiences a backward jerk. Write the principle behind this.",
+      "steps": [
+        "With zero external horizontal force on the gun–bullet system, the forward momentum gained by the bullet is balanced by an equal and opposite backward momentum of the gun.",
+        "This follows from the law of conservation of linear momentum (or Newton's third law of motion)."
+      ],
+      "finalAnswer": "Law of conservation of linear momentum (or Newton's third law of motion).",
+      "boardTip": "The March 2022 official key accepts either 'Law of conservation of linear momentum' or 'Third law of motion'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 10,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q027",
+      "marks": "1½",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A bullet of mass $15\\ \\mathrm{g}$ is fired with a velocity of $100\\ \\mathrm{m\\,s}^{-1}$ from a gun of mass $2\\ \\mathrm{kg}$. Find the recoil speed of the gun.",
+      "steps": [
+        "Given: mass of bullet $m = 15\\ \\mathrm{g} = 15 \\times 10^{-3}\\ \\mathrm{kg} = 0.015\\ \\mathrm{kg}$, bullet speed $v = 100\\ \\mathrm{m\\,s}^{-1}$, mass of gun $M = 2\\ \\mathrm{kg}$.",
+        "By conservation of linear momentum, $MV + mv = 0 \\implies V = -\\frac{mv}{M}$.",
+        "Substituting values: $V = -\\frac{0.015 \\times 100}{2} = -\\frac{1.5}{2} = -0.75\\ \\mathrm{m\\,s}^{-1}$. Thus, the recoil speed of the gun is $0.75\\ \\mathrm{m\\,s}^{-1}$ opposite to the bullet."
+      ],
+      "finalAnswer": "Recoil velocity $V = -0.75\\ \\mathrm{m\\,s}^{-1}$ (recoil speed $|V| = 0.75\\ \\mathrm{m\\,s}^{-1}$ opposite to the bullet).",
+      "boardTip": "Convert $15\\ \\mathrm{g}$ to $0.015\\ \\mathrm{kg}$ first; the official key writes $V = -\\frac{15 \\times 10^{-3} \\times 100}{2} = -0.75\\ \\mathrm{m\\,s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 10,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q028",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A child of mass $30\\ \\mathrm{kg}$ is standing inside a lift. What happens to the apparent weight of the child if the lift is moving up with a uniform acceleration?",
+      "steps": [
+        "When the lift accelerates upward with acceleration $a$, the floor must support the child's weight and also accelerate the child upward: $R - mg = ma \\implies R = m(g + a) > mg$.",
+        "Therefore, the apparent weight of the child increases."
+      ],
+      "finalAnswer": "The apparent weight increases.",
+      "boardTip": "Apparent weight is the normal reaction $R$, which becomes $m(g + a) > mg$ during upward acceleration.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 24,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q029",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A child of mass $30\\ \\mathrm{kg}$ is standing inside a lift. Write an expression for the apparent weight of the child.",
+      "steps": [
+        "When the lift moves upward with uniform acceleration $a$ (as in part a), the normal reaction $R$ on the child is given by $R - mg = ma$.",
+        "Thus the apparent weight is $R = m(g + a)$ (or $\\frac{m(g + a)}{g}\\ \\mathrm{kg\\,wt}$)."
+      ],
+      "finalAnswer": "$$R = m(g + a)$$ (when accelerating downward with $a$, $R = m(g - a)$).",
+      "boardTip": "The March 2022 official key gives $m(g + a)$ (referring to the upward acceleration in part a).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 24,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q030",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A child of mass $30\\ \\mathrm{kg}$ is standing inside a lift. Find the apparent weight of the child, if the lift is moving down with constant acceleration of $5\\ \\mathrm{m\\,s}^{-2}$.",
+      "steps": [
+        "When the lift accelerates downward with $a = 5\\ \\mathrm{m\\,s}^{-2}$, $mg - R = ma \\implies R = m(g - a)$.",
+        "Using $g = 9.8\\ \\mathrm{m\\,s}^{-2}$: $R = 30 \\times (9.8 - 5) = 30 \\times 4.8 = 144\\ \\mathrm{N}$.",
+        "Using $g = 10\\ \\mathrm{m\\,s}^{-2}$ (as in the official March 2022 answer key): $R = 30 \\times (10 - 5) = 150\\ \\mathrm{N}$ (or $15\\ \\mathrm{kg\\,wt}$)."
+      ],
+      "finalAnswer": "$144\\ \\mathrm{N}$ (taking $g = 9.8\\ \\mathrm{m\\,s}^{-2}$) or $150\\ \\mathrm{N}$ (taking $g = 10\\ \\mathrm{m\\,s}^{-2}$, per official key).",
+      "boardTip": "State the value of $g$ you substitute ($9.8$ or $10\\ \\mathrm{m\\,s}^{-2}$) clearly, since $g$ is not specified in the question.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 24,
+        "part": "c",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q031",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Banking of roads helps to increase the limit of maximum safe speed of a vehicle at a curve. Draw the schematic diagram of a vehicle on a banked road and mark the various forces acting on it.",
+      "steps": [
+        "Draw a circular road surface inclined at angle $\\theta$ to the horizontal.",
+        "Mark the weight $mg$ vertically downward, the normal reaction $N$ perpendicular to the inclined road (resolved into $N\\cos\\theta$ vertically upward and $N\\sin\\theta$ horizontally inward), and static friction $f_s$ down along the road surface (resolved into $f_s\\cos\\theta$ inward and $f_s\\sin\\theta$ downward)."
+      ],
+      "finalAnswer": "Free-body diagram of the vehicle on an incline of angle $\\theta$ showing $mg$ downward, $N$ perpendicular to the incline ($N\\cos\\theta, N\\sin\\theta$), and friction $f_s$ down the slope ($f_s\\cos\\theta, f_s\\sin\\theta$).",
+      "boardTip": "Marking $f_s$ down the incline and resolving both $N$ and $f_s$ horizontally and vertically sets up part (b) directly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 28,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q032",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Obtain an expression for the maximum safe speed of a vehicle at a banked road with frictional force.",
+      "steps": [
+        "For zero vertical acceleration, vertical forces balance: $N\\cos\\theta = mg + f_s\\sin\\theta \\quad\\text{--- (1)}$.",
+        "Horizontal components supply the centripetal force: $N\\sin\\theta + f_s\\cos\\theta = \\frac{mv_{\\max}^2}{R} \\quad\\text{--- (2)}$.",
+        "At maximum safe speed, limiting friction is $f_s = \\mu_s N$. Substituting and dividing (2) by (1) gives $\\frac{v_{\\max}^2}{Rg} = \\frac{\\sin\\theta + \\mu_s\\cos\\theta}{\\cos\\theta - \\mu_s\\sin\\theta} = \\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta}$.",
+        "Taking the square root yields $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "The March 2022 key awards $1$ mark for each resolved equation and $1$ mark for the final expression.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2022,
+        "number": 28,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q033",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "The limiting value of static friction is:<br>(i) proportional to area of contact<br>(ii) inversely proportional to area of contact<br>(iii) proportional to square of area of contact<br>(iv) independent of area of contact",
+      "steps": [
+        "According to the laws of limiting static friction, $f_{s,\\max} = \\mu_s N$, where $\\mu_s$ depends only on the nature of the surfaces and $N$ is the normal reaction.",
+        "Over a wide range of macroscopic contact areas, $f_{s,\\max}$ does not depend on the apparent area of contact."
+      ],
+      "finalAnswer": "(iv) independent of area of contact",
+      "boardTip": "Remember both laws of static friction: $f_{s,\\max} \\propto N$ and it is independent of apparent area of contact.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 13,
+        "part": "",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q034",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State Newton's second law of motion and derive the equation $F = ma$.",
+      "steps": [
+        "<strong>Statement:</strong> The rate of change of linear momentum of a body is directly proportional to the applied force and takes place in the direction of the force: $\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$.",
+        "<strong>Derivation:</strong> For a body of constant mass $m$ and velocity $\\vec{v}$, $\\vec{p} = m\\vec{v}$, so $\\vec{F} = k\\frac{d(m\\vec{v})}{dt} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$.",
+        "In SI units, $k = 1$, giving $\\vec{F} = m\\vec{a}$."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "Write the momentum statement before introducing $m\\vec{v}$ and setting $k = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 14,
+        "part": "",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q035",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The various forces acting on a car ($P$) on a banked road are shown in the figure. Name the forces labelled $N$ and $f$.",
+      "steps": [
+        "In the banked-road free-body diagram of the car $P$, the force $N$ acts perpendicular to the inclined road surface away from the ground; it is the <strong>normal reaction</strong>.",
+        "The force $f$ acts tangentially downward along the inclined road surface opposing outward skidding; it is the <strong>force of static friction</strong>."
+      ],
+      "finalAnswer": "$N$ = Normal reaction; $f$ = Force of friction (static friction).",
+      "boardTip": "Total marks for Q15(a)+(b) in APT is $3$, with per-part split unprinted.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "question",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 15,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q036",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The various forces acting on a car ($P$) on a banked road are shown in the figure. The sum of the forces ________ and ________ provides the necessary centripetal force for the car.",
+      "steps": [
+        "Resolving the forces horizontally toward the centre of the circular track, the inward component of normal reaction is $N\\sin\\theta$ and the inward component of friction is $f\\cos\\theta$.",
+        "Together, $N\\sin\\theta + f\\cos\\theta = \\frac{mv^2}{R}$ supplies the required centripetal force."
+      ],
+      "finalAnswer": "$N\\sin\\theta$ and $f\\cos\\theta$",
+      "boardTip": "Check the angle $\\theta$ in the resolved triangles: $N\\sin\\theta$ and $f\\cos\\theta$ both point horizontally inward.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 15,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q037",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "State Newton's third law of motion.",
+      "steps": [
+        "Whenever one body exerts a force on a second body, the second body exerts an equal and opposite force on the first body.",
+        "In brief: to every action there is an equal and opposite reaction, and action and reaction act on two different bodies."
+      ],
+      "finalAnswer": "To every action there is always an equal and opposite reaction (acting on two different bodies).",
+      "boardTip": "Total marks for Q16(a)+(b) in APT is $4$, with per-part split unprinted.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 16,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q038",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "Two billiard balls each of mass $0.05\\ \\mathrm{kg}$ moving in opposite directions with speed $6\\ \\mathrm{m\\,s}^{-1}$ collide and rebound with the same speed. What is the impulse imparted to each ball due to the other?",
+      "steps": [
+        "Take the initial direction of motion of a ball as negative ($u = -6\\ \\mathrm{m\\,s}^{-1}$) and its rebound direction as positive ($v = +6\\ \\mathrm{m\\,s}^{-1}$), with $m = 0.05\\ \\mathrm{kg}$.",
+        "The impulse imparted equals the change in linear momentum: $J = m(v - u) = 0.05 \\times [6 - (-6)] = 0.05 \\times 12 = 0.6\\ \\mathrm{N\\,s}$.",
+        "By Newton's third law, each ball imparts an impulse of magnitude $0.6\\ \\mathrm{N\\,s}$ to the other in opposite directions."
+      ],
+      "finalAnswer": "$0.6\\ \\mathrm{N\\,s}$ on each ball (opposite to each ball's initial direction of motion).",
+      "boardTip": "Because velocity reverses direction, the change in velocity is $6 - (-6) = 12\\ \\mathrm{m\\,s}^{-1}$, not zero.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 16,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q039",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A car of mass $m$ is taking a circular turn of radius $R$ on a horizontal road. The coefficient of static friction between the tyres and the road is $\\mu$. Derive an expression for the maximum possible safe speed of the car.",
+      "steps": [
+        "On a horizontal road, normal reaction balances weight: $N = mg$.",
+        "Static friction provides the centripetal force: $f_s = \\frac{mv^2}{R} \\le \\mu N = \\mu mg$.",
+        "Cancelling $m$ gives $v^2 \\le \\mu Rg$, so $v_{\\max} = \\sqrt{\\mu Rg}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{\\mu Rg}$$",
+      "boardTip": "Keep the symbol $\\mu$ as printed in the question (no subscript $s$ needed here).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 17,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q040",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A car of mass $m$ is taking a circular turn of radius $R$ on a horizontal road. Let $\\mu = 0.1$ and $R = 20\\ \\mathrm{m}$. If the car moves at a speed of $5\\ \\mathrm{m\\,s}^{-1}$, will the car slip while taking the turn?",
+      "steps": [
+        "The maximum safe speed is $v_{\\max} = \\sqrt{\\mu Rg} = \\sqrt{0.1 \\times 20 \\times 9.8} = \\sqrt{19.6} \\approx 4.43\\ \\mathrm{m\\,s}^{-1}$ (or $\\sqrt{20} \\approx 4.47\\ \\mathrm{m\\,s}^{-1}$ if $g = 10\\ \\mathrm{m\\,s}^{-2}$).",
+        "Since the car's speed $v = 5\\ \\mathrm{m\\,s}^{-1} > v_{\\max} \\approx 4.43\\ \\mathrm{m\\,s}^{-1}$, static friction cannot supply the required centripetal force, and the car will slip."
+      ],
+      "finalAnswer": "Yes, the car will slip because $v = 5\\ \\mathrm{m\\,s}^{-1} > v_{\\max} \\approx 4.43\\ \\mathrm{m\\,s}^{-1}$.",
+      "boardTip": "Note: $\\sqrt{19.6} \\approx 4.427\\ \\mathrm{m\\,s}^{-1}$ (APT prints $4.42\\ \\mathrm{m\\,s}^{-1}$); either way $5 > v_{\\max}$ so the car slips.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 17,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q041",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "A light and a heavy body have equal momentum. Which one has greater kinetic energy?",
+      "steps": [
+        "Kinetic energy $K$ and linear momentum $p$ are related by $K = \\frac{p^2}{2m}$.",
+        "Since $p$ is the same for both bodies, $K \\propto \\frac{1}{m}$. Therefore, the lighter body (smaller mass $m$) has the greater kinetic energy."
+      ],
+      "finalAnswer": "The lighter body.",
+      "boardTip": "Use $K = \\frac{p^2}{2m}$ rather than $\\frac{1}{2}mv^2$ so momentum $p$ is held fixed cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 18,
+        "part": "",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q042",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State Newton's second law of motion and write the equation of force.",
+      "steps": [
+        "<strong>Statement:</strong> The rate of change of linear momentum of a body is directly proportional to the applied external force, and the change takes place in the direction in which the force acts.",
+        "<strong>Equation of force:</strong> $\\vec{F} = \\frac{d\\vec{p}}{dt} = m\\vec{a}$ (for constant mass $m$ in SI units)."
+      ],
+      "finalAnswer": "The rate of change of momentum is directly proportional to the applied force and acts in its direction; $\\vec{F} = \\frac{d\\vec{p}}{dt} = m\\vec{a}$.",
+      "boardTip": "Per the March 2021 key, statement carries $2$ marks and the equation $F = ma$ or $F = \\frac{dP}{dt}$ carries $1$ mark.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 19,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q043",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "State the laws of static friction.",
+      "steps": [
+        "Static friction opposes impending relative motion between two surfaces in contact and adjusts itself up to a limiting maximum value $(f_s)_{\\max}$.",
+        "<strong>Laws of static friction:</strong><br>1. The limiting static friction is directly proportional to the normal reaction: $(f_s)_{\\max} = \\mu_s N$ (in general, $f_s \\le \\mu_s N$).<br>2. The limiting static friction is independent of the apparent area of contact between the surfaces (and acts opposite to impending motion)."
+      ],
+      "finalAnswer": "(i) $f_s \\le \\mu_s N$, with limiting value $(f_s)_{\\max} = \\mu_s N$ proportional to the normal reaction $N$; (ii) limiting static friction is independent of the area of contact.",
+      "boardTip": "State both laws in sentences and write $f_s \\le \\mu_s N$ / $(f_s)_{\\max} = \\mu_s N$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 20,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q044",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Various forces acting on a car in circular motion through a banked road is shown. Write the name of forces $A$ and $B$.",
+      "steps": [
+        "Arrow $A$ is directed perpendicular to the inclined road surface away from the road, representing the <strong>normal reaction ($N$)</strong>.",
+        "Horizontal arrow $B$ points radially inward toward the centre of the circular path (formed by $N\\sin\\theta + f\\cos\\theta$), representing the <strong>centripetal force</strong>."
+      ],
+      "finalAnswer": "$A$ = Normal reaction ($N$); $B$ = Centripetal force ($N\\sin\\theta + f\\cos\\theta$).",
+      "boardTip": "Per the March 2021 key, $A$ is normal reaction ($1$ mark) and $B$ is centripetal force ($f\\cos\\theta + N\\sin\\theta$, $1$ mark).",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-march2021-q38-banked-ab.png",
+          "placement": "question",
+          "alt": "Free-body diagram of a car on a banked road at angle θ showing normal force A (with vertical component N cos θ), horizontal force B, friction f, weight mg, and f sin θ.",
+          "caption": "Source: HSSLive (DHSE March 2021)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 38,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q045",
+      "marks": "3",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A cyclist travelling on a level road takes a sharp circular turn of radius $3\\ \\mathrm{m}$ without reducing the speed. The co-efficient of static friction between the tyres and the roads is $0.1$. Calculate the maximum permissible speed to avoid slipping.",
+      "steps": [
+        "Given: radius $R = 3\\ \\mathrm{m}$, coefficient of static friction $\\mu_s = 0.1$, $g = 9.8\\ \\mathrm{m\\,s}^{-2}$.",
+        "On a level circular road, the maximum permissible speed without slipping is $v_{\\max} = \\sqrt{\\mu_s Rg}$.",
+        "Substituting: $v_{\\max} = \\sqrt{0.1 \\times 3 \\times 9.8} = \\sqrt{2.94} \\approx 1.715\\ \\mathrm{m\\,s}^{-1}$ (rounded to $1.71\\ \\mathrm{m\\,s}^{-1}$ in the March 2021 key)."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{2.94}\\ \\mathrm{m\\,s}^{-1} \\approx 1.71\\ \\mathrm{m\\,s}^{-1}$$",
+      "boardTip": "Write the formula $v_{\\max} = \\sqrt{\\mu_s Rg}$ ($1$ mark) before substituting ($2$ marks).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2021,
+        "number": 38,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q046",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "Using Newton's second law of motion, derive the equation $\\vec{F} = m\\vec{a}$.",
+      "steps": [
+        "By Newton's second law, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$, where momentum $\\vec{p} = m\\vec{v}$.",
+        "For constant mass $m$, $\\vec{F} = k\\frac{d(m\\vec{v})}{dt} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$.",
+        "Choosing SI units so that $k = 1$ gives $\\vec{F} = m\\vec{a}$."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "Keep vector arrows on $\\vec{F}$, $\\vec{p}$, $\\vec{v}$, and $\\vec{a}$ as printed in the prompt.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q047",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A vehicle of mass $m$ is moving on a banked road of radius $r$. What are the various forces acting on the vehicle?",
+      "steps": [
+        "The forces acting on the vehicle on a rough banked road are:",
+        "1. Its weight $mg$ acting vertically downward.<br>2. The normal reaction $N$ acting perpendicular to the inclined road surface.<br>3. The static frictional force $f_s$ acting along the inclined road surface (downward along the slope when moving near maximum speed)."
+      ],
+      "finalAnswer": "Weight ($mg$), normal reaction ($N$), and frictional force ($f_s$).",
+      "boardTip": "List the three real physical forces ($mg$, $N$, $f_s$) — centripetal force is their horizontal resultant, not a separate fourth force.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "a",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q048",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A vehicle of mass $m$ is moving on a banked road of radius $r$. Obtain an expression for maximum safe speed of the vehicle on a banked road.",
+      "steps": [
+        "Let the road of radius $r$ be banked at angle $\\theta$ and have coefficient of static friction $\\mu_s$. For maximum speed, friction $f_s = \\mu_s N$ acts down the slope.",
+        "Vertical equilibrium: $N\\cos\\theta = mg + \\mu_s N\\sin\\theta \\implies N(\\cos\\theta - \\mu_s\\sin\\theta) = mg \\quad\\text{--- (1)}$.",
+        "Horizontal centripetal force: $N\\sin\\theta + \\mu_s N\\cos\\theta = \\frac{mv_{\\max}^2}{r} \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1) and dividing numerator and denominator by $\\cos\\theta$ gives $\\frac{v_{\\max}^2}{rg} = \\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta}$, so $v_{\\max} = \\sqrt{rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Match the radius symbol $r$ given in the question stem.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "b",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q049",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A circular road of radius $300\\ \\mathrm{m}$ is banked at an angle of $15^\\circ$. If the coefficient of friction between the wheels of a car and the road is $0.2$, what is the optimum speed of the car? ($g = 9.8\\ \\mathrm{m\\,s}^{-2}$)",
+      "steps": [
+        "The optimum speed (at which no friction is needed to avoid wear and tear on tyres) is independent of $\\mu_s$: $v_0 = \\sqrt{Rg\\tan\\theta}$.",
+        "Substitute $R = 300\\ \\mathrm{m}$, $g = 9.8\\ \\mathrm{m\\,s}^{-2}$, and $\\theta = 15^\\circ$ ($\\tan 15^\\circ \\approx 0.26795$): $v_0 = \\sqrt{300 \\times 9.8 \\times \\tan 15^\\circ} = \\sqrt{787.77} \\approx 28.07\\ \\mathrm{m\\,s}^{-1}$."
+      ],
+      "finalAnswer": "$$v_0 = \\sqrt{300 \\times 9.8 \\times \\tan 15^\\circ} \\approx 28.07\\ \\mathrm{m\\,s}^{-1}$$",
+      "boardTip": "Read carefully: the question asks for the *optimum speed* ($v_0 = \\sqrt{Rg\\tan\\theta}$), so $\\mu = 0.2$ is extra information not used in the formula.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "c",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q050",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "When a moving bus suddenly stops, passengers tend to fall forward. This is due to ________.",
+      "steps": [
+        "When the bus stops suddenly, the lower part of a passenger's body in contact with the bus floor comes to rest immediately.",
+        "The upper part of the body tends to continue moving forward at the bus's earlier velocity due to <strong>inertia of motion</strong> (Newton's first law)."
+      ],
+      "finalAnswer": "Inertia of motion (Newton's first law of motion).",
+      "boardTip": "State 'inertia of motion' rather than just 'inertia' for precision.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 3,
+        "part": "",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q051",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "Newton's first law of motion describes the ________.<br>(a) energy &nbsp; (b) work &nbsp; (c) inertia &nbsp; (d) momentum",
+      "steps": [
+        "Newton's first law states that a body continues in its state of rest or uniform straight-line motion unless compelled by an external force.",
+        "This property is inertia, so the first law is also called the law of inertia."
+      ],
+      "finalAnswer": "(c) inertia",
+      "boardTip": "Option (c) inertia is directly confirmed in the March 2020 official key.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q052",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Circular motion of a car on a banked road is shown in figure. Write the name of forces $A$, $B$, $C$, $D$ in the figure.",
+      "steps": [
+        "Inspecting each labelled arrow on the banked-road diagram:",
+        "$A$: Normal reaction ($N$), perpendicular to the inclined road.<br>$B$: Weight ($mg$), vertically downward.<br>$C$: Centripetal force ($F_c = \\frac{mv^2}{R}$), horizontally inward.<br>$D$: Frictional force ($f_s$), down along the inclined surface."
+      ],
+      "finalAnswer": "$A$ = Normal reaction ($N$); $B$ = Weight ($mg$); $C$ = Centripetal force ($\\frac{mv^2}{R}$); $D$ = Frictional force ($f_s$).",
+      "boardTip": "Each label carries $\\frac{1}{2}$ mark in the March 2020 official key ($4 \\times \\frac{1}{2} = 2$ marks).",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-march2020-q05-banked-abcd.png",
+          "placement": "question",
+          "alt": "Car on a banked road at angle θ with unknown forces labelled A (normal), B (weight), C (horizontal), and D (along slope).",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 5,
+        "part": "a",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q053",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Circular motion of a car on a banked road is shown in figure. Write the equations which equate forces on the car along horizontal and vertical directions.",
+      "steps": [
+        "Resolving $N$ and $f$ along the vertical direction (no vertical motion): $N\\cos\\theta = mg + f\\sin\\theta$.",
+        "Resolving $N$ and $f$ along the horizontal direction (toward the centre of the circular track): $N\\sin\\theta + f\\cos\\theta = \\frac{mv^2}{R}$."
+      ],
+      "finalAnswer": "Vertical: $N\\cos\\theta = mg + f\\sin\\theta$; Horizontal: $N\\sin\\theta + f\\cos\\theta = \\frac{mv^2}{R}$.",
+      "boardTip": "Each equation carries $1$ mark in the March 2020 official key.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 5,
+        "part": "b",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q054",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "State the law of static friction.",
+      "steps": [
+        "Static friction opposes impending relative motion between two surfaces in contact and self-adjusts to match the applied force up to a maximum limiting value.",
+        "Its magnitude satisfies $f_s \\le \\mu_s N$ (with limiting friction $(f_s)_{\\max} = \\mu_s N \\propto N$), where $\\mu_s$ is the coefficient of static friction and $N$ is the normal reaction."
+      ],
+      "finalAnswer": "Static friction opposes impending motion and satisfies $f_s \\le \\mu_s N$ (with limiting friction $(f_s)_{\\max} = \\mu_s N \\propto N$).",
+      "boardTip": "Per the March 2020 key, writing $f_s \\le \\mu_s N$ or $f_s \\propto N$ (with $(f_s)_{\\max} = \\mu_s N$) earns the $1$ mark.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 5,
+        "part": "c",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q055",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "State the law of conservation of linear momentum.",
+      "steps": [
+        "If the net external force acting on an isolated system of particles is zero ($\\vec{F}_{\\text{ext}} = \\vec{0}$), the total linear momentum $\\vec{P}$ of the system remains constant.",
+        "Equivalently, in any collision or interaction with no external force, total momentum before interaction equals total momentum after interaction."
+      ],
+      "finalAnswer": "When no net external force acts on an isolated system, the total linear momentum of the system remains constant ($\\vec{F}_{\\text{ext}} = \\vec{0} \\implies \\vec{P} = \\text{constant}$).",
+      "boardTip": "Include the essential condition 'when no external force acts on the system'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2020,
+        "number": 6,
+        "part": "",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q056",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "The static friction comes into play at the moment the force is applied. Write the relation between static friction and normal reaction.",
+      "steps": [
+        "Static friction $f_s$ cannot exceed its limiting value $\\mu_s N$, where $\\mu_s$ is the coefficient of static friction and $N$ is the normal reaction.",
+        "Thus $f_s \\le \\mu_s N$, and at the limiting threshold $(f_s)_{\\max} = \\mu_s N$."
+      ],
+      "finalAnswer": "$f_s \\le \\mu_s N$, with limiting value $(f_s)_{\\max} = \\mu_s N$.",
+      "boardTip": "Writing $(f_s)_{\\max} = \\mu_s N$ (and noting $f_s \\le \\mu_s N$ in general) covers both the limiting equality and the general inequality.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 7,
+        "part": "a",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q057",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch04-t09"
+      ],
+      "question": "Determine the maximum acceleration of the train in which a box lying on its floor will remain stationary, given that the coefficient of static friction between the box and the train's floor is $0.15$.",
+      "steps": [
+        "Static friction $f_s$ between the floor and the box provides the forward horizontal force $ma$ that accelerates the box along with the train.",
+        "For the box not to slip, $ma = f_s \\le \\mu_s N = \\mu_s mg \\implies a \\le \\mu_s g$, so $a_{\\max} = \\mu_s g$.",
+        "With $\\mu_s = 0.15$: $a_{\\max} = 0.15 \\times 9.8 = 1.47\\ \\mathrm{m\\,s}^{-2}$ (or $0.15 \\times 10 = 1.5\\ \\mathrm{m\\,s}^{-2}$ taking $g = 10\\ \\mathrm{m\\,s}^{-2}$)."
+      ],
+      "finalAnswer": "$$a_{\\max} = \\mu_s g = 1.47\\ \\mathrm{m\\,s}^{-2}\\quad (\\text{or } 1.5\\ \\mathrm{m\\,s}^{-2}\\text{ for } g = 10\\ \\mathrm{m\\,s}^{-2})$$",
+      "boardTip": "State the chosen value of $g$ ($9.8$ or $10\\ \\mathrm{m\\,s}^{-2}$) explicitly since it is not specified in the prompt.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 7,
+        "part": "b",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q058",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "State the laws of limiting friction.",
+      "steps": [
+        "1. The magnitude of limiting static friction $(f_s)_{\\max}$ is directly proportional to the normal reaction $N$ between the two surfaces: $(f_s)_{\\max} = \\mu_s N$.",
+        "2. The limiting static friction is independent of the apparent area of contact between the surfaces (as long as $N$ remains constant), and acts opposite to the direction of impending motion."
+      ],
+      "finalAnswer": "(i) $(f_s)_{\\max} = \\mu_s N \\propto N$; (ii) independent of the apparent area of contact; (iii) acts tangentially opposite to impending motion.",
+      "boardTip": "Give at least two clear laws in full sentences plus the equation $(f_s)_{\\max} = \\mu_s N$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 7,
+        "part": "c",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q059",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "A large force acting for a short interval of time is called impulsive force. What is the SI unit of impulse?",
+      "steps": [
+        "Impulse is defined as the product of average force and time interval, $J = F\\,\\Delta t$ (equal to change in momentum $\\Delta p$).",
+        "Since force is in newton ($\\mathrm{N}$) and time is in second ($\\mathrm{s}$), its SI unit is $\\mathrm{N\\,s}$ (equivalently $\\mathrm{kg\\,m\\,s}^{-1}$)."
+      ],
+      "finalAnswer": "$\\mathrm{N\\,s}$ (newton-second) or $\\mathrm{kg\\,m\\,s}^{-1}$.",
+      "boardTip": "Either $\\mathrm{N\\,s}$ or $\\mathrm{kg\\,m\\,s}^{-1}$ is accepted; writing $\\mathrm{N\\,s}$ is standard.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 8,
+        "part": "a",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q060",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "Two billiard balls each of mass $0.05\\ \\mathrm{kg}$ moving in opposite directions with speed $6\\ \\mathrm{m\\,s}^{-1}$ collide and rebound with the same speed. What is the impulse imparted to each ball due to the other?",
+      "steps": [
+        "Let the initial velocity of one ball be $u = +6\\ \\mathrm{m\\,s}^{-1}$. After rebounding with the same speed in the opposite direction, $v = -6\\ \\mathrm{m\\,s}^{-1}$.",
+        "Impulse on that ball: $J = m(v - u) = 0.05 \\times (-6 - 6) = -0.6\\ \\mathrm{N\\,s}$, so its magnitude is $0.6\\ \\mathrm{N\\,s}$ opposite to its initial motion (and $+0.6\\ \\mathrm{N\\,s}$ on the other ball)."
+      ],
+      "finalAnswer": "$0.6\\ \\mathrm{N\\,s}$ on each ball, directed opposite to its initial motion.",
+      "boardTip": "Always include opposite signs for initial and rebound velocities ($+6$ and $-6\\ \\mathrm{m\\,s}^{-1}$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 8,
+        "part": "b",
+        "page": 25,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q061",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A light bullet is fired from a heavy gun. Choose the correct statement:<br>(i) Speed of the gun and the bullet are equal.<br>(ii) Momenta of the bullet and gun are equal in magnitude and opposite in direction.<br>(iii) Momenta of the gun and bullet are equal in magnitude and are in the same direction.<br>(iv) Velocity of gun and bullet are equal.",
+      "steps": [
+        "Before firing, the total momentum of the gun–bullet system is zero.",
+        "Since no external horizontal force acts during firing, total momentum remains zero: $\\vec{p}_{\\text{gun}} + \\vec{p}_{\\text{bullet}} = \\vec{0} \\implies \\vec{p}_{\\text{gun}} = -\\vec{p}_{\\text{bullet}}$."
+      ],
+      "finalAnswer": "(ii) Momenta of the bullet and gun are equal in magnitude and opposite in direction.",
+      "boardTip": "Option (ii) is confirmed in the March 2019 official key.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 9,
+        "part": "a",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q062",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A light bullet is fired from a heavy gun. By using a suitable conservation law in physics, prove your above answer.",
+      "steps": [
+        "<strong>Law of conservation of linear momentum:</strong> When no external force acts on a system, its total linear momentum remains constant.",
+        "Let $M$ and $m$ be the masses of the gun and bullet, and $\\vec{V}$ and $\\vec{v}$ their velocities after firing. Initially both are at rest, so total initial momentum is $\\vec{0}$.",
+        "Therefore $\\vec{0} = M\\vec{V} + m\\vec{v} \\implies M\\vec{V} = -m\\vec{v}$, which proves that the momenta of the gun and bullet are equal in magnitude and opposite in direction."
+      ],
+      "finalAnswer": "By conservation of linear momentum, $M\\vec{V} + m\\vec{v} = \\vec{0} \\implies M\\vec{V} = -m\\vec{v}$ (equal magnitude, opposite direction).",
+      "boardTip": "State the law of conservation of linear momentum explicitly before writing $M\\vec{V} + m\\vec{v} = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 9,
+        "part": "b",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q063",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "Static friction opposes impending motion. Write the mathematical equation connecting the limiting value of static friction with normal reaction.",
+      "steps": [
+        "The limiting (maximum) value of static friction $(f_s)_{\\max}$ is directly proportional to the normal reaction $N$ between the two surfaces: $(f_s)_{\\max} \\propto N$.",
+        "Introducing the coefficient of static friction $\\mu_s$ gives $(f_s)_{\\max} = \\mu_s N$."
+      ],
+      "finalAnswer": "$$(f_s)_{\\max} = \\mu_s N$$",
+      "boardTip": "Matches the March 2019 official key ($f_{s,\\max} = \\mu_s N$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 10,
+        "part": "a",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q064",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch04-t08"
+      ],
+      "question": "Static friction opposes impending motion. Choose the correct statement:<br>(i) Both kinetic friction and static friction are independent of the area of contact.<br>(ii) Kinetic friction depends on area of contact, but static friction do not.<br>(iii) Static friction depends on area of contact but kinetic friction do not.<br>(iv) Both kinetic friction and static friction depend of the area of contact.",
+      "steps": [
+        "Both limiting static friction ($f_{s,\\max} = \\mu_s N$) and kinetic friction ($f_k = \\mu_k N$) depend only on the normal reaction $N$ and the nature of the surfaces in contact.",
+        "Neither depends on the apparent macroscopic area of contact."
+      ],
+      "finalAnswer": "(i) Both kinetic friction and static friction are independent of the area of contact.",
+      "boardTip": "Option (i) is confirmed in the March 2019 official key.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 10,
+        "part": "b",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q065",
+      "marks": "3",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch04-t09"
+      ],
+      "question": "A mass rests on a horizontal plane. The plane is gradually inclined until at an angle $\\theta$ with the horizontal, the mass just begins to slide. Show that the coefficient of static friction between the block and the surface is equal to $\\tan\\theta$.",
+      "steps": [
+        "At the angle of repose $\\theta$, the weight $mg$ resolves into $mg\\sin\\theta$ down the inclined plane and $mg\\cos\\theta$ perpendicular to it.",
+        "Just before sliding begins, the block is in equilibrium under limiting static friction $f_s = \\mu_s N$ up the plane and normal reaction $N$ perpendicular to the plane: $mg\\sin\\theta = f_s = \\mu_s N \\quad\\text{--- (1)}$ and $mg\\cos\\theta = N \\quad\\text{--- (2)}$.",
+        "Dividing (1) by (2): $\\frac{\\mu_s N}{N} = \\frac{mg\\sin\\theta}{mg\\cos\\theta} \\implies \\mu_s = \\tan\\theta$."
+      ],
+      "finalAnswer": "$$\\mu_s = \\tan\\theta$$",
+      "boardTip": "Per the March 2019 key, draw the inclined-plane force diagram and write $mg\\sin\\theta = f_s$, $mg\\cos\\theta = N$, then divide to obtain $\\mu_s = \\tan\\theta$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-hspta-incline-fbd-ans.png",
+          "placement": "answer",
+          "alt": "Free-body diagram of a block on an inclined plane at angle θ showing normal force N, friction f up the slope, weight mg downward, and components mg sin θ and mg cos θ.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2019,
+        "number": 10,
+        "part": "c",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q066",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "The rate of change of total momentum of a system of many-particle systems is proportional to the ________ on the system.<br>(i) external force &nbsp; (ii) a sum of the internal forces",
+      "steps": [
+        "Internal forces between particles occur in equal and opposite action–reaction pairs and cancel out when summed over the entire system.",
+        "Hence $\\frac{d\\vec{P}}{dt} = \\vec{F}_{\\text{ext}}$, proportional to the external force on the system."
+      ],
+      "finalAnswer": "(i) external force",
+      "boardTip": "Internal forces always sum to zero by Newton's third law; only external forces can change the total momentum of a system.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 11,
+        "part": "",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q067",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "A man jumping out of a slow moving bus falls forward. This is due to ________.",
+      "steps": [
+        "On touching the ground, his feet come to rest while his upper body retains the forward velocity of the bus.",
+        "This tendency to persist in motion is called <strong>inertia of motion</strong>."
+      ],
+      "finalAnswer": "Inertia of motion.",
+      "boardTip": "Specify 'inertia of motion' clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 12,
+        "part": "a",
+        "page": 26,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q068",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "A man jumping out of a slow moving bus falls forward. Which Newton's law gives the above concept? State the law.",
+      "steps": [
+        "<strong>Law:</strong> Newton's first law of motion (law of inertia).",
+        "<strong>Statement:</strong> Everybody continues to be in its state of rest or of uniform motion in a straight line unless compelled by some external force to act otherwise."
+      ],
+      "finalAnswer": "Newton's first law of motion: a body remains at rest or in uniform straight-line motion unless acted upon by an external unbalanced force.",
+      "boardTip": "Name the law ($1$ mark) and write its complete statement ($1$ mark).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 12,
+        "part": "b",
+        "page": 26,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q069",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "What is the net force acting on a book at rest on the table?",
+      "steps": [
+        "The downward weight $mg$ of the book is exactly balanced by the upward normal reaction $N$ exerted by the table ($N = mg$).",
+        "Since the book is at rest ($\\vec{a} = \\vec{0}$), the net force on it is zero."
+      ],
+      "finalAnswer": "Zero.",
+      "boardTip": "Even though two forces ($mg$ and $N$) act on the book, their vector sum is zero.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 12,
+        "part": "c",
+        "page": 26,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q070",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "To reduce friction and accident by skidding the roads are banked at curves. What is meant by banking of roads?",
+      "steps": [
+        "At a curved road, the outer edge is raised slightly higher than the inner edge, inclining the road surface at an angle $\\theta$ to the horizontal.",
+        "This construction, called <strong>banking of roads</strong>, enables the horizontal component of normal reaction to contribute toward the centripetal force."
+      ],
+      "finalAnswer": "Raising the outer edge of a curved road slightly above its inner edge at an angle to the horizontal.",
+      "boardTip": "Mention both 'outer edge raised above inner edge' and 'at curves'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 13,
+        "part": "a",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q071",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "To reduce friction and accident by skidding the roads are banked at curves. Sketch the schematic diagram of a vehicle on a banked road with friction and mark the various forces.",
+      "steps": [
+        "Draw a car on a curved road inclined at angle $\\theta$ to the horizontal.",
+        "Mark weight $mg$ vertically downward, normal reaction $N$ perpendicular to the inclined surface (with components $N\\cos\\theta$ and $N\\sin\\theta$), and static friction $f$ down along the slope (with components $f\\cos\\theta$ and $f\\sin\\theta$)."
+      ],
+      "finalAnswer": "Free-body diagram of the vehicle on an incline of angle $\\theta$ showing $mg$ downward, $N$ perpendicular to the road, and friction $f$ along the slope.",
+      "boardTip": "Show the angle $\\theta$ both at the base of the road and between $N$ and the vertical.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 13,
+        "part": "b",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q072",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "To reduce friction and accident by skidding the roads are banked at curves. Derive an expression for the maximum safe speed of a vehicle on a banked road with friction.",
+      "steps": [
+        "Vertical equilibrium gives $N\\cos\\theta = mg + f_s\\sin\\theta = mg + \\mu_s N\\sin\\theta \\implies N(\\cos\\theta - \\mu_s\\sin\\theta) = mg$.",
+        "Horizontal centripetal force gives $\\frac{mv_{\\max}^2}{R} = N\\sin\\theta + f_s\\cos\\theta = N(\\sin\\theta + \\mu_s\\cos\\theta)$.",
+        "Dividing the two equations and dividing numerator and denominator by $\\cos\\theta$ yields $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Substitute $f_s = \\mu_s N$ before dividing the horizontal equation by the vertical equation.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 13,
+        "part": "c",
+        "page": 26,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q073",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A gun moves backward when a shot is fired from it. Choose the correct statement:<br>(i) The momentum of the gun is greater than that of the shot.<br>(ii) The momentum acquired by the gun and shot have the same magnitude.<br>(iii) Gun and shot acquire the same amount of kinetic energy.",
+      "steps": [
+        "By conservation of linear momentum from rest, $M\\vec{V} + m\\vec{v} = \\vec{0} \\implies |M\\vec{V}| = |m\\vec{v}|$.",
+        "Thus the gun and the shot acquire momenta of equal magnitude in opposite directions (whereas the lighter shot acquires much greater kinetic energy since $K = \\frac{p^2}{2m}$)."
+      ],
+      "finalAnswer": "(ii) The momentum acquired by the gun and shot have the same magnitude.",
+      "boardTip": "Option (ii) is confirmed in the March 2018 official key.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 14,
+        "part": "a",
+        "page": 27,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q074",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A shell of mass $0.020\\ \\mathrm{kg}$ is fired by a gun of mass $100\\ \\mathrm{kg}$. If the muzzle speed of the shell is $80\\ \\mathrm{m\\,s}^{-1}$, what is the recoil speed of the gun?",
+      "steps": [
+        "Given: $m = 0.020\\ \\mathrm{kg}$, $M = 100\\ \\mathrm{kg}$, $v = 80\\ \\mathrm{m\\,s}^{-1}$.",
+        "By conservation of linear momentum, $MV + mv = 0 \\implies V = -\\frac{mv}{M}$.",
+        "Recoil speed $|V| = \\frac{0.020 \\times 80}{100} = \\frac{1.6}{100} = 0.016\\ \\mathrm{m\\,s}^{-1}$ ($1.6\\ \\mathrm{cm\\,s}^{-1}$)."
+      ],
+      "finalAnswer": "$$|V| = 0.016\\ \\mathrm{m\\,s}^{-1}$$",
+      "boardTip": "Notice how small the recoil speed ($1.6\\ \\mathrm{cm\\,s}^{-1}$) is compared to $80\\ \\mathrm{m\\,s}^{-1}$ because $M = 100\\ \\mathrm{kg} \\gg m = 0.020\\ \\mathrm{kg}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 14,
+        "part": "b",
+        "page": 27,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q075",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "What is the condition for the equilibrium of concurrent forces?",
+      "steps": [
+        "Forces whose lines of action pass through a common point are called concurrent forces.",
+        "For a particle under concurrent forces $\\vec{F}_1, \\vec{F}_2, \\dots, \\vec{F}_n$ to be in translational equilibrium, their vector sum must be zero: $\\sum \\vec{F} = \\vec{F}_1 + \\vec{F}_2 + \\dots + \\vec{F}_n = \\vec{0}$."
+      ],
+      "finalAnswer": "The vector sum of all concurrent forces acting at the point must be zero: $\\sum \\vec{F} = \\vec{0}$.",
+      "boardTip": "Per the March 2018 key, writing 'vector sum of all forces $= 0$' or $\\vec{F}_1 + \\vec{F}_2 + \\vec{F}_3 = \\vec{0}$ / $\\sum\\vec{F} = \\vec{0}$ earns full credit.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 15,
+        "part": "a",
+        "page": 27,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q076",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "A mass of $6\\ \\mathrm{kg}$ is suspended by a rope of length $2\\ \\mathrm{m}$ from the ceiling. A force of $50\\ \\mathrm{N}$ in the horizontal direction is applied at the midpoint $P$ of the rope, as shown. What is the angle the rope makes with the vertical in equilibrium? (Take $g = 10\\ \\mathrm{m\\,s}^{-2}$). Neglect the mass of the rope.",
+      "steps": [
+        "The tension in the lower half of the rope supports the $6\\ \\mathrm{kg}$ weight: $T_2 = mg = 6 \\times 10 = 60\\ \\mathrm{N}$ downward at $P$.",
+        "At the midpoint $P$, three concurrent forces are in equilibrium: tension $T_1$ in the upper rope inclined at angle $\\theta$ to the vertical, horizontal force $50\\ \\mathrm{N}$ rightward, and $T_2 = 60\\ \\mathrm{N}$ downward.",
+        "Resolving vertically and horizontally at $P$: $T_1\\cos\\theta = 60\\ \\mathrm{N}$ and $T_1\\sin\\theta = 50\\ \\mathrm{N}$.",
+        "Dividing gives $\\tan\\theta = \\frac{50}{60} = \\frac{5}{6} \\implies \\theta = \\tan^{-1}\\!\\left(\\frac{5}{6}\\right) \\approx 39.81^\\circ \\approx 40^\\circ$."
+      ],
+      "finalAnswer": "$$\\theta = \\tan^{-1}\\!\\left(\\frac{5}{6}\\right) \\approx 39.8^\\circ \\approx 40^\\circ$$",
+      "boardTip": "The March 2018 official key awards $1$ mark each for $T_1\\cos\\theta = 60$, $T_1\\sin\\theta = 50$, and $\\theta = \\tan^{-1}(5/6) = 40^\\circ$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-march2018-q15-rope-6kg.png",
+          "placement": "question",
+          "alt": "A 6 kg weight W (60 N) suspended from the ceiling by a rope with a horizontal 50 N force applied at midpoint P, upper segment tilted at θ with tension T1.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 15,
+        "part": "b",
+        "page": 27,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "In the suspended-mass problem ($6\\ \\mathrm{kg}$ on a $2\\ \\mathrm{m}$ rope with $50\\ \\mathrm{N}$ horizontal pull at midpoint $P$), what will be the angle made by the rope with the vertical if its length is doubled?",
+      "steps": [
+        "From part (b), the equilibrium angle satisfies $\\tan\\theta = \\frac{50}{60} = \\frac{5}{6}$, which depends only on the horizontal force and the suspended weight, not on the length of the rope.",
+        "Therefore, doubling the length of the rope produces no change in the angle ($\\theta \\approx 40^\\circ$)."
+      ],
+      "finalAnswer": "No change ($\\theta = \\tan^{-1}(5/6) \\approx 40^\\circ$, independent of the rope's length).",
+      "boardTip": "State explicitly that the angle is independent of the length of the rope.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2018,
+        "number": 15,
+        "part": "c",
+        "page": 27,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q078",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "A man pulls a rope of negligible mass attached to a block. The man wears shoes that do not slip on the floor. The block moves towards the stationary man. The law which relates the forces that two different bodies exert on each other is ________.<br>(i) Newton's first law &nbsp; (ii) Newton's second law &nbsp; (iii) Newton's third law &nbsp; (iv) Newton's law of cooling",
+      "steps": [
+        "Mutual forces between two interacting bodies always occur in equal and opposite action–reaction pairs acting on the two different bodies.",
+        "This is stated by <strong>Newton's third law of motion</strong>, option (iii)."
+      ],
+      "finalAnswer": "(iii) Newton's third law",
+      "boardTip": "Newton's third law specifically describes mutual forces between two different interacting bodies.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-imp2017-q16-man-rope.png",
+          "placement": "question",
+          "alt": "Illustration of a man with non-slip shoes pulling a rope of negligible mass attached to a block.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "a",
+        "page": 27,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q079",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "A man pulls a rope of negligible mass attached to a block while wearing non-slip shoes, and the block moves towards the stationary man. &lsquo;The man remains stationary.&rsquo; Substantiate the statement based on the various forces acting on the man.",
+      "steps": [
+        "Horizontal forces on the man: the rope pulls the man forward with tension $T$ toward the block, while the floor exerts static friction $f_s$ backward on his non-slip shoes.",
+        "Vertical forces on the man (weight $mg$ downward and normal reaction $N$ upward) balance: $N = mg$.",
+        "Because his shoes do not slip, static friction adjusts to equal the rope tension ($f_s = T \\le \\mu_s N$), making the net horizontal force on the man zero; hence he remains stationary."
+      ],
+      "finalAnswer": "The forward tension $T$ of the rope on the man is balanced by an equal backward static friction $f_s$ from the floor ($f_s = T \\le f_{s,\\max}$), so the net force on the man is zero.",
+      "boardTip": "Clearly contrast the force on the man ($T$ balanced by $f_s$) with the forces on the block.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "b",
+        "page": 27,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q080",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "Explain how the block moves even if the net force on the moving block is zero, though a net nonzero force is initially required.",
+      "steps": [
+        "To start the block moving from rest, the man must apply a rope tension $T$ exceeding the limiting static friction $f_{s,\\max}$ on the block ($T > f_{s,\\max}$), producing a nonzero net forward force that accelerates the block.",
+        "Once sliding begins, friction drops to kinetic friction $f_k < f_{s,\\max}$. If the man then reduces his pull so that $T = f_k$, the net force on the block becomes zero.",
+        "By Newton's first law of motion, a body moving with some velocity under zero net force continues to move with uniform velocity."
+      ],
+      "finalAnswer": "A net force ($T > f_{s,\\max}$) is needed initially to accelerate the block from rest; once moving, if $T = f_k$ so the net force becomes zero, the block continues moving at constant velocity by Newton's first law.",
+      "boardTip": "Connect all three stages: starting ($T > f_{s,\\max}$), sliding ($T = f_k \\implies F_{\\text{net}} = 0$), and uniform motion (Newton's first law).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "c",
+        "page": 28,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q081",
+      "marks": "4",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The schematic diagram of the circular motion of a car on a banked road is shown in the figure. If the centripetal force is provided by the horizontal components of &lsquo;$N$&rsquo; and &lsquo;$F$&rsquo;, arrive at an expression for maximum safe speed.",
+      "steps": [
+        "In the diagram, the car on a banked road of angle $\\theta$ and radius $R$ experiences weight $mg$ downward, normal reaction $N$ perpendicular to the slope, and limiting friction $f = \\mu_s N$ down the slope.",
+        "Vertical equilibrium: $N\\cos\\theta = mg + f\\sin\\theta = mg + \\mu_s N\\sin\\theta \\implies mg = N\\cos\\theta - \\mu_s N\\sin\\theta \\quad\\text{--- (1)}$.",
+        "Horizontal centripetal force: $\\frac{mv^2}{R} = N\\sin\\theta + f\\cos\\theta = N\\sin\\theta + \\mu_s N\\cos\\theta \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1) gives $\\frac{v^2}{Rg} = \\frac{N\\sin\\theta + \\mu_s N\\cos\\theta}{N\\cos\\theta - \\mu_s N\\sin\\theta} = \\frac{\\tan\\theta + \\mu_s}{1 - \\mu_s\\tan\\theta}$.",
+        "Hence $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Matches the March 2017 official key (Q15a) step-by-step.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-imp2016-q17-banked-formula.png",
+          "placement": "question",
+          "alt": "Schematic diagram of a car on a banked road at angle θ with N, N cos θ, f, mg, f sin θ, and centripetal acceleration a = v^2 / R.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2017,
+        "number": 17,
+        "part": "a",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q082",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The optimum speed of a car on a banked road to avoid wear and tear on its tyres is given by ________.<br>(i) $\\sqrt{Rg\\tan\\theta}$ &nbsp; (ii) $\\sqrt{Rg\\cot\\theta}$ &nbsp; (iii) $\\sqrt{Rg\\sin\\theta}$ &nbsp; (iv) $\\sqrt{Rg\\cos\\theta}$",
+      "steps": [
+        "For zero friction ($\\mu_s = 0$, avoiding tyre wear), $N\\cos\\theta = mg$ and $N\\sin\\theta = \\frac{mv_0^2}{R}$.",
+        "Dividing gives $\\tan\\theta = \\frac{v_0^2}{Rg}$, so $v_0 = \\sqrt{Rg\\tan\\theta}$, which is option (i)."
+      ],
+      "finalAnswer": "(i) $\\sqrt{Rg\\tan\\theta}$",
+      "boardTip": "Confirmed as option (i) in the March 2017 official key (Q15b).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2017,
+        "number": 17,
+        "part": "b",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q083",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch04-t01"
+      ],
+      "question": "A person drives a car along a circular track on a level ground. Derive an expression for the maximum safe speed of the car.",
+      "steps": [
+        "On level ground, the vertical forces balance: $N = mg$.",
+        "Static friction provides the centripetal force: $f_s = \\frac{mv^2}{R} \\le f_{s,\\max} = \\mu_s N = \\mu_s mg$.",
+        "Thus $\\frac{v^2}{R} \\le \\mu_s g \\implies v_{\\max} = \\sqrt{\\mu_s Rg}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{\\mu_s Rg}$$",
+      "boardTip": "Show both vertical balance ($N = mg$) and the limiting friction condition ($f_{s,\\max} = \\mu_s N$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "a",
+        "page": 28,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q084",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Why do we give banking to curved roads?",
+      "steps": [
+        "Banking raises the outer edge of the curve so that a horizontal component of the normal reaction ($N\\sin\\theta$) acts toward the centre and helps provide the required centripetal force.",
+        "This increases the maximum safe speed of vehicles on curves and reduces reliance on friction, thereby reducing tyre wear and skidding accidents."
+      ],
+      "finalAnswer": "To use the horizontal component of normal reaction ($N\\sin\\theta$) for centripetal force, allowing higher safe speeds while reducing tyre wear and skidding.",
+      "boardTip": "Mention both higher safe speed and reduced dependence on friction / tyre wear.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "b",
+        "page": 28,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q085",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "When a horse suddenly starts moving, the rider falls backward. Name and state the law used to explain the above situation.",
+      "steps": [
+        "<strong>Law:</strong> Newton's first law of motion (law of inertia — specifically inertia of rest).",
+        "<strong>Statement:</strong> Everybody continues in its state of rest or of uniform motion in a straight line unless compelled by some external force to act otherwise."
+      ],
+      "finalAnswer": "Newton's first law of motion: a body continues in its state of rest or uniform motion in a straight line unless acted upon by an external unbalanced force.",
+      "boardTip": "Name the law ($1$ mark) and give its complete statement ($1$ mark); the rider's lower body moves forward with the horse while the upper body tends to stay at rest.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "a",
+        "page": 28,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q086",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "State the law of conservation of linear momentum and prove it on the basis of second law of motion.",
+      "steps": [
+        "<strong>Statement:</strong> When no net external force acts on an isolated system, the total linear momentum of the system remains constant.",
+        "<strong>Proof:</strong> By Newton's second law for a system of particles, $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$, where $\\vec{P}$ is the total linear momentum.",
+        "When $\\vec{F}_{\\text{ext}} = \\vec{0}$, $\\frac{d\\vec{P}}{dt} = \\vec{0}$, which implies $\\vec{P} = \\text{constant}$."
+      ],
+      "finalAnswer": "If $\\vec{F}_{\\text{ext}} = \\vec{0}$, then $\\frac{d\\vec{P}}{dt} = \\vec{0} \\implies \\vec{P} = \\text{constant}$.",
+      "boardTip": "Alternatively, for two colliding bodies $A$ and $B$, $\\vec{F}_{AB} = -\\vec{F}_{BA} \\implies \\frac{d(\\vec{p}_A + \\vec{p}_B)}{dt} = \\vec{0}$, so $\\vec{p}_A + \\vec{p}_B = \\text{constant}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "b",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q087",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State true or false: An iron ball and a wooden ball of the same radius are released from a height in vacuum; the iron ball will reach the ground first.",
+      "steps": [
+        "In vacuum there is no air resistance, and both balls experience the same gravitational acceleration $g = \\frac{F}{m} = \\frac{mg}{m}$ independent of mass.",
+        "Released from the same height with zero initial velocity, both reach the ground at the same instant, so the statement is False."
+      ],
+      "finalAnswer": "False. (Both reach the ground simultaneously because acceleration due to gravity in vacuum is independent of mass.)",
+      "boardTip": "State 'False' clearly; adding that $g$ is independent of mass explains why.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "c",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q088",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "The given graph $ABCD$ shows variation of force with time for a body placed on a smooth horizontal surface. Using the given graph, state whether the following statements are true or false:<br>(i) The force acting on a body along $AB$ is constant.<br>(ii) The force acting on a body along $CD$ is zero.",
+      "steps": [
+        "(i) Along $AB$, the force–time graph is a horizontal straight line at a fixed positive value of force; hence the force is constant. Statement (i) is <strong>True</strong>.",
+        "(ii) Along $CD$, the graph lies directly on the time axis where force $F = 0$; hence the force is zero. Statement (ii) is <strong>True</strong>."
+      ],
+      "finalAnswer": "(i) True; (ii) True.",
+      "boardTip": "Check the vertical axis (Force) carefully: $AB$ is flat at nonzero $F$, while $CD$ lies right on $F = 0$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-imp2016-q20-force-time.png",
+          "placement": "question",
+          "alt": "Force-time graph ABCD showing constant positive force from A to B dropping vertically at B to C and remaining zero to D.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 20,
+        "part": "a",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q089",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "Based on the force–time graph $ABCD$:<br>(i) State the law of conservation of linear momentum.<br>(ii) Find the region on the graph at which the body moves with constant momentum.",
+      "steps": [
+        "(i) <strong>Law of conservation of linear momentum:</strong> If no net external force acts on an isolated system, its total linear momentum remains constant.",
+        "(ii) By Newton's second law, $F = \\frac{dp}{dt}$. Momentum is constant when $\\frac{dp}{dt} = 0$, i.e., when $F = 0$, which corresponds to the region <strong>$CD$</strong>."
+      ],
+      "finalAnswer": "(i) When $\\vec{F}_{\\text{ext}} = \\vec{0}$, total linear momentum remains constant. (ii) Region $CD$ (where $F = 0$).",
+      "boardTip": "Link $F = \\frac{dp}{dt} = 0$ directly to region $CD$ on the graph.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 20,
+        "part": "b",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q090",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "Draw a momentum–time ($p\\text{–}t$) graph for the given force–time graph $ABCD$.",
+      "steps": [
+        "Since $F = \\frac{dp}{dt}$ is the slope of the $p\\text{–}t$ graph:",
+        "1. Along $AB$ (constant positive force $F > 0$), the slope $\\frac{dp}{dt}$ is constant and positive, so momentum $p$ increases linearly along a straight line from $0$ up to $p_B$.<br>2. Along $CD$ (zero force $F = 0$), the slope is zero, so $p$ stays constant as a horizontal straight line at $p_B$."
+      ],
+      "finalAnswer": "A $p\\text{–}t$ graph rising linearly with constant positive slope from the origin during interval $AB$, followed by a horizontal line at constant momentum during interval $CD$.",
+      "boardTip": "Remember: constant force $\\implies$ linear ramp in $p(t)$; zero force $\\implies$ horizontal plateau in $p(t)$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 20,
+        "part": "biii",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q091",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "State whether the following statements are True or False. Correct the statements if false:<br>(i) A spring balance gives the mass of a body while a common balance gives its weight.<br>(ii) If the same force is applied on two bodies of different masses for the same time, then the change in momentum of two bodies is the same.",
+      "steps": [
+        "(i) <strong>False.</strong> A spring balance measures the gravitational force (weight, $mg$) stretching its spring, whereas a common beam balance compares and measures the mass of a body. <em>Correction:</em> A spring balance gives the weight of a body while a common balance gives its mass.",
+        "(ii) <strong>True.</strong> Impulse equals change in momentum: $\\Delta p = F\\,\\Delta t$. If $F$ and $\\Delta t$ are the same for both bodies, $\\Delta p$ is the same regardless of their masses."
+      ],
+      "finalAnswer": "(i) False (a spring balance gives weight while a common balance gives mass); (ii) True.",
+      "boardTip": "Do not forget to write the corrected statement for (i), as the prompt specifically asks to correct false statements.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 21,
+        "part": "a",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q092",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "State Newton's second law and arrive at the equation of force.",
+      "steps": [
+        "<strong>Statement:</strong> The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction of the force.",
+        "<strong>Derivation:</strong> For constant mass $m$, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt} \\implies \\vec{F} = k\\frac{d(m\\vec{v})}{dt} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$. Choosing SI units ($k = 1$) gives $\\vec{F} = m\\vec{a}$."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "Include the word statement, the momentum derivative, and $k = 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 21,
+        "part": "b",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q093",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "A motorcycle and a bus are moving with same momentum. Which of them has greater kinetic energy? Justify.",
+      "steps": [
+        "Kinetic energy is related to momentum $p$ and mass $m$ by $K = \\frac{p^2}{2m}$.",
+        "For equal momentum $p$, $K \\propto \\frac{1}{m}$. Since $m_{\\text{motorcycle}} < m_{\\text{bus}}$, the motorcycle has greater kinetic energy."
+      ],
+      "finalAnswer": "The motorcycle has greater kinetic energy (since $K = \\frac{p^2}{2m} \\propto \\frac{1}{m}$ for equal momentum, and $m_{\\text{motorcycle}} < m_{\\text{bus}}$).",
+      "boardTip": "Quote $K = \\frac{p^2}{2m}$ for full credit on the justification.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2015,
+        "number": 21,
+        "part": "c",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q094",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "Newton formulated the famous laws of motion. Give the significance of Newton's first law.",
+      "steps": [
+        "1. It introduces the property of <strong>inertia</strong> (resistance to any change in state of rest or uniform straight-line motion) and defines inertial frames of reference.",
+        "2. It gives a qualitative definition of <strong>force</strong> as the external agency required to alter a body's state of rest or uniform motion."
+      ],
+      "finalAnswer": "It introduces the concept of inertia and gives a qualitative definition of force (also defining inertial frames of reference).",
+      "boardTip": "Mention both inertia and force for a crisp $1$-mark answer.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 22,
+        "part": "a",
+        "page": 29,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q095",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "Action and reaction are equal and opposite, yet they do not cancel each other. Why?",
+      "steps": [
+        "Action and reaction forces always act on <strong>two different bodies</strong>.",
+        "Only forces acting on the same body can add up and cancel each other; hence action and reaction never cancel."
+      ],
+      "finalAnswer": "Because action and reaction always act on two different bodies, never on the same body.",
+      "boardTip": "The key phrase is 'they act on two different bodies'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 22,
+        "part": "b",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q096",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch04-t07"
+      ],
+      "question": "Friction is defined as the force which opposes the relative motion between two surfaces in contact. Friction is a necessary evil. Explain.",
+      "steps": [
+        "<strong>Why friction is an evil (disadvantage):</strong> It causes wear and tear of machine parts and tyres, opposes relative motion, and dissipates mechanical energy as heat, reducing efficiency.",
+        "<strong>Why friction is necessary (advantage):</strong> Everyday activities such as walking, writing on paper/chalkboard, holding objects, and braking or driving vehicles are impossible without friction. Hence it is a necessary evil."
+      ],
+      "finalAnswer": "Friction is an 'evil' because it causes energy loss as heat and wear and tear of parts, yet 'necessary' because walking, gripping, writing, and braking rely on it.",
+      "boardTip": "Give at least two disadvantages and two advantages clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "a",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q097",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "What is meant by banking of roads?",
+      "steps": [
+        "At curves, the outer edge of the road is raised slightly above the inner edge so the surface makes an angle $\\theta$ with the horizontal.",
+        "This arrangement, called <strong>banking of roads</strong>, provides an inward horizontal component of normal reaction to aid safe turning."
+      ],
+      "finalAnswer": "Raising the outer edge of a curved road above its inner edge at an angle to the horizontal.",
+      "boardTip": "Mention raising the outer edge above the inner edge at a curve.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "b",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q098",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Obtain an expression for maximum speed on a banked road without considering friction.",
+      "steps": [
+        "Neglecting friction, the forces on the vehicle of mass $m$ on a road of radius $R$ banked at angle $\\theta$ are weight $mg$ (downward) and normal reaction $N$ (perpendicular to the road).",
+        "Vertical balance: $N\\cos\\theta = mg \\quad\\text{--- (1)}$.",
+        "Horizontal centripetal force: $N\\sin\\theta = \\frac{mv^2}{R} \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1) gives $\\frac{v^2}{Rg} = \\tan\\theta \\implies v_{\\max} = \\sqrt{Rg\\tan\\theta}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\tan\\theta}$$",
+      "boardTip": "Draw a clean FBD without friction ($N$ and $mg$ only) before writing equations (1) and (2).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "c",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q099",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "We are familiar with Newton's laws of motion. State Newton's second law of motion.",
+      "steps": [
+        "The rate of change of linear momentum of a body is directly proportional to the applied external force, and the change takes place in the direction in which the force acts.",
+        "In symbols, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt}$."
+      ],
+      "finalAnswer": "The rate of change of momentum of a body is directly proportional to the applied force and takes place in the direction of the force.",
+      "boardTip": "State the law in terms of rate of change of momentum.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "a",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q100",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "Using Newton's second law of motion, explain:<br>(i) Impulse–momentum principle<br>(ii) Law of conservation of linear momentum",
+      "steps": [
+        "(i) <strong>Impulse–momentum principle:</strong> From $\\vec{F} = \\frac{d\\vec{p}}{dt}$, $\\vec{F}\\,dt = d\\vec{p}$. Integrating over time gives $\\int_{t_1}^{t_2} \\vec{F}\\,dt = \\vec{p}_2 - \\vec{p}_1$, i.e., impulse equals change in momentum.",
+        "(ii) <strong>Conservation of linear momentum:</strong> From $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$, if $\\vec{F}_{\\text{ext}} = \\vec{0}$, then $\\frac{d\\vec{P}}{dt} = \\vec{0}$, so total linear momentum $\\vec{P}$ remains constant."
+      ],
+      "finalAnswer": "(i) $\\vec{F}\\,dt = d\\vec{p} \\implies \\vec{J} = \\Delta\\vec{p}$; (ii) $\\vec{F}_{\\text{ext}} = \\vec{0} \\implies \\frac{d\\vec{P}}{dt} = \\vec{0} \\implies \\vec{P} = \\text{constant}$.",
+      "boardTip": "Both deductions follow in one step each from $\\vec{F} = \\frac{d\\vec{p}}{dt}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "b",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q101",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A circular racetrack of radius $300\\ \\mathrm{m}$ is banked at an angle of $15^\\circ$. The coefficient of friction between the wheels of a race car and the road is $0.2$. Find the optimum speed of the race car to avoid wear and tear on its tyres.",
+      "steps": [
+        "At the optimum speed, no friction is required: $v_0 = \\sqrt{Rg\\tan\\theta}$.",
+        "With $R = 300\\ \\mathrm{m}$, $\\theta = 15^\\circ$ ($\\tan 15^\\circ \\approx 0.26795$), and $g = 9.8\\ \\mathrm{m\\,s}^{-2}$: $v_0 = \\sqrt{300 \\times 9.8 \\times \\tan 15^\\circ} = \\sqrt{787.77} \\approx 28.07\\ \\mathrm{m\\,s}^{-1}$ (or $\\approx 28.35\\ \\mathrm{m\\,s}^{-1}$ using $g = 10\\ \\mathrm{m\\,s}^{-2}$)."
+      ],
+      "finalAnswer": "$$v_0 \\approx 28.07\\ \\mathrm{m\\,s}^{-1}$$",
+      "boardTip": "Use $v_0 = \\sqrt{Rg\\tan\\theta}$ without $\\mu$; note that HSPTA loosely rounded $\\sqrt{787.8}$ to $29\\ \\mathrm{m\\,s}^{-1}$, whereas the exact value is $28.07\\ \\mathrm{m\\,s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "ci",
+        "page": 29,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q102",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A circular racetrack of radius $300\\ \\mathrm{m}$ is banked at an angle of $15^\\circ$. The coefficient of friction between the wheels of a race car and the road is $0.2$. Find the maximum permissible speed to avoid slipping.",
+      "steps": [
+        "Maximum permissible speed on a banked road with friction is $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$.",
+        "With $R = 300\\ \\mathrm{m}$, $\\theta = 15^\\circ$ ($\\tan 15^\\circ \\approx 0.26795$), $\\mu_s = 0.2$, and $g = 9.8\\ \\mathrm{m\\,s}^{-2}$:",
+        "$$v_{\\max} = \\sqrt{300 \\times 9.8 \\times \\frac{0.2 + 0.26795}{1 - 0.2 \\times 0.26795}} = \\sqrt{2940 \\times \\frac{0.46795}{0.94641}} = \\sqrt{1453.67} \\approx 38.13\\ \\mathrm{m\\,s}^{-1}$$",
+        "(Using $g = 10\\ \\mathrm{m\\,s}^{-2}$ gives $\\approx 38.51\\ \\mathrm{m\\,s}^{-1}$.)"
+      ],
+      "finalAnswer": "$$v_{\\max} \\approx 38.13\\ \\mathrm{m\\,s}^{-1}$$",
+      "boardTip": "Verify $v_{\\max} > v_0$: $38.13\\ \\mathrm{m\\,s}^{-1} > 28.07\\ \\mathrm{m\\,s}^{-1}$, as friction helps hold the car at higher speeds.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2014,
+        "number": 24,
+        "part": "cii",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q103",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A circular track of radius $400\\ \\mathrm{m}$ is kept with outer edge raised to make $5^\\circ$ with the horizontal. What do you call this type of construction of tracks?",
+      "steps": [
+        "Inclining a curved track by raising its outer edge above the inner edge is done to help vehicles take circular turns safely.",
+        "This type of construction is called <strong>banking of roads</strong> (or banking of tracks)."
+      ],
+      "finalAnswer": "Banking of roads (banking of tracks).",
+      "boardTip": "State 'Banking of roads' directly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 25,
+        "part": "a",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q104",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Obtain an expression for the maximum permissible speed on a banked track considering the force of friction.",
+      "steps": [
+        "At maximum speed, weight $mg$ acts vertically down, normal reaction $N$ acts perpendicular to the slope, and limiting friction $f_s = \\mu_s N$ acts down the slope.",
+        "Vertical equilibrium: $N\\cos\\theta = mg + \\mu_s N\\sin\\theta \\implies N(\\cos\\theta - \\mu_s\\sin\\theta) = mg$.",
+        "Horizontal centripetal force: $\\frac{mv_{\\max}^2}{R} = N\\sin\\theta + \\mu_s N\\cos\\theta$.",
+        "Dividing the horizontal equation by the vertical equation and simplifying by $\\cos\\theta$ gives $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Include a labelled diagram and show the division step clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 25,
+        "part": "b",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q105",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "A circular track of radius $400\\ \\mathrm{m}$ is kept with outer edge raised to make $5^\\circ$ with the horizontal. Calculate the permissible speed of the car if the coefficient of friction is $0.2$.",
+      "steps": [
+        "Given: $R = 400\\ \\mathrm{m}$, $\\theta = 5^\\circ$ ($\\tan 5^\\circ \\approx 0.08749$), $\\mu_s = 0.2$, $g = 9.8\\ \\mathrm{m\\,s}^{-2}$.",
+        "Substitute into $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$:",
+        "$$v_{\\max} = \\sqrt{400 \\times 9.8 \\times \\frac{0.2 + 0.08749}{1 - 0.2 \\times 0.08749}} = \\sqrt{3920 \\times \\frac{0.28749}{0.98250}} = \\sqrt{1147.03} \\approx 33.87\\ \\mathrm{m\\,s}^{-1}$$",
+        "(Using $g = 10\\ \\mathrm{m\\,s}^{-2}$ gives $\\approx 34.21\\ \\mathrm{m\\,s}^{-1}$.)"
+      ],
+      "finalAnswer": "$$v_{\\max} \\approx 33.87\\ \\mathrm{m\\,s}^{-1}$$",
+      "boardTip": "Compute $\\tan 5^\\circ \\approx 0.0875$ carefully; using rounded $\\tan 5^\\circ \\approx 0.087$ gives $33.84\\ \\mathrm{m\\,s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 25,
+        "part": "c",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q106",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Sl No</th><th>A</th><th>B</th></tr></thead><tbody><tr><td>1</td><td>Newton's first law</td><td>Change in momentum</td></tr><tr><td>2</td><td>Conservation of linear momentum</td><td>Action $\\leftrightarrow$ reaction</td></tr><tr><td>3</td><td>Newton's third law</td><td>Law of inertia</td></tr><tr><td>4</td><td>Impulse</td><td>Momentum before collision $=$ Momentum after collision</td></tr></tbody></table>",
+      "steps": [
+        "Match each item in column A with its physical principle or equivalent in column B:",
+        "1. Newton's first law $\\rightarrow$ Law of inertia (bodies resist change in state of rest or uniform motion).<br>2. Conservation of linear momentum $\\rightarrow$ Momentum before collision $=$ Momentum after collision (when $\\vec{F}_{\\text{ext}} = \\vec{0}$).<br>3. Newton's third law $\\rightarrow$ Action $\\leftrightarrow$ reaction.<br>4. Impulse $\\rightarrow$ Change in momentum ($J = \\Delta p$)."
+      ],
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Sl No</th><th>A</th><th>Matched B</th></tr></thead><tbody><tr><td>1</td><td>Newton's first law</td><td>Law of inertia</td></tr><tr><td>2</td><td>Conservation of linear momentum</td><td>Momentum before collision $=$ Momentum after collision</td></tr><tr><td>3</td><td>Newton's third law</td><td>Action $\\leftrightarrow$ reaction</td></tr><tr><td>4</td><td>Impulse</td><td>Change in momentum</td></tr></tbody></table>",
+      "boardTip": "Write out the matched pairs cleanly in a two-column table rather than drawing crossing lines.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 26,
+        "part": "",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q107",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "According to Newton's law of motion, the force depends on the rate of change of momentum. Name the law that helps to measure force.",
+      "steps": [
+        "Newton's second law states that applied external force is proportional to the rate of change of momentum ($\\vec{F} = \\frac{d\\vec{p}}{dt} = m\\vec{a}$).",
+        "Because it gives a quantitative relation between force, mass, and acceleration, <strong>Newton's second law of motion</strong> helps to measure force."
+      ],
+      "finalAnswer": "Newton's second law of motion.",
+      "boardTip": "First law defines force qualitatively; second law measures force quantitatively.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 27,
+        "part": "a",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q108",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "Using Newton's second law of motion, deduce an expression for force.",
+      "steps": [
+        "Let a body of constant mass $m$ move with velocity $\\vec{v}$, so its linear momentum is $\\vec{p} = m\\vec{v}$.",
+        "By Newton's second law, $\\vec{F} \\propto \\frac{d\\vec{p}}{dt} \\implies \\vec{F} = k\\frac{d(m\\vec{v})}{dt} = km\\frac{d\\vec{v}}{dt} = km\\vec{a}$.",
+        "Choosing SI units such that $k = 1$ gives $\\vec{F} = m\\vec{a}$."
+      ],
+      "finalAnswer": "$$\\vec{F} = m\\vec{a}$$",
+      "boardTip": "Show the intermediate step $\\vec{F} = km\\frac{d\\vec{v}}{dt}$ and state $k = 1$ in SI units.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 27,
+        "part": "b",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q109",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "A man jumping out of a moving bus falls with his head forward. What should he do in order to land safely?",
+      "steps": [
+        "When he steps onto the ground, his feet come to rest while his upper body retains the forward velocity of the bus due to inertia of motion.",
+        "To avoid pitching forward, he should <strong>run forward for a short distance in the direction of the bus</strong> as soon as his feet touch the ground, gradually reducing his speed."
+      ],
+      "finalAnswer": "He should run forward for a few steps in the direction of the bus as he lands.",
+      "boardTip": "Mention running in the same direction as the bus to bring the body's momentum to zero gradually.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 27,
+        "part": "c",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q110",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The outer side of a circular track of radius $200\\ \\mathrm{m}$ is raised to make an angle of $15^\\circ$ with the horizontal. Which force provides the necessary centripetal force for a car taking the circular track?",
+      "steps": [
+        "On a banked track inclined at angle $\\theta$, the normal reaction $N$ has an inward horizontal component $N\\sin\\theta$, and static friction $f_s$ (when present) has an inward horizontal component $f_s\\cos\\theta$.",
+        "The resultant of these inward horizontal components, $N\\sin\\theta + f_s\\cos\\theta$, provides the necessary centripetal force."
+      ],
+      "finalAnswer": "The sum of the horizontal components of normal reaction and friction ($N\\sin\\theta + f_s\\cos\\theta$).",
+      "boardTip": "When friction is zero (optimum speed), $N\\sin\\theta$ alone provides the centripetal force.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 28,
+        "part": "a",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q111",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Name the process by which the outer side of a curved track is raised a little above the inner side.",
+      "steps": [
+        "Tilting a curved road or railway track so its outer edge is higher than its inner edge helps supply centripetal force via the normal reaction.",
+        "This process is called <strong>banking of roads</strong> (or banking of curves/tracks)."
+      ],
+      "finalAnswer": "Banking of roads (banking of tracks).",
+      "boardTip": "A one-phrase term: 'Banking of roads' or 'Banking of tracks'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 28,
+        "part": "b",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q112",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The outer side of a circular track of radius $200\\ \\mathrm{m}$ is raised to make an angle of $15^\\circ$ with the horizontal. Using the data provided, determine the maximum permissible speed to avoid skidding (given $\\mu_s = 0.25$).",
+      "steps": [
+        "Given: $R = 200\\ \\mathrm{m}$, $\\theta = 15^\\circ$ ($\\tan 15^\\circ \\approx 0.26795$), $\\mu_s = 0.25$, $g = 9.8\\ \\mathrm{m\\,s}^{-2}$.",
+        "Using $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$:",
+        "$$v_{\\max} = \\sqrt{200 \\times 9.8 \\times \\frac{0.25 + 0.26795}{1 - 0.25 \\times 0.26795}} = \\sqrt{1960 \\times \\frac{0.51795}{0.93301}} = \\sqrt{1088.07} \\approx 32.99\\ \\mathrm{m\\,s}^{-1}$$",
+        "(Using $g = 10\\ \\mathrm{m\\,s}^{-2}$ gives $\\approx 33.32\\ \\mathrm{m\\,s}^{-1}$.)"
+      ],
+      "finalAnswer": "$$v_{\\max} \\approx 33.0\\ \\mathrm{m\\,s}^{-1}\\quad (32.99\\ \\mathrm{m\\,s}^{-1})$$",
+      "boardTip": "State the value of $\\tan 15^\\circ \\approx 0.268$ and $g = 9.8\\ \\mathrm{m\\,s}^{-2}$ clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2013,
+        "number": 28,
+        "part": "c",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q113",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "Write the reason for the following: Action and reaction are equal and opposite. Yet they do not cancel each other.",
+      "steps": [
+        "By Newton's third law, action acts on one body while reaction acts on the other body.",
+        "Since the two forces act on different bodies, they never act on the same object and cannot cancel each other."
+      ],
+      "finalAnswer": "Action and reaction act on two different bodies, so they cannot cancel each other.",
+      "boardTip": "Focus directly on 'different bodies' as the physical reason.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 29,
+        "part": "a",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q114",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "Write the reason for the following: A cricketer moves his hands backwards while holding a catch.",
+      "steps": [
+        "To stop the fast-moving ball, a fixed change in momentum $\\Delta p$ must occur. By the impulse–momentum theorem, $F_{\\text{avg}} = \\frac{\\Delta p}{\\Delta t}$.",
+        "Drawing the hands backward increases the stopping time $\\Delta t$, which reduces the average force $F_{\\text{avg}}$ exerted by the ball on the hands and prevents injury."
+      ],
+      "finalAnswer": "Moving the hands backward increases the time of impact ($\\Delta t$), thereby reducing the average impulsive force ($F = \\frac{\\Delta p}{\\Delta t}$) on the hands.",
+      "boardTip": "Quote $F = \\frac{\\Delta p}{\\Delta t}$ and explain that increasing $\\Delta t$ reduces $F$ for the same $\\Delta p$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 29,
+        "part": "b",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q115",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "According to Newton's law of motion, the force depends on the rate of change of momentum. State whether the force is external or internal. Justify your answer.",
+      "steps": [
+        "The force is an <strong>external force</strong>.",
+        "Internal forces between particles within a system occur in equal and opposite action–reaction pairs and sum to zero ($\\sum \\vec{F}_{\\text{int}} = \\vec{0}$); therefore, only a net external force can change the total momentum of a body or system."
+      ],
+      "finalAnswer": "External force, because internal forces cancel in equal and opposite pairs and cannot change the total momentum of a system.",
+      "boardTip": "Explicitly cite that internal action–reaction pairs cancel to zero.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "a",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q116",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "What happens to the linear momentum when the force is absent?",
+      "steps": [
+        "By Newton's second law, $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{p}}{dt}$.",
+        "When $\\vec{F}_{\\text{ext}} = \\vec{0}$, $\\frac{d\\vec{p}}{dt} = \\vec{0}$, so linear momentum remains <strong>constant</strong> (conserved)."
+      ],
+      "finalAnswer": "Linear momentum remains constant (is conserved).",
+      "boardTip": "Writing $\\vec{F} = \\frac{d\\vec{p}}{dt} = 0 \\implies \\vec{p} = \\text{constant}$ makes the answer rigorous.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "b",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q117",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch04-t03"
+      ],
+      "question": "The motion of a particle of mass $m$ is described by $y = ut + \\frac{1}{2}gt^2$. Find the force acting on the particle.",
+      "steps": [
+        "Differentiate $y = ut + \\frac{1}{2}gt^2$ with respect to $t$ to get velocity: $v = \\frac{dy}{dt} = u + gt$.",
+        "Differentiate again to get acceleration: $a = \\frac{dv}{dt} = g$.",
+        "By Newton's second law, the force acting on the particle is $F = ma = mg$ (acting vertically downward along $y$)."
+      ],
+      "finalAnswer": "$$F = mg$$",
+      "boardTip": "Show both differentiations ($v = \\frac{dy}{dt}$ and $a = \\frac{dv}{dt}$) before substituting into $F = ma$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "c",
+        "page": 30,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q118",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "Why is it more difficult to rotate a stone by tying it to a longer string than a shorter string?",
+      "steps": [
+        "For a stone of mass $m$ whirled at angular speed $\\omega$ (or speed $v$), the centripetal force supplied by the string tension is $F = m\\omega^2 r$ (and the torque/moment of inertia $I = mr^2$ also increases sharply as $r^2$ when swinging it up to speed).",
+        "For a given angular velocity $\\omega$, a longer string (larger radius $r$) requires greater tension $F = m\\omega^2 r$ and a larger torque to start and sustain rotation (furthermore, in a vertical or conical swing, gravity creates a larger opposing torque $mgr$, making it harder to keep the longer string taut)."
+      ],
+      "finalAnswer": "At a given angular speed $\\omega$, a longer string (larger $r$) requires greater centripetal force ($F = m\\omega^2 r$) and greater torque (since moment of inertia $I = mr^2$ and gravitational torque $mgr$ are larger), making it harder to rotate.",
+      "boardTip": "Highlight $F = m\\omega^2 r$ and larger rotational inertia/torque for larger $r$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2012,
+        "number": 30,
+        "part": "d",
+        "page": 30,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q119",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A thief jumps from the top of a house with a box of weight $25\\ \\mathrm{kg\\,wt}$ on his head. What will be the weight of the box experienced by the thief during his downward fall? Justify your answer.",
+      "steps": [
+        "During free fall under gravity alone, both the thief and the box fall with the same downward acceleration $a = g$.",
+        "For the box on his head, $mg - R = ma \\implies R = m(g - a) = m(g - g) = 0$.",
+        "Since the normal reaction $R = 0$, the thief experiences the apparent weight of the box as <strong>zero</strong> (weightlessness)."
+      ],
+      "finalAnswer": "Zero (weightless), because during free fall $a = g$ and the apparent weight $R = m(g - a) = 0$.",
+      "boardTip": "Use the apparent-weight relation $R = m(g - a)$ with $a = g$ for the justification.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 31,
+        "part": "",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q120",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "When a shot is fired from a gun, the gun is moved in the backward direction. State the principle behind it.",
+      "steps": [
+        "With zero external horizontal force on the gun–shot system, the total linear momentum remains unchanged, so backward momentum of the gun balances forward momentum of the shot.",
+        "This is the <strong>law of conservation of linear momentum</strong>."
+      ],
+      "finalAnswer": "Law of conservation of linear momentum.",
+      "boardTip": "Note: source compilation printed 'short/dun' typos; the intended physics question is 'shot/gun'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "a",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q121",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "Prove the law of conservation of linear momentum using Newton's second law of motion.",
+      "steps": [
+        "By Newton's second law, the net external force on a system of particles equals the rate of change of total linear momentum: $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$.",
+        "For an isolated system with $\\vec{F}_{\\text{ext}} = \\vec{0}$, $\\frac{d\\vec{P}}{dt} = \\vec{0}$, so $\\vec{P} = \\text{constant}$ (total momentum before firing equals total momentum after firing)."
+      ],
+      "finalAnswer": "$$\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt} = \\vec{0} \\implies \\vec{P} = \\text{constant}$$",
+      "boardTip": "Apply $\\vec{F}_{\\text{ext}} = \\frac{d\\vec{P}}{dt}$ to the isolated gun–shot system.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 32,
+        "part": "b",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q122",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t07"
+      ],
+      "question": "Friction is a force acting between two surfaces in contact when there is a relative motion between them. Consider a car moving over a horizontal road. What will be the direction of frictional force acting between the road and tyre?",
+      "steps": [
+        "When the car accelerates forward, its driven tyres tend to push the road surface backward at the point of contact; static friction from the road therefore pushes the driven tyres <strong>forward</strong> (in the direction of motion), propelling the car.",
+        "On undriven rolling wheels (or during braking), friction opposes the tendency to roll/slide and acts <strong>backward</strong> (opposite to the motion)."
+      ],
+      "finalAnswer": "On the driven wheels propelling the car forward, friction from the road acts forward (in the direction of motion); on undriven/braking wheels, it acts backward (opposite to motion).",
+      "boardTip": "Mention the driven-wheel forward push clearly, and note the braking/rolling case for completeness.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 33,
+        "part": "",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q123",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "A stone breaks the window glass into pieces while a bullet almost pierces through the same. Give reason.",
+      "steps": [
+        "A bullet moves with very high speed, so its time of contact $\\Delta t$ with the glass is extremely small. The glass directly in the bullet's path receives a huge impulse over $\\Delta t$ and breaks out cleanly before the rest of the pane has time to move (inertia of rest).",
+        "A slower stone remains in contact with the glass for a longer time $\\Delta t$, transmitting stress and motion to the surrounding glass sheet and shattering the entire pane."
+      ],
+      "finalAnswer": "Due to its very high speed, the bullet has an extremely short time of contact, leaving surrounding glass undisturbed by inertia of rest; the slower stone stays in contact longer and transfers momentum across the whole pane.",
+      "boardTip": "Combine short contact time ($\\Delta t$) with inertia of rest of the surrounding glass.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 34,
+        "part": "",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q124",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Banking of road helps to increase the centripetal force and thereby increases the limit of maximum speed of a vehicle with which it can take the curve. Sketch the schematic diagram of a vehicle on a banked road and mark the various forces acting on it.",
+      "steps": [
+        "Draw a car on a curved road inclined at angle $\\theta$ to the horizontal.",
+        "Label weight $mg$ vertically downward, normal reaction $N$ perpendicular to the road surface (components $N\\cos\\theta$ vertical, $N\\sin\\theta$ horizontal inward), and friction $f$ down along the slope (components $f\\cos\\theta$ inward, $f\\sin\\theta$ downward)."
+      ],
+      "finalAnswer": "Free-body diagram showing $mg$ downward, $N$ perpendicular to the inclined road ($N\\cos\\theta, N\\sin\\theta$), and friction $f$ down the slope ($f\\cos\\theta, f\\sin\\theta$).",
+      "boardTip": "Label all forces and resolved components neatly along the horizontal and vertical axes.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 35,
+        "part": "a",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q125",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Give the expression for the maximum allowed speed of a vehicle on a banked road with friction.",
+      "steps": [
+        "Let $R$ be the radius of curvature of the banked road, $\\theta$ the banking angle, $\\mu_s$ the coefficient of static friction, and $g$ the acceleration due to gravity.",
+        "Balancing vertical forces and equating horizontal inward forces to $\\frac{mv_{\\max}^2}{R}$ gives $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Since this part is $1$ mark ('Give the expression'), state the formula and define $R$, $\\theta$, $\\mu_s$, and $g$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 35,
+        "part": "b",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q126",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch04-t06"
+      ],
+      "question": "A block of mass $M$ is suspended by a light cord $C$ from the ceiling and another strong cord $D$ is attached to the bottom of the block as shown. The cord $D$ is pulled by a force $F$. Which of these cords will break if the force is increased steadily?",
+      "steps": [
+        "When the downward force $F$ is increased slowly (steadily), the pull is transmitted through the block to the upper cord $C$.",
+        "The tension in the lower cord $D$ is $T_D = F$, whereas the tension in the upper cord $C$ supports both $F$ and the block's weight: $T_C = F + Mg > T_D$.",
+        "Therefore, the upper cord <strong>$C$</strong> experiences greater tension and breaks first."
+      ],
+      "finalAnswer": "Cord $C$ (the upper cord) will break first because $T_C = F + Mg > T_D = F$.",
+      "boardTip": "Write the explicit tension comparison $T_C = F + Mg$ vs $T_D = F$ to justify why $C$ breaks.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-imp2011-q36-block-cords.png",
+          "placement": "question",
+          "alt": "Block of mass M suspended from ceiling by upper cord C with lower cord D attached underneath and pulled by downward force F.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 36,
+        "part": "a",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q127",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "A block of mass $M$ is suspended by a light cord $C$ from the ceiling and another strong cord $D$ is attached to the bottom of the block as shown. The cord $D$ is pulled by a force $F$. Which of these cords will break if the force is increased suddenly (a sharp jerk)?",
+      "steps": [
+        "When $D$ is pulled with a sudden jerk, the heavy block of mass $M$ resists sudden downward displacement due to <strong>inertia of rest</strong>.",
+        "Consequently, the sudden pull stretches cord $D$ past its breaking strength before the impulse is transmitted through the block to cord $C$.",
+        "Therefore, the lower cord <strong>$D$</strong> breaks."
+      ],
+      "finalAnswer": "Cord $D$ (the lower cord) will break due to the inertia of rest of block $M$.",
+      "boardTip": "Cite 'inertia of rest of the block $M$' — that is the exact physics tested here.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-imp2011-q36-block-cords.png",
+          "placement": "question",
+          "alt": "Block of mass M suspended from ceiling by upper cord C with lower cord D attached underneath and pulled by downward force F.",
+          "caption": "Source: HSSLive (Aneesh G)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 36,
+        "part": "b",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q128",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "Raising the outer edge of a curved road a little above the inner edge is called banking of curves. Derive an expression for the safe speed with which a car can negotiate a banked road by taking into account the friction between the tyres and the road.",
+      "steps": [
+        "Let $R$ be the radius of the curve, $\\theta$ the banking angle, and $\\mu_s$ the coefficient of static friction. For maximum safe speed, $f_s = \\mu_s N$ acts down the slope.",
+        "Vertical equilibrium: $N\\cos\\theta = mg + \\mu_s N\\sin\\theta \\implies N(\\cos\\theta - \\mu_s\\sin\\theta) = mg \\quad\\text{--- (1)}$.",
+        "Horizontal centripetal force: $N\\sin\\theta + \\mu_s N\\cos\\theta = \\frac{mv_{\\max}^2}{R} \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1) and dividing by $\\cos\\theta$ gives $v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$."
+      ],
+      "finalAnswer": "$$v_{\\max} = \\sqrt{Rg\\left(\\frac{\\mu_s + \\tan\\theta}{1 - \\mu_s\\tan\\theta}\\right)}$$",
+      "boardTip": "Draw the banked-road FBD showing $mg$, $N$, $f_s$, and their components before resolving.",
+      "figures": [
+        {
+          "src": "assets/figures/ch04-banked-car-fbd-clean.png",
+          "placement": "answer",
+          "alt": "Clean two-panel diagram of a car on a banked road of angle θ and its complete free-body diagram with N, N cos θ, N sin θ, f, f cos θ, f sin θ, and mg.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)"
+        }
+      ],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 37,
+        "part": "a",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q129",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A machine gun fires bullets of mass $40\\ \\mathrm{g}$ each with a speed of $1200\\ \\mathrm{m\\,s}^{-1}$. The person can hold the gun with a maximum force of $144\\ \\mathrm{N}$. What is the maximum number of bullets that can be fired per second from the gun?",
+      "steps": [
+        "Given: mass of each bullet $m = 40\\ \\mathrm{g} = 0.04\\ \\mathrm{kg}$, bullet speed $v = 1200\\ \\mathrm{m\\,s}^{-1}$, maximum holding force $F_{\\max} = 144\\ \\mathrm{N}$.",
+        "Let $n$ bullets be fired per second. Each bullet gains momentum $mv$ from rest, so the rate of change of momentum (and hence the recoil force on the gun) is $F = n\\,m\\,v$.",
+        "Setting $F = F_{\\max}$: $144 = n \\times 0.04 \\times 1200 = 48n \\implies n = \\frac{144}{48} = 3\\ \\text{bullets per second}$."
+      ],
+      "finalAnswer": "$3$ bullets per second.",
+      "boardTip": "Convert $40\\ \\mathrm{g} = 0.04\\ \\mathrm{kg}$ and use $F = \\frac{\\Delta p}{\\Delta t} = nmv$ directly.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2011,
+        "number": 37,
+        "part": "b",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q130",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch04-t04"
+      ],
+      "question": "A man is standing at the centre of a large flat slab of ice. He can get himself to the edge of the slab by spitting or blowing air in the forward direction (assuming the ice to be frictionless). Name the principle/law involved in this.",
+      "steps": [
+        "On frictionless ice there is no external horizontal force on the man–air/saliva system.",
+        "By the <strong>law of conservation of linear momentum</strong> (or Newton's third law), ejecting air/spit forward imparts an equal and opposite backward momentum to the man, propelling him toward the edge."
+      ],
+      "finalAnswer": "Law of conservation of linear momentum (and Newton's third law of motion).",
+      "boardTip": "Without friction he cannot walk by pushing on the ice, so momentum conservation via ejecting mass is required.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 38,
+        "part": "a",
+        "page": 31,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q131",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "A horse cannot pull a cart and run in empty space. Why?",
+      "steps": [
+        "On Earth, the horse pushes the ground backward with its hooves (action), and the ground exerts an equal and opposite forward frictional reaction on the horse that moves both horse and cart forward.",
+        "In empty space there is no ground or surface to push against, so no external reaction force can act on the horse–cart system."
+      ],
+      "finalAnswer": "In empty space there is no ground for the horse to push backward against, so no forward reaction force is produced to accelerate the horse and cart.",
+      "boardTip": "Explain using Newton's third law: pushing backward on the ground produces the forward reaction force.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 38,
+        "part": "b",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q132",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "With the help of a free body diagram represent the various forces acting on a vehicle moving on a banked road. Neglecting frictional force obtain the expression for the maximum safe speed of the vehicle on the banked road.",
+      "steps": [
+        "On a frictionless road banked at angle $\\theta$, only two forces act on the vehicle: weight $mg$ vertically downward and normal reaction $N$ perpendicular to the inclined road.",
+        "Vertical balance: $N\\cos\\theta = mg \\quad\\text{--- (1)}$.",
+        "Horizontal centripetal force: $N\\sin\\theta = \\frac{mv^2}{R} \\quad\\text{--- (2)}$.",
+        "Dividing (2) by (1) gives $\\frac{v^2}{Rg} = \\tan\\theta \\implies v = \\sqrt{Rg\\tan\\theta}$."
+      ],
+      "finalAnswer": "$$v = \\sqrt{Rg\\tan\\theta}$$",
+      "boardTip": "Because friction is neglected here, draw only $mg$ and $N$ (with components $N\\cos\\theta$ and $N\\sin\\theta$) on your FBD.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 38,
+        "part": "c",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q133",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A passenger of mass $30\\ \\mathrm{kg}$ is standing in a lift which is moving vertically downwards with an acceleration of $1.8\\ \\mathrm{m\\,s}^{-2}$. Will the passenger experience a decrease or an increase in his weight? Explain.",
+      "steps": [
+        "During downward acceleration $a = 1.8\\ \\mathrm{m\\,s}^{-2}$, Newton's second law gives $mg - R = ma \\implies R = m(g - a)$.",
+        "Since $R < mg$ (numerically $R = 30(9.8 - 1.8) = 240\\ \\mathrm{N}$ compared to $mg = 294\\ \\mathrm{N}$), the passenger experiences a <strong>decrease</strong> in apparent weight."
+      ],
+      "finalAnswer": "A decrease in apparent weight (specifically $R = m(g - a) = 30(9.8 - 1.8) = 240\\ \\mathrm{N} < 294\\ \\mathrm{N}$).",
+      "boardTip": "Writing $R = m(g - a) = 240\\ \\mathrm{N}$ numerically alongside the explanation strengthens the answer.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 39,
+        "part": "a",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q134",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "What will be the effect on the passenger's apparent weight if the cable is cut and the lift falls freely?",
+      "steps": [
+        "If the cable snaps, the lift and passenger fall freely under gravity with downward acceleration $a = g$.",
+        "Therefore the apparent weight becomes $R = m(g - g) = 0$: the passenger experiences complete <strong>weightlessness</strong>."
+      ],
+      "finalAnswer": "Apparent weight becomes zero (the passenger experiences weightlessness).",
+      "boardTip": "Substitute $a = g$ into $R = m(g - a)$ to show $R = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 39,
+        "part": "b",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q135",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch04-t05"
+      ],
+      "question": "Give the exact reason: Why can't a horse pull a cart in empty space?",
+      "steps": [
+        "To move forward, a horse pushes backward on the ground and relies on the forward reaction force exerted by the ground (Newton's third law) and friction.",
+        "In empty space there is no surface to push against, so no forward external reaction force is available to pull the cart."
+      ],
+      "finalAnswer": "There is no ground/surface in empty space to exert the forward reaction force required to move the horse and cart.",
+      "boardTip": "Cite Newton's third law and the absence of an external reaction force.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 40,
+        "part": "a",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q136",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch04-t02"
+      ],
+      "question": "Give the exact reason: Why are passengers thrown forward when a speeding bus stops suddenly?",
+      "steps": [
+        "When the brakes are applied, the lower part of each passenger's body in contact with the bus comes to rest along with the bus.",
+        "The upper part of the body tends to continue moving forward due to <strong>inertia of motion</strong>, throwing the passengers forward."
+      ],
+      "finalAnswer": "Due to inertia of motion: the upper body tends to stay in forward motion after the lower body stops with the bus.",
+      "boardTip": "Use the exact phrase 'inertia of motion'.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2010,
+        "number": 40,
+        "part": "b",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q137",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "A child is sitting inside a lift in a multi-storeyed building. What will happen to the apparent weight of the child if:<br>(i) The lift moves up with a constant speed?<br>(ii) The lift moves up with a constant acceleration?",
+      "steps": [
+        "(i) At constant speed, acceleration $a = 0$, so $R - mg = 0 \\implies R = mg$: the apparent weight <strong>remains unchanged</strong> (equals true weight).",
+        "(ii) Moving up with constant acceleration $a$, $R - mg = ma \\implies R = m(g + a) > mg$: the apparent weight <strong>increases</strong>."
+      ],
+      "finalAnswer": "(i) Remains the same ($R = mg$); (ii) Increases ($R = m(g + a)$).",
+      "boardTip": "Distinguish constant velocity ($a = 0$) from constant acceleration ($a > 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2009,
+        "number": 41,
+        "part": "a",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q138",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "Write down expressions for the apparent weight felt by the child when the lift is:<br>(i) Ascending with uniform acceleration $a$<br>(ii) Descending with a uniform acceleration $a$",
+      "steps": [
+        "(i) Ascending with acceleration $a$: $R - mg = ma \\implies R = m(g + a)$.",
+        "(ii) Descending with acceleration $a$: $mg - R = ma \\implies R = m(g - a)$."
+      ],
+      "finalAnswer": "(i) Ascending: $R = m(g + a)$; (ii) Descending: $R = m(g - a)$.",
+      "boardTip": "Take upward as positive when ascending and downward as positive when descending.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2009,
+        "number": 41,
+        "part": "b",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q139",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch04-t15"
+      ],
+      "question": "If the child has mass $20\\ \\mathrm{kg}$ and if the lift is moving down with a uniform acceleration of $5\\ \\mathrm{m\\,s}^{-2}$, what will be the apparent weight of the child? ($g = 10\\ \\mathrm{m\\,s}^{-2}$)",
+      "steps": [
+        "Given: $m = 20\\ \\mathrm{kg}$, downward acceleration $a = 5\\ \\mathrm{m\\,s}^{-2}$, $g = 10\\ \\mathrm{m\\,s}^{-2}$.",
+        "Apparent weight while descending is $R = m(g - a) = 20 \\times (10 - 5) = 20 \\times 5 = 100\\ \\mathrm{N}$ (or $10\\ \\mathrm{kg\\,wt}$)."
+      ],
+      "finalAnswer": "$$R = 100\\ \\mathrm{N}\\quad (10\\ \\mathrm{kg\\,wt})$$",
+      "boardTip": "Note that the question prints 'weighs $20\\ \\mathrm{kg}$' meaning mass $m = 20\\ \\mathrm{kg}$; give the final answer in $\\mathrm{N}$ (and optionally $\\mathrm{kg\\,wt}$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "march",
+        "year": 2009,
+        "number": 41,
+        "part": "c",
+        "page": 32,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch04-q140",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch04-t13"
+      ],
+      "question": "The optimum speed of a car on a banked road to avoid wear and tear on its tyre is given by:<br>(a) $\\sqrt{Rg\\tan\\theta}$ &nbsp; (b) $\\sqrt{Rg\\cot\\theta}$ &nbsp; (c) $\\sqrt{Rg\\sin\\theta}$ &nbsp; (d) $\\sqrt{Rg\\cos\\theta}$",
+      "steps": [
+        "At optimum speed no friction is needed, so $N\\cos\\theta = mg$ and $N\\sin\\theta = \\frac{mv^2}{R}$.",
+        "Dividing gives $\\tan\\theta = \\frac{v^2}{Rg} \\implies v = \\sqrt{Rg\\tan\\theta}$."
+      ],
+      "finalAnswer": "(a) $\\sqrt{Rg\\tan\\theta}$",
+      "boardTip": "The phrase 'avoid wear and tear' means zero friction ($\\mu_s = 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "curated",
+        "year": 0,
+        "number": 5,
+        "part": "",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch04-q141",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch04-t11"
+      ],
+      "question": "A batsman hits back a ball straight into the direction of the bowler without changing its initial speed of $12\\ \\mathrm{m\\,s}^{-1}$. If the mass of the ball is $0.15\\ \\mathrm{kg}$, determine the impulse imparted to the ball.",
+      "steps": [
+        "Take the direction from the batsman toward the bowler as positive. Then initial velocity (bowler to batsman) is $u = -12\\ \\mathrm{m\\,s}^{-1}$ and final velocity (batsman to bowler) is $v = +12\\ \\mathrm{m\\,s}^{-1}$, with $m = 0.15\\ \\mathrm{kg}$.",
+        "Impulse equals change in momentum: $J = m(v - u) = 0.15 \\times [12 - (-12)] = 0.15 \\times 24 = 3.6\\ \\mathrm{N\\,s}$ toward the bowler."
+      ],
+      "finalAnswer": "$3.6\\ \\mathrm{N\\,s}$ toward the bowler.",
+      "boardTip": "Reversing direction doubles the speed change to $24\\ \\mathrm{m\\,s}^{-1}$; state the direction of the impulse as well.",
+      "figures": [],
+      "source": {
+        "chapter": 4,
+        "kind": "curated",
+        "year": 0,
+        "number": 6,
+        "part": "",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

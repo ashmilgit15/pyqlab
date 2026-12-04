@@ -1,0 +1,3039 @@
+{
+  "number": 3,
+  "title": "Classification of Elements and Periodicity in Properties",
+  "blurb": "Mendeleev's and modern periodic laws, IUPAC nomenclature for Z > 100, s/p/d/f block classification, periodic trends in atomic and ionic radii, isoelectronic species, ionisation enthalpy, electron gain enthalpy, electronegativity, anomalous second-period behaviour, and nature of oxides — 110 board questions from 2008 to 2025.",
+  "questions": [
+    {
+      "id": "c03-q001",
+      "marks": "3",
+      "examTags": [
+        "February 2008"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>A cation is smaller than the corresponding neutral atom while anion is larger. Justify.</p>",
+      "steps": [
+        "A cation is formed by the loss of one or more valence electrons from a neutral atom, while the nuclear charge (number of protons) remains unchanged.",
+        "In a cation, the same nuclear charge pulls fewer electrons (often with the loss of the outermost shell), increasing the effective nuclear charge per electron and pulling the electron cloud closer to the nucleus.",
+        "An anion is formed by the gain of one or more electrons by a neutral atom, increasing inter-electronic repulsion while the nuclear charge stays the same; this lowers the effective nuclear charge per electron and causes the electron cloud to expand."
+      ],
+      "finalAnswer": "<p>A cation is smaller due to increased effective nuclear charge (and often loss of the valence shell), whereas an anion is larger due to increased electron–electron repulsion and decreased effective nuclear charge.</p>",
+      "boardTip": "Always mention both factors for full 3 marks: greater effective nuclear charge for cations, and greater inter-electronic repulsion plus lower effective nuclear charge for anions.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "february",
+        "year": 2008,
+        "number": 1,
+        "part": "",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q002",
+      "marks": "1",
+      "examTags": [
+        "June 2008"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>Elements have electron gain enthalpy and electronegativity. We two elements belong to the same group. One of us has the highest electronegativity and other, highest electron gain enthalpy. Identify us.</p>",
+      "steps": [
+        "Both elements belong to Group 17 (the halogens).",
+        "Fluorine (F) has the highest electronegativity (4.0 on the Pauling scale) among all elements, while Chlorine (Cl) has the most negative (highest) electron gain enthalpy (−349 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>Fluorine (F) has the highest electronegativity and Chlorine (Cl) has the highest (most negative) electron gain enthalpy.</p>",
+      "boardTip": "Do not confuse electronegativity (maximum for F) with electron gain enthalpy (most negative for Cl due to less 2p/3p inter-electronic repulsion).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "june",
+        "year": 2008,
+        "number": 2,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q003",
+      "marks": "1",
+      "examTags": [
+        "June 2008"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Define electron gain enthalpy.</p>",
+      "steps": [
+        "Electron gain enthalpy (Δ<sub>eg</sub>H) measures the enthalpy change accompanying the addition of an electron to a neutral isolated gaseous atom: X(g) + e<sup>−</sup> → X<sup>−</sup>(g).",
+        "It is defined as the enthalpy change (heat change) that takes place when an electron is added to the outermost shell of an isolated gaseous atom to form a gaseous monovalent anion."
+      ],
+      "finalAnswer": "<p>Electron gain enthalpy is the enthalpy change when an electron is added to the outermost shell of an isolated gaseous atom to convert it into a gaseous monovalent anion.</p>",
+      "boardTip": "Include the key phrase “isolated gaseous atom” in the definition.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "june",
+        "year": 2008,
+        "number": 2,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q004",
+      "marks": "1",
+      "examTags": [
+        "June 2008"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Electron gain enthalpy values of noble gases are zero. Why?</p>",
+      "steps": [
+        "Noble gases (Group 18) possess a completely filled valence shell with a stable octet configuration (ns<sup>2</sup> np<sup>6</sup>; 1s<sup>2</sup> for He).",
+        "Because they have no tendency to accept an extra electron—and any added electron must enter the next higher principal energy level—their electron gain enthalpy is zero (or large positive)."
+      ],
+      "finalAnswer": "<p>Noble gases have stable, completely filled valence shells (octet configuration), so they have no tendency to gain an electron.</p>",
+      "boardTip": "Note that in NCERT/board convention, noble gases are said to have large positive electron gain enthalpies, while older HSE keys state zero due to no tendency to gain electrons; mentioning the stable octet covers both.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "june",
+        "year": 2008,
+        "number": 2,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>Who introduced the periodic law of elements for the first time? State the law.</p>",
+      "steps": [
+        "Dmitri Mendeleev first formulated the periodic law of elements (1869) based on atomic weights.",
+        "Mendeleev's periodic law states that the physical and chemical properties of elements are periodic functions of their atomic weights."
+      ],
+      "finalAnswer": "<p>Dmitri Mendeleev introduced the periodic law. It states that the properties of elements are the periodic functions of their atomic weights.</p>",
+      "boardTip": "Highlight “atomic weights” for Mendeleev's law, in contrast to “atomic numbers” in the modern periodic law.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 3,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>State the modern periodic law of elements.</p>",
+      "steps": [
+        "Henry Moseley showed that atomic number ($Z$) is a more fundamental property of an element than atomic weight.",
+        "Accordingly, the modern periodic law states that the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>Modern periodic law states that the physical and chemical properties of elements are the periodic functions of their atomic numbers.</p>",
+      "boardTip": "Keep the exact phrasing: “periodic functions of their atomic numbers”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2009,
+        "number": 3,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q007",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Account for the following: Ionization enthalpy of nitrogen is greater than that of oxygen.</p>",
+      "steps": [
+        "Write the ground-state electronic configurations: <sub>7</sub>N is 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>, while <sub>8</sub>O is 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>.",
+        "Nitrogen has an extra-stable, exactly half-filled 2p subshell (each 2p orbital singly occupied), whereas oxygen loses one electron from a paired 2p orbital to attain a half-filled 2p<sup>3</sup> configuration; hence N requires more energy to ionise than O."
+      ],
+      "finalAnswer": "<p>Nitrogen has a stable half-filled 2p<sup>3</sup> electronic configuration, so its first ionisation enthalpy is greater than that of oxygen (2p<sup>4</sup>).</p>",
+      "boardTip": "Write out 2p<sup>3</sup> for N and 2p<sup>4</sup> for O so the half-filled stability argument is immediately visible.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 4,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q008",
+      "marks": "1",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Account for the following: Atomic radius decreases from left to right in a period.</p>",
+      "steps": [
+        "As we move from left to right across a period, electrons are added to the same valence shell, so the number of shells remains constant.",
+        "Simultaneously, the nuclear charge increases by $+1$ at each step, raising the effective nuclear charge and pulling the valence electrons closer to the nucleus."
+      ],
+      "finalAnswer": "<p>Along a period, the number of shells remains the same while nuclear charge increases step by step, pulling the valence electrons closer and decreasing atomic radius.</p>",
+      "boardTip": "Mention both: constant number of shells AND increasing nuclear charge.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 4,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q009",
+      "marks": "2",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Account for the following: Electron gain enthalpy of F is less negative than that of Cl.</p>",
+      "steps": [
+        "In fluorine (F, Period 2), the incoming electron enters the relatively small, compact 2p subshell (2<sup>nd</sup> shell), where inter-electronic repulsion is already high.",
+        "In chlorine (Cl, Period 3), the incoming electron enters the larger 3p subshell (3<sup>rd</sup> shell), where electrons are more spread out and experience much less repulsion; hence Cl accepts an electron more readily and has a more negative electron gain enthalpy than F."
+      ],
+      "finalAnswer": "<p>Due to the small size and compact 2p subshell of fluorine, the incoming electron suffers strong inter-electronic repulsion; in chlorine (larger 3p subshell), this repulsion is lower, making Δ<sub>eg</sub>H of Cl more negative than that of F.</p>",
+      "boardTip": "This is one of the highest-frequency board exam questions—always specify 2p (compact, high repulsion) for F vs 3p (larger, less repulsion) for Cl.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2010,
+        "number": 4,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q010",
+      "marks": "2",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>Development of periodic table has made the study of elements and their compounds easier. Discuss about the main features of Mendeleev's periodic table.</p>",
+      "steps": [
+        "Mendeleev arranged the known elements in increasing order of their atomic weights, guided strongly by similarities in the empirical formulae and properties of their oxides and hydrides.",
+        "He placed elements with similar properties in vertical columns (groups) and horizontal rows (periods), left vacant gaps for undiscovered elements (such as eka-aluminium and eka-silicon) and predicted their properties accurately."
+      ],
+      "finalAnswer": "<p>Mendeleev arranged elements by increasing atomic weight into horizontal periods and vertical groups of similar properties (based on compound formulae) and left gaps to predict properties of undiscovered elements.</p>",
+      "boardTip": "Mentioning both the ordering principle (atomic weight + similar chemical formulae) and the vacant gaps for undiscovered elements earns full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2010,
+        "number": 5,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q011",
+      "marks": "1",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>Development of periodic table has made the study of elements and their compounds easier. State the modern periodic law.</p>",
+      "steps": [
+        "The modern periodic table is organised on the basis of atomic number ($Z$) rather than atomic weight.",
+        "It states that the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>Modern periodic law states that the properties of elements are the periodic functions of their atomic numbers.</p>",
+      "boardTip": "Never write “atomic mass” or “atomic weight” when asked for the modern periodic law.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2010,
+        "number": 5,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q012",
+      "marks": "1",
+      "examTags": [
+        "September 2010"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>Development of periodic table has made the study of elements and their compounds easier. Give the IUPAC name for the element with atomic number 112.</p>",
+      "steps": [
+        "Apply the IUPAC systematic digit roots: 1 = un, 1 = un, 2 = bi, plus the suffix “-ium”.",
+        "Combining the roots gives <strong>Ununbium</strong> with symbol <strong>Uub</strong> (later named Copernicium, Cn)."
+      ],
+      "finalAnswer": "<p>Ununbium (Uub)</p>",
+      "boardTip": "Memorise the IUPAC digit roots 0–9 (nil, un, bi, tri, quad, pent, hex, sept, oct, enn) and always include the symbol in brackets.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2010,
+        "number": 5,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q013",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>A graph of atomic radius versus atomic number is given below. What do you understand from this graph?</p>",
+      "steps": [
+        "The graph plots atomic radius (in pm) against atomic number ($Z$) for the second-period elements Li, Be, B, C, N, O, and F.",
+        "The curve slopes downward from Li (152 pm) to F (64 pm), showing that atomic radius decreases from left to right across a period."
+      ],
+      "finalAnswer": "<p>Along a period, atomic radius decreases from left to right as atomic number increases.</p>",
+      "boardTip": "State the direct trend shown by the curve cleanly in one sentence.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q006-f1.png",
+          "placement": "question",
+          "alt": "Graph of atomic radius (pm) versus atomic number (Z) for second-period elements Li, Be, B, C, N, O, and F showing atomic radius decreasing across the period from Li to F.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 6,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q014",
+      "marks": "2",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Account for the observation that cations are always smaller than the parent atom while anions are always larger than the parent atom.</p>",
+      "steps": [
+        "A cation has fewer electrons than its parent neutral atom while retaining the same nuclear charge, so effective nuclear charge increases (and often the outermost shell is lost), pulling the remaining electrons inward.",
+        "An anion has more electrons than its parent atom with the same nuclear charge, increasing inter-electronic repulsion and lowering the effective nuclear charge per electron, so the electron cloud expands."
+      ],
+      "finalAnswer": "<p>Cations are smaller than the parent atom due to higher effective nuclear charge (and loss of valence shell); anions are larger due to increased electronic repulsion and lower effective nuclear charge.</p>",
+      "boardTip": "This is a standard 2-mark restatement of the cation/anion radius comparison; keep one clear sentence each for cations and anions.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 6,
+        "part": "b",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q015",
+      "marks": "1",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Using the above graph of atomic radius versus atomic number for second-period elements, how will you account for the variation of ionization enthalpy in a period?</p>",
+      "steps": [
+        "From the graph, atomic radius decreases from left to right across the period while nuclear charge increases.",
+        "Because the valence electrons are held closer to a more strongly charged nucleus, more energy is required to remove an electron, so ionisation enthalpy generally increases from left to right across a period."
+      ],
+      "finalAnswer": "<p>Across a period from left to right, ionisation enthalpy generally increases because atomic radius decreases and effective nuclear charge increases.</p>",
+      "boardTip": "Connect the graph directly to your answer: smaller atomic radius implies stronger nuclear hold on valence electrons, hence higher ionisation enthalpy.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q006-f1.png",
+          "placement": "question",
+          "alt": "Graph of atomic radius (pm) versus atomic number (Z) for second-period elements Li, Be, B, C, N, O, and F showing atomic radius decreasing across the period from Li to F.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2011,
+        "number": 6,
+        "part": "c",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q016",
+      "marks": "2",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>A graph showing the variation of atomic radius with atomic number for alkali metals (and halogens) is given below. Comment on the variation of atomic radius with increase in atomic number in a group. Give reason.</p>",
+      "steps": [
+        "Both curves in the graph rise with atomic number (Li 152 pm to Cs 262 pm; F 72 pm to I 133 pm), showing that atomic radius increases down a group.",
+        "Down a group, each succeeding element adds a new principal energy shell and the shielding (screening) effect of inner electrons increases, which outweighs the increase in nuclear charge and enlarges the atom."
+      ],
+      "finalAnswer": "<p>Atomic radius increases down a group with increase in atomic number because the number of electron shells and the inner-shell shielding effect increase.</p>",
+      "boardTip": "Remember the two standard keywords for group trends: “increase in number of shells” and “shielding (screening) effect”.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q007-f1.png",
+          "placement": "question",
+          "alt": "Graph of atomic radius (pm) versus atomic number (Z) showing increasing atomic radius down two groups: alkali metals Li (152), Na (186), K (231), Rb (244), Cs (262) and halogens F (72), Cl (99), Br (114), I (133).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2011,
+        "number": 7,
+        "part": "a",
+        "page": 1,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q017",
+      "marks": "1",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>What is meant by isoelectronic species?</p>",
+      "steps": [
+        "“Iso” means same and “electronic” refers to electrons.",
+        "Atoms and ions that contain the exact same number of electrons are called isoelectronic species (for example, O<sup>2−</sup>, F<sup>−</sup>, Na<sup>+</sup>, and Mg<sup>2+</sup> all have 10 electrons)."
+      ],
+      "finalAnswer": "<p>Isoelectronic species are atoms and ions that have the same number of electrons.</p>",
+      "boardTip": "Give a quick 10-electron example like F<sup>−</sup> and Na<sup>+</sup> if time permits.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2011,
+        "number": 7,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q018",
+      "marks": "1",
+      "examTags": [
+        "October 2011"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>Select the isoelectronic species from the following: N, O<sup>2−</sup>, F<sup>−</sup>, Mg<sup>2+</sup>, Al<sup>2+</sup>, Na<sup>+</sup></p>",
+      "steps": [
+        "Count the electrons in each species using atomic numbers (N = 7, O = 8, F = 9, Na = 11, Mg = 12, Al = 13): N has 7 e<sup>−</sup>, O<sup>2−</sup> has 8 + 2 = 10 e<sup>−</sup>, F<sup>−</sup> has 9 + 1 = 10 e<sup>−</sup>, Mg<sup>2+</sup> has 12 − 2 = 10 e<sup>−</sup>, Al<sup>2+</sup> has 13 − 2 = 11 e<sup>−</sup>, and Na<sup>+</sup> has 11 − 1 = 10 e<sup>−</sup>.",
+        "The species having 10 electrons each are O<sup>2−</sup>, F<sup>−</sup>, Mg<sup>2+</sup>, and Na<sup>+</sup>."
+      ],
+      "finalAnswer": "<p>O<sup>2−</sup>, F<sup>−</sup>, Mg<sup>2+</sup>, and Na<sup>+</sup> (each has 10 electrons).</p>",
+      "boardTip": "Watch out for traps like Al<sup>2+</sup> (11 electrons, not Al<sup>3+</sup> which has 10) and neutral N (7 electrons, not N<sup>3−</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2011,
+        "number": 7,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q019",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>Moseley modified Mendeleev's periodic law based on his observations on the X-ray spectra of elements. State the modern periodic law.</p>",
+      "steps": [
+        "Moseley plotted $\\sqrt{\\nu}$ of characteristic X-rays against atomic number ($Z$) and established atomic number as the fundamental property.",
+        "Modern periodic law states that the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>The modern periodic law states that the physical and chemical properties of elements are the periodic functions of their atomic numbers.</p>",
+      "boardTip": "One clear sentence is sufficient for 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 8,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q020",
+      "marks": "1",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>Moseley modified Mendeleev's periodic law based on his observations on the X-ray spectra of elements. The IUPAC name of the element with atomic number 109 is ……….</p>",
+      "steps": [
+        "Use the IUPAC digit roots: 1 = un, 0 = nil, 9 = enn, followed by “-ium”.",
+        "Combining the roots gives <strong>Unnilennium</strong> with symbol <strong>Une</strong> (accepted name: Meitnerium, Mt)."
+      ],
+      "finalAnswer": "<p>Unnilennium (Une)</p>",
+      "boardTip": "Note the spelling: “Unnilennium” (double ‘n’ in enn + ium).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 8,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q021",
+      "marks": "2",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Analyse the following graph between ionization enthalpy and atomic number. What do you observe from the graph? Give justification for your observation.</p>",
+      "steps": [
+        "The graph shows first ionisation enthalpy (Δ<sub>i</sub>H in kJ mol<sup>−1</sup>) for alkali metals falling steadily down the group: Li (520) &gt; Na (496) &gt; K (419) &gt; Rb (403) &gt; Cs (374).",
+        "Down a group, atomic size increases (new shells are added) and the shielding effect of inner electrons increases, so the outermost electron is farther from the nucleus and requires less energy to remove."
+      ],
+      "finalAnswer": "<p>Observation: First ionisation enthalpy decreases down a group (Li to Cs). Justification: Atomic size and inner-shell shielding effect increase down the group, weakening nuclear attraction on the valence electron.</p>",
+      "boardTip": "Split your 2-mark answer clearly into “Observation” (1 mark) and “Justification” (1 mark).",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q008-f1.png",
+          "placement": "question",
+          "alt": "Graph of first ionisation enthalpy (ΔiH in kJ mol⁻¹) versus atomic number (Z) for alkali metals showing a decrease down the group: Li (520), Na (496), K (419), Rb (403), Cs (374).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2012,
+        "number": 8,
+        "part": "c",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q022",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Electron gain enthalpy is the amount of energy released when an isolated gaseous atom accepts an electron to form a mono-valent anion. The values of electron gain enthalpy with atomic number of halogens are given below:</p><table class=\"data-table\"><thead><tr><th>Element</th><th>At. No.</th><th>Δ<sub>eg</sub>H in kJ/mol</th></tr></thead><tbody><tr><td>F</td><td>9</td><td>328</td></tr><tr><td>Cl</td><td>17</td><td>349</td></tr><tr><td>Br</td><td>35</td><td>325</td></tr><tr><td>I</td><td>53</td><td>295</td></tr></tbody></table><p>i) Why electron gain enthalpy decreases from chlorine to iodine?</p>",
+      "steps": [
+        "From Cl ($Z = 17$) to I ($Z = 53$), a new electron shell is added at each step, increasing atomic radius and inner-shell shielding.",
+        "As the distance between the nucleus and the incoming valence electron increases, the nuclear attraction for the added electron decreases, so less energy is released (Δ<sub>eg</sub>H becomes less negative)."
+      ],
+      "finalAnswer": "<p>Due to the increase in atomic size and screening (shielding) effect down the group from Cl to I, the attraction for the incoming electron decreases.</p>",
+      "boardTip": "Note that the table lists magnitudes (328, 349, 325, 295 kJ mol<sup>−1</sup>); in sign convention all these halogen values are negative (exothermic).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "a-i",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q023",
+      "marks": "1",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Electron gain enthalpy is the amount of energy released when an isolated gaseous atom accepts an electron to form a mono-valent anion. The values of electron gain enthalpy with atomic number of halogens are given below:</p><table class=\"data-table\"><thead><tr><th>Element</th><th>At. No.</th><th>Δ<sub>eg</sub>H in kJ/mol</th></tr></thead><tbody><tr><td>F</td><td>9</td><td>328</td></tr><tr><td>Cl</td><td>17</td><td>349</td></tr><tr><td>Br</td><td>35</td><td>325</td></tr><tr><td>I</td><td>53</td><td>295</td></tr></tbody></table><p>ii) Chlorine has more electron gain enthalpy than Fluorine. Why?</p>",
+      "steps": [
+        "Fluorine has a very small atomic size and its incoming electron enters the compact 2p subshell, experiencing strong repulsion from the existing electrons.",
+        "Chlorine is larger and the incoming electron enters the more spacious 3p subshell, where inter-electronic repulsion is significantly lower, releasing more energy (349 kJ mol<sup>−1</sup> vs 328 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>Due to the larger size of the 3p subshell in chlorine and lesser inter-electronic repulsion compared to the compact 2p subshell of fluorine, chlorine has a more negative electron gain enthalpy than fluorine.</p>",
+      "boardTip": "Always contrast the compact 2p shell of F with the larger 3p shell of Cl.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "a-ii",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q024",
+      "marks": "2",
+      "examTags": [
+        "September 2012"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>Identify the largest and smallest ion given below: O<sup>2−</sup>, F<sup>−</sup>, Na<sup>+</sup> and Mg<sup>2+</sup></p>",
+      "steps": [
+        "All four ions are isoelectronic, each containing 10 electrons, while their nuclear charges ($Z$) are O (8), F (9), Na (11), and Mg (12).",
+        "In an isoelectronic series, ionic radius decreases as nuclear charge increases because a stronger nuclear pull contracts the same 10-electron cloud: O<sup>2−</sup> &gt; F<sup>−</sup> &gt; Na<sup>+</sup> &gt; Mg<sup>2+</sup>."
+      ],
+      "finalAnswer": "<p>Largest ion: O<sup>2−</sup>; smallest ion: Mg<sup>2+</sup>.</p>",
+      "boardTip": "For isoelectronic ions, remember: higher positive charge (or smaller negative charge) = higher nuclear charge = smaller radius.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2012,
+        "number": 9,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q025",
+      "marks": "1",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>The reactivity of an element is very much related to its ionisation enthalpy. In general, ionisation enthalpy increases from left to right across a period. Give reason.</p>",
+      "steps": [
+        "Across a period from left to right, electrons are added to the same principal shell while the nuclear charge increases by one unit per element.",
+        "Consequently, atomic radius decreases and the valence electrons are held more tightly, requiring more energy to remove an electron."
+      ],
+      "finalAnswer": "<p>Ionisation enthalpy increases across a period due to the decrease in atomic size and increase in effective nuclear charge.</p>",
+      "boardTip": "Two phrases cover the 1-mark reason: “decrease in atomic size” and “increase in nuclear charge”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "a",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q026",
+      "marks": "3",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Observe the following graph in which the first ionisation enthalpies (Δ<sub>i</sub>H) of elements of the second period are plotted against their atomic numbers (Z). Identify the anomalous values and justify.</p>",
+      "steps": [
+        "From the graph, the general upward trend from Li (520) to Ne (2080) shows two dips (anomalous values): <strong>B</strong> (801 kJ mol<sup>−1</sup> &lt; Be 899) and <strong>O</strong> (1314 kJ mol<sup>−1</sup> &lt; N 1402).",
+        "<strong>Be vs B:</strong> Be (1s<sup>2</sup> 2s<sup>2</sup>) has a completely filled 2s subshell and a more penetrating 2s electron, whereas B (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>1</sup>) loses a less-penetrating 2p electron and attains a stable filled 2s<sup>2</sup> configuration, so B has lower Δ<sub>i</sub>H than Be.",
+        "<strong>N vs O:</strong> N (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>) has an extra-stable half-filled 2p subshell, whereas O (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>) experiences pairing repulsion in one 2p orbital and attains a half-filled 2p<sup>3</sup> configuration upon losing one electron, so O has lower Δ<sub>i</sub>H than N."
+      ],
+      "finalAnswer": "<p>Anomalous elements: <strong>B</strong> (lower than Be) and <strong>O</strong> (lower than N). Be (2s<sup>2</sup>, filled) and N (2p<sup>3</sup>, half-filled) have extra-stable subshells, while B (2p<sup>1</sup>) and O (2p<sup>4</sup>) readily lose one electron to achieve filled 2s<sup>2</sup> and half-filled 2p<sup>3</sup> configurations respectively.</p>",
+      "boardTip": "Both ways of framing the reason (stability of Be/N vs stability attained after ionisation of B/O, plus 2s > 2p penetration) are accepted; state the electronic configurations explicitly.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q010-f1.png",
+          "placement": "question",
+          "alt": "Graph of first ionisation enthalpy (ΔiH in kJ mol⁻¹) versus atomic number (Z) for second-period elements Li (520), Be (899), B (801), C (1086), N (1402), O (1314), F (1681), Ne (2080), showing dips at B and O.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2013,
+        "number": 10,
+        "part": "b",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q027",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>The IUPAC has made some recommendations to name elements with atomic numbers above 100. What would be the name for the element with atomic number 104?</p>",
+      "steps": [
+        "Write the IUPAC digit roots for 1, 0, 4: 1 = un, 0 = nil, 4 = quad, plus the ending “-ium”.",
+        "Combining them gives <strong>Unnilquadium</strong> (symbol <strong>Unq</strong>; accepted trivial name: Rutherfordium, Rf)."
+      ],
+      "finalAnswer": "<p>Unnilquadium (Unq)</p>",
+      "boardTip": "Give the IUPAC systematic name and symbol (Unnilquadium, Unq); you may add Rutherfordium in parentheses.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2013,
+        "number": 11,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q028",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>Electronegativity is the ability of an element to attract shared pair of electrons. Name a numerical scale of electronegativity of elements.</p>",
+      "steps": [
+        "Several scales express electronegativity numerically (Pauling scale, Mulliken–Jaffe scale, Allred–Rochow scale).",
+        "The most widely used numerical scale in NCERT/HSE is the <strong>Pauling scale</strong>."
+      ],
+      "finalAnswer": "<p>Pauling's electronegativity scale</p>",
+      "boardTip": "Pauling scale is the standard textbook answer (Mulliken–Jaffe and Allred–Rochow scales are also valid).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2013,
+        "number": 11,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q029",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c03-t09"
+      ],
+      "question": "<p>Give reason for the following: Phosphorus forms PCl<sub>5</sub> while nitrogen cannot form NCl<sub>5</sub>. Why?</p>",
+      "steps": [
+        "Nitrogen belongs to Period 2 ($n = 2$), which has only 2s and 2p orbitals (maximum 4 orbitals, so maximum covalency is 4) and no vacant d-orbitals.",
+        "Phosphorus belongs to Period 3 ($n = 3$) and has vacant 3d orbitals available to expand its octet and form five covalent bonds as in PCl<sub>5</sub>."
+      ],
+      "finalAnswer": "<p>Nitrogen cannot form NCl<sub>5</sub> due to the absence of vacant d-orbitals in its valence shell ($n = 2$), whereas phosphorus has vacant 3d orbitals and can expand its covalency to 5.</p>",
+      "boardTip": "State “absence of vacant d-orbitals in nitrogen” explicitly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2013,
+        "number": 11,
+        "part": "c-i",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q030",
+      "marks": "1",
+      "examTags": [
+        "September 2013"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Give reason for the following: The first ionization enthalpy of oxygen is smaller compared to nitrogen.</p>",
+      "steps": [
+        "Nitrogen (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>) has a stable half-filled 2p subshell, whereas oxygen (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>) has one paired 2p orbital.",
+        "Removing an electron from oxygen relieves inter-electronic repulsion and leaves a stable half-filled 2p<sup>3</sup> configuration, so less energy is required than for nitrogen."
+      ],
+      "finalAnswer": "<p>Nitrogen has a stable half-filled 2p<sup>3</sup> configuration, while oxygen (2p<sup>4</sup>) attains the stable half-filled 2p<sup>3</sup> configuration after losing one electron; hence Δ<sub>i</sub>H<sub>1</sub> of O is smaller than that of N.</p>",
+      "boardTip": "Contrast 2p<sup>3</sup> (N) with 2p<sup>4</sup> (O) concisely.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2013,
+        "number": 11,
+        "part": "c-ii",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q031",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c03-t09"
+      ],
+      "question": "<p>The first member of a group of elements in the s and p block differs from the rest of the family in chemical behaviour. Write any one reason for this.</p>",
+      "steps": [
+        "First members of s- and p-block groups belong to Period 2 (Li, Be, B, C, N, O, F) and differ markedly from heavier congeners.",
+        "Key reasons include: (1) very small atomic/ionic size, (2) large charge-to-radius ratio, (3) high electronegativity, and (4) absence of vacant d-orbitals in the valence shell."
+      ],
+      "finalAnswer": "<p>Due to its small size (and/or high electronegativity, large charge-to-radius ratio, and absence of vacant d-orbitals).</p>",
+      "boardTip": "Only one reason is asked for 1 mark, though listing two (small size and absence of vacant d-orbitals) is quick and safe.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 12,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q032",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Write the general electronic configuration of d-block elements.</p>",
+      "steps": [
+        "In d-block elements, the differentiating electron enters the penultimate (n − 1)d subshell while the outermost shell is ns.",
+        "The general outer electronic configuration is (n − 1)d<sup>1–10</sup> ns<sup>0–2</sup> (allowing ns<sup>0</sup> for palladium, 4d<sup>10</sup> 5s<sup>0</sup>)."
+      ],
+      "finalAnswer": "<p>(n − 1)d<sup>1–10</sup> ns<sup>0–2</sup></p>",
+      "boardTip": "Use ns<sup>0–2</sup> (not ns<sup>1–2</sup>) so exceptions like Pd (4d<sup>10</sup> 5s<sup>0</sup>) are included, matching NCERT.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 12,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q033",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>The first ionization enthalpy of sodium is lower than that of magnesium but its second ionization enthalpy is higher than that of magnesium. Explain.</p>",
+      "steps": [
+        "Compare ground-state configurations: <sub>11</sub>Na is [Ne] 3s<sup>1</sup>, and <sub>12</sub>Mg is [Ne] 3s<sup>2</sup>. Sodium has a larger atomic radius and lower nuclear charge than Mg, and loses its single 3s<sup>1</sup> electron easily to attain the stable [Ne] octet; hence Δ<sub>i</sub>H<sub>1</sub>(Na) &lt; Δ<sub>i</sub>H<sub>1</sub>(Mg).",
+        "After removing one electron, Na<sup>+</sup> has the stable noble gas configuration [Ne] (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup>), whereas Mg<sup>+</sup> is [Ne] 3s<sup>1</sup>. Removing a second electron from stable Na<sup>+</sup> requires breaking the octet, whereas Mg<sup>+</sup> readily loses its 3s<sup>1</sup> electron to achieve [Ne]; hence Δ<sub>i</sub>H<sub>2</sub>(Na) &gt; Δ<sub>i</sub>H<sub>2</sub>(Mg)."
+      ],
+      "finalAnswer": "<p>Na ([Ne] 3s<sup>1</sup>) has a lower first ionisation enthalpy because removing one electron gives the stable [Ne] noble gas configuration (and Na is larger than Mg). After the first ionisation, Na<sup>+</sup> ([Ne]) has a stable octet while Mg<sup>+</sup> ([Ne] 3s<sup>1</sup>) has one outer electron, so the second ionisation enthalpy of Na is much higher than that of Mg.</p>",
+      "boardTip": "Show the configurations of both Na/Na<sup>+</sup> and Mg/Mg<sup>+</sup> to make both Δ<sub>i</sub>H<sub>1</sub> and Δ<sub>i</sub>H<sub>2</sub> comparisons airtight.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2014,
+        "number": 12,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q034",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Transition elements were placed in groups 3 and group 12 of the periodic table. Give any two characteristics of transition elements.</p>",
+      "steps": [
+        "Transition elements (d-block, Groups 3–12) have partially filled (n − 1)d orbitals in their ground state or common oxidation states.",
+        "Important characteristics include: (1) they are all metals with high melting/boiling points, (2) they exhibit variable oxidation states, (3) they mostly form coloured ions/compounds, (4) many are paramagnetic, and (5) they often act as catalysts."
+      ],
+      "finalAnswer": "<p>Any two characteristics: (i) They are all metals showing variable oxidation states; (ii) They form coloured ions/compounds (and many are paramagnetic and show catalytic activity).</p>",
+      "boardTip": "Write two crisp, distinct properties—variable oxidation states and formation of coloured ions/catalytic behaviour are easiest to remember.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "august",
+        "year": 2014,
+        "number": 13,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q035",
+      "marks": "2",
+      "examTags": [
+        "August 2014"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Does the ionization enthalpy decrease along a group? Give reason.</p>",
+      "steps": [
+        "Yes, ionisation enthalpy generally decreases down a group from top to bottom.",
+        "As we move down a group, new electron shells are added (increasing atomic size) and inner electrons provide stronger shielding; this outweighs the increase in nuclear charge, so the valence electron is held less tightly and takes less energy to remove."
+      ],
+      "finalAnswer": "<p>Yes, ionisation enthalpy decreases down a group due to the increase in atomic size and the shielding effect of inner electrons.</p>",
+      "boardTip": "Answer “Yes” first (1 mark) and then give the atomic size + shielding reason (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "august",
+        "year": 2014,
+        "number": 13,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q036",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>Names of elements with atomic numbers greater than 100 are given by IUPAC. The atomic number of element with IUPAC name ‘Ununbium’ is …………….</p><ul><li>i) 112</li><li>ii) 110</li><li>iii) 111</li><li>iv) 114</li></ul>",
+      "steps": [
+        "Decode each IUPAC digit root in “Un-un-bi-ium”: un = 1, un = 1, bi = 2.",
+        "Putting the digits together gives atomic number 112 (option i)."
+      ],
+      "finalAnswer": "<p>i) 112</p>",
+      "boardTip": "Watch the root “bi” (= 2) carefully: Ununbium is 112 (un = 1, un = 1, bi = 2), not 111 (Unununium, Uuu).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q037",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Why is potassium considered as an s-block element?</p>",
+      "steps": [
+        "Potassium has atomic number $Z = 19$, and its electronic configuration is 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 4s<sup>1</sup>, or [Ar] 4s<sup>1</sup>.",
+        "Since the last (differentiating) electron enters the valence s-subshell (4s), potassium is placed in the s-block."
+      ],
+      "finalAnswer": "<p>Potassium (<sub>19</sub>K: [Ar] 4s<sup>1</sup>) has its last electron entering the outermost s-subshell (4s), so it is classified as an s-block element.</p>",
+      "boardTip": "Write the electronic configuration [Ar] 4s<sup>1</sup> to show the 4s valence electron directly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q038",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>The first ionisation enthalpy of second period elements generally increases from left to right along the period. Give reason for this general trend.</p>",
+      "steps": [
+        "Across the second period (Li to Ne), each successive electron enters the same principal shell ($n = 2$), while the nuclear charge increases by $+1$ per element.",
+        "Because shielding by electrons in the same shell is weak, effective nuclear charge increases and atomic radius decreases from left to right, binding the valence electrons more strongly and raising the first ionisation enthalpy."
+      ],
+      "finalAnswer": "<p>The first ionisation enthalpy generally increases from left to right along the second period because atomic size decreases and effective nuclear charge increases while electrons enter the same shell.</p>",
+      "boardTip": "Notice the word “generally”—minor dips occur at B and O, which do not negate the overall upward trend.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2015,
+        "number": 14,
+        "part": "c",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q039",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Ionization enthalpy and atomic radius are closely related properties. Analyze the following graph: What conclusion can you derive from the graph regarding the first ionization enthalpies of alkali metals and noble gases? Justify your answer.</p>",
+      "steps": [
+        "From the graph ($Z = 1$ to 60), the minima (lowest Δ<sub>i</sub>H in each period) occur at the alkali metals (Li, Na, K, Rb, Cs), while the maxima (highest Δ<sub>i</sub>H) occur at the noble gases (He, Ne, Ar, Kr, Xe).",
+        "<strong>Justification:</strong> Alkali metals have large atomic radii and a single ns<sup>1</sup> valence electron whose removal yields a stable noble gas configuration, so their Δ<sub>i</sub>H<sub>1</sub> is lowest. Noble gases have stable, completely filled valence shells (duplet/octet) and high effective nuclear charge, making electron removal very difficult and giving the highest Δ<sub>i</sub>H<sub>1</sub>."
+      ],
+      "finalAnswer": "<p>In every period, alkali metals have the lowest first ionisation enthalpy (large size and losing one electron yields a stable noble gas core) and noble gases have the highest (stable filled octet/duplet configuration).</p>",
+      "boardTip": "Identify both extremes on the graph (minima = alkali metals, maxima = noble gases) before justifying each.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q015-f1.png",
+          "placement": "question",
+          "alt": "Graph of first ionisation enthalpy (ΔiH in kJ mol⁻¹) versus atomic number (Z) from 1 to 60 showing periodic maxima at noble gases (He, Ne, Ar, Kr, Xe) and minima at alkali metals (Li, Na, K, Rb, Cs).",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2015,
+        "number": 15,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q040",
+      "marks": "2",
+      "examTags": [
+        "October 2015"
+      ],
+      "topicIds": [
+        "c03-t09"
+      ],
+      "question": "<p>Aluminium forms [AlF<sub>6</sub>]<sup>3−</sup> whereas boron cannot form [BF<sub>6</sub>]<sup>3−</sup> but forms [BF<sub>4</sub>]<sup>−</sup> even though both belong to the same group. Explain.</p>",
+      "steps": [
+        "Boron belongs to Period 2 ($n = 2$), which has only four valence orbitals (one 2s and three 2p) and no d-orbitals; thus boron's maximum covalency is 4, limiting it to [BF<sub>4</sub>]<sup>−</sup>.",
+        "Aluminium belongs to Period 3 ($n = 3$) and possesses vacant 3d orbitals in addition to 3s and 3p orbitals, allowing it to expand its covalency beyond 4 to form [AlF<sub>6</sub>]<sup>3−</sup>."
+      ],
+      "finalAnswer": "<p>Boron lacks vacant d-orbitals in its valence shell ($n = 2$), so its maximum covalency is 4 (forming [BF<sub>4</sub>]<sup>−</sup>). Aluminium has vacant 3d orbitals and can expand its covalency to 6 to form [AlF<sub>6</sub>]<sup>3−</sup>.</p>",
+      "boardTip": "Contrast “no vacant d-orbitals / max covalency 4” for B with “vacant 3d orbitals / covalency 6” for Al.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2015,
+        "number": 15,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q041",
+      "marks": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Account for the following:</p><ul><li>i) Ionisation enthalpy of Nitrogen is greater than that of oxygen.</li><li>ii) 2<sup>nd</sup> period elements show anomalous behaviour.</li></ul>",
+      "steps": [
+        "<strong>(i)</strong> Nitrogen (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>) has a stable, exactly half-filled 2p subshell, whereas oxygen (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>) has paired electrons in one 2p orbital and attains a stable half-filled 2p<sup>3</sup> state on losing one electron; hence Δ<sub>i</sub>H<sub>1</sub>(N) &gt; Δ<sub>i</sub>H<sub>1</sub>(O).",
+        "<strong>(ii)</strong> Second-period elements (Li to F) show anomalous properties compared to heavier members of their groups because of their (1) exceptionally small atomic/ionic size, (2) large charge-to-radius ratio, (3) high electronegativity, and (4) absence of vacant d-orbitals in the valence shell."
+      ],
+      "finalAnswer": "<p>(i) Nitrogen has a stable half-filled 2p<sup>3</sup> electronic configuration, so its ionisation enthalpy exceeds that of oxygen (2p<sup>4</sup>). (ii) Second-period elements show anomalous behaviour due to their small size, large charge-to-radius ratio, high electronegativity, and absence of vacant d-orbitals.</p>",
+      "boardTip": "List all four reasons for second-period anomaly when the part carries 2+ marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "a",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q042",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>A group of ions are given below. Find one pair which is not isoelectronic: Na<sup>+</sup>, Al<sup>3+</sup>, Ca<sup>2+</sup>, Br<sup>−</sup>, F<sup>−</sup></p>",
+      "steps": [
+        "Count electrons in each ion: Na<sup>+</sup> ($11 - 1 = 10$), Al<sup>3+</sup> ($13 - 3 = 10$), F<sup>−</sup> ($9 + 1 = 10$), Ca<sup>2+</sup> ($20 - 2 = 18$), and Br<sup>−</sup> ($35 + 1 = 36$).",
+        "Na<sup>+</sup>, Al<sup>3+</sup>, and F<sup>−</sup> are isoelectronic (10 electrons each), whereas Ca<sup>2+</sup> (18 e<sup>−</sup>) and Br<sup>−</sup> (36 e<sup>−</sup>) have different electron counts and form a non-isoelectronic pair."
+      ],
+      "finalAnswer": "<p>Ca<sup>2+</sup> and Br<sup>−</sup> (18 and 36 electrons respectively, unlike the 10-electron ions Na<sup>+</sup>, Al<sup>3+</sup>, F<sup>−</sup>).</p>",
+      "boardTip": "Always write the electron count (Z − charge) next to each ion before selecting the non-isoelectronic pair.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "b",
+        "page": 3,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q043",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>In the periodic table, elements are classified into four blocks. Explain any two blocks.</p>",
+      "steps": [
+        "<strong>s-block elements:</strong> Elements in which the last electron enters the outermost s-subshell. They comprise Groups 1 (alkali metals) and 2 (alkaline earth metals) with general outer electronic configuration ns<sup>1</sup> or ns<sup>2</sup>.",
+        "<strong>p-block elements:</strong> Elements in which the last electron enters the outermost p-subshell. They comprise Groups 13 to 18 with general outer electronic configuration ns<sup>2</sup> np<sup>1–6</sup>."
+      ],
+      "finalAnswer": "<p><strong>s-block:</strong> Last electron enters the outermost s-subshell; Groups 1 and 2; general outer configuration ns<sup>1–2</sup>. <strong>p-block:</strong> Last electron enters the outermost p-subshell; Groups 13–18; general outer configuration ns<sup>2</sup> np<sup>1–6</sup>.</p>",
+      "boardTip": "Include (1) which subshell the last electron enters, (2) the group numbers, and (3) the general outer configuration for any two blocks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2016,
+        "number": 17,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q044",
+      "marks": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Account for the following:</p><ul><li>i) First ionisation enthalpy of Boron is less than that of carbon.</li><li>ii) First member of a group differs from the rest of the members of the same group.</li></ul>",
+      "steps": [
+        "<strong>(i)</strong> Across Period 2 from <sub>5</sub>B (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>1</sup>) to <sub>6</sub>C (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>2</sup>), nuclear charge increases and atomic radius decreases while electrons occupy the same 2p subshell. Consequently, C holds its 2p electrons more tightly than B (and removing B's single 2p<sup>1</sup> electron leaves a stable filled 2s<sup>2</sup> core), so Δ<sub>i</sub>H<sub>1</sub>(B) &lt; Δ<sub>i</sub>H<sub>1</sub>(C).",
+        "<strong>(ii)</strong> The first member of each s- or p-block group differs from heavier congeners due to its very small size, large charge-to-radius ratio, high electronegativity, and absence of vacant d-orbitals."
+      ],
+      "finalAnswer": "<p>(i) From B to C across Period 2, atomic size decreases and nuclear charge increases (and B's 2p<sup>1</sup> removal leaves a filled 2s<sup>2</sup> subshell), so Δ<sub>i</sub>H<sub>1</sub>(B) &lt; Δ<sub>i</sub>H<sub>1</sub>(C). (ii) First members differ due to small size, high electronegativity, large charge-to-radius ratio, and lack of vacant d-orbitals.</p>",
+      "boardTip": "Do not mix up the B < Be explanation (filled 2s<sup>2</sup> stability) with B < C across a period—for B vs C, state C’s higher nuclear charge and smaller size.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2016,
+        "number": 17,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q045",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Electron gain enthalpy is one of the important periodic properties. Define electron gain enthalpy.</p>",
+      "steps": [
+        "Consider adding an electron to a neutral isolated gaseous atom X(g) to form X<sup>−</sup>(g).",
+        "Electron gain enthalpy is the enthalpy change (heat change) accompanying the addition of an electron to the outermost shell of an isolated gaseous atom."
+      ],
+      "finalAnswer": "<p>It is the enthalpy change when an electron is added to the outermost shell of an isolated gaseous atom to form a gaseous monovalent anion.</p>",
+      "boardTip": "Always mention “isolated gaseous atom” and “enthalpy change”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q046",
+      "marks": "2",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Explain any two factors affecting electron gain enthalpy.</p>",
+      "steps": [
+        "<strong>1. Atomic size:</strong> As atomic size increases, the distance between the nucleus and the incoming electron increases, reducing nuclear attraction and making electron gain enthalpy less negative.",
+        "<strong>2. Nuclear charge (and electronic configuration):</strong> As effective nuclear charge increases, the nucleus attracts the incoming electron more strongly, making electron gain enthalpy more negative. (Also, atoms with stable half-filled or completely filled shells resist gaining electrons, giving positive or less negative Δ<sub>eg</sub>H.)"
+      ],
+      "finalAnswer": "<p>(1) <strong>Atomic size:</strong> Larger size weakens nuclear attraction and makes Δ<sub>eg</sub>H less negative. (2) <strong>Nuclear charge:</strong> Higher nuclear charge increases attraction for the added electron and makes Δ<sub>eg</sub>H more negative.</p>",
+      "boardTip": "Explain how each factor changes Δ<sub>eg</sub>H (don't merely list the names of the factors) since the question says “Explain” for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q047",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "c03-t09"
+      ],
+      "question": "<p>Write the oxidation state and covalency of Al in [AlF<sub>6</sub>]<sup>3−</sup>.</p>",
+      "steps": [
+        "Let $x$ be the oxidation state of Al. Since each fluoride ligand F<sup>−</sup> has charge $-1$: $x + 6(-1) = -3 \\implies x = +3$.",
+        "Al is bonded to 6 fluorine atoms (forming 6 covalent/coordinate bonds), so its covalency is 6."
+      ],
+      "finalAnswer": "<p>Oxidation state = +3; Covalency = 6.</p>",
+      "boardTip": "Do not confuse oxidation state (+3, charge balance) with covalency (6, number of bonds/ligands around Al).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2017,
+        "number": 18,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q048",
+      "marks": "2",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Account for the following:</p><ul><li>i) Transition elements are d-block elements.</li><li>ii) Chlorine has high electron gain enthalpy.</li></ul>",
+      "steps": [
+        "<strong>(i)</strong> In transition elements (Groups 3–12), the last (differentiating) electron enters the penultimate (n − 1)d subshell, which defines them as d-block elements.",
+        "<strong>(ii)</strong> Chlorine (3s<sup>2</sup> 3p<sup>5</sup>) needs only one electron to attain a stable noble gas octet, and because its incoming electron enters the larger 3p subshell (unlike fluorine's compact 2p subshell), inter-electronic repulsion is low, giving Cl the most negative electron gain enthalpy."
+      ],
+      "finalAnswer": "<p>(i) In transition elements, the last electron enters the penultimate d-subshell. (ii) Chlorine readily accepts one electron to complete its octet into the relatively spacious 3p subshell with low electron–electron repulsion.</p>",
+      "boardTip": "State “penultimate d-subshell” for (i) and contrast 3p vs 2p repulsion for (ii).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "july",
+        "year": 2017,
+        "number": 19,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q049",
+      "marks": "2",
+      "examTags": [
+        "July 2017"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>Select isoelectronic species from the following: O<sup>−</sup>, F<sup>−</sup>, Na<sup>+</sup>, Mg<sup>+</sup></p>",
+      "steps": [
+        "Compute the electron count for each species: O<sup>−</sup> has 8 + 1 = 9 e<sup>−</sup>, F<sup>−</sup> has 9 + 1 = 10 e<sup>−</sup>, Na<sup>+</sup> has 11 − 1 = 10 e<sup>−</sup>, and Mg<sup>+</sup> has 12 − 1 = 11 e<sup>−</sup>.",
+        "Only F<sup>−</sup> and Na<sup>+</sup> have the same number of electrons (10 electrons each)."
+      ],
+      "finalAnswer": "<p>F<sup>−</sup> and Na<sup>+</sup> (10 electrons each).</p>",
+      "boardTip": "Read the charges carefully: O<sup>−</sup> (not O<sup>2−</sup>) has 9 electrons and Mg<sup>+</sup> (not Mg<sup>2+</sup>) has 11 electrons.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "july",
+        "year": 2017,
+        "number": 19,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q050",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c03-t10"
+      ],
+      "question": "<p>Which is the acidic oxide among the following?</p><ul><li>a) Cl<sub>2</sub>O<sub>7</sub></li><li>b) Na<sub>2</sub>O</li><li>c) Al<sub>2</sub>O<sub>3</sub></li><li>d) CO</li></ul>",
+      "steps": [
+        "Classify each oxide by its periodic position and reaction with water: Na<sub>2</sub>O (Group 1 metal oxide) is basic; Al<sub>2</sub>O<sub>3</sub> is amphoteric; CO is a neutral oxide.",
+        "Cl<sub>2</sub>O<sub>7</sub> is the highest oxide of the non-metal chlorine and reacts with water to form perchloric acid (HClO<sub>4</sub>), so it is strongly acidic."
+      ],
+      "finalAnswer": "<p>a) Cl<sub>2</sub>O<sub>7</sub></p>",
+      "boardTip": "Remember the classic NCERT quartet: Na<sub>2</sub>O (basic), Al<sub>2</sub>O<sub>3</sub> (amphoteric), CO/NO/N<sub>2</sub>O (neutral), and Cl<sub>2</sub>O<sub>7</sub> (acidic).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 20,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q051",
+      "marks": "3",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Justify the following:</p><ul><li>a) Ne has positive value for electron gain enthalpy.</li><li>b) The electron gain enthalpy of F is lower than that of Cl.</li><li>c) The size of Al<sup>3+</sup> is lower than that of F.</li></ul>",
+      "steps": [
+        "<strong>a)</strong> Neon (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup>) has a stable, completely filled valence octet; any incoming electron must enter the next higher principal energy level (3s), requiring energy input and giving a large positive Δ<sub>eg</sub>H.",
+        "<strong>b)</strong> Because fluorine is very small, an incoming electron enters the compact 2p subshell and experiences strong inter-electronic repulsion, whereas chlorine's larger 3p subshell has less repulsion, so F has a less negative (lower magnitude) Δ<sub>eg</sub>H than Cl.",
+        "<strong>c)</strong> Al<sup>3+</sup> (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup>, $Z = 13$) has a much greater effective nuclear charge acting on 10 electrons (two shells) than F ($Z = 9$, atomic radius 64 pm) or F<sup>−</sup> (10 e<sup>−</sup>, ionic radius 136 pm), so Al<sup>3+</sup> is much smaller."
+      ],
+      "finalAnswer": "<p>a) Ne has a stable filled octet configuration, so adding an electron enters a higher shell and is endothermic (+Δ<sub>eg</sub>H). b) Strong inter-electronic repulsion in fluorine's compact 2p subshell lowers its electron gain enthalpy relative to Cl. c) Al<sup>3+</sup> has a much higher effective nuclear charge ($Z = 13$, +3 charge) pulling its electrons inward.</p>",
+      "boardTip": "Answer each sub-part on a separate labelled line (a, b, c) for 1 + 1 + 1 = 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2018,
+        "number": 21,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q052",
+      "marks": "1",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>Among N<sup>3−</sup>, O<sup>2−</sup>, F<sup>−</sup>, Na<sup>+</sup> and Al<sup>3+</sup>, which one has the smallest size?</p>",
+      "steps": [
+        "All five ions are isoelectronic with 10 electrons each, while their atomic numbers increase in the order N (7) &lt; O (8) &lt; F (9) &lt; Na (11) &lt; Al (13).",
+        "Greater nuclear charge pulls the 10-electron cloud closer, so Al<sup>3+</sup> (with the highest $Z = 13$) has the smallest ionic radius."
+      ],
+      "finalAnswer": "<p>Al<sup>3+</sup></p>",
+      "boardTip": "Among isoelectronic ions, the cation with the highest positive charge is always the smallest.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "august",
+        "year": 2018,
+        "number": 22,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q053",
+      "marks": "3",
+      "examTags": [
+        "August 2018"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Give reasons for the following:</p><ul><li>a) ‘O’ has lower ionization enthalpy than N and F.</li><li>b) Cl has higher negative electron gain enthalpy than F.</li></ul>",
+      "steps": [
+        "<strong>a) O vs N:</strong> O (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>) loses one electron from a paired 2p orbital to gain a stable half-filled 2p<sup>3</sup> configuration, whereas N (1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>) already has a stable half-filled 2p subshell; thus Δ<sub>i</sub>H<sub>1</sub>(O) &lt; Δ<sub>i</sub>H<sub>1</sub>(N).",
+        "<strong>a) O vs F:</strong> Moving from O ($Z = 8$) to F ($Z = 9$) across Period 2, nuclear charge increases and atomic size decreases, so F holds its valence electrons more tightly; thus Δ<sub>i</sub>H<sub>1</sub>(O) &lt; Δ<sub>i</sub>H<sub>1</sub>(F).",
+        "<strong>b) Cl vs F:</strong> Chlorine's incoming electron enters the larger 3p subshell with less electron–electron repulsion than in fluorine's compact 2p subshell, making Δ<sub>eg</sub>H of Cl more negative than that of F."
+      ],
+      "finalAnswer": "<p>a) O (2p<sup>4</sup>) has lower Δ<sub>i</sub>H<sub>1</sub> than N because N has a stable half-filled 2p<sup>3</sup> configuration, and lower Δ<sub>i</sub>H<sub>1</sub> than F because F has a smaller size and higher nuclear charge. b) Cl has larger atomic size (3p subshell) and lesser inter-electronic repulsion than F (compact 2p subshell).</p>",
+      "boardTip": "Notice part (a) asks about both N and F: give the half-filled stability reason for N and the atomic size / nuclear charge reason for F.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "august",
+        "year": 2018,
+        "number": 23,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q054",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>‘Chlorine has the most negative electron gain enthalpy’. Justify the statement.</p>",
+      "steps": [
+        "Across a period, halogens (Group 17) have the smallest atomic radii, highest effective nuclear charge, and an ns<sup>2</sup> np<sup>5</sup> configuration needing only one electron to complete a stable octet, giving them the most negative Δ<sub>eg</sub>H values.",
+        "Within Group 17, Δ<sub>eg</sub>H becomes less negative down from Cl to I due to increasing atomic size, while F has a less negative value than Cl because of strong electron–electron repulsion in its compact 2p subshell. Therefore, Cl (3p subshell, low repulsion) has the most negative electron gain enthalpy."
+      ],
+      "finalAnswer": "<p>Halogens readily gain one electron to attain a noble gas octet, and chlorine (larger 3p subshell) avoids the strong inter-electronic repulsion present in fluorine's compact 2p subshell while still having strong nuclear attraction—making Δ<sub>eg</sub>H of Cl the most negative.</p>",
+      "boardTip": "Include both why halogens in general are highest in a period and why Cl beats F in Group 17.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 24,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q055",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Identify the positions of Al (Z = 13) and S (Z = 16) in the periodic table with the help of their electronic configurations. Predict the formula of the compound formed between them.</p>",
+      "steps": [
+        "<strong>Aluminium (<sub>13</sub>Al):</strong> Configuration is [Ne] 3s<sup>2</sup> 3p<sup>1</sup>. Highest principal quantum number $n = 3$ → Period 3; p-block group $= 10 + 2 + 1 = 13$ (valency $= 3$).",
+        "<strong>Sulphur (<sub>16</sub>S):</strong> Configuration is [Ne] 3s<sup>2</sup> 3p<sup>4</sup>. Highest $n = 3$ → Period 3; p-block group $= 10 + 2 + 4 = 16$ (valency $= 8 - 6 = 2$).",
+        "Cross-multiplying valencies (Al<sup>3+</sup> and S<sup>2−</sup>) gives the formula <strong>Al<sub>2</sub>S<sub>3</sub></strong>."
+      ],
+      "finalAnswer": "<p>Al: Period 3, Group 13; S: Period 3, Group 16; Compound formula: <strong>Al<sub>2</sub>S<sub>3</sub></strong>.</p>",
+      "boardTip": "For p-block elements, remember Group number = 10 + number of valence electrons (ns + np).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2019,
+        "number": 25,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q056",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>Give the IUPAC name of the element with Atomic number 117.</p>",
+      "steps": [
+        "Use the IUPAC digit roots for 1, 1, 7: 1 = un, 1 = un, 7 = sept, followed by “-ium”.",
+        "Combining them yields <strong>Ununseptium</strong> with symbol <strong>Uus</strong> (accepted name: Tennessine, Ts)."
+      ],
+      "finalAnswer": "<p>Ununseptium (Uus)</p>",
+      "boardTip": "Check digit 7 carefully: 7 is “sept”, giving Ununseptium (Uus).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "july",
+        "year": 2019,
+        "number": 26,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q057",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>In the modern periodic table elements in a given group have similar chemical properties. Give reason.</p>",
+      "steps": [
+        "Chemical properties of elements depend primarily on the number and arrangement of electrons in their outermost (valence) shell.",
+        "All elements belonging to the same group have the same general valence-shell electronic configuration (same number of valence electrons), so they show similar chemical properties."
+      ],
+      "finalAnswer": "<p>Elements in the same group have the same valence-shell electronic configuration (same number of valence electrons), so they exhibit similar chemical properties.</p>",
+      "boardTip": "Use the key phrase “same valence-shell electronic configuration” or “same number of valence electrons”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "july",
+        "year": 2019,
+        "number": 26,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q058",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Account for the following: The ionic radius of fluoride ion (F<sup>−</sup>) is 136 pm, while the atomic radius of fluorine (F) is only 64 pm.</p>",
+      "steps": [
+        "When neutral F (9 p<sup>+</sup>, 9 e<sup>−</sup>) gains an electron to form F<sup>−</sup> (9 p<sup>+</sup>, 10 e<sup>−</sup>), the nuclear charge remains +9 while the number of electrons increases to 10.",
+        "This increases inter-electronic repulsion and lowers the effective nuclear charge per electron, causing the electron cloud to expand markedly (64 pm → 136 pm)."
+      ],
+      "finalAnswer": "<p>Due to greater inter-electronic repulsion and lower effective nuclear charge per electron in F<sup>−</sup> compared to the neutral F atom.</p>",
+      "boardTip": "Always pair “increased electron–electron repulsion” with “decreased effective nuclear charge” for anion size.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "july",
+        "year": 2019,
+        "number": 27,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q059",
+      "marks": "1",
+      "examTags": [
+        "July 2019"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Account for the following: The second ionization enthalpy of an element is always greater than that of the first ionization enthalpy.</p>",
+      "steps": [
+        "The second ionisation enthalpy corresponds to removing an electron from a unipositive cation M<sup>+</sup>, whereas the first corresponds to removing an electron from a neutral atom M.",
+        "In M<sup>+</sup>, the same nuclear charge holds fewer electrons more tightly (higher effective nuclear charge and smaller size), making it more difficult to remove the second electron."
+      ],
+      "finalAnswer": "<p>It is more difficult to remove an electron from a positively charged ion (M<sup>+</sup>) than from a neutral atom (M) because of greater effective nuclear charge on the remaining electrons.</p>",
+      "boardTip": "Compare M<sup>+</sup> → M<sup>2+</sup> + e<sup>−</sup> with M → M<sup>+</sup> + e<sup>−</sup> in one concise sentence.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "july",
+        "year": 2019,
+        "number": 27,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q060",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>The element that has outer electronic configuration 3d<sup>5</sup> 4s<sup>1</sup> belongs to:</p><ul><li>(a) s-block</li><li>(b) p-block</li><li>(c) d-block</li><li>(d) f-block</li></ul>",
+      "steps": [
+        "The outer configuration 3d<sup>5</sup> 4s<sup>1</sup> corresponds to Chromium ($Z = 24$), where the differentiating (last) electron enters the 3d subshell (penultimate (n − 1)d subshell).",
+        "Elements whose last electron enters a d-subshell belong to the <strong>d-block</strong>."
+      ],
+      "finalAnswer": "<p>(c) d-block</p>",
+      "boardTip": "Do not be misled by the 4s<sup>1</sup> at the end; in Chromium (Z = 24), the 3d subshell is being filled, making it a d-block element.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 28,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q061",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Identify the group and period of an element having atomic number (Z) 25 in the periodic table.</p>",
+      "steps": [
+        "Write the electronic configuration for $Z = 25$ (Manganese, Mn): 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>2</sup> 3p<sup>6</sup> 3d<sup>5</sup> 4s<sup>2</sup>, or [Ar] 3d<sup>5</sup> 4s<sup>2</sup>.",
+        "The highest principal quantum number is $n = 4$ → <strong>Period 4</strong>. Since it is a d-block element, its group number equals the sum of (n − 1)d and ns electrons: $5 + 2 = 7$ → <strong>Group 7</strong>."
+      ],
+      "finalAnswer": "<p>Period 4 and Group 7 (electronic configuration: [Ar] 3d<sup>5</sup> 4s<sup>2</sup>).</p>",
+      "boardTip": "Do not confuse Z = 25 (Mn, [Ar] 3d<sup>5</sup> 4s<sup>2</sup>, Period 4, Group 7) with Z = 24 (Cr, [Ar] 3d<sup>5</sup> 4s<sup>1</sup>, Period 4, Group 6).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 29,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q062",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c03-t09"
+      ],
+      "question": "<p>Predict the formula of the stable binary compound that would be formed by the combination of the following pairs of elements:</p><ul><li>(i) Lithium and oxygen</li><li>(ii) Aluminium and iodine</li></ul>",
+      "steps": [
+        "<strong>(i) Lithium and oxygen:</strong> Li (Group 1) has valency 1 (Li<sup>+</sup>) and O (Group 16) has valency 2 (O<sup>2−</sup>), giving <strong>Li<sub>2</sub>O</strong>.",
+        "<strong>(ii) Aluminium and iodine:</strong> Al (Group 13) has valency 3 (Al<sup>3+</sup>) and I (Group 17) has valency 1 (I<sup>−</sup>), giving <strong>AlI<sub>3</sub></strong>."
+      ],
+      "finalAnswer": "<p>(i) Li<sub>2</sub>O and (ii) AlI<sub>3</sub></p>",
+      "boardTip": "Check charge neutrality in each formula: $2(+1) + (-2) = 0$ for Li<sub>2</sub>O and $+3 + 3(-1) = 0$ for AlI<sub>3</sub>.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 29,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Explain the general periodic trend of first ionization enthalpy along a period and group in the periodic table.</p>",
+      "steps": [
+        "<strong>Along a period (left to right):</strong> First ionisation enthalpy generally increases because atomic size decreases and effective nuclear charge increases while electrons are added to the same shell.",
+        "<strong>Down a group (top to bottom):</strong> First ionisation enthalpy decreases because new shells are added (increasing atomic size) and the shielding effect of inner electrons increases, reducing nuclear pull on the valence electron."
+      ],
+      "finalAnswer": "<p>Along a period, first ionisation enthalpy increases from left to right (due to decreasing atomic size and increasing nuclear charge). Down a group, it decreases (due to increasing atomic size and shielding effect).</p>",
+      "boardTip": "Give both the direction of the trend and the reason for both “period” (1 mark) and “group” (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2020,
+        "number": 30,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q064",
+      "marks": "1",
+      "examTags": [
+        "September 2020"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Which one of the following has the highest ionisation enthalpy?</p><ul><li>(a) P</li><li>(b) S</li><li>(c) Cl</li><li>(d) F</li></ul>",
+      "steps": [
+        "P, S, and Cl belong to Period 3 (where Δ<sub>i</sub>H<sub>1</sub>: Cl 1251 &gt; P 1012 &gt; S 1000 kJ mol<sup>−1</sup>), while F belongs to Period 2, Group 17.",
+        "Since F is much smaller in size than Cl (Period 2 vs Period 3), F holds its valence electrons much more tightly (1681 kJ mol<sup>−1</sup>), giving it the highest ionisation enthalpy among the four."
+      ],
+      "finalAnswer": "<p>(d) F</p>",
+      "boardTip": "Remember that ionisation enthalpy increases across a period and decreases down a group—so top-right F beats Period 3 Cl.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2020,
+        "number": 31,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q065",
+      "marks": "2",
+      "examTags": [
+        "September 2020"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Atomic radius is the distance between the centre of the nucleus to the outer most shell of the atom. Explain the variation of atomic radius along groups and periods in modern periodic table.</p>",
+      "steps": [
+        "<strong>Down a group:</strong> Atomic radius increases because a new principal shell is added at each step and inner-shell shielding increases, outweighing the nuclear charge increase.",
+        "<strong>Along a period (left to right):</strong> Atomic radius decreases because electrons enter the same valence shell while the nuclear charge increases step by step, pulling the electron cloud closer."
+      ],
+      "finalAnswer": "<p>Down a group, atomic radius increases due to increase in number of shells and shielding effect. Along a period, atomic radius decreases due to increasing nuclear charge with the same number of shells.</p>",
+      "boardTip": "Divide into clear “Along a period” and “Down a group” points for 1 + 1 = 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2020,
+        "number": 32,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q066",
+      "marks": "2",
+      "examTags": [
+        "September 2020"
+      ],
+      "topicIds": [
+        "c03-t10"
+      ],
+      "question": "<p>(a) Complete the reactions:</p><p class=\"rxn\">(i) Na<sub>2</sub>O + H<sub>2</sub>O <span class=\"rxn-arrow\">⟶</span> ………</p><p class=\"rxn\">(ii) Cl<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>O <span class=\"rxn-arrow\">⟶</span> ………</p><p>(b) Identify the nature of the above oxides by examining the products of the above reactions.</p>",
+      "steps": [
+        "<strong>(a)</strong> Sodium oxide reacts with water to form sodium hydroxide (a strong base): Na<sub>2</sub>O + H<sub>2</sub>O → 2 NaOH. Dichlorine heptoxide reacts with water to form perchloric acid (a strong acid): Cl<sub>2</sub>O<sub>7</sub> + H<sub>2</sub>O → 2 HClO<sub>4</sub>.",
+        "<strong>(b)</strong> Since Na<sub>2</sub>O yields the strong base NaOH, <strong>Na<sub>2</sub>O is a basic oxide</strong>; since Cl<sub>2</sub>O<sub>7</sub> yields the strong acid HClO<sub>4</sub>, <strong>Cl<sub>2</sub>O<sub>7</sub> is an acidic oxide</strong>."
+      ],
+      "finalAnswer": "<p>(a) (i) 2 NaOH, (ii) 2 HClO<sub>4</sub>. (b) Na<sub>2</sub>O is a basic oxide and Cl<sub>2</sub>O<sub>7</sub> is an acidic oxide.</p>",
+      "boardTip": "Balance the equations (2 NaOH and 2 HClO<sub>4</sub>) cleanly even if the marking scheme accepts just the product formulas.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "september",
+        "year": 2020,
+        "number": 33,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q067",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Account for the following: Atomic radius increases from top to bottom in a group.</p>",
+      "steps": [
+        "Moving down a group adds a new principal energy shell at every period.",
+        "The increased number of shells and the stronger shielding (screening) effect of inner electrons pull the valence shell farther out, increasing atomic radius."
+      ],
+      "finalAnswer": "<p>Atomic radius increases from top to bottom in a group due to the increase in the number of shells and the shielding (screening) effect of inner electrons.</p>",
+      "boardTip": "Keep both keywords: “number of shells” and “screening/shielding effect”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 34,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q068",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Account for the following: Electron gain enthalpy of F is lower than that of Cl.</p>",
+      "steps": [
+        "When an electron is added to fluorine (F), it enters the small, compact 2p subshell (2<sup>nd</sup> shell), where inter-electronic repulsion from existing electrons is high.",
+        "When an electron is added to chlorine (Cl), it enters the larger 3p subshell (3<sup>rd</sup> shell), where electronic repulsion is much lower; hence Cl accepts an electron more readily and has a more negative Δ<sub>eg</sub>H than F."
+      ],
+      "finalAnswer": "<p>Due to the small size and compact 2p subshell of fluorine, the incoming electron faces greater inter-electronic repulsion than in chlorine's larger 3p subshell, making Δ<sub>eg</sub>H of F less negative than that of Cl.</p>",
+      "boardTip": "Make sure to say “less negative” (smaller magnitude of energy released), since both values are negative.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 34,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q069",
+      "marks": "1",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Depending upon the type of atomic orbital being filled with electrons, the elements are classified into four blocks. Name these four blocks of elements.</p>",
+      "steps": [
+        "Elements are grouped according to the subshell (s, p, d, or f) receiving the last (differentiating) electron.",
+        "The four blocks are the <strong>s-block</strong>, <strong>p-block</strong>, <strong>d-block</strong>, and <strong>f-block</strong>."
+      ],
+      "finalAnswer": "<p>s-block, p-block, d-block, and f-block.</p>",
+      "boardTip": "Simply list all four block names clearly for 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 35,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q070",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>State the modern periodic law of elements.</p>",
+      "steps": [
+        "In the modern periodic table, elements are arranged in order of increasing atomic number ($Z$) rather than atomic weight.",
+        "The modern periodic law states that the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>The modern periodic law states that the physical and chemical properties of elements are periodic functions of their atomic numbers.</p>",
+      "boardTip": "Notice the question carries 2 marks here—stating both “physical and chemical properties” and mentioning the basis (atomic number $Z$) keeps the answer complete.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2021,
+        "number": 35,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q071",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>State modern periodic law.</p>",
+      "steps": [
+        "Atomic number ($Z$), rather than atomic mass, determines the electronic configuration and periodicity of elements.",
+        "Modern periodic law states that the properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>The physical and chemical properties of elements are periodic functions of their atomic numbers.</p>",
+      "boardTip": "A single accurate sentence earns the full 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2021,
+        "number": 36,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q072",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Give any two properties of transition elements.</p>",
+      "steps": [
+        "Transition elements (d-block metals) possess incomplete (n − 1)d orbitals in their ground state or common oxidation states.",
+        "Any two characteristic properties: (1) they show variable oxidation states, and (2) they mostly form coloured ions/compounds (many are also paramagnetic and act as catalysts)."
+      ],
+      "finalAnswer": "<p>(i) They show variable oxidation states. (ii) They form coloured compounds/ions (and mostly show paramagnetism and catalytic activity).</p>",
+      "boardTip": "Stick to two clear, unmistakable d-block properties (1 mark each).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2021,
+        "number": 36,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q073",
+      "marks": "1",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Define electron gain enthalpy.</p>",
+      "steps": [
+        "Consider the process X(g) + e<sup>−</sup> → X<sup>−</sup>(g).",
+        "Electron gain enthalpy is the enthalpy change (heat change) that takes place when an electron is added to the outermost shell of a neutral isolated gaseous atom."
+      ],
+      "finalAnswer": "<p>It is the enthalpy change when an electron is added to the outermost shell of an isolated gaseous atom to form a gaseous monovalent anion.</p>",
+      "boardTip": "Always include “isolated gaseous atom”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2021,
+        "number": 37,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q074",
+      "marks": "2",
+      "examTags": [
+        "December 2021"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Electron gain enthalpy of chlorine is more negative than that of fluorine. Explain.</p>",
+      "steps": [
+        "In fluorine (Period 2), the added electron enters the relatively small, compact 2p subshell, experiencing strong inter-electronic repulsion from the electrons already crowded there.",
+        "In chlorine (Period 3), the added electron enters the larger 3p subshell where electronic repulsion is lower, so more energy is released when Cl gains an electron."
+      ],
+      "finalAnswer": "<p>Because fluorine has a small, compact 2p subshell with high electron–electron repulsion, whereas chlorine has a larger 3p subshell with lesser repulsion; hence Δ<sub>eg</sub>H of chlorine is more negative than that of fluorine.</p>",
+      "boardTip": "Explicitly name 2p (for F) and 3p (for Cl) for full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "december",
+        "year": 2021,
+        "number": 37,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q075",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Which of the following represents the general outer electronic configuration of group 15 elements?</p><ul><li>(A) ns<sup>2</sup></li><li>(B) ns<sup>2</sup>np<sup>3</sup></li><li>(C) ns<sup>2</sup>np<sup>4</sup></li><li>(D) ns<sup>2</sup>np<sup>6</sup></li></ul>",
+      "steps": [
+        "Group 15 (the nitrogen family, p-block) has $15 - 10 = 5$ valence electrons.",
+        "Filling ns first and then np gives 2 electrons in ns and 3 electrons in np: <strong>ns<sup>2</sup>np<sup>3</sup></strong>."
+      ],
+      "finalAnswer": "<p>(B) ns<sup>2</sup>np<sup>3</sup></p>",
+      "boardTip": "Group number minus 10 gives total valence electrons for Groups 13–18 ($15 - 10 = 5$ → ns<sup>2</sup> np<sup>3</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 38,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q076",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Explain the variation of the atomic radii of elements as we move from top to bottom in a group in the periodic table. Give reason.</p>",
+      "steps": [
+        "From top to bottom in a group, atomic radius increases regularly.",
+        "This happens because a new electron shell (principal energy level) is added at each successive period and the shielding effect of inner electrons increases, which outweighs the increase in nuclear charge."
+      ],
+      "finalAnswer": "<p>Atomic radius increases from top to bottom in a group due to the increase in the number of electron shells and the shielding effect of inner electrons.</p>",
+      "boardTip": "State the trend (1 mark) and the two-part reason: more shells + shielding effect (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 38,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>Define electronegativity.</p>",
+      "steps": [
+        "Electronegativity describes how strongly an atom pulls shared bonding electrons toward itself inside a molecule.",
+        "It is defined as the qualitative measure of the ability of an atom in a chemical compound to attract shared electrons to itself."
+      ],
+      "finalAnswer": "<p>Electronegativity is the tendency (ability) of an atom in a molecule to attract the shared pair of electrons towards itself.</p>",
+      "boardTip": "Unlike electron gain enthalpy (isolated gaseous atom), electronegativity applies to an atom in a bonded molecule.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 39,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q078",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>Name any one scale to express the electronegativity of elements.</p>",
+      "steps": [
+        "Quantitative scales of electronegativity include the Pauling scale, Mulliken–Jaffe scale, and Allred–Rochow scale.",
+        "The standard scale taught in +1 Chemistry is the <strong>Pauling scale</strong>."
+      ],
+      "finalAnswer": "<p>Pauling scale</p>",
+      "boardTip": "Only one scale name is needed (Pauling scale is the most familiar).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 39,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>Which is the most electronegative element in the periodic table?</p>",
+      "steps": [
+        "Electronegativity increases across a period and decreases down a group, peaking at the top right (excluding noble gases).",
+        "<strong>Fluorine (F)</strong> has the highest electronegativity (4.0 on the Pauling scale)."
+      ],
+      "finalAnswer": "<p>Fluorine (F)</p>",
+      "boardTip": "Write both the name and symbol: Fluorine (F).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2022,
+        "number": 39,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q080",
+      "marks": "1",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>State modern periodic law.</p>",
+      "steps": [
+        "Modern periodic classification orders elements by increasing atomic number ($Z$).",
+        "It states that the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>The physical and chemical properties of elements are the periodic functions of their atomic numbers.</p>",
+      "boardTip": "Keep “atomic numbers” exact—never write atomic weights.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 40,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q081",
+      "marks": "1",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>The most electronegative element is …………………</p>",
+      "steps": [
+        "Among non-noble-gas elements, electronegativity reaches its maximum in Period 2, Group 17.",
+        "Therefore, the most electronegative element is <strong>Fluorine (F)</strong>."
+      ],
+      "finalAnswer": "<p>Fluorine (F)</p>",
+      "boardTip": "Quick 1-mark fill-in-the-blank: Fluorine (F).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 40,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q082",
+      "marks": "1",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>Name a species that will be isoelectronic with Ne atom.</p><ul><li>(a) F<sup>−</sup></li><li>(b) Ar</li><li>(c) O<sup>2−</sup></li><li>(d) Na</li></ul>",
+      "steps": [
+        "A neutral Neon (Ne) atom has $Z = 10$, i.e., 10 electrons.",
+        "Count electrons in each option: (a) F<sup>−</sup> = 9 + 1 = 10 e<sup>−</sup>, (b) Ar = 18 e<sup>−</sup>, (c) O<sup>2−</sup> = 8 + 2 = 10 e<sup>−</sup>, (d) Na = 11 e<sup>−</sup>. Both F<sup>−</sup> and O<sup>2−</sup> are isoelectronic with Ne."
+      ],
+      "finalAnswer": "<p>(a) F<sup>−</sup> and (c) O<sup>2−</sup> (both have 10 electrons, the same as Ne).</p>",
+      "boardTip": "Notice that two of the given choices—(a) F<sup>−</sup> and (c) O<sup>2−</sup>—are valid answers; naming either or both is helpful.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 40,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q083",
+      "marks": "1½",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Account for the following: Atomic radius decreases from left to right in a period.</p>",
+      "steps": [
+        "Across a period from left to right, each added electron enters the same valence shell, so the number of shells stays constant.",
+        "Meanwhile, nuclear charge increases by $+1$ per element, raising the effective nuclear charge and pulling the valence electrons closer to the nucleus."
+      ],
+      "finalAnswer": "<p>Across a period, the number of shells remains constant while nuclear charge increases step by step, pulling the valence electrons closer to the nucleus and decreasing atomic radius.</p>",
+      "boardTip": "For 1½ marks, clearly explain both why shells stay constant and how increasing nuclear charge contracts the radius.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 41,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q084",
+      "marks": "1½",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Account for the following: Electron gain enthalpy of fluorine is less negative than that of chlorine.</p>",
+      "steps": [
+        "Fluorine has a very small atomic size, so the incoming electron enters the compact 2p subshell and experiences strong inter-electronic repulsion from existing electrons.",
+        "In chlorine, the incoming electron enters the larger 3p subshell where electrons are farther apart and repulsion is much lower, making Δ<sub>eg</sub>H of Cl more negative than that of F."
+      ],
+      "finalAnswer": "<p>Because fluorine's compact 2p subshell causes stronger electron–electron repulsion on the incoming electron than chlorine's larger 3p subshell, the electron gain enthalpy of F is less negative than that of Cl.</p>",
+      "boardTip": "Contrast the compact 2p subshell of F (higher repulsion) with the larger 3p subshell of Cl (lower repulsion).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2022,
+        "number": 41,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q085",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>The IUPAC name of an element with atomic number 104 is _____.</p>",
+      "steps": [
+        "Apply the IUPAC roots for 1, 0, 4: 1 = un, 0 = nil, 4 = quad, plus “-ium”.",
+        "This yields <strong>Unnilquadium</strong> (symbol <strong>Unq</strong>; official name Rutherfordium, Rf)."
+      ],
+      "finalAnswer": "<p>Unnilquadium (or Rutherfordium)</p>",
+      "boardTip": "Always prefer the systematic IUPAC name (Unnilquadium) for Z &gt; 100 questions, and mention Rutherfordium as an alternative.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 42,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q086",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t05"
+      ],
+      "question": "<p>Which among the following is isoelectronic with O<sup>2−</sup>?</p><ul><li>(a) Na</li><li>(b) Ca<sup>2+</sup></li><li>(c) F<sup>−</sup></li><li>(d) Mg</li></ul>",
+      "steps": [
+        "O<sup>2−</sup> has $8 + 2 = 10$ electrons.",
+        "Count electrons in the options: (a) Na = 11 e<sup>−</sup>, (b) Ca<sup>2+</sup> = 20 − 2 = 18 e<sup>−</sup>, (c) F<sup>−</sup> = 9 + 1 = 10 e<sup>−</sup>, (d) Mg = 12 e<sup>−</sup>. Thus (c) F<sup>−</sup> is isoelectronic with O<sup>2−</sup>."
+      ],
+      "finalAnswer": "<p>(c) F<sup>−</sup></p>",
+      "boardTip": "Always check neutral atoms vs ions: neutral Na (11) and Mg (12) are not isoelectronic with O<sup>2−</sup> (10).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 43,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q087",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t01"
+      ],
+      "question": "<p>State modern periodic law.</p>",
+      "steps": [
+        "In the modern periodic table, elements are arranged by atomic number ($Z$).",
+        "Modern periodic law states that the physical and chemical properties of elements are periodic functions of their atomic numbers."
+      ],
+      "finalAnswer": "<p>The modern periodic law states that the physical and chemical properties of elements are the periodic functions of their atomic numbers.</p>",
+      "boardTip": "State the law verbatim for full 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 44,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q088",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>How does atomic radius vary down a group?</p>",
+      "steps": [
+        "Moving down a group adds a new principal shell at each step.",
+        "Consequently, atomic radius <strong>increases</strong> from top to bottom in a group."
+      ],
+      "finalAnswer": "<p>Down a group, atomic radius increases.</p>",
+      "boardTip": "Briefly adding “(due to increase in number of shells and shielding effect)” is good practice even when only the variation is asked.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 44,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q089",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>What is ionization enthalpy?</p>",
+      "steps": [
+        "Ionisation enthalpy corresponds to the process X(g) → X<sup>+</sup>(g) + e<sup>−</sup>.",
+        "It is the minimum energy required to remove the most loosely bound electron from an isolated gaseous atom in its ground state to convert it into a gaseous unipositive ion."
+      ],
+      "finalAnswer": "<p>Ionisation enthalpy is the energy required to remove an electron from the outermost shell of an isolated gaseous atom to form a gaseous unipositive ion.</p>",
+      "boardTip": "Include “isolated gaseous atom” so the definition is chemically exact.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 45,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q090",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>First ionization enthalpy of Nitrogen is greater than that of Oxygen. Why?</p>",
+      "steps": [
+        "Nitrogen has electronic configuration 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>, while oxygen has 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>.",
+        "Nitrogen possesses an extra-stable, exactly half-filled 2p subshell (2p<sup>3</sup>), so removing an electron from N requires more energy than from O."
+      ],
+      "finalAnswer": "<p>Because nitrogen has a stable half-filled 2p<sup>3</sup> electronic configuration, whereas oxygen (2p<sup>4</sup>) attains a half-filled 2p<sup>3</sup> configuration upon losing one electron.</p>",
+      "boardTip": "Writing 2p<sup>3</sup> vs 2p<sup>4</sup> makes this 1-mark answer instant to grade.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 45,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q091",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Give reason for the following: Na<sup>+</sup> is smaller in size than Na atom.</p>",
+      "steps": [
+        "Neutral <sub>11</sub>Na has configuration 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> 3s<sup>1</sup> (3 shells), whereas Na<sup>+</sup> has 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>6</sup> (2 shells).",
+        "Loss of the 3s<sup>1</sup> electron removes the outermost shell and increases the effective nuclear charge on the remaining 10 electrons, shrinking Na<sup>+</sup>."
+      ],
+      "finalAnswer": "<p>Na<sup>+</sup> is smaller than Na due to the greater effective nuclear charge and loss of the outermost (3s) shell.</p>",
+      "boardTip": "Mentioning both higher effective nuclear charge and loss of the 3<sup>rd</sup> shell makes the answer thorough.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 46,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q092",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t09"
+      ],
+      "question": "<p>Give reason for the following: P forms PCl<sub>5</sub> while N cannot form NCl<sub>5</sub>.</p>",
+      "steps": [
+        "Nitrogen ($n = 2$) has only 2s and 2p orbitals (maximum covalency 4) and no d-orbitals.",
+        "Phosphorus ($n = 3$) has vacant 3d orbitals, enabling it to expand its covalency to 5 and form PCl<sub>5</sub>."
+      ],
+      "finalAnswer": "<p>Because of the absence of vacant d-orbitals in nitrogen (whereas phosphorus has vacant 3d orbitals).</p>",
+      "boardTip": "Keep the keyword “vacant d-orbitals” upfront.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 46,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q093",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Give reason for the following: The electron gain enthalpy of Cl is more negative than that of F.</p>",
+      "steps": [
+        "In fluorine, the incoming electron enters the compact 2p subshell and experiences strong inter-electronic repulsion.",
+        "In chlorine, the incoming electron enters the larger 3p subshell where inter-electronic repulsion is smaller, so Cl releases more energy on gaining an electron."
+      ],
+      "finalAnswer": "<p>Due to chlorine's larger size (3p subshell) and lesser electron–electron repulsion compared to fluorine's compact 2p subshell.</p>",
+      "boardTip": "Contrast compact 2p (F) vs larger 3p (Cl) concisely.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2023,
+        "number": 46,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q094",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>The IUPAC name of an element with atomic number 109 is _____.</p>",
+      "steps": [
+        "Map the digits 1, 0, 9 to IUPAC roots: 1 = un, 0 = nil, 9 = enn, followed by “-ium”.",
+        "Combining them gives <strong>Unnilennium</strong> (symbol <strong>Une</strong>; official name Meitnerium, Mt)."
+      ],
+      "finalAnswer": "<p>Unnilennium (or Meitnerium)</p>",
+      "boardTip": "Watch the double ‘n’ in Unnilennium.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2023,
+        "number": 47,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q095",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Electron gain enthalpy is an important periodic property. Define electron gain enthalpy.</p>",
+      "steps": [
+        "Electron gain enthalpy refers to X(g) + e<sup>−</sup> → X<sup>−</sup>(g).",
+        "It is the enthalpy change (heat change) accompanying the addition of an electron to the outermost shell of an isolated gaseous atom."
+      ],
+      "finalAnswer": "<p>It is the enthalpy change when an electron is added to the outermost shell of an isolated gaseous atom.</p>",
+      "boardTip": "Don't forget “isolated gaseous atom”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2023,
+        "number": 48,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q096",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Why is the electron gain enthalpy of Fluorine less negative than that of Chlorine?</p>",
+      "steps": [
+        "Fluorine is very small, so an added electron enters the compact 2p subshell and suffers strong repulsion from existing electrons.",
+        "Chlorine's larger 3p subshell distributes electrons over a greater volume with lower repulsion, so Cl has a more negative Δ<sub>eg</sub>H than F."
+      ],
+      "finalAnswer": "<p>Due to the small size of fluorine (compact 2p subshell), the added electron suffers greater inter-electronic repulsion than in chlorine's larger 3p subshell.</p>",
+      "boardTip": "State 2p (for F) and 3p (for Cl) clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2023,
+        "number": 48,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q097",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>What is ionization enthalpy?</p>",
+      "steps": [
+        "It measures the energy needed for X(g) → X<sup>+</sup>(g) + e<sup>−</sup>.",
+        "It is the energy required to remove an electron from the outermost shell of an isolated gaseous atom to form a gaseous unipositive ion."
+      ],
+      "finalAnswer": "<p>It is the energy required to remove an electron from the outermost shell of an isolated gaseous atom to convert it into a gaseous unipositive ion.</p>",
+      "boardTip": "Always mention “isolated gaseous atom”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2023,
+        "number": 49,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q098",
+      "marks": "1",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>First ionization enthalpy of Boron is less than that of Beryllium. Why?</p>",
+      "steps": [
+        "Write configurations: <sub>4</sub>Be is 1s<sup>2</sup> 2s<sup>2</sup> and <sub>5</sub>B is 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>1</sup>.",
+        "A 2s electron in Be penetrates closer to the nucleus (and comes from a stable filled 2s<sup>2</sup> subshell) than a 2p electron in B, which is better shielded by the 2s<sup>2</sup> core and leaves a stable filled 2s<sup>2</sup> subshell on removal; hence Δ<sub>i</sub>H<sub>1</sub>(B) &lt; Δ<sub>i</sub>H<sub>1</sub>(Be)."
+      ],
+      "finalAnswer": "<p>Because 2s electrons penetrate closer to the nucleus (and Be has a stable filled 2s<sup>2</sup> configuration) than the 2p<sup>1</sup> electron of boron, and removing one electron from B leaves a stable filled 2s<sup>2</sup> configuration.</p>",
+      "boardTip": "Mentioning greater penetration of 2s vs 2p (or filled 2s<sup>2</sup> stability) directly answers the question.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2023,
+        "number": 49,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q099",
+      "marks": "3",
+      "examTags": [
+        "October 2023"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>A cation is smaller than corresponding neutral atom, while anion is larger. Give reason.</p>",
+      "steps": [
+        "A cation is formed by losing one or more valence electrons while the nuclear charge stays unchanged.",
+        "Therefore, a cation has greater effective nuclear charge per electron (and often loses its outermost shell), pulling the remaining electrons closer to the nucleus and decreasing size.",
+        "An anion is formed by gaining one or more electrons while nuclear charge stays unchanged; this increases inter-electronic repulsion and lowers the effective nuclear charge per electron, enlarging the electron cloud."
+      ],
+      "finalAnswer": "<p>A cation is smaller than its parent atom due to greater effective nuclear charge (and often loss of a shell), whereas an anion is larger due to increased electron–electron repulsion and decreased effective nuclear charge.</p>",
+      "boardTip": "For 3 marks, include a short concrete example like Na<sup>+</sup> &lt; Na and F<sup>−</sup> &gt; F alongside the two explanations.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "october",
+        "year": 2023,
+        "number": 50,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q100",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>The element with outer electronic configuration 3s<sup>2</sup> 3p<sup>3</sup> belongs to which block of the periodic table?</p>",
+      "steps": [
+        "Look at the subshell receiving the last electron in 3s<sup>2</sup> 3p<sup>3</sup> (Phosphorus, $Z = 15$): the differentiating electron enters the 3p subshell.",
+        "Elements whose last electron enters a p-subshell belong to the <strong>p-block</strong>."
+      ],
+      "finalAnswer": "<p>p-block</p>",
+      "boardTip": "Look at the last subshell written in standard order (3p)—that directly gives the block.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 51,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q101",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c03-t02"
+      ],
+      "question": "<p>Write the IUPAC name of the element with atomic number 105.</p>",
+      "steps": [
+        "Map the digits 1, 0, 5 to IUPAC roots: 1 = un, 0 = nil, 5 = pent, followed by “-ium”.",
+        "Combining them gives <strong>Unnilpentium</strong> (symbol <strong>Unp</strong>; official name Dubnium, Db)."
+      ],
+      "finalAnswer": "<p>Unnilpentium (or Dubnium)</p>",
+      "boardTip": "Digit 5 is “pent”, giving Unnilpentium (Unp).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 52,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q102",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c03-t08"
+      ],
+      "question": "<p>Define electronegativity.</p>",
+      "steps": [
+        "Electronegativity describes the relative electron-attracting power of a bonded atom.",
+        "It is defined as the ability of an atom in a molecule to attract the shared pair of electrons towards itself."
+      ],
+      "finalAnswer": "<p>Electronegativity is the ability of an atom in a molecule to attract the shared pair of electrons towards itself.</p>",
+      "boardTip": "Keep “in a molecule” and “shared pair of electrons” in your definition.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 52,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q103",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Chlorine atom has higher electron gain enthalpy than fluorine atom. Why?</p>",
+      "steps": [
+        "In fluorine, the added electron enters the compact 2p subshell and experiences strong inter-electronic repulsion.",
+        "In chlorine, the added electron enters the larger 3p subshell where electron–electron repulsion is much smaller, releasing more energy."
+      ],
+      "finalAnswer": "<p>Due to the larger size (3p subshell) and lesser inter-electronic repulsion in chlorine compared to the compact 2p subshell of fluorine.</p>",
+      "boardTip": "Even for 1 mark, mention both 2p (F) and 3p (Cl) repulsion.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 52,
+        "part": "iii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q104",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Write the general outer electronic configuration of transition metals.</p>",
+      "steps": [
+        "Transition metals (d-block) fill the penultimate (n − 1)d subshell alongside the outermost ns subshell.",
+        "Their general outer electronic configuration is (n − 1)d<sup>1–10</sup> ns<sup>0–2</sup>."
+      ],
+      "finalAnswer": "<p>(n − 1)d<sup>1–10</sup> ns<sup>0–2</sup></p>",
+      "boardTip": "Include 0 in ns<sup>0–2</sup> to account for Pd (4d<sup>10</sup> 5s<sup>0</sup>).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 53,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q105",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "c03-t03"
+      ],
+      "question": "<p>Mention two properties of transition metals.</p>",
+      "steps": [
+        "Transition metals have partially filled (n − 1)d orbitals, which gives rise to distinctive metallic and coordination behaviour.",
+        "Two characteristic properties are: (1) they exhibit variable oxidation states, and (2) they form coloured ions/compounds (many are also paramagnetic and act as catalysts)."
+      ],
+      "finalAnswer": "<p>(1) They show variable oxidation states and valencies. (2) They form coloured compounds/ions (and most are paramagnetic and show catalytic activity).</p>",
+      "boardTip": "Write two distinct, clearly numbered properties for 1 + 1 = 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2024,
+        "number": 53,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q106",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c03-t07"
+      ],
+      "question": "<p>Which of the following element will gain one electron more readily?</p><ul><li>(A) S(g)</li><li>(B) Na(g)</li><li>(C) O(g)</li><li>(D) Cl(g)</li></ul>",
+      "steps": [
+        "An element gains an electron more readily when its electron gain enthalpy is more negative.",
+        "Comparing the four atoms: Cl (halogen, 3s<sup>2</sup> 3p<sup>5</sup>) has the most negative electron gain enthalpy (−349 kJ mol<sup>−1</sup> vs S −200, O −141, Na −53 kJ mol<sup>−1</sup>), so Cl(g) gains an electron most readily."
+      ],
+      "finalAnswer": "<p>(D) Cl(g)</p>",
+      "boardTip": "Remember that Cl has the most negative electron gain enthalpy of all elements in the periodic table.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 54,
+        "part": "",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q107",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Define covalent radius.</p>",
+      "steps": [
+        "For a homonuclear diatomic molecule (e.g., Cl<sub>2</sub>), the internuclear distance equals the bond length between the two covalently bonded nuclei.",
+        "Covalent radius is defined as one-half of the internuclear distance between two covalently bonded atoms of the same element in a molecule."
+      ],
+      "finalAnswer": "<p>Covalent radius is one-half of the internuclear distance between two covalently bonded atoms in a molecule.</p>",
+      "boardTip": "Include “one-half of the internuclear distance” and “covalently bonded atoms”.",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 55,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q108",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c03-t04"
+      ],
+      "question": "<p>Explain why cations are smaller and anions are larger in radii than their parent atom.</p>",
+      "steps": [
+        "<strong>Cations:</strong> Formed by electron loss while nuclear charge stays the same, giving greater effective nuclear charge per electron (and often loss of the valence shell), pulling electrons closer to the nucleus.",
+        "<strong>Anions:</strong> Formed by electron gain while nuclear charge stays the same, increasing inter-electronic repulsion and decreasing effective nuclear charge per electron, causing the electron cloud to expand."
+      ],
+      "finalAnswer": "<p>Cations are smaller than their parent atom due to greater effective nuclear charge; anions are larger due to greater inter-electronic repulsion and lesser effective nuclear charge.</p>",
+      "boardTip": "Give one complete sentence for cations (1 mark) and one for anions (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 55,
+        "part": "ii",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q109",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Analyse the graph given below and answer the following question: Identify the elements showing deviation in ionisation enthalpy from the general trend.</p>",
+      "steps": [
+        "Follow the curve from Li (520) to Ne (2080): while Δ<sub>i</sub>H generally increases across Period 2, the graph dips twice instead of rising monotonically.",
+        "The two dips occur at <strong>B</strong> (801 &lt; Be 899 kJ mol<sup>−1</sup>) and <strong>O</strong> (1314 &lt; N 1402 kJ mol<sup>−1</sup>)."
+      ],
+      "finalAnswer": "<p>Boron (B) and Oxygen (O)</p>",
+      "boardTip": "Read the dips carefully from the graph: the elements whose values drop below the preceding element are B and O.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q056-f1.png",
+          "placement": "question",
+          "alt": "Graph of first ionisation enthalpy (ΔiH in kJ mol⁻¹) versus atomic number (Z) for second-period elements Li (520), Be (899), B (801), C (1086), N (1402), O (1314), F (1681), Ne (2080), showing anomalous dips at B and O.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 56,
+        "part": "i",
+        "page": 5,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "c03-q110",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "c03-t06"
+      ],
+      "question": "<p>Analyse the graph given below and answer the following question: Explain the reason for deviation in each case.</p>",
+      "steps": [
+        "<strong>Boron (B):</strong> <sub>5</sub>B has configuration 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>1</sup>, while <sub>4</sub>Be is 1s<sup>2</sup> 2s<sup>2</sup>. Removing a 2p<sup>1</sup> electron from B requires less energy than removing a more penetrating 2s electron from Be's stable, completely filled 2s<sup>2</sup> subshell (and leaves B<sup>+</sup> with a stable 2s<sup>2</sup> configuration).",
+        "<strong>Oxygen (O):</strong> <sub>8</sub>O has configuration 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>4</sup>, while <sub>7</sub>N is 1s<sup>2</sup> 2s<sup>2</sup> 2p<sup>3</sup>. Removing one electron from O relieves pairing repulsion in 2p and gives a stable half-filled 2p<sup>3</sup> configuration, requiring less energy than breaking N's stable half-filled 2p<sup>3</sup> subshell."
+      ],
+      "finalAnswer": "<p>B (2s<sup>2</sup> 2p<sup>1</sup>) has lower Δ<sub>i</sub>H<sub>1</sub> than Be (2s<sup>2</sup>) because removing its less-penetrating 2p electron leaves a stable completely filled 2s<sup>2</sup> configuration. O (2p<sup>4</sup>) has lower Δ<sub>i</sub>H<sub>1</sub> than N (2p<sup>3</sup>) because removing one paired 2p electron gives a stable half-filled 2p<sup>3</sup> configuration.</p>",
+      "boardTip": "Write the valence configurations (2s<sup>2</sup> vs 2p<sup>1</sup>, and 2p<sup>3</sup> vs 2p<sup>4</sup>) explicitly—examiners award marks for showing the half-filled/filled subshells.",
+      "figures": [
+        {
+          "src": "assets/figures-chem/c03-q056-f1.png",
+          "placement": "question",
+          "alt": "Graph of first ionisation enthalpy (ΔiH in kJ mol⁻¹) versus atomic number (Z) for second-period elements Li (520), Be (899), B (801), C (1086), N (1402), O (1314), F (1681), Ne (2080), showing anomalous dips at B and O.",
+          "caption": "Source: HSSLive (Anil Kumar K L)"
+        }
+      ],
+      "source": {
+        "chapter": 3,
+        "kind": "march",
+        "year": 2025,
+        "number": 56,
+        "part": "ii",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "number": 13,
+  "title": "Oscillations",
+  "blurb": "SHM velocity and acceleration, the simple pendulum and seconds pendulum, the energy graph, and a standard SHM numerical — grouped topic by topic, with two to four questions on each repeated topic.",
+  "questions": [
+    {
+      "id": "ch13-q01",
+      "marks": "2+2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch13-t02"
+      ],
+      "question": "<p>The displacement of a particle in simple harmonic motion is $x(t) = A\\cos(\\omega t + \\phi)$. Derive expressions for its velocity and acceleration.</p>",
+      "steps": [
+        "Velocity is the time derivative of displacement: $v = \\frac{dx}{dt}$.",
+        "Differentiating $x = A\\cos(\\omega t + \\phi)$: $v = -A\\omega\\sin(\\omega t + \\phi)$.",
+        "Acceleration is the time derivative of velocity: $a = \\frac{dv}{dt}$.",
+        "Differentiating again: $a = -A\\omega^2\\cos(\\omega t + \\phi)$.",
+        "Since $x = A\\cos(\\omega t + \\phi)$, this is $a = -\\omega^2 x$. The acceleration is opposite to the displacement, which is the defining condition for SHM.",
+        "The maximum speed is $A\\omega$ and the maximum acceleration is $A\\omega^2$."
+      ],
+      "finalAnswer": "<p>$$v = -A\\omega\\sin(\\omega t + \\phi), \\qquad a = -\\omega^2 x$$</p>",
+      "boardTip": "Differentiate twice and then substitute x back to get a = −ω²x. The minus sign and the SHM condition are the marked points, not just the two derivatives.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "march",
+        "year": 2025,
+        "number": 1,
+        "part": "",
+        "page": 51,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 1,
+        "page": 51
+      }
+    },
+    {
+      "id": "ch13-q05",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch13-t02"
+      ],
+      "question": "<p>The condition for simple harmonic motion is ______.</p>",
+      "steps": [
+        "A motion is simple harmonic if the acceleration is directly proportional to the displacement from the mean position.",
+        "The acceleration must be directed towards the mean position, i.e. opposite to the displacement.",
+        "In symbols, $a = -\\omega^2 x$ or $F = -kx$."
+      ],
+      "finalAnswer": "<p>$a \\propto -x$: acceleration is proportional to displacement and directed towards the mean position.</p>",
+      "boardTip": "Both parts are required: proportional to displacement and directed towards the mean position. The minus sign carries the second part.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "march",
+        "year": 2024,
+        "number": 2,
+        "part": "",
+        "page": 51,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 2,
+        "page": 51
+      }
+    },
+    {
+      "id": "ch13-q03",
+      "marks": "3",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch13-t02"
+      ],
+      "question": "<p>Write the expressions for the kinetic energy and potential energy of a body executing SHM, and draw their variations with displacement.</p>",
+      "steps": [
+        "For a particle of mass $m$ in SHM with angular frequency $\\omega$ and amplitude $A$, the displacement is $x = A\\cos(\\omega t + \\phi)$.",
+        "The spring constant is $k = m\\omega^2$.",
+        "Kinetic energy: $K = \\frac{1}{2}mv^2 = \\frac{1}{2}kA^2\\sin^2(\\omega t + \\phi) = \\frac{1}{2}k(A^2 - x^2)$.",
+        "Potential energy: $U = \\frac{1}{2}kx^2 = \\frac{1}{2}kA^2\\cos^2(\\omega t + \\phi)$.",
+        "The total energy is $E = K + U = \\frac{1}{2}kA^2$, which is constant.",
+        "The figure shows $K$ and $U$ as complementary parabolas between $x = -A$ and $x = +A$, with their sum constant."
+      ],
+      "finalAnswer": "<p>$$K = \\frac{1}{2}k(A^2 - x^2), \\quad U = \\frac{1}{2}kx^2, \\quad K + U = \\frac{1}{2}kA^2$$</p>",
+      "boardTip": "Write both forms of K (in terms of v and in terms of x). The graph must show K = 0 at the extremes and U = 0 at the mean position; the total line is flat.",
+      "figures": [
+        {
+          "src": "assets/figures/ch13-q03-energy.svg",
+          "alt": "Graph of kinetic energy and potential energy against displacement, showing complementary parabolas and a constant total energy line",
+          "caption": "Model answer: energy variation in SHM.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 13,
+        "kind": "march",
+        "year": 2024,
+        "number": 3,
+        "part": "",
+        "page": 51,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 3,
+        "page": 51
+      }
+    },
+    {
+      "id": "ch13-q06",
+      "marks": "2+1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch13-t01"
+      ],
+      "question": "<p>(a) Derive an expression for the time period of oscillation of a simple pendulum.</p><p>(b) Can a pendulum clock show the correct time inside a spaceship? Why?</p>",
+      "steps": [
+        "(a) The restoring torque about the point of suspension is $\\tau = -mgL\\sin\\theta$, where $L$ is the length of the pendulum.",
+        "Using $\\tau = I\\alpha$ with $I = mL^2$: $mL^2\\alpha = -mgL\\sin\\theta$, so $\\alpha = -\\frac{g}{L}\\sin\\theta$.",
+        "For small oscillations, $\\sin\\theta \\approx \\theta$, so $\\alpha = -\\frac{g}{L}\\theta$.",
+        "Comparing with the SHM form $\\alpha = -\\omega^2\\theta$ gives $\\omega = \\sqrt{\\frac{g}{L}}$, hence $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+        "(b) In a spaceship in orbit, the effective gravity is zero (the body is in free fall). A pendulum cannot oscillate without a restoring force, so the clock cannot show the correct time."
+      ],
+      "finalAnswer": "<p>(a) $T = 2\\pi\\sqrt{\\frac{L}{g}}$. (b) No: in a spaceship $g_{eff} = 0$, so the pendulum does not oscillate.</p>",
+      "boardTip": "Use the small-angle approximation and say so. For the spaceship part, the key phrase is 'apparent weightlessness' or 'effective g = 0'.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "march",
+        "year": 2023,
+        "number": 4,
+        "part": "",
+        "page": 51,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 4,
+        "page": 51
+      }
+    },
+    {
+      "id": "ch13-q07",
+      "marks": "1+2",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch13-t04"
+      ],
+      "question": "<p>(a) Define simple harmonic motion.</p><p>(b) For an SHM with time period $T = 2$ s, calculate the instantaneous acceleration when the displacement from the mean position is $10$ cm.</p>",
+      "steps": [
+        "(a) SHM is a motion in which the acceleration is proportional to the displacement from the mean position and is directed towards it: $a \\propto -x$.",
+        "(b) $\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{2} = \\pi\\ \\text{rad s}^{-1}$.",
+        "Convert $x = 10$ cm to $0.10$ m. Then $a = -\\omega^2 x = -\\pi^2(0.10) \\approx -0.987\\ \\text{m s}^{-2}$.",
+        "The magnitude of the acceleration is $0.987\\ \\text{m s}^{-2}$, directed towards the mean position."
+      ],
+      "finalAnswer": "<p>(a) $a \\propto -x$. (b) $a \\approx -0.99\\ \\text{m s}^{-2}$ (magnitude $0.99\\ \\text{m s}^{-2}$).</p>",
+      "boardTip": "Convert 10 cm to 0.1 m before substituting. Keep the minus sign to show the direction, then state the magnitude separately.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 5,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 5,
+        "page": 52
+      }
+    },
+    {
+      "id": "ch13-q04",
+      "marks": "1+2",
+      "examTags": [
+        "HSE 2022"
+      ],
+      "topicIds": [
+        "ch13-t04"
+      ],
+      "question": "<p>The displacement of a particle executing SHM is $y = A\\sin\\omega t$ (where $A$ is the amplitude and $\\omega$ the angular frequency).</p><p>(a) Draw the variation of the velocity of the particle with time.</p><p>(b) A $2$ kg body performs SHM with amplitude $20$ cm. The restoring force at the extreme position is $50$ N. Find its acceleration and kinetic energy when the displacement is $10$ cm.</p>",
+      "steps": [
+        "(a) Since $v = \\frac{dy}{dt} = A\\omega\\cos\\omega t$, the velocity-time graph is a cosine curve with maximum value $A\\omega$ and period $T = \\frac{2\\pi}{\\omega}$ (see figure).",
+        "(b) At the extreme position $x = A = 0.20$ m, the restoring force is $F = kA = 50$ N, so $k = \\frac{50}{0.20} = 250$ N m$^{-1}$.",
+        "The angular frequency is $\\omega = \\sqrt{\\frac{k}{m}} = \\sqrt{\\frac{250}{2}} = \\sqrt{125} \\approx 11.18$ rad s$^{-1}$.",
+        "At $x = 0.10$ m: $a = -\\omega^2 x = -125 \\times 0.10 = -12.5$ m s$^{-2}$; the magnitude is $12.5$ m s$^{-2}$.",
+        "The kinetic energy is $K = \\frac{1}{2}m\\omega^2(A^2 - x^2) = \\frac{1}{2}(2)(125)(0.04 - 0.01) = 3.75$ J."
+      ],
+      "finalAnswer": "<p>(a) Cosine curve between $+A\\omega$ and $-A\\omega$. (b) $a = 12.5$ m s$^{-2}$ (magnitude); $K = 3.75$ J.</p>",
+      "boardTip": "Find k from the force at the extreme position first, then ω. For the kinetic energy use K = ½mω²(A² − x²); both A and x must be in metres.",
+      "figures": [
+        {
+          "src": "assets/figures/ch13-q06-velocity.png",
+          "alt": "Velocity-time graph for simple harmonic motion, a cosine curve oscillating between plus and minus omega A",
+          "caption": "Model answer: velocity-time graph for y = A sin ωt.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 13,
+        "kind": "hse",
+        "year": 2022,
+        "number": 6,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 6,
+        "page": 52
+      }
+    },
+    {
+      "id": "ch13-q02",
+      "marks": "2+1+2",
+      "examTags": [
+        "HSE 2022"
+      ],
+      "topicIds": [
+        "ch13-t01"
+      ],
+      "question": "<p>(a) Show that the oscillations of a simple pendulum are simple harmonic.</p><p>(b) Write an expression for its time period.</p><p>(c) What is a seconds pendulum? Find the length of a seconds pendulum.</p>",
+      "steps": [
+        "(a) The forces on the bob are its weight $mg$ and the tension $T$. The component of weight along the path is the restoring force: $F = -mg\\sin\\theta$.",
+        "For small oscillations, $\\sin\\theta \\approx \\theta = \\frac{x}{l}$, where $x$ is the displacement along the arc and $l$ is the length.",
+        "Therefore $F \\approx -\\frac{mg}{l}x$, so $a = \\frac{F}{m} = -\\frac{g}{l}x$.",
+        "Since $a \\propto -x$, the motion is simple harmonic.",
+        "(b) $T = 2\\pi\\sqrt{\\frac{l}{g}}$.",
+        "(c) A seconds pendulum has a time period of exactly $2$ s (one second for each swing).",
+        "Using $T = 2\\pi\\sqrt{\\frac{l}{g}}$: $l = \\frac{gT^2}{4\\pi^2} = \\frac{9.8 \\times 4}{4\\pi^2} \\approx 0.993$ m, i.e. about $1$ m."
+      ],
+      "finalAnswer": "<p>(a) $a = -\\frac{g}{l}x \\propto -x$, so SHM. (b) $T = 2\\pi\\sqrt{l/g}$. (c) $T = 2$ s; $l \\approx 1$ m.</p>",
+      "boardTip": "Use the small-angle approximation sinθ ≈ θ and say so. For the seconds pendulum, T = 2 s (not 1 s) and the length is about 1 m.",
+      "figures": [
+        {
+          "src": "assets/figures/ch13-q07-pendulum.png",
+          "alt": "Simple pendulum of length L showing the weight mg, its components and the tension T",
+          "caption": "Model answer: forces on a simple pendulum.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 13,
+        "kind": "hse",
+        "year": 2022,
+        "number": 7,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 7,
+        "page": 52
+      }
+    },
+    {
+      "id": "ch13-q08",
+      "marks": "4+1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch13-t05"
+      ],
+      "question": "<p>(a) Derive the expression for the period of oscillation of a simple pendulum.</p><p>(b) What is the length of a seconds pendulum?</p>",
+      "steps": [
+        "(a) The restoring torque is $\\tau = -mgL\\sin\\theta$. With $I = mL^2$, $\\alpha = -\\frac{g}{L}\\sin\\theta$.",
+        "For small $\\theta$, $\\sin\\theta \\approx \\theta$, so $\\alpha = -\\frac{g}{L}\\theta$. This is SHM with $\\omega^2 = \\frac{g}{L}$.",
+        "Therefore $T = 2\\pi\\sqrt{\\frac{L}{g}}$.",
+        "(b) A seconds pendulum has $T = 2$ s. Then $L = \\frac{gT^2}{4\\pi^2} = \\frac{9.8 \\times 4}{4\\pi^2} \\approx 0.993$ m, i.e. about $1$ m."
+      ],
+      "finalAnswer": "<p>(a) $T = 2\\pi\\sqrt{\\frac{L}{g}}$. (b) $L \\approx 1$ m.</p>",
+      "boardTip": "A seconds pendulum has a period of 2 s, not 1 s. Show the rearrangement L = gT²/4π² before substituting.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 8,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 8,
+        "page": 52
+      }
+    },
+    {
+      "id": "ch13-q09",
+      "marks": "4",
+      "examTags": [
+        "Hse 2021"
+      ],
+      "topicIds": [
+        "ch13-t01"
+      ],
+      "question": "<p>Derive an expression for the period of a simple pendulum.</p>",
+      "steps": [
+        "The restoring torque about the point of suspension is $\\tau = -mgL\\sin\\theta$.",
+        "Using $\\tau = I\\alpha$ and $I = mL^2$: $mL^2\\alpha = -mgL\\sin\\theta$, so $\\alpha = -\\frac{g}{L}\\sin\\theta$.",
+        "For small oscillations, $\\sin\\theta \\approx \\theta$, giving $\\alpha = -\\frac{g}{L}\\theta$.",
+        "This is SHM with $\\omega^2 = \\frac{g}{L}$, so $T = 2\\pi\\sqrt{\\frac{L}{g}}$."
+      ],
+      "finalAnswer": "<p>$$T = 2\\pi\\sqrt{\\frac{L}{g}}$$</p>",
+      "boardTip": "State the small-angle approximation explicitly. The moment of inertia of the bob about the pivot is mL², not the moment of inertia about its own centre.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "hse",
+        "year": 2021,
+        "number": 9,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 9,
+        "page": 52
+      }
+    },
+    {
+      "id": "ch13-q10",
+      "marks": "2+2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch13-t05"
+      ],
+      "question": "<p>(a) A particle executes simple harmonic motion according to $x = A\\sin\\omega t$. Draw its displacement-time graph and the corresponding velocity-time graph.</p><p>(b) What is the length of a simple pendulum that ticks seconds if $g = 9.8\\ \\text{m s}^{-2}$ at that place?</p>",
+      "steps": [
+        "(a) If $x = A\\sin\\omega t$, then $v = \\frac{dx}{dt} = A\\omega\\cos\\omega t$. The velocity-time graph is a cosine curve, ahead of the displacement curve by $\\frac{\\pi}{2}$.",
+        "(b) A pendulum that ticks seconds has $T = 2$ s.",
+        "Using $T = 2\\pi\\sqrt{\\frac{L}{g}}$, $L = \\frac{gT^2}{4\\pi^2} = \\frac{9.8 \\times 4}{4\\pi^2}$.",
+        "Therefore $L \\approx 0.993$ m, i.e. about $1$ m."
+      ],
+      "finalAnswer": "<p>(a) A cosine curve of amplitude $A\\omega$, shifted by $\\pi/2$ from the displacement curve. (b) $L \\approx 1$ m.</p>",
+      "boardTip": "Differentiate the displacement to get the velocity graph: a sine becomes a cosine. For the seconds pendulum, use T = 2 s.",
+      "figures": [],
+      "source": {
+        "chapter": 13,
+        "kind": "improvement",
+        "year": 2021,
+        "number": 10,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 13,
+        "question": 10,
+        "page": 52
+      }
+    }
+  ]
+}

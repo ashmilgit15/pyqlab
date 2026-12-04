@@ -1,0 +1,243 @@
+/* ============================================================
+   Minimal math typesetting (offline, no KaTeX/MathJax)
+   Build converts \frac, \sqrt, \vec, \bar, \hat, ^, _ into
+   these spans; Unicode Greek/symbols are typed directly.
+   ============================================================ */
+
+.m,
+.eq,
+.math {
+  font-family: var(--font-math);
+  font-style: normal;
+  line-height: 1.45;
+}
+
+.eq {
+  display: block;
+  margin: .55em 0;
+  padding: .15em 0;
+  font-size: 1.06em;
+  line-height: 1.75;
+  overflow-x: auto;
+  overflow-y: hidden;
+  color: var(--ink);
+}
+.eq.center { text-align: center; }
+.eq.indent { padding-left: 1.5em; }
+
+/* Inline math sits on the text baseline without breaking lines awkwardly */
+.m { white-space: nowrap; }
+
+/* Stacked fraction */
+.frac {
+  display: inline-flex;
+  flex-direction: column;
+  vertical-align: middle;
+  text-align: center;
+  margin: 0 .16em;
+  line-height: 1.12;
+  font-size: .92em;
+}
+.frac > .num {
+  padding: 0 .22em .04em;
+  border-bottom: 1px solid currentColor;
+}
+.frac > .den {
+  padding: .04em .22em 0;
+}
+
+/* Radical */
+.sqrt {
+  display: inline-flex;
+  align-items: stretch;
+  margin: 0 .08em;
+  vertical-align: middle;
+}
+.sqrt > .radicand {
+  border-top: 1px solid currentColor;
+  padding: .02em .18em 0 .1em;
+  margin-top: .16em;
+}
+.sqrt > .radical {
+  font-size: 1.18em;
+  line-height: 1;
+  transform: translateY(.02em);
+}
+.sqrt > .sqrt-index {
+  font-size: .64em;
+  line-height: 1;
+  align-self: flex-start;
+  margin-right: -.22em;
+  margin-top: -.06em;
+  position: relative;
+  z-index: 1;
+}
+
+/* Binomial coefficient */
+.binom {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 .14em;
+}
+.binom > .binom-paren {
+  font-size: 1.85em;
+  font-weight: 300;
+  line-height: 1;
+  transform: scaleX(.72);
+}
+.binom > .binom-stack {
+  display: inline-flex;
+  flex-direction: column;
+  text-align: center;
+  line-height: 1.12;
+  font-size: .88em;
+  padding: 0 .06em;
+}
+.binom > .binom-stack > .binom-top { padding-bottom: .06em; }
+.binom > .binom-stack > .binom-bot { padding-top: .06em; }
+
+/* Piecewise cases */
+.cases {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+  margin: 0 .14em;
+}
+.cases > .cases-brace {
+  font-size: 2.2em;
+  font-weight: 300;
+  line-height: .9;
+  margin-right: .08em;
+  transform: scaleX(.75);
+}
+.cases > .cases-rows {
+  display: inline-table;
+  border-collapse: collapse;
+  text-align: left;
+  line-height: 1.35;
+}
+.cases .cases-row {
+  display: table-row;
+}
+.cases .cases-val,
+.cases .cases-cond {
+  display: table-cell;
+  padding: .06em 0;
+}
+.cases .cases-cond {
+  padding-left: .85em;
+}
+
+/* Vectors and accents */
+.vec {
+  position: relative;
+  display: inline-block;
+  padding-top: .1em;
+  font-style: italic;
+}
+.vec::before {
+  content: "\2192"; /* → */
+  position: absolute;
+  top: -.52em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: .7em;
+  font-style: normal;
+  line-height: 1;
+}
+.bar { text-decoration: overline; padding-top: .08em; }
+.hat {
+  position: relative;
+  display: inline-block;
+  padding-top: .12em;
+}
+.hat::before {
+  content: "^";
+  position: absolute;
+  top: -.62em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: .8em;
+  line-height: 1;
+}
+.dot,
+.ddot {
+  position: relative;
+  display: inline-block;
+  padding-top: .12em;
+}
+.dot::before,
+.ddot::before {
+  position: absolute;
+  top: -.52em;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: .72em;
+  line-height: 1;
+}
+.dot::before { content: "\2022"; }
+.ddot::before { content: "\2022\2022"; letter-spacing: .04em; }
+
+/* Overset / underset */
+.overset,
+.underset {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  margin: 0 .08em;
+}
+.overset { vertical-align: bottom; }
+.underset { vertical-align: top; }
+.overset > .over,
+.underset > .under {
+  font-size: .62em;
+  line-height: 1.1;
+}
+
+/* Operators with limits (integrals, sums, lim) */
+.mop {
+  font-style: normal;
+  font-weight: 400;
+}
+.op-limits {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  vertical-align: -.35em;
+  line-height: 1;
+  margin: 0 .12em;
+  font-size: 1.05em;
+}
+.op-limits.op-lim {
+  vertical-align: -.42em;
+  margin: 0 .16em;
+}
+.op-limits > .op { font-size: 1.55em; line-height: .9; }
+.op-limits > .op.mop { font-size: 1em; line-height: 1.05; }
+.op-limits > .lim {
+  font-size: .62em;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.15;
+}
+
+sup, sub { font-size: .72em; line-height: 0; }
+sup { vertical-align: super; }
+sub { vertical-align: sub; }
+
+/* Words and font styles inside equations */
+.mtext { font-family: var(--font-ui); font-size: .9em; font-style: normal; }
+.mbf { font-weight: 700; font-style: normal; }
+.mcal {
+  font-family: "Segoe Script", "Lucida Calligraphy", "Apple Chancery", Georgia, serif;
+  font-style: italic;
+}
+
+/* Derivatives and fractions inside steps look better slightly larger */
+.steps .eq { font-size: 1.02em; margin: .4em 0 .5em; }
+.final-answer .eq { font-size: 1.02em; margin: .3em 0; }
+.final-answer .eq:first-child { margin-top: 0; }
+.final-answer .eq:last-child { margin-bottom: 0; }

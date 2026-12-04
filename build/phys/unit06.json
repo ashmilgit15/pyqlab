@@ -1,0 +1,4105 @@
+{
+  "unit": 6,
+  "title": "System of Particles and Rotational Motion",
+  "counts": {
+    "aneesh": 39,
+    "aneeshPhysicalWorld": 0,
+    "saju": 20,
+    "sajuUnmatchedInAneesh": 0,
+    "kamilPyq": 22,
+    "kamilExtra": 6,
+    "aptKozhikode": 16,
+    "hspta": 75,
+    "aptNumerical": 14,
+    "march2021_2024": 10
+  },
+  "pageRanges": {
+    "aneesh": [
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47
+    ],
+    "saju": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "kamilPdf": "12_kamil_ch06.pdf",
+    "kamilPyqStartPage": 8,
+    "aptKozhikode": [
+      22,
+      23,
+      24,
+      25,
+      26,
+      27
+    ],
+    "hspta": [
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98,
+      99,
+      100,
+      101
+    ],
+    "aptNumerical": [
+      27,
+      28,
+      29,
+      30
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u06-ch07-q1",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 39,
+      "pageEnd": 39,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Fill in the blanks :",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q2",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 39,
+      "pageEnd": 39,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "In pure rotational motion every particle of the body has the same angular velocity at any instant of time. State whether this statement is True or False.",
+      "solutionHint": {
+        "id": "hspta-u06-024",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q3",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2+1+1"
+      ],
+      "pageStart": 39,
+      "pageEnd": 39,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Show that⃗τ=d⃗L dt for rotational motion.",
+          "page": 39
+        },
+        {
+          "label": "b",
+          "text": "State the law of conservation of angular momentum.",
+          "page": 39
+        },
+        {
+          "label": "c",
+          "text": "Write an example for the motion in which angular momentum is conserved.",
+          "page": 39
+        }
+      ],
+      "text": "(a) Show that⃗τ=d⃗L dt for rotational motion. (b) State the law of conservation of angular momentum. (c) Write an example for the motion in which angular momentum is conserved.",
+      "solutionHint": {
+        "id": "apt-u06-q04",
+        "score": 0.522
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q4",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 39,
+      "pageEnd": 39,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The rotational analogue of force is ............ (a) energy (b) work (c) inertia (d) torque",
+      "solutionHint": {
+        "id": "hspta-u06-023",
+        "score": 0.667
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q5",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 39,
+      "pageEnd": 40,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A cord of negligible mass is wound round the rim of a flywheel mounted on a horizontal axle as shown in figure : Calculate the angular acceleration of the wheel if steady pull of 25 N is applied on the cord. Moment of inertia of flywheel about its axis = MR 2 2",
+      "solutionHint": {
+        "id": "hspta-u06-056",
+        "score": 0.984
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q6",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "4"
+      ],
+      "pageStart": 40,
+      "pageEnd": 40,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "State theorem of perpendicular axes on moment of inertia. Derive an expression to find the moment of inertia of a circular disc about one of its diameters with the help of a neat diagram.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q7",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 40,
+      "pageEnd": 40,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The rotational analogue of mass is called............",
+      "solutionHint": {
+        "id": "hspta-u06-025",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q8",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 40,
+      "pageEnd": 40,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The moment of inertia of a thin rod of mass M and length l about an axis perpendicular to the rod at its midpoint is M l 2 12 . Find the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod.",
+      "solutionHint": {
+        "id": "hspta-u06-060",
+        "score": 0.953
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q9",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 40,
+      "pageEnd": 40,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad. s -l . The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?",
+      "solutionHint": {
+        "id": "aptnum-u06-q04-04",
+        "score": 0.969
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q10",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 40,
+      "pageEnd": 40,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If M is the mass and R is the radius of the sphere, write an equation for the moment of inertia of the above sphere about a diameter.",
+          "page": 40
+        },
+        {
+          "label": "b",
+          "text": "Prove that the velocity with which the sphere reaches the bottom of the plane is 1.2 √gh",
+          "page": 40
+        },
+        {
+          "label": "c",
+          "text": "If instead of sphere another object of the same mass and radius with a different shape is used in the above experiment, will it reach the bottom with the same or different velocity?",
+          "page": 40
+        }
+      ],
+      "text": "Starting from rest, a solid sphere rolls down an inclined plane of vertical height h without slipping. a) If M is the mass and R is the radius of the sphere, write an equation for the moment of inertia of the above sphere about a diameter. b) Prove that the velocity with which the sphere reaches the bottom of the plane is 1.2 √gh c) If instead of sphere another object of the same mass and radius with a different shape is used in the above experiment, will it reach the bottom with the same or different velocity?",
+      "solutionHint": {
+        "id": "hspta-u06-026",
+        "score": 0.649
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q11",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 40,
+      "pageEnd": 40,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q12",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "2+1"
+      ],
+      "pageStart": 41,
+      "pageEnd": 41,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Calculate the kinetic energy of the sphere when it reaches the ground.",
+          "page": 41
+        },
+        {
+          "label": "b",
+          "text": "Find the velocity when it reaches the base.",
+          "page": 41
+        }
+      ],
+      "text": "A solid sphere of mass m and radius, R starts from rest and rolls down along an inclined plane of height h without slipping as shown below. a. Calculate the kinetic energy of the sphere when it reaches the ground. b. Find the velocity when it reaches the base.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q13",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 41,
+      "pageEnd": 41,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What happens to her angular speed when she stretches her arms?",
+          "page": 41
+        },
+        {
+          "label": "b",
+          "text": "Name and state the conservation law applied for your justification.",
+          "page": 41
+        }
+      ],
+      "text": "A girl rotates on a swivel chair as shown below. a. What happens to her angular speed when she stretches her arms? b. Name and state the conservation law applied for your justification.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q14",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 41,
+      "pageEnd": 41,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "State the theorem of parallel axes on a moment of inertia",
+      "solutionHint": {
+        "id": "hspta-u06-063",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q15",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 41,
+      "pageEnd": 41,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the equation connecting torque with force.",
+          "page": 41
+        },
+        {
+          "label": "b",
+          "text": "A meter stick is balanced at its centre 50 cm). When two coins, each of mass 5 g, are put one on the top of the other at the 12 cm mark, it is found to be balanced at 45 cm. What is the mass of the stick?",
+          "page": 41
+        },
+        {
+          "label": "c",
+          "text": "Derive the relation connecting torque with angular momentum.",
+          "page": 41
+        }
+      ],
+      "text": "a. Write the equation connecting torque with force. b. A meter stick is balanced at its centre 50 cm). When two coins, each of mass 5 g, are put one on the top of the other at the 12 cm mark, it is found to be balanced at 45 cm. What is the mass of the stick? c. Derive the relation connecting torque with angular momentum.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q16",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "2+2+1"
+      ],
+      "pageStart": 41,
+      "pageEnd": 41,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the moment of inertia of the ring about its diameter.",
+          "page": 41
+        },
+        {
+          "label": "b",
+          "text": "In the case of this ring, show that both the translational and rotational kinetic energy have the same value.",
+          "page": 41
+        },
+        {
+          "label": "c",
+          "text": "In translatory motion, angular momentum.........",
+          "page": 41
+        },
+        {
+          "label": "i",
+          "text": "is always zero",
+          "page": 41
+        },
+        {
+          "label": "ii",
+          "text": "is always greater than one",
+          "page": 41
+        },
+        {
+          "label": "iii",
+          "text": "may be present",
+          "page": 41
+        },
+        {
+          "label": "iv",
+          "text": "is always infinite",
+          "page": 41
+        }
+      ],
+      "text": "A ring of mass M and radius R rolls over a horizontal surface. a) Find the moment of inertia of the ring about its diameter. b) In the case of this ring, show that both the translational and rotational kinetic energy have the same value. c) In translatory motion, angular momentum......... i) is always zero ii) is always greater than one iii) may be present iv) is always infinite",
+      "solutionHint": {
+        "id": "hspta-u06-055",
+        "score": 0.566
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q17",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 42,
+      "pageEnd": 42,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The demonstration of conservation of angular momentum is schematically shown in the figures. Identify the figure which has more angular velocity.",
+      "solutionHint": {
+        "id": "hspta-u06-028",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q18",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1+4"
+      ],
+      "pageStart": 42,
+      "pageEnd": 42,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The equation connecting angular momentum and linear momentum are ...............",
+          "page": 42
+        },
+        {
+          "label": "b",
+          "text": "Starting from the equation connecting angular momentum and linear momentum, deduce the relation between torque and angular momentum.",
+          "page": 42
+        }
+      ],
+      "text": "The angular momentum of a particle is the rotational analogue of its linear momentum. a. The equation connecting angular momentum and linear momentum are ............... b. Starting from the equation connecting angular momentum and linear momentum, deduce the relation between torque and angular momentum.",
+      "solutionHint": {
+        "id": "apt-u06-q02",
+        "score": 0.538
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q19",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1+4"
+      ],
+      "pageStart": 42,
+      "pageEnd": 42,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by .....",
+          "page": 42
+        },
+        {
+          "label": "b",
+          "text": "State perpendicular axis theorem and by using the theorem, deduce the moment of inertia of the circular disc about an axis passing through the diameter.",
+          "page": 42
+        }
+      ],
+      "text": "Moment of inertia in rotational motion is analogous to mass in linear motion. a. The moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by ..... b. State perpendicular axis theorem and by using the theorem, deduce the moment of inertia of the circular disc about an axis passing through the diameter.",
+      "solutionHint": {
+        "id": "hspta-u06-031",
+        "score": 0.583
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q20",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 43,
+      "pageEnd": 43,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them.",
+          "page": 43
+        },
+        {
+          "label": "b",
+          "text": "A wheel rolls along a straight line. Derive an expression for its total kinetic energy.",
+          "page": 43
+        },
+        {
+          "label": "c",
+          "text": "The rotational analogue of force is ....................",
+          "page": 43
+        }
+      ],
+      "text": "a) Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them. b) A wheel rolls along a straight line. Derive an expression for its total kinetic energy. c) The rotational analogue of force is ....................",
+      "solutionHint": {
+        "id": "hspta-u06-032",
+        "score": 0.63
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q21",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 43,
+      "pageEnd": 43,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter.",
+          "page": 43
+        },
+        {
+          "label": "b",
+          "text": "Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring.",
+          "page": 43
+        },
+        {
+          "label": "c",
+          "text": "The rotational analogue of mass is .................",
+          "page": 43
+        }
+      ],
+      "text": "Moment of inertia about a diameter of a ring is I0 = MR 2 2 a) Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter. b) Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring. c) The rotational analogue of mass is .................",
+      "solutionHint": {
+        "id": "hspta-u06-071",
+        "score": 0.992
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q22",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 43,
+      "pageEnd": 43,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The turning effect of force is maximum when the angle between ⃗r and ⃗F is.............",
+          "page": 43
+        },
+        {
+          "label": "b",
+          "text": "A wheel starting from rest acquires an angular velocity of 10 rad/s in two seconds. The moment of inertia of the wheel is 0.4 kg m 2 . Calculate the torque acting on it.",
+          "page": 43
+        },
+        {
+          "label": "c",
+          "text": "The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.",
+          "page": 43
+        }
+      ],
+      "text": "The rotational analogue of force is moment of force, also called torque. a) The turning effect of force is maximum when the angle between ⃗r and ⃗F is............. b) A wheel starting from rest acquires an angular velocity of 10 rad/s in two seconds. The moment of inertia of the wheel is 0.4 kg m 2 . Calculate the torque acting on it. c) The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.",
+      "solutionHint": {
+        "id": "hspta-u06-072",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q23",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "4+1"
+      ],
+      "pageStart": 43,
+      "pageEnd": 43,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter.",
+          "page": 43
+        },
+        {
+          "label": "b",
+          "text": "Two identical concentric rings each of mass M and radius R are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system?",
+          "page": 43
+        }
+      ],
+      "text": "a) State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter. b) Two identical concentric rings each of mass M and radius R are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system?",
+      "solutionHint": {
+        "id": "hspta-u06-033",
+        "score": 0.617
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q24",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "4+1"
+      ],
+      "pageStart": 43,
+      "pageEnd": 43,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum.",
+          "page": 43
+        },
+        {
+          "label": "b",
+          "text": "A solid sphere is rotating about a diameter at an angular velocity ω. If it cools so that the radius reduces to 1/n of its original value, its angular velocity becomes......",
+          "page": 43
+        },
+        {
+          "label": "i",
+          "text": "ω/n",
+          "page": 43
+        },
+        {
+          "label": "ii",
+          "text": "ω/n 2",
+          "page": 43
+        },
+        {
+          "label": "iii",
+          "text": "nω",
+          "page": 43
+        },
+        {
+          "label": "iv",
+          "text": "n 2 ω",
+          "page": 43
+        }
+      ],
+      "text": "a) Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum. b) A solid sphere is rotating about a diameter at an angular velocity ω. If it cools so that the radius reduces to 1/n of its original value, its angular velocity becomes...... i) ω/n ii) ω/n 2 iii) nω iv) n 2 ω",
+      "solutionHint": {
+        "id": "hspta-u06-034",
+        "score": 0.744
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q25",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 44,
+      "pageEnd": 44,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the parallel axis theorem of moment of inertia.",
+          "page": 44
+        },
+        {
+          "label": "b",
+          "text": "A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?",
+          "page": 44
+        }
+      ],
+      "text": "Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane. a) State the parallel axis theorem of moment of inertia. b) A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?",
+      "solutionHint": {
+        "id": "apt-u06-q10",
+        "score": 0.564
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q26",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 44,
+      "pageEnd": 44,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the perpendicular axis theorem.",
+          "page": 44
+        },
+        {
+          "label": "b",
+          "text": "Obtain the expression for the moment of inertia of a ring about its diameter.",
+          "page": 44
+        }
+      ],
+      "text": "Moments of inertia of a ring about an axis passing through the centre is MR 2 . The moment of inertia about a diameter can be found using the perpendicular axis theorem. a) State the perpendicular axis theorem. b) Obtain the expression for the moment of inertia of a ring about its diameter.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q27",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 44,
+      "pageEnd": 44,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Moment of inertia can be regarded as a measure of rotational inertia. Why?",
+          "page": 44
+        },
+        {
+          "label": "b",
+          "text": "Write any two factors on which the moment of inertia of a rigid body depends.",
+          "page": 44
+        },
+        {
+          "label": "c",
+          "text": "The moments of inertia of two rotating bodies A and B are I A and I B (I A > I B ) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.",
+          "page": 44
+        }
+      ],
+      "text": "Moment of inertia is the analogue of mass in rotational motion. But unlike mass; it is not a fixed quantity. a) Moment of inertia can be regarded as a measure of rotational inertia. Why? b) Write any two factors on which the moment of inertia of a rigid body depends. c) The moments of inertia of two rotating bodies A and B are I A and I B (I A > I B ) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.",
+      "solutionHint": {
+        "id": "hspta-u06-073",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q28",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 44,
+      "pageEnd": 44,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the theorem which will help you to find the moment of inertia about its diameter.",
+          "page": 44
+        },
+        {
+          "label": "b",
+          "text": "Using this theorem, find the moment of inertia of the ring about its diameter.",
+          "page": 44
+        },
+        {
+          "label": "c",
+          "text": "A rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.",
+          "page": 44
+        }
+      ],
+      "text": "A thin circular ring is rotating about an axis. a) State the theorem which will help you to find the moment of inertia about its diameter. b) Using this theorem, find the moment of inertia of the ring about its diameter. c) A rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q29",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 44,
+      "pageEnd": 45,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Mention the law that explains the above result.",
+          "page": 44
+        },
+        {
+          "label": "b",
+          "text": "Explain the practical example (shown in the fig) based on the law mentioned in (a)",
+          "page": 45
+        },
+        {
+          "label": "c",
+          "text": "How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top?",
+          "page": 45
+        },
+        {
+          "label": "d",
+          "text": "A solid cylinder of mass 20kg rotates about its axis with an angular speed of 100 rad s -1 . The radius of the cylinder is 0.25m. What is the magnitude of angular momentum of the cylinder about its axis?",
+          "page": 45
+        }
+      ],
+      "text": "In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). When string B is released, the rim keeps rotating in a vertical plane and the plane of rotation turns around the string A. a) Mention the law that explains the above result. b) Explain the practical example (shown in the fig) based on the law mentioned in (a) c) How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top? d) A solid cylinder of mass 20kg rotates about its axis with an angular speed of 100 rad s -1 . The radius of the cylinder is 0.25m. What is the magnitude of angular momentum of the cylinder about its axis?",
+      "solutionHint": {
+        "id": "hspta-u06-074",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q30",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 45,
+      "pageEnd": 45,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write an expression for the moment of inertia of the sphere about its axis passing through the centre.",
+          "page": 45
+        },
+        {
+          "label": "b",
+          "text": "Why moment of inertia is also called as rotational inertia?",
+          "page": 45
+        },
+        {
+          "label": "c",
+          "text": "Find the velocity when it reaches the ground.",
+          "page": 45
+        }
+      ],
+      "text": "A solid sphere of mass 'm' and radius 'r' starts from rest and rolls down along an inclined plane as shown. a) Write an expression for the moment of inertia of the sphere about its axis passing through the centre. b) Why moment of inertia is also called as rotational inertia? c) Find the velocity when it reaches the ground.",
+      "solutionHint": {
+        "id": "hspta-u06-050",
+        "score": 0.592
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q31",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 45,
+      "pageEnd": 45,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What you mean by the radius of gyration of a rolling body?",
+          "page": 45
+        },
+        {
+          "label": "b",
+          "text": "Show that the disc has the moment of inertia I = MR 2 2 about an axis perpendicular to the disc at its centre.",
+          "page": 45
+        },
+        {
+          "label": "c",
+          "text": "The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.",
+          "page": 45
+        }
+      ],
+      "text": "Rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. a) What you mean by the radius of gyration of a rolling body? b) Show that the disc has the moment of inertia I = MR 2 2 about an axis perpendicular to the disc at its centre. c) The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q32",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 45,
+      "pageEnd": 46,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the parallel axes theorem on moment of inertia.",
+          "page": 46
+        },
+        {
+          "label": "b",
+          "text": "Write the relation between moment of inertia and angular momentum.",
+          "page": 46
+        },
+        {
+          "label": "c",
+          "text": "If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is MR 2 2 (M is the mass of the disc and R is radius). Determine its moment of inertia about a diameter and about a tangent.",
+          "page": 46
+        }
+      ],
+      "text": "Moment of inertia plays the same roll in rotational motion as mass in linear motion. The moment of inertia of a body changes when the axis of rotation changes. a) State the parallel axes theorem on moment of inertia. b) Write the relation between moment of inertia and angular momentum. c) If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is MR 2 2 (M is the mass of the disc and R is radius). Determine its moment of inertia about a diameter and about a tangent.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q33",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 46,
+      "pageEnd": 46,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E. Show that the kinetic energy of the body is E = (1+ K 2 R 2) , where K is the radius of gyration and R is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc.",
+          "page": 46
+        },
+        {
+          "label": "b",
+          "text": "A wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel?",
+          "page": 46
+        }
+      ],
+      "text": "a) A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E. Show that the kinetic energy of the body is E = (1+ K 2 R 2) , where K is the radius of gyration and R is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc. b) A wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel?",
+      "solutionHint": {
+        "id": "hspta-u06-075",
+        "score": 0.709
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q34",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 46,
+      "pageEnd": 46,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem.",
+          "page": 46
+        },
+        {
+          "label": "b",
+          "text": "Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc.",
+          "page": 46
+        },
+        {
+          "label": "c",
+          "text": "A circular disc of mass 0.15kg and radius0.1 m makes 120 revolutions in one minute about its own axis. Calculate its angular momentum.",
+          "page": 46
+        }
+      ],
+      "text": "The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is MR 2 4 where M is the mass and R is the radius of the disc. a) There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem. b) Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc. c) A circular disc of mass 0.15kg and radius0.1 m makes 120 revolutions in one minute about its own axis. Calculate its angular momentum.",
+      "solutionHint": {
+        "id": "hspta-u06-026",
+        "score": 0.514
+      }
+    },
+    {
+      "id": "aneesh-u06-ch07-q35",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 46,
+      "pageEnd": 46,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the moment of inertia about the axis of rotation.",
+          "page": 46
+        },
+        {
+          "label": "b",
+          "text": "If 'L' is the angular momentum and 'T ' is the torque, show that T = dL/dt.",
+          "page": 46
+        },
+        {
+          "label": "c",
+          "text": "Write an example for the motion in which an angular momentum remains constant.",
+          "page": 46
+        }
+      ],
+      "text": "In a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long chain. A sportsman gives to it a constant moment of 30 N-m for 10 seconds and then throws the sphere. Consider the sphere as a point mass. a) Find the moment of inertia about the axis of rotation. b) If 'L' is the angular momentum and 'T ' is the torque, show that T = dL/dt. c) Write an example for the motion in which an angular momentum remains constant.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q36",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 36,
+      "qLabel": "36",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 46,
+      "pageEnd": 46,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What will happen to the moment of inertia if she folds her hands back?",
+          "page": 46
+        },
+        {
+          "label": "b",
+          "text": "If the angular speed is increased to 100 revolutions / minute, what will be the new moment of inertia?",
+          "page": 46
+        },
+        {
+          "label": "c",
+          "text": "Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.",
+          "page": 46
+        }
+      ],
+      "text": "Remya stands at the centre of a turn- table with her two arms outstretched. The table with an angular speed of 40 revolutions / minute. a) What will happen to the moment of inertia if she folds her hands back? b) If the angular speed is increased to 100 revolutions / minute, what will be the new moment of inertia? c) Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q37",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 37,
+      "qLabel": "37",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 47,
+      "pageEnd": 47,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take M as the mass of the scale.",
+          "page": 47
+        },
+        {
+          "label": "b",
+          "text": "Find the moment of inertia of a thin circular disc of mass m and radius R about one of its diameters.",
+          "page": 47
+        },
+        {
+          "label": "c",
+          "text": "If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure. What will be the Moment of inertia of the system?",
+          "page": 47
+        }
+      ],
+      "text": "a) Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take M as the mass of the scale. b) Find the moment of inertia of a thin circular disc of mass m and radius R about one of its diameters. c) If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure. What will be the Moment of inertia of the system?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q38",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 38,
+      "qLabel": "38",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 47,
+      "pageEnd": 47,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Explain the term radius of gyration of a body.",
+          "page": 47
+        },
+        {
+          "label": "b",
+          "text": "If the acceleration of a rolling body through an inclined plane is given by a = ( gsin θ 1+K 2/R 2) , find the acceleration of a sphere of mass M and radius R. K is the radius gyration.",
+          "page": 47
+        },
+        {
+          "label": "c",
+          "text": "Using the above equation find the acceleration of a disc of radius R and mass M. If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.",
+          "page": 47
+        }
+      ],
+      "text": "a) Explain the term radius of gyration of a body. b) If the acceleration of a rolling body through an inclined plane is given by a = ( gsin θ 1+K 2/R 2) , find the acceleration of a sphere of mass M and radius R. K is the radius gyration. c) Using the above equation find the acceleration of a disc of radius R and mass M. If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u06-ch07-q39",
+      "source": "aneesh",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 39,
+      "qLabel": "39",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 47,
+      "pageEnd": 47,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which will reach the bottom first?",
+          "page": 47
+        },
+        {
+          "label": "b",
+          "text": "The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is MR 2 2 . Find its moment of inertia about an axis passing through its edge and parallel to its diameter.",
+          "page": 47
+        },
+        {
+          "label": "c",
+          "text": "A ring of radius 2 m weighs 100 kg. It rolls along a horizontal floor so that its centre of mass has a speed of 20 cms -1 .What is its total kinetic energy?",
+          "page": 47
+        }
+      ],
+      "text": "A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipping from the same height, starting from rest. a) Which will reach the bottom first? b) The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is MR 2 2 . Find its moment of inertia about an axis passing through its edge and parallel to its diameter. c) A ring of radius 2 m weighs 100 kg. It rolls along a horizontal floor so that its centre of mass has a speed of 20 cms -1 .What is its total kinetic energy?",
+      "solutionHint": null
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u06-ch07-q1A",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1A",
+      "examTags": [],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "A wheel rolls along a straight line. Derive an expression for its total kinetic energy.",
+          "page": 18
+        },
+        {
+          "label": "c",
+          "text": "The rotational analogue of force is .................... OR",
+          "page": 18
+        }
+      ],
+      "text": "a) Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them. b) A wheel rolls along a straight line. Derive an expression for its total kinetic energy. c) The rotational analogue of force is .................... OR",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q20",
+        "score": 0.994
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q1B",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1B",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring.",
+          "page": 18
+        },
+        {
+          "label": "c",
+          "text": "The rotational analogue of mass is .................",
+          "page": 18
+        }
+      ],
+      "text": "Moment of inertia about a diameter of a ring is 2 0 . 2 MR I = a) Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter. b) Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring. c) The rotational analogue of mass is .................",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q21",
+        "score": 0.973
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q2",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The turning effect of force is maximum when the angle between r ρ and F →ρ is.............",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "A wheel starting from rest acquires an angular velocity of 10 rad/s in two seconds. The moment of inertia of the wheel is 0.4 kg m2. Calculate the torque acting on it.",
+          "page": 18
+        },
+        {
+          "label": "c",
+          "text": "The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.",
+          "page": 18
+        }
+      ],
+      "text": "The rotational analogue of force is moment of force, also called torque. a) The turning effect of force is maximum when the angle between r ρ and F →ρ is............. b) A wheel starting from rest acquires an angular velocity of 10 rad/s in two seconds. The moment of inertia of the wheel is 0.4 kg m2. Calculate the torque acting on it. c) The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q22",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q3A",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3A",
+      "examTags": [],
+      "marks": [
+        "4",
+        "1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "Two identical concentric rings each of mass M and radius R are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system?",
+          "page": 18
+        },
+        {
+          "label": "i",
+          "text": "2 3 2 MR ii) 2 2MR",
+          "page": 18
+        },
+        {
+          "label": "iii",
+          "text": "2 3MR iv) 2 1 4 MR OR",
+          "page": 18
+        }
+      ],
+      "text": "a) State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter. b) Two identical concentric rings each of mass M and radius R are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system? i) 2 3 2 MR ii) 2 2MR iii) 2 3MR iv) 2 1 4 MR OR",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q3B",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3B",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "4",
+        "1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "A solid sphere is rotating about a diameter at an angular velocity ω. If it cools so that the radius reduces to 1 n of its original value, its angular velocity becomes......",
+          "page": 18
+        },
+        {
+          "label": "i",
+          "text": "n ω ii) 2 n ω iii) nω iv) 2 n ω",
+          "page": 18
+        }
+      ],
+      "text": "a) Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum. b) A solid sphere is rotating about a diameter at an angular velocity ω. If it cools so that the radius reduces to 1 n of its original value, its angular velocity becomes...... i) n ω ii) 2 n ω iii) nω iv) 2 n ω",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q24",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q4",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the parallel axis theorem of moment of inertia.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?",
+          "page": 18
+        }
+      ],
+      "text": "Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane. a) State the parallel axis theorem of moment of inertia. b) A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q5",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 18,
+      "pageEnd": 19,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the perpendicular axis theorem.",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Obtain the expression for the moment of inertia of a ring about its diameter.",
+          "page": 19
+        }
+      ],
+      "text": "Moments of inertia of a ring about an axis passing through the centre is MR2. The moment of inertia about a diameter can be found using the perpendicular axis theorem. a) State the perpendicular axis theorem. b) Obtain the expression for the moment of inertia of a ring about its diameter.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q26",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q6",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Moment of inertia can be regarded as a measure of rotational inertia. Why?",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Write any two factors on which the moment of inertia of a rigid body depends.",
+          "page": 19
+        },
+        {
+          "label": "c",
+          "text": "The moments of inertia of two rotating bodies A and B are IA and IB (IA > IB) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.",
+          "page": 19
+        }
+      ],
+      "text": "Moment of inertia is the analogue of mass in rotational motion. But unlike mass; it is not a fixed quantity. a) Moment of inertia can be regarded as a measure of rotational inertia. Why? b) Write any two factors on which the moment of inertia of a rigid body depends. c) The moments of inertia of two rotating bodies A and B are IA and IB (IA > IB) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q27",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q7",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the theorem which will help you to find the moment of inertia about its diameter.",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Using this theorem, find the moment of inertia of the ring about its diameter.",
+          "page": 19
+        },
+        {
+          "label": "c",
+          "text": "A rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.",
+          "page": 19
+        }
+      ],
+      "text": "A thin circular ring is rotating about an axis. a) State the theorem which will help you to find the moment of inertia about its diameter. b) Using this theorem, find the moment of inertia of the ring about its diameter. c) A rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q28",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q8",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Mention the law that explains the above result.",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Explain the practical example (shown in the fig) based on the law mentioned in (a)",
+          "page": 19
+        },
+        {
+          "label": "c",
+          "text": "How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top?",
+          "page": 19
+        },
+        {
+          "label": "d",
+          "text": "A solid cylinder of mass 20kg rotates about its axis with an angular speed of 100 rad s-1. The radius of the cylinder is 0.25m. What is the magnitude of angular momentum of the cylinder about its axis?",
+          "page": 19
+        }
+      ],
+      "text": "In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). When string B is released the rim keeps rotating in a vertical plane and the plane of rotation turns around the string A. a) Mention the law that explains the above result. b) Explain the practical example (shown in the fig) based on the law mentioned in (a) c) How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top? d) A solid cylinder of mass 20kg rotates about its axis with an angular speed of 100 rad s-1. The radius of the cylinder is 0.25m. What is the magnitude of angular momentum of the cylinder about its axis?",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q29",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q9",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 19,
+      "pageEnd": 20,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write an expression for the moment of inertia of the sphere about its axis passing through the centre.",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "Why moment of inertia is also called as rotational inertia?",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "Find the velocity when it reaches the ground.",
+          "page": 20
+        }
+      ],
+      "text": "A solid sphere of mass 'm' and radius 'r' starts from rest and rolls down along an inclined plane as shown. a) Write an expression for the moment of inertia of the sphere about its axis passing through the centre. b) Why moment of inertia is also called as rotational inertia? c) Find the velocity when it reaches the ground.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q30",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q10",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What you mean by the radius of gyration of a rolling body?",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "Show that the disc has the moment of inertia 2 2 MR I = about an axis perpendicular to the disc at its centre.",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.",
+          "page": 20
+        }
+      ],
+      "text": "Rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. a) What you mean by the radius of gyration of a rolling body? b) Show that the disc has the moment of inertia 2 2 MR I = about an axis perpendicular to the disc at its centre. c) The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q31",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q11",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the parallel axes theorem on moment of inertia.",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "Write the relation between moment of inertia and angular momentum.",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is 2 2 MR (M is the mass of the disc and R is radius). Determine its moment of inertia about a diameter and about a tangent.",
+          "page": 20
+        }
+      ],
+      "text": "Moment of inertia plays the same roll in rotational motion as mass in linear motion. The moment of inertia of a body changes when the axis of rotation changes. a) State the parallel axes theorem on moment of inertia. b) Write the relation between moment of inertia and angular momentum. c) If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is 2 2 MR (M is the mass of the disc and R is radius). Determine its moment of inertia about a diameter and about a tangent.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q32",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q12",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E. Show that the kinetic energy of the body is 2 2 1 K E R ( ) = + ( ) ( ) where K is the radius of gyration and R is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc.",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "A wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel?",
+          "page": 20
+        }
+      ],
+      "text": "a) A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E. Show that the kinetic energy of the body is 2 2 1 K E R ( ) = + ( ) ( ) where K is the radius of gyration and R is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc. b) A wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel?",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q33",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q13",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem.",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc.",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "A circular disc of mass 0.15kg and radius0.1 m makes 120 revolutions in one minute about its own axis. Calculate its angular momentum.",
+          "page": 20
+        }
+      ],
+      "text": "The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is 2 4 MR where M is the mass and R is the radius of the disc. a) There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem. b) Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc. c) A circular disc of mass 0.15kg and radius0.1 m makes 120 revolutions in one minute about its own axis. Calculate its angular momentum.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q34",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q14A",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14A",
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 20,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the moment of inertia about the axis of rotation.",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "If 'L' is the angular momentum and ' T ' is the torque, show that dL T dt = .",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "Write an example for the motion in which an angular momentum remains constant. OR",
+          "page": 21
+        }
+      ],
+      "text": "In a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long chain. A sportsman gives to it a constant moment of 30 N-m for 10 seconds and then throws the sphere. Consider the sphere as a point mass. a) Find the moment of inertia about the axis of rotation. b) If 'L' is the angular momentum and ' T ' is the torque, show that dL T dt = . c) Write an example for the motion in which an angular momentum remains constant. OR",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q35",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q14B",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14B",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What will happen to the moment of inertia if she folds her hands back?",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "If the angular speed is increased to 100 revolutions / minute, what will be the new moment of inertia?",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.",
+          "page": 21
+        }
+      ],
+      "text": "Remya stands at the centre of a turn- table with her two arms outstretched. The table with an angular speed of 40 revolutions / minute. a) What will happen to the moment of inertia if she folds her hands back? b) If the angular speed is increased to 100 revolutions / minute, what will be the new moment of inertia? c) Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q36",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q15A",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15A",
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take M as the mass of the scale.",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "Find the moment of inertia of a thin circular disc of mass m and radius R about one of its diameters.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure. What will be the Moment of inertia of the system? OR",
+          "page": 21
+        }
+      ],
+      "text": "a) Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take M as the mass of the scale. b) Find the moment of inertia of a thin circular disc of mass m and radius R about one of its diameters. c) If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure. What will be the Moment of inertia of the system? OR",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q37",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q15B",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15B",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Explain the term radius of gyration of a body.",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "If the acceleration of a rolling body through an inclined plane is given by a = 2 2 sin 1 / g K R θ ( ) ( ) + ( ) find the acceleration of a sphere of mass M and radius R.K is the radius gyration.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Using the above equation find the acceleration of a disc of radius R and mass M. If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.",
+          "page": 21
+        }
+      ],
+      "text": "a) Explain the term radius of gyration of a body. b) If the acceleration of a rolling body through an inclined plane is given by a = 2 2 sin 1 / g K R θ ( ) ( ) + ( ) find the acceleration of a sphere of mass M and radius R.K is the radius gyration. c) Using the above equation find the acceleration of a disc of radius R and mass M. If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q38",
+        "score": 0.938
+      }
+    },
+    {
+      "id": "saju-u06-ch07-q16",
+      "source": "saju",
+      "unit": 6,
+      "pre2023Chapter": 7,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "i) Which will reach the bottom first? b) ii) The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is 2 2 MR . Find its moment of inertia about an axis passing through its edge and parallel to its diameter.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "A ring of radius 2 m weighs 100 kg. It rolls along a horizontal floor so that its centre of mass has a speed of 20 cms-1. What is its total kinetic energy?",
+          "page": 21
+        }
+      ],
+      "text": "A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipping from the same height starting from rest. a) i) Which will reach the bottom first? b) ii) The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is 2 2 MR . Find its moment of inertia about an axis passing through its edge and parallel to its diameter. c) A ring of radius 2 m weighs 100 kg. It rolls along a horizontal floor so that its centre of mass has a speed of 20 cms-1. What is its total kinetic energy?",
+      "aneeshMatch": {
+        "id": "aneesh-u06-ch07-q39",
+        "score": 0.981
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "12_kamil_ch06.pdf",
+    "pyqStartPage": 8,
+    "pyq": [
+      {
+        "id": "kamil-u06-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "The rotational analogue of force is (a) energy (b) work (c) inertia (d) torque",
+        "solutionHint": {
+          "id": "hspta-u06-023",
+          "score": 0.667
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A cord of negligible mass is round the rim of a fly wheel mounted on a horizontal axle as shown in figure Calculate the angular acceleration of the wheel if steady pull of 25 N is applied on the cord. Moment of inertia of flywheel about the axis is M R 2 2",
+        "solutionHint": {
+          "id": "hspta-u06-056",
+          "score": 0.955
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 3,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "In pure rotational motion every particle of the body has the same angular velocity at any instant of time. State whether the statement is true or false",
+        "solutionHint": {
+          "id": "hspta-u06-024",
+          "score": 0.99
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Body Axis Moment of inertia Circular disc radius R Perpendicular to disc at centre .................... Thin circular ring, radius R .................... MR 2 2 Thin rod length L Perpendicular to rod at midpoint ..................... ...................... Perpendicular to plane at centre MR 2",
+        "solutionHint": {
+          "id": "hspta-u06-059",
+          "score": 0.74
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 5,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "2+1+1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "(a) Show that⃗ τ=d⃗L dt for rotational motion (b) State the law of conservation of momentum (c) Write an example for the motion in which angular momentum is conserved",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u06-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 6,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "What is the analogue of mass in rotational motion ?",
+        "solutionHint": {
+          "id": "hspta-u06-025",
+          "score": 0.6
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 7,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Define angular velocity. Write the equation showing its relation with linear velocity.",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u06-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 8,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "What are the factors on which the moment of inertia of a rigid body depends ?",
+        "solutionHint": {
+          "id": "apt-u06-q03",
+          "score": 0.867
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 9,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "The angular speed of a rotating body changes from ω1to ω2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases.",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u06-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 10,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Calculate the duration of a day when Earth shrinks to 1/8 of its initial volume. (sub qn)",
+        "solutionHint": {
+          "id": "apt-u06-q19",
+          "score": 0.62
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 11,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "3"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Angular momentum of a rotating body is⃗ L=⃗r X⃗P .Using this relation arrive d⃗L dt =⃗τ",
+        "solutionHint": {
+          "id": "apt-u06-q16",
+          "score": 0.883
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 12,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "2",
+          "3"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "(a) What are the analogue of mass and force in rotational motion ? (b) Derive an expression for the kinetic energy of a rotating body",
+        "solutionHint": {
+          "id": "apt-u06-q02",
+          "score": 0.504
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 13,
+        "examTags": [
+          "Improvement 2023"
+        ],
+        "marks": [
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "What are the factors affecting moment of inertia of an object ?",
+        "solutionHint": {
+          "id": "apt-u06-q14",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q14-14",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 14,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "1",
+          "2",
+          "2"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "(a) State the law of conservation of angular momentum. (b) Based on law of conservation of angular momentum, how does the speed of a ballet dancer vary when (i) outstretching her arms and legs (ii) folding her arms and legs (c) Derive the relation connecting torque and angular momentum",
+        "solutionHint": {
+          "id": "apt-u06-q15",
+          "score": 0.891
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q15-15",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 15,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "1"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "The moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane (a) M R 2 (b) M R 2 2 (c) 2 3 M R 2 (c) 2 5 M R 2",
+        "solutionHint": {
+          "id": "apt-u06-q10",
+          "score": 0.824
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q16-16",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 16,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "(a) State and explain : (i) Torque (ii) Angular momentum (b) Write the relation between torque and angular momentum",
+        "solutionHint": {
+          "id": "apt-u06-q02",
+          "score": 0.704
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q17-17",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 17,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "(a) In rotation of a rigid body about a fixed axis, every particle of the body has same (linear velocity / angular velocity) (b) The quantity angular velocity is ----------. (scalar / vector)",
+        "solutionHint": {
+          "id": "apt-u06-q05",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q18-18",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 18,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "(a) Write the expression for the kinetic energy of a rotating body. (b) A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad s -1 . The radius of the cylinder is 0.25 m. What is the kinetic energy associated with the rotation of the cylinder ?",
+        "solutionHint": {
+          "id": "apt-u06-q06",
+          "score": 0.939
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q19-19",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 19,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "For which of the following shapes, the centre of mass does not lie on the body : (a)Pencil (b)Dice (c)Shotput (d)Bangle",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u06-pyq-q20-20",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 20,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "What is moment of inertia of a body? Name the factors on which moment of inertia of a body depend.",
+        "solutionHint": {
+          "id": "apt-u06-q03",
+          "score": 0.556
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q21-21",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 21,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "(a)State and prove law of conservation of angular momentum. (b)What happens when the spinning ice skater (i)stretches her hands and (ii)folds her hands",
+        "solutionHint": {
+          "id": "apt-u06-q12",
+          "score": 0.559
+        }
+      },
+      {
+        "id": "kamil-u06-pyq-q22-22",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 6,
+        "number": 22,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 10,
+        "text": "(a)Define acceleration due to gravity at a place. (b)Obtain the value of acceleration due to gravity near the surface of Earth. (G= 6.67 x 10-11 Nm2kg-2 Mass of earh=6x1024 kg Radius of earth = 6400 km) (c)Show that the acceleration due to gravity varies with altitude. APPENDIX Appendix 1 To develop the angular momentum of a rigid body, we model a rigid body as being made up of small mass segments, mi . In the figure, a rigid body is constrained to rotate about the z-axis with angular velocity ω. All mass segments that make up the rigid body undergo circular motion about the z-axis with the same angular velocity. Fig (a) shows mass segment mi with position vector⃗ri from the origin and radius⃗ri to the z-axis. The magnitude of its tangential velocity is vi=Riω Because the vector⃗vi sand⃗ri are perpendicular to each other, the magnitude of the angular momentum of this mass segment is li=ri(mi vi)sin 90 Using the right-hand rule, the angular momentum vector points in the direction shown in fig(b).The sum of the angular momenta of all the mass segments contains components both along and perpendicular to the axis of rotation. Every mass segment has a perpendicular component of the angular momentum that will be cancelled by the perpendicular component of an identical mass segment on the opposite side of the rigid body if the body is symmetric about the axis of rotation. Thus, the component along the axis of rotation is the only component that gives a non zero value when summed over all the mass segments From fig (b), the component of ⃗li along the axis of rotation is (li)z=li sinθi=(rimivi)sinθi=(ri sinθi mi vi) = Rimi vi The net angular momentum of the rigid body along the axis of rotation is L=∑ i (⃗li)z=∑ i Rimi vi=∑ i Rimi(Riω) => L=ω∑ i mi(Ri) 2=I ω NOTE ➢ risinθi=Ri",
+        "solutionHint": null
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u06-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 6,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "Find the centre of mass of a uniform L-shaped lamina (a thin flat plate) with dimensions as shown. The mass of the lamina is 3 kg. Soln) [Ans x=5 6 m , y=5 6 m ]"
+      },
+      {
+        "id": "kamil-u06-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 6,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "A ring rolls along a plane surface . Show that the ratio between linear KE and the rotational KE of the ring is 1 : 1 Soln) KElin KErot = 1 2 mv 2 1 2 I ω 2= 1 2 mv 2 1 2 m R 2 v 2 R 2 =1 1"
+      },
+      {
+        "id": "kamil-u06-extra-q05-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 6,
+        "number": 5,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "Two particle of mass 5 kg and 10 kg respectively are attached to the two ends of a rigid rod of length 1m with negligible mass. The centre of mass of the system from the 5 kg particle is nearly at a distance of : [NEET 2020] (1) 80 cm (2) 33 cm (3) 50 cm (4) 67 cm Soln)"
+      },
+      {
+        "id": "kamil-u06-extra-q06-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 6,
+        "number": 6,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 11,
+        "pageEnd": 11,
+        "text": "Match the following A B Torque (⃗τ) Perpendicular to⃗ r and⃗ p Angular momentum (⃗L) ∑⃗F=0 Rotational equilibrium⃗ ω x⃗r Linear velocity (⃗v)⃗ r X⃗F ∑⃗τ=0 Soln) A B"
+      },
+      {
+        "id": "kamil-u06-extra-q07-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 6,
+        "number": 7,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 11,
+        "pageEnd": 11,
+        "text": "To maintain a rotor at a uniform angular speed of 200 rad/s , an engine needs to transmit a torque of 180 N m. What is the power required by the engine ? (Note: uniform angular velocity in the absence of friction implies zero torque. In practice, applied torque is needed to counter frictional torque). Soln) P=ω τ"
+      },
+      {
+        "id": "kamil-u06-extra-q08-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 6,
+        "number": 8,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 11,
+        "pageEnd": 11,
+        "text": "a) Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them. b) The rotational analogue of force is .................... c) A solid sphere is rotating about a diameter at an angular velocity ω. If it cools so that the radius reduces to 1/n of its original value, its angular velocity becomes............ Soln) a) Law of conservation of angular momentum b) Torque c) n 2ω"
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u06-q01",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 1,
+      "examTags": [
+        "Model 2026"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "qText": "a) Define moment of inertia b) State any two factors on which the moment of inertia of a rigid body depends",
+      "ansText": "Ans: a) ) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)i) mass of the body ii)position and orientation of body [MODEL 2026]"
+    },
+    {
+      "id": "apt-u06-q02",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 2,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "qText": "a) The rotational analogue of mass in linear motion is ..... b) Derive the relation between torque and angular momentum",
+      "ansText": "Ans: a) Moment of inertia b) ) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p + r × F dl dt = v × m v + τ (but v × v = 0) ∴ dl dt = τ"
+    },
+    {
+      "id": "apt-u06-q03",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 3,
+      "examTags": [
+        "Model 2025"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "qText": "a) Define moment of inertia b) what are the factors on which the moment of inertia of a rigid body depends",
+      "ansText": "Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b) i) mass of the body ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis"
+    },
+    {
+      "id": "apt-u06-q04",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 4,
+      "examTags": [
+        "Model 2025"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 23,
+      "qText": "a)State the law of conservation of angular Momentum b) The angular momentum of a rotating body is , l = r x p Using this relation arrive at the equation dl dt = τ",
+      "ansText": "Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) ) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p + r × F dl dt = v × m v + τ (but v × v = 0) ∴ dl dt = τ [MARCH 2025]"
+    },
+    {
+      "id": "apt-u06-q05",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "qText": "a) In rotation of a rigid body about a fixed axis ,every particle of the body has same......(linear velocity/angular velocity) b) The quantity angular velocity is ........(scalar/vector)",
+      "ansText": "Ans: a) Angular velocity b) vector [MARCH 2025]"
+    },
+    {
+      "id": "apt-u06-q06",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "qText": "a) Write the expression for kinetic energy of a rotating body b) A solid cylinder of mass 20kg rotates about its axis with angular speed of 100 rad/s. The radius of the cylinder is 0.25m.What is the kinetic energy associated with the rotation of cylinder?",
+      "ansText": "Ans: a) Rotational KE= 1 2 Iω2 b) I= 1 2 MR2 = 1 2 x 20x (0.25)2 = 0.625 kgm2 Rotational KE= 1 2 Iω2 = 1 2 x 0.625x(100)2 = 3125J"
+    },
+    {
+      "id": "apt-u06-q07",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 7,
+      "examTags": [
+        "Model 2024"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "qText": "a) Define moment of inertia of a body b) Which physical quantity is represented by the product of moment of inertia and angular velocity?",
+      "ansText": "Ans: a) The inability of a body to change the state of rest or uniform rotation by itself is called moment of inertia.it is r as the product of mass of the particle and square of distance from axis of rotation b)Angular momentum [MODEL 2024]"
+    },
+    {
+      "id": "apt-u06-q08",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 24,
+      "qText": "a) The rotational analogue of mass in linear motion is... b) The angular momentum of a rotating body is , l = r x p Using this relation arrive at the equation dl dt = τ",
+      "ansText": "Ans: a) moment of inertia b) ) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p + r × F dl dt = v × m v + τ (but v × v = 0) ∴ dl dt = τ 9,a)state and explain [MARCH 2024] (i) Torque (ii) Angular momentum b) Write the relation between torque and angular momentum Ans: a) (i) When an external force acting on a body has a tendency to rotate the body about an axis ,then the force is said to exert a torque.it is measured as the product of magnitude of force and perpendicular distance between the line of action of the force and axis of rotation ie torque τ = r x F (ii) the moment of linear momentum of a particle about an axis is called angular momentum. it is measured as the product of magnitude of linear momentum and perpendicular distance of the particle from the axis of rotation ie angular momentum l = r x p b) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p + r × F dl dt = v × m v + τ (but v × v = 0) ∴ dl dt = τ"
+    },
+    {
+      "id": "apt-u06-q10",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 10,
+      "examTags": [
+        "March 2024"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "qText": "The moment of inertia of a disc about an axis passing through The centre and perpendicular toits plane is...",
+      "ansText": "Ans: I= 1 2 MR2"
+    },
+    {
+      "id": "apt-u06-q11",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 11,
+      "examTags": [
+        "Model 2023"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 25,
+      "qText": "a) What is moment of force? b) Under what conditions, the torque due to an applied force is zero ? Ana: a) torque or rotating effect of force b) i) when force is applied on origin or axis of rotation ii) when angle between position vector and force is zero or 1800",
+      "ansText": ""
+    },
+    {
+      "id": "apt-u06-q12",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 12,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "qText": "a) State law of conservation of angular momentum b) What is the torque of the force F = (2î- 5ĵ +4k̂ ) acting at the point r = (3î-+3ĵ +3k̂) about the origin",
+      "ansText": "Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b) τ = r x F = î ĵ k̂ 3 3 3 2 -5 4 = î (12- -15) - ĵ(12-6) + k̂ (-15-6) = 27î- 6ĵ -21k̂"
+    },
+    {
+      "id": "apt-u06-q13",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "qText": "The point at which the whole mass of the body is supposed to be concentrated is called..........",
+      "ansText": "Ans: centre of mass [MARCH 2023]"
+    },
+    {
+      "id": "apt-u06-q14",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 14,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "qText": "What are the factors affecting moment of inertia of an object",
+      "ansText": "Ans: i) mass of the body [MARCH 2023] ii)position and orientation of body (iii) size and shape of body (iv) distribution of mass about axis"
+    },
+    {
+      "id": "apt-u06-q15",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 15,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 25,
+      "pageEnd": 25,
+      "qText": "a) State law of conservation of angular momentum b) Based on law of conservation of angular momentum ,how does the speed of a ballet dancer vary when i) Outstretching her arms and legs ii) Folding her arms and legs",
+      "ansText": "Ans: a) When no external torque act on the body ,the net angular momentum of a rotating rigid body remains constant b)L= Iω i) on out stretching radius r increases therefor I increases, ω decreases ii) On folding radius r decreases therefor I decreases, ω increases [Model 2022]"
+    },
+    {
+      "id": "apt-u06-q16",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 16,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 25,
+      "pageEnd": 26,
+      "qText": "The angular momentum of a rotating body is , l = r x p Using this relation arrive at the equation dl dt = τ",
+      "ansText": "Ans: ) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p + r × F dl dt = v × m v + τ (but v × v = 0) ∴ dl dt = τ [MODEL 2022] 17 i) What are analogues of mass and force in rotational motion ii) Derive an expression for kinetic energy of a rotating body Ans: i) moment of inertia and torque ii) KE of a particle = 1 2mv2 but v= rω KE = 1 2mr2ω2 KE of whole body = ∑1 2 mr2ω2= 1 2 ω2 ∑mr2 but ∑mr2 =I KE== 1 2Iω2 [JUNE 2022] 18 The angular speed of a rotating body changes from ω1 to ω2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases. Ans: I1ω1 = I2ω2 but I= MK2 MK1 2 ω1 = Mk2 2ω2 K1 K2 =√ ω2 ω1 [JUNE 2022]"
+    },
+    {
+      "id": "apt-u06-q19",
+      "source": "apt_kozhikode",
+      "unit": 6,
+      "number": 19,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 26,
+      "pageEnd": 27,
+      "qText": "a) τ is the torque and L is the angular momentum of rotating rigid body show that dL⃗ dt = τ b) Calculate the duration of a day when earth shrinks to 1 8 th of its initial volume",
+      "ansText": "Ans: a) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p + r × F dl dt = v × m v + τ (but v × v = 0) ∴ dl dt = τ b) I1ω1 = I2ω2 V2 = 1 8 V1 ∴ R2 = R1 2 For sphere I= 2 5 MR2 and ω = 2π T 2 5 MR1 2 × 1 T1 = 2 5 MR2 2 × 1 T2 R12 T1 = R22 T2 R12 T1 = (R1 2 )2 T2 T2 = T1 4 = 24 4 6hrs"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u06-001",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "The time rate of change of angular momentum is called....",
+      "ansText": "Ans: Torque."
+    },
+    {
+      "id": "hspta-u06-002",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Radius of gyration of a disc rotating about an axis passing through the centre and perpendicular to the disc",
+      "ansText": "Ans: R √2"
+    },
+    {
+      "id": "hspta-u06-003",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 3,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "In pure rotation all particles in a body have the same.......",
+      "ansText": "Ans: Angular velocity."
+    },
+    {
+      "id": "hspta-u06-004",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Relation between linear velocity and angular velocity is....",
+      "ansText": "Ans: ω×R"
+    },
+    {
+      "id": "hspta-u06-005",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Moment of linear momentum is called.....",
+      "ansText": "Ans: Angular momentum."
+    },
+    {
+      "id": "hspta-u06-006",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Moment of force is.........",
+      "ansText": "Ans: Torque."
+    },
+    {
+      "id": "hspta-u06-007",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "A ring and a disc of same radius are allowed to roll from same height over an inclined plane. Which one will reach the ground first?",
+      "ansText": "Ans: Disc."
+    },
+    {
+      "id": "hspta-u06-008",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "The relation between linear acceleration and angular acceleration is......",
+      "ansText": "Ans: a=rα"
+    },
+    {
+      "id": "hspta-u06-009",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "The product of moment of inertia of a body and its angular velocity will give......",
+      "ansText": "Ans: Angular momentum."
+    },
+    {
+      "id": "hspta-u06-010",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Unit of angular momentum is.....",
+      "ansText": "Ans: kgm2/s."
+    },
+    {
+      "id": "hspta-u06-011",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Unit of torque is....",
+      "ansText": "Ans: Nm or Joule."
+    },
+    {
+      "id": "hspta-u06-012",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Unit of Moment of inertia is......",
+      "ansText": "Ans: kgm2"
+    },
+    {
+      "id": "hspta-u06-013",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Dimensional Formula of Angular momentum is....",
+      "ansText": "Ans: [ML2T-1]"
+    },
+    {
+      "id": "hspta-u06-014",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Dimensional Formula of Torque is....",
+      "ansText": "Ans: [ML2T-2]"
+    },
+    {
+      "id": "hspta-u06-015",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Is Angular momentum a scalar or vector?",
+      "ansText": "Ans: Vector. (Axial vector)."
+    },
+    {
+      "id": "hspta-u06-016",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 16,
+      "scoreSection": "One",
+      "page": 87,
+      "qText": "Angular momentum has the same dimensional formula as that of.......",
+      "ansText": "Ans: Plank's constant."
+    },
+    {
+      "id": "hspta-u06-017",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "Work and......... has the same dimensional formula.",
+      "ansText": "Ans: Torque."
+    },
+    {
+      "id": "hspta-u06-018",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The quantity MK2 is called......",
+      "ansText": "Ans: Moment of Inertia"
+    },
+    {
+      "id": "hspta-u06-019",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "If external torque acting on a system is zero, which physical quantity is conserved? (linear momentum /Angular momentum)",
+      "ansText": "Ans: Angular momentum"
+    },
+    {
+      "id": "hspta-u06-020",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 20,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "What are the rotational equivalents for the physical quantity force?",
+      "ansText": "Ans: Torque"
+    },
+    {
+      "id": "hspta-u06-021",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 21,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "Write equation connecting torque and force",
+      "ansText": "Ans:⃗τ=⃗r X⃗F"
+    },
+    {
+      "id": "hspta-u06-022",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 22,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "Write equation connecting angular momentum linier momentum",
+      "ansText": "Ans:⃗L=⃗r X⃗P"
+    },
+    {
+      "id": "hspta-u06-023",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 23,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The rotational analogue of force is------------------",
+      "ansText": "Ans: Torque."
+    },
+    {
+      "id": "hspta-u06-024",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 24,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "In pure rotational motion every particle of the body has the same angular velocity at any instant of time. State whether this statement is True or False.",
+      "ansText": "Ans: True"
+    },
+    {
+      "id": "hspta-u06-025",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 25,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The rotational analogue of mass is called............",
+      "ansText": "Ans: Moment of inertia."
+    },
+    {
+      "id": "hspta-u06-026",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 26,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "If M is the mass and R is the radius of the sphere, write an equation for the moment of inertia of the sphere about a diameter.",
+      "ansText": "Ans: I sphere=2 MR 2 5"
+    },
+    {
+      "id": "hspta-u06-027",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 27,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "In translatory motion, angular momentum......... i) is always zero ii) is always greater than one iii) may be present iv) is always infinite",
+      "ansText": "Ans: (iii) may be present."
+    },
+    {
+      "id": "hspta-u06-028",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 28,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The demonstration of conservation of angular momentum is schematically shown in the figures. Identify the figure which has more angular velocity.",
+      "ansText": "Ans:Figure 2"
+    },
+    {
+      "id": "hspta-u06-029",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 29,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The angular momentum of a particle is the rotational analogue of its -----------------",
+      "ansText": "Ans: linear momentum."
+    },
+    {
+      "id": "hspta-u06-030",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 30,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The equation connecting angular momentum and linear momentum are ...............",
+      "ansText": "Ans:⃗ l =⃗r x⃗P"
+    },
+    {
+      "id": "hspta-u06-031",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 31,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "The moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by .......................",
+      "ansText": "Ans: I disc=MR 2 2"
+    },
+    {
+      "id": "hspta-u06-032",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 32,
+      "scoreSection": "One",
+      "page": 88,
+      "qText": "Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them.",
+      "ansText": "Ans:Law of conservation of angular momentum."
+    },
+    {
+      "id": "hspta-u06-033",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 33,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Two identical concentric rings each of mass M and radius R are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system? i) 3/2 MR2 ii) 2 MR2 iii) 3 MR2 iv) 1⁄4 MR2",
+      "ansText": "Ans: i) 3/2 MR2"
+    },
+    {
+      "id": "hspta-u06-034",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 34,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "A solid sphere is rotating about a diameter at an angular velocity ω. If it cools so that the radius reduces to 1/n of its original value, its angular velocity becomes...... (i) ω/n ii) ω/n 2 iii) nω iv) n 2 ω",
+      "ansText": "Ans:n 2 ω"
+    },
+    {
+      "id": "hspta-u06-035",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 35,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Moment of inertia of a disc along the diameter is.......",
+      "ansText": "Ans: MR2/4"
+    },
+    {
+      "id": "hspta-u06-036",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 36,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "The inability to stop rotational motion is called.........",
+      "ansText": "Ans: Moment of inertia"
+    },
+    {
+      "id": "hspta-u06-037",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 37,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Why spokes are provided in bicycle wheel?",
+      "ansText": "Ans: This increases moment of inertia even when the mass is small. This ensures uniform speed."
+    },
+    {
+      "id": "hspta-u06-038",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 38,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "A ballet dancer, an acrobat and an ice skater make use of an important principle in physics. Which is that principle?",
+      "ansText": "Ans: Conservation of angular momentum."
+    },
+    {
+      "id": "hspta-u06-039",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 39,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "A cat is able to land on her feet after a fall. Which principle of physics is being used by her?",
+      "ansText": "Ans: Principle of conservation of angular momentum."
+    },
+    {
+      "id": "hspta-u06-040",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 40,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "A body is rotating in steady rate. What is torque acting on the body?",
+      "ansText": "Ans: Zero. Torque is required only for producing angular acceleration."
+    },
+    {
+      "id": "hspta-u06-041",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 41,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Is radius of gyration of a body constant quantity?",
+      "ansText": "Ans: No. It changes with change in position of the axis of rotation."
+    },
+    {
+      "id": "hspta-u06-042",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 42,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "If two masses are equal, where does their centre of mass lie?",
+      "ansText": "Ans: Midway between the two masses"
+    },
+    {
+      "id": "hspta-u06-043",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 43,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Name the constant whose dimensions are same as that of angular momentum.",
+      "ansText": "Ans: Planck's constant"
+    },
+    {
+      "id": "hspta-u06-044",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 44,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Does the radius of gyration depend upon the speed of rotation of the body?",
+      "ansText": "Ans: No"
+    },
+    {
+      "id": "hspta-u06-045",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 45,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "Work done by centrifugal force is.....",
+      "ansText": "Ans: zero"
+    },
+    {
+      "id": "hspta-u06-046",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 46,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "If most of the mass is concentrated on the rim, what will be the radius of gyration of the wheel about the axis passing through centre of gravity and perpendicular to the plane?",
+      "ansText": "Ans: It will be equal to the radius of the wheel"
+    },
+    {
+      "id": "hspta-u06-047",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 47,
+      "scoreSection": "One",
+      "page": 89,
+      "qText": "If angular momentum is conserved in a system whose moment of inertia is decreased, its rotational Kinetic energy will be",
+      "ansText": "Ans: Not conserved"
+    },
+    {
+      "id": "hspta-u06-048",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 48,
+      "scoreSection": "One",
+      "page": 90,
+      "qText": "Fly wheels are used in machines. Why?",
+      "ansText": "Ans: To store rotational kinetic energy."
+    },
+    {
+      "id": "hspta-u06-049",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why? {NB:-Ladder is placed vertically near a wall}",
+      "ansText": "Ans: torque increases. As we climb up, torque with respect to lower edge of the ladder increases which may turn the ladder backwards."
+    },
+    {
+      "id": "hspta-u06-050",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "Write an expression for the moment of inertia of the sphere about its axis passing through the centre. What is its radius of gyration?",
+      "ansText": "Ans: Moment of inertia of sphere I = 2 5 M R2 M K2 = 2"
+    },
+    {
+      "id": "hspta-u06-051",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "M R2 => K = √ 2 5 R 3 Moment of inertia can be regarded as a measure of rotational inertia. Why? Write any two factors on which the moment of inertia of a rigid body depends.",
+      "ansText": "Ans: Moment of inertia resists any change in the rotational motion of the body. So it is called rotational inertia. (Note: Inertia means \"resistance to change\") 4 The moments of inertia of two rotating bodies A and B are IA and IB (IA > IB) and their angular Momentum are equal. Which one has a greater kinetic energy? Explain. Ans: We have K.E = L 2 2I K.EA = L 2 2I A and K.EB = L 2 2I B . Since IA > IB K.EA < K.EB 5 Remya stands at the centre of a turntable with her two arms outstretched. The table with an angular speed of 40 revolutions / minute. a) What will happen to the moment of inertia if she folds her hands back? b) If the angular speed is increased to 100 revolutions / minute, what will be the new moment of inertia? Ans: a) Moment of inertia decreases. b) We have according to the law of conservation of angular momentum, I1 ω1 = I2 ω2 I1 × 40 = I2 × 100 or I2 = I1 × 0.4 . Moment of inertia will be 0.4 times initial value."
+    },
+    {
+      "id": "hspta-u06-052",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "Explain Parallel axes theorem",
+      "ansText": "Ans: Parallel axes theorem statement I '=I c+MR 2"
+    },
+    {
+      "id": "hspta-u06-053",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "Distinguish linear motion and Rotational motion",
+      "ansText": "Ans: linear motion: All particles in the system have same velocity. Rotational motion: All particles in the system have same angular velocity"
+    },
+    {
+      "id": "hspta-u06-054",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "Derive the relation between torque and angular momentum",
+      "ansText": "Ans: Angular momentum ⃗L=⃗r×⃗P P=m×v d⃗L dt = d dt (⃗r×⃗P)=⃗r ×d⃗P dt + d⃗r dt ×⃗P Where d⃗r dt ×⃗P=⃗v xm x⃗v=0 d⃗L dt =⃗r×⃗F =τ (Torque)"
+    },
+    {
+      "id": "hspta-u06-055",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 90,
+      "qText": "In the case of a ring, show that both the translational and rotational kinetic energy have the same value.",
+      "ansText": "Ans: Translational Kinetic energy, KEt=1 2 mv 2 Rotational kinetic energy, KEr=1 2 I ω 2 For a ring I=MR 2,ω= v R Therefore KEr=1 2 MR 2( v R ) 2 =1 2 Mv 2=KEt That is both the translational and rotational kinetic energy have the same value."
+    },
+    {
+      "id": "hspta-u06-056",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 91,
+      "qText": "A cord of negligible mass is wound round the rim of a fly wheel mounted on a horizontal axis as shown in figure. Calculate the angular acceleration of the wheel if steady pull of 25 N is applied on the cord. Moment of inertia of fly wheel about its axis I=MR 2 2",
+      "ansText": "Ans: We have torque τ=I α=FR Therefore MR 2 2 α=FR MR 2 α=F α= 2 F MR = 2x 25 20x 20 x10 -2=12.5rad s -2"
+    },
+    {
+      "id": "hspta-u06-057",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 91,
+      "qText": "Find the moment of inertia of the ring about its diameter.",
+      "ansText": "Ans:We have Iring =MR2 By Perpendicular axes theorem Id + Id = MR2 2Id = MR2 I d= MR 2 2 This is the Moment of inertia of a thin circular ring of radius 'R' and mass 'M' about an axis passing through diameter."
+    },
+    {
+      "id": "hspta-u06-058",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 91,
+      "qText": "What do you mean by the radius of gyration of a rolling body?",
+      "ansText": "Ans: Radius of gyration is defined as the distance from the axis of rotation to a point where the total mass of the body is supposed to be concentrated, so that the moment of inertia about the axis may remain the same about the same axis of rotation That is I=MK2 Therefore , Radius of gyration K=√ I M"
+    },
+    {
+      "id": "hspta-u06-059",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 91,
+      "qText": "Fill in the blanks : Body Axis Moment of inertia Circular disc radius R Perpendicular to disc at centre Thin Circular ring radius R MR 2 2 Thin rod length L Perpendicular to rod, at mid- point Perpendicular to plane, at centre MR2 Id Id Iring",
+      "ansText": "Ans: Body Axis Moment of inertia Circular disc radius R Perpendicular to disc at centre MR 2 2 Thin Circular ring radius R About diameter MR 2 2 Thin rod length L Perpendicular to rod, at mid-point ML 2 12 Circular ring of radius R Perpendicular to plane, at centre MR2"
+    },
+    {
+      "id": "hspta-u06-060",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 92,
+      "qText": "The moment of inertia of a thin rod of mass M and length l about an axis perpendicular to the rod at its mid point is ML 2 12 . Find the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod.",
+      "ansText": "Ans: Moment of inertia of a thin rod (scale) of length 'L' about an axis passing through mid point and perpendicular is given by Irod= ML 2 12 By Parallel axis theorm, I end=I rod+M ( L 2 ) 2 = I end= ML 2 12 + ML 2 4 = I end= ML 2 3 This is the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod."
+    },
+    {
+      "id": "hspta-u06-061",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 92,
+      "qText": "A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad. s -l . The radius of the cylinder is 0.25 m. What is the magnitude of angular momentum of the cylinder about its axis?",
+      "ansText": "Ans:Angular momentum L=I ω= MR 2 2 ω Therefore L=20 x0.25 2 2 100=62.5Js"
+    },
+    {
+      "id": "hspta-u06-062",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 92,
+      "qText": "The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.",
+      "ansText": "Ans: Figure (a). Angular momentum L =Iω is a constant . Thus when she stretches his hands moment of inertia 'I' increases and hence angular velocity 'ω' decreases. 17 Match the following: Ans: A B Torque τ⃗ r x⃗F Angular momentum (L) Perpendicular to r and P Rotational equilibrium Σ τ=0 Linear velocity ⃗ ω x⃗r"
+    },
+    {
+      "id": "hspta-u06-063",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 93,
+      "qText": "State the theorem of parallel axes on a moment of inertia.",
+      "ansText": "Ans:Theorem of parallel axes states that \"The moment of inertia of a body about any axis is equal to the sum of the moment of inertia of the body about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes\"."
+    },
+    {
+      "id": "hspta-u06-064",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 19,
+      "scoreSection": "Two",
+      "page": 93,
+      "qText": "If the polar ice cap melts what will happen to the length of the day?",
+      "ansText": "Ans: For earth, angular momentum is a constant(Lω=constant.ie no torque acts on the earth).When the polar ice cap melts, the water thus formed will flow down to the equatorial region. The accumulation of water in equatorial will increase the moment of inertia I of earth. In order to keep the angular momentum as constant,ω will decrease. The decrease in 'ω' will increase the length of the day"
+    },
+    {
+      "id": "hspta-u06-065",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 93,
+      "qText": "A girl has to lean towards right when carrying a bag in her left hand. Why?",
+      "ansText": "Ans: When a girl carries her bag in her left hand, the centre of gravity of system will shift towards left. In order to bring it in the middle, the girl has to lean towards right."
+    },
+    {
+      "id": "hspta-u06-066",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 21,
+      "scoreSection": "Two",
+      "page": 93,
+      "qText": "If the earth losses the atmosphere what will happen to the length of the day?",
+      "ansText": "Ans: For earth, angular momentum is a constant(Lω=constant.ie no torque acts on the earth).When earth losses the atmosphere, I decreases and ω increases to keep L as constant.Hence length of the day decreases."
+    },
+    {
+      "id": "hspta-u06-067",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 22,
+      "scoreSection": "Two",
+      "page": 93,
+      "qText": "How does a circus acrobat and a diver take advantage of conservation of angular momentum?",
+      "ansText": "Ans: The diver while leaving the spring board, is throwing himself in a rotational motion. When he brings his hands and legs close, moment of inertia I decrease and ω increases. But before reaching water he will stretch his hands and legs. Hence moment of inertia I increases and ω decreases. So that he gets a smooth entry into the water."
+    },
+    {
+      "id": "hspta-u06-068",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 23,
+      "scoreSection": "Two",
+      "page": 94,
+      "qText": "Wheels of vehicles are in the from of rings rather than discs. Why?",
+      "ansText": "Ans: Moment of inertia of ring is greater than that of a disc for the same massager the moment of inertia greater the rotational motion. So the wheels are in the form of rings for vehicles."
+    },
+    {
+      "id": "hspta-u06-069",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 24,
+      "scoreSection": "Two",
+      "page": 94,
+      "qText": "Two satellites of equal masses, which can be considered as particles are orbiting the earth. (a) Will their moments of inertia same or different? (b)What will happen to moment of inertia when they are orbiting the earth with same heights?",
+      "ansText": "Ans: A particle of mass 'M' revolving at a distance 'r' from the axis of rotation possesses moment of inertia, I = Mr2 When the two satellites are of equal masses, I ∝r 2 i.e.,the moment of inertia of the satellite will be proportional to the square of the distance from the centre of the earth. Hence in the first case, the two satellites have different moment of inertia and in the second case, the two satellites have the same moment of inertia. 1 a) The rotational analogue of force is ......... b) The rotational analogue of mass is ............ Ans: a) Torque b) Moment of inertia c) The turning effect of force is maximum when the angle between ⃗r and ⃗f is................... Ans: 900 2 A wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel? Ans: A wheel is a ring. For ring I = M R2 = 1000 x 12 = 1000 kg m2 Given initial frequency υi = 420 revolution per minute = 420 60 = 7 revolution per second. Initial angular velocity ωi = 2 π υi = 2 x22 7 x 7 = 44 rad/s Final angular velocity ωi = 0 Total angular displacement before stopping θ = 14 x 2 π = 28 π rad According to work energy theorem, the work done = the total change of kinetic energy That is, W = τ θ = ½ I ωf 2 - ½ I ωi 2 τ = 1 2 ×1000× (44 ) 2-0 28× 22 7 = 11000 Nm 3 A wheel starting from rest acquires an angular velocity of 10 rad/s in two seconds. The moment of inertia of the wheel is 0.4 kg m2. Calculate the torque acting on it. Ans: Given, ωi = 0 ωf = 10 rad/s t = 2 s I = 0.4 kg m2 We have τ = I α = I × ωf -ωi t = 0.4 × 10-0 2 = 2 Nm 4 A solid cylinder of mass 20kg rotates about its axis with an angular speed of 100 rad s-1. The radius of the cylinder is 0.25m. What is the magnitude of angular momentum of the cylinder about its axis? Given, M = 20 kg, ω = 100 rad/s, R = 0.25 m We have L = I ω = M R 2 2 ω = 20×(0.25) 2 2 ×100m = 62.5 kg m2/s 5 Remya stands at the centre of a turntable with her two arms outstretched. The table with an angular speed of 40 revolutions / minute. a) What will happen to the moment of inertia if she folds her hands back? b) If the angular speed is increased to 100 revolutions / minute, what will be the new moment of inertia? Ans: a) Moment of inertia increases. b) We have according to the law of conservation of angular momentum, I1 ω1 = I2 ω2 I1 × 40 = I2 × 100 or I2 = I1 × 0.4 . Moment of inertia will be 0.4 times initial value. 6 Moment of inertia of a uniform disc about an axis passing through the centre and perpendicular to the plane is MR2/2 a) State Perpendicular axes theorem (1 score) b) Derive the expression for moment of inertia of a uniform disc about an axis passing through the diameter. (2 score) Ans: a) Statement I z=I x+I y b) I x=I y=I d I z=2I d I d= I z 2 I d= MR 2 2 2 I d= MR 2 4 7 A girl rotates on a swivel chair as shown below. a.)What happens to her angular speed when she stretches her arms? b.) Name and state the conservation law applied for your justification. Ans:(a) Angular speed decreases. (b) Conservation of Angular momentum. If the total external torque on a system of particles is zero, then the total angular momentum of the system is conserved. 8 The handle of a door is always found at one edge of the door which is located at a maximum possible distance away from hinges. (a)Give reason for it. (b)In which direction will the torque act while the door opens inside the room? (c) If the door handle is fixed at the middle of the door, what difference do you feel in the applied force to open the door. Ans: (a) Torque τ = r F sinϴ From the above equation it is clear that, we get maximum torque when the handle of the door is located at a maximum possible distance(r) away from hinge. (b)The direction of torque is always along the axis of rotation of door. (c)If the door handle is fixed at the middle, more force must be applied to get maximum torque that is required to open the door. 9 (a) Moment of inertia is also called rotational inertia.why? (b) How will you distinguish a hard boiled egg from a raw egg by spinning each on the table. Ans: (a)Rotational inertia is measured in terms of moment of inertia. Hence moment of inertia is also called rotational inertia. (b) A raw egg has more moment of inertia than boiled egg. Hence raw egg spins more time than boiled egg. 10 A circular disc of mass 0.15kg and radius 0.1m makes 120 revolutions in one minute about its own axis.Calculate its angular momentum. Ans: L=I ω = MR 2 2 × 2πf = 0.15×0.1 2 2 ×2π× 120 60 = 94.2×10-4 kgm2S-1 11 A child sits stationary at one end of a long trolley moving uniformly with speed v on a smooth horizontal floor. If the child gets up and runs about on the trolley in any manner, what is the effect on the speed of the centre of mass of the (trolley+child)system? Ans: The forces involved in the given problem are the internal forces of the system. No external force acts on the system when the child runs. So, there will be no change in the speed v of the centre of mass of the trolley-child system. 12 A solid sphere is rotating about a diameter at an angular velocity ω.If it cools so that its radius reduces to 1 n of its original value, its angular velocity becomes.... Ans: I1ω1 = I2ω2 2 5 mR 2 × ω = 2 5 m ( R n ) 2 ω I ω I = n2ω 13 A coin is rolling on a plane surface.What fraction of its total kinetic energy is rotational? Ans: Total Kinetic energy, TE = 1 2 mv 2 + 1 2 I ω 2 But I = mr 2 4 , ω = v r TE = 1 2 mv 2 + 1 2 mr 2 4 v 2 r 2 = 1 2 mv 2 + 1 4 mv 2 TE = 3 4 mv 2 , Rotational kinetic energy KE = 1 4 mv 2 Rot . KE T .E = 1/2mv 2 3/4mv 2 = 1 3 14 A ring rolls down the inclined plane without slipping.Find the velocity of the ring when it reaches the ground. Ans: When a ring of mass 'm' rolls down from a height h,the potential energy converts into translational kinetic energy and rotational kinetic energy.when body reaches the bottom, mgh = K.E tran+K.E rot = 1 2 mv 2 + 1 2 I ω 2 But I = mr2 , and ω = v r mgh = 1 2 mv 2 + 1 2 mr 2 × ( v r ) 2 = 1 2 mv 2 + 1 2 mv 2 mgh = mv2 , v = √gh"
+    },
+    {
+      "id": "hspta-u06-070",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 1,
+      "scoreSection": "Four",
+      "page": 97,
+      "qText": "We know that angular momentum is a quantity associated with rotation of a body. a) Write down the dimensional formula of Angular momentum. (1score). b) When polar ice melts what will happen to the duration of a day? (3 score)",
+      "ansText": "Ans: a) ML2T-1. b)According to law of conservation of Angular momentum Iω = a constant. I= MR2 When polar ice is in solid form r is small so I is small, then w will be large. When ice melts r increases so I will increase and hence w will decrease. So when polar ice melts rotation of earth become slow, so duration of a day will increase. 2 a)Write down the equation for Moment of inertia of a disc passing through its centre of mass and perpendicular to the disc? (1 score) b) Find the Moment of inertia of the disc tangential to the surface and parallel to the disc? (3 score) Ans: a) MR2/2. b) Moment of inertia of the disc through its diameter is = MR2/4. According to parallel axes theorem. I'=Icm+Ma2 I'= MR2/4 + MR2 I' = 5/4 MR2 3 a)In the absence of external torque........ Of an isolated system remains constant (1 score). b) Why planets move faster at near region of sun and slower when they are far away?(3 score) Ans: a) Angular momentum. b) we know that when external torque is zero, Angular momentum remains constant. Iw= a constant. When planets are at near region of sun their r will be small. So I will be small. (I=MR2). So their w will be large. When planets are at far regions, r is large, so I is large, then w will be small. So planets are slow at far regions. 4 a) Can centre of mass of a body be a point outside the body? b) Find moment of inertia of a disc of mass 9.5Kg having radius0.4m about an axis passing through centre of mass and perpendicular to the surface? (2 score). c) Find its moment of inertia about its diameter? (1 score) Ans: a) Yes, in the case of a ring. b) I= MR2/2 I= 9.5×0.4×0.4/2 I= 0.76Kgm2 c) I'= 0.76/2 I'= 0.38Kgm2 5 State theorem of perpendicular axes on moment of inertia. Derive an expression to find the moment of inertia of a disc about one of its diameters with the help of a neat diagram. Ans:Theorem of Perpendicular axes states that \"The moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes concurrent with perpendicular axis and lying in the plane of the body.\" Here IZ= IX +IY Where IZ --> Moment of Inertia about Z-axis. IX --> Moment of Inertia about X-axis. IY --> Moment of Inertia about Y-axis. Moment of inertia of a thin circular disc of radius 'R' and mass 'M' about an axis passing through diameter: We have I disc=MR 2 2 By Perpendicular axes theorem I d+I d= MR 2 2 2I d=MR 2 2 I d= MR 2 4 This is the Moment of inertia of a thin circular disc of radius 'R' and mass 'M' about an axis passing through diameter. 6 (a)Show that τ=dl dt for rotational motion. τ (b) State the law of conservation of angular momentum. (c) Write an example for the motion in which angular momentum is conserved. Ans: (a) We have ⃗ l =⃗r x⃗P Therefore d⃗l dt = d(⃗r x⃗P) dt d⃗l dt =⃗r x d⃗P dt + d⃗r dt x⃗P d⃗l dt =⃗r x⃗F+⃗v x(m⃗v) Therefore d⃗l dt =⃗τ (Because ⃗r x⃗F=τ and ⃗v x⃗v=0 ) Thus Torque is equal to the rate of change of angular momentum. (b)Law of conservation of Angular momentum: If the total external torque on a system of particles is zero, then the total angular momentum of the system is conserved. (c)Planetary motion. 7 In a hammer throw event, a solid sphere of mass 16kg is tied to a light 50cm long chain. A sportsman gives to it a constant moment of 30 Nm for 10 seconds and then throws the sphere. Consider the sphere as a point mass. (a)Find the moment of inertia about the axis of rotation. (1) (b)If 'L'is the angular momentum and 'τ' is the torque, show that τ = dL dt (2) (c) Write an example for the motion in which an angular momentum remains constant (1) Ans: (a)Moment of inertia I = mr2 = 16 × 0.5 = 8 Kgm2 (b) Angular momentum of a particle, ⃗l=⃗r×⃗p when differentiate on both side, we get⃗ dl dt = d dt (⃗r×⃗p) = ⃗r×⃗dp dt +⃗dr dt ×⃗p = ⃗r×⃗f +⃗v×⃗p = ⃗r×⃗f +⃗vm×⃗v⃗ dl dt =⃗r×⃗f where ⃗v×⃗v = 0 ⃗ dl dt =⃗τ ie the rate of change of angular momentum is the torque applied to it. This is similar to force equal to rate of change of linear momentum. (c)Motion of earth around sun 8 Explain why friction is necessary to make the disc in roll in the direction indicated. (a) Give the direction of the frictional force at B and the sense of frictional torque, before perfect rolling begins. (1) (b)What is the force of friction after perfect rolling begins? (1) (c) A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rads-1.The radius of the cylinder is 0.25m. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of the angular momentum of the cylinder about its axis? (2) Ans: Friction is necessary for rolling (a)Frictional force at B opposes velocity of B.This frictional force provides frictional torque which opposes the angular motion. (b)Perfect rolling ensures the force of friction is zero (c)Moment of inertia of the cylinder about its axis = 1 2 mr 2 = 1 2 × 20 × (0.25)2 = 0.625kgm2 Rotational kinetic energy Erot = 1 2 I ω 2 = 1 2 × 0.625 × (100)2 = 3125J Angular momentum L = Iω = 0.625 × 100 = 62.5 Js"
+    },
+    {
+      "id": "hspta-u06-071",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 1,
+      "scoreSection": "Five",
+      "page": 99,
+      "qText": "Moment of inertia about a diameter of a ring is I d= MR 2 2 a) Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter. b) Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring. c) The rotational analogue of mass is .................",
+      "ansText": "Ans: (a) Parallel axes theorem. (b)We have I diameter= MR 2 2 By Parallel axis theorem Itangent=I diameter+ MR 2 Itangent= MR 2 2 +MR 2=3 MR 2 2 (c) Moment of inertia."
+    },
+    {
+      "id": "hspta-u06-072",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 2,
+      "scoreSection": "Five",
+      "page": 99,
+      "qText": "The rotational analogue of force is moment of force, also called torque. a) The turning effect of force is maximum when the angle between r and F is............. ⃗ ⃗ b) A wheel starting from rest acquires an angular velocity of 10 rad/s in two seconds. The moment of inertia of the wheel is 0.4 kg m 2 . Calculate the torque acting on it. c) The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.",
+      "ansText": "Ans: (a) 900. (b) Torque τ=I α=I ω t τ=0.4 x 10 2 =2J (c)When a person is high up on the ladder, than a large torque is produced due to his weight about the point of contact between the ladder and the floor. Whereas when he starts climbing up, the torque is small. Due to this reason, the ladder is more apt to slip, when one is high up on it."
+    },
+    {
+      "id": "hspta-u06-073",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 3,
+      "scoreSection": "Five",
+      "page": 100,
+      "qText": "Moment of inertia is the analogue of mass in rotational motion. But unlike mass; it is not a fixed quantity. a) Moment of inertia can be regarded as a measure of rotational inertia. Why? b) Write any two factors on which the moment of inertia of a rigid body depends. c) The moments of inertia of two rotating bodies A and B are I A and I B (I A > I B ) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.",
+      "ansText": "Ans: (a) The moment of interia about a given axis resists a change in its rotational motion. Thus it can be regarded as a measure of rotational inertia of the body. (b) (i)The mass of the body, (ii) Its shape and size; (c) We have KE= L 2 2I Here L, the angular momentum is a constant. Therefore KE α 1 I Given I A > I B Therefore KEB > KEA"
+    },
+    {
+      "id": "hspta-u06-074",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 4,
+      "scoreSection": "Five",
+      "page": 100,
+      "qText": "In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). When string B is released, the rim keeps rotating in a vertical plane and the plane of rotation turns around the string A. a) Mention the law that explains the above result. b) Explain the practical example (shown in the fig) based on the law mentioned in (a) (c) How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top? (d)A solid cylinder of mass 20kg rotates about its axis with an angular speed of 100 rad s -1 . The radius of the cylinder is 0.25m. What is the magnitude of angular momentum of the cylinder about its axis?",
+      "ansText": "Ans: (a) Law of conservation of angular momentum. (b)Angular momentum L =Iω is a constant . Thus when she stretches her hands moment of inertia 'I' increases and hence angular velocity 'ω' decreases. (c) To distinguish between a hard boiled egg and a raw egg, we spin each on a table top. The egg which spins at a slower rate shall be a raw egg. This is because in a raw egg, liquid matter inside tries to get away from the axis of rotation. Therefore, its moment of inertia I increases and hence angular speed decreases. Whereas the hard boiled egg continues to spin. (d) Angular momentum L =Iω L= MR 2 2 ω Therefore L=20 x0.25 2 2 100=62.5Js"
+    },
+    {
+      "id": "hspta-u06-075",
+      "source": "hspta_malappuram",
+      "unit": 6,
+      "number": 5,
+      "scoreSection": "Five",
+      "page": 100,
+      "qText": "(a)The earth revolves around the sun in an elliptical orbit. The closest approach of the earth with the sun is called perihelion. When the earth approaches the perihelion, its speed increases. Explain the principle. (1) (b)A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E. Show that the total kinetic energy of the body is E (1+ k 2 R 2) ,Where k is the radius of gyration and R is the radius of the body. Using the above relation find the total kinetic energy of a circular disc.(2) (c) A wheel of mass 1000kg and radius 1m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel? (2)",
+      "ansText": "Ans: (a)Law of conservation of angular momentum. Angular momentum of rotating earth is constant.ie Iω = constant. When earth approaches the perihelion, moment of inertia(I) decreases. To conserve the angular momentum 'ω' increases. (b) i)Total Kinetic energy, TE = 1 2 mv 2 + 1 2 I ω 2 = 1 2 mv 2 + 1 2 k 2 ω 2 = 1 2 mv 2 + 1 2 k 2 (V R ) 2 = 1 2 mv 2 + 1 2 mv 2 × k 2 R 2 = 1 2 mv 2 [1+ k 2 R 2] ie, TE = E [1+ k 2 R 2] ii)For circular disc I = MK2 I = mR 2 2 , where K = R √2 here K 2 R 2 = 1 2 Total Kinetic Energy = E [1+ 1 2 ] = 3 2 E (c)Initial angular velocity of wheel, ω1= 2πf = 2π× 420 60 ω1= 14π Final angular velocity ω2 = 0 No.of rotations before coming to rest = 14 Angular displacement before coming to rest θ = 14 × 2π = 28π We can find angular acceleration from the equation. ω2 2 = ω1 2 - 2 α θ 0 2 = (14π) 2 - 2α 28π 56πα = 196 π2 = 10.99=11 rad/s α torque required to stop the wheel, τ = Iα τ = mr2 α τ = 1000×12×11= 11000Nm"
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u06-q01-01",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 1,
+      "page": 27,
+      "qText": "In the HCl molecule ,the separation between the nuclei of the two atoms is about 1.27 A0. Find the approximate location of the CM of the molecule, given that a chlorine atom is about 35.5 times as massive as a hydrogen atom and nearly all the mass of an atom is concentrated in its nucleus.",
+      "ansText": "Solution: Let us take hydrogen atom as the origin. If x1, x2 and xcm are the distances of hydrogen atom, chlorine atom and the CM of the molecule from this origin, then xcm = (m1x1+m2x2) m1 + m2 Here m1 and m2 are the masses of hydrogen atom and the chlorine atom respectively, Then m1 = 1, m2 = 35.5 , Also x1 =0 , x2 = 1.27A0 Thus , xcm = (1×0 +35.5×1.27) 1+35.5 = 1.24 A0"
+    },
+    {
+      "id": "aptnum-u06-q02-02",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 2,
+      "page": 27,
+      "qText": "The angular velocity of an engine increases from 1200 rpm to 3000 rpm in 10s . Compute (a) angular acceleration and (b) the number of revolutions made during this time.",
+      "ansText": "Solution: (a) ω0 = 2πf= 2π× 1200 60 = 40π rad s ω = 2π 3000 60 = 100π rad/s Angular acceleration, α = ω-ω0 10 = 100π-40π 10 rad/s2 = 6π rad/s2 (b) From 2αθ= ω2-ω0 2 or from θ= ω0t + 1 2αt2 θ = 700π Number of revolutions = θ 2π = 700π 2π = 350"
+    },
+    {
+      "id": "aptnum-u06-q03-03",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 3,
+      "page": 27,
+      "qText": "A child sits stationary at one end of a long trolley moving uniformly with a speed V on a smooth horizontal floor. If the child gets up and runs about on the trolley manner, what is the speed of the CM of the (trolley + child ) system?",
+      "ansText": "Solution: when the child gets up and runs about on the trolley , the speed of the centre of mass of the trolley and child remains unchanged irrespective of the manner of motion of the child. It is because here child and trolley constitute one single AN INITIATIVE BY APT KOZHIKODE system and forces involved are purely internal forces. As there is no external force , there is no change in momentum of the system and velocity remains unchanged."
+    },
+    {
+      "id": "aptnum-u06-q04-04",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 4,
+      "page": 28,
+      "qText": "A solid cylinder of mass 20 kg rotates about its axis with angular speed 100rad/s. The radius of the cylinder is 0.25 m .What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis.?",
+      "ansText": "Solution: M = 20kgType equation here. Angular speed ω = 100 rad/s; R = 0.25m Moment of inertia of the cylinder about its axis ,I = MR2 2 = 20×0.252 2 = 0.625 kgm2 Rotational KE, E= 1 2 Iω2 = 1 2 × 0.625 × 1002 = 3125 J"
+    },
+    {
+      "id": "aptnum-u06-q05-05",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 5,
+      "page": 28,
+      "qText": "A rope of negligible mass is wound round a hollow cylinder of mass 3 kg and radius 40 cm. What is the angular acceleration of the cylinder if the rope is pulled with a force of 30N ? what is the linear acceleration of the rope? Assume that there is no slipping.",
+      "ansText": "Solution: Here ,M = 3kg ,R = 40cm =0.4 m Moment of inertia of the hollow cylinder about its axis , I = MR2= 3× 0. 42=0.48 kgm2 Force applied F = 30N Torque, τ = R×F = 0.4 × 30 = 12 N-m If α is angular acceleration produced, then from τ= Iα α= τ I = 12 0.48 = 25 rad s-2 Linear acceleration , a = Rα = 0.4 × 25= 10 ms-2"
+    },
+    {
+      "id": "aptnum-u06-q06-06",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 6,
+      "page": 28,
+      "qText": "A projectile of mass 5 kg, in its course of motion explodes on its own into two fragments .One fragment of mass 3 kg falls at three fourth of the range R of the projectile. Where will the other fragment fall?",
+      "ansText": "Solution: It is an explosion of its own without any external influence .After the explosion ,the centre of mass of the projectile will continue to complete the parabolic path even though the fragments are not following the same parabolic path.After the fragments have fallen on the ground , the centre of mass rests at a distance R ( the Range) from the point of projection as shown in the diagram. If the origin is fixed to the final position of the centre of mass, the principle of moments holds good i.e ; m1x1 = m2x2 AN INITIATIVE BY APT KOZHIKODE Where m1 = 3 kg, m2 = 2 kg, x1 = 1 4 R. The value of x1 = 1 4 R . The value of x2 = d 3 × 1 4 R =2× d d = 3 8 R The distance between the point of launching and the position of 2kg mass is R +d R+ d = R+ 3 8R = 11 8 R= 1.375 R The other fragment falls at a distance of 1.375R from the point of launching.( Here R is the range of the projectile)"
+    },
+    {
+      "id": "aptnum-u06-q07-07",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 7,
+      "page": 29,
+      "qText": "A sphere of radius 10 cm weighs 1 kg.Calculate its moment of inertia:(i)about the diameter (ii) about the tangent.",
+      "ansText": "Solution: Here mass of the sphere ,M = 1kg, radius of the sphere ,R = 100 cm=0.1 cm We know that moment of inertia of the sphere about its tangent = 1 2MR2 = 1 2× 1× 0. 12=4× 10-3 kg m2 Further moment of inertia of the sphere about its tangent = 7 5MR2 Substituting the values MI = 1.4× 10-2kg m2"
+    },
+    {
+      "id": "aptnum-u06-q08-08",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 8,
+      "page": 29,
+      "qText": "A solid cylinder rolls down an inclined plane. Its mass is 2 kg and radius 0.1 m. If the height of the inclined plane is 4 m , what is its rotational KE when it reaches the foot of the plane. Assume that the surfaces are smooth.",
+      "ansText": "Solution: let m be the mass of the cylinder and r be its radius. Let it falls through a height h. Here m = 2 kg , h= 4 m MI of the cylinder about its own axis ,i.e., I = 1 2mr2 If v is the velocity of the cylinder at the end of the inclined plane , v2 = 2gh Rotational KE , = 1 2 Iω2 = 1 2( 1 2 mr2)ω2= 1 4mr2ω2 = 1 4mv2 = 1 4m(2gh) = 1 2mgh = 1 2 × 2× 9. 8× 4 =39.2 J"
+    },
+    {
+      "id": "aptnum-u06-q09-09",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 9,
+      "page": 29,
+      "qText": "Find the angular momentum of a car of mass 1500kg moving in a circular track of radius 50 m with a speed of 40 m/s (relative to the centre of the track)",
+      "ansText": "Solution: Angular momentum ,L =mvr = 1500× 40× 50 = 3.0 × 106 m2/s"
+    },
+    {
+      "id": "aptnum-u06-q10-10",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 10,
+      "page": 29,
+      "qText": "A solid sphere of radius 0.50m and mass 15kg rotates in the X- Y plane about an axis through its centre . Find the angular momentum when the angular velocity is 3rad/s AN INITIATIVE BY APT KOZHIKODE",
+      "ansText": "Solution: Here I = 2 5 MR2 = 2 5× 15× 0. 52 =1.5 kgm2 Angular momentum, L =Iω = 1.5× 1. 5= 4. 5 kgm2s For anticlockwise rotation ,L⃗⃗ is along positive Z direction and for clockwise rotation,L⃗⃗ is along negative Z direction."
+    },
+    {
+      "id": "aptnum-u06-q11-11",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 11,
+      "page": 30,
+      "qText": "If the earth suddenly contracts to half its present radius, by how much would the day be decreased ,supposing the earth to be a sphere.?",
+      "ansText": "Solution: According to the law of conservation of angular momentum, I1ω1= I2ω2 ( 2 5MR2) 2π 24 = 2 5 M( R 2)2× 2π t Where t is the new length of the day in hours . As t = 6h the day would decrease by 18h"
+    },
+    {
+      "id": "aptnum-u06-q12-12",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 12,
+      "page": 30,
+      "qText": "Find the torque of a force ( 7i + 3j-5k) about the origin . The force acts on a particle whose position vector is ( i-j+k).",
+      "ansText": "Solution: F⃗⃗ = ( 7i + 3j-5k) , r⃗ = (I - j +k) Torque τ= r⃗ × F⃗⃗ τ= i j k 1 -1 1 7 3 -5 = 2i +12j+10k"
+    },
+    {
+      "id": "aptnum-u06-q13-13",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 13,
+      "page": 30,
+      "qText": "To maintain a rotor at a uniform angular speed of 200 s-1,an engine needs to transmit a torque of 180 Nm. What is the power required by the engine? Assume the engine is 100% efficient .",
+      "ansText": "Solution: Speed of rotation of the rotor, ω = 200 s-1 Torque acting on the engine,τ = 180 Nm If the power of the engine required is P, P = τω = (180× 200) W =36000W =36Kw"
+    },
+    {
+      "id": "aptnum-u06-q14-14",
+      "source": "apt_numerical",
+      "unit": 6,
+      "number": 14,
+      "page": 30,
+      "qText": "A sphere of mass 10 kg rolls on a flat surface without slip with a speed of 50 cm/s .Calculate the total energy in joule.",
+      "ansText": "Solution: since the sphere rolls without slip , its total energy (K) is the sum of its kinetic energy of translation and kinetic energy of rotation,i.e., K= 1 2Mvcm 2 + 1 2Iω2 K = 1 2Mvcm 2 + 1 2( 2 5MR2)ω2 As vcm =Rω K = 7 10MVcm 2 = 7 10×10× 0. 52 = 1.75 J AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q04",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 4,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 6,
+      "classifyNote": "hits=['rotational motion']",
+      "text": "What is the analogue of mass in rotational motion ?",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q06-06",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u06-q14",
+        "score": 0.509
+      }
+    },
+    {
+      "id": "march2021-q22",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 22,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 6,
+      "classifyNote": "hits=['moment of inertia']",
+      "text": "What are the factors on which the moment of inertia of a rigid body depends ?",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q08-08",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u06-q03",
+        "score": 0.867
+      }
+    },
+    {
+      "id": "march2021-q39",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 39,
+      "sectionMarks": "5",
+      "partMarks": [],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "unitGuess": 6,
+      "classifyNote": "hits=['moment of inertia', 'theorem of perpendicular axes']",
+      "text": "State theorem of perpendicular axes. Using this theorem derive moment of inertia of the given disc about one of its diameter. The moment of inertia of the disc about Z axis is MR2 2 .",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q20-20",
+        "score": 0.451
+      },
+      "aptMatch": {
+        "id": "apt-u06-q03",
+        "score": 0.459
+      }
+    },
+    {
+      "id": "march2022-q14",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 14,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 6,
+      "classifyNote": "hits=['moment of inertia', 'radii of gyration', 'torque']",
+      "text": "The angular speed of a rotating body changes from ω1 to ω2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases.",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q09-09",
+        "score": 0.997
+      },
+      "aptMatch": null
+    },
+    {
+      "id": "march2022-q25",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 25,
+      "sectionMarks": "4",
+      "partMarks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 12,
+      "unitGuess": 6,
+      "classifyNote": "hits=['torque', 'angular momentum']",
+      "text": "(a) 'τ' is the torque and 'L' is the angular momentum of rotating rigid body, show that τ = dt dL (b) Calculate the duration of a day when Earth shrinks to th 8 1 of its initial volume. 12",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q10-10",
+        "score": 0.612
+      },
+      "aptMatch": {
+        "id": "apt-u06-q19",
+        "score": 0.968
+      }
+    },
+    {
+      "id": "march2023-q04",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 4,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 6,
+      "classifyNote": "hits=['whole mass of the body is supposed to be concentrated']",
+      "text": "The point at which the whole mass of the body is supposed to be concentrated is called ________.",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q19-19",
+        "score": 0.465
+      },
+      "aptMatch": {
+        "id": "apt-u06-q13",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2023-q11",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 11,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 6,
+      "classifyNote": "hits=['moment of inertia']",
+      "text": "What are the factors affecting moment of inertia of an object ?",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q13-13",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u06-q14",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2023-q27",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 27,
+      "sectionMarks": "5",
+      "partMarks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "unitGuess": 6,
+      "classifyNote": "hits=['torque', 'angular momentum', 'ballet dancer']",
+      "text": "(a) State the law of conservation of angular momentum. (b) Based on law of conservation of angular momentum, how does the speed of a ballet dancer vary when (i) outstretching her arms and legs (ii) folding her arms and legs (c) Derive the relation connecting torque and angular momentum.",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q14-14",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u06-q15",
+        "score": 0.891
+      }
+    },
+    {
+      "id": "march2024-q02",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 2,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 6,
+      "classifyNote": "hits=['moment of inertia']",
+      "text": "The moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane. (a) MR2 (b) 2 1 MR2 (c) 3 2 MR2 (d) 5 2 MR2",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q15-15",
+        "score": 0.894
+      },
+      "aptMatch": {
+        "id": "apt-u06-q10",
+        "score": 0.844
+      }
+    },
+    {
+      "id": "march2024-q23",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 23,
+      "sectionMarks": "4",
+      "partMarks": [
+        "1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 6,
+      "unitGuess": 6,
+      "classifyNote": "hits=['torque', 'angular momentum']",
+      "text": "(a) State and explain : (i) Torque (ii) Angular momentum (1½ + 1½ = 3) (b) Write the relation between torque and angular momentum. 6",
+      "kamilMatch": {
+        "id": "kamil-u06-pyq-q16-16",
+        "score": 0.963
+      },
+      "aptMatch": {
+        "id": "apt-u06-q02",
+        "score": 0.688
+      }
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "number": 8,
+  "title": "Sequences and Series",
+  "blurb": "Sequences from nth-term formulas, geometric progressions, nth term and sum to n terms, geometric means, repdigit G.P. series, and infinite geometric series — 50 board questions from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "m08-q001",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>$3^{\\text{rd}}$ and $6^{\\text{th}}$ term of a geometric progression are $1$ and $\\frac{1}{27}$ respectively. Find the $8^{\\text{th}}$ term.</p>",
+      "steps": [
+        "Let $a$ be the first term and $r$ be the common ratio of the G.P. Then $a_3 = ar^2 = 1$ and $a_6 = ar^5 = \\frac{1}{27}$.",
+        "Divide $a_6$ by $a_3$: $\\frac{ar^5}{ar^2} = \\frac{1/27}{1} \\implies r^3 = \\frac{1}{27} = \\left(\\frac{1}{3}\\right)^3 \\implies r = \\frac{1}{3}$.",
+        "Substitute $r = \\frac{1}{3}$ into $ar^2 = 1$ to get $a = 9$, so $a_8 = ar^7 = 9 \\cdot \\left(\\frac{1}{3}\\right)^7 = \\frac{1}{3^5} = \\frac{1}{243}$."
+      ],
+      "finalAnswer": "<p>$a_8 = \\frac{1}{243}$</p>",
+      "boardTip": "You can also jump directly using $a_8 = a_6 \\cdot r^2 = \\frac{1}{27} \\cdot \\left(\\frac{1}{3}\\right)^2 = \\frac{1}{243}$ without solving for $a$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2026, "number": 1, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q002",
+      "marks": "4",
+      "examTags": ["March 2026"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>How many terms of the sequence $1, \\frac{1}{2}, \\frac{1}{4}, \\frac{1}{8}, \\dots$ are needed to give the sum $\\frac{1023}{512}$?</p>",
+      "steps": [
+        "The sequence is a G.P. with first term $a = 1$ and common ratio $r = \\frac{1}{2} < 1$.",
+        "Using $S_n = \\frac{a(1 - r^n)}{1 - r}$, set $\\frac{1\\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)}{1 - \\frac{1}{2}} = \\frac{1023}{512} \\implies 2\\left(1 - \\frac{1}{2^n}\\right) = \\frac{1023}{512}$.",
+        "Divide by $2$: $1 - \\frac{1}{2^n} = \\frac{1023}{1024} \\implies \\frac{1}{2^n} = \\frac{1}{1024} = \\frac{1}{2^{10}} \\implies n = 10$."
+      ],
+      "finalAnswer": "<p>$10$ terms</p>",
+      "boardTip": "Memorise $2^{10} = 1024$: it lets you equate exponents immediately after isolating $\\frac{1}{2^n}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2026, "number": 1, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q003",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>How many terms of the G.P. $3, 3^2, 3^3, \\dots$ are needed to give the sum $120$?</p>",
+      "steps": [
+        "Here $a = 3$ and $r = \\frac{3^2}{3} = 3 > 1$.",
+        "Set $S_n = \\frac{3(3^n - 1)}{3 - 1} = 120 \\implies \\frac{3(3^n - 1)}{2} = 120$.",
+        "Multiply by $\\frac{2}{3}$: $3^n - 1 = 80 \\implies 3^n = 81 = 3^4 \\implies n = 4$."
+      ],
+      "finalAnswer": "<p>$4$ terms</p>",
+      "boardTip": "Quickly check small powers: $3 + 9 + 27 + 81 = 120$ confirms $n = 4$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2025, "number": 2, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q004",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The $5^{\\text{th}}$, $8^{\\text{th}}$ and $11^{\\text{th}}$ terms of a G.P. are $p$, $q$ and $r$ respectively. Show that $p^2 = qs$.</p>",
+      "steps": [
+        "Note on the printed question: this is the standard identity where the $5^{\\text{th}}, 8^{\\text{th}}, 11^{\\text{th}}$ terms are $p, q, s$ respectively and we show $q^2 = ps$ (the source paper misprints $r$ for $s$ and $p^2 = qs$ for $q^2 = ps$).",
+        "Let $A$ be the first term and $R$ be the common ratio of the G.P. Then $p = a_5 = AR^4$, $q = a_8 = AR^7$, and $s = a_{11} = AR^{10}$.",
+        "Compute both sides of the true identity: $q^2 = (AR^7)^2 = A^2 R^{14}$ and $ps = (AR^4)(AR^{10}) = A^2 R^{14}$. Hence $q^2 = ps$."
+      ],
+      "finalAnswer": "<p>$q^2 = A^2 R^{14} = ps$ (proved for the intended identity $q^2 = ps$ with $5^{\\text{th}}, 8^{\\text{th}}, 11^{\\text{th}}$ terms $p, q, s$).</p>",
+      "boardTip": "Use uppercase $A$ and $R$ for the first term and common ratio when the question already uses $r$ as a term label.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2025, "number": 2, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q005",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m08-t08"],
+      "question": "<p>Find the sum to infinite terms of the G.P. $1, \\frac{1}{2}, \\frac{1}{4}, \\frac{1}{8}, \\dots$</p>",
+      "steps": [
+        "Here the first term is $a = 1$ and the common ratio is $r = \\frac{1}{2}$.",
+        "Since $|r| = \\frac{1}{2} < 1$, the infinite geometric series converges with sum $S_{\\infty} = \\frac{a}{1 - r} = \\frac{1}{1 - \\frac{1}{2}} = 2$."
+      ],
+      "finalAnswer": "<p>$S_{\\infty} = 2$</p>",
+      "boardTip": "Always state the convergence condition $|r| < 1$ before applying $S_{\\infty} = \\frac{a}{1 - r}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2025, "number": 2, "part": "iii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q006",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>Which term of the G.P. $2, 8, 32, \\dots$ is $32768$?</p>",
+      "steps": [
+        "Here $a = 2$ and $r = \\frac{8}{2} = 4$. Let the $n^{\\text{th}}$ term be $32768$.",
+        "Using $a_n = ar^{n-1}$: $2 \\cdot 4^{n-1} = 32768 \\implies 4^{n-1} = 16384$.",
+        "Write in base $2$ (or $4$): $16384 = 2^{14} = (2^2)^7 = 4^7$, so $n - 1 = 7 \\implies n = 8$."
+      ],
+      "finalAnswer": "<p>$8^{\\text{th}}$ term</p>",
+      "boardTip": "Convert large numbers like $16384$ to powers of $2$ first ($2^{10} = 1024$, so $16384 = 16 \\times 1024 = 2^{14} = 4^7$).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2024, "number": 3, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q007",
+      "marks": "4",
+      "examTags": ["March 2024"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>The sum of first three terms of a G.P is $14$ and sum of next three terms is $112$. Find the common ratio, first term and the sum to first $n$ terms of the G.P.</p>",
+      "steps": [
+        "Let $a$ be the first term and $r$ be the common ratio. Then $a + ar + ar^2 = a(1 + r + r^2) = 14$ and $ar^3 + ar^4 + ar^5 = ar^3(1 + r + r^2) = 112$.",
+        "Divide the second equation by the first: $r^3 = \\frac{112}{14} = 8 \\implies r = 2$.",
+        "Substitute $r = 2$ into $a(1 + r + r^2) = 14$: $a(1 + 2 + 4) = 14 \\implies 7a = 14 \\implies a = 2$.",
+        "Hence the sum to $n$ terms is $S_n = \\frac{a(r^n - 1)}{r - 1} = \\frac{2(2^n - 1)}{2 - 1} = 2(2^n - 1)$."
+      ],
+      "finalAnswer": "<p>Common ratio $r = 2$, first term $a = 2$, and $S_n = 2(2^n - 1)$.</p>",
+      "boardTip": "Notice that the next three terms are simply $r^3$ times the first three terms, so dividing immediately gives $r^3$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2024, "number": 3, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q008",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The common ratio of the G.P. $4, \\frac{8}{3}, \\frac{16}{9}, \\dots$ is</p><ul><li>A) $3/2$</li><li>B) $4/3$</li><li>C) $2/3$</li><li>D) $3/4$</li></ul>",
+      "steps": [
+        "Divide the second term by the first term: $r = \\frac{a_2}{a_1} = \\frac{8/3}{4} = \\frac{8}{12} = \\frac{2}{3}$.",
+        "Check with the third term: $\\frac{8}{3} \\times \\frac{2}{3} = \\frac{16}{9}$, confirming option C) $2/3$."
+      ],
+      "finalAnswer": "<p>C) $2/3$</p>",
+      "boardTip": "Always check $r = \\frac{a_2}{a_1}$ (not $\\frac{a_1}{a_2}$, which gives the reciprocal $\\frac{3}{2}$).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2023, "number": 4, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q009",
+      "marks": "3",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>The sum of some terms of a G.P is $315$, whose first term and the common ratio are $5$ and $2$ respectively. Find the last term and number of terms.</p>",
+      "steps": [
+        "Given $a = 5$, $r = 2$, and $S_n = 315$.",
+        "Apply $S_n = \\frac{a(r^n - 1)}{r - 1}$: $\\frac{5(2^n - 1)}{2 - 1} = 315 \\implies 2^n - 1 = 63 \\implies 2^n = 64 = 2^6 \\implies n = 6$.",
+        "Find the last ($6^{\\text{th}}$) term: $a_6 = ar^5 = 5 \\cdot 2^5 = 5 \\times 32 = 160$."
+      ],
+      "finalAnswer": "<p>Last term $= 160$ and number of terms $n = 6$.</p>",
+      "boardTip": "Verify by adding the 6 terms: $5 + 10 + 20 + 40 + 80 + 160 = 315$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2023, "number": 4, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q010",
+      "marks": "4",
+      "examTags": ["March 2023"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>Insert $3$ numbers between $1$ and $256$ so that the resulting sequence is a G.P.</p>",
+      "steps": [
+        "Let the $3$ geometric means be $G_1, G_2, G_3$ so that $1, G_1, G_2, G_3, 256$ is a G.P. of $5$ terms with $a = 1$ and $a_5 = 256$.",
+        "Using $a_5 = ar^4$: $1 \\cdot r^4 = 256 = 4^4 \\implies r = \\pm 4$.",
+        "For $r = 4$, the $3$ numbers are $4, 16, 64$; for $r = -4$, the $3$ numbers are $-4, 16, -64$."
+      ],
+      "finalAnswer": "<p>$4, 16, 64$ or $-4, 16, -64$</p>",
+      "boardTip": "When solving $r^4 = 256$ (even power), remember both real roots $r = 4$ and $r = -4$ so you do not lose half the solution.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2023, "number": 5, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q011",
+      "marks": "1",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The common ratio of the G.P. $4, \\frac{8}{3}, \\frac{16}{9}, \\dots$ is</p><ul><li>A) $\\frac{3}{2}$</li><li>B) $\\frac{4}{3}$</li><li>C) $\\frac{2}{3}$</li><li>D) $\\frac{3}{4}$</li></ul>",
+      "steps": [
+        "Compute $r = \\frac{a_2}{a_1} = \\frac{8/3}{4} = \\frac{8}{3 \\times 4} = \\frac{2}{3}$.",
+        "Option C) $\\frac{2}{3}$ matches."
+      ],
+      "finalAnswer": "<p>C) $\\frac{2}{3}$</p>",
+      "boardTip": "Verify that multiplying $\\frac{8}{3}$ by $\\frac{2}{3}$ gives the next term $\\frac{16}{9}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2022, "number": 6, "part": "i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q012",
+      "marks": "3",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>The sum of some terms of a GP is $315$, whose first term and the common ratio are $5$ and $2$ respectively. Find the last term and the number of terms.</p>",
+      "steps": [
+        "Substitute $a = 5, r = 2, S_n = 315$ into $S_n = \\frac{a(r^n - 1)}{r - 1}$: $5(2^n - 1) = 315$.",
+        "Solve for $n$: $2^n - 1 = 63 \\implies 2^n = 64 = 2^6 \\implies n = 6$.",
+        "Compute the last term: $a_6 = 5 \\cdot 2^{6 - 1} = 5 \\cdot 32 = 160$."
+      ],
+      "finalAnswer": "<p>Last term $= 160$, number of terms $= 6$.</p>",
+      "boardTip": "Alternatively use $S_n = \\frac{lr - a}{r - 1}$ once $n$ is known: $315 = 2l - 5 \\implies l = 160$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2022, "number": 6, "part": "ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q013",
+      "marks": "2",
+      "examTags": ["March 2022"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>For what value of $x$, the numbers $\\frac{4}{3}, x, \\frac{3}{4}$ are in Geometric progression?</p>",
+      "steps": [
+        "Since $\\frac{4}{3}, x, \\frac{3}{4}$ are in G.P., the ratio of consecutive terms is equal: $\\frac{x}{4/3} = \\frac{3/4}{x}$.",
+        "Cross-multiply: $x^2 = \\frac{4}{3} \\times \\frac{3}{4} = 1 \\implies x = \\pm 1$."
+      ],
+      "finalAnswer": "<p>$x = \\pm 1$</p>",
+      "boardTip": "Do not forget the negative root $-1$: $\\frac{4}{3}, -1, \\frac{3}{4}$ is a valid G.P. with common ratio $r = -\\frac{3}{4}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2022, "number": 7, "part": "i", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q014",
+      "marks": "2",
+      "examTags": ["March 2022"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>Find the $n^{\\text{th}}$ term of the Geometric Progression: $\\sqrt{3}, 3, 3\\sqrt{3}, \\dots$</p>",
+      "steps": [
+        "Here $a = \\sqrt{3}$ and $r = \\frac{3}{\\sqrt{3}} = \\sqrt{3}$.",
+        "Using $a_n = ar^{n-1}$: $a_n = \\sqrt{3} \\cdot (\\sqrt{3})^{n-1} = (\\sqrt{3})^n = 3^{n/2}$."
+      ],
+      "finalAnswer": "<p>$a_n = (\\sqrt{3})^n = 3^{n/2}$</p>",
+      "boardTip": "Combine the bases cleanly using laws of exponents: $\\sqrt{3} \\cdot (\\sqrt{3})^{n-1} = (\\sqrt{3})^{1 + n - 1} = (\\sqrt{3})^n$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2022, "number": 7, "part": "ii", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q015",
+      "marks": "4",
+      "examTags": ["March 2022"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum of the sequence: $8, 88, 888, \\dots$ to $n$ terms.</p>",
+      "steps": [
+        "Let $S_n = 8 + 88 + 888 + \\dots + n\\text{ terms}$. Factor out $8$ and multiply and divide by $9$: $S_n = \\frac{8}{9}(9 + 99 + 999 + \\dots + n\\text{ terms})$.",
+        "Rewrite each term as a power of $10$ minus $1$: $S_n = \\frac{8}{9}\\left[(10 - 1) + (10^2 - 1) + (10^3 - 1) + \\dots + (10^n - 1)\\right] = \\frac{8}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Sum the G.P. ($a = 10, r = 10$): $10 + 10^2 + \\dots + 10^n = \\frac{10(10^n - 1)}{10 - 1} = \\frac{10(10^n - 1)}{9}$.",
+        "Substitute back: $S_n = \\frac{8}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$</p>",
+      "boardTip": "Always test $n = 1$ and $n = 2$ in your final formula: $n=1 \\implies \\frac{80}{9} - \\frac{8}{9} = 8$, and $n=2 \\implies \\frac{880}{9} - \\frac{16}{9} = 96 = 8 + 88$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2022, "number": 8, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q016",
+      "marks": "3",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m08-t01"],
+      "question": "<p>$n^{\\text{th}}$ term of a sequence is $a_n = n(n + 2)$. Write first six terms.</p>",
+      "steps": [
+        "Substitute $n = 1, 2, 3$ into $a_n = n(n + 2)$: $a_1 = 1(3) = 3$, $a_2 = 2(4) = 8$, $a_3 = 3(5) = 15$.",
+        "Substitute $n = 4, 5, 6$: $a_4 = 4(6) = 24$, $a_5 = 5(7) = 35$, $a_6 = 6(8) = 48$."
+      ],
+      "finalAnswer": "<p>$3, 8, 15, 24, 35, 48$</p>",
+      "boardTip": "Notice each term is $(n+1)^2 - 1$, giving a quick arithmetic sanity check ($4-1, 9-1, 16-1, 25-1, 36-1, 49-1$).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2021, "number": 9, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q017",
+      "marks": "2",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>Find the $10^{\\text{th}}$ and $n^{\\text{th}}$ terms of the Geometric progression $5, 25, 125, \\dots$</p>",
+      "steps": [
+        "Here $a = 5$ and $r = \\frac{25}{5} = 5$.",
+        "The $n^{\\text{th}}$ term is $a_n = ar^{n-1} = 5 \\cdot 5^{n-1} = 5^n$.",
+        "Putting $n = 10$ gives the $10^{\\text{th}}$ term $a_{10} = 5^{10}$."
+      ],
+      "finalAnswer": "<p>$a_{10} = 5^{10}$ and $a_n = 5^n$</p>",
+      "boardTip": "Leave large powers like $5^{10}$ in exponential form unless numerical evaluation is specifically requested.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2021, "number": 9, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q018",
+      "marks": "4",
+      "examTags": ["Improvement 2021"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum of the sequence $7, 77, 777, \\dots$ to $n$ terms.</p>",
+      "steps": [
+        "Let $S_n = 7 + 77 + 777 + \\dots + n\\text{ terms} = \\frac{7}{9}(9 + 99 + 999 + \\dots + n\\text{ terms})$.",
+        "Rewrite as $\\frac{7}{9}\\left[(10 - 1) + (10^2 - 1) + \\dots + (10^n - 1)\\right] = \\frac{7}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Apply the G.P. sum formula ($a = 10, r = 10$): $S_n = \\frac{7}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{70}{81}(10^n - 1) - \\frac{7n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{70}{81}(10^n - 1) - \\frac{7n}{9}$</p>",
+      "boardTip": "For any repdigit sum $d + dd + ddd + \\dots$ ($1 \\le d \\le 9$), the template always yields $\\frac{10d}{81}(10^n - 1) - \\frac{dn}{9}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2021, "number": 9, "part": "b", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q019",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>Find the $12^{\\text{th}}$ term of the geometric progression $5, 25, 125, \\dots$</p>",
+      "steps": [
+        "Here $a = 5$ and $r = \\frac{25}{5} = 5$.",
+        "Using $a_n = ar^{n-1}$: $a_{12} = 5 \\cdot 5^{12-1} = 5 \\cdot 5^{11} = 5^{12}$."
+      ],
+      "finalAnswer": "<p>$a_{12} = 5^{12}$</p>",
+      "boardTip": "Write $5 \\cdot 5^{11} = 5^{12}$ cleanly by adding exponents ($1 + 11 = 12$).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2021, "number": 11, "part": "i", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q020",
+      "marks": "4",
+      "examTags": ["March 2021"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum to $n$ terms of the sequence $8, 88, 888, \\dots$</p>",
+      "steps": [
+        "Factor out $8$ and multiply/divide by $9$: $S_n = \\frac{8}{9}(9 + 99 + 999 + \\dots + n\\text{ terms})$.",
+        "Express $9 = 10 - 1, 99 = 10^2 - 1, \\dots$: $S_n = \\frac{8}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Sum the G.P. ($a = 10, r = 10$): $S_n = \\frac{8}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$</p>",
+      "boardTip": "Do not forget the $-n$ term (from adding $-1$ repeated $n$ times) inside the bracket before multiplying by $\\frac{8}{9}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2021, "number": 11, "part": "ii", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q021",
+      "marks": "1",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>If the common ratio of a Geometric Progression is $-1$, then which of the following will be sum of its first $20$ terms?</p><ul><li>i) $2^n$</li><li>ii) $20$</li><li>iii) $0$</li><li>iv) $(-1)^{20}$</li></ul>",
+      "steps": [
+        "For a G.P. with first term $a$ and common ratio $r = -1$, the sum of $n$ terms is $S_n = \\frac{a(1 - (-1)^n)}{1 - (-1)}$.",
+        "For $n = 20$ (an even number of terms), $(-1)^{20} = 1$, so $S_{20} = \\frac{a(1 - 1)}{2} = 0$."
+      ],
+      "finalAnswer": "<p>iii) $0$</p>",
+      "boardTip": "With $r = -1$, the sequence alternates $a, -a, a, -a, \\dots$, so any even number of terms sums to $0$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2020, "number": 12, "part": "a", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q022",
+      "marks": "2",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>Insert $4$ numbers between $2$ and $486$ so that the resulting sequence is a Geometric Progression.</p>",
+      "steps": [
+        "Let the $4$ geometric means be $G_1, G_2, G_3, G_4$, forming a $6$-term G.P. $2, G_1, G_2, G_3, G_4, 486$ with $a = 2$ and $a_6 = 486$.",
+        "Use $a_6 = ar^5$: $2r^5 = 486 \\implies r^5 = 243 = 3^5 \\implies r = 3$ (the unique real $5^{\\text{th}}$ root).",
+        "The $4$ numbers are $G_1 = 2(3) = 6$, $G_2 = 6(3) = 18$, $G_3 = 18(3) = 54$, $G_4 = 54(3) = 162$."
+      ],
+      "finalAnswer": "<p>$6, 18, 54, 162$</p>",
+      "boardTip": "Because the exponent $5$ is odd, $r^5 = 243$ has only one real root ($r = 3$, not $\\pm 3$).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2020, "number": 12, "part": "b", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q023",
+      "marks": "3",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>The sum of the first three terms of a geometric progression is $6$ and sum of the next three terms is $128$. Determine the first term, common ratio and sum to $n$ terms of this geometric progression.</p>",
+      "steps": [
+        "Let $a$ be the first term and $r$ be the common ratio. Then $a(1 + r + r^2) = 6$ and $ar^3(1 + r + r^2) = 128$.",
+        "Divide the second equation by the first: $r^3 = \\frac{128}{6} = \\frac{64}{3} \\implies r = \\frac{4}{\\sqrt[3]{3}}$.",
+        "From $a(1 + r + r^2) = 6$ and $S_n = \\frac{a(r^n - 1)}{r - 1} = \\frac{a(1 + r + r^2)(r^n - 1)}{r^3 - 1}$: since $r^3 - 1 = \\frac{64}{3} - 1 = \\frac{61}{3}$, we obtain $a = \\frac{6}{1 + \\frac{4}{\\sqrt[3]{3}} + \\frac{16}{\\sqrt[3]{9}}}$ and $S_n = \\frac{18}{61}\\left[\\left(\\frac{4}{\\sqrt[3]{3}}\\right)^n - 1\\right]$."
+      ],
+      "finalAnswer": "<p>$r = \\frac{4}{\\sqrt[3]{3}}$, $a = \\frac{6}{1 + \\frac{4}{\\sqrt[3]{3}} + \\frac{16}{\\sqrt[3]{9}}}$, and $S_n = \\frac{18}{61}\\left[\\left(\\frac{4}{\\sqrt[3]{3}}\\right)^n - 1\\right]$. (Note: in NCERT Ex 9.3 Q14, the first sum is $16$ rather than $6$, which gives $r = 2$, $a = \\frac{16}{7}$, $S_n = \\frac{16}{7}(2^n - 1)$.)</p>",
+      "boardTip": "Using $(r - 1)(1 + r + r^2) = r^3 - 1$ lets you write $S_n = \\frac{S_3(r^n - 1)}{r^3 - 1}$ cleanly even when $r$ is irrational.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2019, "number": 13, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q024",
+      "marks": "3",
+      "examTags": ["March 2019"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The sum of first three terms of a Geometric progression is $\\frac{13}{12}$ and their product is $-1$. Find the common ratio and the terms.</p>",
+      "steps": [
+        "Let the three terms in G.P. be $\\frac{a}{r}, a, ar$. Their product is $\\left(\\frac{a}{r}\\right)(a)(ar) = a^3 = -1 \\implies a = -1$.",
+        "Their sum is $\\frac{-1}{r} - 1 - r = \\frac{13}{12}$. Multiply by $12r$: $-12 - 12r - 12r^2 = 13r \\implies 12r^2 + 25r + 12 = 0$.",
+        "Factor the quadratic: $(4r + 3)(3r + 4) = 0 \\implies r = -\\frac{3}{4}$ or $r = -\\frac{4}{3}$.",
+        "For $r = -\\frac{3}{4}$, the terms are $\\frac{4}{3}, -1, \\frac{3}{4}$; for $r = -\\frac{4}{3}$, the terms are $\\frac{3}{4}, -1, \\frac{4}{3}$."
+      ],
+      "finalAnswer": "<p>Common ratio $r = -\\frac{3}{4}$ or $-\\frac{4}{3}$; the terms are $\\frac{4}{3}, -1, \\frac{3}{4}$ (or $\\frac{3}{4}, -1, \\frac{4}{3}$).</p>",
+      "boardTip": "Choosing the three terms as $\\frac{a}{r}, a, ar$ eliminates $r$ from the product immediately so $a^3 = -1$ gives $a = -1$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2019, "number": 14, "part": "", "page": 2, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q025",
+      "marks": "3",
+      "examTags": ["Improvement 2018"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>How many terms of the GP, $3, 3/2, 3/4, \\dots$ are needed to give the sum $\\frac{3069}{512}$?</p>",
+      "steps": [
+        "Here $a = 3$ and $r = \\frac{3/2}{3} = \\frac{1}{2} < 1$.",
+        "Apply $S_n = \\frac{a(1 - r^n)}{1 - r} = \\frac{3069}{512}$: $\\frac{3\\left(1 - \\left(\\frac{1}{2}\\right)^n\\right)}{1 - \\frac{1}{2}} = \\frac{3069}{512} \\implies 6\\left(1 - \\frac{1}{2^n}\\right) = \\frac{3069}{512}$.",
+        "Divide by $6$: $1 - \\frac{1}{2^n} = \\frac{1023}{1024} \\implies \\frac{1}{2^n} = \\frac{1}{1024} = \\frac{1}{2^{10}} \\implies n = 10$."
+      ],
+      "finalAnswer": "<p>$10$ terms</p>",
+      "boardTip": "Simplify $\\frac{3069}{6 \\times 512}$ by cancelling $3$ first to get $\\frac{1023}{2 \\times 512} = \\frac{1023}{1024}$ cleanly.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2018, "number": 16, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q026",
+      "marks": "3",
+      "examTags": ["March 2018"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum to $n$ terms of the sequence $4 + 44 + 444 + \\dots$</p>",
+      "steps": [
+        "Factor out $4$ and multiply and divide by $9$: $S_n = \\frac{4}{9}(9 + 99 + 999 + \\dots + n\\text{ terms})$.",
+        "Rewrite as $\\frac{4}{9}\\left[(10 - 1) + (10^2 - 1) + \\dots + (10^n - 1)\\right] = \\frac{4}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Sum the G.P. ($a = 10, r = 10$): $S_n = \\frac{4}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{40}{81}(10^n - 1) - \\frac{4n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{40}{81}(10^n - 1) - \\frac{4n}{9}$</p>",
+      "boardTip": "Check $n = 2$: $\\frac{40}{81}(99) - \\frac{8}{9} = \\frac{440}{9} - \\frac{8}{9} = \\frac{432}{9} = 48 = 4 + 44$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2018, "number": 17, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q027",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The common ratio of the G.P. $\\frac{5}{2}, \\frac{5}{4}, \\frac{5}{8}, \\dots$ is ………</p>",
+      "steps": [
+        "Divide any term by its preceding term: $r = \\frac{a_2}{a_1} = \\frac{5/4}{5/2}$.",
+        "Simplify: $r = \\frac{5}{4} \\times \\frac{2}{5} = \\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2}$</p>",
+      "boardTip": "Notice the numerator stays $5$ while the denominator doubles each step, so $r = \\frac{1}{2}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2017, "number": 18, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q028",
+      "marks": "4",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum of $n$ terms of the series $8 + 88 + 888 + \\dots$</p>",
+      "steps": [
+        "Write $S_n = \\frac{8}{9}(9 + 99 + 999 + \\dots + n\\text{ terms})$.",
+        "Replace $9 = 10 - 1, 99 = 10^2 - 1, \\dots$: $S_n = \\frac{8}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Sum the G.P. ($a = 10, r = 10$): $S_n = \\frac{8}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$</p>",
+      "boardTip": "Show the intermediate step $\\frac{10(10^n - 1)}{10 - 1}$ explicitly for full 4-mark credit.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2017, "number": 18, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q029",
+      "marks": "3",
+      "examTags": ["March 2017"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum of $n$ terms of the sequence $8, 88, 888, \\dots$</p>",
+      "steps": [
+        "Write $S_n = 8 + 88 + 888 + \\dots + n\\text{ terms} = \\frac{8}{9}(9 + 99 + 999 + \\dots + n\\text{ terms})$.",
+        "Group into powers of $10$ and $-1$: $S_n = \\frac{8}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Apply the G.P. sum formula: $S_n = \\frac{8}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$</p>",
+      "boardTip": "Keep $10^n - 1$ factored rather than expanding $10^{n+1} - 10$; both forms are valid, and $\\frac{80}{81}(10^n - 1) - \\frac{8n}{9}$ matches NCERT.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2017, "number": 19, "part": "c", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q030",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The $6^{\\text{th}}$ term of the G.P. $\\frac{1}{2}, \\frac{1}{4}, \\frac{1}{8}, \\dots$ is ……</p><ul><li>i) $\\frac{1}{32}$</li><li>ii) $\\frac{1}{64}$</li><li>iii) $\\frac{1}{16}$</li><li>iv) $\\frac{1}{128}$</li></ul>",
+      "steps": [
+        "Here $a = \\frac{1}{2}$ and $r = \\frac{1}{2}$.",
+        "Compute $a_6 = ar^5 = \\frac{1}{2}\\left(\\frac{1}{2}\\right)^5 = \\frac{1}{2^6} = \\frac{1}{64}$, which is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $\\frac{1}{64}$</p>",
+      "boardTip": "Notice the $n^{\\text{th}}$ term of $\\frac{1}{2}, \\frac{1}{4}, \\frac{1}{8}, \\dots$ is $\\frac{1}{2^n}$, so $a_6 = \\frac{1}{2^6} = \\frac{1}{64}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2017, "number": 19, "part": "or-a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q031",
+      "marks": "3",
+      "examTags": ["March 2017"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The sum of the first three terms of a G.P is $\\frac{13}{12}$ and their product is $-1$. Find the common ratio and the terms.</p>",
+      "steps": [
+        "Let the three terms be $\\frac{a}{r}, a, ar$. Their product gives $a^3 = -1 \\implies a = -1$.",
+        "Their sum gives $\\frac{-1}{r} - 1 - r = \\frac{13}{12} \\implies 12r^2 + 25r + 12 = 0$.",
+        "Factorise as $(4r + 3)(3r + 4) = 0$, giving $r = -\\frac{3}{4}$ or $r = -\\frac{4}{3}$, and terms $\\frac{4}{3}, -1, \\frac{3}{4}$ (or $\\frac{3}{4}, -1, \\frac{4}{3}$)."
+      ],
+      "finalAnswer": "<p>$r = -\\frac{3}{4}$ or $-\\frac{4}{3}$; the three terms are $\\frac{4}{3}, -1, \\frac{3}{4}$ (or $\\frac{3}{4}, -1, \\frac{4}{3}$).</p>",
+      "boardTip": "Verify both conditions at the end: $\\frac{4}{3} - 1 + \\frac{3}{4} = \\frac{13}{12}$ and $\\frac{4}{3}(-1)\\frac{3}{4} = -1$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2017, "number": 19, "part": "or-b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q032",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m08-t01"],
+      "question": "<p>Which among the following represents the sequence whose $n^{\\text{th}}$ term is $\\frac{n}{n + 1}$?</p><ul><li>i) $1, 2, 3, 4, 5, 6$</li><li>ii) $2, 3, 4, 5, 6$</li><li>iii) $2, \\frac{3}{2}, \\frac{4}{3}, \\frac{5}{4}, \\frac{6}{5}$</li><li>iv) $\\frac{1}{2}, \\frac{2}{3}, \\frac{3}{4}, \\frac{4}{5}, \\frac{5}{6}$</li></ul>",
+      "steps": [
+        "Substitute $n = 1, 2, 3, 4, 5$ into $a_n = \\frac{n}{n + 1}$: $a_1 = \\frac{1}{2}, a_2 = \\frac{2}{3}, a_3 = \\frac{3}{4}, a_4 = \\frac{4}{5}, a_5 = \\frac{5}{6}$.",
+        "This matches option iv)."
+      ],
+      "finalAnswer": "<p>iv) $\\frac{1}{2}, \\frac{2}{3}, \\frac{3}{4}, \\frac{4}{5}, \\frac{5}{6}$</p>",
+      "boardTip": "Checking $n = 1$ alone ($a_1 = \\frac{1}{2} < 1$) immediately eliminates options i), ii), and iii).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2016, "number": 20, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q033",
+      "marks": "2",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>Using progression, find the sum of first five terms of the series $1 + \\frac{2}{3} + \\frac{4}{9} + \\dots$</p>",
+      "steps": [
+        "The given series is a G.P. with $a = 1$, $r = \\frac{2}{3} < 1$, and $n = 5$.",
+        "Apply $S_n = \\frac{a(1 - r^n)}{1 - r}$: $S_5 = \\frac{1\\left(1 - \\left(\\frac{2}{3}\\right)^5\\right)}{1 - \\frac{2}{3}} = 3\\left(1 - \\frac{32}{243}\\right) = 3 \\cdot \\frac{211}{243} = \\frac{211}{81}$."
+      ],
+      "finalAnswer": "<p>$S_5 = \\frac{211}{81}$</p>",
+      "boardTip": "Cross-check by direct addition: $1 + \\frac{2}{3} + \\frac{4}{9} + \\frac{8}{27} + \\frac{16}{81} = \\frac{81 + 54 + 36 + 24 + 16}{81} = \\frac{211}{81}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2016, "number": 20, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q034",
+      "marks": "3",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Calculate: $0.6 + 0.66 + 0.666 + \\dots\\ n$ terms.</p>",
+      "steps": [
+        "Factor out $6$ and divide/multiply by $9$: $S_n = \\frac{6}{9}(0.9 + 0.99 + 0.999 + \\dots\\ n\\text{ terms}) = \\frac{2}{3}\\left[(1 - 0.1) + (1 - 0.01) + \\dots + (1 - 10^{-n})\\right]$.",
+        "Separate the $n$ ones and the G.P.: $S_n = \\frac{2}{3}\\left[n - \\left(\\frac{1}{10} + \\frac{1}{10^2} + \\dots + \\frac{1}{10^n}\\right)\\right]$.",
+        "The G.P. has $a = \\frac{1}{10}, r = \\frac{1}{10}$, so its sum is $\\frac{\\frac{1}{10}\\left(1 - \\frac{1}{10^n}\\right)}{1 - \\frac{1}{10}} = \\frac{1}{9}\\left(1 - \\frac{1}{10^n}\\right)$.",
+        "Substitute back: $S_n = \\frac{2}{3}\\left[n - \\frac{1}{9}\\left(1 - \\frac{1}{10^n}\\right)\\right] = \\frac{2n}{3} - \\frac{2}{27}\\left(1 - 10^{-n}\\right)$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{2n}{3} - \\frac{2}{27}\\left(1 - \\frac{1}{10^n}\\right)$</p>",
+      "boardTip": "For decimal repdigits $0.6 + 0.66 + \\dots$, write $0.9 = 1 - 10^{-1}$ rather than $10 - 1$, and check $n = 1$: $\\frac{2}{3} - \\frac{2}{27}(0.9) = \\frac{2}{3} - \\frac{1}{15} = \\frac{9}{15} = 0.6$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2016, "number": 20, "part": "c", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q035",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The $n^{\\text{th}}$ term of the G.P. $5, 25, 125, \\dots$ is …..</p><ul><li>i) $n^5$</li><li>ii) $5^n$</li><li>iii) $(2n)^5$</li><li>iv) $5^{2n}$</li></ul>",
+      "steps": [
+        "Here $a = 5$ and $r = \\frac{25}{5} = 5$.",
+        "Thus $a_n = ar^{n-1} = 5 \\cdot 5^{n-1} = 5^n$, which is option ii)."
+      ],
+      "finalAnswer": "<p>ii) $5^n$</p>",
+      "boardTip": "Test $n = 2$: $5^2 = 25$ matches the second term, whereas $2^5 = 32$ and $5^4 = 625$ do not.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2016, "number": 21, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q036",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>Geometric mean of $16$ and $4$ is ……..</p><ul><li>i) $20$</li><li>ii) $4$</li><li>iii) $10$</li><li>iv) $8$</li></ul>",
+      "steps": [
+        "The geometric mean of two positive numbers $a$ and $b$ is $\\sqrt{ab}$.",
+        "Compute $\\sqrt{16 \\times 4} = \\sqrt{64} = 8$, which is option iv)."
+      ],
+      "finalAnswer": "<p>iv) $8$</p>",
+      "boardTip": "Do not confuse arithmetic mean $\\frac{16 + 4}{2} = 10$ with geometric mean $\\sqrt{16 \\times 4} = 8$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2015, "number": 22, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q037",
+      "marks": "2",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum to $n$ terms: $5 + 55 + 555 + \\cdots$</p>",
+      "steps": [
+        "Factor out $5$ and multiply/divide by $9$: $S_n = \\frac{5}{9}(9 + 99 + 999 + \\dots + n\\text{ terms}) = \\frac{5}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Sum the G.P. ($a = 10, r = 10$): $S_n = \\frac{5}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{50}{81}(10^n - 1) - \\frac{5n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{50}{81}(10^n - 1) - \\frac{5n}{9}$</p>",
+      "boardTip": "Verify with $n = 2$: $\\frac{50}{81}(99) - \\frac{10}{9} = \\frac{550 - 10}{9} = 60 = 5 + 55$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2015, "number": 22, "part": "b", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q038",
+      "marks": "2",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The $n^{\\text{th}}$ term of a G.P. $5, \\frac{-5}{2}, \\frac{5}{4}, \\frac{-5}{8}, \\dots$ is $\\frac{5}{1024}$. Find ‘$n$’.</p>",
+      "steps": [
+        "Here $a = 5$ and $r = \\frac{-5/2}{5} = -\\frac{1}{2}$.",
+        "Set $a_n = ar^{n-1} = \\frac{5}{1024}$: $5\\left(-\\frac{1}{2}\\right)^{n-1} = \\frac{5}{1024} \\implies \\left(-\\frac{1}{2}\\right)^{n-1} = \\frac{1}{1024}$.",
+        "Since $\\frac{1}{1024} = \\left(\\frac{1}{2}\\right)^{10} = \\left(-\\frac{1}{2}\\right)^{10}$, we have $n - 1 = 10 \\implies n = 11$."
+      ],
+      "finalAnswer": "<p>$n = 11$</p>",
+      "boardTip": "Check the sign: $n = 11$ makes $n - 1 = 10$ even, so $\\left(-\\frac{1}{2}\\right)^{10}$ is indeed positive ($+\\frac{1}{1024}$).",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2015, "number": 22, "part": "or-c", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q039",
+      "marks": "1",
+      "examTags": ["March 2015"],
+      "topicIds": ["m08-t01"],
+      "question": "<p>The $3^{\\text{rd}}$ term of the sequence whose $n^{\\text{th}}$ term is $\\left(\\frac{3}{2}\\right)^{n+1}$ is …….</p><ul><li>i) $\\frac{9}{4}$</li><li>ii) $\\frac{3}{2}$</li><li>iii) $\\frac{18}{3}$</li><li>iv) $\\frac{81}{16}$</li></ul>",
+      "steps": [
+        "Substitute $n = 3$ into $a_n = \\left(\\frac{3}{2}\\right)^{n+1}$: $a_3 = \\left(\\frac{3}{2}\\right)^{3 + 1} = \\left(\\frac{3}{2}\\right)^4$.",
+        "Evaluate $\\frac{3^4}{2^4} = \\frac{81}{16}$, which is option iv)."
+      ],
+      "finalAnswer": "<p>iv) $\\frac{81}{16}$</p>",
+      "boardTip": "Watch the exponent $n + 1$: at $n = 3$ the power is $4$, not $3$ or $2$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2015, "number": 23, "part": "a", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q040",
+      "marks": "2",
+      "examTags": ["March 2015"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>Insert three numbers between $1$ and $256$ so that the resulting sequence is a G.P.</p>",
+      "steps": [
+        "Let $1, G_1, G_2, G_3, 256$ be a $5$-term G.P. with $a = 1$ and $a_5 = 256$.",
+        "Then $1 \\cdot r^4 = 256 = 4^4 \\implies r = \\pm 4$.",
+        "For $r = 4$, the three numbers are $4, 16, 64$; for $r = -4$, they are $-4, 16, -64$."
+      ],
+      "finalAnswer": "<p>$4, 16, 64$ or $-4, 16, -64$</p>",
+      "boardTip": "Note that the source paper prints “Interest three numbers…” as a typo for “Insert three numbers…”. Include both $r = 4$ and $r = -4$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2015, "number": 23, "part": "b", "page": 4, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q041",
+      "marks": "3",
+      "examTags": ["Improvement 2014"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find the sum to $n$-terms of the sequence: $7, 77, 777, 7777, \\dots$</p>",
+      "steps": [
+        "Write $S_n = \\frac{7}{9}(9 + 99 + 999 + \\dots + n\\text{ terms}) = \\frac{7}{9}\\left[(10 - 1) + (10^2 - 1) + \\dots + (10^n - 1)\\right]$.",
+        "Group terms: $S_n = \\frac{7}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Sum the G.P. ($a = 10, r = 10$): $S_n = \\frac{7}{9}\\left[\\frac{10(10^n - 1)}{9} - n\\right] = \\frac{70}{81}(10^n - 1) - \\frac{7n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{70}{81}(10^n - 1) - \\frac{7n}{9}$</p>",
+      "boardTip": "Verify with $n = 2$: $\\frac{70}{81}(99) - \\frac{14}{9} = \\frac{770 - 14}{9} = \\frac{756}{9} = 84 = 7 + 77$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2014, "number": 24, "part": "or-b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q042",
+      "marks": "3",
+      "examTags": ["Improvement 2013"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The sum of first $3$ terms of a Geometric progression is $\\frac{39}{10}$ and their product is $1$. Find the terms.</p>",
+      "steps": [
+        "Let the three terms be $\\frac{a}{r}, a, ar$. Their product is $a^3 = 1 \\implies a = 1$ (real G.P.).",
+        "Their sum is $\\frac{1}{r} + 1 + r = \\frac{39}{10}$. Multiply by $10r$: $10 + 10r + 10r^2 = 39r \\implies 10r^2 - 29r + 10 = 0$.",
+        "Factorise: $(5r - 2)(2r - 5) = 0 \\implies r = \\frac{2}{5}$ or $r = \\frac{5}{2}$, giving the terms $\\frac{5}{2}, 1, \\frac{2}{5}$ (or $\\frac{2}{5}, 1, \\frac{5}{2}$)."
+      ],
+      "finalAnswer": "<p>$\\frac{5}{2}, 1, \\frac{2}{5}$ (or $\\frac{2}{5}, 1, \\frac{5}{2}$)</p>",
+      "boardTip": "Verify: $\\frac{5}{2} + 1 + \\frac{2}{5} = \\frac{25 + 10 + 4}{10} = \\frac{39}{10}$ and $\\frac{5}{2} \\cdot 1 \\cdot \\frac{2}{5} = 1$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2013, "number": 26, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q043",
+      "marks": "2",
+      "examTags": ["March 2013"],
+      "topicIds": ["m08-t06"],
+      "question": "<p>Find $7 + 77 + 777 + 7777 + \\cdots$ to $n$ terms.</p>",
+      "steps": [
+        "Factor out $7$ and multiply/divide by $9$: $S_n = \\frac{7}{9}(9 + 99 + 999 + \\dots + n\\text{ terms}) = \\frac{7}{9}\\left[(10 + 10^2 + \\dots + 10^n) - n\\right]$.",
+        "Using $10 + 10^2 + \\dots + 10^n = \\frac{10(10^n - 1)}{9}$, we get $S_n = \\frac{70}{81}(10^n - 1) - \\frac{7n}{9}$."
+      ],
+      "finalAnswer": "<p>$S_n = \\frac{70}{81}(10^n - 1) - \\frac{7n}{9}$</p>",
+      "boardTip": "Check $n = 1$: $\\frac{70}{81}(9) - \\frac{7}{9} = \\frac{70 - 7}{9} = 7$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2013, "number": 27, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q044",
+      "marks": "3",
+      "examTags": ["March 2012"],
+      "topicIds": ["m08-t05"],
+      "question": "<p>Find the sum of first $10$ terms of a G.P, whose $3^{\\text{rd}}$ term is $12$ and $8^{\\text{th}}$ term is $384$.</p>",
+      "steps": [
+        "Let $a$ be the first term and $r$ be the common ratio. Then $a_3 = ar^2 = 12$ and $a_8 = ar^7 = 384$.",
+        "Divide: $\\frac{ar^7}{ar^2} = \\frac{384}{12} = 32 \\implies r^5 = 2^5 \\implies r = 2$.",
+        "Substitute $r = 2$ into $ar^2 = 12$: $4a = 12 \\implies a = 3$.",
+        "Compute $S_{10} = \\frac{a(r^{10} - 1)}{r - 1} = \\frac{3(2^{10} - 1)}{2 - 1} = 3(1024 - 1) = 3 \\times 1023 = 3069$."
+      ],
+      "finalAnswer": "<p>$S_{10} = 3069$</p>",
+      "boardTip": "Recall $2^{10} = 1024$, so $2^{10} - 1 = 1023$ and $3 \\times 1023 = 3069$ immediately.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2012, "number": 28, "part": "c", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q045",
+      "marks": "3",
+      "examTags": ["March 2011"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>The sum of first three terms of a G.P. is $\\frac{39}{10}$ and their product is $1$. Find the common ratio and the terms.</p>",
+      "steps": [
+        "Let the three terms be $\\frac{a}{r}, a, ar$. Their product gives $a^3 = 1 \\implies a = 1$.",
+        "Their sum gives $\\frac{1}{r} + 1 + r = \\frac{39}{10} \\implies 10r^2 - 29r + 10 = 0$.",
+        "Factorise: $(5r - 2)(2r - 5) = 0 \\implies r = \\frac{2}{5}$ or $r = \\frac{5}{2}$.",
+        "For $r = \\frac{2}{5}$, the terms are $\\frac{5}{2}, 1, \\frac{2}{5}$; for $r = \\frac{5}{2}$, the terms are $\\frac{2}{5}, 1, \\frac{5}{2}$."
+      ],
+      "finalAnswer": "<p>Common ratio $r = \\frac{2}{5}$ or $\\frac{5}{2}$; the terms are $\\frac{5}{2}, 1, \\frac{2}{5}$ (or $\\frac{2}{5}, 1, \\frac{5}{2}$).</p>",
+      "boardTip": "Remember to state both values of $r$ and the corresponding order of the three terms.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2011, "number": 29, "part": "c", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q046",
+      "marks": "2",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>If $3^{\\text{rd}}$, $8^{\\text{th}}$ and $13^{\\text{th}}$ terms of a G.P. are $x, y, z$ respectively, prove that $x, y, z$ are in G.P.</p>",
+      "steps": [
+        "Let $a$ be the first term and $r$ be the common ratio of the G.P. Then $x = ar^2$, $y = ar^7$, and $z = ar^{12}$.",
+        "Compute $y^2 = (ar^7)^2 = a^2 r^{14}$ and $xz = (ar^2)(ar^{12}) = a^2 r^{14}$.",
+        "Since $y^2 = xz$, the terms $x, y, z$ are in G.P."
+      ],
+      "finalAnswer": "<p>$y^2 = a^2 r^{14} = xz$, hence $x, y, z$ are in G.P. Proved.</p>",
+      "boardTip": "Whenever term indices $3, 8, 13$ are in A.P. (common step $5$), the corresponding G.P. terms $x, y, z$ form a G.P. with ratio $r^5$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2010, "number": 30, "part": "b", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q047",
+      "marks": "1",
+      "examTags": ["Improvement 2010"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>If $3^{\\text{rd}}$, $8^{\\text{th}}$ and $13^{\\text{th}}$ terms of a G.P. are $x, y, z$ respectively, prove that $x, y, z$ satisfy the equation $\\frac{y^{10}}{(xz)^5} = 1$.</p>",
+      "steps": [
+        "From part (b), $x, y, z$ satisfy $y^2 = xz$ (with $xz \\neq 0$ for a non-degenerate G.P.).",
+        "Raise both sides to the $5^{\\text{th}}$ power: $(y^2)^5 = (xz)^5 \\implies y^{10} = (xz)^5$.",
+        "Divide both sides by $(xz)^5$: $\\frac{y^{10}}{(xz)^5} = 1$."
+      ],
+      "finalAnswer": "<p>$\\frac{y^{10}}{(xz)^5} = 1$. Proved.</p>",
+      "boardTip": "Using $y^2 = xz$ from part (b) immediately avoids re-expanding $a$ and $r$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2010, "number": 30, "part": "c", "page": 5, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q048",
+      "marks": "1",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m08-t01"],
+      "question": "<p>If the $n^{\\text{th}}$ term of a sequence is $\\frac{n(n^2 + 5)}{4}$, then find its first two terms.</p>",
+      "steps": [
+        "For $n = 1$: $a_1 = \\frac{1(1^2 + 5)}{4} = \\frac{6}{4} = \\frac{3}{2}$.",
+        "For $n = 2$: $a_2 = \\frac{2(2^2 + 5)}{4} = \\frac{2(9)}{4} = \\frac{9}{2}$."
+      ],
+      "finalAnswer": "<p>$a_1 = \\frac{3}{2}$, $a_2 = \\frac{9}{2}$</p>",
+      "boardTip": "Always reduce the fractions ($\\frac{6}{4} = \\frac{3}{2}$ and $\\frac{18}{4} = \\frac{9}{2}$) to lowest terms.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2009, "number": 31, "part": "a", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q049",
+      "marks": "2",
+      "examTags": ["Improvement 2009"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>Find the $10^{\\text{th}}$ term of a G.P., whose $3^{\\text{rd}}$ term is $24$ and $6^{\\text{th}}$ term is $192$.</p>",
+      "steps": [
+        "Let $a$ be the first term and $r$ be the common ratio. Then $ar^2 = 24$ and $ar^5 = 192$.",
+        "Divide: $r^3 = \\frac{192}{24} = 8 = 2^3 \\implies r = 2$, and $a = \\frac{24}{2^2} = 6$.",
+        "Thus $a_{10} = ar^9 = 6 \\cdot 2^9 = 6 \\times 512 = 3072$."
+      ],
+      "finalAnswer": "<p>$a_{10} = 3072$</p>",
+      "boardTip": "Check $a_6 \\cdot r^4 = 192 \\times 16 = 3072$ as a quick cross-check.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "improvement", "year": 2009, "number": 31, "part": "c", "page": 6, "keyStatus": "authored"}
+    },
+    {
+      "id": "m08-q050",
+      "marks": "1",
+      "examTags": ["March 2009"],
+      "topicIds": ["m08-t04"],
+      "question": "<p>Find the value of $x$ in which the number $\\frac{-2}{7}, x, \\frac{-7}{2}$ are in G.P.</p>",
+      "steps": [
+        "Since $\\frac{-2}{7}, x, \\frac{-7}{2}$ are in G.P., $\\frac{x}{-2/7} = \\frac{-7/2}{x}$.",
+        "Cross-multiply: $x^2 = \\left(-\\frac{2}{7}\\right)\\left(-\\frac{7}{2}\\right) = 1 \\implies x = \\pm 1$."
+      ],
+      "finalAnswer": "<p>$x = \\pm 1$</p>",
+      "boardTip": "Remember both $+1$ and $-1$ satisfy $x^2 = 1$: with $x = 1$, $r = -\\frac{7}{2}$; with $x = -1$, $r = \\frac{7}{2}$.",
+      "figures": [],
+      "source": {"chapter": 8, "kind": "march", "year": 2009, "number": 32, "part": "a", "page": 6, "keyStatus": "authored"}
+    }
+  ]
+}

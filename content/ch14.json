@@ -1,0 +1,370 @@
+{
+  "number": 14,
+  "title": "Waves",
+  "blurb": "Reading a progressive-wave equation, standing waves and harmonics in an open pipe, and the fundamental property of a wave — grouped topic by topic, with two to four questions on each repeated topic.",
+  "questions": [
+    {
+      "id": "ch14-q01",
+      "marks": "1+1+1+1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch14-t01"
+      ],
+      "question": "<p>A transverse harmonic wave on a string is described by $$y(x,t) = 3.0\\sin(36t + 0.018x + \\pi/4)$$ where $x$ and $y$ are in cm and $t$ is in s.</p><p>(a) Is this a travelling wave or a stationary wave?<br>(b) If it is travelling, what is its speed?<br>(c) What is its frequency?<br>(d) What is the initial phase at the origin?</p>",
+      "steps": [
+        "(a) The wave has the form $y = A\\sin(\\omega t + kx + \\phi)$ with both $\\omega t$ and $kx$ present, so it is a travelling wave. Because the signs of $\\omega t$ and $kx$ are the same, it travels in the negative $x$-direction.",
+        "Compare with $y = 3.0\\sin(36t + 0.018x + \\pi/4)$: $A = 3.0$ cm, $\\omega = 36$ rad s$^{-1}$, $k = 0.018$ cm$^{-1}$ and $\\phi = \\pi/4$.",
+        "(b) Speed $v = \\frac{\\omega}{k} = \\frac{36}{0.018} = 2000$ cm s$^{-1} = 20$ m s$^{-1}$.",
+        "(c) $\\omega = 2\\pi f$, so $f = \\frac{36}{2\\pi} \\approx 5.73$ Hz.",
+        "(d) The initial phase is $\\phi = \\frac{\\pi}{4}$ rad.",
+        "For reference, the wavelength is $\\lambda = \\frac{2\\pi}{k} = \\frac{2\\pi}{0.018} \\approx 349$ cm."
+      ],
+      "finalAnswer": "<p>(a) Travelling wave (negative $x$-direction). (b) $20$ m s$^{-1}$. (c) $5.73$ Hz. (d) $\\pi/4$ rad.</p>",
+      "boardTip": "Compare the given equation term by term with y = A sin(ωt + kx + φ) and write down A, ω, k and φ before calculating. Keep the units consistent: k is in cm⁻¹, so the speed comes out in cm/s first.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "march",
+        "year": 2024,
+        "number": 1,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 1,
+        "page": 54
+      }
+    },
+    {
+      "id": "ch14-q04",
+      "marks": "1",
+      "examTags": [],
+      "topicIds": [
+        "ch14-t03"
+      ],
+      "question": "<p>What are beats?</p>",
+      "steps": [
+        "Beats are produced by the superposition of two sound waves of nearly equal frequencies travelling in the same direction.",
+        "The resultant intensity at a point rises and falls periodically: the sound is heard loud, then faint, then loud again.",
+        "The number of beats heard per second is the beat frequency, equal to the difference of the two frequencies: $f_{beat} = |f_1 - f_2|$."
+      ],
+      "finalAnswer": "<p>Beats are the periodic waxing and waning of intensity produced by two waves of nearly equal frequency; beat frequency $= |f_1 - f_2|$.</p>",
+      "boardTip": "Mention that the frequencies must be close. The beat frequency is the difference, not the average.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "curated",
+        "year": 0,
+        "number": 2,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 2,
+        "page": 54
+      }
+    },
+    {
+      "id": "ch14-q05",
+      "marks": "3",
+      "examTags": [
+        "2023 March"
+      ],
+      "topicIds": [
+        "ch14-t05"
+      ],
+      "question": "<p>Explain the speed of a longitudinal wave and state the value of the speed of sound in air at $0^\\circ$C after Laplace's correction.</p>",
+      "steps": [
+        "For a longitudinal wave in a solid, $v = \\sqrt{\\frac{E}{\\rho}} = \\sqrt{\\frac{Y}{\\rho}}$, where $Y$ is Young's modulus.",
+        "In a fluid, $v = \\sqrt{\\frac{B}{\\rho}}$, where $B$ is the bulk modulus.",
+        "Laplace corrected Newton's formula by assuming the compressions and rarefactions are adiabatic: $v = \\sqrt{\\frac{\\gamma P}{\\rho}}$.",
+        "At $0^\\circ$C and 1 atm, this gives $v \\approx 331\\ \\text{m s}^{-1}$ (about $331.3\\ \\text{m s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>$$v = \\sqrt{\\frac{\\gamma P}{\\rho}} \\approx 331\\ \\text{m s}^{-1}\\ \\text{at }0^\\circ\\text{C}$$</p>",
+      "boardTip": "State Laplace's correction: the process is adiabatic, so use γP/ρ instead of P/ρ. The value 331 m/s is for 0°C, not room temperature.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "march",
+        "year": 2023,
+        "number": 3,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 3,
+        "page": 54
+      }
+    },
+    {
+      "id": "ch14-q03",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch14-t03"
+      ],
+      "question": "<p>The most fundamental property of a wave is:</p><p>(a) temperature &nbsp;&nbsp; (b) pressure &nbsp;&nbsp; (c) frequency &nbsp;&nbsp; (d) wavelength</p>",
+      "steps": [
+        "Frequency is the most fundamental property of a wave: it is fixed by the source and does not change when the wave passes from one medium to another.",
+        "Wavelength and speed change with the medium, but the frequency stays the same.",
+        "Frequency also determines the pitch of a sound wave."
+      ],
+      "finalAnswer": "<p>(c) frequency.</p>",
+      "boardTip": "This is a one-mark MCQ. If asked to justify, the key idea is that frequency is set by the source and remains unchanged across media.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "march",
+        "year": 2023,
+        "number": 4,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 4,
+        "page": 54
+      }
+    },
+    {
+      "id": "ch14-q06",
+      "marks": "1+2+1",
+      "examTags": [],
+      "topicIds": [
+        "ch14-t02"
+      ],
+      "question": "<p>(a) A string is stretched between two fixed supports and a note is heard when it is plucked at its middle.</p><p>(i) How are standing waves produced in the string?</p><p>(ii) Derive expressions for the frequencies of the first two modes of vibration.</p><p>(b) In a stationary wave, where will a person hear a louder sound: at a node or at an antinode?</p>",
+      "steps": [
+        "(a)(i) The incident wave and its reflection from the fixed ends superpose. For certain frequencies, the superposition produces a standing wave with nodes at the fixed ends.",
+        "(ii) For the first mode, $L = \\frac{\\lambda_1}{2}$, so $\\lambda_1 = 2L$ and $f_1 = \\frac{V}{2L}$.",
+        "For the second mode, $L = \\lambda_2$, so $\\lambda_2 = L$ and $f_2 = \\frac{V}{L} = 2f_1$.",
+        "(b) The displacement is maximum at an antinode and zero at a node, so the sound is louder at an antinode."
+      ],
+      "finalAnswer": "<p>(a)(i) By superposition of the incident and reflected waves. (ii) $f_1 = \\frac{V}{2L}$, $f_2 = \\frac{V}{L} = 2f_1$. (b) At an antinode.</p>",
+      "boardTip": "Draw the first two standing-wave patterns: one loop and two loops. Fixed ends are nodes; the middle of a loop is an antinode.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "curated",
+        "year": 0,
+        "number": 5,
+        "part": "",
+        "page": 55,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 5,
+        "page": 55
+      }
+    },
+    {
+      "id": "ch14-q07",
+      "marks": "Unprinted",
+      "examTags": [
+        "2022 Improvement"
+      ],
+      "topicIds": [
+        "ch14-t01"
+      ],
+      "question": "<p>(a) A transverse harmonic wave is described by $y = 3.0\\sin(0.018x + 36t)$, where $x$ and $y$ are in cm. What is its amplitude?</p><p>(b) A string of length $L$, fixed at both ends, vibrates in its fundamental mode. Draw the standing-wave patterns for the fundamental and the second harmonic. If $V$ is the wave speed, write the equations for the first and second harmonic frequencies.</p>",
+      "steps": [
+        "(a) Compare with $y = A\\sin(kx + \\omega t)$: the amplitude is $A = 3.0$ cm.",
+        "(b) The fundamental has one loop and the second harmonic has two loops. For the first harmonic, $L = \\frac{\\lambda_1}{2}$, so $f_1 = \\frac{V}{2L}$.",
+        "For the second harmonic, $L = \\lambda_2$, so $f_2 = \\frac{V}{L} = 2f_1$."
+      ],
+      "finalAnswer": "<p>(a) $3.0$ cm. (b) One loop and two loops; $f_1 = \\frac{V}{2L}$, $f_2 = \\frac{V}{L} = 2f_1$.</p>",
+      "boardTip": "The amplitude is the coefficient of the sine, not the wave number. For the second harmonic, draw two loops with a node at the centre.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 6,
+        "part": "",
+        "page": 55,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 6,
+        "page": 55
+      }
+    },
+    {
+      "id": "ch14-q08",
+      "marks": "2",
+      "examTags": [],
+      "topicIds": [
+        "ch14-t05"
+      ],
+      "question": "<p>Write the equation for the speed of a transverse wave on a stretched string.</p>",
+      "steps": [
+        "For a string under tension $T$ and linear mass density $\\mu$, the speed of a transverse wave is $v = \\sqrt{\\frac{T}{\\mu}}$.",
+        "$T$ is the tension in the string and $\\mu$ is its mass per unit length (kg m$^{-1}$).",
+        "Increasing the tension increases the speed; a heavier string (larger $\\mu$) has a lower speed."
+      ],
+      "finalAnswer": "<p>$$v = \\sqrt{\\frac{T}{\\mu}}$$</p>",
+      "boardTip": "Define both symbols: T is tension, μ is linear mass density. Do not confuse μ with the coefficient of friction.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "curated",
+        "year": 0,
+        "number": 7,
+        "part": "",
+        "page": 56,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 7,
+        "page": 56
+      }
+    },
+    {
+      "id": "ch14-q02",
+      "marks": "Unprinted",
+      "examTags": [
+        "June 2022"
+      ],
+      "topicIds": [
+        "ch14-t02"
+      ],
+      "question": "<p>Find the wavelengths and frequencies of the first, second and third harmonics of standing waves formed in an open pipe, and show that $f_1 : f_2 : f_3 = 1 : 2 : 3$.</p>",
+      "steps": [
+        "In an open pipe both ends are antinodes, so the standing-wave patterns contain a whole number of half-wavelengths: $L = n\\frac{\\lambda_n}{2}$, giving $\\lambda_n = \\frac{2L}{n}$.",
+        "First harmonic ($n = 1$): $\\lambda_1 = 2L$ and $f_1 = \\frac{V}{2L}$.",
+        "Second harmonic ($n = 2$): $\\lambda_2 = L$ and $f_2 = \\frac{V}{L} = 2f_1$.",
+        "Third harmonic ($n = 3$): $\\lambda_3 = \\frac{2L}{3}$ and $f_3 = \\frac{3V}{2L} = 3f_1$.",
+        "Therefore $f_1 : f_2 : f_3 = 1 : 2 : 3$.",
+        "All harmonics are present in an open pipe, unlike a closed pipe, which has only odd harmonics."
+      ],
+      "finalAnswer": "<p>$$\\lambda_1 = 2L,\\ \\lambda_2 = L,\\ \\lambda_3 = \\frac{2L}{3}; \\qquad f_1 = \\frac{V}{2L},\\ f_2 = \\frac{V}{L},\\ f_3 = \\frac{3V}{2L}$$</p><p>Hence $f_1 : f_2 : f_3 = 1 : 2 : 3$.</p>",
+      "boardTip": "Draw the three standing-wave patterns: one loop, two loops, three loops. The condition L = nλ/2 for an open pipe is what produces the 1 : 2 : 3 ratio.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "june",
+        "year": 2022,
+        "number": 8,
+        "part": "",
+        "page": 56,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 8,
+        "page": 56
+      }
+    },
+    {
+      "id": "ch14-q09",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch14-t02"
+      ],
+      "question": "<p>In the case of stationary waves, the displacement of a particle at a node is ______.</p>",
+      "steps": [
+        "A node is a point of destructive interference, where the two superposing waves are always in opposite phase.",
+        "The resultant displacement at a node is always zero.",
+        "An antinode is the point of constructive interference, where the displacement is maximum."
+      ],
+      "finalAnswer": "<p>Zero.</p>",
+      "boardTip": "Add the contrast with an antinode: zero at a node, maximum at an antinode. That earns the explanation mark.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "curated",
+        "year": 0,
+        "number": 9,
+        "part": "",
+        "page": 57,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 9,
+        "page": 57
+      }
+    },
+    {
+      "id": "ch14-q10",
+      "marks": "Unprinted",
+      "examTags": [
+        "2021 September"
+      ],
+      "topicIds": [
+        "ch14-t02"
+      ],
+      "question": "<p>(a) Draw the patterns of the first two modes of vibration in a closed pipe.</p><p>(b) Show that in a closed pipe the frequencies of these two modes are in the ratio $1 : 3$.</p>",
+      "steps": [
+        "(a) In a closed pipe, the closed end is a node and the open end is an antinode. The first mode has one quarter of a wavelength in the pipe; the next has three quarters.",
+        "(b) First mode: $L = \\frac{\\lambda_1}{4}$, so $\\lambda_1 = 4L$ and $f_1 = \\frac{V}{4L}$.",
+        "Second mode: $L = \\frac{3\\lambda_2}{4}$, so $\\lambda_2 = \\frac{4L}{3}$ and $f_2 = \\frac{3V}{4L} = 3f_1$.",
+        "Therefore $f_1 : f_2 = 1 : 3$."
+      ],
+      "finalAnswer": "<p>(a) One quarter-wave, then three quarter-waves. (b) $f_1 = \\frac{V}{4L}$, $f_2 = \\frac{3V}{4L}$, so $f_1 : f_2 = 1 : 3$.</p>",
+      "boardTip": "A closed pipe has only odd harmonics, so its second mode is the third harmonic. Draw the node at the closed end and the antinode at the open end for both patterns.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "september",
+        "year": 2021,
+        "number": 10,
+        "part": "",
+        "page": 57,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 10,
+        "page": 57
+      }
+    },
+    {
+      "id": "ch14-q11",
+      "marks": "Unprinted",
+      "examTags": [],
+      "topicIds": [
+        "ch14-t01"
+      ],
+      "question": "<p>A wave travelling along a string is described by $y(x,t) = 0.005\\sin(80.0x - 3.0t)$, with all quantities in SI units. Calculate (a) the amplitude, (b) the wavelength, and (c) the period and frequency of the wave.</p>",
+      "steps": [
+        "Compare with the standard form $y = A\\sin(kx - \\omega t)$: $A = 0.005$ m, $k = 80.0\\ \\text{m}^{-1}$ and $\\omega = 3.0\\ \\text{rad s}^{-1}$.",
+        "(a) Amplitude $A = 0.005$ m.",
+        "(b) Wavelength $\\lambda = \\frac{2\\pi}{k} = \\frac{2\\pi}{80.0} \\approx 0.0785$ m.",
+        "(c) Period $T = \\frac{2\\pi}{\\omega} = \\frac{2\\pi}{3.0} \\approx 2.09$ s; frequency $f = \\frac{1}{T} \\approx 0.478$ Hz."
+      ],
+      "finalAnswer": "<p>(a) $0.005$ m; (b) $0.0785$ m; (c) $T \\approx 2.09$ s, $f \\approx 0.478$ Hz.</p>",
+      "boardTip": "Write down A, k and ω before calculating. The wavelength uses k, while the period uses ω; do not mix them up.",
+      "figures": [],
+      "source": {
+        "chapter": 14,
+        "kind": "curated",
+        "year": 0,
+        "number": 11,
+        "part": "",
+        "page": 57,
+        "keyStatus": "key"
+      },
+      "legacy": {
+        "chapter": 14,
+        "question": 11,
+        "page": 57
+      }
+    }
+  ]
+}

@@ -1,0 +1,4352 @@
+{
+  "unit": 3,
+  "title": "Motion in a Plane",
+  "counts": {
+    "aneesh": 39,
+    "aneeshPhysicalWorld": 0,
+    "saju": 24,
+    "sajuUnmatchedInAneesh": 1,
+    "kamilPyq": 21,
+    "kamilExtra": 8,
+    "aptKozhikode": 15,
+    "hspta": 59,
+    "aptNumerical": 23,
+    "march2021_2024": 13
+  },
+  "pageRanges": {
+    "aneesh": [
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24
+    ],
+    "saju": [
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "kamilPdf": "09_kamil_ch03.pdf",
+    "kamilPyqStartPage": 7,
+    "aptKozhikode": [
+      11,
+      12,
+      13
+    ],
+    "hspta": [
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "aptNumerical": [
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u03-ch04-q1",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the shape of the path of the projectile ?",
+          "page": 17
+        },
+        {
+          "label": "b",
+          "text": "Obtain an equation for time of flight and horizontal range of the projectile.",
+          "page": 17
+        }
+      ],
+      "text": "An object is projected with an initial velocity v0 making an angle Θ with the horizontal. (a) What is the shape of the path of the projectile ? (b) Obtain an equation for time of flight and horizontal range of the projectile.",
+      "solutionHint": {
+        "id": "apt-u03-q06",
+        "score": 0.61
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q2",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 17,
+      "pageEnd": 17,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Derive an expression for centripetal acceleration with neat figure.",
+      "solutionHint": {
+        "id": "apt-u03-q08",
+        "score": 0.623
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q3",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Redraw the figure by showing the rectangular components .",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "Write the position vector in terms of rectangular components.",
+          "page": 18
+        },
+        {
+          "label": "c",
+          "text": "Write an equation to find the magnitude of the resultant of two vectors A and B.",
+          "page": 18
+        }
+      ],
+      "text": "The position vector r of a particle P located in an x-y plane is shown in figure. (a) Redraw the figure by showing the rectangular components . (b) Write the position vector in terms of rectangular components. (c) Write an equation to find the magnitude of the resultant of two vectors A and B.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q4",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "3+1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Derive an equation for the maximum height of this football.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "In which path the horizontal component of velocity is maximum ?",
+          "page": 18
+        }
+      ],
+      "text": "The figure shows three paths for a football kicked from ground level with same velocity. Ignore the effects of air resistance. (a) Derive an equation for the maximum height of this football. (b) In which path the horizontal component of velocity is maximum ?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q5",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Obtain the relation between linear velocity and angular velocity.",
+      "solutionHint": {
+        "id": "hspta-u03-028",
+        "score": 0.661
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q6",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "3+1"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Obtain the expressions for maximum height and time of flight.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "What is the angle of projection for maximum horizontal range?",
+          "page": 18
+        }
+      ],
+      "text": "The figure below shows the path of a projectile motion. (a) Obtain the expressions for maximum height and time of flight. (b) What is the angle of projection for maximum horizontal range?",
+      "solutionHint": {
+        "id": "hspta-u03-050",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q7",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 18,
+      "pageEnd": 18,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Find the magnitude of the resultant of two vectors A and B in terms of their magnitudes and angle θ between them.",
+      "solutionHint": {
+        "id": "hspta-u03-048",
+        "score": 0.688
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q8",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 18,
+      "pageEnd": 19,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Figure shows the path of an object in uniform circular motion. Redraw the figure and mark the directions of velocity and acceleration of the particle at P.",
+          "page": 18
+        },
+        {
+          "label": "b",
+          "text": "An object moving uniformly in a circular path of radius 12cm completes 7 revolutions in 100s. What is the angular speed, and the linear speed of the motion?",
+          "page": 19
+        }
+      ],
+      "text": "a) Figure shows the path of an object in uniform circular motion. Redraw the figure and mark the directions of velocity and acceleration of the particle at P. b) An object moving uniformly in a circular path of radius 12cm completes 7 revolutions in 100s. What is the angular speed, and the linear speed of the motion?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q9",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the linear speed of the motion?",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Is the acceleration vector a constant vector? What is its magnitude?",
+          "page": 19
+        }
+      ],
+      "text": "An insect trapped in a circular groove of radius 12 cm moves along the groove steadily and completes 7 revolutions in 100s. a. What is the linear speed of the motion? b. Is the acceleration vector a constant vector? What is its magnitude?",
+      "solutionHint": {
+        "id": "aptnum-u03-q23-23",
+        "score": 0.623
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q10",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A boy throws a ball of mass 200 g with a velocity 20 ms -1 at an angle of 40° with the horizontal. What is the kinetic energy of the ball at the highest point of the trajectory?",
+      "solutionHint": {
+        "id": "hspta-u03-032",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q11",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the angle between velocity and acceleration at any instant of motion?",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "If the stone makes 14 revolutions in 25 s, what is the magnitude of the acceleration of the stone?",
+          "page": 19
+        }
+      ],
+      "text": "A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant speed. a. What is the angle between velocity and acceleration at any instant of motion? b. If the stone makes 14 revolutions in 25 s, what is the magnitude of the acceleration of the stone?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q12",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If ⃗A is perpendicular to ⃗B. What is the value of ⃗A.⃗B?",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Find the angle between the force ⃗F= (3 i+4j-5k ) N and displacement ⃗d= (5 i+4j+3k ) m.",
+          "page": 19
+        }
+      ],
+      "text": "a. If ⃗A is perpendicular to ⃗B. What is the value of ⃗A.⃗B? b. Find the angle between the force ⃗F= (3 i+4j-5k ) N and displacement ⃗d= (5 i+4j+3k ) m.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q13",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The angle between ⃗A = (^i+^j) and ⃗B = (^i-^j) a. 45° b. 90° c. 60° d. 180°",
+      "solutionHint": {
+        "id": "hspta-u03-004",
+        "score": 0.846
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q14",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of two vectors in terms of their magnitudes and angle between them.",
+      "solutionHint": {
+        "id": "apt-u03-q11",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q15",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 19,
+      "pageEnd": 19,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The path of a projectile is.........",
+          "page": 19
+        },
+        {
+          "label": "i",
+          "text": "straight line",
+          "page": 19
+        },
+        {
+          "label": "ii",
+          "text": "parabola",
+          "page": 19
+        },
+        {
+          "label": "iii",
+          "text": "circle",
+          "page": 19
+        },
+        {
+          "label": "iv",
+          "text": "semi circle",
+          "page": 19
+        },
+        {
+          "label": "b",
+          "text": "Derive an expression for time to reach maximum height and hence the time of flight of a projectile.",
+          "page": 19
+        },
+        {
+          "label": "c",
+          "text": "A baseball leaves a bat with an initial speed of 37 m/s at an angle of 53.1o . Find the position of the ball when t = 2s (treat baseball as a projectile and g = 9.8 m/s 2 )",
+          "page": 19
+        }
+      ],
+      "text": "A projectile is anybody that is given an initial velocity and then follows a path determined entirely by the effects of gravitational acceleration and air resistance. a) The path of a projectile is......... i) straight line ii) parabola iii) circle iv) semi circle b) Derive an expression for time to reach maximum height and hence the time of flight of a projectile. c) A baseball leaves a bat with an initial speed of 37 m/s at an angle of 53.1o . Find the position of the ball when t = 2s (treat baseball as a projectile and g = 9.8 m/s 2 )",
+      "solutionHint": {
+        "id": "hspta-u03-057",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q16",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "2+2"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Choose the correct statement/statements related to uniform circular motion.",
+          "page": 20
+        },
+        {
+          "label": "i",
+          "text": "The acceleration in uniform circular motion is tangential to the circle.",
+          "page": 20
+        },
+        {
+          "label": "ii",
+          "text": "The acceleration in uniform circular motion is directed radially inwards.",
+          "page": 20
+        },
+        {
+          "label": "iii",
+          "text": "The velocity in uniform circular motion has constant magnitude.",
+          "page": 20
+        },
+        {
+          "label": "iv",
+          "text": "The velocity in uniform circular motion is directed radially inwards.",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "A particle is projected up into the air from the point with a speed of 20 m/s at an angle of projection 30°. What is the maximum height reached by it.",
+          "page": 20
+        }
+      ],
+      "text": "a. Choose the correct statement/statements related to uniform circular motion. i. The acceleration in uniform circular motion is tangential to the circle. ii. The acceleration in uniform circular motion is directed radially inwards. iii. The velocity in uniform circular motion has constant magnitude. iv. The velocity in uniform circular motion is directed radially inwards. b. A particle is projected up into the air from the point with a speed of 20 m/s at an angle of projection 30°. What is the maximum height reached by it.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q17",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The forces F 1 , F 2 , F 3 are together called .............",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "Calculate the mass of the stone using the parallelogram law of vector addition.",
+          "page": 20
+        }
+      ],
+      "text": "Observe the following diagram. a) The forces F 1 , F 2 , F 3 are together called ............. b) Calculate the mass of the stone using the parallelogram law of vector addition.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q18",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 20,
+      "pageEnd": 20,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Identify the scalar quantity from the following alternatives. (i) Momentum (ii) Work (iii) Torque (iv) Acceleration",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "A man throws a stone up into air at an angle 'θ' with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position.",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "Derive an expression for the maximum height reached by the stone.",
+          "page": 20
+        }
+      ],
+      "text": "a) Identify the scalar quantity from the following alternatives. (i) Momentum (ii) Work (iii) Torque (iv) Acceleration b) A man throws a stone up into air at an angle 'θ' with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position. c) Derive an expression for the maximum height reached by the stone.",
+      "solutionHint": {
+        "id": "hspta-u03-005",
+        "score": 0.579
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q19",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "4",
+        "1"
+      ],
+      "pageStart": 20,
+      "pageEnd": 21,
+      "subpartCount": 9,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What are the vertical and horizontal components of velocity?",
+          "page": 20
+        },
+        {
+          "label": "b",
+          "text": "With a diagram, derive an expression for :",
+          "page": 20
+        },
+        {
+          "label": "i",
+          "text": "Maximum height",
+          "page": 20
+        },
+        {
+          "label": "ii",
+          "text": "Time of flight.",
+          "page": 20
+        },
+        {
+          "label": "c",
+          "text": "A ball is dropped through the window of a train travelling with high velocity, to a man standing near the track. The ball.............",
+          "page": 21
+        },
+        {
+          "label": "i",
+          "text": "Falls down vertically",
+          "page": 21
+        },
+        {
+          "label": "ii",
+          "text": "Moves straight horizontally",
+          "page": 21
+        },
+        {
+          "label": "iii",
+          "text": "Follows an elliptical path",
+          "page": 21
+        },
+        {
+          "label": "iv",
+          "text": "Follows a parabolic path",
+          "page": 21
+        }
+      ],
+      "text": "When a body is projected into air with certain initial velocity making an angle with the horizontal, it will travel in a parabolic path. a) What are the vertical and horizontal components of velocity? b) With a diagram, derive an expression for : i. Maximum height ii. Time of flight. c) A ball is dropped through the window of a train travelling with high velocity, to a man standing near the track. The ball............. i. Falls down vertically ii. Moves straight horizontally iii. Follows an elliptical path iv. Follows a parabolic path",
+      "solutionHint": {
+        "id": "apt-u03-q12",
+        "score": 0.688
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q20",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the trajectory followed by this projectile? i) Ellipse ii) Parabola iii) Straight line iv) Circle",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "Give a mathematical proof for your answer.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Trajectory of a body in a projectile motion is given by y = x - x 2 80. x and y are in meters. Find maximum height of this projectile.",
+          "page": 21
+        }
+      ],
+      "text": "A body is projected into air at an angle θ with the horizontal. a) What is the trajectory followed by this projectile? i) Ellipse ii) Parabola iii) Straight line iv) Circle b) Give a mathematical proof for your answer. c) Trajectory of a body in a projectile motion is given by y = x - x 2 80. x and y are in meters. Find maximum height of this projectile.",
+      "solutionHint": {
+        "id": "hspta-u03-058",
+        "score": 0.505
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q21",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Working of sling is based on........... law of vector addition.",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "With the help of a vector diagram, state this law.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Derive the expression for the maximum height reached by the stone.",
+          "page": 21
+        }
+      ],
+      "text": "A stone is thrown with the help of a sling with initial velocity v 0 at an angle 'θ' from the horizontal. a) Working of sling is based on........... law of vector addition. b) With the help of a vector diagram, state this law. c) Derive the expression for the maximum height reached by the stone.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q22",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the angle of projection for maximum horizontal range?",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "Draw the trajectory of a projectile.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Obtain the expression for time of flight.",
+          "page": 21
+        }
+      ],
+      "text": "Projectile is a particle which is projected into the air with an initial velocity against the gravity. a) What is the angle of projection for maximum horizontal range? b) Draw the trajectory of a projectile. c) Obtain the expression for time of flight.",
+      "solutionHint": {
+        "id": "apt-u03-q06",
+        "score": 0.542
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q23",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 21,
+      "pageEnd": 21,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define centripetal acceleration.",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "Can a body have acceleration with constant speed? Explain.",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Express angular velocity in terms of angular displacement.",
+          "page": 21
+        }
+      ],
+      "text": "Uniform circular motion is a special case of two - dimensional motion having centripetal acceleration. a) Define centripetal acceleration. b) Can a body have acceleration with constant speed? Explain. c) Express angular velocity in terms of angular displacement.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q24",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 21,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the velocity of A relative to B?",
+          "page": 21
+        },
+        {
+          "label": "b",
+          "text": "Rain is falling vertically with a speed of 35 m/s. A woman rides a bicycle with a speed of 12 m/s in the east to west direction. What is the direction in which she should hold her umbrella?",
+          "page": 21
+        },
+        {
+          "label": "c",
+          "text": "Assertion: the range of a projectile remains the same for the angle of projection 30 0 and 60 0 . Reason: the range does not depend on the angle of projection. Choose the correct answer: A: Both assertion and reasons are correct. B: Both assertion and reason are wrong. C: Assertion is correct, but reasons are wrong. D: Assertion is wrong, but reason is correct.",
+          "page": 22
+        }
+      ],
+      "text": "A and B are two objects moving with velocities V A and V B . a) What is the velocity of A relative to B? b) Rain is falling vertically with a speed of 35 m/s. A woman rides a bicycle with a speed of 12 m/s in the east to west direction. What is the direction in which she should hold her umbrella? c) Assertion: the range of a projectile remains the same for the angle of projection 30 0 and 60 0 . Reason: the range does not depend on the angle of projection. Choose the correct answer: A: Both assertion and reasons are correct. B: Both assertion and reason are wrong. C: Assertion is correct, but reasons are wrong. D: Assertion is wrong, but reason is correct.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q25",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the path followed by the stone.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "A particle is projected with a velocity 'u' in the direction making an angle θ with the horizontal. Find. 1) Time of flight 2) Maximum height",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "A man can jump on moon six times as high as on earth. Why?",
+          "page": 22
+        }
+      ],
+      "text": "A stone is thrown upward from a moving train. a) Name the path followed by the stone. b) A particle is projected with a velocity 'u' in the direction making an angle θ with the horizontal. Find. 1) Time of flight 2) Maximum height c) A man can jump on moon six times as high as on earth. Why?",
+      "solutionHint": {
+        "id": "apt-u03-q06",
+        "score": 0.566
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q26",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the shape of the path followed by the athlete in the jump?",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression to calculate the horizontal range covered by the athlete.",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Find the range covered by him in the above jump. Suggest the angle by which the athlete can attain the maximum range.",
+          "page": 22
+        }
+      ],
+      "text": "An athlete jumps at an angle of 30 0 with a maxim um speed of 9.4m/s. a) What is the shape of the path followed by the athlete in the jump? b) Obtain an expression to calculate the horizontal range covered by the athlete. c) Find the range covered by him in the above jump. Suggest the angle by which the athlete can attain the maximum range.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q27",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find whether the given vectors (2 ^i+3 ^j+4 ^j) and (4 ^i+6 ^j+8 ^j) are parallel or not.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "What are orthogonal unit vectors?",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "What is zero vector? Give its significance in Physics with an example.",
+          "page": 22
+        }
+      ],
+      "text": "a) Find whether the given vectors (2 ^i+3 ^j+4 ^j) and (4 ^i+6 ^j+8 ^j) are parallel or not. b) What are orthogonal unit vectors? c) What is zero vector? Give its significance in Physics with an example.",
+      "solutionHint": {
+        "id": "aptnum-u03-q10-10",
+        "score": 0.543
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q28",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Obtain expression for Time of flight for a projectile motion.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "What is the angle of projection for maximum horizontal range?",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "The ceiling of a long hall is 25m high. What is the maximum horizontal distance that the ball thrown with a speed of 40 m/s can go without hitting the ceiling of the hall?",
+          "page": 22
+        }
+      ],
+      "text": "a) Obtain expression for Time of flight for a projectile motion. b) What is the angle of projection for maximum horizontal range? c) The ceiling of a long hall is 25m high. What is the maximum horizontal distance that the ball thrown with a speed of 40 m/s can go without hitting the ceiling of the hall?",
+      "solutionHint": {
+        "id": "hspta-u03-052",
+        "score": 0.632
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q29",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 22,
+      "pageEnd": 22,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the law.",
+          "page": 22
+        },
+        {
+          "label": "b",
+          "text": "If the magnitude of two vectors and their resultant are the same, what is the angle between the two vectors?",
+          "page": 22
+        },
+        {
+          "label": "c",
+          "text": "Determine the value of (⃗A-⃗B) x (⃗A+⃗B)",
+          "page": 22
+        }
+      ],
+      "text": "A parallelogram law helps to find the magnitude and direction of the resultant of two forces: a) State the law. b) If the magnitude of two vectors and their resultant are the same, what is the angle between the two vectors? c) Determine the value of (⃗A-⃗B) x (⃗A+⃗B)",
+      "solutionHint": {
+        "id": "apt-u03-q11",
+        "score": 0.556
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q30",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the path followed by the ball.",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "At the highest point, what are the vertical and horizontal components of velocity?",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "Derive an expression for the maximum height reached by the ball.",
+          "page": 23
+        },
+        {
+          "label": "d",
+          "text": "If θ 1 = 300 , what is the value of θ 2 ?",
+          "page": 23
+        }
+      ],
+      "text": "A boy throws a cricket ball with a velocity u at an angle θ with the horizontal. a) Name the path followed by the ball. b) At the highest point, what are the vertical and horizontal components of velocity? c) Derive an expression for the maximum height reached by the ball. d) If θ 1 = 300 , what is the value of θ 2 ?",
+      "solutionHint": {
+        "id": "hspta-u03-032",
+        "score": 0.554
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q31",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Sketch the path of the falling food packet.",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "If the time taken by the packet to reach the earth's surface is '6' seconds, calculate the height from which the packet is dropped. (Take g = 10m/s 2 )",
+          "page": 23
+        }
+      ],
+      "text": "A food packet is dropped from a plane flying horizontally. a) Sketch the path of the falling food packet. b) If the time taken by the packet to reach the earth's surface is '6' seconds, calculate the height from which the packet is dropped. (Take g = 10m/s 2 )",
+      "solutionHint": {
+        "id": "hspta-u03-040",
+        "score": 0.671
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q32",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "A physical quantity having both magnitude and direction is a vector and if has only magnitude it is a scalar. Categories the following physical quantities into scalars and vectors. a) Force b) Angular momentum c) Time d) Work",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q33",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 23,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Identify the motion.",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "A ball thrown by a player reaches another player reaches another player in 2s. What is the maximum height attained by the ball above the point of projection? (Take g = 10 ms -2 ).",
+          "page": 23
+        },
+        {
+          "label": "c",
+          "text": "In the figure, the point 'P' on a wheel of radius 'R' is in contact with the ground. What is the displacement of the point, when the wheel rolls a half revolution?",
+          "page": 23
+        }
+      ],
+      "text": "Motion along a plane is called two dimensional motion. A body moving in two dimensions is found to have acceleration in one dimension. a) Identify the motion. b) A ball thrown by a player reaches another player reaches another player in 2s. What is the maximum height attained by the ball above the point of projection? (Take g = 10 ms -2 ). c) In the figure, the point 'P' on a wheel of radius 'R' is in contact with the ground. What is the displacement of the point, when the wheel rolls a half revolution?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q34",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 23,
+      "pageEnd": 24,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What are the magnitudes of the vertical and horizontal components of velocity?",
+          "page": 23
+        },
+        {
+          "label": "b",
+          "text": "How do these components change with time?",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "After 't' seconds what will be the magnitude and direction of the resultant velocity?",
+          "page": 24
+        }
+      ],
+      "text": "A stone is thrown up with the velocity u which makes an angle θ with the horizontal. a) What are the magnitudes of the vertical and horizontal components of velocity? b) How do these components change with time? c) After 't' seconds what will be the magnitude and direction of the resultant velocity?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q35",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the angular velocity of the insect.",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "If the insect travels 4 revolutions in the clockwise direction for a time of 8.6sec, what will be the angular speed averaged over the total time?",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "Obtain the expression for centripetal acceleration (a c ) in terms of angular speed (ω).",
+          "page": 24
+        }
+      ],
+      "text": "Ramesh observes the motion of an insect in a circle. He finds that it travels 6 revolutions in an anticlockwise direction for a time of 31.4sec. a) Find the angular velocity of the insect. b) If the insect travels 4 revolutions in the clockwise direction for a time of 8.6sec, what will be the angular speed averaged over the total time? c) Obtain the expression for centripetal acceleration (a c ) in terms of angular speed (ω).",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q36",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 36,
+      "qLabel": "36",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If you start moving with 1ms -1 due east, in which direction should you hold the umbrella to protect yourself from the rain?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "On a sunny day at 12 noon, you hold the umbrella vertically. If you run at certain speed, do you need to incline the umbrella? Justify your answer.",
+          "page": 24
+        }
+      ],
+      "text": "Imagine yourself in a rain steadily falling vertically with a speed of 2ms -1 . a) If you start moving with 1ms -1 due east, in which direction should you hold the umbrella to protect yourself from the rain? b) On a sunny day at 12 noon, you hold the umbrella vertically. If you run at certain speed, do you need to incline the umbrella? Justify your answer.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q37",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 37,
+      "qLabel": "37",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A body, moving along a circle has uniform speed but the velocity is varying. This is because of the centripetal acceleration of the body. From the relationship between linear and angular velocities, find the relationship between linear and angular accelerations.",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "Find the angular velocities of the minute and second hands of a clock.",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "A ball trapped in a circular path of radius 10 cm moves steadily and completes 10 revolutions in 100 seconds. What is the angular velocity and what is the linear velocity of its motion? Is the acceleration vector is a constant vector?",
+          "page": 24
+        }
+      ],
+      "text": "a) A body, moving along a circle has uniform speed but the velocity is varying. This is because of the centripetal acceleration of the body. From the relationship between linear and angular velocities, find the relationship between linear and angular accelerations. b) Find the angular velocities of the minute and second hands of a clock. c) A ball trapped in a circular path of radius 10 cm moves steadily and completes 10 revolutions in 100 seconds. What is the angular velocity and what is the linear velocity of its motion? Is the acceleration vector is a constant vector?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u03-ch04-q38",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 38,
+      "qLabel": "38",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the path followed by the ball?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "At the highest point, what are the vertical and horizontal components of velocity?",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "Derive the expressions for 'time of flight\" and 'horizontal range' of the ball.",
+          "page": 24
+        }
+      ],
+      "text": "A boy throws a cricket ball with a velocity 'u' at an angle 'θ' with the horizontal. a) What is the path followed by the ball? b) At the highest point, what are the vertical and horizontal components of velocity? c) Derive the expressions for 'time of flight\" and 'horizontal range' of the ball.",
+      "solutionHint": {
+        "id": "hspta-u03-032",
+        "score": 0.577
+      }
+    },
+    {
+      "id": "aneesh-u03-ch04-q39",
+      "source": "aneesh",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 39,
+      "qLabel": "39",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 24,
+      "pageEnd": 24,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If (⃗A x⃗B ) = ⃗A.⃗B, what is the angle between ⃗A and ⃗B?",
+          "page": 24
+        },
+        {
+          "label": "b",
+          "text": "Find the value of ⃗A.(⃗A x⃗B )",
+          "page": 24
+        },
+        {
+          "label": "c",
+          "text": "The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of these two vectors in terms of their magnitudes and the angle between them.",
+          "page": 24
+        }
+      ],
+      "text": "A and B are two non-zero vectors. a) If (⃗A x⃗B ) = ⃗A.⃗B, what is the angle between ⃗A and ⃗B? b) Find the value of ⃗A.(⃗A x⃗B ) c) The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of these two vectors in terms of their magnitudes and the angle between them.",
+      "solutionHint": {
+        "id": "apt-u03-q11",
+        "score": 0.649
+      }
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u03-ch04-q1",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 7,
+      "pageEnd": 8,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Identify the scalar quantity from the following alternatives. (i) Momentum (ii) Work (iii)Torque (iv) Acceleration",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "A man throws a stone up into air at an angle ' ' θ with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "Derive an expression for the maximum height reached by the stone.",
+          "page": 8
+        }
+      ],
+      "text": "a) Identify the scalar quantity from the following alternatives. (i) Momentum (ii) Work (iii)Torque (iv) Acceleration b) A man throws a stone up into air at an angle ' ' θ with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position. c) Derive an expression for the maximum height reached by the stone.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q18",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q2",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1",
+        "2"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The forces 1 2 3 F F F →→ρ→→ρ→→ρ are together called .............",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Calculate the mass of the stone using the parallelogram law of vector addition.",
+          "page": 8
+        }
+      ],
+      "text": "Observe the following diagram. a) The forces 1 2 3 F F F →→ρ→→ρ→→ρ are together called ............. b) Calculate the mass of the stone using the parallelogram law of vector addition.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q17",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q3",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1",
+        "4",
+        "1"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What are the vertical and horizontal components of velocity?",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "With a diagram, derive an expression for :",
+          "page": 8
+        },
+        {
+          "label": "i",
+          "text": "Maximum height",
+          "page": 8
+        },
+        {
+          "label": "ii",
+          "text": "Time of flight.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "A ball is dropped through the window of a train travelling with high velocity, to a man standing near the track. The ball............. i.Falls down vertically ii.Moves straight horizontally iii.Follows an elliptical path iv.Follows a parabolic path",
+          "page": 8
+        }
+      ],
+      "text": "When a body is projected into air with certain initial velocity making an angle with the horizontal, it will travel in a parabolic path. a) What are the vertical and horizontal components of velocity? b) With a diagram, derive an expression for : i. Maximum height ii. Time of flight. c) A ball is dropped through the window of a train travelling with high velocity, to a man standing near the track. The ball............. i.Falls down vertically ii.Moves straight horizontally iii.Follows an elliptical path iv.Follows a parabolic path",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q19",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q4",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the trajectory followed by this projectile? i) Ellipse ii) Parabola",
+          "page": 8
+        },
+        {
+          "label": "iii",
+          "text": "Straight line iv) Circle",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Give a mathematical proof for your answer.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "Trajectory of a body in a projectile motion is given by 2 . 80 x y x = - x and y are in meters. Find maximum height of this projectile.",
+          "page": 8
+        }
+      ],
+      "text": "A body is projected into air at an angle θ with the horizontal. a) What is the trajectory followed by this projectile? i) Ellipse ii) Parabola iii) Straight line iv) Circle b) Give a mathematical proof for your answer. c) Trajectory of a body in a projectile motion is given by 2 . 80 x y x = - x and y are in meters. Find maximum height of this projectile.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q20",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q5",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "1"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Working of sling is based on........... law of vector addition.",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "With the help of a vector diagram state this law.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "Derive the expression for the maximum height reached by the stone.",
+          "page": 8
+        }
+      ],
+      "text": "A stone is thrown with the help of a sling with initial velocity 0v at an angle θ from the horizontal. a) Working of sling is based on........... law of vector addition. b) With the help of a vector diagram state this law. c) Derive the expression for the maximum height reached by the stone.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q21",
+        "score": 0.992
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q6",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+1+2"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the angle of projection for maximum horizontal range?",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Draw the trajectory of a projectile.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "Obtain the expression for time of flight.",
+          "page": 8
+        }
+      ],
+      "text": "Projectile is a particle which is projected into the air with an initial velocity against the gravity. a) What is the angle of projection for maximum horizontal range? b) Draw the trajectory of a projectile. c) Obtain the expression for time of flight.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q22",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q7",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 8,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Define centripetal acceleration.",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Can a body have acceleration with constant speed? Explain.",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "Express angular velocity in terms of angular displacement.",
+          "page": 9
+        }
+      ],
+      "text": "Uniform circular motion is a special case of two - dimensional motion having centripetal acceleration. a) Define centripetal acceleration. b) Can a body have acceleration with constant speed? Explain. c) Express angular velocity in terms of angular displacement.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q8",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the dimension of force.",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "Using the above formula, write an equation to find % error in centripetal force.",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "What is the number of significant figures in 0.050 N?",
+          "page": 9
+        }
+      ],
+      "text": "The centripetal force on a body in circular motion is given by 2 mv F r = . a) Write the dimension of force. b) Using the above formula, write an equation to find % error in centripetal force. c) What is the number of significant figures in 0.050 N?",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u03-ch04-q9",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1",
+        "3",
+        "1"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the velocity of A relative to B?",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "Rain is falling vertically with a speed of 35 m/s. A woman rides a bicycle with a speed of 12 m/s in the east to west direction. What is the direction in which she should hold her umbrella?",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "Assertion: the range of a projectile remains the same for the angle of projection 300 and 600. Reason: the range does not depend on the angle of projection. Choose the correct answer: A: Both assertion and reasons are correct. B: Both assertion and reason are wrong. C: Assertion is correct, but reasons are wrong. D: Assertion is wrong, but reason is correct.",
+          "page": 9
+        }
+      ],
+      "text": "A and B are two objects moving with velocities A V →→ρ and B V →→ρ . a) What is the velocity of A relative to B? b) Rain is falling vertically with a speed of 35 m/s. A woman rides a bicycle with a speed of 12 m/s in the east to west direction. What is the direction in which she should hold her umbrella? c) Assertion: the range of a projectile remains the same for the angle of projection 300 and 600. Reason: the range does not depend on the angle of projection. Choose the correct answer: A: Both assertion and reasons are correct. B: Both assertion and reason are wrong. C: Assertion is correct, but reasons are wrong. D: Assertion is wrong, but reason is correct.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q24",
+        "score": 0.958
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q10",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1+3+1"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the path followed by the stone.",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "A particle is projected with a velocity 'u' in the direction making an angle θ with the horizontal. Find. 1) Time of flight 2) Maximum height",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "A man can jump on moon six times as high as on earth. Why?",
+          "page": 9
+        }
+      ],
+      "text": "A stone is thrown upward from a moving train. a) Name the path followed by the stone. b) A particle is projected with a velocity 'u' in the direction making an angle θ with the horizontal. Find. 1) Time of flight 2) Maximum height c) A man can jump on moon six times as high as on earth. Why?",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q11",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the shape of the path followed by the athlete in the jump?",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "Obtain an expression to calculate the horizontal range covered by the athlete.",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "Find the range covered by him in the above jump. Suggest the angle by which the athlete can attain the maximum range.",
+          "page": 9
+        }
+      ],
+      "text": "An athlete jumps at an angle of 300 with a maxim um speed of 9.4m/s. a) What is the shape of the path followed by the athlete in the jump? b) Obtain an expression to calculate the horizontal range covered by the athlete. c) Find the range covered by him in the above jump. Suggest the angle by which the athlete can attain the maximum range.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q26",
+        "score": 0.996
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q12A",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12A",
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find whether the given vectors ˆ ˆ ˆ 2 3 4 i j k + + and ˆ ˆ ˆ 4 6 8 i j k + + are parallel or not.",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "What are orthogonal unit vectors?",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "What is zero vector? Give its significance in Physics with an example. OR",
+          "page": 9
+        }
+      ],
+      "text": "a) Find whether the given vectors ˆ ˆ ˆ 2 3 4 i j k + + and ˆ ˆ ˆ 4 6 8 i j k + + are parallel or not. b) What are orthogonal unit vectors? c) What is zero vector? Give its significance in Physics with an example. OR",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q27",
+        "score": 0.971
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q12B",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12B",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Obtain expression for Time of flight for a projectile motion.",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "What is the angle of projection for maximum horizontal range?",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "The ceiling of a long hall is 25m high. What is the maximum horizontal distance that the ball thrown with a speed of 40 m/s can go without hitting the ceiling of the hall?",
+          "page": 9
+        }
+      ],
+      "text": "a) Obtain expression for Time of flight for a projectile motion. b) What is the angle of projection for maximum horizontal range? c) The ceiling of a long hall is 25m high. What is the maximum horizontal distance that the ball thrown with a speed of 40 m/s can go without hitting the ceiling of the hall?",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q28",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q13",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 10,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the law.",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "If the magnitude of two vectors and their resultant are the same, what is the angle between the two vectors?",
+          "page": 9
+        },
+        {
+          "label": "c",
+          "text": "Determine the value of ( ) A B - × →ρ →ρ ( ) A B + →ρ →ρ .",
+          "page": 9
+        }
+      ],
+      "text": "A parallelogram law helps to find the magnitude and direction of the resultant of two forces: a) State the law. b) If the magnitude of two vectors and their resultant are the same, what is the angle between the two vectors? c) Determine the value of ( ) A B - × →ρ →ρ ( ) A B + →ρ →ρ .",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q29",
+        "score": 0.984
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q14",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the path followed by the ball.",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "At the highest point, what are the vertical and horizontal components of velocity?",
+          "page": 10
+        },
+        {
+          "label": "c",
+          "text": "Derive an expression for the maximum height reached by the ball.",
+          "page": 10
+        },
+        {
+          "label": "d",
+          "text": "If θ1 = 300, what is the value of θ2?",
+          "page": 10
+        }
+      ],
+      "text": "A boy throws a cricket ball with a velocity u at an angle θ with the horizontal. a) Name the path followed by the ball. b) At the highest point, what are the vertical and horizontal components of velocity? c) Derive an expression for the maximum height reached by the ball. (d) If θ1 = 300, what is the value of θ2?",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q30",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q15",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Sketch the path of the falling food packet.",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "If the time taken by the packet to reach the earth's surface is '6' seconds, calculate the height from which the packet is dropped. (Take g = 10m/s2)",
+          "page": 10
+        }
+      ],
+      "text": "A food packet is dropped from a plane flying horizontally. a) Sketch the path of the falling food packet. b) If the time taken by the packet to reach the earth's surface is '6' seconds, calculate the height from which the packet is dropped. (Take g = 10m/s2)",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q31",
+        "score": 0.998
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q16",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Force",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "Angular momentum",
+          "page": 10
+        },
+        {
+          "label": "c",
+          "text": "Time",
+          "page": 10
+        },
+        {
+          "label": "d",
+          "text": "Work",
+          "page": 10
+        }
+      ],
+      "text": "A physical quantity having both magnitude and direction is a vector and if has only magnitude it is a scalar. Categories the following physical quantities into scalars and vectors. a) Force b) Angular momentum c) Time d) Work",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q32",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q17",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Identify the motion.",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "A ball thrown by a player reaches another player reaches another player in 2s. What is the maximum height attained by the ball above the point of projection? (Take g = ms-2).",
+          "page": 10
+        },
+        {
+          "label": "c",
+          "text": "In the figure, the point 'P' on a wheel of radius 'R' is in contact with the ground. What is the displacement of the point, when the wheel rolls a half revolution?",
+          "page": 10
+        }
+      ],
+      "text": "Motion along a plane is called two- dimensional motion. A body moving in two dimensions is found to have acceleration in one dimension. a) Identify the motion. b) A ball thrown by a player reaches another player reaches another player in 2s. What is the maximum height attained by the ball above the point of projection? (Take g = ms-2). c) In the figure, the point 'P' on a wheel of radius 'R' is in contact with the ground. What is the displacement of the point, when the wheel rolls a half revolution?",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q33",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q18",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What are the magnitudes of the vertical and horizontal components of velocity?",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "How do these components change with time?",
+          "page": 10
+        },
+        {
+          "label": "c",
+          "text": "After 't' seconds what will be the magnitude and direction of the resultant velocity?",
+          "page": 10
+        }
+      ],
+      "text": "A stone is thrown up with the velocity uρ which makes an angle θ with the horizontal. a) What are the magnitudes of the vertical and horizontal components of velocity? b) How do these components change with time? c) After 't' seconds what will be the magnitude and direction of the resultant velocity?",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q34",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q19",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 10,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Find the angular velocity of the insect.",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "If the insect travels 4 revolutions in the clockwise direction for a time of 8.6sec, what will be the angular speed averaged over the total time?",
+          "page": 10
+        },
+        {
+          "label": "c",
+          "text": "Obtain the expression for centripetal acceleration (ac) in terms of angular speed (ω).",
+          "page": 10
+        }
+      ],
+      "text": "Ramesh observes the motion of an insect in a circle. He finds that it travels 6 revolutions in an anticlockwise direction for a time of 31.4sec. a) Find the angular velocity of the insect. b) If the insect travels 4 revolutions in the clockwise direction for a time of 8.6sec, what will be the angular speed averaged over the total time? c) Obtain the expression for centripetal acceleration (ac) in terms of angular speed (ω).",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q35",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q20",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 10,
+      "pageEnd": 11,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If you start moving with 1ms-1 due east, in which direction should you hold the umbrella to protect yourself from the rain?",
+          "page": 10
+        },
+        {
+          "label": "b",
+          "text": "On a sunny day at 12 noon, you hold the umbrella vertically. If you run at certain speed, do you need to incline the umbrella? Justify your answer.",
+          "page": 10
+        }
+      ],
+      "text": "Imagine yourself in a rain steadily falling vertically with a speed of 2ms-1. a) If you start moving with 1ms-1 due east, in which direction should you hold the umbrella to protect yourself from the rain? b) On a sunny day at 12 noon, you hold the umbrella vertically. If you run at certain speed, do you need to incline the umbrella? Justify your answer.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q36",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q21",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A body, moving along a circle has uniform speed but the velocity is varying. This is because of the centripetal acceleration of the body. From the relationship between linear and angular velocities, find the relationship between linear and angular accelerations.",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "Find the angular velocities of the minute and second hands of a clock.",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "A ball trapped in a circular path of radius 10 cm moves steadily and completes 10 revolutions in 100 seconds. What is the angular velocity and what is the linear velocity of its motion? Is the acceleration vector is a constant vector?",
+          "page": 11
+        }
+      ],
+      "text": "a) A body, moving along a circle has uniform speed but the velocity is varying. This is because of the centripetal acceleration of the body. From the relationship between linear and angular velocities, find the relationship between linear and angular accelerations. b) Find the angular velocities of the minute and second hands of a clock. c) A ball trapped in a circular path of radius 10 cm moves steadily and completes 10 revolutions in 100 seconds. What is the angular velocity and what is the linear velocity of its motion? Is the acceleration vector is a constant vector?",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q37",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q22A",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22A",
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "What is the path followed by the ball?",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "At the highest point, what are the vertical and horizontal components of velocity?",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "Derive the expressions for 'time of flight\" and 'horizontal range' of the ball. OR",
+          "page": 11
+        }
+      ],
+      "text": "a boy throws a cricket ball with a velocity 'u' at an angle '0' with the horizontal. a) What is the path followed by the ball? b) At the highest point, what are the vertical and horizontal components of velocity? c) Derive the expressions for 'time of flight\" and 'horizontal range' of the ball. OR",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q38",
+        "score": 0.992
+      }
+    },
+    {
+      "id": "saju-u03-ch04-q22B",
+      "source": "saju",
+      "unit": 3,
+      "pre2023Chapter": 4,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22B",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "If A B × ρ ρ = A ρ . B ρ what is the angle between A ρ and B ρ ?",
+          "page": 11
+        },
+        {
+          "label": "b",
+          "text": "Find the value of A ρ .( ) A B × ρ ρ .",
+          "page": 11
+        },
+        {
+          "label": "c",
+          "text": "The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of these two vectors in terms of their magnitudes and the angle between them.",
+          "page": 11
+        }
+      ],
+      "text": "A ρ and B ρ are two non-zero vectors. a) If A B × ρ ρ = A ρ . B ρ what is the angle between A ρ and B ρ ? b) Find the value of A ρ .( ) A B × ρ ρ . c) The parallelogram law is used to find the resultant of two vectors. Find the magnitude of the resultant of these two vectors in terms of their magnitudes and the angle between them.",
+      "aneeshMatch": {
+        "id": "aneesh-u03-ch04-q39",
+        "score": 0.968
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "09_kamil_ch03.pdf",
+    "pyqStartPage": 7,
+    "pyq": [
+      {
+        "id": "kamil-u03-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) c) The position vector r of a particle P located in an x-y plane is shown In figure. Redraw the figure by showing the rectangular components . Write the position vector in terms of rectangular components. Write an equation to find the magnitude of the resultant of two vectors A and B.",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u03-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "a) b) The figure shows three paths for a football kicked from ground level with same velocity .ignore the effect of air resistance Derive an equation for the maximum height of this football. In which path the horizontal component of velocity is maximum ? 3 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u03-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 3,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Derive an expression for centripetal acceleration with neat diagram 3",
+        "solutionHint": {
+          "id": "apt-u03-q08",
+          "score": 0.675
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 4,
+        "examTags": [
+          "Improvement 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 8,
+        "text": "a) b) An object is projected with an initial velocity v0 making an angle θ with the horizontal . What is the shape of the projectile Obtain an expression for the time of flight and horizontal range of the projectile",
+        "solutionHint": {
+          "id": "apt-u03-q06",
+          "score": 0.655
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 5,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the highest point of its motion ? 2",
+        "solutionHint": {
+          "id": "hspta-u03-034",
+          "score": 0.623
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 6,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Two vectors A and B are given below. Redraw the figure and show the vector sum using parallelogram method. 3",
+        "solutionHint": {
+          "id": "apt-u03-q02",
+          "score": 0.99
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 7,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "What are the conditions for equality of two vectors ?",
+        "solutionHint": {
+          "id": "apt-u03-q03",
+          "score": 1.0
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 8,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant speed. If the stone makes 14 revolutions in 25 s what is the magnitude and direction of centripetal acceleration of the stone ? 4",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u03-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 9,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Derive an expression for maximum height, H and horizontal range, R of a projectile using the given figure",
+        "solutionHint": {
+          "id": "aptnum-u03-q07-07",
+          "score": 0.508
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 10,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "If |⃗A+⃗B|=|⃗A-⃗B| .Then the angle between vectors |⃗Aand⃗B| is 1",
+        "solutionHint": {
+          "id": "apt-u03-q04",
+          "score": 0.813
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 11,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "A javeline is projected at an angle of 30o with an initial velocity of 5 ms -1 from the ground. What are its velocity and acceleration at highest point ? 2",
+        "solutionHint": {
+          "id": "apt-u03-q05",
+          "score": 0.987
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 12,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Obtain an expression for centripetal 2 acceleration of a body in uniform circular motion.",
+        "solutionHint": {
+          "id": "apt-u03-q08",
+          "score": 0.977
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 13,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Magnitude of null vector is",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u03-pyq-q14-14",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 14,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Find the magnitude of the resultant of two vectors⃗A and⃗B in terms of their magnitudes and angle θ between them 3",
+        "solutionHint": {
+          "id": "hspta-u03-048",
+          "score": 0.691
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q15-15",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 15,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "a) b) A stone is projected at an angle θ with the horizontal Name the path followed by the stone. Derive an equation for the path followed by the ball 1 3",
+        "solutionHint": {
+          "id": "hspta-u03-010",
+          "score": 0.523
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q16-16",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 16,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "What is a null (zero) vector ? Give any two properties. 2",
+        "solutionHint": {
+          "id": "apt-u03-q09",
+          "score": 0.98
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q17-17",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 17,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "a) b) c) A boy throws a cricket ball with velocity u at an angle θ with the horizontal. What is the trajectory of the ball ? Deduce an expression for maximum height reached by the ball. If the boy can throw the ball to a maximum height 'h', what is the maximum horizontal distance to which he can throw ? 1 2 2",
+        "solutionHint": {
+          "id": "apt-u03-q10",
+          "score": 0.977
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q18-18",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 18,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "Figure shows the path of a projectile motion of a body. Derive the expression for the maximum height obtai ned the bod",
+        "solutionHint": {
+          "id": "hspta-u03-050",
+          "score": 0.633
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q19-19",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 19,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 8,
+        "text": "a) b) c) It was Galileo who first stated the independency of the horizontal and the vertical components of projectile motion. Write down the horizontal and the vertical components of initial velocity of a projectile. Derive equation of maximum height attained by a projectile. A cricket ball is thrown at a speed of 28 ms -1 in a direction 30° above the horizontal. Calculate the maximum height. 1 2 2",
+        "solutionHint": {
+          "id": "apt-u03-q15",
+          "score": 0.673
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q20-20",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 20,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 8,
+        "pageEnd": 9,
+        "text": "a) Define vector product of two vectors A and B. (b)Two forces 5N and 7N act on a particle with an angle of 600 between their directions. Find the resultant force.",
+        "solutionHint": {
+          "id": "aptnum-u03-q06-06",
+          "score": 0.615
+        }
+      },
+      {
+        "id": "kamil-u03-pyq-q21-21",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 3,
+        "number": 21,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "a) b) c) What is a projectile ? Complete the following figure showing the variation of horizontal and vertical components of velocity of a projectile at the points p,q,r,s. Obtain the expression for time of flight of the projectile.",
+        "solutionHint": null
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u03-extra-q01-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 1,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "The ceiling of a long hall is 25 m high. What is the maximum horizontal distance that a ball thrown with a speed of 40 m/s can go without hitting the ceiling of the hall. Soln) [Ans : 150.95 m]"
+      },
+      {
+        "id": "kamil-u03-extra-q02-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "A stone of mass 2 kg tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant speed . If the stone makes 14 revolutions in 25 seconds. a) What is the angular velocity of the stone b) Centripetal acceleration c) Centripetal force Soln) a) b) c) [Ans a) 3.52 rad/ s b) 9.9 m/s2 c) 19.8 N ]"
+      },
+      {
+        "id": "kamil-u03-extra-q03-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 3,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 9,
+        "pageEnd": 9,
+        "text": "stone is thrown upward from a moving train. a) Name the path followed by the stone. b) A man throws a stone up into air at an angle ' θ ' with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position Soln) a) b)"
+      },
+      {
+        "id": "kamil-u03-extra-q04-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 4,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 9,
+        "pageEnd": 10,
+        "text": "Calculate the angular velocity of a) Second hand b) Minute hand and c) Hour hand of a clock Soln) a) b) c) 3 . A stone is thrown upward from a moving train. a) Name the path followed by the stone. b) A man throws a stone up into air at an angle ' θ ' with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position Soln) a) b) 4. a) Obtain expression for Time of flight for a projectile motion. Soln) b) Obtain expression for the horizontal range for a projectile motion. Soln)"
+      },
+      {
+        "id": "kamil-u03-extra-q05-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 5,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "A body of mass 1 kg is projected with a velocity of 20 m/s at an angle of 300 with the horizontal . Calculate (i) the linear momentum and (ii) kinetic energy of the projectile at the highest point. Soln) [Ans: ⃗ p=17.32kgm/s k=150J ]"
+      },
+      {
+        "id": "kamil-u03-extra-q06-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 6,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "Calculate the angle of projectile if the horizontal range is equal to the maximum height attained. Soln) [Ans: θ=75 057 I ]"
+      },
+      {
+        "id": "kamil-u03-extra-q07-07",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 7,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "A food packet is dropped from a plane flying horizontally. a) Sketch the path of the falling food packet. b) If the time taken by the packet to reach the earth's surface is '6' seconds, calculate the height from which the packet is dropped. (Take g = 10m/s2 ) Soln) a) b) [y = 180 m]"
+      },
+      {
+        "id": "kamil-u03-extra-q08-08",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 3,
+        "number": 8,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 10,
+        "pageEnd": 10,
+        "text": "Observe the following diagram a) The force ⃗ F1,⃗F2,⃗F3 are together called ........................... b) Calculate the mass of the stone using the parallelogram law of vector addition Soln) a) b)"
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u03-q01",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 1,
+      "examTags": [
+        "March 2021"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "qText": "Momentum is a _______ quantity. (vector/scalar)",
+      "ansText": "Ans: Vector"
+    },
+    {
+      "id": "apt-u03-q02",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 2,
+      "examTags": [
+        "March 2021"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "qText": "Two vectors A and B are given below. Redraw the figure and show the vector sum using parallelogram method.",
+      "ansText": "Ans: From figure , R⃗⃗ = OA⃗⃗⃗⃗⃗ + OB⃗⃗⃗⃗⃗ Cosθ= AD AC= AD B orAD= B cosθ Sinθ = CD AC = CD B or CD= B Sinθ Applying Pythegorus theorem, Magnitude of resultant | R| = √OD2 + CD2 = √(OA+ AD)2 + DC2 = √(A+ BCosθ)2 + (Bsinθ2) = √A2 + B2 cos2 θ+ 2ABcosθ+ B2 sin2θ = √A2 + B2 + 2AB cosθ Direction, ie the angle between horizontal and resultant tanα= CD OD= Bsinθ A+ B cosθ α= tan-1 ( Bsinθ A+ B cosθ)"
+    },
+    {
+      "id": "apt-u03-q03",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 3,
+      "examTags": [
+        "March 2021"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "qText": "What are the conditions for equality of two vectors ? \\",
+      "ansText": "Ans: Both magnitude and direction must be same"
+    },
+    {
+      "id": "apt-u03-q04",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 4,
+      "examTags": [
+        "March 2022"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "qText": "|A + B⃗ | = |A -B⃗ |, then the angle between A and B⃗ ?",
+      "ansText": "Ans: 900"
+    },
+    {
+      "id": "apt-u03-q05",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 11,
+      "pageEnd": 11,
+      "qText": "A javeline is projected at an angle of 300 with an initial velocity of 5 ms-1 from the ground. What are its velocity and acceleration at highest point ?",
+      "ansText": "Ans:Vertical velocity will be zero. There it will have only horizontal velocity Horizontal Velocity ,vh= ucos θ= 5 × cos 300 = 5 × √3 2 = 4.33ms-1"
+    },
+    {
+      "id": "apt-u03-q06",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 6,
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 11,
+      "pageEnd": 12,
+      "qText": "A projectile is projected with a velocity v0 making an angle θ with the horizontal. Find the expression for (i) maximum height (ii) time of flight",
+      "ansText": "Ans: (i) Vertical velocity when object reaches max height=0 Initial Vertical velocity =u sinθ Vertical acceleration=-g We have velocity- position relation, v2 = u2 + 2as Or, 0 = (usinθ)2 -2gH Or , H= u2 sin2θ 2g (ii) Displacement when the projectile re-touches the ground s= 0 Initial vertical velocity v= usinθ Acceleration a= -g We have P-T relation s= ut+ 1 2 at2 Or, 0 = u sinθ. t -1 2 gt2 or T= 2usinθ g"
+    },
+    {
+      "id": "apt-u03-q07",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "2",
+        "3"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "qText": "(a What is meant by uniform circular motion ? (b) Derive the expression for centripetal acceleration",
+      "ansText": "Ans: (a) .If a body travelling in a circular path travels equal distances in equal intervals of time then it is said to be executing uniform circular motion. Or, the radius vector sweeps equal angle in equal interval of time. (b) From figure, |Δv| v = |Δr| r |ΔV| = |Δr| r . v Dividing Bothe sides by Δt |Δv| Δt= |Δr| Δt r v or, a = v r . v= v2 r"
+    },
+    {
+      "id": "apt-u03-q08",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "qText": "Obtain an expression for centripetal acceleration of a body in uniform circular motion.( 3)",
+      "ansText": "Ans: Ref Q 7"
+    },
+    {
+      "id": "apt-u03-q09",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 9,
+      "examTags": [
+        "March 2023"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "qText": "What is a null (zero) vector ? Give any two properties.",
+      "ansText": "Ans: Any vector with an arbitrary direction and zero magnitude . Whne it is added to a vector , nothing happens to that vector. Its magnitude is always zero."
+    },
+    {
+      "id": "apt-u03-q10",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 10,
+      "examTags": [
+        "March 2023"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "qText": "A boy throws a cricket ball with velocity u at an angle θ with the horizontal. (a) What is the trajectory of the ball ? (b) Deduce an expression for maximum height reached by the ball. (c) If the boy can throw the ball to a maximum height 'h', what is the maximum horizontal distance to which he can throw ?",
+      "ansText": "Ans: a). A Parabola b).Refer 1.i c. maximum height he can throw h= u2 2g θ= 900 or, v2 = 2gh Maximum Range R= v2sin2θ g = (v2) g= 2gh g= 2h"
+    },
+    {
+      "id": "apt-u03-q11",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 11,
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "qText": "The parallelogram law is used to find the resultant of two vectors. Find the magnitude of resultant of two vectors in terms of their magnitudes and angle between them.",
+      "ansText": "Ans: Refer 1"
+    },
+    {
+      "id": "apt-u03-q12",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 12,
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "marks": [
+        "1",
+        "4"
+      ],
+      "pageStart": 12,
+      "pageEnd": 13,
+      "qText": "When a body is projected into air with certain initial velocity making an angle 'Q' with the horizontal, it will travel in a parabolic path : (a) What is the horizontal and vertical component of velocity at the highest point ? (b) Derive expressions for Time of flight and Maximum height.",
+      "ansText": "Ans:a. vh= u cosθ, vv= o b. Refer 6"
+    },
+    {
+      "id": "apt-u03-q13",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 13,
+      "examTags": [
+        "March 2024"
+      ],
+      "marks": [
+        "3"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "qText": "State and explain parallelogram law of vector addition.",
+      "ansText": "Ans: a).If two forces acting simultaneously on a particle are represented in magnitude and direction by two adjacent sides of a parallelogram, their resultant is represented in magnitude and direction by the diagonal of the parallelogram passing through the common point. b. R=√A2 + B2 + 2AB cosθ"
+    },
+    {
+      "id": "apt-u03-q14",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 14,
+      "examTags": [
+        "March 2024"
+      ],
+      "marks": [
+        "2",
+        "2",
+        "2"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "qText": "Figure shows the path of a projectile motion of a body. (a) Derive the expression for maximum height attained by the body. (b) A ball is thrown at a speed of 28 ms-1 in a direction 30º from the horizontal range. Calculate its horizontal range. (c) At what angle of projection is the horizontal range maximum ?",
+      "ansText": "Ans: a). Refer 6 b). = v2sin2θ g = 282 × ( sin (2×30) g ) = 28 × 28 × √3 2 × 1 9.8 = 69.28 m"
+    },
+    {
+      "id": "apt-u03-q15",
+      "source": "apt_kozhikode",
+      "unit": 3,
+      "number": 15,
+      "examTags": [
+        "March 2025"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 13,
+      "pageEnd": 13,
+      "qText": "It was Galileo who stated the independency of vertical and horizontal components of projectile motion. a. Write down the horizontal and vertical components of projectile motion. b. Derive an expression for maximum height reached by a projectile c. A cricket ball is thrown at a speed of 28ms-1 in a direction 300above the horizontal. Calculate the maximum height.",
+      "ansText": "Ans: a). vh= u cosθ, vv= u sinθ b). Refer 6 c). Maximum Height H= u2 sin2θ 2g = 282 × sin2 30 × 1 2×9.8 = 10 m"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u03-001",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "The physical quantities having only magnitude but no direction are called as..........",
+      "ansText": "Ans:Scalars"
+    },
+    {
+      "id": "hspta-u03-002",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 2,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "The physical quantities having both magnitude and direction are called as............",
+      "ansText": "Ans:Vectors"
+    },
+    {
+      "id": "hspta-u03-003",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 3,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "The vectors having zero magnitude are called as....................",
+      "ansText": "Ans:Null vectors or Zero vectors."
+    },
+    {
+      "id": "hspta-u03-004",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 4,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "The angle between ⃗A=^i +^j and ⃗B=^i-^j is .................... a)450 b) 600 c) 900 d)1800 Ans;900",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u03-005",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 5,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "Identify the scalar quantity from the following alternatives. (i) Momentum (ii) Work (iii)Torque (iv) Acceleration",
+      "ansText": "Ans:Work."
+    },
+    {
+      "id": "hspta-u03-006",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 6,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "A ball is dropped through the window of a train travelling with high velocity, to a man standing near the track. The ball............. i.Falls down vertically ii.Moves straight horizontally iii.Follows an elliptical path iv.Follows a parabolic path",
+      "ansText": "Ans: Follows a parabolic path."
+    },
+    {
+      "id": "hspta-u03-007",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 7,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "At the top of a projectile vertical velocity of the object will be..........",
+      "ansText": "Ans: zero."
+    },
+    {
+      "id": "hspta-u03-008",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 8,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "At the top of a projectile,angle between velocity and acceleration is.... a)0° b) 45° c)60° d) 90°.",
+      "ansText": "Ans: zero.90°"
+    },
+    {
+      "id": "hspta-u03-009",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 9,
+      "scoreSection": "One",
+      "page": 40,
+      "qText": "From a height an object A is dropped, at the same time another object B is thrown horizontally with a velocity 20m/s from the same point. Which one will reach the ground first?",
+      "ansText": "Ans: both will reach the ground at the same time"
+    },
+    {
+      "id": "hspta-u03-010",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 10,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "An object is projected with a velocity u at an angle 20° with horizontal. To get the same range another object projected from the same point with same velocity at an angle of........",
+      "ansText": "Ans :70°"
+    },
+    {
+      "id": "hspta-u03-011",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 11,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "Maximum range of a projectile is 1.6 m. Then the velocity of projection will be..... (g=10m/s2) a)",
+      "ansText": "Ans : 4 m/s."
+    },
+    {
+      "id": "hspta-u03-012",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 12,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "If two vectors can be connected by the equation b= 4a. Then a and b will be............Vectors?",
+      "ansText": "Ans: Colinear vectors"
+    },
+    {
+      "id": "hspta-u03-013",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 13,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "The physical quantity which is constant at any point in projectile motion is.......... a)Velocity b)Acceleration c)Kinetic energy d)Linear momentum",
+      "ansText": "Ans : Acceleration"
+    },
+    {
+      "id": "hspta-u03-014",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 14,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "The process of splitting up of a vector into desired direction is called -----------------",
+      "ansText": "Ans : Resolution of vectors"
+    },
+    {
+      "id": "hspta-u03-015",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 15,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "The method of addition of vectors in which the two vectors and their resultant form three sides of a triangle is",
+      "ansText": "Ans : Triangle law of vector addition"
+    },
+    {
+      "id": "hspta-u03-016",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 16,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "Triangle law of vector addition is also known as",
+      "ansText": "Ans : Head- to-tail method"
+    },
+    {
+      "id": "hspta-u03-017",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 17,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "Which are the two methods of addition of vectors",
+      "ansText": "Ans : 1) Triangle law of vector addition 2) Parallelogram law of vector addition"
+    },
+    {
+      "id": "hspta-u03-018",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 18,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "A vector divided by its magnitude is called -------------------",
+      "ansText": "Ans : Unit vector"
+    },
+    {
+      "id": "hspta-u03-019",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 19,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "A vector is added to an equal and opposite vector of similar nature forms a ------------------",
+      "ansText": "Ans : Null vector"
+    },
+    {
+      "id": "hspta-u03-020",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 20,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "The angle between velocity vector and acceleration vector in uniform circular motion is",
+      "ansText": "Ans : 90 o"
+    },
+    {
+      "id": "hspta-u03-021",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 21,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "Components of a vector which are mutually perpendicular are called",
+      "ansText": "Ans : Rectangular components"
+    },
+    {
+      "id": "hspta-u03-022",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 22,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "If |⃗A+⃗B| = |⃗A-⃗B| , what is the angle between ⃗ A and ⃗B",
+      "ansText": "Ans : 90 o"
+    },
+    {
+      "id": "hspta-u03-023",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 23,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "What is the horizontal component of acceleration due to gravity?",
+      "ansText": "Ans : Zero"
+    },
+    {
+      "id": "hspta-u03-024",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 24,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "The quantity which remains constant throughout uniform circular motion is a) velocity b) centripetal acceleration c) speed d) centripetal force",
+      "ansText": "Ans : Speed"
+    },
+    {
+      "id": "hspta-u03-025",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 25,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "For a body in uniform circular motion the time for one revolution is ---------------",
+      "ansText": "Ans : Time period"
+    },
+    {
+      "id": "hspta-u03-026",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 26,
+      "scoreSection": "One",
+      "page": 41,
+      "qText": "The reciprocal of time period is known as",
+      "ansText": "Ans : Frequency"
+    },
+    {
+      "id": "hspta-u03-027",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 27,
+      "scoreSection": "One",
+      "page": 42,
+      "qText": "Write the relation connecting angular speed and time period",
+      "ansText": "Ans: ω=2π T"
+    },
+    {
+      "id": "hspta-u03-028",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 28,
+      "scoreSection": "One",
+      "page": 42,
+      "qText": "Write the relation connecting linear speed and angular speed",
+      "ansText": "Ans : v = rω"
+    },
+    {
+      "id": "hspta-u03-029",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 29,
+      "scoreSection": "One",
+      "page": 42,
+      "qText": "Which one of the following does not represent centripetal acceleration ? a) a = v 2 r b) a = ω 2r c) a = ωv d) a = ω r",
+      "ansText": "Ans : d) a = ω r"
+    },
+    {
+      "id": "hspta-u03-030",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 30,
+      "scoreSection": "One",
+      "page": 42,
+      "qText": "What conditions should be satisfied for vectors to be equal ?",
+      "ansText": "Ans : If they have same (i) magnitude and (ii)same direction"
+    },
+    {
+      "id": "hspta-u03-031",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 31,
+      "scoreSection": "One",
+      "page": 42,
+      "qText": "Is it possible for a body to have uniform speed without having uniform velocity?.Give one example",
+      "ansText": "Ans : Yes, Uniform circular motion"
+    },
+    {
+      "id": "hspta-u03-032",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 42,
+      "qText": "A boy throws a ball of mass 200 g with a velocity 20 ms -1 at an angle of 40° with the horizontal. What is the kinetic energy of the ball at the highest point of the trajectory?",
+      "ansText": "Ans:At the highest point Vx=ucosθ and Vy=0. Given m=0.2 kg u=20 m/s and θ=400. KE at the highest point = 1 2 mV x 2 = 1"
+    },
+    {
+      "id": "hspta-u03-033",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 2,
+      "scoreSection": "Two",
+      "page": 42,
+      "qText": "m(ucosθ) 2 = 1 2 x0.2 x(20cos40) 2 = 23.47 J 2 A particle is projected up into the air from the point with a speed of 20 m/s at an angle of projection 30°. What is the maximum height reached by it.?",
+      "ansText": "Ans:Given u=20m/s, θ=300. H=u 2sin 2θ 2g H=20 2sin 230 2 x9.8 ie H=5.1 m"
+    },
+    {
+      "id": "hspta-u03-034",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 42,
+      "qText": "A football is kicked into the air vertically upwards. What is its (a) acceleration at the highest point (b) velocity at the highest point?",
+      "ansText": "Ans:(a) At highest point the acceleration remains same as acceleration due to gravity (b) At highest point, velocity becomes zero"
+    },
+    {
+      "id": "hspta-u03-035",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 42,
+      "qText": "If horizontal range is equal to 4 times maximum height. Find the angle of projection?",
+      "ansText": "Ans: tan θ= 4 H R Here R = 4H So θ=1"
+    },
+    {
+      "id": "hspta-u03-036",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "A ball is thrown with a velocity u at an angle @ at the same time a boy running towards the ball from the point projection with a velocity u/2. Can the boy be able to catch the ball?",
+      "ansText": "Ans : Yes. When ucosθ = u 2 Cosθ= 1/2 θ=60°."
+    },
+    {
+      "id": "hspta-u03-037",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "Why electric current is a scalar quantity?",
+      "ansText": "Ans : Electric current will not obey the law of Vector Algebra.(Vector Addition Laws) So it can be considered as a scalar"
+    },
+    {
+      "id": "hspta-u03-038",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "A ball is projected with a velocity 30m/s. Find the maximum range?(take g=10m/s2)",
+      "ansText": "Ans : R = u 2 g R= 30×30/10 R=900/10 R=90m"
+    },
+    {
+      "id": "hspta-u03-039",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "A ball thrown by one player is caught by another player in 5 seconds then calculate the maximum height reached by the ball (g= 10 m/s2) given 2usinθ /g= 5 usinθ= 25 Now. H = u2Sin2 θ/ 2g = 252/2 x 10 = 31.25 m",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u03-040",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "A food packet is released from a plane flying horizontally, reaches the surface of the earth in 10 seconds .calculate the height from which the packet is dropped - h = - 1/2 gt2 h = 1/2 x 10 X 100 = 500m",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u03-041",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "What is the result of multiplication of a vector ⃗ A with a real positive number λ ?",
+      "ansText": "Ans : The vector obtained has magnitude λ times that of vector ⃗ A and direction same as that of vector ⃗ A"
+    },
+    {
+      "id": "hspta-u03-042",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "What happens when a vector⃗ A is multiplied by a negative number λ ?",
+      "ansText": "Ans : The vector obtained has magnitude λ times that of ⃗ A and direction opposite to that of ⃗ A"
+    },
+    {
+      "id": "hspta-u03-043",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 12,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "Does vector addition hold for any two vectors?",
+      "ansText": "Ans : No, the vector addition holds for two vectors of same dimensions"
+    },
+    {
+      "id": "hspta-u03-044",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 43,
+      "qText": "State true or false a) The magnitude of a vector is always a scalar b) Each component of a vector is always a scalar c) Three vectors not lying in a plane can never add up to give a null vector d) A unit vector has no dimensions and unit",
+      "ansText": "Ans : a) true b) false c) true d) true"
+    },
+    {
+      "id": "hspta-u03-045",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 44,
+      "qText": "State triangle law of vector addition",
+      "ansText": "Ans : If two vectors are represented in magnitude and direction by the two sides of a triangle taken in order , then the third side in the reverse order represents the resultant of the two vectors"
+    },
+    {
+      "id": "hspta-u03-046",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 44,
+      "qText": "State the parallelogram law of vector addition",
+      "ansText": "Ans : If two vectors acting simultaneously at a point are represented in magnitude and direction by the two adjacent sides of a parallelogram, then the diagonal of the parallelogram through the point represents the resultant of the two vectors."
+    },
+    {
+      "id": "hspta-u03-047",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 44,
+      "qText": "Two vectors ⃗P and ⃗Q are given below. Redraw the figure and show the vector sum using parallelogram method",
+      "ansText": "Ans :"
+    },
+    {
+      "id": "hspta-u03-048",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 44,
+      "qText": "The magnitude of the resultant of two vectors ⃗P and ⃗Q is given by R 2=P 2 + Q 2 . What is the angle between ⃗P and ⃗Q",
+      "ansText": "Ans : R 2=P 2 + Q 2 + 2PQ cos θ Since R 2=P 2 + Q 2 , 2PQ cos θ = 0 cos θ = 0 So θ = 90 o"
+    },
+    {
+      "id": "hspta-u03-049",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 45,
+      "qText": "Find the sum of two vectors ⃗ A = 2 ^i + 4 ^j and ⃗B = 3 ^i - 2 ^j",
+      "ansText": "Ans : (3+2) ^i + (4-2) ^j = 5 ^i + 2 ^j 1 (a) Give the expression to find the unit vector of a given vector ⃗A (b) Find the unit vector of ⃗A = 4 ^i-3 ^j+ ^k Ans:(a) The unit vector of ⃗A , ^A=⃗A |⃗A| (b) ⃗A = 4 ^i-3 ^j+ ^k Here |⃗A|=√Ax 2+ A y 2+ Az 2 |⃗A|=√4 2+(-3) 2+1 2 |⃗A|=√16+9+1=√26 There fore ^A=⃗A |⃗A| = 4 ^i-3 ^j+ ^k √26 2 The position vector r of a particle P located in an x-y plane is shown in figure. a) Redraw the figure by showing the rectangular components. b) Write the position vector in terms of rectangular components. c) Write an equation to find the magnitude of the resultant of two vectors A and B Ans:a) yj b) ⃗r=x ^i+ y ^j c) R=√A 2+B 2+2 ABcosθ 3 A stone is thrown with the help of a sling with initial velocity 'u' at an angle 'θ' from the horizontal. a) Working of sling is based on........... law of vector addition. b) Derive the expression for the maximum height reached by the stone. Ans: a)Parallelogram law of vector addition. b) Expression for Maximum height(H): We have V 2=u 2+2as Taking the vertical components; V y 2=u y 2+2a y s y Here Vy=0, uy=usinθ , ay=-g and Sy =H Therefore 0=(usinθ) 2-2gH 2gH =u 2sin 2θ Maximum Height , H=u 2sin 2θ 2g 4 Is the flying of a bird is an example of parallelogram law of vector addition ? Ans : Yes. As the bird flies , it strikes the air with its wings along WO . According to Newton's third law of motion , air strikes the wings in opposite directions. The reactions are OA and OB . From parallelogram law of vector addition , OC is the resultant of OA and OB . This resultant upward force is responsible for the flight of the bird 5 Three girls skating on a circular ice ground of radius 200m starts from a point p on the edge of the ground and reach a point Q diametrically opposite to p , following different paths as shown in the figure a) What is the magnitude of displacement for each ? b) For which girl is the displacement is equal to the actual length of path skated? Ans : a) The displacement for each girl is 2x 200 = 400m b) Girl B 6 Two vectors of equal magnitude have a resultant with magnitude equal to either of them , what is the angle between the two vectors ? Ans: 7 What is the angle between 2N force and 3N , so that their resultant is 4N ? Ans : Here ⃗P = 2N ⃗Q = 3N ⃗R = 4N θ = ? R = √P 2+Q 2+2 PQcosθ ¿ 4 = √2 2+3 2+2 x2 x3cosθ ¿ θ = 75 0 38ʹ 8 Two vectors 3N and 4N which are perpendicular to each other are acting simultaneously on a body .Calcu;ate the resultant force acting on the body ? Ans: R 2=P 2 + Q 2 + 2PQ cos θ Since θ = 90 o , 2PQ cos θ = 0 R 2=P 2 + Q 2 R = √P 2+Q 2 = √3 2+4 2 = 5N 9 An aeroplane takes off with a velocity of 100 km/h , making an angle of 30 o with the horizontal. Calculate its horizontal and vertical components of velocity Ans : Horizontal component v x=v(cos(θ )) = 100 cos30 = 86.6 km/h Horizontal component v y=v(sin(θ )) = 100 sin30 = 50 km/h"
+    },
+    {
+      "id": "hspta-u03-050",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 1,
+      "scoreSection": "Four",
+      "page": 48,
+      "qText": "The figure below shows the path of a projectile motion. a)Obtain the expressions for maximum height and time of flight. b)What is the angle of projection for maximum horizontal range?",
+      "ansText": "Ans:a)Expression for Maximum height(H): We have V 2=u 2+2as Taking the vertical components; V y 2=u y 2+2a y s y Here Vy=0, uy=usinθ , ay=-g and Sy =H Therefore 0=(usinθ) 2-2gH 2gH =u 2sin 2θ Maximum Height , H=u 2sin 2θ 2g Expression for Time of flight (T): We have S=ut +1 2 at 2 Taking vertical components; S y=u yt +1 2 ay t 2 Here Sy=0, uy=usinθ , ay=-g and t=T, time of flight. Therefore 0=usinθT-1 2 gT 2 1 2 gT 2=usin θT 1"
+    },
+    {
+      "id": "hspta-u03-051",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 2,
+      "scoreSection": "Four",
+      "page": 49,
+      "qText": "gT=usin θ Time of flight T=2usin θ g b) For Maximum horizontal range , angle of projection θ=450. 2 a)A man throws a stone up into air at an angle 'θ' with the horizontal. Draw the path of the projectile and mark directions of velocity and acceleration at the highest position. b) Derive an expression for the maximum height reached by the stone.",
+      "ansText": "Ans:a) b)Expression for Maximum height(H): We have V 2=u 2+2as Taking the vertical components; V y 2=u y 2+2a y s y Here Vy=0, uy=usinθ , ay=-g and Sy =H Therefore 0=(usinθ) 2-2gH 2gH =u 2sin 2θ Maximum Height , H=u 2sin 2θ 2g"
+    },
+    {
+      "id": "hspta-u03-052",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 3,
+      "scoreSection": "Four",
+      "page": 49,
+      "qText": "The ceiling of a long hall is 25 m high. What is the maximum horizontal distance that a ball thrown with a speed of 40 m/s can go without hitting the ceiling of the hall?",
+      "ansText": "Ans:Given H=25m , u= 40 m/s. H=u 2sin 2θ 2 g =40 2sin 2θ 2 x 9.8 =25m sin 2θ =25 x 2 x 9.8 40 2 =0.30625 Therefore θ=33.60. Range R= u 2sin 2θ g =40 2sin 2(33.6) 9.8 =150.5m"
+    },
+    {
+      "id": "hspta-u03-053",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 4,
+      "scoreSection": "Four",
+      "page": 49,
+      "qText": "A ball is thrown horizontally from the top of a tower with a velocity of 40 m/s. Take g=10 m/s2. (a)Find the horizontal and vertical displacement after 1,2,3,4,5 seconds, then plot the path of motion of the ball. (b)If the ball reaches the ground in 4 s , find the height of the tower.",
+      "ansText": "Ans:(a) Horizontal displacement Sx=ux t because ax=0 Vertical displacement S y=1 2 gt 2 because uy=0 ay=g t 1 2 3 4 5 Sx 40 80 120 160 200 Sy 5 20 45 80 125 (b) Hight of the tower , H=1 2 gt 2=1 2 x 10 x4 2 H=80m."
+    },
+    {
+      "id": "hspta-u03-054",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 5,
+      "scoreSection": "Four",
+      "page": 50,
+      "qText": "With the help of a diagram derive the expression for the resultant of two vectors in parallelogram law of vector addition (Derive the law of cosines)",
+      "ansText": "Ans:"
+    },
+    {
+      "id": "hspta-u03-055",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 6,
+      "scoreSection": "Four",
+      "page": 51,
+      "qText": "(i) For a body in uniform circular motion derive the expression for centripetal acceleration with the help of a neat diagram (ii) Is centripetal acceleration a constant vector ? Explain",
+      "ansText": "Ans : (i) The triangle PP'C and GHI are similar. Therefore, Δv v = Δr r Δv = v Δr r Δv Δt = v r Δr Δt ac = v r v since Δr Δt = v ac = v 2 r (ii) The centripetal acceleration has a constant magnitude v 2 r , but since it is always directed towards the centre ,its direction changes . Hence centripetal acceleration is not a constant vector"
+    },
+    {
+      "id": "hspta-u03-056",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 7,
+      "scoreSection": "Four",
+      "page": 51,
+      "qText": "A body of mass 10 kg revolves in a circle of diameter 0.8 m completing 420 revolutions in a minute . Calculate, (i) Angular speed (ii) Linear speed (iii) Time period (iv) Centripetal acceleration",
+      "ansText": "Ans : Frequency f = 420/60 = 7 s -1 (i) ω = 2πf = 2x 3.14x 7 =43.96 s -1 (ii) v = rω =0.8 x 43.96 = 35.1678 m/s (iii) T = 1/f = 1 7 = 0.4128 s (iv) ac = ωv = 43.96 x 35.1678 = 1546 m/ s 2"
+    },
+    {
+      "id": "hspta-u03-057",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 1,
+      "scoreSection": "Five",
+      "page": 51,
+      "qText": "A projectile is any body that is given an initial velocity and then follows a path determined entirely by the effects of gravitational acceleration and air resistance. a) The path of a projectile is......... i) straight line ii) parabola iii) circle iv) semi circle b) Derive an expression for time to reach maximum height and hence the time of flight of a projectile. c) A baseball leaves a bat with an initial speed of 37 m/s at an angle of 53.1o . Find the position of the ball when t = 2s (treat baseball as a projectile and g = 9.8 m/s 2 )",
+      "ansText": "Ans:a)(ii) parabola. b)Expression for time to reach maximum height: At the maximum height , Vy=0 , uy=usinθ and ay=-g We have v y=uy-gt 0=usinθ-gt Therefore time to reach maximum height , t=usin θ g Expression for Time of flight (T): We have S=ut +1 2 at 2 Taking vertical components; S y=u yt +1 2 ay t 2 Here Sy=0, uy=usinθ , ay=-g and t=T, time of flight. Therefore 0=usinθT-1 2 gT 2 1 2 gT 2=usin θT 1"
+    },
+    {
+      "id": "hspta-u03-058",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 2,
+      "scoreSection": "Five",
+      "page": 52,
+      "qText": "gT=usinθ Time of flight T=2usin θ g c) Here u= 37 m/s θ= 53.1o g=9.8 m/s2 ux = ucos θ=37 cos (53.1)=37x 0.6=22.2m/s uy=usin θ=37 sin (53.1)=37x0.79=29.59 m/s. The x-coordinate is given by Sx=ux t+ 1 2 ax t 2=ux t ( ax=0) Therefore at t=2s, x=22.2 x 2=44.4 m The y-coordinate is given by S y=u yt +1 2 ay t 2 y=29.59 x2-1 2 9.8 x2 2 (ay=-g=-9.8 m/s2) y=39.6m Therefore the position of the ball when t = 2s is given by (44.4, 39.6) 2 A body is projected into air at an angle θ with the horizontal. a) What is the trajectory followed by this projectile? i) Ellipse ii) Parabola iii) Straight line iv) Circle b) Give a mathematical proof for your answer. c) Trajectory of a body in a projectile motion is given by y=x-x 2 80 where x and y are in meters. Find maximum height of this projectile.",
+      "ansText": "Ans: a)Parabola. b) Here ux=ucosθ , uy=usinθ , ay=-g Let 'x' be the horizontal distance covered in a time 't' , then t= x ucos θ -----(1) Let 'y' be the vertical distance covered in a time 't' , then y=usin θt-1 2 gt 2 y=usin θ x ucosθ-1 2 g( x ucosθ ) 2 Therefore y=(tan θ) x-( g 2u 2cos 2θ )x 2 The above equation is similar to y=ax-b x 2 and represents a parabola. c)Given y=x-x 2 80 and We have y=(tan θ) x-( g 2u 2cos 2θ )x 2 Comparing, we get tanθ=1 Therefore θ=450. And g 2u 2cos 2θ = 1 80 That is u 2 g =80 We have Maximum height H=u 2sin 2θ 2g H= 80 2x 2=20m."
+    },
+    {
+      "id": "hspta-u03-059",
+      "source": "hspta_malappuram",
+      "unit": 3,
+      "number": 3,
+      "scoreSection": "Five",
+      "page": 53,
+      "qText": "(i) Derive the relation connecting angular speed and linear speed of a particle in uniform circular motion (ii) A bead undergoing uniform circular motion in a circle of radius 12cm ,cmpletes 210 revolutions in 100 s .What is the centripetal acceleration",
+      "ansText": "Ans : (i) Δθ = Δs r Δθ Δt = 1 r Δs Δt ω = 1 r v since, Δs Δt = v ω = v r (ii) R = 12 cm = 0.12 m Frequency ν = 210 100 s -1 = 2.1 s -1 Centripetal acceleration ac = 4 π 2 ν 2 r ac = 4 x 3.14 2 x 2.1 2 x0.1 = 20.9 m/ s 2"
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u03-q01-01",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 1,
+      "page": 15,
+      "qText": "The resultant of two vectors P and Q is equal to R. On reversing the direction of Q, the resultant becomes S, Prove that R2 + S2 = 2(P2 + Q2)",
+      "ansText": "Solution: Given, R= √P2+ Q2+ 2PQcosθ & S= √P2+ Q2-2PQcosθ Squaring both sides ⇒R2= P2+ Q2+ 2PQcosθ... ... ... ... . (1) S2= P2+ Q2-2PQcosθ ............(2) Adding (1) & (2) ⇒ R2 + S2 = 2(P2 + Q2)"
+    },
+    {
+      "id": "aptnum-u03-q02-02",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 2,
+      "page": 15,
+      "qText": "î and j ̂are unit vectors along X and Y axis respectively. What is the magnitude and direction of the vector î + j ̂?",
+      "ansText": "Solution: i & j are unit vectors (ie, vectors having unit magnitude) & also they are mutually perpendicular ( ie, θ= 90°) We have, resultant of two vectors p & Q, R= √P2+ Q2+ 2PQcosθ here, P=1 ,Q=1 & θ= 90° Then, |i + j | = √12+ 12+ 2× 1× 1× cos90° = √2 direction, α= tan-1[ Qsinθ p+Qcosθ] = tan-11×sin90° 1+1cos90° = tan-1(1) = 45°"
+    },
+    {
+      "id": "aptnum-u03-q03-03",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 3,
+      "page": 15,
+      "qText": "The resultant of two vector acting at an angle of 120° is perpendicular to the smaller vector. If the larger vector is of magnitude 10 units, find the resultant and the smaller vector.",
+      "ansText": "Solution: cos30= FR 10 ⟹ FR=10cos30 = 8.66 Units sin30= F1 10⟹ F1= 10sin30= 5 Units"
+    },
+    {
+      "id": "aptnum-u03-q04-04",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 4,
+      "page": 15,
+      "qText": "Find the angle between vectors A and B if |A + B| = |A - B|",
+      "ansText": "Solution: Given, √A2+ B2+ 2ABcosθ = √A2+ B2-2ABcosθ Squaring on both sides⇒ A2+ B2+ 2ABcosθ= A2+ B2-2ABcosθ 4ABcosθ=0 ie, cosθ= 0, angle, θ= 90°"
+    },
+    {
+      "id": "aptnum-u03-q05-05",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 5,
+      "page": 15,
+      "qText": "Two equal forces have a resultant of 1.5 F . Find the angle between the forces.",
+      "ansText": "Solution: Given, √F2+ F2+ 2× F× F× cosθ = 1. 5F √2F2+ 2F2cosθ= 1. 5F √2F2(1+ cosθ)=1.5F Squaring on both sides⇒ 2F2(1+ cosθ) = 2.25F2 2(1+ cosθ) = 2.25 ⇒ 1+ cosθ= 1. 25 ⇒ cosθ= 0. 25 ie, angle θ = cos-1( 0. 25) = 72. 52° AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u03-q06-06",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 6,
+      "page": 16,
+      "qText": "Two forces 5N and 10 N are acting at a point inclined at an angle of 120 ° Find the magnitude and direction of the resultant force.",
+      "ansText": "Solution: Magnitude of resultant force, F=√52+ 102+ 2× 5× 10× cos120 = √25+ 100+ 100cos(90+ 30) = √125+ 100× -√3 2 = √125-50√3 = √125-86. 60= √38. 4 =6.197N direction, α= tan-1[ Qsinθ p+Qcosθ] where, P=5N , Q=10N & θ= 120° ⇒ α= tan-1[ 10sin(90+30) 5+10cos(90+30)] = tan-1[ 10sin(90+30) 5+10cos(90+30)] = tan-1[ 10sin(90+30) 5+10cos(90+30)]"
+    },
+    {
+      "id": "aptnum-u03-q07-07",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 7,
+      "page": 16,
+      "qText": "Find the magnitude and direction of resultant force acting on the body in the given figure.",
+      "ansText": "Solution: F= √802+ 602+ 2× 80× 60× cos60 = = √6400+ 3600+ 4800 = √14800 = 121.655N α= tan-1[ 60×sin60° 80+60×cos60°] = tan-1[. 47269]= 25.3°"
+    },
+    {
+      "id": "aptnum-u03-q08-08",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 8,
+      "page": 16,
+      "qText": "A motor boat is racing towards north at 25km/h and water current in that region is 10km/h in the direction 60° east of south. Find the resultant velocity of the boat.",
+      "ansText": "Solution: Resultant velocity, v = √v1 2+ v2 2+ 2v1v2cosθ = √252+ 102+ 2× 25× 10× cos120 = 21.7km/h"
+    },
+    {
+      "id": "aptnum-u03-q09-09",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 9,
+      "page": 16,
+      "qText": "Two forces F1 = 3i + 4j and F2 = 3j + 4k are acting simultaneously at a point. What is the magnitude of the resultant force?",
+      "ansText": "Solution: F1 = 3i + 4j+0k , F2 = 0i+3j + 4k F1+ F2 = 3i +7j+4k AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u03-q10-10",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 10,
+      "page": 17,
+      "qText": "Find whether the given vectors 2i+3j+4k and 4i+6j+8k are parallel or not.",
+      "ansText": "Solution: A = 2i+3j+4k B = 4i+6j+8k B = 2(2i+3j+4k) B = 2 A ie, A is parallel to B"
+    },
+    {
+      "id": "aptnum-u03-q11-11",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 11,
+      "page": 17,
+      "qText": "Find the unit vector in the direction of the vector i+4j-2k",
+      "ansText": "Solution: Let, A⃗⃗ = i+4j-2k , magnitude of A⃗⃗ , |A|⃗⃗⃗⃗⃗ = √Ax2+ Ay2+ Az2 Where, Ax= 1, Ay= 4 & Az= -2 Â = A⃗⃗ |A|⃗⃗⃗⃗⃗ = i+4j-2k √Ax2+Ay2+Az2 = i+4j-2k √12+42+(-2)2 Unit vector in the direction of A⃗⃗ , ie, Â = î+4ĵ-2k̂ √21"
+    },
+    {
+      "id": "aptnum-u03-q12-12",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 12,
+      "page": 17,
+      "qText": "A particle starts from a point A(1,2,-1) and reaches a point B(3,2,2).Find the displacement vector AB and its magnitude.",
+      "ansText": "Solution: Displacement = Position vector of B - Position vector of A = 3î+2ĵ+2k̂ -(1î+2ĵ-1k̂) =2î+3k̂ Magnitude = √22+ 02+ 32 =√13"
+    },
+    {
+      "id": "aptnum-u03-q13-13",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 13,
+      "page": 17,
+      "qText": "A boy can throw a ball to a maximum horizontal distance of 100m.With the same speed, how much high above the ground can he throw the same ball?",
+      "ansText": "Solution: Rmax =2× Hmax Hmax= Rmax 2 = 100 2= 50m"
+    },
+    {
+      "id": "aptnum-u03-q14-14",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 14,
+      "page": 17,
+      "qText": "Ceiling of a hall is 25m high. What is the maximum horizontal distance that a ball thrown with a speed of 40m/s can go without hitting the ceiling of the hall?",
+      "ansText": "Solution: Given, H=25m, u=40m/s g= 9.8m/s2 θ=? R=? H= u2sin2 θ 2g ⟹ 25= 402sin2 θ 2×9.8 sinθ= √25×2×9.8 402 θ= 33°36′ R= u2sin2θ g = 402× sin67°12′ g = 150.5m AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u03-q15-15",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 15,
+      "page": 18,
+      "qText": "A ball thrown by a player reaches another player in 2s. What is the maximum height attained by the ball above the point of projection? ( Take g = 9.8 m/s2)",
+      "ansText": "Solution: Given, Time of Flight, T = 2usinθ g = 2s ie, usinθ= g H= u2sin2θ 2g = (usinθ)2 2g = g2 2g = g 2 = 9.8 2 = 4.9m"
+    },
+    {
+      "id": "aptnum-u03-q16-16",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 16,
+      "page": 18,
+      "qText": "The horizontal range of a projectile thrown at an angle θ is R. Suggest another angle for which the range is the same.",
+      "ansText": "Solution: The sine function has the property that sin(θ) = sin(180 - θ). Since , sin(2θ) = sin(2(90 - θ) Therefore, if we replace θ with (90 - θ) in the range formula, the range remains the same eg: If a projectile is thrown at an angle of 30 degrees, the same range can be achieved by throwing it at an angle of (90 - 30) = 60 degrees."
+    },
+    {
+      "id": "aptnum-u03-q17-17",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 17,
+      "page": 18,
+      "qText": "A bullet fired at an angle of 30° with the horizontal hits the ground 3km away. By adjusting its angle of projection, can one hope to hit the target 5km away? Assume the muzzle speed to be fixed.",
+      "ansText": "Solution: we have, when, θ= 30° , R=3000m u2sin2θ g = 3000 u2 = 3000×g sin2θ = 3000×9.8 sin( 2×30) ⟹ u= 184. 25m Rmax = u2 g = 3464.203m = 3.464km The bullet does not hit the target"
+    },
+    {
+      "id": "aptnum-u03-q18-18",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 18,
+      "page": 18,
+      "qText": "To obtain a horizontal range of 2000m, what is the least velocity of projection?",
+      "ansText": "Solution: Rmax = 2000m but, Rmax = u2 g u =√Rmax× g = √2000× 9. 8 = 140 m/s"
+    },
+    {
+      "id": "aptnum-u03-q19-19",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 19,
+      "page": 18,
+      "qText": "The maximum Height attained by a shell is 8m and the horizontal range is 320m .find the Velocity & Angle of Projection. (Ans: 56m/s and 45° )",
+      "ansText": "Solution: Given, u2sin2θ 2g = 80m .............(1) u2sin2θ g = 320m ..............(2) (1)/(2) ⟹ tanθ = 1 ie, θ = 45° substitute value of ′θ′ in eqn.(2) ⟹ u = 56m/s"
+    },
+    {
+      "id": "aptnum-u03-q20-20",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 20,
+      "page": 18,
+      "qText": "A fighter plane flying horizontally at an altitude of 1.5 km with a speed of 720 km/h passes directly over an anti -aircraft gun . At what angle from the vertical should the gun be fired , for the shell with muzzle speed 600m/s , to hit the plane ? At what minimum altitude should the pilot fly the plane to avoid being hit. AN INITIATIVE BY APT KOZHIKODE",
+      "ansText": "Solution: Velocity of the plane=200m/s Let the shell be fired at an angle θwith the vertical Horizontal component of the velocity of the shell = 600 sinθ Vertical component of the velocity of the shell = 600 cosθ For the shell to hit the plane, the horizontal distance covered by the shell and the plane must be in the same time ' t' 600 sinθ = 200 t sinθ = 0.3333 t ∴ θ= 19°28′ To avoid hitting, the plane should fly above the maximum height that can be reached by the shell. Initial vertical velocity, u = 600 cos19°28′ Final vertical velocity, v = 0, a= -9. 8 m/s2 , s= ? Consider the equation of motion, v2-u2= 2as ⟹ s = 16.32km The plane should fly at an altitude above 16.3km to avoid being hit."
+    },
+    {
+      "id": "aptnum-u03-q21-21",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 21,
+      "page": 19,
+      "qText": "A aircraft executes a horizontal loop of radius 1km with a steady speed of 900km/h .Compare its centripetal acceleration with acceleration due to gravity.",
+      "ansText": "Solution: r =1000m, v = 250m/s, a = ? Centripetal acceleration a= v2 r = 62.5 m/s2 Acceleration due to gravity, g = 9.8m/s2 ω= 2π T= 2π 60×60 rad/sec ∴ a g= 6. 4"
+    },
+    {
+      "id": "aptnum-u03-q22-22",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 22,
+      "page": 19,
+      "qText": "Calculate the angular speed of (i). Second hand,(ii).Minute hand and(iii). Hour hand of a watch.",
+      "ansText": "Solution: (i). Second hand : ω= 2π T= 2π 60 rad/sec (ii). Minute hand : ω= 2π T= 2π 60×60 rad/sec (iii) Hour hand : ω= 2π T= 2π 12×60×60 rad/sec"
+    },
+    {
+      "id": "aptnum-u03-q23-23",
+      "source": "apt_numerical",
+      "unit": 3,
+      "number": 23,
+      "page": 19,
+      "qText": "A ball, trapped in a circular path of radius 10cm moves steadily and completes 10 revolutions in 100 seconds. What is the angular velocity of its motion?",
+      "ansText": "Solution: r = 0.1m, frequency,ν= n t = 10 100 = 0.1Hz, Angular frequency,ω= 2πν= 0. 628 rad/s Linear velocity, v = r ω = 6.28× 10-2m/s AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q03",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 3,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 3,
+      "classifyNote": "hits=['momentum is a _______ quantity']",
+      "text": "Momentum is a _______ quantity. (vector/scalar)",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q13-13",
+        "score": 0.508
+      },
+      "aptMatch": {
+        "id": "apt-u03-q01",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2021-q08",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 8,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 4,
+      "unitGuess": 3,
+      "classifyNote": "hits=['parallelogram']",
+      "text": "Two vectors A and B are given below. Redraw the figure and show the vector sum using parallelogram method. 4",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q06-06",
+        "score": 0.991
+      },
+      "aptMatch": {
+        "id": "apt-u03-q02",
+        "score": 0.99
+      }
+    },
+    {
+      "id": "march2021-q09",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 9,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 3,
+      "classifyNote": "hits=['equality of two vectors']",
+      "text": "What are the conditions for equality of two vectors ?",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q07-07",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u03-q03",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2021-q21",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 21,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 3,
+      "classifyNote": "hits=['angular velocity']",
+      "text": "Define angular velocity. Write the equation showing its relation with linear velocity.",
+      "kamilMatch": null,
+      "aptMatch": null
+    },
+    {
+      "id": "march2021-q25",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 25,
+      "sectionMarks": "4",
+      "partMarks": [],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "unitGuess": 3,
+      "classifyNote": "hits=['projectile', 'horizontal range']",
+      "text": "Derive an expression for maximum height, H and horizontal range, R of a projectile using the given figure.",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q09-09",
+        "score": 1.0
+      },
+      "aptMatch": {
+        "id": "apt-u03-q08",
+        "score": 0.45
+      }
+    },
+    {
+      "id": "march2021-q26",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 26,
+      "sectionMarks": "4",
+      "partMarks": [],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "unitGuess": 3,
+      "classifyNote": "hits=['centripetal acceleration', 'whirled in a horizontal circle']",
+      "text": "A stone tied to the end of a string 80 cm long is whirled in a horizontal circle with a constant speed. If the stone makes 14 revolutions in 25 s, what is the magnitude and direction of centripetal acceleration of the stone ?",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q08-08",
+        "score": 0.995
+      },
+      "aptMatch": null
+    },
+    {
+      "id": "march2022-q03",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 3,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 3,
+      "classifyNote": "hits=['angle between vectors']",
+      "text": "| → A + → B | = | → A - → B |. The angle between vectors → A and → B is ________.",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q10-10",
+        "score": 0.887
+      },
+      "aptMatch": {
+        "id": "apt-u03-q04",
+        "score": 0.805
+      }
+    },
+    {
+      "id": "march2022-q09",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 9,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 3,
+      "classifyNote": "hits=['javeline']",
+      "text": "A javeline is projected at an angle of 30º with an initial velocity of 5 ms-1 from the ground. What are its velocity and acceleration at highest point ?",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q11-11",
+        "score": 0.99
+      },
+      "aptMatch": {
+        "id": "apt-u03-q05",
+        "score": 0.997
+      }
+    },
+    {
+      "id": "march2022-q16",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 16,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 8,
+      "unitGuess": 3,
+      "classifyNote": "hits=['centripetal acceleration']",
+      "text": "Obtain an expression for centripetal acceleration of a body in uniform circular motion. 8",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q12-12",
+        "score": 0.977
+      },
+      "aptMatch": {
+        "id": "apt-u03-q08",
+        "score": 0.989
+      }
+    },
+    {
+      "id": "march2023-q09",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 9,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 3,
+      "classifyNote": "hits=['null (zero) vector']",
+      "text": "What is a null (zero) vector ? Give any two properties.",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q16-16",
+        "score": 0.98
+      },
+      "aptMatch": {
+        "id": "apt-u03-q09",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2023-q26",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 26,
+      "sectionMarks": "5",
+      "partMarks": [
+        "1",
+        "2",
+        "2"
+      ],
+      "pageStart": 10,
+      "pageEnd": 12,
+      "unitGuess": 3,
+      "classifyNote": "hits=['trajectory', 'angle ψ with the horizontal']",
+      "text": "A boy throws a cricket ball with velocity u at an angle ψ with the horizontal. (a) What is the trajectory of the ball ? (b) Deduce an expression for maximum height reached by the ball. (c) If the boy can throw the ball to a maximum height 'h', what is the maximum horizontal distance to which he can throw ? 12",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q17-17",
+        "score": 0.977
+      },
+      "aptMatch": {
+        "id": "apt-u03-q10",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q15",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 15,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 3,
+      "classifyNote": "hits=['parallelogram']",
+      "text": "State and explain parallelogram law of vector addition.",
+      "kamilMatch": null,
+      "aptMatch": {
+        "id": "apt-u03-q13",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q27",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 27,
+      "sectionMarks": "5",
+      "partMarks": [
+        "2",
+        "2",
+        "1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 3,
+      "classifyNote": "hits=['projectile', 'horizontal range']",
+      "text": "(a) Figure shows the path of a projectile motion of a body. Derive the expression for maximum height attained by the body. (b) A ball is thrown at a speed of 28 ms-1 in a direction 30º from the horizontal range. Calculate its horizontal range. (c) At what angle of projection is the horizontal range maximum ?",
+      "kamilMatch": {
+        "id": "kamil-u03-pyq-q18-18",
+        "score": 0.584
+      },
+      "aptMatch": {
+        "id": "apt-u03-q14",
+        "score": 1.0
+      }
+    }
+  ]
+}

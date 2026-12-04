@@ -1,0 +1,131 @@
+/* ============================================================
+   Print styles — practice sheet and answer key
+   ============================================================ */
+
+@page {
+  size: A4;
+  margin: 16mm 15mm 18mm;
+}
+
+@media print {
+  :root {
+    --paper: #fff;
+    --card: #fff;
+    --ink: #000;
+    --ink-soft: #111;
+    --muted: #444;
+    --rule: #bbb;
+    --rule-strong: #999;
+    --maroon: #000;
+    --gold: #000;
+    --blue: #000;
+  }
+
+  html, body {
+    background: #fff !important;
+    color: #000;
+    font-size: 11pt;
+  }
+
+  .site-header,
+  .site-footer,
+  .skip-link,
+  .print-toolbar,
+  .breadcrumbs,
+  .chapter-actions,
+  .exam-config,
+  .exam-toolbar,
+  .exam-timer,
+  .exam-promo,
+  .q-actions,
+  .search-panel,
+  .topics-block,
+  .hero-note,
+  .notice,
+  .empty .btn {
+    display: none !important;
+  }
+
+  .site-main { padding: 0 !important; min-height: 0; }
+  .wrap { max-width: none; padding: 0; }
+
+  .paper-sheet {
+    border: 0 !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    max-width: none;
+    margin: 0;
+  }
+
+  .paper-sheet h1 { font-size: 18pt; }
+  .paper-sheet .sheet-sub { font-size: 9.5pt; }
+  .paper-sheet .sheet-meta { font-size: 9.5pt; padding: 5pt 0; }
+
+  .sheet-q {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 15pt;
+  }
+  .paper-sheet.practice-sheet .sheet-q { min-height: 28mm; }
+  .exam-sheet.practice-sheet .sheet-q.sec-D { min-height: 34mm; }
+  .exam-sheet.practice-sheet .sheet-q.sec-E { min-height: 46mm; }
+  .sheet-q .q-line { font-size: 11pt; }
+  .sheet-q .q-marks { font-size: 9.5pt; }
+
+  .sheet-section {
+    font-size: 12.5pt; margin: 16pt 0 2pt;
+    border-bottom: 1pt solid #999; padding-bottom: 2pt;
+    page-break-after: avoid; break-after: avoid;
+  }
+  .sheet-choice { font-size: 9.5pt; font-style: italic; margin: 0 0 8pt; }
+  .sheet-instructions { font-size: 9.5pt; margin: 0 0 10pt; }
+  .exam-instructions {
+    background: #fff !important; border: 1pt solid #999; color: #000;
+    font-size: 9.5pt; padding: 6pt 8pt;
+  }
+  .exam-instructions .small { color: #333; }
+  .exam-section > h2 { font-size: 13pt; border-bottom: 1pt solid #999; page-break-after: avoid; }
+  .exam-choice { font-size: 9.5pt; }
+  .exam-section .q-card { border: 0; box-shadow: none; }
+  .exam-section .q-top { padding: 0; }
+
+  .q-figure { margin: 6pt 0 0; }
+  .q-figure img {
+    border: 0 !important;
+    padding: 0 !important;
+    max-height: 70mm;
+    page-break-inside: avoid;
+  }
+  .q-figure figcaption { font-size: 8pt; color: #555; }
+
+  .sheet-answer {
+    border-left: 1.5pt solid #999;
+    padding-left: 8pt;
+    margin-top: 5pt;
+  }
+  .steps > li { font-size: 10.5pt; margin-bottom: 6pt; padding-left: 24pt; }
+  .steps > li::before {
+    border: 1pt solid #999;
+    background: #fff;
+    color: #000;
+    width: 16pt; height: 16pt; font-size: 8pt;
+  }
+  .final-answer {
+    border: 1pt solid #666;
+    background: #fff !important;
+    padding: 6pt 8pt;
+    margin-top: 8pt;
+  }
+  .final-answer .label { color: #000; }
+  .board-tip { display: none; }
+
+  .eq { overflow: visible; }
+  .frac > .num { border-bottom-color: #000; }
+  .sqrt > .radicand { border-top-color: #000; }
+
+  a { color: #000; text-decoration: none; }
+  .sheet-footer { font-size: 8pt; color: #555; }
+
+  .print-view .q-card { break-inside: avoid; }
+}

@@ -1,0 +1,590 @@
+PYQ Lab Physics (Units 1-9) — Solution Index & Cross-Reference
+================================================================
+Sources: 05_apt_kozhikode_solved_pyq_2021_2025.pdf (Units 1-9),
+         02_hspta_malappuram_solved_qb.pdf (Units 1-9, pre-2023 Ch 1-10),
+         06_apt_numerical_qa_2026.pdf (Units 1-9),
+         march_papers/march_2017..2026_key.pdf (scanned PNGs).
+
+March Answer Keys (PNG-only):
+  March 2017 Key: march_2017_key.pdf (7 pp) -> build/phys/pages/march/2017_key/
+  March 2018 Key: march_2018_key.pdf (13 pp) -> build/phys/pages/march/2018_key/
+  March 2019 Key: march_2019_key.pdf (12 pp) -> build/phys/pages/march/2019_key/
+  March 2020 Key: march_2020_key.pdf (8 pp) -> build/phys/pages/march/2020_key/
+  March 2021 Key: march_2021_key.pdf (12 pp) -> build/phys/pages/march/2021_key/
+  March 2022 Key: march_2022_key.pdf (9 pp) -> build/phys/pages/march/2022_key/
+  March 2023 Key: march_2023_key.pdf (7 pp) -> build/phys/pages/march/2023_key/
+  March 2024 Key: march_2024_key.pdf (7 pp) -> build/phys/pages/march/2024_key/
+  March 2025 Key: march_2025_key.pdf (5 pp) -> build/phys/pages/march/2025_key/
+  March 2026 Key: march_2026_key.pdf (5 pp) -> build/phys/pages/march/2026_key/
+
+=== UNIT 01 Units and Measurements ===
+APT Kozhikode (pp.2-5): 18 solved Qs
+  apt-u01-q01 p02 [NoTag] Q: Define plane angle. || Ans: Ans: Plane angle is the ratio of the length of an arc to the radius of
+  apt-u01-q02 p02 [NoTag] Q: Write the SI unit and dimensional formula of energy. || Ans: Ans: SI unit of energy is joule (J) Dimensional formula of energy is [
+  apt-u01-q03 p02 [NoTag] Q: Fill in the blanks. || Ans: Ans: Mass - kilogram Time - second Electric current - ampere Thermodyn
+  apt-u01-q04 p02 [NoTag] Q: (a) State the principle of Homogeneity of dimensions. (b) A planet mov || Ans: Ans: (a) Refer question 11.(a) (b) T α ra Mb Gc [T ]α [La] [Mb] [gc] [
+  apt-u01-q05 p03 [NoTag] Q: Fill in the blanks in the table below: Quantity SI Unit Symbol of SI u || Ans: Ans: Quantity SI Unit Symbol of SI unit Time second s Electric current
+  apt-u01-q06 p03 [NoTag] Q: Centripetal force (F) depends on mass (m) of the object, its velocity  || Ans: Ans: F α ma vb Rc [F ]α [ma] [vb] [Rc] [F ]α [ma] [vb] [Rc] [ML T-2] α
+  apt-u01-q07 p03 [NoTag] Q: The restoring force developed in a spring extended by a length 'x' is  || Ans: Ans: [K] = [MT-2]
+  apt-u01-q08 p03 [NoTag] Q: Check the dimensional correctness of the relation: v = √G M R Where v  || Ans: Ans: According to the principle of homogeneity if the given equation i
+  apt-u01-q09 p03 [NoTag] Q: Light year is the unit of _______ (a) time (b) distance (c) velocity || Ans: Ans: distance
+  apt-u01-q10 p04 [NoTag] Q: 1 A (angstrom) = ________ (i) 1010 m (ii) 10-15 m (iii) 1015 m (iv) 10 || Ans: Ans: (iv) 10-10 m
+  apt-u01-q11 p04 [NoTag] Q: (a) What do you mean by principle of homogeneity of dimensions ? (b) U || Ans: Ans: (a) According to the principle of homogeneity only quantities of 
+  apt-u01-q12 p04 [NoTag] Q: Which of the following is a fundamental quantity ? (a) Volume (b) Mass || Ans: Ans: Mass
+  apt-u01-q13 p04 [NoTag] Q: (a) Using the principle of homogeneity of dimensions check whether the || Ans: Ans: a) Refer Question 11.(b) b) m = m0 (1 -v2 c2) 1 2 [2023 IMPROVEME
+  apt-u01-q14 p04 [NoTag] Q: The dimensional formula of gravitational constant a) [MLT-2] b) [ML2T- || Ans: Ans: [M-1L3 T-2]
+  apt-u01-q15 p04 [NoTag] Q: Write two uses of dimensional analysis || Ans: Ans: 1. To check the correctness of a physical equation 2.To derive th
+  apt-u01-q16 p05 [NoTag] Q: State number of significant figures in (i) 6.320 J ( ii) 2370 g cm-3 || Ans: Ans: i) 4 ii) 3 [2024 MARCH]
+  apt-u01-q17 p05 [NoTag] Q: Find out the fundamental quantity from among the physical quantities g || Ans: Ans:b) Temperature
+  apt-u01-q18 p05 [NoTag] Q: (a) State the principle of homogeneity of dimensions. (b) Consider a s || Ans: Ans: T α ma lb gc [T ]α [ma] [lb] [gc] [T ]α [Ma] [Lb] [ L cT-2c] [M0L
+HSPTA Malappuram (pp.1-13): 28 Qs
+  hspta-u01-001 p001 (One) Q: ----------------is the area of physics concerned with the motions of p || Ans: Ans: Mechanics 2 -----------------is a branch of physics that dea
+  hspta-u01-002 p004 (Two) Q: Explain briefly the two domains of Physics. || Ans: Ans:In Physics, there are two domains of interest macroscopic and
+  hspta-u01-003 p004 (Two) Q: Give four pairs of physical quantities having the same dimensions. || Ans: Ans: 1. Momentum and Impulse. 2. Work, energy , Torque 3. Angular
+  hspta-u01-004 p004 (Two) Q: Give four examples for dimensionless physical quantities. || Ans: Ans:. 1. Angle (Plane angle) 2. Solid angle. 3. Strain 4. Relativ
+  hspta-u01-005 p004 (Two) Q: Give two examples for dimensionless unit less physical quantities. || Ans: Ans:1. Relative density. 2. Coefficient of friction
+  hspta-u01-006 p005 (Two) Q: Give four examples for the Physical constants having dimensions. || Ans: Ans:1. Gravitational constant (G) [M-1L3T-2] 2. Planck's Constant
+  hspta-u01-007 p005 (Two) Q: Give two examples for dimensionless physical constants. || Ans: Ans:1) Relative permittivity (or Dielectric constants). 2) Relati
+  hspta-u01-008 p005 (Two) Q: Can a quantity have units but still be dimensionless? Justify your ans || Ans: Ans:Yes. A quantity having units may be dimensionless. For exampl
+  hspta-u01-009 p005 (Two) Q: What are the uses of dimensional analysis (method) ? || Ans: Ans:a) To check the correctness of an equation. b) To derive a re
+  hspta-u01-010 p005 (Two) Q: A student was asked to write the equation for displacement at any inst || Ans: Ans:Dimension of [k] = Dimension of [vt] = [L1T-1 T1] = [L1]
+  hspta-u01-011 p005 (Two) Q: All physical quantities can be expressed in terms of dimension.Write t || Ans: Ans: i) momentum or impulse. ii) work or energy or torque. 12 A p
+  hspta-u01-012 p006 (Two) Q: Using the principle of homogeneity of equations, check whether the equ || Ans: Ans:Dimension of [T] = [T 1 ] Dimension of √ g l =√ L 1T -2 L 1 =
+  hspta-u01-013 p006 (Two) Q: Check whether the equation mv2 = mgh is dimensionally consistent. Base || Ans: Ans:The equation mv2 = mgh is dimensionally consistent. But the e
+  hspta-u01-014 p006 (Two) Q: Mention any four limitations of dimensional analysis. || Ans: Ans: 1. The method does not give any information about the dimens
+  hspta-u01-015 p006 (Two) Q: Differentiate between plane angle and solid angle. || Ans: 
+  hspta-u01-016 p006 (Two) Q: Which are the fundamental forces in nature? || Ans: 
+  hspta-u01-017 p006 (Two) Q: List any two physical quantities having same dimension. || Ans: Ans: Momentum & Impulse
+  hspta-u01-018 p006 (Two) Q: Write two limitations of dimensional analysis. || Ans: Ans: This method does not tell us how to determine the proportion
+  hspta-u01-019 p006 (Two) Q: Give the dimensional formula of the following quantities a) energy- b) || Ans: Ans: a) M 1L 2T -2 b)M 1L 1T -1
+  hspta-u01-020 p006 (Two) Q: Differentiate between macroscopic domain and microscopic domain in phy || Ans: 
+  hspta-u01-021 p006 (Two) Q: Write the full form of MKS and FPS systems. || Ans: 
+  hspta-u01-022 p006 (Two) Q: If radius of earth is reduced by 4% of its original with out change in || Ans: Ans: g=GM/r2 r is reduced by 4% ,then percentage change in g = 2x
+  hspta-u01-023 p007 (Two) Q: An experiment measures quantities a,b,c and x is calculated from x= ab || Ans: 
+  hspta-u01-024 p007 (Two) Q: Complete following calculations in correct number of significant figur || Ans: 
+  hspta-u01-025 p007 (Two) Q: Each side of a cube is measured to be 7.203 m. What are the total surf || Ans: 
+  ... (+3 more in unit01.json)
+APT Numerical Q&A (pp.2-8): 20 Qs
+  aptnum-u01-q01-01 p02 Q: A gas bubble from an explosion under water oscillates with a period T  || Sol: 
+  aptnum-u01-q02-02 p03 Q: The velocity V (in cm/s) of a particle is given in terms of time t(in  || Sol: Solution: [v] = [at] = [ b t+c] [at] = [LT-1] , a = [LT-2] [ b t+
+  aptnum-u01-q03-03 p03 Q: Find the dimensions of a and b? E = b-x2 at2 where E is the energy, x  || Sol: Solution: [b-x2] = [L2] [b] = [L2] L2 aT2= [ML2T-2] [a] = [M-1]
+  aptnum-u01-q04-04 p03 Q: Find the dimensions of a and b? F = a√x + bt2 where F is the force, x  || Sol: Solution: [MLT-2] = a L1/2 +b T2 a L1/2 = [MLT-2] [a] = [ML1/2T-2
+  aptnum-u01-q05-05 p04 Q: Check the correctness of the equation ρ = 3g 4πrG where ρ is the densi || Sol: Solution: [ML-3] = [LT-2] / [L1 M-1 L3 T-2] = [ML-3] This equatio
+  aptnum-u01-q06-06 p04 Q: Time period of an oscillating drop of radius r, density ρ, k is a dime || Sol: Solution: [LHS] = [ T] [RHS] = √ [ML-3][L3] [ML0T-2] = [M0L0T1] H
+  aptnum-u01-q07-07 p05 Q: Find the number of significant figures? a) 0.007 m2 b) 6.00320 J c)2.6 || Sol: solution: a)1 b)6 c)4 d)5 e)4 f)3
+  aptnum-u01-q08-08 p05 Q: The length, breadth and thickness of a metal sheet are 4.234 m, 1.005  || Sol: Solution: area of metal sheet = l × b = 4.234 × 1.005 = 4.25517 m
+  aptnum-u01-q09-09 p05 Q: A jeweller puts a diamond in a box weighing 1.2 Kg. The weight of the  || Sol: Solution: Weight of box a = 1.2 Kg. Weight of diamond b = 0.00542
+  aptnum-u01-q10-10 p05 Q: Check the correctness of the relation by dimensional analysis λ = h m× || Sol: Solution: [λ ] = [L] [ h m×v] = [ML2T-1] [M][LT-1]= [L] AN INITIA
+  aptnum-u01-q11-11 p06 Q: Check the correctness of the equation vc = Rη Dρ where vc is the criti || Sol: Solution: [vc] = [LT-1] [ Rη Dρ] = [ML-1T-1] [L][ML-3] = [LT-1] T
+  aptnum-u01-q12-12 p06 Q: The rotational energy of a body is given by E = 1 2Iw2,where w is the  || Sol: Solution: I = 2E w2 [ I] = [ML2T-2] [T-1]2= [ML2]
+  aptnum-u01-q13-13 p06 Q: Check whether the given equation is dimensionally correct. Capillary r || Sol: Solution: [h] = [L] [ rρg 2Scosθ] = [L][ML-3][LT-2] [MT-2] = [L-1
+  aptnum-u01-q14-14 p07 Q: Obtain an expression for the excess pressure P inside a liquid drop us || Sol: Solution: P = K Sa rb [P] = [MT-2]a [L]b [M1L-1T-2] = [Ma Lb T-2a
+  aptnum-u01-q15-15 p07 Q: The escape velocity of a body depends upon acceleration due to gravity || Sol: Solution: Ve = K ga Rb Taking dimensions on both sides [LT-1] = [
+  aptnum-u01-q16-16 p07 Q: State the number of significant figures in the following (i) 0.0004 m2 || Sol: Solution: (i) 1 (ii) 3 (iii) 4 (iv) 4 (v) 4 (vi) 4
+  aptnum-u01-q17-17 p07 Q: Round off to three significant figures (i) 20.96 metre (ii) 0.0003125  || Sol: Solution: (i) 21.0 m (ii) 3.13 x 10-4 Kg AN INITIATIVE BY APT KOZ
+  aptnum-u01-q18-18 p08 Q: A physical quantity is given by h = F×v2 L,F is the force,v is the vel || Sol: Solution: [h] = [MLT-2] [LT-1]2 [ML2T-1]= [M0LT-3]
+  aptnum-u01-q19-19 p08 Q: Check the correctness of the equation using principle of homogeneity o || Sol: Solution: [LHS] = [L3] [RHS} = [L2]2[LT-1][T]= [L5 ] This equatio
+  aptnum-u01-q20-20 p08 Q: Write the dimensions of a/b in the relation : F= a√x+ bt2where F is th || Sol: Solution: By principle of homogeneity of dimensions, [a√x] = [F] 
+
+=== UNIT 02 Motion in a Straight Line ===
+APT Kozhikode (pp.6-10): 19 solved Qs
+  apt-u02-q01 p06 [NoTag] Q: A player throws a ball vertically upwards. What is the velocity and ac || Ans: Ans: Velocity =0 Acceleration =-g
+  apt-u02-q02 p06 [NoTag] Q: An astronaut in a space shuttle moves along a straight line .The data  || Ans: Ans:
+  apt-u02-q03 p06 [NoTag] Q: Velocity -time graph of an object with uniform acceleration is given b || Ans: Ans: (a) Displacement =area of v-t graph = Area of triangle ABC+Area o
+  apt-u02-q04 p07 [NoTag] Q: State whether the following statements are true or false: (i)The magni || Ans: Ans : (i) true (ii)true
+  apt-u02-q05 p07 [NoTag] Q: (a) Define average velocity (b)Draw position-time graph of an object m || Ans: Ans: (a) Average velocity = displacement time interval = Δx Δt (b)
+  apt-u02-q06 p07 [NoTag] Q: An object is moving with uniform acceleration 'a'. (a)Write the equati || Ans: Ans : (a) vt= v0 + at (b) Displacement =area under v-t graph = area of
+  apt-u02-q07 p07 [NoTag] Q: The position-time graph of an object is given below. Draw the velocity || Ans: Ans : Displacement = area under v-t graph =(3× 2) + (2 × -3) =0
+  apt-u02-q08 p08 [NoTag] Q: A particle is moving along X-axis with uniform positive acceleration.  || Ans: Ans: (a) Displacement =area under v-t graph = area of triangle + area 
+  apt-u02-q09 p08 [NoTag] Q: Distinguish between average velocity and instantaneous velocity OCTOBE || Ans: Ans : average velocity = displacement time interval = Δx Δt Instantane
+  apt-u02-q10 p09 [NoTag] Q: For uniformly accelerated body, prove that (a) x=v0t+ 1 2 at2 (b) v2 = || Ans: Ans: (a) x=( v+v0 2 ) t = ( v0+at+v0 2 ) t x=v0t+ 1 2 at2 (b) ax=( v-v
+  apt-u02-q11 p09 [NoTag] Q: A ball is thrown vertically upwards with an initial velocity u.Calcula || Ans: Ans: v=u+at v=0, a= -g t = v-u a = u g
+  apt-u02-q12 p09 [NoTag] Q: Give an example for a body processing zero velocity which is accelerat || Ans: Ans: A body at maximum height MARCH 2023
+  apt-u02-q13 p09 [NoTag] Q: Area under velocity -time graph gives........... SEPTEMBER 2023 || Ans: Ans:Displacement
+  apt-u02-q14 p09 [NoTag] Q: Derive the relation v=u+at || Ans: Ans : a = v-u t at=v-u v=u+at
+  apt-u02-q15 p09 [NoTag] Q: What is the significance of velocity-time graph of uniformly accelerat || Ans: Ans: area under velocity time graph=displacement Slope of velocity -ti
+  apt-u02-q16 p09 [NoTag] Q: A graph of position-time graph of an object is given. Choose the corre || Ans: Ans: (c) Object has constant velocity
+  apt-u02-q17 p09 [NoTag] Q: A car moving along a straight highway with speed of 126 kmhr-1 is brou || Ans: Ans: v2 -u2 = 2as a= v2-u2 2s = 0-352 2×200 126 kmhr-1 = 35ms-1 = - 3.
+  apt-u02-q18 p10 [NoTag] Q: State true or false Magnitude of displacement is either less or equal  || Ans: Ans: True
+  apt-u02-q19 p10 [NoTag] Q: Draw the following graphs related to freely falling particle (a) Posit || Ans: Ans:
+HSPTA Malappuram (pp.14-39): 62 Qs
+  hspta-u02-001 p014 (One) Q: If an object moves in a straight line , it is called as ----------dime || Ans: Ans:One dimensional Motion.
+  hspta-u02-002 p014 (One) Q: If an object moves in a plane , it is called as ----------------dimens || Ans: Ans:Two dimensional motion.
+  hspta-u02-003 p014 (One) Q: If an object moves in a space, it is called as ----------dimensional m || Ans: Ans:Three dimensional motion.
+  hspta-u02-004 p014 (One) Q: For a moving body distance is always ------------------- a) equal to d || Ans: Ans:c) Greater than or equal to displacement.
+  hspta-u02-005 p014 (One) Q: The ratio of distance to displacement of a moving body is always ----- || Ans: Ans:d) ≥ 1
+  hspta-u02-006 p014 (One) Q: For a moving body Speed is always ------------------- a) equal to velo || Ans: Ans:c) greater than or equal to velocity.
+  hspta-u02-007 p014 (One) Q: The ratio of speed to velocity of a moving body is always ------- a) = || Ans: Ans:d) ≥ 1
+  hspta-u02-008 p015 (One) Q: What does the speedometer of the car measure? || Ans: Ans:Instantaneous speed.
+  hspta-u02-009 p015 (One) Q: Give the expression for distance covered in 'n'th second by a body mov || Ans: Ans: Distance covered in 'n'th second Snth=u+(2n-1) a 2 OR Snth=u
+  hspta-u02-010 p015 (One) Q: Define acceleration due to gravity(g). || Ans: Ans:The uniform acceleration produced on a freely falling body is
+  hspta-u02-011 p015 (One) Q: The slope of position - time graph of a particle gives......... (Accel || Ans: Ans:Velocity
+  hspta-u02-012 p015 (One) Q: The area under the velocity -time graph gives -------------- (Displace || Ans: Ans:Displacement
+  hspta-u02-013 p015 (One) Q: Four pairs of initial and final positions of a body along an x axis ar || Ans: Ans:(a) -10 m, +15 m
+  hspta-u02-014 p015 (One) Q: Acceleration is the time rate of change of velocity. Give an example o || Ans: Ans:If a body is thrown up , at the highest point the velocity is
+  hspta-u02-015 p015 (One) Q: Position (r) - time (t) graphs of two objects A and B are shown below. || Ans: Ans: 3 s. 16 An ant moving over an apple comes under ............
+  hspta-u02-016 p016 (One) Q: An object travel towards east for 6m, then move towrds north for 8m. F || Ans: Ans : Distance 14m., Displacement 10m.
+  hspta-u02-017 p016 (One) Q: Area under acceleration -time graph is...........? a) Displacement. b) || Ans: Ans:c) Change in velocity
+  hspta-u02-018 p016 (One) Q: From a height an object A thrown up with a speed 40m/s and other objec || Ans: Ans: c) Same speed
+  hspta-u02-019 p016 (One) Q: Write an example for a body moving with constant speed and variable ve || Ans: Ans: Circular motion
+  hspta-u02-020 p016 (One) Q: A boy starts from a point A, travels to a point B at a distance of 1.5 || Ans: Ans :( b) Zero
+  hspta-u02-021 p016 (One) Q: What is instantaneous velocity? || Ans: Ans : Velocity of a body at any particular instant is a called in
+  hspta-u02-022 p016 (One) Q: What does the speedometer of the car shows? || Ans: Ans : Instantaneous Velocity
+  hspta-u02-023 p016 (One) Q: What is instantaneous speed? || Ans: Ans :Instantaneous speed is the magnitude of instantaneous veloci
+  hspta-u02-024 p016 (One) Q: A boy drops a ball through the window of a train, which is moving with || Ans: Ans : Parabola
+  hspta-u02-025 p017 (Two) Q: State in the following cases whether the motion is one , two or three  || Ans: Ans:(a)Three dimensional motion. (b)One dimensional motion.
+  ... (+37 more in unit02.json)
+APT Numerical Q&A (pp.9-14): 12 Qs
+  aptnum-u02-q01-01 p09 Q: A car is moving along a straight line OP as shown in figure. It moves  || Sol: Solution: a) O to P O Q P 0 240m 360m Average speed = distance ti
+  aptnum-u02-q02-02 p09 Q: A car travels from A to B at 60km/hr and returns to A at 90km/hr. What || Sol: Solution: Average speed = 2v1v2 v1+v2= 2x60x90 60+90 = 72 kmhr ⁄ 
+  aptnum-u02-q03-03 p09 Q: Position -time graph of a body is given AN INITIATIVE BY APT KOZHIKODE || Sol: Solution:a) velocity =slope of x-t graph in the time interval 2-3
+  aptnum-u02-q04-04 p10 Q: Fig (1) shows displacement- time graph of runner A and fig (2) shows v || Sol: Solution: a)Uniform motion b) Runner B will win the race. Because
+  aptnum-u02-q05-05 p10 Q: The figure shows the position -time graph of a body moving along a str || Sol: 
+  aptnum-u02-q06-06 p11 Q: v-t graph of a body is given below. a)Which portion of the graph repre || Sol: Solution: a) OA , BC ,AB b) displacement =area under v-t graph AN
+  aptnum-u02-q07-07 p12 Q: Velocity -time graph of an object is given below a) What type of motio || Sol: Solution: a) the graph indicates uniformly accelerated motion b) 
+  aptnum-u02-q08-08 p12 Q: If v is velocity and a is acceleration give an example of a physical s || Sol: Solution: a)an object in uniform motion b)an object at maximum he
+  aptnum-u02-q09-09 p12 Q: A player throws a ball vertically upwards with an initial speed of 29. || Sol: Solution: a)Direction of acceleration during upward motion is dow
+  aptnum-u02-q10-10 p13 Q: A coin dropped from the top of Leaning tower of Pisa reaches the botto || Sol: Solution: s = ut+ 1 2 at2 h=0+( 0.5× -9. 8 × 3.42x3.42) =-57.31m
+  aptnum-u02-q11-11 p13 Q: A boy is playing with a ball on the terrace of a multi storey building || Sol: Solution: a) free fall s=ut+ 1 2 at2 -25 = 0 - 1 2 x9.8xt2t= 2.25
+  aptnum-u02-q12-12 p14 Q: When brakes are applied on a moving vehicle, it stops after travelling || Sol: Solution: initial stopping distance S1 = U2 2a final stopping dis
+
+=== UNIT 03 Motion in a Plane ===
+APT Kozhikode (pp.11-13): 15 solved Qs
+  apt-u03-q01 p11 [March 2021] Q: Momentum is a _______ quantity. (vector/scalar) || Ans: Ans: Vector
+  apt-u03-q02 p11 [March 2021] Q: Two vectors A and B are given below. Redraw the figure and show the ve || Ans: Ans: From figure , R⃗⃗ = OA⃗⃗⃗⃗⃗ + OB⃗⃗⃗⃗⃗ Cosθ= AD AC= AD B orAD= B c
+  apt-u03-q03 p11 [March 2021] Q: What are the conditions for equality of two vectors ? \ || Ans: Ans: Both magnitude and direction must be same
+  apt-u03-q04 p11 [March 2022] Q: |A + B⃗ | = |A -B⃗ |, then the angle between A and B⃗ ? || Ans: Ans: 900
+  apt-u03-q05 p11 [NoTag] Q: A javeline is projected at an angle of 300 with an initial velocity of || Ans: Ans:Vertical velocity will be zero. There it will have only horizontal
+  apt-u03-q06 p11 [Improvement 2022] Q: A projectile is projected with a velocity v0 making an angle θ with th || Ans: Ans: (i) Vertical velocity when object reaches max height=0 Initial Ve
+  apt-u03-q07 p12 [NoTag] Q: (a What is meant by uniform circular motion ? (b) Derive the expressio || Ans: Ans: (a) .If a body travelling in a circular path travels equal distan
+  apt-u03-q08 p12 [NoTag] Q: Obtain an expression for centripetal acceleration of a body in uniform || Ans: Ans: Ref Q 7
+  apt-u03-q09 p12 [March 2023] Q: What is a null (zero) vector ? Give any two properties. || Ans: Ans: Any vector with an arbitrary direction and zero magnitude . Whne 
+  apt-u03-q10 p12 [March 2023] Q: A boy throws a cricket ball with velocity u at an angle θ with the hor || Ans: Ans: a). A Parabola b).Refer 1.i c. maximum height he can throw h= u2 
+  apt-u03-q11 p12 [Improvement 2023] Q: The parallelogram law is used to find the resultant of two vectors. Fi || Ans: Ans: Refer 1
+  apt-u03-q12 p12 [Improvement 2023] Q: When a body is projected into air with certain initial velocity making || Ans: Ans:a. vh= u cosθ, vv= o b. Refer 6
+  apt-u03-q13 p13 [March 2024] Q: State and explain parallelogram law of vector addition. || Ans: Ans: a).If two forces acting simultaneously on a particle are represen
+  apt-u03-q14 p13 [March 2024] Q: Figure shows the path of a projectile motion of a body. (a) Derive the || Ans: Ans: a). Refer 6 b). = v2sin2θ g = 282 × ( sin (2×30) g ) = 28 × 28 × 
+  apt-u03-q15 p13 [March 2025] Q: It was Galileo who stated the independency of vertical and horizontal  || Ans: Ans: a). vh= u cosθ, vv= u sinθ b). Refer 6 c). Maximum Height H= u2 s
+HSPTA Malappuram (pp.40-54): 59 Qs
+  hspta-u03-001 p040 (One) Q: The physical quantities having only magnitude but no direction are cal || Ans: Ans:Scalars
+  hspta-u03-002 p040 (One) Q: The physical quantities having both magnitude and direction are called || Ans: Ans:Vectors
+  hspta-u03-003 p040 (One) Q: The vectors having zero magnitude are called as.................... || Ans: Ans:Null vectors or Zero vectors.
+  hspta-u03-004 p040 (One) Q: The angle between ⃗A=^i +^j and ⃗B=^i-^j is .................... a)450 || Ans: 
+  hspta-u03-005 p040 (One) Q: Identify the scalar quantity from the following alternatives. (i) Mome || Ans: Ans:Work.
+  hspta-u03-006 p040 (One) Q: A ball is dropped through the window of a train travelling with high v || Ans: Ans: Follows a parabolic path.
+  hspta-u03-007 p040 (One) Q: At the top of a projectile vertical velocity of the object will be.... || Ans: Ans: zero.
+  hspta-u03-008 p040 (One) Q: At the top of a projectile,angle between velocity and acceleration is. || Ans: Ans: zero.90°
+  hspta-u03-009 p040 (One) Q: From a height an object A is dropped, at the same time another object  || Ans: Ans: both will reach the ground at the same time
+  hspta-u03-010 p041 (One) Q: An object is projected with a velocity u at an angle 20° with horizont || Ans: Ans :70°
+  hspta-u03-011 p041 (One) Q: Maximum range of a projectile is 1.6 m. Then the velocity of projectio || Ans: Ans : 4 m/s.
+  hspta-u03-012 p041 (One) Q: If two vectors can be connected by the equation b= 4a. Then a and b wi || Ans: Ans: Colinear vectors
+  hspta-u03-013 p041 (One) Q: The physical quantity which is constant at any point in projectile mot || Ans: Ans : Acceleration
+  hspta-u03-014 p041 (One) Q: The process of splitting up of a vector into desired direction is call || Ans: Ans : Resolution of vectors
+  hspta-u03-015 p041 (One) Q: The method of addition of vectors in which the two vectors and their r || Ans: Ans : Triangle law of vector addition
+  hspta-u03-016 p041 (One) Q: Triangle law of vector addition is also known as || Ans: Ans : Head- to-tail method
+  hspta-u03-017 p041 (One) Q: Which are the two methods of addition of vectors || Ans: Ans : 1) Triangle law of vector addition 2) Parallelogram law of 
+  hspta-u03-018 p041 (One) Q: A vector divided by its magnitude is called ------------------- || Ans: Ans : Unit vector
+  hspta-u03-019 p041 (One) Q: A vector is added to an equal and opposite vector of similar nature fo || Ans: Ans : Null vector
+  hspta-u03-020 p041 (One) Q: The angle between velocity vector and acceleration vector in uniform c || Ans: Ans : 90 o
+  hspta-u03-021 p041 (One) Q: Components of a vector which are mutually perpendicular are called || Ans: Ans : Rectangular components
+  hspta-u03-022 p041 (One) Q: If |⃗A+⃗B| = |⃗A-⃗B| , what is the angle between ⃗ A and ⃗B || Ans: Ans : 90 o
+  hspta-u03-023 p041 (One) Q: What is the horizontal component of acceleration due to gravity? || Ans: Ans : Zero
+  hspta-u03-024 p041 (One) Q: The quantity which remains constant throughout uniform circular motion || Ans: Ans : Speed
+  hspta-u03-025 p041 (One) Q: For a body in uniform circular motion the time for one revolution is - || Ans: Ans : Time period
+  ... (+34 more in unit03.json)
+APT Numerical Q&A (pp.15-19): 23 Qs
+  aptnum-u03-q01-01 p15 Q: The resultant of two vectors P and Q is equal to R. On reversing the d || Sol: Solution: Given, R= √P2+ Q2+ 2PQcosθ & S= √P2+ Q2-2PQcosθ Squarin
+  aptnum-u03-q02-02 p15 Q: î and j ̂are unit vectors along X and Y axis respectively. What is th || Sol: Solution: i & j are unit vectors (ie, vectors having unit magnitu
+  aptnum-u03-q03-03 p15 Q: The resultant of two vector acting at an angle of 120° is perpendicula || Sol: Solution: cos30= FR 10 ⟹ FR=10cos30 = 8.66 Units sin30= F1 10⟹ F1
+  aptnum-u03-q04-04 p15 Q: Find the angle between vectors A and B if |A + B| = |A - B| || Sol: Solution: Given, √A2+ B2+ 2ABcosθ = √A2+ B2-2ABcosθ Squaring on b
+  aptnum-u03-q05-05 p15 Q: Two equal forces have a resultant of 1.5 F . Find the angle between th || Sol: Solution: Given, √F2+ F2+ 2× F× F× cosθ = 1. 5F √2F2+ 2F2cosθ= 1.
+  aptnum-u03-q06-06 p16 Q: Two forces 5N and 10 N are acting at a point inclined at an angle of 1 || Sol: Solution: Magnitude of resultant force, F=√52+ 102+ 2× 5× 10× cos
+  aptnum-u03-q07-07 p16 Q: Find the magnitude and direction of resultant force acting on the body || Sol: Solution: F= √802+ 602+ 2× 80× 60× cos60 = = √6400+ 3600+ 4800 = 
+  aptnum-u03-q08-08 p16 Q: A motor boat is racing towards north at 25km/h and water current in th || Sol: Solution: Resultant velocity, v = √v1 2+ v2 2+ 2v1v2cosθ = √252+ 
+  aptnum-u03-q09-09 p16 Q: Two forces F1 = 3i + 4j and F2 = 3j + 4k are acting simultaneously at  || Sol: Solution: F1 = 3i + 4j+0k , F2 = 0i+3j + 4k F1+ F2 = 3i +7j+4k AN
+  aptnum-u03-q10-10 p17 Q: Find whether the given vectors 2i+3j+4k and 4i+6j+8k are parallel or n || Sol: Solution: A = 2i+3j+4k B = 4i+6j+8k B = 2(2i+3j+4k) B = 2 A ie, A
+  aptnum-u03-q11-11 p17 Q: Find the unit vector in the direction of the vector i+4j-2k || Sol: Solution: Let, A⃗⃗ = i+4j-2k , magnitude of A⃗⃗ , |A|⃗⃗⃗⃗⃗ = √Ax2
+  aptnum-u03-q12-12 p17 Q: A particle starts from a point A(1,2,-1) and reaches a point B(3,2,2). || Sol: Solution: Displacement = Position vector of B - Position vector o
+  aptnum-u03-q13-13 p17 Q: A boy can throw a ball to a maximum horizontal distance of 100m.With t || Sol: Solution: Rmax =2× Hmax Hmax= Rmax 2 = 100 2= 50m
+  aptnum-u03-q14-14 p17 Q: Ceiling of a hall is 25m high. What is the maximum horizontal distance || Sol: Solution: Given, H=25m, u=40m/s g= 9.8m/s2 θ=? R=? H= u2sin2 θ 2g
+  aptnum-u03-q15-15 p18 Q: A ball thrown by a player reaches another player in 2s. What is the ma || Sol: Solution: Given, Time of Flight, T = 2usinθ g = 2s ie, usinθ= g H
+  aptnum-u03-q16-16 p18 Q: The horizontal range of a projectile thrown at an angle θ is R. Sugges || Sol: Solution: The sine function has the property that sin(θ) = sin(18
+  aptnum-u03-q17-17 p18 Q: A bullet fired at an angle of 30° with the horizontal hits the ground  || Sol: Solution: we have, when, θ= 30° , R=3000m u2sin2θ g = 3000 u2 = 3
+  aptnum-u03-q18-18 p18 Q: To obtain a horizontal range of 2000m, what is the least velocity of p || Sol: Solution: Rmax = 2000m but, Rmax = u2 g u =√Rmax× g = √2000× 9. 8
+  aptnum-u03-q19-19 p18 Q: The maximum Height attained by a shell is 8m and the horizontal range  || Sol: Solution: Given, u2sin2θ 2g = 80m .............(1) u2sin2θ g = 32
+  aptnum-u03-q20-20 p18 Q: A fighter plane flying horizontally at an altitude of 1.5 km with a sp || Sol: Solution: Velocity of the plane=200m/s Let the shell be fired at 
+  aptnum-u03-q21-21 p19 Q: A aircraft executes a horizontal loop of radius 1km with a steady spee || Sol: Solution: r =1000m, v = 250m/s, a = ? Centripetal acceleration a=
+  aptnum-u03-q22-22 p19 Q: Calculate the angular speed of (i). Second hand,(ii).Minute hand and(i || Sol: Solution: (i). Second hand : ω= 2π T= 2π 60 rad/sec (ii). Minute 
+  aptnum-u03-q23-23 p19 Q: A ball, trapped in a circular path of radius 10cm moves steadily and c || Sol: Solution: r = 0.1m, frequency,ν= n t = 10 100 = 0.1Hz, Angular fr
+
+=== UNIT 04 Laws of Motion ===
+APT Kozhikode (pp.14-18): 25 solved Qs
+  apt-u04-q01 p14 [March 2025] Q: (a)State Newton's second law of motion. (b)Derive the equation of forc || Ans: Ans: (a)Newton's second law states that the rate of change of momentum
+  apt-u04-q02 p14 [March 2025] Q: A car is moving in a circular level road with uniform speed. (a)Draw a || Ans: Ans: a) b) The force of friction provides the necessary centripetal fo
+  apt-u04-q03 p14 [March 2024] Q: State Newton's 2nd law of motion and show F=ma. || Ans: Ans : Refer Q 1.
+  apt-u04-q04 p14 [March 2024] Q: .(a)State and prove the law of conservation of linear momentum. (b)Wha || Ans: Ans: a) If there is no external force acting on a system of particles 
+  apt-u04-q05 p15 [March 2024] Q: The optimum speed of a car on a banked road to avoid wear and tear on  || Ans: Ans: a) √Rg tanθ
+  apt-u04-q06 p15 [NoTag] Q: .A batsman hits back a ball straight into the direction of the bowler  || Ans: Ans: Impulse = change in momentum I = m(v - u) I = 0.15 x 12 - (0.15 x
+  apt-u04-q07 p15 [NoTag] Q: Static friction opposes impending motion : (a)Write the mathematical e || Ans: Ans: a. Fs = μsN b. Refer Q 2 c. vmax= √μsRg vmax= √0.1x3 x 9.8 = √2.9
+  apt-u04-q08 p15 [NoTag] Q: ---------- is the measure of inertia MARCH 2023 || Ans: Ans: Mass
+  apt-u04-q09 p15 [NoTag] Q: While firing a bullet the gun recoils. (a)Which conservation law helps || Ans: Ans : (a)Law of conservation of momentum. (b)Total momentum before fir
+  apt-u04-q10 p15 [NoTag] Q: (a)Sketch the schematic diagram of a vehicle on a banked road and mark || Ans: Ans: a) b) mg= N Cosθ ----(1) mv2 R = N sin θ ---------(2) (2) / (1) m
+  apt-u04-q11 p16 [NoTag] Q: State and prove Newton's second law of motion . OCT 2022 || Ans: Ans: Refer Q1
+  apt-u04-q12 p16 [NoTag] Q: Derive the expression for maximum speed of a car on a banked road cons || Ans: Ans : The vehicle is under the action of the following forces i) Its w
+  apt-u04-q13 p17 [NoTag] Q: The limiting value of static friction is JAN 2022 (i) proportional to  || Ans: 
+  apt-u04-q14 p17 [NoTag] Q: .State Newton's second law of motion and derive the equation F = ma. J || Ans: 
+  apt-u04-q15 p17 [NoTag] Q: The various forces acting on a car (P) on a banked road are shown in t || Ans: 
+  apt-u04-q16 p17 [NoTag] Q: (a)State Newton's third law of motion. (b) Two billiard balls each of  || Ans: Ans: a) Newton's third law states that ,To every action there is an eq
+  apt-u04-q17 p17 [NoTag] Q: .A car of mass m is taking a circular turn of radius R on a horizontal || Ans: Ans: a) Refer Q2 b) Vmax= √μRg Vmax= √0,1x 20 x 9.8 = 4.42m/s Since ve
+  apt-u04-q18 p17 [NoTag] Q: .A light and a heavy body have equal momentum.Which one has greater ki || Ans: Ans : lighter body JAN 2022
+  apt-u04-q19 p17 [NoTag] Q: .A person firing a bullet from a gun experiences a backward jerk : (a) || Ans: Ans: (a) Law of conservation of linear momentum Or Newton's third law 
+  apt-u04-q20 p18 [NoTag] Q: A child of mass 30 kg is standing inside a lift. (a)What happens to th || Ans: Ans : JUNE 2022 a) apparent weight increases b) Apparent weight = mg +
+  apt-u04-q21 p18 [NoTag] Q: .Banking of roads helps to increase the limit of maximum safe speed of || Ans: Ans: Refer Q12
+  apt-u04-q22 p18 [NoTag] Q: Momentum is a -------------- quantity. (vector/scalar) SEPT 2021 || Ans: Ans: vector
+  apt-u04-q23 p18 [NoTag] Q: 23.State Newton's second law of motion and write the equation of force || Ans: Ans: Ref Q1
+  apt-u04-q24 p18 [NoTag] Q: 24.State the laws of static friction. SEPT 2021 || Ans: Ans: i).The limiting static friction is independent of the area of the
+  apt-u04-q25 p18 [NoTag] Q: Various forces acting on a car in circular motion through a banked roa || Ans: Ans : (a) A . normal reaction (N) B - centripetal force or N sinθ + f 
+HSPTA Malappuram (pp.55-71): 69 Qs
+  hspta-u04-001 p055 (One) Q: Newton's first law of motion describes the.......................(Ener || Ans: Ans: Inertia.
+  hspta-u04-002 p055 (One) Q: The rate of change of total momentum of a system of many-particles is  || Ans: Ans:(i) external force.
+  hspta-u04-003 p055 (One) Q: The optimum speed of a car on a banked road to avoid wear and tear on  || Ans: Ans: (i) √ Rg tanθ
+  hspta-u04-004 p055 (One) Q: State true or false. An iron ball and a wooden ball of the same radius || Ans: Ans: False.
+  hspta-u04-005 p055 (One) Q: The mass of a body which is equal to the ratio of the force acting on  || Ans: Ans:(d) the inertial mass.
+  hspta-u04-006 p055 (One) Q: The force required to produce an acceleration of 2 m/s² on a mass of 2 || Ans: Ans:(a) 4N
+  hspta-u04-007 p055 (One) Q: A machine gun fires a bullet of mass 40 g with a velocity of 1200 ms-1 || Ans: Ans:(d) three
+  hspta-u04-008 p056 (One) Q: A block of wood is placed on a surface. A force is applied parallel to || Ans: Ans:(d) opposite to the direction of the applied force
+  hspta-u04-009 p056 (One) Q: A block of mass M is placed on a flat surface. A force is applied to m || Ans: Ans:(b) mass of the body
+  hspta-u04-010 p056 (One) Q: Two bodies of masses 4 kg and 5 kg are acted upon by the same force. I || Ans: Ans:(c) 1.6 m/s²
+  hspta-u04-011 p056 (One) Q: Newton's second law defines ------------------ || Ans: Ans: Force
+  hspta-u04-012 p056 (One) Q: A bullet of mass 25 g moving with a velocity of 200 cm/s is stopped wi || Ans: Ans:(a) 1N
+  hspta-u04-013 p056 (One) Q: A block is placed above a table. The frictional force acting on it is. || Ans: Ans: No friction
+  hspta-u04-014 p056 (One) Q: Rocket propulsion is based on the principle.........? || Ans: Ans: Law of conservation of momentum.
+  hspta-u04-015 p056 (One) Q: Maximum value of friction is called....... || Ans: Ans: Limiting friction.
+  hspta-u04-016 p056 (One) Q: The area under force time graph is....... || Ans: Ans: Impulse or change in momentum
+  hspta-u04-017 p056 (One) Q: If two highly polished surfaces are placed in contact and tried to mov || Ans: Ans: increase
+  hspta-u04-018 p057 (One) Q: What do you mean by Aristotle's fallacy? According to Aristotle an ext || Ans: 
+  hspta-u04-019 p057 (One) Q: _______ is the measure of inertia || Ans: Ans: Mass
+  hspta-u04-020 p057 (One) Q: Newton's First law of motion is also called__________ || Ans: Ans: Law of Inertia
+  hspta-u04-021 p057 (One) Q: Mangos fall down from a tree when the branches are shaken , is an exam || Ans: Ans: Rest
+  hspta-u04-022 p057 (One) Q: State Newton's third law of motion || Ans: Ans: Every action has an equal and opposite reaction
+  hspta-u04-023 p057 (One) Q: Newton's third law of motion is also called _______ || Ans: Ans: Law of action and reaction
+  hspta-u04-024 p057 (Two) Q: State the law of conservation of Linear momentum || Ans: Ans:The law of conservation of momentum states that "The total mo
+  hspta-u04-025 p057 (Two) Q: Using Newton's second law of motion, derive the equation F = ma || Ans: Ans:By Newton's second law, ⃗F=k d⃗P dt But ⃗P=m⃗v Therefore ⃗F=k
+  ... (+44 more in unit04.json)
+APT Numerical Q&A (pp.20-23): 16 Qs
+  aptnum-u04-q24-01 p20 Q: A stone tied to the end of a string 80 cm long is whirled in a horizon || Sol: Solution: r = 0.8m n= 14 25 a = ? Centripetal acceleration, a= rω
+  aptnum-u04-q01-02 p20 Q: A cricket ball of mass 0.2kg moving with a velocity of 20m/s is brough || Sol: Solution: mass of the cricket ball, m= 0.2kg Initial velocity of 
+  aptnum-u04-q02-03 p20 Q: Give the magnitude and direction of the net force acting on a stone of || Sol: Solution: (a) 1N vertically downward. (as F=mg=0.1×10=1N) (b) 1N 
+  aptnum-u04-q03-04 p20 Q: A force acts for 10 second on a body of mass 10g , after which the for || Sol: Solution: The body describes 50cm after the force stops acing and
+  aptnum-u04-q04-05 p21 Q: A hunter has a machine gun that can fire 50g bullets with a velocity o || Sol: Solution: Here ,mass of the bullet , m=50g = 0.05kg Mass of the t
+  aptnum-u04-q05-06 p21 Q: A shell of mass 0.02kg is fired by a gun of mass 100 kg. If the muzzle || Sol: Solution: Mass of the shell, m= 0.02 kg Mass of the gun, M = 100 
+  aptnum-u04-q06-07 p21 Q: A 40kg shell is flying at a speed of 72 km/h. It explodes into two pie || Sol: Solution: initial momentum of the shell = MV Velocity of the shel
+  aptnum-u04-q07-08 p21 Q: Determine the maximum acceleration of the train in which a box lying o || Sol: Solution: Since the acceleration of the box is due to the static 
+  aptnum-u04-q08-09 p22 Q: Eight five rupee coins are put on top of each other on a table. Each c || Sol: Solution: (a) The force on the 5th coin is due to the weight of t
+  aptnum-u04-q09-10 p22 Q: A bullet of mass 60g ,moving with a velocity of 500m/s, is brought to  || Sol: Solution: Impulse = change in momentum = final momentum-initial m
+  aptnum-u04-q10-11 p22 Q: A bullet of mass 0.04kg moving with a speed of 90m/s enters a heavy wo || Sol: Solution: From a = v2-v0 2 2s , a = 0-(90)2 2×0.6 = 6750 m s2 ⁄ R
+  aptnum-u04-q11-12 p22 Q: A cricket ball of mass 70 g moving with a velocity of 0.5 m/s is stopp || Sol: Solution: F= m(v-u) t = 0.07(0-0.5) 0.5 = -0.07 N
+  aptnum-u04-q12-13 p22 Q: How much momentum will a basketball of mass 5kg transfer to the ground || Sol: Solution: final velocity V= √2gh = √2× 10× 0. 5 =3.16 m/s AN INIT
+  aptnum-u04-q13-14 p23 Q: Which would require greater force : accelerating a 10 g mass at 5 m/s2 || Sol: Solution: In the first case F1 = m1 a1 = 0.01×5 =0.05 N In the se
+  aptnum-u04-q14-15 p23 Q: A pebble of mass 0.05 kg is thrown vertically upwards. Give the direct || Sol: Solution: (a) 0.5 N vertically downward (b) 0.5 N vertically down
+  aptnum-u04-q15-16 p23 Q: Find the distance travelled by a body before coming to rest , if it is || Sol: Solution: u= 10m/s , v = 0 Force due to kinetic friction fk =μkmg
+
+=== UNIT 05 Work, Energy and Power ===
+APT Kozhikode (pp.19-21): 14 solved Qs
+  apt-u05-q01 p19 [NoTag] Q: (a) Illustrate the conservation of mechanical energy for a ball of mas || Ans: Ans: Consider a body of mass 'm' at a height h from the ground. Total 
+  apt-u05-q02 p19 [NoTag] Q: Define power.Write its unit and dimension || Ans: Ans: Power of a body is defined as the rate of doing work by the body.
+  apt-u05-q03 p20 [NoTag] Q: (a).State work- energy theorem (b).What is collision? Explain differen || Ans: Ans: (a) According to this principle, the workdone by a force is equal
+  apt-u05-q04 p20 [NoTag] Q: (a) Choose the correct option: The spring force is a conservative/non- || Ans: Ans: (a) Conservative (b)
+  apt-u05-q05 p20 [NoTag] Q: (a) A car and a lorry have equal kinetic energy, which one will have g || Ans: Ans: (a) KElorry = KEcar P = √2 m×KE-------- KE=constant ∴ P ∝ √m The 
+  apt-u05-q06 p20 [NoTag] Q: State work- energy theorem for conservative force || Ans: Ans:According to this principle, the workdone by a force is equal to c
+  apt-u05-q07 p20 [NoTag] Q: (a).What is a conservative force (b) Show that the total mechanical en || Ans: Ans: (a) A force is said to be conservative, if the workdone by that f
+  apt-u05-q08 p21 [NoTag] Q: A light body and a heavy body have eaqual momentum, which one has grea || Ans: Ans: Light body
+  apt-u05-q09 p21 [NoTag] Q: Draw variation of kinetic energy and potential energy of a freely fall || Ans: Ans:
+  apt-u05-q10 p21 [NoTag] Q: Show that total mechanical energy ofa freely falling body is constant. || Ans: Ans: Refer Q 1 SEPTEMBER 2021
+  apt-u05-q11 p21 [NoTag] Q: Write whether the work done in the following cases is positive,negativ || Ans: Ans: (a) Negative (b) Zero
+  apt-u05-q12 p21 [NoTag] Q: Write the SI Unit and dimensional formula of energy || Ans: Ans: Jule or Kgm2s-2 or Kwh or Nm [E] =ML2T-2
+  apt-u05-q13 p21 [NoTag] Q: What is the difference between elastic and inelastic collisions || Ans: Ans: i) Elastic collision: Collision in which both momentum and kineti
+  apt-u05-q14 p21 [NoTag] Q: Prove that mechanical energy for a ball of mass m dropped from a heigh || Ans: Ans: Ref Q 1
+HSPTA Malappuram (pp.72-86): 63 Qs
+  hspta-u05-001 p072 (One) Q: When a conservative force does positive work on a body, the potential  || Ans: Ans: Decreases.
+  hspta-u05-002 p072 (One) Q: Work was done by a body against friction always results in a loss of i || Ans: Ans: Kinetic Energy. 3 Calculate the work done in lifting a body 
+  hspta-u05-003 p072 (One) Q: Unit of work is........ || Ans: Ans: joule.
+  hspta-u05-004 p072 (One) Q: 1J=......... erg || Ans: Ans: 107
+  hspta-u05-005 p072 (One) Q: Is work a scalar or vector? || Ans: Ans: Scalar.
+  hspta-u05-006 p072 (One) Q: The area under F-S graph will give....... || Ans: Ans: Work done.
+  hspta-u05-007 p072 (One) Q: Gravitational force is a .......................force (Conservative, N || Ans: Ans: Conservative.
+  hspta-u05-008 p072 (One) Q: Energy associated with motion is called..... || Ans: Ans: Kinetic energy.
+  hspta-u05-009 p072 (One) Q: Energy associated with position is called..... || Ans: Ans: Potential energy.
+  hspta-u05-010 p072 (One) Q: Energy associated with wound watch is..... || Ans: Ans. Potential.
+  hspta-u05-011 p072 (One) Q: Energy associated with spring is called..... || Ans: Ans: Potential.
+  hspta-u05-012 p072 (One) Q: Energy associated with water in a dam is..... || Ans: Ans : Potential.
+  hspta-u05-013 p072 (One) Q: Force × velocity is called....... || Ans: Ans: Power.
+  hspta-u05-014 p072 (One) Q: Unit of power is....... || Ans: Ans: watt or J/s
+  hspta-u05-015 p072 (One) Q: Dimension of power is..... || Ans: Ans: [M1 L2 T-3]
+  hspta-u05-016 p072 (One) Q: kWh is the unit of...... || Ans: Ans: Energy.
+  hspta-u05-017 p072 (One) Q: Is power a scalar or vector? || Ans: Ans: Scalar.
+  hspta-u05-018 p073 (One) Q: Horse power is the unit of..... || Ans: Ans: Power
+  hspta-u05-019 p073 (One) Q: 1hp=....... watt || Ans: Ans: 746 watt.
+  hspta-u05-020 p073 (One) Q: 1kW =..... watt || Ans: Ans: 1000 watt.
+  hspta-u05-021 p073 (One) Q: Unit of Kinetic energy is....... || Ans: Ans: joule.
+  hspta-u05-022 p073 (One) Q: Relation between kinetic energy and momentum is....... || Ans: Ans: p 2 2m 23 A constant force of 200 N displaces a body through
+  hspta-u05-023 p073 (One) Q: A car is moving with a constant speed on a straight road. The net work || Ans: Ans. Zero
+  hspta-u05-024 p073 (One) Q: The work done in sliding load is.....with respect to frictional force || Ans: Ans. negative
+  hspta-u05-025 p073 (One) Q: 1kWh = ----------- joules || Ans: Ans:3600000 joules
+  ... (+38 more in unit05.json)
+APT Numerical Q&A (pp.24-26): 10 Qs
+  aptnum-u05-q01-01 p24 Q: A particle moves along the x-axis under a force F(x) = 3x² + 2x. Find  || Sol: Solution: A: Work done by variable force,W =∫ F(x)dx xf xi W = ∫(
+  aptnum-u05-q02-02 p24 Q: A block of mass 4 kg slides down a rough inclined plane of angle 30° a || Sol: Solution: Frictional force, Fk = µkN= µk mg cosθ = 0.2 x 4 x 9.8 
+  aptnum-u05-q03-03 p24 Q: A block of mass 2 kg moving at 4 m/s compresses a spring of spring con || Sol: Solution: kinetic energy of the block is stored as the potential 
+  aptnum-u05-q04-04 p24 Q: 5 kg object is acted upon by a constant force of 30 N at 60° to the ho || Sol: Solution: W = F d cos ∅ = 30 ×4× cos 60° = 60 J Using work-energy
+  aptnum-u05-q05-05 p25 Q: A block slides from a height h and enters a loop of radius R. Find the || Sol: Solution: At the top of the loop: centripetal force is provided b
+  aptnum-u05-q06-06 p25 Q: A force vs. displacement graph is a triangle, with force linearly incr || Sol: Solution: work done = Area under the triangle W = ½× 5 × 10 = 25 
+  aptnum-u05-q07-07 p25 Q: A 2 kg block is pushed with 10 J energy across a rough surface and sto || Sol: Solution: Energy given to block is equal to work done by friction
+  aptnum-u05-q08-08 p26 Q: An engine pumps up 100kg of water to a height of 10m in 5 seconds. If  || Sol: Solution: power required, P= w t =mgh/t = 100*10*10 / 5 =2000 wat
+  aptnum-u05-q09-09 p26 Q: A bullet of mass 20g and velocity 500m/s is passed through a mud wall  || Sol: Solution: from work energy theorem, work done =change in kinetic 
+  aptnum-u05-q10-10 p26 Q: A ball of 0.1 kg makes an elastic head on collision with a ball of unk || Sol: Solution: V1 =[ m1-m2 m1+m2 ] u1 - u1 3 =[ 0.1-m2 0.1+m2 ]u1 -(0.
+
+=== UNIT 06 System of Particles and Rotational Motion ===
+APT Kozhikode (pp.22-27): 16 solved Qs
+  apt-u06-q01 p22 [Model 2026] Q: a) Define moment of inertia b) State any two factors on which the mome || Ans: Ans: a) ) The inability of a body to change the state of rest or unifo
+  apt-u06-q02 p22 [NoTag] Q: a) The rotational analogue of mass in linear motion is ..... b) Derive || Ans: Ans: a) Moment of inertia b) ) l = r x p dl dt = d dt (r x p ) = dr dt
+  apt-u06-q03 p22 [Model 2025] Q: a) Define moment of inertia b) what are the factors on which the momen || Ans: Ans: a) The inability of a body to change the state of rest or uniform
+  apt-u06-q04 p22 [Model 2025] Q: a)State the law of conservation of angular Momentum b) The angular mom || Ans: Ans: a) When no external torque act on the body ,the net angular momen
+  apt-u06-q05 p23 [NoTag] Q: a) In rotation of a rigid body about a fixed axis ,every particle of t || Ans: Ans: a) Angular velocity b) vector [MARCH 2025]
+  apt-u06-q06 p23 [NoTag] Q: a) Write the expression for kinetic energy of a rotating body b) A sol || Ans: Ans: a) Rotational KE= 1 2 Iω2 b) I= 1 2 MR2 = 1 2 x 20x (0.25)2 = 0.6
+  apt-u06-q07 p23 [Model 2024] Q: a) Define moment of inertia of a body b) Which physical quantity is re || Ans: Ans: a) The inability of a body to change the state of rest or uniform
+  apt-u06-q08 p23 [NoTag] Q: a) The rotational analogue of mass in linear motion is... b) The angul || Ans: Ans: a) moment of inertia b) ) l = r x p dl dt = d dt (r x p ) = dr dt
+  apt-u06-q10 p24 [March 2024] Q: The moment of inertia of a disc about an axis passing through The cent || Ans: Ans: I= 1 2 MR2
+  apt-u06-q11 p24 [Model 2023] Q: a) What is moment of force? b) Under what conditions, the torque due t || Ans: 
+  apt-u06-q12 p25 [NoTag] Q: a) State law of conservation of angular momentum b) What is the torque || Ans: Ans: a) When no external torque act on the body ,the net angular momen
+  apt-u06-q13 p25 [NoTag] Q: The point at which the whole mass of the body is supposed to be concen || Ans: Ans: centre of mass [MARCH 2023]
+  apt-u06-q14 p25 [NoTag] Q: What are the factors affecting moment of inertia of an object || Ans: Ans: i) mass of the body [MARCH 2023] ii)position and orientation of b
+  apt-u06-q15 p25 [NoTag] Q: a) State law of conservation of angular momentum b) Based on law of co || Ans: Ans: a) When no external torque act on the body ,the net angular momen
+  apt-u06-q16 p25 [NoTag] Q: The angular momentum of a rotating body is , l = r x p Using this rela || Ans: Ans: ) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × p
+  apt-u06-q19 p26 [NoTag] Q: a) τ is the torque and L is the angular momentum of rotating rigid bod || Ans: Ans: a) l = r x p dl dt = d dt (r x p ) = dr dt x p + r x dp dt = v × 
+HSPTA Malappuram (pp.87-101): 75 Qs
+  hspta-u06-001 p087 (One) Q: The time rate of change of angular momentum is called.... || Ans: Ans: Torque.
+  hspta-u06-002 p087 (One) Q: Radius of gyration of a disc rotating about an axis passing through th || Ans: Ans: R √2
+  hspta-u06-003 p087 (One) Q: In pure rotation all particles in a body have the same....... || Ans: Ans: Angular velocity.
+  hspta-u06-004 p087 (One) Q: Relation between linear velocity and angular velocity is.... || Ans: Ans: ω×R
+  hspta-u06-005 p087 (One) Q: Moment of linear momentum is called..... || Ans: Ans: Angular momentum.
+  hspta-u06-006 p087 (One) Q: Moment of force is......... || Ans: Ans: Torque.
+  hspta-u06-007 p087 (One) Q: A ring and a disc of same radius are allowed to roll from same height  || Ans: Ans: Disc.
+  hspta-u06-008 p087 (One) Q: The relation between linear acceleration and angular acceleration is.. || Ans: Ans: a=rα
+  hspta-u06-009 p087 (One) Q: The product of moment of inertia of a body and its angular velocity wi || Ans: Ans: Angular momentum.
+  hspta-u06-010 p087 (One) Q: Unit of angular momentum is..... || Ans: Ans: kgm2/s.
+  hspta-u06-011 p087 (One) Q: Unit of torque is.... || Ans: Ans: Nm or Joule.
+  hspta-u06-012 p087 (One) Q: Unit of Moment of inertia is...... || Ans: Ans: kgm2
+  hspta-u06-013 p087 (One) Q: Dimensional Formula of Angular momentum is.... || Ans: Ans: [ML2T-1]
+  hspta-u06-014 p087 (One) Q: Dimensional Formula of Torque is.... || Ans: Ans: [ML2T-2]
+  hspta-u06-015 p087 (One) Q: Is Angular momentum a scalar or vector? || Ans: Ans: Vector. (Axial vector).
+  hspta-u06-016 p087 (One) Q: Angular momentum has the same dimensional formula as that of....... || Ans: Ans: Plank's constant.
+  hspta-u06-017 p088 (One) Q: Work and......... has the same dimensional formula. || Ans: Ans: Torque.
+  hspta-u06-018 p088 (One) Q: The quantity MK2 is called...... || Ans: Ans: Moment of Inertia
+  hspta-u06-019 p088 (One) Q: If external torque acting on a system is zero, which physical quantity || Ans: Ans: Angular momentum
+  hspta-u06-020 p088 (One) Q: What are the rotational equivalents for the physical quantity force? || Ans: Ans: Torque
+  hspta-u06-021 p088 (One) Q: Write equation connecting torque and force || Ans: Ans:⃗τ=⃗r X⃗F
+  hspta-u06-022 p088 (One) Q: Write equation connecting angular momentum linier momentum || Ans: Ans:⃗L=⃗r X⃗P
+  hspta-u06-023 p088 (One) Q: The rotational analogue of force is------------------ || Ans: Ans: Torque.
+  hspta-u06-024 p088 (One) Q: In pure rotational motion every particle of the body has the same angu || Ans: Ans: True
+  hspta-u06-025 p088 (One) Q: The rotational analogue of mass is called............ || Ans: Ans: Moment of inertia.
+  ... (+50 more in unit06.json)
+APT Numerical Q&A (pp.27-30): 14 Qs
+  aptnum-u06-q01-01 p27 Q: In the HCl molecule ,the separation between the nuclei of the two atom || Sol: Solution: Let us take hydrogen atom as the origin. If x1, x2 and 
+  aptnum-u06-q02-02 p27 Q: The angular velocity of an engine increases from 1200 rpm to 3000 rpm  || Sol: Solution: (a) ω0 = 2πf= 2π× 1200 60 = 40π rad s ω = 2π 3000 60 = 
+  aptnum-u06-q03-03 p27 Q: A child sits stationary at one end of a long trolley moving uniformly  || Sol: Solution: when the child gets up and runs about on the trolley , 
+  aptnum-u06-q04-04 p28 Q: A solid cylinder of mass 20 kg rotates about its axis with angular spe || Sol: Solution: M = 20kgType equation here. Angular speed ω = 100 rad/s
+  aptnum-u06-q05-05 p28 Q: A rope of negligible mass is wound round a hollow cylinder of mass 3 k || Sol: Solution: Here ,M = 3kg ,R = 40cm =0.4 m Moment of inertia of the
+  aptnum-u06-q06-06 p28 Q: A projectile of mass 5 kg, in its course of motion explodes on its own || Sol: Solution: It is an explosion of its own without any external infl
+  aptnum-u06-q07-07 p29 Q: A sphere of radius 10 cm weighs 1 kg.Calculate its moment of inertia:( || Sol: Solution: Here mass of the sphere ,M = 1kg, radius of the sphere 
+  aptnum-u06-q08-08 p29 Q: A solid cylinder rolls down an inclined plane. Its mass is 2 kg and ra || Sol: Solution: let m be the mass of the cylinder and r be its radius. 
+  aptnum-u06-q09-09 p29 Q: Find the angular momentum of a car of mass 1500kg moving in a circular || Sol: Solution: Angular momentum ,L =mvr = 1500× 40× 50 = 3.0 × 106 m2/
+  aptnum-u06-q10-10 p29 Q: A solid sphere of radius 0.50m and mass 15kg rotates in the X- Y plane || Sol: Solution: Here I = 2 5 MR2 = 2 5× 15× 0. 52 =1.5 kgm2 Angular mom
+  aptnum-u06-q11-11 p30 Q: If the earth suddenly contracts to half its present radius, by how muc || Sol: Solution: According to the law of conservation of angular momentu
+  aptnum-u06-q12-12 p30 Q: Find the torque of a force ( 7i + 3j-5k) about the origin . The force  || Sol: Solution: F⃗⃗ = ( 7i + 3j-5k) , r⃗ = (I - j +k) Torque τ= r⃗ × F⃗
+  aptnum-u06-q13-13 p30 Q: To maintain a rotor at a uniform angular speed of 200 s-1,an engine ne || Sol: Solution: Speed of rotation of the rotor, ω = 200 s-1 Torque acti
+  aptnum-u06-q14-14 p30 Q: A sphere of mass 10 kg rolls on a flat surface without slip with a spe || Sol: Solution: since the sphere rolls without slip , its total energy 
+
+=== UNIT 07 Gravitation ===
+APT Kozhikode (pp.28-32): 17 solved Qs
+  apt-u07-q01 p28 [NoTag] Q: Identify the fundamental force in nature from the following SEPTEMBER  || Ans: Ans : Gravitational force
+  apt-u07-q02 p28 [NoTag] Q: Name the branch of Science which deals with the study of stars. SEPTEM || Ans: Ans :Astrophysics
+  apt-u07-q03 p28 [NoTag] Q: State Newton's universal law of gravitation SEPTEMBER 2021 || Ans: Ans ::Any two material bodies in the universe experiences a force of a
+  apt-u07-q04 p28 [NoTag] Q:  || Ans: Ans : On the surface of earth, g = GM R2 At a height 'h' from the surf
+  apt-u07-q05 p28 [NoTag] Q: Derive an expression for escape velocity of an object from the surface || Ans: Ans: Escape velocity (ve ) is the minimum speed needed for an object t
+  apt-u07-q06 p29 [NoTag] Q: (a) Write unit and dimensional formula of gravitational constant. Sept || Ans: Ans: On the surface of earth, g = GM R2 = G 4 3 πR3 R2 ρ At a depth 'd
+  apt-u07-q07 p29 [NoTag] Q: Write the value of escape velocity of an object from the surface of mo || Ans: Ans: 2.3 km/s
+  apt-u07-q08 p30 [NoTag] Q: Check the dimensional correctness of the relation: v = √GM R MARCH 202 || Ans: Ans : [v] = LT-1 [√GM R ] = √M-1L3T-2M L = LT-1 [LHS] = [RHS] The give
+  apt-u07-q09 p30 [NoTag] Q: Assuming satellite orbits around a planet to be circular MARCH 2022 (i || Ans: Ans: (i) mv02 (r+h) = GMm (R+h)2 Orbital velocity , vo= √ GM (R+h) Tim
+  apt-u07-q10 p30 [NoTag] Q: (a) Consider a planet moving in an elliptical orbit around the sun as  || Ans: Ans: t1 = t2 (iii) State the law which explains the above case. Ans: K
+  apt-u07-q11 p30 [NoTag] Q: Escape velocity from the surface of earth for a body of mass m is 11 k || Ans: Ans : 11 km/s 12 The moon has no atmosphere . Why? MARCH 2023, MARCH 2
+  apt-u07-q13 p31 [NoTag] Q: State Kepler's laws of motion. March 2024 || Ans: Ans: Kepler's first law or law of orbit Orbit of a a planet is ellipse
+  apt-u07-q14 p31 [NoTag] Q: Acceleration due to gravity is independent of ___ (mass of earth / mas || Ans: Ans: mass of body
+  apt-u07-q15 p31 [NoTag] Q: Potential energy is an energy relative to conservative force. MARCH 20 || Ans: Ans: (a) The gravitational potential energy of a a body at a point is 
+  apt-u07-q16 p31 [NoTag] Q: At what height above the earth's surface, the value of g is same as th || Ans: Ans: gh=gd G(1- 2h R) = g (1- d R ) 2h = d h = d 2 = 80 2 = 40km
+  apt-u07-q17 p31 [NoTag] Q: At what height the value of g will be half of that on the surface of e || Ans: 
+  apt-u07-q18 p32 [NoTag] Q: Acceleration due to gravity depends on mass and radius of the planet.  || Ans: Ans : (a) g = GM R2 (b) At a height equal to half the radius of the ea
+HSPTA Malappuram (pp.102-113): 57 Qs
+  hspta-u07-001 p102 (One) Q: The acceleration due to gravity-----------with increase of altitude. || Ans: Ans: Decreases.
+  hspta-u07-002 p102 (One) Q: The acceleration due to gravity ----------with increase of depth. || Ans: Ans: Decreases.
+  hspta-u07-003 p102 (One) Q: At the centre of earth , the acceleration due to gravity ,g= ------- || Ans: Ans : Zero.
+  hspta-u07-004 p102 (One) Q: Three objects with a mass of 40 kg each are placed in a straight line  || Ans: Ans: Zero.
+  hspta-u07-005 p102 (One) Q: Acceleration due to gravity is independent of ............ (Mass of ea || Ans: Ans: Mass of body.
+  hspta-u07-006 p102 (One) Q: Write the relation between acceleration due to gravity and gravitation || Ans: Ans: g=GM R 2
+  hspta-u07-007 p102 (One) Q: Define acceleration due to gravity || Ans: Ans: The acceleration produced in a body due to force of gravity 
+  hspta-u07-008 p102 (One) Q: The value of acceleration due to gravity is maximum at the ----------- || Ans: Ans: Poles
+  hspta-u07-009 p102 (One) Q: a) A ball bounces more on the surface of the moon than on the earth. E || Ans: Ans: 1) small acceleration due to gravity at the surface of moon.
+  hspta-u07-010 p102 (One) Q: Escape speed of an object from the earth.......Ans: 11.2 km/s || Ans: 
+  hspta-u07-011 p102 (One) Q: A rat and a horse are to be projected from earth into space. State whe || Ans: Ans: Yes. Escape velocity is independent of the mass of the body 
+  hspta-u07-012 p102 (One) Q: What will be the period of a simple pendulum, if this experiment is pe || Ans: Ans: we have, T = 2π√ l g In a satellite which is revolving aroun
+  hspta-u07-013 p102 (One) Q: Value of universal Gravitational constant is....... || Ans: Ans. 6.67×10-11 Nm2/kg2
+  hspta-u07-014 p103 (One) Q: The gravitational force between two masses in air is F. If they are in || Ans: Ans: F
+  hspta-u07-015 p103 (One) Q: Dimensional formula of acceleration due to gravity is....... || Ans: Ans. LT-2
+  hspta-u07-016 p103 (One) Q: Variation of g with height is given by the equation...... || Ans: Ans. g'= gR 2 (R+h) 2
+  hspta-u07-017 p103 (One) Q: Mass of earth is..... || Ans: Ans. 6×1024 kg
+  hspta-u07-018 p103 (One) Q: Radius of earth is...... || Ans: Ans. 6400km
+  hspta-u07-019 p103 (One) Q: Volume of earth is.... a) Ans. 1021m3 || Ans: 
+  hspta-u07-020 p103 (One) Q: Density of earth is...... || Ans: Ans. 6×103 kg/m3
+  hspta-u07-021 p103 (One) Q: Density of earth is given by the eqn.... || Ans: Ans. 3 g 4 πRG
+  hspta-u07-022 p103 (One) Q: Weight of a body of mass m, at the centre of the earth is.... || Ans: Ans: Zero
+  hspta-u07-023 p103 (One) Q: An object is placed at four different points A, B, C & D near the Surf || Ans: Ans: A
+  hspta-u07-024 p103 (One) Q: Choose the correct alternative i.g increases / decreases with increase || Ans: Ans. g decreases ii.g independent of the mass of the earth / mass
+  hspta-u07-025 p103 (One) Q: A planet moves around the sun in an elliptical orbit with the sun at o || Ans: Ans: Angular momentum is conserved (constant) because of the forc
+  ... (+32 more in unit07.json)
+APT Numerical Q&A (pp.31-33): 13 Qs
+  aptnum-u07-q01-01 p31 Q: Distance of the moon from the earth is 3.84x108 m and its time period  || Sol: Solution: If M is the mass of the earth and r is the distance of 
+  aptnum-u07-q02-02 p31 Q: A Saturn year is 29.5 times the earth year. How far is the Saturn from || Sol: Solution: according to Kepler's third law, T2α r3 TE2α rE3 (1) TS
+  aptnum-u07-q03-03 p31 Q: If the mass of one particle is increased by 50% and the mass of anothe || Sol: Solution: Yes. Decreases by25%. Calculations:- by the universal l
+  aptnum-u07-q04-04 p31 Q: The centres of two identical spheres are at a distance one metre apart || Sol: Solution: gravitational force F = GMM/R2 M2 = FR2/G Substituting 
+  aptnum-u07-q05-05 p31 Q: Two masses M and 4M are kept at a distance of 12m apart. A small parti || Sol: Solution: Force on m by M=Force on m by 4M GM1 m/r2 = GM2 m/(d-r)
+  aptnum-u07-q06-06 p32 Q: A mass M is split into m and M-m, which are separated by a certain dis || Sol: Solution: If r is the distance between m and M-m, then the gravit
+  aptnum-u07-q07-07 p32 Q: A body weighs 63N on the surface of the earth. What is the gravitation || Sol: Solution: On the surface of the earth g =GM/R2 At a height h abov
+  aptnum-u07-q08-08 p32 Q: An earth satellite makes a complete circuit around the earth in 90 min || Sol: Solution: T= 90 Min = 90 x 60 = 5400s R= 6370km =6370 x103 m , g 
+  aptnum-u07-q09-09 p33 Q: Acceleration due to gravity on earth changes with depth and height. Fi || Sol: Solution: g' = g (1- (2h/R) ) g/4 = g (1- (2h/R) ) 1/4 = 1- 2h/R 
+  aptnum-u07-q10-10 p33 Q: An artificial satellite of mas 100 kg is in a circular orbit at 500 km || Sol: Solution: h=500km R+h = 6.5 x 106 + 0.5 x 106 = 7 x 106 m . g =? 
+  aptnum-u07-q11-11 p33 Q: The acceleration due to gravity on the moon's surface is 1.7 m/s2. The || Sol: Solution: for the earth ge = GMe/Re2 For the moon = gm = GMm/Rm2 
+  aptnum-u07-q12-12 p33 Q: Period of Saturn is 29.5 earth years. Calculate the average distance o || Sol: Solution: (T1/T2)2 = (d1/d2)3 . d1 = 1.5 x108 d2 = ? We can simpl
+  aptnum-u07-q13-13 p33 Q: A satellite of the earth revolves in circular orbits at a height 250 k || Sol: 
+
+=== UNIT 08 Mechanical Properties of Solids ===
+APT Kozhikode (pp.33-34): 13 solved Qs
+  apt-u08-q01 p33 [NoTag] Q: .State true or false : 'The stretching of a coil determined by it's sh || Ans: Ans: True
+  apt-u08-q02 p33 [NoTag] Q: .(a)Draw typical stress-strain graph. (b)Mark the following points on  || Ans: Ans: MARCH 2024
+  apt-u08-q03 p33 [NoTag] Q: Explain Young's modulus, write its unit. || Ans: Ans: Ratio of longitudinal stress to longitudinal strain is called You
+  apt-u08-q04 p33 [NoTag] Q: True or False : Elastomers do not obey Hooke's law. || Ans: Ans: True
+  apt-u08-q05 p33 [NoTag] Q: .(a)Which type of elasticity is involved in stretching a wire ? (b)Ste || Ans: Ans: (a) Young's modulus or any explanation about elasticity (b) For a
+  apt-u08-q06 p33 [NoTag] Q: .Stress-strain curve of steel wire is shown below. From the plot, iden || Ans: 
+  apt-u08-q07 p33 [NoTag] Q: Define the terms : (i) tensile stress and (ii) longitudinal strain. || Ans: ANS: (i) Tensile stress is the ratio of force to area (ii)Definition o
+  apt-u08-q08 p34 [NoTag] Q: Draw a typical stress - strain curve for a metal and mark the proporti || Ans: Ans: Draw the curve and mark the proportional limit SAY 2023
+  apt-u08-q09 p34 [NoTag] Q: Reciprocal of Bulk modulus is --------- || Ans: Ans: Compressibility
+  apt-u08-q10 p34 [NoTag] Q: Stress-strain graph for two materials is shown below : (a)State the la || Ans: Ans: (a)Within elastic limit, stress is directly proportional to strai
+  apt-u08-q11 p34 [NoTag] Q: State Hookes Law || Ans: Ans:Hookes law states that stress is directly proportional to strain w
+  apt-u08-q12 p34 [NoTag] Q: Two wires of diameter .25 cm one made of steel and the other made of b || Ans: Ans: SAY 2021 A typical stress-strain curve for a metal is given below
+  apt-u08-q13 p34 [NoTag] Q: What is denoted by the points A and B. || Ans: Ans: A - Proportional limit B - Yield point
+HSPTA Malappuram (pp.114-121): 51 Qs
+  hspta-u08-001 p114 (One) Q: Name the law relating stress and strain. || Ans: Ans: Hooke's law.
+  hspta-u08-002 p114 (One) Q: "Strain has no unit and dimension" -True/false. || Ans: Ans: True.
+  hspta-u08-003 p114 (One) Q: Stress has the same dimension as that of ------------- || Ans: Ans: Pressure.
+  hspta-u08-004 p114 (One) Q: Modulus of elasticity for a rigid body is ------------- || Ans: Ans: Infinity.
+  hspta-u08-005 p114 (One) Q: For ductile materials , ultimate stress point and fracture points are  || Ans: Ans: Far apart.
+  hspta-u08-006 p114 (One) Q: For brittle materials , ultimate stress point and fracutre points are  || Ans: Ans: Very close.
+  hspta-u08-007 p114 (One) Q: Slope of stress strain graph will give............. || Ans: Ans. Modulus of elasticity.
+  hspta-u08-008 p114 (One) Q: Unit of stress is....... || Ans: Ans: N/m2.
+  hspta-u08-009 p114 (One) Q: The maximum value of elasticity is called............ || Ans: Ans. Elastic limit.
+  hspta-u08-010 p114 (One) Q: Glass is a............ Material. (Brittle/Ductile) || Ans: Ans. Brittle.
+  hspta-u08-011 p114 (One) Q: Aorta is a .............. Material || Ans: Ans. Elastomer
+  hspta-u08-012 p114 (One) Q: The property by virtue of which a body regains it's original shape on  || Ans: Ans: Elasticity
+  hspta-u08-013 p114 (One) Q: The ratio of Tensile stress to Longitudinal strain is called....... || Ans: Ans: Young's modulus
+  hspta-u08-014 p114 (One) Q: The ratio of shearing stress to shearing strain is called....... || Ans: Ans: Shear modulus
+  hspta-u08-015 p114 (One) Q: The ratio of hydraulic stress to the corresponding volume strain is ca || Ans: Ans: Bulk modulus
+  hspta-u08-016 p114 (One) Q: The ratio of lateral strain to longitudinal strain is called......... || Ans: Ans: Poisson's ratio
+  hspta-u08-017 p114 (One) Q: The reciprocal of bulk modulus is called....... || Ans: Ans: Compressibility
+  hspta-u08-018 p114 (One) Q: The value of Young's modulus for a perfectly elastic body is..... || Ans: Ans: infinity
+  hspta-u08-019 p115 (One) Q: The value of Young's modulus for a perfectly plastic body is..... || Ans: Ans: Zero
+  hspta-u08-020 p115 (Two) Q: Rope of cranes is made of a number of thin wires braided together. Why || Ans: Ans: If we use a number of thin wires braided together instead of
+  hspta-u08-021 p115 (Two) Q: When a spring balances are continuously used for long time, they show  || Ans: Ans: This is due to elastic fatigue.
+  hspta-u08-022 p115 (Two) Q: Why are girders for supporting roofs or bridges formed in the shape of || Ans: Ans: This is because this section provides a large load bearing s
+  hspta-u08-023 p115 (Two) Q: A cable is replaced by another one of the same length and material but || Ans: Ans: Four times as that of original wire. Here area of cross-sect
+  hspta-u08-024 p115 (Two) Q: Distinguish between elasticity and plasticity. || Ans: Ans: The property of a body, by virtue of which it tends to regai
+  hspta-u08-025 p115 (Two) Q: What is meant by elastic fatigue? || Ans: Ans: The elastic fatigue may be defined as the loss of strength o
+  ... (+26 more in unit08.json)
+APT Numerical Q&A (pp.34-35): 9 Qs
+  aptnum-u08-q14-01 p34 Q: The mean orbital radius of the Earth around the sun is 1.5 x 108 km. t || Sol: Solution: GMSme / r2 = merω2 = mer(2 π /T)2 Ms = 4 π 2r3/GT2 = 4 
+  aptnum-u08-q01-02 p34 Q: One end of a rope of 4.5 m and diameter 6mm is fixed to the branch of  || Sol: Solution: Y=FL/Adl dl=F L/YA dl-(100x4.5)/4.8x1011x 3.14 x (3 x10
+  aptnum-u08-q02-03 p34 Q: To what depth below the surface of sea should a rubber ball be taken s || Sol: Solution: Fractional Change in volume dv/v=0.1 %=0.001 B=dp/ dv/V
+  aptnum-u08-q03-04 p34 Q: Young's modulus of Aluminium is 70 x 109 Nm2 and that of copper is 120 || Sol: Solution: a) Y=Stress / Strain = 150 x 106 / 0.002 =7.5 x 1010 Nm
+  aptnum-u08-q04-05 p35 Q: A structural steel road has a radius of 10 mm and a length of 1.0 m .A || Sol: Solution: Area = 3.14 r2 Stress = F/A = 100000/3.14x10-4 =3.18x10
+  aptnum-u08-q05-06 p35 Q: The young's modulus of the material of a wire is Y .If the radius of t || Sol: Solution: Y stress = Y Δl/l= Yxl/l
+  aptnum-u08-q06-07 p35 Q: Two wire A and B of the same material have their lengths in the ratio  || Sol: Solution: dl1 = (F x 1) / ( Y x ( 3.14 x 22) ) ,dl2 = (F x 2) / (
+  aptnum-u08-q07-08 p35 Q: A steel wire has a radius of 10 mm and a length of 1 m. A 100 KN force || Sol: Solution: F/A=Y(Δl/l) Δl = 1.59 mm
+  aptnum-u08-q08-09 p35 Q: With in proportional limit , the stress versus strain graphs for wire  || Sol: Solution: Slope of the graph gives the young's modulus YA/YB =tan
+
+=== UNIT 09 Mechanical Properties of Fluids ===
+APT Kozhikode (pp.35-42): 19 solved Qs
+  apt-u09-q01 p35 [March 2025] Q: Three vessels A,B and C contain different amounts of liquid are shown  || Ans: Ans: Hydraustatic paradox
+  apt-u09-q02 p35 [March 2025] Q: (a) The pressure at depth below the surface of a liquid open to atmosp || Ans: Ans: a) Gauge pressure b) P = Pa + hρg P = (1.013 × 105) + (10 × 103 ×
+  apt-u09-q03 p35 [March 2025, March 2021] Q: Hydraulic lift and Hydraulic brakes are applications of a famous law.  || Ans: Ans: a) Pascal's law Statement: For a continuous incompressible fluid 
+  apt-u09-q04 p36 [NoTag] Q: The excess pressure inside a soap bubble in air is a) 0 b) S R c) 2S R || Ans: Ans: 4S R
+  apt-u09-q05 p36 [NoTag] Q: Explain the working of hydraulic lift. ( MARCH 2024) || Ans: Ans: The pressure on smaller piston = F1 A1 This pressure is transmitt
+  apt-u09-q06 p36 [NoTag] Q: (a) What is strreamline flow? (b) State Bernoulli's principle. (c) Wha || Ans: Ans: (a) The flow of fluid is said to be steady, if at any given point
+  apt-u09-q07 p36 [March 2023] Q: (a) A drop of liquid under no external force is always spherical in sh || Ans: Ans: (a)Due to surface tension, liquid appers spherical in shape becau
+  apt-u09-q08 p37 [March 2023] Q: (a)When a water flowing in a broader pipe enters in to a narrow pipe,  || Ans: Ans: (a)Yes. When a water flowing in a broader pipe enters in to a nar
+  apt-u09-q09 p37 [March 2023] Q: Due to capillary action, water will rise inside ta glass tube. a) The  || Ans: Ans: (a) (i) Acute (For pure water and glass(with out grease), angle o
+  apt-u09-q10 p38 [NoTag] Q: The excess pressure inside a liquid drop is_______________ (IMROVEMENT || Ans: Ans: 2S R
+  apt-u09-q11 p38 [NoTag] Q: State Bernoulli's principle. (IMROVEMENT 2023) || Ans: Ans: Bernoulli's principle states that, as we move along a streamline,
+  apt-u09-q12 p38 [NoTag] Q: When a narrow tube is dipped in water, water rises in the tube to a he || Ans: Ans:(a) Capillary rise/ Capillarity (b) Consider a vertical capillary 
+  apt-u09-q13 p39 [NoTag] Q: When temperature of a liquid increases, its surface tension___________ || Ans: Ans: decreases
+  apt-u09-q14 p39 [NoTag] Q: a) State Pascal's Law. b) The schematic diagram of a hydraulic lift is || Ans: Ans: (a) For a continuous incompressible fluid in equilibrium, the pre
+  apt-u09-q15 p39 [NoTag] Q: A solid sphere of radius r and density ρ is falling through a viscous  || Ans: Ans: (a) i) gravitational force mg = Vρg acting downwards ii) Buoyant 
+  apt-u09-q16 p40 [Improvement 2022, March 2021] Q: The flow of an ideal fluid in a pipe of varying area of cross section  || Ans: Ans: (a) Statement: Bernoulli's principle states that, as we move alon
+  apt-u09-q17 p41 [Improvement 2022] Q: Principle of Hydraulic lift is ____________ || Ans: Ans: Pascal's law
+  apt-u09-q18 p41 [NoTag] Q: Define angle of contact? || Ans: Ans: Angle of contact (θ) is the angle between tangent to the liquid s
+  apt-u09-q19 p41 [Improvement 2022] Q: Derive the expression for capillary height. || Ans: Ans: Consider a vertical capillary tube of circular cross section(radi
+HSPTA Malappuram (pp.122-138): 72 Qs
+  hspta-u09-001 p122 (One) Q: The hydraulic lift is based on which of the following a) Bernoulli's p || Ans: Ans: Pascal's Law
+  hspta-u09-002 p122 (One) Q: Pick the odd one out from the following a) Atomiser b) Hydraulic Lift  || Ans: Ans: Hydraulic Lift
+  hspta-u09-003 p122 (One) Q: SI Unit of pressure is.... || Ans: Ans: N/m2 or Pascal.
+  hspta-u09-004 p122 (One) Q: Dimensional formula of pressure is...... || Ans: Ans: ML-1T-2
+  hspta-u09-005 p122 (One) Q: Pressure is a.... quantity? || Ans: Ans. Scalar (Tensor)
+  hspta-u09-006 p122 (One) Q: Pascal's law is applicable to...... || Ans: Ans. Continuous liquid at rest.
+  hspta-u09-007 p122 (One) Q: Hydraulic lift is based on....... || Ans: Ans: Pascal's law.
+  hspta-u09-008 p122 (One) Q: Equation of continuity is in accordance with........ || Ans: Ans: Law of conservation of mass.
+  hspta-u09-009 p122 (One) Q: Bernoulli's theorem is in accordance with...... || Ans: Ans: Law of conservation of energy.
+  hspta-u09-010 p122 (One) Q: Bernoulli's theorem is applicable to...... || Ans: Ans: Stream line flow.
+  hspta-u09-011 p122 (One) Q: Velocity of efflux is based on...... || Ans: Ans: Bernoulli's theorem.
+  hspta-u09-012 p123 (One) Q: Spinning of balls(Swing) can be explained using....... || Ans: Ans: Bernoulli's theorem
+  hspta-u09-013 p123 (One) Q: _____ gives an idea about the pressure in a static fluid. a) Newtons L || Ans: Ans: Pascal's law.
+  hspta-u09-014 p123 (One) Q: All fluids exert....... a) pressure in the direction of flow only b) p || Ans: Ans: equal pressure in all directions
+  hspta-u09-015 p123 (One) Q: The aircraft fly based on which principle _________ a) Newton's third  || Ans: Ans : Bernoulli's principle
+  hspta-u09-016 p123 (One) Q: Bernoulli's equation is applicable only for _______ a) Irrotational fl || Ans: Ans: Inviscid, incompressible flow
+  hspta-u09-017 p123 (One) Q: Bernoulli's principle is derived from which of the following? a) Conse || Ans: Ans : Conservation of energy
+  hspta-u09-018 p123 (One) Q: The SI unit of hydro-static pressure is : || Ans: Ans: Pascal(Pa)
+  hspta-u09-019 p123 (One) Q: Fill in the blanks. a) Venturimeter : Bernoulli's theorem b) Hydraulic || Ans: Ans: Pascal's law.
+  hspta-u09-020 p124 (One) Q: Normal force acting on a surface is called..... || Ans: Ans: Thrust.
+  hspta-u09-021 p124 (One) Q: The device used to measure atmospheric pressure is..... || Ans: Ans: Barometer
+  hspta-u09-022 p124 (One) Q: Liquids are preferred in hydraulic lifts than gases. Why ? || Ans: Ans: Gases are compressible than liquids.
+  hspta-u09-023 p124 (One) Q: Is Bernoulli's Theorem valid for viscous liquids? c) || Ans: Ans: No
+  hspta-u09-024 p124 (One) Q: 1 atm=................................Pa || Ans: Ans: 1.013×10 5
+  hspta-u09-025 p124 (One) Q: Viscosity of gases..........................with temperature, whereas  || Ans: Ans: increases / decreases.
+  ... (+47 more in unit09.json)
+APT Numerical Q&A (pp.36-41): 19 Qs
+  aptnum-u09-q09-01 p36 Q: Figure shows the strain tress curve for a material. What is the young' || Sol: Solution: slope 7.5 x10 10N/m-2
+  aptnum-u09-q10-02 p36 Q: A steel wire of length 1.5 m and diameter 25 cm is loaded with a force || Sol: Solution: Stress = F/A Tensile stress 1.99 x 107 Nm-2 Δl/l = 10-4
+  aptnum-u09-q11-03 p36 Q: A metal cube of side 10 cm is subjected to a shear stress 10 4 N/m2. C || Sol: Solution: G = Fl /Ax = 0.2 x 107 Nm-2 9 MECHANICAL PROPERTIES OF 
+  aptnum-u09-q01-04 p36 Q: .An elephant of weight 25,600N stands on its four feet. Find the press || Sol: Solution: Force = 25,600 N Area of 1 foot = 250 cm² Area of 4 fee
+  aptnum-u09-q02-05 p37 Q: The gauge pressure at the bottom of a water tank is 2.7kPa. Find the h || Sol: Solution: Given: Gauge pressure Pgauge = 2. 7 kPa = 2700 Pa ρwate
+  aptnum-u09-q03-06 p37 Q: A hydraulic lift is used to lift a car of mass 3000 kg. The area of th || Sol: Solution: Given: m= 3000 kg A= 425 cm2= 425× 10-4 m2 Force on the
+  aptnum-u09-q04-07 p37 Q: What is the pressure on a scuba diver at a depth of 30 m. || Sol: Solution: P= Pa+ ρgh = 1. 01× 105+ 1000× 9. 8× 30 = 1. 01× 105+ 2
+  aptnum-u09-q05-08 p37 Q: At a depth of 1000 m in an ocean (a) what is the absolute pressure? (b || Sol: Solution: Here h= 1000 m and ρ= 1. 03× 103 kg/m3 (a) absolute pre
+  aptnum-u09-q06-09 p38 Q: The terminal velocity of a copper ball of radius 2.0 mm falling throug || Sol: Solution: Vt= 2a2(ρ-σ)g 9η η= 2a2(ρ-σ)g 9Vt η= 2× (2× 10-3)2× (8.
+  aptnum-u09-q07-10 p38 Q: The diameter of ball A is half that of ball B. What will be the ratio  || Sol: Solution: Vt= 2a2(ρ-σ)g 9η The terminal velocity is directly prop
+  aptnum-u09-q08-11 p39 Q: In a test experiment on a model aeroplane in a wind tunnel, the flow s || Sol: Solution: By Bernoulli's theorem P1+ 1 2ρv1 2= P2+ 1 2ρv2 2 Since
+  aptnum-u09-q09-12 p39 Q: A garden hose having an internal diameter of 2 cm is connected to a la || Sol: 
+  aptnum-u09-q10-13 p39 Q: . What is the excess pressure inside a bubble of soap solution of radi || Sol: Solution: (i) For soap bubble, excess of pressure = 4S R = 4× 2. 
+  aptnum-u09-q11-14 p40 Q: . Calculate the excess pressure inside an air bubble of radius 1 mm fo || Sol: 
+  aptnum-u09-q12-15 p40 Q: Find the capillary rise when a capillary tube of radius 0.05 cm is dip || Sol: 
+  aptnum-u09-q13-16 p40 Q: Calculate the work done in breaking a water drop of radius 1 mm to 100 || Sol: Solution: Work done = S× increase in area Volume of the big drop 
+  aptnum-u09-q14-17 p41 Q: . A wire ring of internal radius 3 cm and external radius 3.2 cm is re || Sol: 
+  aptnum-u09-q15-18 p41 Q: . A metal plate of 5 cm x 5 cm rests on a layer of castor oil 1 mm thi || Sol: 
+  aptnum-u09-q16-19 p41 Q: A U-tube contains water and methylated spirit separated by mercury. Th || Sol: 
+

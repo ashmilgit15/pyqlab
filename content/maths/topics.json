@@ -1,0 +1,776 @@
+[
+  {
+    "id": "m01-t01",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Roster and set-builder representations",
+    "scope": "Converting between roster (tabular) form and set-builder form for number sets and conditions."
+  },
+  {
+    "id": "m01-t02",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Empty, finite, infinite, and equal sets",
+    "scope": "Identifying null sets, finite vs infinite sets, singleton sets, and equality of sets."
+  },
+  {
+    "id": "m01-t03",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Subsets, proper subsets, and intervals of R",
+    "scope": "Subset relations, proper subsets, listing all subsets, and open/closed/semi-open intervals on R."
+  },
+  {
+    "id": "m01-t04",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Power set and number of subsets",
+    "scope": "Constructing power set P(A), cardinality 2^n of P(A), and nested power sets."
+  },
+  {
+    "id": "m01-t05",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Universal set and Venn diagrams",
+    "scope": "Interpreting and sketching Venn diagrams for unions, intersections, differences, and complements."
+  },
+  {
+    "id": "m01-t06",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Union and intersection of sets",
+    "scope": "Computing A ∪ B and A ∩ B, disjoint sets, and basic union/intersection identities."
+  },
+  {
+    "id": "m01-t07",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Difference of sets and symmetric difference",
+    "scope": "Computing A - B, B - A, symmetric difference, and verifying difference identities."
+  },
+  {
+    "id": "m01-t08",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Complement of a set and De Morgan's laws",
+    "scope": "Finding A' relative to universal set U, complement properties (A ∪ A', A ∩ A'), and verifying De Morgan's laws."
+  },
+  {
+    "id": "m01-t09",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Cardinality and practical set problems",
+    "scope": "Using n(A ∪ B) = n(A) + n(B) - n(A ∩ B) and three-set counting word problems."
+  },
+  {
+    "id": "m01-t10",
+    "chapter": 1,
+    "chapterTitle": "SETS",
+    "text": "Algebraic laws of set operations",
+    "scope": "Verifying distributive, associative, and absorption identities such as L - (M ∪ N) = (L - M) ∩ (L - N)."
+  },
+
+  {
+    "id": "m02-t01",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Ordered pairs and Cartesian product",
+    "scope": "Equality of ordered pairs and computing A × B, A × (B ∪ C), and A × A × A."
+  },
+  {
+    "id": "m02-t02",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Relations: domain, codomain, and range",
+    "scope": "Defining relations on sets and finding their domain, codomain, and range."
+  },
+  {
+    "id": "m02-t03",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Number of relations and representations",
+    "scope": "Counting total relations 2^(mn) from A to B and writing relations in roster/set-builder/arrow forms."
+  },
+  {
+    "id": "m02-t04",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Identifying functions from relations",
+    "scope": "Checking whether a given relation or arrow diagram/graph is a function (unique image condition)."
+  },
+  {
+    "id": "m02-t05",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Domain and range of real functions",
+    "scope": "Finding domain and range of polynomial, rational, radical, and reciprocal real functions."
+  },
+  {
+    "id": "m02-t06",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Constant, identity, and polynomial functions",
+    "scope": "Properties, evaluation, and graphs of constant, identity, linear, and quadratic functions."
+  },
+  {
+    "id": "m02-t07",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Modulus, signum, and greatest integer functions",
+    "scope": "Graphs, domain, range, and evaluation of |x|, |x - a|, sgn(x), and [x]."
+  },
+  {
+    "id": "m02-t08",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Piecewise functions and graph reading",
+    "scope": "Evaluating piecewise-defined functions and reading domain, range, or function formula from graphs."
+  },
+  {
+    "id": "m02-t09",
+    "chapter": 2,
+    "chapterTitle": "RELATIONS AND FUNCTIONS",
+    "text": "Algebra of real functions",
+    "scope": "Computing f + g, f - g, fg, f/g and their domains."
+  },
+
+  {
+    "id": "m03-t01",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Degree/radian measure and arc length",
+    "scope": "Converting between degrees and radians and applying l = rθ."
+  },
+  {
+    "id": "m03-t02",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Trigonometric ratios in quadrants",
+    "scope": "Signs of trigonometric functions by quadrant and finding remaining ratios given one ratio and quadrant."
+  },
+  {
+    "id": "m03-t03",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Domain, range, and graphs of trig functions",
+    "scope": "Domain, range, periodicity, and sketching graphs of sin, cos, tan, and scaled variants like sin 2x."
+  },
+  {
+    "id": "m03-t04",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Allied and negative angle reductions",
+    "scope": "Evaluating trigonometric functions of nπ/2 ± x, -x, and large angles."
+  },
+  {
+    "id": "m03-t05",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Compound angle identities",
+    "scope": "Applying sin(x ± y), cos(x ± y), tan(x ± y), and cot(x ± y) to evaluate angles such as 15° and 75°."
+  },
+  {
+    "id": "m03-t06",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Double and triple angle identities",
+    "scope": "Using sin 2x, cos 2x, tan 2x, sin 3x, cos 3x, and tan 3x identities."
+  },
+  {
+    "id": "m03-t07",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Half-angle and sub-multiple identities",
+    "scope": "Finding sin(x/2), cos(x/2), tan(x/2) and simplifying expressions using half-angle formulas."
+  },
+  {
+    "id": "m03-t08",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Sum-to-product and product-to-sum rules",
+    "scope": "Factoring sums/differences of sines and cosines and converting products to sums."
+  },
+  {
+    "id": "m03-t09",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Trigonometric identities and proofs",
+    "scope": "Proving algebraic-trigonometric identities and conditional identities such as x + y = π/4."
+  },
+  {
+    "id": "m03-t10",
+    "chapter": 3,
+    "chapterTitle": "TRIGONOMETRIC FUNCTIONS",
+    "text": "Trigonometric equations",
+    "scope": "Finding principal and general solutions of trigonometric equations."
+  },
+
+  {
+    "id": "m04-t01",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Integral powers of i",
+    "scope": "Simplifying i^n, negative powers of i, and sums of consecutive powers of i."
+  },
+  {
+    "id": "m04-t02",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Algebra and standard a + ib form",
+    "scope": "Addition, subtraction, multiplication, division, and expressing expressions in a + ib form."
+  },
+  {
+    "id": "m04-t03",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Equality and real/imaginary parts",
+    "scope": "Equating real and imaginary parts to solve for unknown real parameters x and y."
+  },
+  {
+    "id": "m04-t04",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Conjugate of a complex number",
+    "scope": "Computing z̄ and proving identities using conjugate properties."
+  },
+  {
+    "id": "m04-t05",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Modulus and multiplicative inverse",
+    "scope": "Computing |z|, proving modulus identities, and finding z^(-1) = z̄ / |z|^2."
+  },
+  {
+    "id": "m04-t06",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Argand plane and geometric representation",
+    "scope": "Plotting complex numbers as points/quadrants in the Argand plane."
+  },
+  {
+    "id": "m04-t07",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Polar representation and argument",
+    "scope": "Finding modulus r, principal argument θ, and polar form r(cos θ + i sin θ)."
+  },
+  {
+    "id": "m04-t08",
+    "chapter": 4,
+    "chapterTitle": "COMPLEX NUMBERS AND QUADRATIC EQUATIONS",
+    "text": "Quadratic equations with complex roots",
+    "scope": "Solving ax^2 + bx + c = 0 when discriminant b^2 - 4ac < 0."
+  },
+
+  {
+    "id": "m05-t01",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Linear inequalities in one variable",
+    "scope": "Solving ax + b < cx + d using order-preserving and sign-flipping operations."
+  },
+  {
+    "id": "m05-t02",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Fractional and bracketed linear inequalities",
+    "scope": "Clearing denominators and simplifying multi-term fractional linear inequalities."
+  },
+  {
+    "id": "m05-t03",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Double and simultaneous 1D inequalities",
+    "scope": "Solving compound inequalities a <= px + q <= b and pairs of 1D inequalities."
+  },
+  {
+    "id": "m05-t04",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Number line and interval representation",
+    "scope": "Expressing solution sets in interval notation and plotting them on the real number line."
+  },
+  {
+    "id": "m05-t05",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Integer and natural number solutions",
+    "scope": "Listing integer, natural, or greatest-integer values satisfying an inequality."
+  },
+  {
+    "id": "m05-t06",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Word problems on linear inequalities",
+    "scope": "Translating marks, age, temperature, and consecutive-integer constraints into inequalities."
+  },
+  {
+    "id": "m05-t07",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "Graphical solution in two variables",
+    "scope": "Shading the half-plane for a single linear inequality ax + by <= c."
+  },
+  {
+    "id": "m05-t08",
+    "chapter": 5,
+    "chapterTitle": "LINEAR INEQUALITIES",
+    "text": "System of linear inequalities in 2D",
+    "scope": "Finding the common feasible region of two or more linear inequalities graphically."
+  },
+
+  {
+    "id": "m06-t01",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Fundamental principle of counting",
+    "scope": "Multiplication and addition counting rules for multistage choices."
+  },
+  {
+    "id": "m06-t02",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Factorial notation and identities",
+    "scope": "Evaluating n! expressions and solving factorial equations."
+  },
+  {
+    "id": "m06-t03",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Permutations nPr and solving for n, r",
+    "scope": "Using nPr = n!/(n-r)!, solving ratio equations like nP4 / n-1P4, and relating nPr with nCr."
+  },
+  {
+    "id": "m06-t04",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Number and digit formation problems",
+    "scope": "Counting k-digit numbers (even/odd/divisible, with or without repetition, zero restrictions)."
+  },
+  {
+    "id": "m06-t05",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Word arrangements with repetitions/rules",
+    "scope": "Permutations of letters with repeated letters (e.g. MISSISSIPPI, ATTITUDE) and vowel/consonant constraints."
+  },
+  {
+    "id": "m06-t06",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Combinations nCr and basic properties",
+    "scope": "Applying nCr = nC(n-r) and nCa = nCb => a = b or a + b = n."
+  },
+  {
+    "id": "m06-t07",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Pascal's identity and nCr ratios",
+    "scope": "Using nCr + nC(r-1) = (n+1)Cr and solving combination ratio equations."
+  },
+  {
+    "id": "m06-t08",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Selection problems with constraints",
+    "scope": "Choosing committees, teams, playing cards, or balls with at-least / at-most conditions."
+  },
+  {
+    "id": "m06-t09",
+    "chapter": 6,
+    "chapterTitle": "PERMUTATIONS AND COMBINATIONS",
+    "text": "Geometric counting problems",
+    "scope": "Counting chords, triangles, polygons' diagonals, and intersection lines from points."
+  },
+
+  {
+    "id": "m07-t01",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Binomial expansion for positive integer n",
+    "scope": "Expanding (a + b)^n and (a - b)^n using Pascal's triangle or nCr coefficients."
+  },
+  {
+    "id": "m07-t02",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Number of terms and coefficient sums",
+    "scope": "Finding total terms in (a + b)^n, (a + b)^n ± (a - b)^n, and sum of binomial coefficients."
+  },
+  {
+    "id": "m07-t03",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Numerical powers and approximations",
+    "scope": "Evaluating powers like (99)^5, (101)^4, or comparing (1.01)^1000000 using binomial expansion."
+  },
+  {
+    "id": "m07-t04",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "General term T_(r+1)",
+    "scope": "Writing and manipulating the (r + 1)-th term nCr a^(n-r) b^r."
+  },
+  {
+    "id": "m07-t05",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Coefficient of x^k and specific terms",
+    "scope": "Finding a requested term or coefficient of a given power x^k in an expansion."
+  },
+  {
+    "id": "m07-t06",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Term independent of x",
+    "scope": "Determining the constant term (power of x equal to 0) in binomial expansions."
+  },
+  {
+    "id": "m07-t07",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Middle term(s) of an expansion",
+    "scope": "Finding the single middle term (n even) or two middle terms (n odd)."
+  },
+  {
+    "id": "m07-t08",
+    "chapter": 7,
+    "chapterTitle": "BINOMIAL THEOREM",
+    "text": "Divisibility proofs via binomial theorem",
+    "scope": "Proving divisibility statements such as 9^(n+1) - 8n - 9 divisible by 64."
+  },
+
+  {
+    "id": "m08-t01",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Sequences and recurrence relations",
+    "scope": "Finding terms from an explicit nth-term formula or recursive definition."
+  },
+  {
+    "id": "m08-t02",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Arithmetic Progression (A.P.): nth term",
+    "scope": "Using a_n = a + (n - 1)d, finding common difference, and linear relations in A.P."
+  },
+  {
+    "id": "m08-t03",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Sum of A.P. and arithmetic means",
+    "scope": "Using S_n = n/2 [2a + (n-1)d], inserting k arithmetic means, and solving A.P. sum identities."
+  },
+  {
+    "id": "m08-t04",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Geometric Progression (G.P.): nth term",
+    "scope": "Using a_n = a r^(n-1), finding unknown middle terms in G.P., and common ratio."
+  },
+  {
+    "id": "m08-t05",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Sum of G.P. and geometric means",
+    "scope": "Using S_n = a(r^n - 1)/(r - 1), finding number of terms n, and inserting geometric means."
+  },
+  {
+    "id": "m08-t06",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Special G.P. repdigit series",
+    "scope": "Summing series of the form 7 + 77 + 777 + ... or 0.6 + 0.66 + 0.666 + ... to n terms."
+  },
+  {
+    "id": "m08-t07",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "A.M. and G.M. relationship",
+    "scope": "Proving A.M. >= G.M. and finding numbers given their arithmetic and geometric means."
+  },
+  {
+    "id": "m08-t08",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Infinite G.P. and recurring series",
+    "scope": "Using S_∞ = a / (1 - r) for |r| < 1."
+  },
+  {
+    "id": "m08-t09",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Sum of special series (Σk, Σk^2, Σk^3)",
+    "scope": "Finding S_n of series whose nth term is polynomial in n or by method of differences."
+  },
+  {
+    "id": "m08-t10",
+    "chapter": 8,
+    "chapterTitle": "SEQUENCES AND SERIES",
+    "text": "Applications of A.P. and G.P.",
+    "scope": "Word problems involving growth, bouncing balls, interest, and combined A.P./G.P. conditions."
+  },
+
+  {
+    "id": "m09-t01",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Slope, inclination, and collinearity",
+    "scope": "Computing m = tan θ = (y2 - y1)/(x2 - x1) and testing collinearity of three points."
+  },
+  {
+    "id": "m09-t02",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Parallel/perpendicular lines and angles",
+    "scope": "Conditions m1 = m2 and m1 m2 = -1, and angle between two lines via tan θ."
+  },
+  {
+    "id": "m09-t03",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Point-slope and two-point forms",
+    "scope": "Writing line equations given a point and slope, two points, or perpendicular bisector."
+  },
+  {
+    "id": "m09-t04",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Slope-intercept and intercept forms",
+    "scope": "Using y = mx + c and x/a + y/b = 1, including intercept sum/product problems."
+  },
+  {
+    "id": "m09-t05",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Normal form and general linear equation",
+    "scope": "Normal form x cos ω + y sin ω = p and properties of Ax + By + C = 0."
+  },
+  {
+    "id": "m09-t06",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Reducing general equation to standard forms",
+    "scope": "Converting Ax + By + C = 0 into slope-intercept, intercept, and normal forms."
+  },
+  {
+    "id": "m09-t07",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Foot of perpendicular and image of a point",
+    "scope": "Finding the projection (foot of perpendicular) and reflection of a point across a line."
+  },
+  {
+    "id": "m09-t08",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Distance of a point from a line",
+    "scope": "Applying d = |Ax1 + By1 + C| / sqrt(A^2 + B^2)."
+  },
+  {
+    "id": "m09-t09",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Distance between two parallel lines",
+    "scope": "Equalizing coefficients and applying d = |C1 - C2| / sqrt(A^2 + B^2)."
+  },
+  {
+    "id": "m09-t10",
+    "chapter": 9,
+    "chapterTitle": "STRAIGHT LINES",
+    "text": "Triangle lines, medians, altitudes, concurrency",
+    "scope": "Finding equations of altitudes, medians, right-angled triangle checks, and concurrent lines."
+  },
+
+  {
+    "id": "m10-t01",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Circle: centre, radius, and standard form",
+    "scope": "Finding centre and radius by completing the square, and writing (x - h)^2 + (y - k)^2 = r^2."
+  },
+  {
+    "id": "m10-t02",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Circle through points or tangent conditions",
+    "scope": "Finding circle equations passing through given points or with centre on a line / touching axes."
+  },
+  {
+    "id": "m10-t03",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Parabola: focus, directrix, latus rectum",
+    "scope": "Extracting focus, axis, directrix, and latus rectum length from y^2 = ±4ax and x^2 = ±4ay."
+  },
+  {
+    "id": "m10-t04",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Equation of parabola from conditions",
+    "scope": "Constructing parabola equation from focus, directrix, vertex, or passing point."
+  },
+  {
+    "id": "m10-t05",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Ellipse: foci, vertices, eccentricity",
+    "scope": "Finding major/minor axes, foci, vertices, eccentricity e, and latus rectum from standard ellipse."
+  },
+  {
+    "id": "m10-t06",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Equation of ellipse from conditions",
+    "scope": "Determining ellipse equation from vertices, foci, axes lengths, eccentricity, or passing points."
+  },
+  {
+    "id": "m10-t07",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Hyperbola: foci, vertices, eccentricity",
+    "scope": "Finding transverse/conjugate axes, foci, vertices, e, and latus rectum from standard hyperbola."
+  },
+  {
+    "id": "m10-t08",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Equation of hyperbola from conditions",
+    "scope": "Determining hyperbola equation from foci, vertices, eccentricity, or latus rectum."
+  },
+  {
+    "id": "m10-t09",
+    "chapter": 10,
+    "chapterTitle": "CONIC SECTIONS",
+    "text": "Focal property and conic applications",
+    "scope": "Using PS + PS' = 2a, |PS - PS'| = 2a, parabolic reflectors/bridges, and labelled conic figures."
+  },
+
+  {
+    "id": "m11-t01",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Coordinate axes, planes, and octants",
+    "scope": "Identifying which octant a point (x, y, z) belongs to and sign conventions of the eight octants."
+  },
+  {
+    "id": "m11-t02",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Points on coordinate axes and planes",
+    "scope": "Characterizing points on X/Y/Z axes and XY/YZ/XZ planes (zero-coordinate rules)."
+  },
+  {
+    "id": "m11-t03",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Distance between two points in 3D",
+    "scope": "Applying sqrt((x2 - x1)^2 + (y2 - y1)^2 + (z2 - z1)^2)."
+  },
+  {
+    "id": "m11-t04",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Collinearity and 3D triangle classification",
+    "scope": "Verifying collinear points, isosceles/right-angled triangles, and parallelograms in 3D."
+  },
+  {
+    "id": "m11-t05",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Equidistant points and 3D locus",
+    "scope": "Finding locus equations or points equidistant from two given points in space."
+  },
+  {
+    "id": "m11-t06",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Section formula in 3D space",
+    "scope": "Finding coordinates of internal/external division in ratio m : n and trisection points."
+  },
+  {
+    "id": "m11-t07",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Ratio of division by coordinate planes",
+    "scope": "Finding the ratio in which XY, YZ, or XZ plane divides a segment and the intersection point."
+  },
+  {
+    "id": "m11-t08",
+    "chapter": 11,
+    "chapterTitle": "THREE DIMENSIONAL GEOMETRY",
+    "text": "Centroid of a triangle in 3D",
+    "scope": "Using ((x1+x2+x3)/3, (y1+y2+y3)/3, (z1+z2+z3)/3) to find centroid or unknown vertex coordinates."
+  },
+
+  {
+    "id": "m12-t01",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Left-hand, right-hand, and direct limits",
+    "scope": "Evaluating polynomial limits by substitution and computing LHL/RHL from formulas or graphs."
+  },
+  {
+    "id": "m12-t02",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Existence of limit for piecewise functions",
+    "scope": "Testing LHL = RHL at boundary points for piecewise and |x|/x functions."
+  },
+  {
+    "id": "m12-t03",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Algebraic limits: factoring & rationalizing",
+    "scope": "Resolving 0/0 indeterminate forms of rational and radical expressions."
+  },
+  {
+    "id": "m12-t04",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Standard limit (x^n - a^n) / (x - a)",
+    "scope": "Applying lim_{x->a} (x^n - a^n)/(x - a) = n a^(n-1) and solving for n."
+  },
+  {
+    "id": "m12-t05",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Trigonometric limits using sin x / x",
+    "scope": "Evaluating limits using lim_{x->0} (sin x)/x = 1, (tan x)/x = 1, and (1 - cos x)/x."
+  },
+  {
+    "id": "m12-t06",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Limits at infinity and exponential limits",
+    "scope": "Evaluating limits of rational functions as x -> ∞ and standard exponential/log limits."
+  },
+  {
+    "id": "m12-t07",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "First-principle derivatives: algebraic",
+    "scope": "Computing f'(x) = lim_{h->0} (f(x+h) - f(x))/h for polynomials, 1/x, and sqrt(x)."
+  },
+  {
+    "id": "m12-t08",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "First-principle derivatives: trigonometric",
+    "scope": "Deriving derivatives of sin x, cos x, tan x, sec x, cosec x, and cot x from first principles."
+  },
+  {
+    "id": "m12-t09",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Product and quotient rules of differentiation",
+    "scope": "Differentiating products and quotients of algebraic and trigonometric functions."
+  },
+  {
+    "id": "m12-t10",
+    "chapter": 12,
+    "chapterTitle": "LIMITS AND DERIVATIVES",
+    "text": "Derivatives of polynomials and values at a point",
+    "scope": "Using power rule, linearity, and evaluating f'(a) such as 1 + x + x^2 + ... + x^50 at x = 1."
+  }
+]

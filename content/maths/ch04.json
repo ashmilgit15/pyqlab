@@ -1,0 +1,540 @@
+{
+  "number": 4,
+  "title": "Complex Numbers and Quadratic Equations",
+  "blurb": "Integral powers of i, standard a + ib form, conjugates, modulus and multiplicative inverse, and Argand plane representation — 35 active board questions from 2009 to 2026.",
+  "questions": [
+    {
+      "id": "m04-q001",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m04-t06"],
+      "question": "<p>If $z = -1 + i\\sqrt{2}$ is a complex number in the second quadrant, then the quadrant in which $\\frac{1}{z}$ lies is ……….</p>",
+      "steps": [
+        "Rationalise the denominator of $\\frac{1}{z}$: $\\frac{1}{z} = \\frac{1}{-1 + i\\sqrt{2}} \\times \\frac{-1 - i\\sqrt{2}}{-1 - i\\sqrt{2}} = \\frac{-1 - i\\sqrt{2}}{(-1)^2 + (\\sqrt{2})^2}$.",
+        "Simplify: $\\frac{1}{z} = \\frac{-1 - i\\sqrt{2}}{3} = -\\frac{1}{3} - i\\frac{\\sqrt{2}}{3}$.",
+        "Since both the real part ($-\\frac{1}{3} < 0$) and imaginary part ($-\\frac{\\sqrt{2}}{3} < 0$) are negative, $\\frac{1}{z}$ lies in the third quadrant."
+      ],
+      "finalAnswer": "<p>Third quadrant</p>",
+      "boardTip": "Since $\\frac{1}{z} = \\frac{\\overline{z}}{|z|^2}$ and $|z|^2 > 0$, $\\frac{1}{z}$ always lies in the same quadrant as the conjugate $\\overline{z}$ (reflection across the real axis).",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2026, "number": 1, "part": "a", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q002",
+      "marks": "2",
+      "examTags": ["March 2026"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>If $z = \\frac{1 + i}{1 - i}$, find $|z|$.</p>",
+      "steps": [
+        "Using the modulus quotient property $\\left|\\frac{z_1}{z_2}\\right| = \\frac{|z_1|}{|z_2|}$, we get $|z| = \\frac{|1 + i|}{|1 - i|}$.",
+        "Compute $|1 + i| = \\sqrt{1^2 + 1^2} = \\sqrt{2}$ and $|1 - i| = \\sqrt{1^2 + (-1)^2} = \\sqrt{2}$, so $|z| = \\frac{\\sqrt{2}}{\\sqrt{2}} = 1$."
+      ],
+      "finalAnswer": "<p>$|z| = 1$</p>",
+      "boardTip": "Alternatively simplify $z = \\frac{1+i}{1-i} = i$ first, then $|i| = 1$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2026, "number": 1, "part": "b-i", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q003",
+      "marks": "1",
+      "examTags": ["March 2026"],
+      "topicIds": ["m04-t06"],
+      "question": "<p>If $z = \\frac{1 + i}{1 - i}$, mark the complex number in the Argand plane.</p>",
+      "steps": [
+        "Express $z$ in $a + ib$ form: $z = \\frac{1 + i}{1 - i} \\times \\frac{1 + i}{1 + i} = \\frac{1 + 2i + i^2}{1 - i^2} = \\frac{2i}{2} = i = 0 + 1i$.",
+        "In the Argand plane, $0 + 1i$ corresponds to the point $(0, 1)$, located $1$ unit above the origin on the positive imaginary ($y$-) axis."
+      ],
+      "finalAnswer": "<p>Plot the point $(0, 1)$ on the positive imaginary axis in the Argand plane ($z = i$).</p>",
+      "boardTip": "Always simplify a quotient to $a + ib$ first, then plot the ordered pair $(a, b)$ with real part on the horizontal axis and imaginary part on the vertical axis.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2026, "number": 1, "part": "b-ii", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q004",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>Find the multiplicative inverse of the complex number $z = 3 - 4i$.</p>",
+      "steps": [
+        "For $z = 3 - 4i$, the conjugate is $\\overline{z} = 3 + 4i$ and $|z|^2 = 3^2 + (-4)^2 = 9 + 16 = 25$.",
+        "Use $z^{-1} = \\frac{\\overline{z}}{|z|^2} = \\frac{3 + 4i}{25} = \\frac{3}{25} + i\\frac{4}{25}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{25} + i\\frac{4}{25}$</p>",
+      "boardTip": "Quick check: $(3 - 4i)\\left(\\frac{3 + 4i}{25}\\right) = \\frac{9 + 16}{25} = 1$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2025, "number": 2, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q005",
+      "marks": "2",
+      "examTags": ["March 2025"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express the complex number $\\frac{1 + i}{1 - i}$ in $x + iy$ form.</p>",
+      "steps": [
+        "Multiply numerator and denominator by the conjugate $1 + i$: $\\frac{1 + i}{1 - i} \\times \\frac{1 + i}{1 + i} = \\frac{(1 + i)^2}{1 - i^2}$.",
+        "Since $i^2 = -1$, simplify: $\\frac{1 + 2i - 1}{1 - (-1)} = \\frac{2i}{2} = i = 0 + i(1)$."
+      ],
+      "finalAnswer": "<p>$0 + i$ (or $i$)</p>",
+      "boardTip": "Memorising $\\frac{1+i}{1-i} = i$ and $\\frac{1-i}{1+i} = -i$ helps verify your algebra in seconds, while showing the conjugate step earns full 2 marks.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2025, "number": 3, "part": "", "page": 1, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q006",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express $(1 - i)^6$ in $x + iy$ form.</p>",
+      "steps": [
+        "Write $(1 - i)^6 = \\left[(1 - i)^2\\right]^3$.",
+        "Compute $(1 - i)^2 = 1 - 2i + i^2 = 1 - 2i - 1 = -2i$.",
+        "Cube the result: $(-2i)^3 = -8i^3 = -8(-i) = 8i = 0 + i8$."
+      ],
+      "finalAnswer": "<p>$0 + 8i$</p>",
+      "boardTip": "Squaring $1 - i$ first gives $-2i$ immediately and is much faster and less error-prone than a 7-term binomial expansion.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2024, "number": 4, "part": "", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q007",
+      "marks": "2",
+      "examTags": ["March 2024"],
+      "topicIds": ["m04-t06"],
+      "question": "<p>Find the coordinates that represent the complex number $\\frac{1 - i}{1 + i}$ in the Argand plane.</p>",
+      "steps": [
+        "Simplify $z = \\frac{1 - i}{1 + i} \\times \\frac{1 - i}{1 - i} = \\frac{(1 - i)^2}{1 - i^2} = \\frac{1 - 2i - 1}{2} = \\frac{-2i}{2} = -i$.",
+        "Write $-i = 0 + i(-1)$, so the coordinates in the Argand plane are $(0, -1)$."
+      ],
+      "finalAnswer": "<p>$(0, -1)$</p>",
+      "boardTip": "Answer with an ordered pair $(0, -1)$, not just $-i$, because the question asks for coordinates.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2024, "number": 5, "part": "", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q008",
+      "marks": "1",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>The value of $i + i^2 + i^3 = \\dots$</p>",
+      "steps": [
+        "Substitute $i^2 = -1$ and $i^3 = -i$.",
+        "Add: $i + (-1) + (-i) = -1$."
+      ],
+      "finalAnswer": "<p>$-1$</p>",
+      "boardTip": "Any four consecutive powers of $i$ sum to $0$ ($i + i^2 + i^3 + i^4 = 0$), so $i + i^2 + i^3 = -i^4 = -1$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2023, "number": 6, "part": "", "page": 1, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q009",
+      "marks": "3",
+      "examTags": ["Improvement 2023"],
+      "topicIds": ["m04-t04"],
+      "question": "<p>If $z_1 = 2 + i$ and $z_2 = 1 + i$, then express $\\frac{z_1 \\cdot z_2}{\\overline{z_2}}$ in $a + ib$ form.</p>",
+      "steps": [
+        "Compute the numerator: $z_1 z_2 = (2 + i)(1 + i) = 2 + 2i + i + i^2 = 2 + 3i - 1 = 1 + 3i$.",
+        "Take the conjugate of $z_2$: $\\overline{z_2} = 1 - i$.",
+        "Divide by multiplying by $1 + i$: $\\frac{1 + 3i}{1 - i} \\times \\frac{1 + i}{1 + i} = \\frac{1 + i + 3i + 3i^2}{1 - i^2} = \\frac{-2 + 4i}{2} = -1 + 2i$."
+      ],
+      "finalAnswer": "<p>$-1 + 2i$</p>",
+      "boardTip": "Notice the bar over $z_2$ in the denominator ($\\overline{z_2} = 1 - i$); do not accidentally divide by $z_2$ itself.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2023, "number": 7, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q010",
+      "marks": "1",
+      "examTags": ["March 2023"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>$i^{-35} = \\dots$</p>",
+      "steps": [
+        "Rewrite using a multiple of $4$ just above $35$: $i^{-35} = \\frac{1}{i^{35}} = \\frac{i}{i^{36}}$.",
+        "Since $i^{36} = (i^4)^9 = 1^9 = 1$, we obtain $i^{-35} = \\frac{i}{1} = i$."
+      ],
+      "finalAnswer": "<p>$i$</p>",
+      "boardTip": "Multiplying numerator and denominator by $i$ (or $i^{36} = 1$) turns negative powers of $i$ into positive ones immediately.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2023, "number": 8, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q011",
+      "marks": "3",
+      "examTags": ["March 2023"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>Find the multiplicative inverse and conjugate of $\\frac{1 + i}{1 - i}$.</p>",
+      "steps": [
+        "First simplify $z = \\frac{1 + i}{1 - i} = \\frac{(1 + i)^2}{1 - i^2} = \\frac{2i}{2} = i$.",
+        "The multiplicative inverse is $z^{-1} = \\frac{1}{i} = \\frac{-i}{-i^2} = -i$ (or $0 - i$).",
+        "The conjugate is $\\overline{z} = \\overline{i} = -i$."
+      ],
+      "finalAnswer": "<p>Multiplicative inverse $= -i$; Conjugate $= -i$</p>",
+      "boardTip": "Since $|z| = 1$, $z^{-1} = \\frac{\\overline{z}}{|z|^2} = \\overline{z}$; simplifying $\\frac{1+i}{1-i}$ to $i$ first saves lots of work.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2023, "number": 8, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q012",
+      "marks": "2",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>Consider the complex number $z = 1 + i$. Find the multiplicative inverse of $z$.</p>",
+      "steps": [
+        "Write $z^{-1} = \\frac{1}{1 + i}$ and multiply numerator and denominator by $1 - i$.",
+        "Simplify: $\\frac{1 - i}{(1 + i)(1 - i)} = \\frac{1 - i}{1 - i^2} = \\frac{1 - i}{2} = \\frac{1}{2} - i\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2} - i\\frac{1}{2}$</p>",
+      "boardTip": "Always split $\\frac{1-i}{2}$ into explicit real and imaginary parts $\\frac{1}{2} - \\frac{1}{2}i$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2022, "number": 9, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q013",
+      "marks": "1",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>The value of $i^4$ is ……….</p>",
+      "steps": [
+        "Recall $i^2 = -1$.",
+        "Square both sides: $i^4 = (i^2)^2 = (-1)^2 = 1$."
+      ],
+      "finalAnswer": "<p>$1$</p>",
+      "boardTip": "Base cycle of powers of $i$: $i^1 = i,\\ i^2 = -1,\\ i^3 = -i,\\ i^4 = 1$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2022, "number": 10, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q014",
+      "marks": "2",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>Express the complex number $i^{39}$ in $a + ib$ form.</p>",
+      "steps": [
+        "Divide $39$ by $4$: $39 = 4(9) + 3$, so $i^{39} = (i^4)^9 \\cdot i^3$.",
+        "Since $i^4 = 1$ and $i^3 = -i$, we get $i^{39} = 1^9 \\cdot (-i) = -i = 0 + i(-1)$."
+      ],
+      "finalAnswer": "<p>$0 - i$</p>",
+      "boardTip": "Write $0 - i$ (or $0 + i(-1)$) explicitly when the prompt asks for $a + ib$ form.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2022, "number": 10, "part": "b", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q015",
+      "marks": "1",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m04-t04"],
+      "question": "<p>Write the conjugate of the complex number $3 + 4i$.</p>",
+      "steps": [
+        "To form the conjugate $\\overline{z}$ of $z = a + ib$, change the sign of the imaginary part only.",
+        "Thus $\\overline{3 + 4i} = 3 - 4i$."
+      ],
+      "finalAnswer": "<p>$3 - 4i$</p>",
+      "boardTip": "Only the imaginary part flips sign; the real part stays $+3$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2022, "number": 10, "part": "c", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q016",
+      "marks": "2",
+      "examTags": ["Improvement 2022"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>Express the multiplicative inverse of the complex number $(1 + i)$ in $(a + ib)$ form.</p>",
+      "steps": [
+        "Compute $\\frac{1}{1 + i} = \\frac{1 - i}{(1 + i)(1 - i)} = \\frac{1 - i}{1 - i^2}$.",
+        "Since $i^2 = -1$, we get $\\frac{1 - i}{2} = \\frac{1}{2} - i\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2} - i\\frac{1}{2}$</p>",
+      "boardTip": "Notice $|1+i|^2 = 1^2 + 1^2 = 2$, so $\\frac{\\overline{z}}{|z|^2} = \\frac{1-i}{2}$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2022, "number": 11, "part": "a", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q017",
+      "marks": "1",
+      "examTags": ["March 2021"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>Which of the following is the value of $i^9$?</p><ul><li>a) $-i$</li><li>b) $i$</li><li>c) $-1$</li><li>d) $1$</li></ul>",
+      "steps": [
+        "Write $9 = 4(2) + 1$, so $i^9 = (i^4)^2 \\cdot i$.",
+        "Since $i^4 = 1$, $i^9 = 1^2 \\cdot i = i$."
+      ],
+      "finalAnswer": "<p>b) $i$</p>",
+      "boardTip": "Divide the exponent by $4$ and use the remainder: remainder $1 \\implies i$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2021, "number": 12, "part": "i", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q018",
+      "marks": "2",
+      "examTags": ["March 2021"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express the complex number $3(7 + i7) + i(7 + i7)$ in $a + ib$ form.</p>",
+      "steps": [
+        "Expand both brackets: $3(7 + 7i) + i(7 + 7i) = 21 + 21i + 7i + 7i^2$.",
+        "Substitute $i^2 = -1$ and combine real and imaginary parts: $(21 - 7) + (21 + 7)i = 14 + 28i$."
+      ],
+      "finalAnswer": "<p>$14 + 28i$</p>",
+      "boardTip": "Watch the sign when replacing $7i^2$ by $7(-1) = -7$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2021, "number": 12, "part": "ii", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q019",
+      "marks": "2",
+      "examTags": ["Improvement 2020"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>Write the complex number $z = \\frac{1 + i}{1 - i}$ in $a + ib$ form, and if $(a + ib)(c + id)(e + if) = A + iB$, show that $(a^2 + b^2)(c^2 + d^2)(e^2 + f^2) = A^2 + B^2$.</p>",
+      "steps": [
+        "For $z = \\frac{1 + i}{1 - i}$, multiply by $\\frac{1 + i}{1 + i}$: $z = \\frac{(1 + i)^2}{1 - i^2} = \\frac{1 + 2i - 1}{2} = \\frac{2i}{2} = i = 0 + i$.",
+        "For the identity, take moduli on both sides of $(a + ib)(c + id)(e + if) = A + iB$: $|a + ib|\\,|c + id|\\,|e + if| = |A + iB|$.",
+        "Write each modulus as a square root and square both sides: $(a^2 + b^2)(c^2 + d^2)(e^2 + f^2) = A^2 + B^2$."
+      ],
+      "finalAnswer": "<p>$z = 0 + i$; and taking $|\\cdot|^2$ on $(a+ib)(c+id)(e+if) = A + iB$ gives $(a^2 + b^2)(c^2 + d^2)(e^2 + f^2) = A^2 + B^2$.</p>",
+      "boardTip": "Taking modulus of a product $|z_1 z_2 z_3| = |z_1||z_2||z_3|$ and squaring is far cleaner than multiplying out all three brackets.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2020, "number": 13, "part": "", "page": 2, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q020",
+      "marks": "2",
+      "examTags": ["Improvement 2019"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>If $(a + ib)(c + id)(e + if) = A + iB$, show that $(a^2 + b^2)(c^2 + d^2)(e^2 + f^2) = A^2 + B^2$.</p>",
+      "steps": [
+        "Take modulus on both sides: $|(a + ib)(c + id)(e + if)| = |A + iB|$, so $|a + ib|\\,|c + id|\\,|e + if| = |A + iB|$.",
+        "Substitute $|x + iy| = \\sqrt{x^2 + y^2}$: $\\sqrt{a^2 + b^2}\\sqrt{c^2 + d^2}\\sqrt{e^2 + f^2} = \\sqrt{A^2 + B^2}$.",
+        "Square both sides to obtain $(a^2 + b^2)(c^2 + d^2)(e^2 + f^2) = A^2 + B^2$."
+      ],
+      "finalAnswer": "<p>$(a^2 + b^2)(c^2 + d^2)(e^2 + f^2) = A^2 + B^2$. Proved.</p>",
+      "boardTip": "Using $|z_1 z_2 z_3|^2 = |z_1|^2 |z_2|^2 |z_3|^2$ gives the result in three lines.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2019, "number": 14, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q021",
+      "marks": "2",
+      "examTags": ["March 2019"],
+      "topicIds": ["m04-t07"],
+      "question": "<p>If $z$ is a complex number with $|z| = 2$ and $\\operatorname{arg}(z) = \\frac{4\\pi}{3}$, then express $z$ in $a + ib$ form.</p>",
+      "steps": [
+        "Write $z$ in trigonometric (polar) form: $z = r(\\cos\\theta + i\\sin\\theta) = 2\\left(\\cos\\frac{4\\pi}{3} + i\\sin\\frac{4\\pi}{3}\\right)$.",
+        "Evaluate in the third quadrant ($\\frac{4\\pi}{3} = \\pi + \\frac{\\pi}{3}$): $\\cos\\frac{4\\pi}{3} = -\\frac{1}{2}$ and $\\sin\\frac{4\\pi}{3} = -\\frac{\\sqrt{3}}{2}$.",
+        "Multiply by $2$: $z = 2\\left(-\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}\\right) = -1 - i\\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>$z = -1 - i\\sqrt{3}$</p>",
+      "boardTip": "Check the quadrant of $\\frac{4\\pi}{3} = 240^\\circ$ (third quadrant): both $\\cos$ and $\\sin$ are negative.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2019, "number": 15, "part": "a", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q022",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m04-t04"],
+      "question": "<p>If $z = -1 - i\\sqrt{3}$, find $\\overline{z}$.</p>",
+      "steps": [
+        "Flip the sign of the imaginary part of $z = -1 - i\\sqrt{3}$.",
+        "Hence $\\overline{z} = -1 + i\\sqrt{3}$."
+      ],
+      "finalAnswer": "<p>$\\overline{z} = -1 + i\\sqrt{3}$</p>",
+      "boardTip": "Keep the real part $-1$ unchanged; only the coefficient of $i$ flips from $-\\sqrt{3}$ to $+\\sqrt{3}$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2019, "number": 15, "part": "b", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q023",
+      "marks": "1",
+      "examTags": ["March 2019"],
+      "topicIds": ["m04-t04"],
+      "question": "<p>For $z = -1 - i\\sqrt{3}$, verify that $(\\overline{z})^2 = 2z$.</p>",
+      "steps": [
+        "Expand $(\\overline{z})^2 = (-1 + i\\sqrt{3})^2 = (-1)^2 + 2(-1)(i\\sqrt{3}) + (i\\sqrt{3})^2 = 1 - 2i\\sqrt{3} - 3 = -2 - 2i\\sqrt{3}$.",
+        "Compute $2z = 2(-1 - i\\sqrt{3}) = -2 - 2i\\sqrt{3}$. Since both sides match, $(\\overline{z})^2 = 2z$ is verified."
+      ],
+      "finalAnswer": "<p>$(\\overline{z})^2 = -2 - 2i\\sqrt{3} = 2z$. Verified.</p>",
+      "boardTip": "Factor $-2$ out of $-2 - 2i\\sqrt{3}$ to spot $2(-1 - i\\sqrt{3}) = 2z$ immediately.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2019, "number": 15, "part": "c", "page": 3, "keyStatus": "authored"}
+    },
+    {
+      "id": "m04-q024",
+      "marks": "1",
+      "examTags": ["Improvement 2017"],
+      "topicIds": ["m04-t05"],
+      "question": "<p>The multiplicative inverse of the complex number $3 + 4i$ is ……….</p>",
+      "steps": [
+        "For $z = 3 + 4i$, we have $\\overline{z} = 3 - 4i$ and $|z|^2 = 3^2 + 4^2 = 25$.",
+        "Thus $z^{-1} = \\frac{3 - 4i}{25} = \\frac{3}{25} - i\\frac{4}{25}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{25} - i\\frac{4}{25}$</p>",
+      "boardTip": "Remember the Pythagorean triple $3^2 + 4^2 = 5^2 = 25$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2017, "number": 16, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q025",
+      "marks": "1",
+      "examTags": ["March 2017"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>$i^{18} = \\dots$</p><ul><li>i) $1$</li><li>ii) $0$</li><li>iii) $-1$</li><li>iv) $i$</li></ul>",
+      "steps": [
+        "Write $18 = 2 \\times 9$, so $i^{18} = (i^2)^9$.",
+        "Since $i^2 = -1$, $(i^2)^9 = (-1)^9 = -1$."
+      ],
+      "finalAnswer": "<p>iii) $-1$</p>",
+      "boardTip": "$i^{4k+2} = -1$; here $18 = 4(4) + 2$, so $i^{18} = -1$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2017, "number": 17, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q026",
+      "marks": "1",
+      "examTags": ["Improvement 2016"],
+      "topicIds": ["m04-t03"],
+      "question": "<p>Write the real and imaginary parts of the complex number $-3 + \\sqrt{-7}$.</p>",
+      "steps": [
+        "Express $\\sqrt{-7}$ using $i$: $-3 + \\sqrt{-7} = -3 + i\\sqrt{7}$.",
+        "Comparing with $a + ib$, the real part is $-3$ and the imaginary part is $\\sqrt{7}$."
+      ],
+      "finalAnswer": "<p>Real part $= -3$, Imaginary part $= \\sqrt{7}$</p>",
+      "boardTip": "The imaginary part of $a + ib$ is the real coefficient $b$ ($\\sqrt{7}$), NOT $i\\sqrt{7}$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2016, "number": 18, "part": "a", "page": 3, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q027",
+      "marks": "1",
+      "examTags": ["March 2016"],
+      "topicIds": ["m04-t03"],
+      "question": "<p>Which one of the following gives the real part and imaginary part of the complex number $\\left(\\frac{1 + i}{1 - i}\\right) - \\left(\\frac{1 - i}{1 + i}\\right)$?</p><ul><li>i) $0$ and $1$</li><li>ii) $0$ and $2$</li><li>iii) $3$ and $2$</li><li>iv) $0$ and $4$</li></ul>",
+      "steps": [
+        "Combine over the common denominator: $\\frac{(1 + i)^2 - (1 - i)^2}{(1 - i)(1 + i)} = \\frac{4i}{1 - i^2} = \\frac{4i}{2} = 2i$.",
+        "Writing $2i = 0 + 2i$, the real part is $0$ and the imaginary part is $2$."
+      ],
+      "finalAnswer": "<p>ii) $0$ and $2$</p>",
+      "boardTip": "Using $\\frac{1+i}{1-i} = i$ and $\\frac{1-i}{1+i} = -i$, the difference is $i - (-i) = 2i$ in one mental step.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2016, "number": 19, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q028",
+      "marks": "1",
+      "examTags": ["Improvement 2015"],
+      "topicIds": ["m04-t01"],
+      "question": "<p>What is $i^{-35}$?</p>",
+      "steps": [
+        "Write $i^{-35} = \\frac{1}{i^{35}} = \\frac{i}{i^{36}}$.",
+        "Since $i^{36} = (i^4)^9 = 1$, we get $i^{-35} = i$."
+      ],
+      "finalAnswer": "<p>$i$</p>",
+      "boardTip": "Multiply top and bottom by $i$ to turn odd negative power $-35$ into $-36$, which is a multiple of $4$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "improvement", "year": 2015, "number": 20, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q029",
+      "marks": "2",
+      "examTags": ["September 2013"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express $\\frac{1 + i}{1 - i}$ in the form $a + ib$.</p>",
+      "steps": [
+        "Multiply numerator and denominator by $1 + i$: $\\frac{1 + i}{1 - i} \\times \\frac{1 + i}{1 + i} = \\frac{(1 + i)^2}{1 - i^2}$.",
+        "Simplify using $i^2 = -1$: $\\frac{1 + 2i - 1}{1 + 1} = \\frac{2i}{2} = i = 0 + i$."
+      ],
+      "finalAnswer": "<p>$0 + i$</p>",
+      "boardTip": "Include the $0 +$ when the question specifically asks for $a + ib$ form.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "september", "year": 2013, "number": 21, "part": "a", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q030",
+      "marks": "3",
+      "examTags": ["September 2012"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express $\\frac{2 + i}{2 - i}$ in the form $a + ib$.</p>",
+      "steps": [
+        "Multiply numerator and denominator by the conjugate $2 + i$: $\\frac{2 + i}{2 - i} \\times \\frac{2 + i}{2 + i} = \\frac{(2 + i)^2}{4 - i^2}$.",
+        "Expand using $i^2 = -1$: $\\frac{4 + 4i - 1}{4 - (-1)} = \\frac{3 + 4i}{5} = \\frac{3}{5} + i\\frac{4}{5}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{5} + i\\frac{4}{5}$</p>",
+      "boardTip": "Write the denominator as $2^2 + 1^2 = 5$ and split the fraction into real and imaginary parts.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "september", "year": 2012, "number": 22, "part": "ii", "page": 4, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q031",
+      "marks": "2",
+      "examTags": ["March 2012"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Consider the complex number $Z = \\frac{5 - \\sqrt{3}\\,i}{4 + 2\\sqrt{3}\\,i}$. Express $Z$ in the form $a + ib$.</p>",
+      "steps": [
+        "Multiply numerator and denominator by the conjugate $4 - 2\\sqrt{3}\\,i$: $Z = \\frac{(5 - \\sqrt{3}\\,i)(4 - 2\\sqrt{3}\\,i)}{4^2 - (2\\sqrt{3}\\,i)^2}$.",
+        "Expand the numerator: $20 - 10\\sqrt{3}\\,i - 4\\sqrt{3}\\,i + 2(3)i^2 = (20 - 6) - 14\\sqrt{3}\\,i = 14 - 14\\sqrt{3}\\,i$.",
+        "Simplify the denominator: $16 - 12i^2 = 16 + 12 = 28$. Divide through by $14$: $Z = \\frac{14(1 - \\sqrt{3}\\,i)}{28} = \\frac{1 - \\sqrt{3}\\,i}{2} = \\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2} - i\\frac{\\sqrt{3}}{2}$</p>",
+      "boardTip": "Keep track of the negative sign on $-14\\sqrt{3}\\,i$: the imaginary part is $-\\frac{\\sqrt{3}}{2}$, not $+\\frac{\\sqrt{3}}{2}$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2012, "number": 23, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q032",
+      "marks": "2",
+      "examTags": ["March 2011"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Consider the complex number $Z = \\frac{2 + i}{(1 + i)(1 - 2i)}$. Express $Z$ in the form $a + ib$.</p>",
+      "steps": [
+        "Expand the denominator first: $(1 + i)(1 - 2i) = 1 - 2i + i - 2i^2 = 1 - i + 2 = 3 - i$.",
+        "Multiply numerator and denominator by $3 + i$: $Z = \\frac{2 + i}{3 - i} \\times \\frac{3 + i}{3 + i} = \\frac{6 + 2i + 3i + i^2}{9 - i^2} = \\frac{5 + 5i}{10} = \\frac{1}{2} + i\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2} + i\\frac{1}{2}$</p>",
+      "boardTip": "Simplify the product in the denominator to a single $a + ib$ number before multiplying by the conjugate.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2011, "number": 24, "part": "a", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q033",
+      "marks": "2",
+      "examTags": ["March 2010"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express the complex number $z = \\frac{5 + i}{2 + 3i}$ in the form $a + ib$.</p>",
+      "steps": [
+        "Multiply numerator and denominator by $2 - 3i$: $z = \\frac{5 + i}{2 + 3i} \\times \\frac{2 - 3i}{2 - 3i} = \\frac{10 - 15i + 2i - 3i^2}{4 - 9i^2}$.",
+        "Substitute $i^2 = -1$: $z = \\frac{10 + 3 - 13i}{4 + 9} = \\frac{13 - 13i}{13} = 1 - i$."
+      ],
+      "finalAnswer": "<p>$1 - i$</p>",
+      "boardTip": "Notice $13$ cancels cleanly from both numerator terms.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2010, "number": 25, "part": "i", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q034",
+      "marks": "2",
+      "examTags": ["August 2009"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express the complex number $\\frac{3 - \\sqrt{-16}}{1 - \\sqrt{-9}}$ in the form $a + ib$.</p>",
+      "steps": [
+        "Rewrite the square roots of negative numbers in terms of $i$: $\\sqrt{-16} = 4i$ and $\\sqrt{-9} = 3i$, giving $\\frac{3 - 4i}{1 - 3i}$.",
+        "Multiply by the conjugate $1 + 3i$: $\\frac{(3 - 4i)(1 + 3i)}{1 - 9i^2} = \\frac{3 + 9i - 4i - 12i^2}{1 + 9} = \\frac{15 + 5i}{10} = \\frac{3}{2} + i\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{3}{2} + i\\frac{1}{2}$</p>",
+      "boardTip": "Always convert $\\sqrt{-a} = i\\sqrt{a}$ ($a > 0$) BEFORE doing any multiplication or division.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "august", "year": 2009, "number": 26, "part": "i", "page": 5, "keyStatus": "key"}
+    },
+    {
+      "id": "m04-q035",
+      "marks": "2",
+      "examTags": ["March 2009"],
+      "topicIds": ["m04-t02"],
+      "question": "<p>Express the complex number $\\frac{2 - i}{(1 - i)(1 + 2i)}$ in the form $a + ib$.</p>",
+      "steps": [
+        "Multiply out the denominator: $(1 - i)(1 + 2i) = 1 + 2i - i - 2i^2 = 1 + i + 2 = 3 + i$.",
+        "Multiply numerator and denominator by $3 - i$: $\\frac{2 - i}{3 + i} \\times \\frac{3 - i}{3 - i} = \\frac{6 - 2i - 3i + i^2}{9 - i^2} = \\frac{5 - 5i}{10} = \\frac{1}{2} - i\\frac{1}{2}$."
+      ],
+      "finalAnswer": "<p>$\\frac{1}{2} - i\\frac{1}{2}$</p>",
+      "boardTip": "Compare with March 2011 Q24(a): here $i$ is replaced by $-i$, so the answer is the conjugate $\\frac{1}{2} - \\frac{1}{2}i$.",
+      "figures": [],
+      "source": {"chapter": 4, "kind": "march", "year": 2009, "number": 27, "part": "a", "page": 5, "keyStatus": "key"}
+    }
+  ]
+}

@@ -1,0 +1,3727 @@
+{
+  "number": 2,
+  "title": "Motion in a Straight Line",
+  "blurb": "Position–time, velocity–time, and acceleration–time graphs, kinematic equations, stopping distance, 1D relative velocity, free fall, and vertical projection — 123 board sub-parts from March 2009 to March 2026.",
+  "questions": [
+    {
+      "id": "ch02-q001",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>The velocity&ndash;time graph of a body with uniform acceleration is shown below. Obtain the equation of motion $S = ut + \\frac{1}{2}at^2$ from the graph. ($S$ &ndash; displacement, $u$ &ndash; initial velocity, $v$ &ndash; final velocity, $a$ &ndash; acceleration, $t$ &ndash; time)</p>",
+      "steps": [
+        "The area enclosed between the velocity&ndash;time graph $AB$ and the time axis $OC$ equals the displacement $S$ of the body in time $t$.",
+        "Split the trapezium $OABC$ into rectangle $OADC$ (sides $OA = u$ and $OC = t$) and right triangle $ABD$ (base $AD = t$ and height $BD = v - u$).",
+        "Total area: $S = \\text{Area}(OADC) + \\text{Area}(\\text{triangle } ABD) = u \\cdot t + \\frac{1}{2} \\cdot t \\cdot (v - u)$.",
+        "From the definition of uniform acceleration, $a = \\frac{v - u}{t}$, so $v - u = at$. Substituting gives $S = ut + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$S = ut + \\frac{1}{2}at^2$$",
+      "boardTip": "Name the rectangle $OADC$ and triangle $ABD$ directly from the given figure before substituting $v - u = at$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2026-q09-vt.png",
+          "alt": "Velocity-time graph for uniformly accelerated motion from initial velocity u at A to final velocity v at B over time t, with rectangle OADC and triangle ABD.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2026,
+        "number": 9,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q002",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>Differentiate between distance and displacement.</p>",
+      "steps": [
+        "<table class=\"data-table\"><thead><tr><th>Property</th><th>Distance (Path length)</th><th>Displacement</th></tr></thead><tbody><tr><td>Definition</td><td>Actual length of the path traversed by a moving body</td><td>Shortest straight-line vector from initial position to final position</td></tr><tr><td>Nature</td><td>Scalar quantity (magnitude only)</td><td>Vector quantity (magnitude and direction)</td></tr><tr><td>Sign</td><td>Always positive for a moving object (cannot decrease with time)</td><td>Can be positive, zero, or negative</td></tr><tr><td>Magnitude relation</td><td>Greater than or equal to magnitude of displacement</td><td>Less than or equal to path length; zero for a closed trip</td></tr></tbody></table>",
+        "Equality holds only when the body moves along a straight line in one direction without reversing."
+      ],
+      "finalAnswer": "<p>Distance is the scalar total path length traversed ($\\ge |\\Delta \\vec{x}|$), whereas displacement is the directed straight-line change in position $\\Delta x = x_f - x_i$ (which can be positive, negative, or zero).</p>",
+      "boardTip": "Give at least two clear points of contrast (definition, scalar vs vector, and sign/zero possibility) for 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2026,
+        "number": 25,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q003",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>Assume that your school is located $2\\text{ km}$ away from your home. In the morning, you are going to school and in the evening, you are coming back to home. What is the total (i) distance travelled (ii) displacement when you reach home?</p>",
+      "steps": [
+        "(i) Total distance travelled is the sum of the path lengths for the morning and evening journeys: $\\text{Distance} = 2\\text{ km} + 2\\text{ km} = 4\\text{ km}$.",
+        "(ii) Displacement is the change in position between the final point and the starting point: $\\Delta x = x_{\\text{final}} - x_{\\text{initial}}$.",
+        "Since you start at home and return to home, the initial and final positions are identical, so the net displacement is $0$."
+      ],
+      "finalAnswer": "<p>(i) Total distance travelled $= 4\\text{ km}$; (ii) Displacement $= 0\\text{ km}$.</p>",
+      "boardTip": "Write the unit $\\text{km}$ for distance and state why displacement is zero (initial and final positions coincide).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2026-q25-school.png",
+          "alt": "Schematic diagram showing a house and school separated by 2 km with arrows indicating morning travel to school and evening return home.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2026,
+        "number": 25,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>A graph of position&ndash;time of an object is given. Choose the correct answer related to this graph:</p><ul><li>(a) velocity of object increases</li><li>(b) object is stationary</li><li>(c) object has constant velocity</li></ul>",
+      "steps": [
+        "The instantaneous velocity of an object equals the slope of its position&ndash;time ($x$&ndash;$t$) graph, $v = \\frac{\\Delta x}{\\Delta t}$.",
+        "Because the graph is a straight line inclined to the time axis, its slope is constant and non-zero, so the object moves with constant velocity."
+      ],
+      "finalAnswer": "<p>(c) object has constant velocity</p>",
+      "boardTip": "A straight inclined $x$&ndash;$t$ line has constant slope ($v = \\text{const}$); a horizontal line means stationary, and an upward curve means increasing velocity.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2025-q02-xt.png",
+          "alt": "Position-time graph showing a straight line passing through the origin with constant positive slope.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 2,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch02-t06"
+      ],
+      "question": "<p>A car moving along a straight highway with speed of $126\\text{ km}\\,\\mathrm{h}^{-1}$ is brought to a stop within a distance of $200\\text{ m}$. What is the retardation of the car (assumed uniform)?</p>",
+      "steps": [
+        "Convert the initial speed to SI units: $u = 126\\text{ km}\\,\\mathrm{h}^{-1} = 126 \\times \\frac{5}{18} = 35\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Use $v^2 = u^2 + 2as$ with final velocity $v = 0$ and stopping distance $s = 200\\text{ m}$: $0 = 35^2 + 2a(200)$.",
+        "Solve for acceleration: $a = -\\frac{1225}{400} = -3.0625\\text{ m}\\,\\mathrm{s}^{-2}$. Thus the uniform retardation is $3.0625\\text{ m}\\,\\mathrm{s}^{-2} \\approx 3.06\\text{ m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "<p>Retardation $= 3.0625\\text{ m}\\,\\mathrm{s}^{-2}$ ($\\approx 3.06\\text{ m}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "Convert $\\text{km}\\,\\mathrm{h}^{-1}$ to $\\text{m}\\,\\mathrm{s}^{-1}$ using $\\times \\frac{5}{18}$ first, and state retardation as a positive magnitude.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 8,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q006",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>State true or false: The magnitude of displacement is either less or equal to the path length of an object between two points.</p>",
+      "steps": [
+        "Displacement is the shortest straight-line separation between the initial and final positions, so no actual path can be shorter than $|\\Delta \\vec{x}|$.",
+        "Equality holds only for straight-line motion in one direction without turning back; for any curved or reversing path, displacement magnitude is strictly less than path length. Hence the statement is True."
+      ],
+      "finalAnswer": "<p>True</p>",
+      "boardTip": "State the condition for equality (straight-line motion without reversal) if asked to justify.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 9,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q007",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>Draw the position&ndash;time graph related to a freely falling particle.</p>",
+      "steps": [
+        "For a particle released from rest ($u = 0$) from the origin under uniform gravity, $x = \\frac{1}{2}gt^2$ (if downward is taken as positive) or $x = -\\frac{1}{2}gt^2$ (if upward is taken as positive).",
+        "Since position varies quadratically with time ($x \\propto t^2$), the $x$&ndash;$t$ graph is a parabola passing through the origin whose slope steepens with time (shown in the left panel below with downward as negative)."
+      ],
+      "finalAnswer": "<p>A parabola starting from the origin with increasing steepness ($x = -\\frac{1}{2}gt^2$ for upward positive, or $x = +\\frac{1}{2}gt^2$ for downward positive).</p>",
+      "boardTip": "Label the axes clearly and state your sign convention (the official key accepts either upward-positive or downward-positive orientation).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-q19-graphs.png",
+          "alt": "Three graphs for a freely falling body taking upward as positive: downward-opening parabola of position -x vs time, straight line of velocity -v vs time, and horizontal line at -9.8 m/s^2 for acceleration vs time.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 15,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q008",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>Draw the velocity&ndash;time graph related to a freely falling particle.</p>",
+      "steps": [
+        "Starting from rest ($u = 0$) with constant gravitational acceleration, $v = gt$ (downward positive) or $v = -gt$ (upward positive).",
+        "Because velocity changes linearly with time, the $v$&ndash;$t$ graph is a straight line passing through the origin with constant slope $\\pm g$ (shown in the middle panel below for upward positive)."
+      ],
+      "finalAnswer": "<p>A straight line passing through the origin with constant slope ($v = -gt$ for upward positive, or $v = +gt$ for downward positive).</p>",
+      "boardTip": "Make sure the line starts at the origin ($v = 0$ at $t = 0$) and has a constant slope equal to $\\pm g$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-q19-graphs.png",
+          "alt": "Three graphs for a freely falling body taking upward as positive: downward-opening parabola of position -x vs time, straight line of velocity -v vs time, and horizontal line at -9.8 m/s^2 for acceleration vs time.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 15,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q009",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>Draw the acceleration&ndash;time graph related to a freely falling particle.</p>",
+      "steps": [
+        "A freely falling particle experiences constant acceleration due to gravity throughout its fall: $a = -9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (upward positive) or $a = +9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (downward positive).",
+        "Hence the $a$&ndash;$t$ graph is a horizontal straight line parallel to the time axis at $a = -9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (right panel below) or $+9.8\\text{ m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "<p>A horizontal straight line parallel to the time axis at $a = -9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (or $+9.8\\text{ m}\\,\\mathrm{s}^{-2}$ if downward is positive).</p>",
+      "boardTip": "Mark the constant value $-9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (or $+g$) on the acceleration axis so the graph is not unscaled.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-q19-graphs.png",
+          "alt": "Three graphs for a freely falling body taking upward as positive: downward-opening parabola of position -x vs time, straight line of velocity -v vs time, and horizontal line at -9.8 m/s^2 for acceleration vs time.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2025,
+        "number": 15,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q010",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>Derive the relation $v = u + at$.</p>",
+      "steps": [
+        "For an object moving with uniform acceleration $a$, acceleration is the constant rate of change of velocity: $a = \\frac{v - u}{t}$, where $u$ is initial velocity at $t = 0$ and $v$ is final velocity after time $t$.",
+        "Multiply both sides by $t$ to get $v - u = at$.",
+        "Rearranging gives the first equation of motion: $v = u + at$."
+      ],
+      "finalAnswer": "$$v = u + at$$",
+      "boardTip": "Define $u$, $v$, $a$, and $t$ explicitly and state that $a$ is uniform (constant) acceleration.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 10,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q011",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Draw velocity&ndash;time graph for uniformly accelerated motion.</p>",
+      "steps": [
+        "For uniformly accelerated motion, velocity increases (or decreases) at a constant rate with time: $v = u + at$.",
+        "Plot time $t$ on the horizontal axis and velocity $v$ on the vertical axis; the graph is a straight line inclined to the time axis starting at $(0, u)$ and rising to $(t, v)$ (as illustrated below)."
+      ],
+      "finalAnswer": "<p>A straight line inclined to the time axis starting at initial velocity $u$ (or $v_0$) on the velocity axis and rising uniformly with constant slope $a$.</p>",
+      "boardTip": "Label both axes with quantities and units, and mark $u$ (initial velocity) and $v$ (final velocity at time $t$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-hspta-q16-vt-slope-ans.png",
+          "alt": "Velocity-time graph for uniformly accelerated motion showing an upward-sloping straight line with slope triangle ADE between times t1 and t2.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 26,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q012",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Write the significance of $v$&ndash;$t$ graph.</p>",
+      "steps": [
+        "The slope of the velocity&ndash;time graph at any instant equals the acceleration of the body: $\\text{slope} = \\frac{\\Delta v}{\\Delta t} = a$.",
+        "The area enclosed between the velocity&ndash;time graph and the time axis over a time interval equals the displacement of the body in that interval: $S = \\int_{t_1}^{t_2} v\\,dt$."
+      ],
+      "finalAnswer": "<p>1. Slope of the $v$&ndash;$t$ graph gives acceleration. 2. Area under the $v$&ndash;$t$ graph gives displacement.</p>",
+      "boardTip": "Both points (slope = acceleration and area = displacement) are required for the 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 26,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q013",
+      "marks": "2",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Derive the equation $s = ut + \\frac{1}{2}at^2$ from the $v$&ndash;$t$ graph.</p>",
+      "steps": [
+        "Consider a straight-line $v$&ndash;$t$ graph rising from initial velocity $u$ at $t = 0$ to final velocity $v$ at time $t$.",
+        "The displacement $s$ equals the area of the trapezium under the graph, which splits into a rectangle of height $u$ and width $t$, and a triangle of base $t$ and height $(v - u)$.",
+        "Thus $s = u \\cdot t + \\frac{1}{2} \\cdot t \\cdot (v - u)$. Using $v - u = at$ gives $s = ut + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$s = ut + \\frac{1}{2}at^2$$",
+      "boardTip": "Explicitly write the two area terms (rectangle + triangle) before substituting $v - u = at$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2024,
+        "number": 26,
+        "part": "c",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q014",
+      "marks": "Unprinted",
+      "examTags": [
+        "September 2023"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Area under velocity&ndash;time graph gives &hellip;&hellip;&hellip;&hellip;</p>",
+      "steps": [
+        "On a velocity&ndash;time graph, the area of an elementary strip of height $v$ and width $dt$ is $v\\,dt = dx$.",
+        "Summing over a time interval gives $\\int_{t_1}^{t_2} v\\,dt = \\Delta x$, which is the displacement (with sign) during that interval."
+      ],
+      "finalAnswer": "<p>Displacement</p>",
+      "boardTip": "Write \"displacement\" (not \"distance\", since areas below the time axis carry a negative sign).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2023,
+        "number": 13,
+        "part": "",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q015",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>A ball is thrown vertically upwards with an initial velocity $u$. Calculate the time taken to reach maximum height.</p>",
+      "steps": [
+        "Take the upward direction as positive. Then initial velocity is $+u$ and acceleration due to gravity is $a = -g$.",
+        "At the maximum height the ball momentarily stops, so final velocity $v = 0$.",
+        "Using $v = u + at$: $0 = u - gt \\implies t = \\frac{u}{g}$."
+      ],
+      "finalAnswer": "$$t = \\frac{u}{g}$$",
+      "boardTip": "State $v = 0$ at maximum height and $a = -g$ before applying $v = u + at$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 8,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q016",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>Give an example for a body possessing zero velocity which is accelerating.</p>",
+      "steps": [
+        "When a ball is thrown vertically upwards, it decelerates under gravity until it momentarily comes to rest at the highest point ($v = 0$).",
+        "Even at that instant, gravitational acceleration $a = -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward) continues to act on it, so velocity is zero while acceleration is non-zero."
+      ],
+      "finalAnswer": "<p>A body at the maximum height of a vertical throw ($v = 0$, while $a = g$ downward).</p>",
+      "boardTip": "Mention specifically \"at the maximum height\" of a vertically thrown body, not merely \"a body at rest\".",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 15,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q017",
+      "marks": "2",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Show that area under velocity&ndash;time graph gives displacement.</p>",
+      "steps": [
+        "Consider a body moving with uniform acceleration from initial velocity $v_0$ at $t = 0$ to final velocity $v$ at time $t$ (or constant velocity $v$).",
+        "Area under the $v$&ndash;$t$ trapezium $= \\frac{1}{2}(v_0 + v)t = v_{\\text{av}} \\cdot t$.",
+        "Since average velocity multiplied by time equals total displacement ($x = v_{\\text{av}} t$), the area under the velocity&ndash;time graph equals displacement. (Equivalently, $\\int_{t_1}^{t_2} v\\,dt = \\int_{t_1}^{t_2} \\frac{dx}{dt}\\,dt = x_2 - x_1$.)"
+      ],
+      "finalAnswer": "<p>Area under the $v$&ndash;$t$ graph $= \\frac{1}{2}(v_0 + v)t = v_{\\text{av}} t =$ displacement.</p>",
+      "boardTip": "Drawing the $v$&ndash;$t$ trapezium and equating its area $\\frac{1}{2}(v_0 + v)t$ to $v_{\\text{av}}t = x$ gives full 2 marks cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2023,
+        "number": 15,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q018",
+      "marks": "Unprinted",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Distinguish between average velocity and instantaneous velocity.</p>",
+      "steps": [
+        "Average velocity over a finite time interval $\\Delta t$ is the ratio of total displacement to the time interval: $v_{\\text{av}} = \\frac{\\Delta x}{\\Delta t}$.",
+        "Instantaneous velocity is the velocity at a specific instant $t$, defined as the limit of average velocity as $\\Delta t \\to 0$: $v = \\lim_{\\Delta t \\to 0}\\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt}$."
+      ],
+      "finalAnswer": "<p>Average velocity $v_{\\text{av}} = \\frac{\\Delta x}{\\Delta t}$ is defined over a finite interval $\\Delta t$, whereas instantaneous velocity $v = \\frac{dx}{dt}$ is the limiting value at a single instant.</p>",
+      "boardTip": "Write both mathematical expressions ($\\frac{\\Delta x}{\\Delta t}$ and $\\lim_{\\Delta t \\to 0} \\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt}$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 9,
+        "part": "",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q019",
+      "marks": "Unprinted",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>For a uniformly accelerated body, prove that (a) $x = v_0 t + \\frac{1}{2}at^2$.</p>",
+      "steps": [
+        "For uniform acceleration, the velocity changes linearly from $v_0$ to $v$, so the average velocity is $v_{\\text{av}} = \\frac{v_0 + v}{2}$.",
+        "Displacement in time $t$ is $x = v_{\\text{av}} t = \\left(\\frac{v_0 + v}{2}\\right)t$.",
+        "Substitute $v = v_0 + at$: $x = \\left(\\frac{v_0 + v_0 + at}{2}\\right)t = \\left(v_0 + \\frac{1}{2}at\\right)t = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "When no graph is requested, the algebraic average-velocity proof is fast and exact.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 10,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q020",
+      "marks": "Unprinted",
+      "examTags": [
+        "October 2022"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>For a uniformly accelerated body, prove that (b) $v^2 = v_0^2 + 2ax$.</p>",
+      "steps": [
+        "From the first equation of motion, $v = v_0 + at$, we obtain $t = \\frac{v - v_0}{a}$.",
+        "Substitute this into $x = \\left(\\frac{v_0 + v}{2}\\right)t$: $x = \\left(\\frac{v + v_0}{2}\\right)\\left(\\frac{v - v_0}{a}\\right) = \\frac{v^2 - v_0^2}{2a}$.",
+        "Multiply both sides by $2a$ and rearrange: $v^2 = v_0^2 + 2ax$."
+      ],
+      "finalAnswer": "$$v^2 = v_0^2 + 2ax$$",
+      "boardTip": "Eliminate $t = \\frac{v - v_0}{a}$ between the average-velocity relation and $v = v_0 + at$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "october",
+        "year": 2022,
+        "number": 10,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q021",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Draw velocity&ndash;time graph of a uniformly accelerated body.</p>",
+      "steps": [
+        "For uniform acceleration $a$, velocity increases linearly with time according to $v = v_0 + at$.",
+        "Plot velocity $v$ on the vertical axis and time $t$ on the horizontal axis as a straight line starting from $(0, v_0)$ with positive slope $a$."
+      ],
+      "finalAnswer": "<p>A straight line inclined to the time axis starting at $v_0$ on the velocity axis with constant slope $a$.</p>",
+      "boardTip": "Label the initial velocity $v_0$ at $t = 0$, the final velocity $v$ at time $t$, and the slope triangle.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-hspta-q16-vt-slope-ans.png",
+          "alt": "Velocity-time graph for uniformly accelerated motion showing an upward-sloping straight line with slope triangle ADE between times t1 and t2.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 9,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q022",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Using the graph, derive an equation for displacement in terms of initial velocity $v_0$ and acceleration $a$.</p>",
+      "steps": [
+        "Displacement $x$ equals the area under the velocity&ndash;time graph between $t = 0$ and time $t$.",
+        "Split the trapezium into a rectangle of height $v_0$ and width $t$ (area $= v_0 t$) and a triangle of base $t$ and height $v - v_0$ (area $= \\frac{1}{2}(v - v_0)t$).",
+        "Substitute $v - v_0 = at$ to obtain $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Keep the symbol $v_0$ requested in the stem rather than switching to $u$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 9,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q023",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>An object released near the surface of the earth is accelerated downward under the influence of gravity. (a) Write down the equations of motion in this case.</p>",
+      "steps": [
+        "For an object released from rest ($u = 0$) near the Earth's surface, the motion is uniformly accelerated with $a = -g$ (taking upward as positive) or $a = +g$ (taking downward as positive).",
+        "Taking downward as positive ($u = 0, a = g$), the three kinematic equations become: (1) $v = gt$, (2) $y = \\frac{1}{2}gt^2$ (or $h = \\frac{1}{2}gt^2$), and (3) $v^2 = 2gy$ (or $2gh$).",
+        "If upward is taken as positive ($a = -g$), the signs invert: $v = -gt$, $y = -\\frac{1}{2}gt^2$, and $v^2 = -2gy$."
+      ],
+      "finalAnswer": "<p>With downward positive ($u = 0, a = g$): $v = gt$, $y = \\frac{1}{2}gt^2$, $v^2 = 2gy$ (with upward positive: $v = -gt$, $y = -\\frac{1}{2}gt^2$, $v^2 = -2gy$).</p>",
+      "boardTip": "Write all three kinematic equations clearly and state your chosen sign convention.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 10,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q024",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>An object released near the surface of the earth is accelerated downward under the influence of gravity. (b) Also plot a graph connecting acceleration and time.</p>",
+      "steps": [
+        "During free fall near Earth's surface, the acceleration due to gravity remains constant ($g \\approx 9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward).",
+        "Therefore the acceleration&ndash;time ($a$&ndash;$t$) graph is a horizontal straight line parallel to the time axis at $a = -9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (upward positive, right panel of the figure below) or at $a = +9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (downward positive)."
+      ],
+      "finalAnswer": "<p>A horizontal straight line parallel to the time axis at constant $a = -9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (or $+9.8\\text{ m}\\,\\mathrm{s}^{-2}$ if downward is positive).</p>",
+      "boardTip": "Do not confuse $a$&ndash;$t$ (horizontal line) with $v$&ndash;$t$ (inclined straight line through the origin).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-q19-graphs.png",
+          "alt": "Three graphs for a freely falling body taking upward as positive: position-time parabola, velocity-time straight line, and right panel horizontal acceleration-time line at -9.8 m/s^2.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 10,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q025",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>The position&ndash;time graph of an object is shown below. Draw the velocity&ndash;time graph and find total displacement.</p>",
+      "steps": [
+        "The velocity equals the slope of the $x$&ndash;$t$ graph.",
+        "From $t = 0$ to $t = 3\\text{ s}$: $v_1 = \\frac{6 - 0}{3 - 0} = +2\\text{ m}\\,\\mathrm{s}^{-1}$. From $t = 3\\text{ s}$ to $t = 5\\text{ s}$: $v_2 = \\frac{0 - 6}{5 - 3} = -3\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Plot the step $v$&ndash;$t$ graph at $+2\\text{ m}\\,\\mathrm{s}^{-1}$ ($0$&ndash;$3\\text{ s}$) and $-3\\text{ m}\\,\\mathrm{s}^{-1}$ ($3$&ndash;$5\\text{ s}$).",
+        "Total displacement $=$ area under $v$&ndash;$t$ graph $= (2 \\times 3) + (-3 \\times 2) = 6 - 6 = 0\\text{ m}$."
+      ],
+      "finalAnswer": "<p>Velocity is $+2\\text{ m}\\,\\mathrm{s}^{-1}$ ($0$&ndash;$3\\text{ s}$) and $-3\\text{ m}\\,\\mathrm{s}^{-1}$ ($3$&ndash;$5\\text{ s}$); total displacement $= 0\\text{ m}$.</p>",
+      "boardTip": "Include the negative step ($-3\\text{ m}\\,\\mathrm{s}^{-1}$) below the time axis; the two areas cancel to give zero displacement.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2022-q08-xt.png",
+          "alt": "Position-time graph rising linearly from 0 to 6 m at t = 3 s and returning linearly to 0 at t = 5 s.",
+          "caption": "Source: HSSLive (DHSE March 2022)",
+          "placement": "question"
+        },
+        {
+          "src": "assets/figures/ch02-q07-v-t.png",
+          "alt": "Velocity-time graph showing +2 m/s from t = 0 to 3 s and -3 m/s from t = 3 to 5 s.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 8,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q026",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>A particle is moving along $X$-axis with uniform positive acceleration. (a) Obtain an expression for displacement by drawing $v$&ndash;$t$ graph.</p>",
+      "steps": [
+        "Draw the $v$&ndash;$t$ graph as a straight line rising from initial velocity $v_0$ at $t = 0$ to final velocity $v_t$ at time $t$ (or $u$ to $v$).",
+        "Displacement $x$ equals the area under the $v$&ndash;$t$ graph: split it into a rectangle of area $v_0 t$ and a triangle of area $\\frac{1}{2}(v_t - v_0)t$.",
+        "Since $v_t - v_0 = at$, the displacement is $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Draw the $v$&ndash;$t$ graph first (1 mark in the official scheme) before writing the area expression (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 23,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q027",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>A particle is moving along $X$-axis with uniform positive acceleration. (b) A ball is thrown vertically upwards with a velocity of $20\\text{ m}\\,\\mathrm{s}^{-1}$ from the top of a tower of height $25\\text{ m}$ from ground. How long does it remain in air? ($g = 10\\text{ m}\\,\\mathrm{s}^{-2}$)</p>",
+      "steps": [
+        "Take upward as positive and the top of the tower as $y = 0$. Then $u = +20\\text{ m}\\,\\mathrm{s}^{-1}$, $a = -10\\text{ m}\\,\\mathrm{s}^{-2}$, and the ground is at net displacement $S = -25\\text{ m}$.",
+        "Apply $S = ut + \\frac{1}{2}at^2$: $-25 = 20t + \\frac{1}{2}(-10)t^2 = 20t - 5t^2$.",
+        "Divide by $5$ and rearrange: $t^2 - 4t - 5 = 0 \\implies (t - 5)(t + 1) = 0$.",
+        "Since time $t > 0$, we get $t = 5\\text{ s}$."
+      ],
+      "finalAnswer": "<p>The ball remains in air for $5\\text{ s}$.</p>",
+      "boardTip": "Using $S = -25\\text{ m}$ directly in one equation is faster than splitting upward and downward trips, and matches the official 2022 scheme.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2022,
+        "number": 23,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q028",
+      "marks": "Unprinted",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>State whether the following statements are true or false:</p><p>(i) The magnitude of displacement may or may not be equal to the path length traversed by an object.</p><p>(ii) During motion, magnitude of displacement may be zero but the corresponding path length is not zero.</p>",
+      "steps": [
+        "(i) Displacement is the shortest distance between initial and final positions; it equals path length only for unidirectional straight-line motion, and is smaller otherwise. Thus statement (i) is True.",
+        "(ii) For a round trip returning to the starting point, net displacement is zero while path length is strictly positive. Thus statement (ii) is True."
+      ],
+      "finalAnswer": "<p>(i) True; (ii) True.</p>",
+      "boardTip": "Support each True/False verdict with a brief example (one-way straight walk vs round trip).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "january",
+        "year": 2022,
+        "number": 4,
+        "part": "",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q029",
+      "marks": "Unprinted",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>(a) Define average velocity.</p>",
+      "steps": [
+        "Average velocity of an object over a time interval is defined as the total displacement divided by the time interval in which the displacement occurs.",
+        "In symbols, $v_{\\text{av}} = \\frac{\\Delta x}{\\Delta t} = \\frac{x_2 - x_1}{t_2 - t_1}$, with SI unit $\\mathrm{m}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Average velocity $v_{\\text{av}} = \\frac{\\Delta x}{\\Delta t}$ (displacement per unit time interval).</p>",
+      "boardTip": "Say \"displacement divided by time interval\", not \"distance divided by time\".",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "january",
+        "year": 2022,
+        "number": 5,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q030",
+      "marks": "Unprinted",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>(b) Draw position&ndash;time graph of an object moving with constant positive velocity.</p>",
+      "steps": [
+        "For constant positive velocity $v > 0$, $x = x_0 + vt$, so position increases linearly with time.",
+        "The $x$&ndash;$t$ graph is a straight line with a constant positive slope (starting at the origin if $x_0 = 0$, or from positive $x_0$)."
+      ],
+      "finalAnswer": "<p>A straight line inclined upward to the time axis (constant positive slope).</p>",
+      "boardTip": "Label $x$ on the vertical axis and $t$ on the horizontal axis with arrows.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-jan2022-q05-xt-ans.png",
+          "alt": "Two position-time graphs showing straight lines with positive slope for uniform positive velocity, starting from the origin or from a positive initial position.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "january",
+        "year": 2022,
+        "number": 5,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q031",
+      "marks": "Unprinted",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>An object is moving with uniform acceleration $a$. (a) Write the equation connecting the velocity of object with time.</p>",
+      "steps": [
+        "Let $v_0$ be the initial velocity at $t = 0$ and $v_t$ (or $v$) be the velocity at time $t$.",
+        "By definition of uniform acceleration, $a = \\frac{v_t - v_0}{t}$, which gives $v_t = v_0 + at$."
+      ],
+      "finalAnswer": "$$v_t = v_0 + at$$",
+      "boardTip": "Define $v_0$ and $v_t$ (or $u$ and $v$) clearly alongside the equation.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "january",
+        "year": 2022,
+        "number": 6,
+        "part": "a",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q032",
+      "marks": "Unprinted",
+      "examTags": [
+        "January 2022"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>An object is moving with uniform acceleration $a$. (b) Using suitable velocity&ndash;time graph, derive the equation $x = v_0 t + \\frac{1}{2}at^2$.</p>",
+      "steps": [
+        "Plot $v$ vs $t$ as a straight line rising from $v_0$ at $t = 0$ to $v_t$ at time $t$.",
+        "The displacement $x$ is the area under the graph: $\\text{Area of rectangle} + \\text{Area of triangle} = v_0 t + \\frac{1}{2}(v_t - v_0)t$.",
+        "Substitute $v_t - v_0 = at$ to obtain $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Partition the area into rectangle and triangle on the sketch before writing the algebra.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-jan2022-q06-vt-ans.png",
+          "alt": "Velocity-time graph for uniform acceleration rising linearly from v0 to vt over time t, partitioned into a rectangle and triangle.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "january",
+        "year": 2022,
+        "number": 6,
+        "part": "b",
+        "page": 7,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q033",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>A player throws a ball vertically upwards. What is the velocity and acceleration of the ball at the highest point of its motion?</p>",
+      "steps": [
+        "As the ball rises, gravity slows it down until it momentarily stops at the highest point before reversing direction; hence its velocity there is $v = 0$.",
+        "Gravitational acceleration acts downward throughout the motion, so at the highest point the acceleration is still $a = -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ vertically downward)."
+      ],
+      "finalAnswer": "<p>Velocity $= 0$; acceleration $= -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward).</p>",
+      "boardTip": "Never say acceleration is zero at the top; both $v = 0$ (1 mark) and $a = -g$ (1 mark) are checked.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 7,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q034",
+      "marks": "3",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>An astronaut in a space shuttle moves along a straight line. The data given below give the measured velocities starting from $t = 2\\text{ s}$.</p><table class=\"data-table\"><thead><tr><th>Time ($\\mathrm{s}$)</th><th>$2$</th><th>$4$</th><th>$6$</th><th>$8$</th><th>$10$</th><th>$12$</th><th>$13$</th><th>$16$</th></tr></thead><tbody><tr><td>Velocity ($\\mathrm{m}\\,\\mathrm{s}^{-1}$)</td><td>$2$</td><td>$4$</td><td>$6$</td><td>$2$</td><td>$0$</td><td>$-2$</td><td>$-4$</td><td>$-2$</td></tr></tbody></table><p>Draw the velocity&ndash;time graph from $2\\text{ s}$ to $16\\text{ s}$ (use of graph paper is not required).</p>",
+      "steps": [
+        "Mark time $t$ (in $\\mathrm{s}$) along the horizontal axis from $0$ to $16\\text{ s}$ and velocity $v$ (in $\\mathrm{m}\\,\\mathrm{s}^{-1}$) along the vertical axis from $-5$ to $+6$.",
+        "Plot the coordinate pairs $(2, 2), (4, 4), (6, 6), (8, 2), (10, 0), (12, -2), (13, -4), (16, -2)$ and join successive points with straight line segments (velocity increases from $2$ to $6\\text{ s}$, drops linearly through $0$ at $10\\text{ s}$ to $-4$ at $13\\text{ s}$ [printed $14\\text{ s}$ in corrected key/plot], and rises back to $-2$ at $16\\text{ s}$)."
+      ],
+      "finalAnswer": "<p>A piecewise linear $v$&ndash;$t$ graph rising to $+6\\text{ m}\\,\\mathrm{s}^{-1}$ at $t = 6\\text{ s}$, crossing zero at $t = 10\\text{ s}$, reaching $-4\\text{ m}\\,\\mathrm{s}^{-1}$, and ending at $-2\\text{ m}\\,\\mathrm{s}^{-1}$ at $t = 16\\text{ s}$.</p>",
+      "boardTip": "Note that DHSE March 2021 QP printed $13\\text{ s}$ in the seventh column (likely a misprint for $14\\text{ s}$, as in the official key plot); label both axes and show the crossing into negative velocity at $t = 10\\text{ s}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-sep2021-q02-vt-ans.png",
+          "alt": "Velocity-time plot constructed from shuttle telemetry data for t = 2 s to 16 s showing positive velocity rising to 6 m/s at 6 s then dropping linearly through zero at 10 s to negative values.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 18,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q035",
+      "marks": "5",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>$v$&ndash;$t$ curve for an object with uniform acceleration is given below. Using this graph derive the relation, $x = v_0 t + \\frac{1}{2}at^2$ and $v^2 = v_0^2 + 2ax$.</p>",
+      "steps": [
+        "Displacement $x$ equals the area under the $v$&ndash;$t$ curve $AB$ from $t = 0$ to $t$.",
+        "Split the trapezium $OABD$ into rectangle $OACD$ (area $v_0 t$) and triangle $ABC$ (area $\\frac{1}{2}(v - v_0)t$). Using $v - v_0 = at$ gives $x = v_0 t + \\frac{1}{2}at^2$.",
+        "For the second relation, write the same trapezium area as $x = \\frac{1}{2}(OA + BD)\\cdot OD = \\frac{1}{2}(v_0 + v)t$.",
+        "Substitute $t = \\frac{v - v_0}{a}$ from $v = v_0 + at$: $x = \\frac{1}{2}(v + v_0)\\frac{v - v_0}{a} = \\frac{v^2 - v_0^2}{2a}$.",
+        "Rearranging yields $v^2 = v_0^2 + 2ax$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2, \\qquad v^2 = v_0^2 + 2ax$$",
+      "boardTip": "Use rectangle + triangle for $x = v_0 t + \\frac{1}{2}at^2$ and the trapezium formula with $t = (v - v_0)/a$ for $v^2 = v_0^2 + 2ax$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2021-q37-vt.png",
+          "alt": "Velocity-time graph for uniformly accelerated motion from initial velocity v0 at A to final velocity v at B over time t, showing rectangle OACD and triangle ABC of height (v - v0).",
+          "caption": "Source: HSSLive (DHSE March 2021)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "september",
+        "year": 2021,
+        "number": 37,
+        "part": "",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q036",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>Define uniform motion.</p>",
+      "steps": [
+        "An object moving along a straight line is said to be in uniform motion if it covers equal displacements in equal intervals of time, however small the intervals may be.",
+        "In uniform motion, velocity remains constant and acceleration is zero."
+      ],
+      "finalAnswer": "<p>Motion along a straight line in which a body covers equal displacements in equal intervals of time (constant velocity).</p>",
+      "boardTip": "Include \"along a straight line\" and \"equal displacements in equal intervals of time\" (or \"equal distances in equal time intervals in a fixed direction\").",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q037",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Draw the velocity&ndash;time graph of a uniformly accelerated motion.</p>",
+      "steps": [
+        "For uniformly accelerated motion, $v = v_0 + at$, so velocity varies linearly with time.",
+        "Plot velocity $v$ on the vertical axis and time $t$ on the horizontal axis as a straight line starting at $(0, v_0)$ with constant positive slope $a$."
+      ],
+      "finalAnswer": "<p>A straight line inclined to the time axis with constant slope $a$, starting from initial velocity $v_0$ at $t = 0$.</p>",
+      "boardTip": "Label both axes with quantities and mark initial velocity $v_0$ and final velocity $v$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-hspta-q16-vt-slope-ans.png",
+          "alt": "Velocity-time graph for uniformly accelerated motion showing an upward-sloping straight line with slope triangle ADE between times t1 and t2.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q038",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Using the graph obtain the equation $x = v_0 t + \\frac{1}{2}at^2$.</p>",
+      "steps": [
+        "Displacement $x$ equals the area under the velocity&ndash;time graph between $t = 0$ and time $t$.",
+        "Divide the area into a rectangle of height $v_0$ and base $t$ (area $= v_0 t$) and a triangle of height $(v - v_0)$ and base $t$ (area $= \\frac{1}{2}(v - v_0)t$).",
+        "Substituting $v - v_0 = at$ gives $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Note that Aneesh prints $x = vt + \\frac{1}{2}at^2$ as a typographical slip for initial velocity $v_0$ (correctly printed $x = v_0 t + \\frac{1}{2}at^2$ in Kamil).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "c",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q039",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>The slope of the position&ndash;time graph of uniform motion gives:</p><ul><li>(a) acceleration</li><li>(b) velocity</li><li>(c) displacement</li><li>(d) force</li></ul>",
+      "steps": [
+        "The slope of an $x$&ndash;$t$ graph is $\\frac{\\Delta x}{\\Delta t}$.",
+        "Displacement divided by time interval is velocity, so the correct option is (b) velocity."
+      ],
+      "finalAnswer": "<p>(b) velocity</p>",
+      "boardTip": "Remember: slope of $x$&ndash;$t$ gives velocity; slope of $v$&ndash;$t$ gives acceleration.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q040",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of a ball thrown vertically upwards with an initial velocity is shown in figure. (a) What is the magnitude of initial velocity of the ball?</p>",
+      "steps": [
+        "The initial velocity corresponds to the velocity intercept on the vertical axis at $t = 0$.",
+        "Reading point $A$ at $t = 0$ on the graph gives $v_0 = +100\\text{ m}\\,\\mathrm{s}^{-1}$, so its magnitude is $100\\text{ m}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>$100\\text{ m}\\,\\mathrm{s}^{-1}$</p>",
+      "boardTip": "Read the vertical intercept at $t = 0$ ($100\\text{ m}\\,\\mathrm{s}^{-1}$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2020-q01-vt.png",
+          "alt": "Velocity-time graph for a ball thrown vertically upwards starting at +100 at t = 0, crossing zero at t = 10 s at B, and reaching -100 at t = 20 s at D.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "a",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q041",
+      "marks": "1½",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of a ball thrown vertically upwards with an initial velocity is shown in figure. (b) Calculate the distance travelled by the ball during $20\\text{ s}$, from the graph.</p>",
+      "steps": [
+        "Total distance travelled equals the sum of the magnitudes of the areas enclosed between the $v$&ndash;$t$ graph and the time axis.",
+        "From $0$ to $10\\text{ s}$ (upward trip): $\\text{Area}(\\text{triangle } OAB) = \\frac{1}{2} \\times 10 \\times 100 = 500\\text{ m}$.",
+        "From $10$ to $20\\text{ s}$ (downward trip): $|\\text{Area}(\\text{triangle } BCD)| = \\frac{1}{2} \\times 10 \\times 100 = 500\\text{ m}$.",
+        "Total distance travelled $= 500 + 500 = 1000\\text{ m}$."
+      ],
+      "finalAnswer": "<p>$1000\\text{ m}$</p>",
+      "boardTip": "Distance adds the magnitudes of both triangles ($500 + 500 = 1000\\text{ m}$); displacement over $20\\text{ s}$ would be $500 - 500 = 0\\text{ m}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2020-q01-vt.png",
+          "alt": "Velocity-time graph for a ball thrown vertically upwards starting at +100 at t = 0, crossing zero at t = 10 s at B, and reaching -100 at t = 20 s at D.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "b",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q042",
+      "marks": "1½",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of a ball thrown vertically upwards with an initial velocity is shown in figure. (c) Calculate the acceleration of the ball from the graph.</p>",
+      "steps": [
+        "Acceleration equals the slope of the velocity&ndash;time graph, $a = \\frac{\\Delta v}{\\Delta t}$.",
+        "Using $A(0, +100)$ and $B(10, 0)$ (or $D(20, -100)$): $a = \\frac{0 - 100}{10 - 0} = -10\\text{ m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "<p>$-10\\text{ m}\\,\\mathrm{s}^{-2}$</p>",
+      "boardTip": "Keep the negative sign in the slope because velocity decreases from $+100$ to $-100\\text{ m}\\,\\mathrm{s}^{-1}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2020-q01-vt.png",
+          "alt": "Velocity-time graph for a ball thrown vertically upwards starting at +100 at t = 0, crossing zero at t = 10 s at B, and reaching -100 at t = 20 s at D.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "c",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q043",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>Four pairs of initial and final positions of a body along an $x$-axis are given. Which pair gives a positive displacement of the body?</p><ul><li>(a) $-10\\text{ m}, +15\\text{ m}$</li><li>(b) $-5\\text{ m}, -12\\text{ m}$</li><li>(c) $2\\text{ m}, -5\\text{ m}$</li><li>(d) $2\\text{ m}, 1\\text{ m}$</li></ul>",
+      "steps": [
+        "Displacement is $\\Delta x = x_f - x_i$.",
+        "Compute each: (a) $15 - (-10) = +25\\text{ m}$; (b) $-12 - (-5) = -7\\text{ m}$; (c) $-5 - 2 = -7\\text{ m}$; (d) $1 - 2 = -1\\text{ m}$.",
+        "Only pair (a) gives a positive displacement ($+25\\text{ m}$)."
+      ],
+      "finalAnswer": "<p>(a) $-10\\text{ m}, +15\\text{ m}$</p>",
+      "boardTip": "Always subtract initial from final: $\\Delta x = x_f - x_i$, watching double negatives carefully.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "",
+        "page": 9,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q044",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>The position&ndash;time graph of two objects $A$ and $B$ are shown below. (a) Which body has greater velocity?</p>",
+      "steps": [
+        "The velocity of an object is equal to the slope ($\\tan \\theta$) of its position&ndash;time graph.",
+        "Since line $A$ makes a larger angle ($60^\\circ$) with the time axis than line $B$ ($30^\\circ$), $A$ has the steeper slope and therefore the greater velocity."
+      ],
+      "finalAnswer": "<p>Object $A$ has the greater velocity.</p>",
+      "boardTip": "State explicitly that slope of $x$&ndash;$t$ graph gives velocity and $\\tan 60^\\circ > \\tan 30^\\circ$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2020-q05-xt-ab.png",
+          "alt": "Position-time graph of two objects A and B starting from the origin, with line A inclined at 60 degrees and line B inclined at 30 degrees to the time axis.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q045",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>The position&ndash;time graph of two objects $A$ and $B$ are shown below. (b) Find the ratio of velocities of $A$ and $B$.</p>",
+      "steps": [
+        "Velocity equals the slope $\\tan \\theta$ of the $x$&ndash;$t$ graph.",
+        "Thus $\\frac{v_A}{v_B} = \\frac{\\tan 60^\\circ}{\\tan 30^\\circ} = \\frac{\\sqrt{3}}{1/\\sqrt{3}} = 3$."
+      ],
+      "finalAnswer": "<p>$$\\frac{v_A}{v_B} = 3 \\quad (3 : 1)$$</p>",
+      "boardTip": "Do not take the ratio of angles ($60/30 = 2$); velocity is proportional to $\\tan \\theta$, not $\\theta$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2020-q05-xt-ab.png",
+          "alt": "Position-time graph of two objects A and B starting from the origin, with line A inclined at 60 degrees and line B inclined at 30 degrees to the time axis.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q046",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>The velocity&ndash;time graph of an object is given below. (a) The area under this graph gives &hellip;&hellip;</p>",
+      "steps": [
+        "The area under a velocity&ndash;time graph over a time interval represents the integral $\\int v\\,dt$.",
+        "Hence the area under the $v$&ndash;$t$ graph gives the displacement of the object."
+      ],
+      "finalAnswer": "<p>Displacement</p>",
+      "boardTip": "Answer \"displacement\" rather than \"distance\".",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2019-q06-vt.png",
+          "alt": "Velocity-time graph showing a straight line starting from initial velocity v0 on the velocity axis with positive slope.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q047",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>The velocity&ndash;time graph of an object is given below. (b) Derive the relation $x = v_0 t + \\frac{1}{2}at^2$ using the above graph.</p>",
+      "steps": [
+        "Let the velocity at time $t$ be $v$. Displacement $x$ equals the area under the $v$&ndash;$t$ line between $0$ and $t$.",
+        "Divide the trapezium into a rectangle of area $v_0 t$ and a right triangle of area $\\frac{1}{2}(v - v_0)t$.",
+        "Using $v - v_0 = at$, we get $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Mark $v$ at time $t$ on your sketch so the triangle height $(v - v_0)$ is clearly defined.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2019-q06-vt.png",
+          "alt": "Velocity-time graph showing a straight line starting from initial velocity v0 on the velocity axis with positive slope.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q048",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>Free fall is a uniformly accelerated motion. (a) Draw the velocity&ndash;time graph of free fall.</p>",
+      "steps": [
+        "A freely falling body starts from rest ($v = 0$ at $t = 0$) and accelerates uniformly under gravity ($a = -9.8\\text{ m}\\,\\mathrm{s}^{-2}$ if upward is positive, or $+9.8\\text{ m}\\,\\mathrm{s}^{-2}$ if downward is positive).",
+        "Thus the $v$&ndash;$t$ graph is a straight line passing through the origin with constant slope $\\pm g$ (shown below with upward positive)."
+      ],
+      "finalAnswer": "<p>A straight line through the origin with constant slope $-9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (upward positive) or $+9.8\\text{ m}\\,\\mathrm{s}^{-2}$ (downward positive).</p>",
+      "boardTip": "Official 2019 key accepts either downward-sloping ($v = -gt$) or upward-sloping ($v = +gt$) line from the origin.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-hspta-q05a-freefall-vt-ans.png",
+          "alt": "Velocity-time graph for a freely falling object starting from rest at the origin with constant negative slope -9.8 m/s^2.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q049",
+      "marks": "3",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>Free fall is a uniformly accelerated motion. (b) A ball is thrown vertically upwards with a velocity of $20\\text{ m}\\,\\mathrm{s}^{-1}$ from the top of a building. The height of the point from where the ball is thrown is $25.0\\text{ m}$ from the ground. (i) How high will the ball rise? (ii) How long will it be before the ball hits the ground?</p>",
+      "steps": [
+        "(i) Take upward as positive and $y_0 = 0$ at the top of the building, with $v_0 = +20\\text{ m}\\,\\mathrm{s}^{-1}$ and $v = 0$ at the highest point. Using $v^2 = v_0^2 + 2ay$:",
+        "With $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$ ($a = -10$): $0 = 20^2 - 2(10)y \\implies y = 20\\text{ m}$ above the building (or with $g = 9.8\\text{ m}\\,\\mathrm{s}^{-2}$: $y = \\frac{400}{19.6} = 20.41\\text{ m}$ above the building, i.e. $45.41\\text{ m}$ from the ground).",
+        "(ii) At the ground, net displacement is $y = -25.0\\text{ m}$. Using $y = v_0 t + \\frac{1}{2}at^2$:",
+        "With $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$: $-25 = 20t - 5t^2 \\implies t^2 - 4t - 5 = 0 \\implies t = 5\\text{ s}$.",
+        "With $g = 9.8\\text{ m}\\,\\mathrm{s}^{-2}$: $-25 = 20t - 4.9t^2 \\implies 4.9t^2 - 20t - 25 = 0 \\implies t = \\frac{20 + \\sqrt{400 + 490}}{9.8} \\approx 5.08\\text{ s}$."
+      ],
+      "finalAnswer": "<p>(i) $20\\text{ m}$ above the building (or $20.41\\text{ m}$ using $g = 9.8\\text{ m}\\,\\mathrm{s}^{-2}$); (ii) $5\\text{ s}$ (or $5.08\\text{ s}$ using $g = 9.8\\text{ m}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "Because the problem does not fix $g$, state your chosen value ($g = 10\\text{ m}\\,\\mathrm{s}^{-2}$ or $9.8\\text{ m}\\,\\mathrm{s}^{-2}$) explicitly; both are valid.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q050",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>Position ($r$) &ndash; time ($t$) graphs of two objects $A$ and $B$ are shown below. At what time the objects meet?</p>",
+      "steps": [
+        "Two objects meet when they occupy the same position at the same instant, which corresponds to the intersection point of their position&ndash;time graphs.",
+        "Reading the time coordinate of the intersection of lines $A$ and $B$ gives $t = 3\\text{ s}$ (at position $80\\text{ m}$)."
+      ],
+      "finalAnswer": "<p>At $t = 3\\text{ s}$.</p>",
+      "boardTip": "Follow the dashed vertical line from the intersection down to the time axis ($3\\text{ s}$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2019-q08-rt-meet.png",
+          "alt": "Position-time graphs of objects A and B intersecting at t = 3 s and position 80 m; A starts at 0 m and B starts at 40 m.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2019,
+        "number": 8,
+        "part": "",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q051",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch02-t06"
+      ],
+      "question": "<p>A car travelling at a speed $54\\text{ km}\\,\\mathrm{h}^{-1}$ is brought to rest in $90\\text{ s}$. Find the distance travelled by the car before coming to rest.</p>",
+      "steps": [
+        "Convert initial speed to SI units: $u = 54\\text{ km}\\,\\mathrm{h}^{-1} = 54 \\times \\frac{5}{18} = 15\\text{ m}\\,\\mathrm{s}^{-1}$. Final speed $v = 0$, time $t = 90\\text{ s}$.",
+        "Find uniform acceleration: $a = \\frac{v - u}{t} = \\frac{0 - 15}{90} = -\\frac{1}{6}\\text{ m}\\,\\mathrm{s}^{-2}$.",
+        "Calculate distance travelled: $s = \\frac{u + v}{2}t = \\frac{15 + 0}{2} \\times 90 = 675\\text{ m}$ (equivalently $s = ut + \\frac{1}{2}at^2 = 1350 - 675 = 675\\text{ m}$)."
+      ],
+      "finalAnswer": "<p>$675\\text{ m}$</p>",
+      "boardTip": "Convert $54\\text{ km}\\,\\mathrm{h}^{-1} = 15\\text{ m}\\,\\mathrm{s}^{-1}$ first; using $s = \\frac{u+v}{2}t$ avoids rounding error from $a = -0.167\\text{ m}\\,\\mathrm{s}^{-2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q052",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch02-t07"
+      ],
+      "question": "<p>Two parallel rail tracks run north&ndash;south. Train $A$ moves north with a speed of $15\\text{ m}\\,\\mathrm{s}^{-1}$ and train $B$ moves south with a speed of $25\\text{ m}\\,\\mathrm{s}^{-1}$. (a) What is the velocity of $B$ with respect to $A$?</p>",
+      "steps": [
+        "Take north as the positive direction ($+$) and south as negative ($-$). Then $v_A = +15\\text{ m}\\,\\mathrm{s}^{-1}$ and $v_B = -25\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Velocity of $B$ relative to $A$: $v_{BA} = v_B - v_A = -25 - 15 = -40\\text{ m}\\,\\mathrm{s}^{-1}$, i.e. $40\\text{ m}\\,\\mathrm{s}^{-1}$ due south."
+      ],
+      "finalAnswer": "<p>$40\\text{ m}\\,\\mathrm{s}^{-1}$ due south ($-40\\text{ m}\\,\\mathrm{s}^{-1}$).</p>",
+      "boardTip": "Fix one direction as positive before applying $v_{BA} = v_B - v_A$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q053",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch02-t07"
+      ],
+      "question": "<p>Two parallel rail tracks run north&ndash;south. Train $A$ moves north with a speed of $15\\text{ m}\\,\\mathrm{s}^{-1}$ and train $B$ moves south with a speed of $25\\text{ m}\\,\\mathrm{s}^{-1}$. (b) What is the velocity of the ground with respect to $B$?</p>",
+      "steps": [
+        "With north positive, $v_G = 0$ and $v_B = -25\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Velocity of ground with respect to $B$: $v_{GB} = v_G - v_B = 0 - (-25) = +25\\text{ m}\\,\\mathrm{s}^{-1}$, i.e. $25\\text{ m}\\,\\mathrm{s}^{-1}$ due north."
+      ],
+      "finalAnswer": "<p>$25\\text{ m}\\,\\mathrm{s}^{-1}$ due north ($+25\\text{ m}\\,\\mathrm{s}^{-1}$).</p>",
+      "boardTip": "To a passenger on southward train $B$, the stationary ground appears to move northward at $25\\text{ m}\\,\\mathrm{s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q054",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch02-t07"
+      ],
+      "question": "<p>Two parallel rail tracks run north&ndash;south. Train $A$ moves north with a speed of $15\\text{ m}\\,\\mathrm{s}^{-1}$ and train $B$ moves south with a speed of $25\\text{ m}\\,\\mathrm{s}^{-1}$. (c) What is the velocity of a monkey running on the roof of train $A$ against its motion (with a velocity of $5\\text{ m}\\,\\mathrm{s}^{-1}$ with respect to train $A$) as observed by a man standing on the ground?</p>",
+      "steps": [
+        "With north positive, train $A$ has velocity $v_{AG} = +15\\text{ m}\\,\\mathrm{s}^{-1}$, and the monkey running against $A$ has $v_{MA} = -5\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Velocity of the monkey relative to the ground: $v_{MG} = v_{MA} + v_{AG} = -5 + 15 = +10\\text{ m}\\,\\mathrm{s}^{-1}$, i.e. $10\\text{ m}\\,\\mathrm{s}^{-1}$ due north."
+      ],
+      "finalAnswer": "<p>$10\\text{ m}\\,\\mathrm{s}^{-1}$ due north ($+10\\text{ m}\\,\\mathrm{s}^{-1}$).</p>",
+      "boardTip": "Remember $v_{MA} = v_{MG} - v_{AG}$, so $v_{MG} = v_{MA} + v_{AG}$ (do not subtract $15$ from $-5$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "c",
+        "page": 10,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q055",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Using a suitable velocity&ndash;time graph, derive the relation $x = v_0 t + \\frac{1}{2}at^2$.</p>",
+      "steps": [
+        "Plot a straight-line $v$&ndash;$t$ graph for uniform acceleration starting from initial velocity $v_0$ at $t = 0$ and reaching $v$ at time $t$.",
+        "Displacement $x$ equals the area under the graph: $\\text{Area of rectangle } (v_0 t) + \\text{Area of triangle } \\frac{1}{2}(v - v_0)t$.",
+        "Substituting $v - v_0 = at$ gives $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Drawing the $v$&ndash;$t$ graph carries 1 mark and the area derivation carries 1 mark in the official 2018 key.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 11,
+        "part": "",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q056",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>A body falling under the effect of gravity is said to be in free fall. (a) Draw the velocity&ndash;time graph for a freely falling object.</p>",
+      "steps": [
+        "Released from rest ($v = 0$ at $t = 0$), a freely falling body has constant acceleration due to gravity ($g = 9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward).",
+        "Its $v$&ndash;$t$ graph is a straight line through the origin with constant slope ($-9.8\\text{ m}\\,\\mathrm{s}^{-2}$ taking upward positive, or $+9.8\\text{ m}\\,\\mathrm{s}^{-2}$ taking downward positive)."
+      ],
+      "finalAnswer": "<p>A straight line passing through the origin with constant slope $\\pm 9.8\\text{ m}\\,\\mathrm{s}^{-2}$.</p>",
+      "boardTip": "Either upward-positive or downward-positive orientation is accepted in the 2018 official key.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-hspta-q05a-freefall-vt-ans.png",
+          "alt": "Velocity-time graph for a freely falling object starting from rest at the origin with constant negative slope -9.8 m/s^2.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 12,
+        "part": "a",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q057",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>A body falling under the effect of gravity is said to be in free fall. (b) Define uniform acceleration.</p>",
+      "steps": [
+        "A body is said to move with uniform acceleration if its velocity changes by equal amounts in equal intervals of time, however small the intervals may be.",
+        "Mathematically, $\\vec{a} = \\frac{\\Delta \\vec{v}}{\\Delta t} = \\text{constant}$."
+      ],
+      "finalAnswer": "<p>Equal changes in velocity in equal intervals of time (along a fixed direction).</p>",
+      "boardTip": "Specify \"equal changes in velocity\" (not speed) in equal intervals of time.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 12,
+        "part": "b",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q058",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>A body falling under the effect of gravity is said to be in free fall. (c) From the given figures, identify the figure which represents uniformly accelerated motion.</p>",
+      "steps": [
+        "Check each graph: fig (1) horizontal $x$&ndash;$t$ means rest; fig (2) inclined $x$&ndash;$t$ means constant velocity ($a = 0$); fig (4) inclined $a$&ndash;$t$ means non-uniformly increasing acceleration.",
+        "fig (3) shows an inclined straight line on a velocity&ndash;time ($v$&ndash;$t$) graph, meaning constant slope $\\frac{\\Delta v}{\\Delta t} = a$, i.e. uniformly accelerated motion."
+      ],
+      "finalAnswer": "<p>fig (3)</p>",
+      "boardTip": "Watch the vertical axis labels carefully: a straight inclined line on $x$&ndash;$t$ is uniform velocity, whereas on $v$&ndash;$t$ it is uniform acceleration.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2018-q12-four-graphs.png",
+          "alt": "Four motion graphs: fig (1) horizontal position-time, fig (2) inclined position-time, fig (3) inclined velocity-time, and fig (4) inclined acceleration-time.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2018,
+        "number": 12,
+        "part": "c",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q059",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>An object moving along a straight line covers equal distances in equal intervals of time; it is said to be in uniform motion along a straight line. (a) The position&ndash;time graph of an object in uniform motion is &hellip;&hellip;&hellip;&hellip;</p><ul><li>(i) a straight line parallel to the time axis.</li><li>(ii) a straight line parallel to the position axis.</li><li>(iii) a straight line inclined to the time axis.</li><li>(iv) a parabola.</li></ul>",
+      "steps": [
+        "In uniform motion, velocity $v = \\frac{\\Delta x}{\\Delta t}$ is constant and non-zero (for a moving object), so $x = x_0 + vt$.",
+        "Therefore its position&ndash;time graph is (iii) a straight line inclined to the time axis."
+      ],
+      "finalAnswer": "<p>(iii) a straight line inclined to the time axis.</p>",
+      "boardTip": "A line parallel to the time axis represents an object at rest ($v = 0$), not uniform motion with non-zero speed.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 13,
+        "part": "a",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q060",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>An object moving along a straight line covers equal distances in equal intervals of time; it is said to be in uniform motion along a straight line. (b) Derive the relation $x = v_0 t + \\frac{1}{2}at^2$ for uniformly accelerated motion with the help of velocity&ndash;time graph.</p>",
+      "steps": [
+        "Sketch the $v$&ndash;$t$ graph rising linearly from $v_0$ at $t = 0$ to $v$ at time $t$.",
+        "Displacement $x$ equals the area under the graph, split into rectangle $v_0 t$ and triangle $\\frac{1}{2}(v - v_0)t$.",
+        "Using $v - v_0 = at$, we obtain $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Always include the labelled $v$&ndash;$t$ sketch when the question asks \"with the help of velocity&ndash;time graph\".",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 13,
+        "part": "b",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q061",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>An object moving along a straight line covers equal distances in equal intervals of time; it is said to be in uniform motion along a straight line. (c) Which of the following statements is/are TRUE?</p><ul><li>(i) An object with constant velocity has always constant speed.</li><li>(ii) An object with constant speed has always constant velocity.</li><li>(iii) An object with zero velocity has always zero acceleration.</li><li>(iv) An object with zero acceleration has always zero velocity.</li></ul>",
+      "steps": [
+        "Speed is the magnitude of velocity ($|\\vec{v}|$). If the velocity vector is constant, both its magnitude (speed) and direction are constant — so (i) is True.",
+        "(ii) is false (uniform circular motion has constant speed, changing velocity); (iii) is false (ball at highest point has $v = 0, a = -g$); (iv) is false (constant non-zero velocity has $a = 0$)."
+      ],
+      "finalAnswer": "<p>(i) An object with constant velocity has always constant speed.</p>",
+      "boardTip": "Check counterexamples for the other three: uniform circular motion for (ii), peak of vertical throw for (iii), and uniform motion for (iv).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 13,
+        "part": "c",
+        "page": 11,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q062",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>An object released near the surface of the earth is said to be in free fall. (Neglect the air resistance) (a) Choose the correct alternative from the clues given at the end of the statement: &ldquo;Free fall is an example of &hellip;&hellip;&hellip;&hellip; accelerated motion&rdquo; (uniformly / non-uniformly).</p>",
+      "steps": [
+        "Near the Earth's surface (neglecting air resistance), the acceleration due to gravity $g \\approx 9.8\\text{ m}\\,\\mathrm{s}^{-2}$ is constant in magnitude and direction.",
+        "Hence free fall is an example of uniformly accelerated motion."
+      ],
+      "finalAnswer": "<p>uniformly</p>",
+      "boardTip": "State \"uniformly\" — constant gravitational acceleration $g$ near the Earth's surface.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 14,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q063",
+      "marks": "3",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch02-t08"
+      ],
+      "question": "<p>An object released near the surface of the earth is said to be in free fall. (b) The incomplete table shows the velocity ($v$) of a freely falling object in a time interval of $1\\text{ s}$. (Take $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$). Complete the table and draw the velocity&ndash;time graph.</p><table class=\"data-table\"><thead><tr><th>Time ($t$) $\\mathrm{s}$</th><th>Velocity ($v$) $\\mathrm{m}\\,\\mathrm{s}^{-1}$</th></tr></thead><tbody><tr><td>$0$</td><td>$0$</td></tr><tr><td>$1$</td><td>&hellip;</td></tr><tr><td>$2$</td><td>&hellip;</td></tr><tr><td>$3$</td><td>$30$</td></tr><tr><td>$4$</td><td>$40$</td></tr><tr><td>$5$</td><td>$50$</td></tr></tbody></table>",
+      "steps": [
+        "Using $v = gt$ with $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$: at $t = 1\\text{ s}$, $v = 10 \\times 1 = 10\\text{ m}\\,\\mathrm{s}^{-1}$; at $t = 2\\text{ s}$, $v = 10 \\times 2 = 20\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Plot time $t$ ($0$ to $5\\text{ s}$) on the horizontal axis and velocity $v$ ($0$ to $50\\text{ m}\\,\\mathrm{s}^{-1}$) on the vertical axis.",
+        "Joining $(0,0), (1,10), (2,20), (3,30), (4,40), (5,50)$ gives a straight line passing through the origin with constant slope $10\\text{ m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "<p>Missing velocities: $10\\text{ m}\\,\\mathrm{s}^{-1}$ (at $t = 1\\text{ s}$) and $20\\text{ m}\\,\\mathrm{s}^{-1}$ (at $t = 2\\text{ s}$); the $v$&ndash;$t$ graph is a straight line from $(0,0)$ to $(5,50)$.</p>",
+      "boardTip": "Show the completed table clearly and plot all six points on the straight-line $v$&ndash;$t$ graph.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 14,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q064",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>An object released near the surface of the earth is said to be in free fall. (c) Area under velocity&ndash;time graph gives &hellip;&hellip;&hellip;&hellip;</p>",
+      "steps": [
+        "The area under a velocity&ndash;time graph between two instants $t_1$ and $t_2$ equals $\\int_{t_1}^{t_2} v\\,dt$.",
+        "Therefore it gives the displacement of the object in that time interval."
+      ],
+      "finalAnswer": "<p>Displacement</p>",
+      "boardTip": "Write \"displacement\" cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2017,
+        "number": 14,
+        "part": "c",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q065",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of a body is given below. (a) Which portion of the graph represents uniform retardation?</p><ul><li>(i) $OA$</li><li>(ii) $AB$</li><li>(iii) $BC$</li><li>(iv) $OC$</li></ul>",
+      "steps": [
+        "Uniform retardation corresponds to a straight-line segment with negative slope (velocity decreasing uniformly with time).",
+        "In the graph, $OA$ shows uniform acceleration ($0 \\to 6\\text{ m}\\,\\mathrm{s}^{-1}$), $AB$ shows uniform velocity ($6\\text{ m}\\,\\mathrm{s}^{-1}$), and $BC$ shows velocity decreasing linearly from $6\\text{ m}\\,\\mathrm{s}^{-1}$ to $0$, i.e. uniform retardation."
+      ],
+      "finalAnswer": "<p>(iii) $BC$</p>",
+      "boardTip": "Negative constant slope on a $v$&ndash;$t$ graph represents uniform retardation.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2016-q15-vt-trap.png",
+          "alt": "Velocity-time trapezoid graph OABC rising from 0 to 6 m/s in 2 s, staying constant until 7 s, and falling to 0 at 10 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 15,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q066",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of a body is given below. (b) Find the displacement in time $2\\text{ s}$ to $7\\text{ s}$.</p>",
+      "steps": [
+        "Displacement equals the area under the velocity&ndash;time graph between $t = 2\\text{ s}$ and $t = 7\\text{ s}$ (segment $AB$).",
+        "This region is a rectangle of height $6\\text{ m}\\,\\mathrm{s}^{-1}$ and width $(7 - 2) = 5\\text{ s}$, so displacement $= 6 \\times 5 = 30\\text{ m}$."
+      ],
+      "finalAnswer": "<p>$30\\text{ m}$</p>",
+      "boardTip": "Multiply the height ($6\\text{ m}\\,\\mathrm{s}^{-1}$) by the interval width ($7 - 2 = 5\\text{ s}$), not by $7\\text{ s}$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2016-q15-vt-trap.png",
+          "alt": "Velocity-time trapezoid graph OABC rising from 0 to 6 m/s in 2 s, staying constant until 7 s, and falling to 0 at 10 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 15,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q067",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>A stone is dropped from a height $h$. Arrive at an expression for the time taken to reach the ground.</p>",
+      "steps": [
+        "Taking downward as positive, initial velocity $u = 0$, acceleration $a = g$, and displacement $s = h$.",
+        "Substitute into $s = ut + \\frac{1}{2}at^2$: $h = 0 + \\frac{1}{2}gt^2$.",
+        "Solving for $t$: $t^2 = \\frac{2h}{g} \\implies t = \\sqrt{\\frac{2h}{g}}$."
+      ],
+      "finalAnswer": "$$t = \\sqrt{\\frac{2h}{g}}$$",
+      "boardTip": "Set $u = 0$ because the stone is \"dropped\", not thrown.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 15,
+        "part": "c",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q068",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of an object is given below. (a) What type of motion is indicated by the above graph?</p>",
+      "steps": [
+        "The $v$&ndash;$t$ graph is a straight line passing through the origin with a constant positive slope.",
+        "Since the slope of $v$&ndash;$t$ equals acceleration, the object is in uniformly accelerated motion starting from rest."
+      ],
+      "finalAnswer": "<p>Uniformly accelerated motion (starting from rest).</p>",
+      "boardTip": "Mention both \"uniformly accelerated motion\" and (optionally) \"starting from rest\" since it passes through the origin.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2016-q16-vt.png",
+          "alt": "Velocity-time graph showing a straight line starting from the origin with uniform positive slope.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q069",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Velocity&ndash;time graph of an object is given below. (b) Derive a relation connecting the displacement and time for this type of motion.</p>",
+      "steps": [
+        "From the $v$&ndash;$t$ graph starting at the origin ($v_0 = 0$) and reaching velocity $v$ at time $t$, displacement $x$ equals the area of the right triangle under the line.",
+        "Thus $x = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} v t$.",
+        "Since slope $a = \\frac{v}{t} \\implies v = at$, substituting gives $x = \\frac{1}{2}at^2$ (or $x = v_0 t + \\frac{1}{2}at^2$ in general)."
+      ],
+      "finalAnswer": "$$x = \\frac{1}{2}at^2 \\quad (\\text{or } x = v_0 t + \\frac{1}{2}at^2 \\text{ for } v_0 \\neq 0)$$",
+      "boardTip": "Show the triangle area $\\frac{1}{2}vt$ and substitute $v = at$ (and note the general form $v_0 t + \\frac{1}{2}at^2$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2016-q16-vt.png",
+          "alt": "Velocity-time graph showing a straight line starting from the origin with uniform positive slope.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q070",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>(c) The ratio of velocity to speed of an object is &hellip;&hellip;&hellip;&hellip;</p><ul><li>(i) One</li><li>(ii) Greater than one</li><li>(iii) Less than one</li><li>(iv) Either less than one or equal to one</li></ul>",
+      "steps": [
+        "Velocity magnitude over an interval is $\\frac{|\\text{displacement}|}{\\text{time}}$ and speed is $\\frac{\\text{distance}}{\\text{time}}$.",
+        "Since $|\\text{displacement}| \\le \\text{distance}$, the ratio of magnitude of velocity to speed is always $\\le 1$, i.e. either less than one or equal to one."
+      ],
+      "finalAnswer": "<p>(iv) Either less than one or equal to one</p>",
+      "boardTip": "Watch the word order: velocity/speed is $\\le 1$, whereas distance/displacement is $\\ge 1$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2016,
+        "number": 16,
+        "part": "c",
+        "page": 13,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q071",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>Figure 1 shows displacement&ndash;time graph of runner $A$. Figure 2 shows velocity&ndash;time graph of runner $B$. (a) Identify the type of motion runner $A$ has.</p><ul><li>(i) Uniform motion</li><li>(ii) Non-uniform motion</li><li>(iii) Accelerated motion</li><li>(iv) Jerking motion</li></ul>",
+      "steps": [
+        "Figure 1 is a displacement&ndash;time graph that is a straight line inclined at a constant angle $\\theta_1$ to the time axis.",
+        "Constant slope on a displacement&ndash;time graph means constant velocity, so runner $A$ is in (i) Uniform motion."
+      ],
+      "finalAnswer": "<p>(i) Uniform motion</p>",
+      "boardTip": "Check the vertical axis of Figure 1 (Displacement), not Velocity.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2015-q17-runners.png",
+          "alt": "Two graphs: Figure 1 displacement-time graph of runner A inclined at theta1, and Figure 2 velocity-time graph of runner B inclined at theta2.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 17,
+        "part": "a",
+        "page": 13,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q072",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Figure 1 shows displacement&ndash;time graph of runner $A$. Figure 2 shows velocity&ndash;time graph of runner $B$. (b) Derive a mathematical relation that connects displacement, velocity and time for runner $A$.</p>",
+      "steps": [
+        "From Figure 1, runner $A$ moves with constant velocity $v$ starting from $x = 0$ at $t = 0$.",
+        "By definition of constant velocity, the slope of the displacement&ndash;time graph is $v = \\frac{x - 0}{t - 0} = \\frac{x}{t}$.",
+        "Rearranging gives the displacement&ndash;velocity&ndash;time relation for uniform motion: $x = vt$ (or $s = vt$)."
+      ],
+      "finalAnswer": "$$x = vt$$",
+      "boardTip": "Runner $A$ has uniform motion ($a = 0$), so the correct relation is $x = vt$, not $v^2 = u^2 + 2as$ (which HSPTA mistakenly printed).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2015-q17-runners.png",
+          "alt": "Two graphs: Figure 1 displacement-time graph of runner A inclined at theta1, and Figure 2 velocity-time graph of runner B inclined at theta2.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 17,
+        "part": "b",
+        "page": 13,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q073",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Figure 1 shows displacement&ndash;time graph of runner $A$. Figure 2 shows velocity&ndash;time graph of runner $B$. (c) Analysing the above two graphs, find which runner will win the race. Why? (Here $\\theta_1 > \\theta_2$.)</p>",
+      "steps": [
+        "Runner $A$ moves with constant velocity $v_A = \\tan \\theta_1$ (no acceleration), whereas runner $B$'s velocity increases linearly with time ($v_B = a t$ where $a = \\tan \\theta_2 > 0$).",
+        "Because runner $B$ continuously accelerates, $v_B$ eventually exceeds $v_A$ and $B$'s displacement ($\\frac{1}{2}at^2$) overtakes $A$'s ($v_A t$); hence runner $B$ wins a sufficiently long race. (Note: on short time scales, numerical comparison of $\\tan\\theta_1$ and $\\tan\\theta_2$ depends on axis scales.)"
+      ],
+      "finalAnswer": "<p>Runner $B$ will win the race (for a sufficiently long race), because runner $B$'s velocity increases continuously with time whereas runner $A$ moves with constant velocity.</p>",
+      "boardTip": "Highlight the physical contrast: $A$ has constant velocity while $B$ has uniform positive acceleration.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2015-q17-runners.png",
+          "alt": "Two graphs: Figure 1 displacement-time graph of runner A inclined at theta1, and Figure 2 velocity-time graph of runner B inclined at theta2.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 17,
+        "part": "c",
+        "page": 13,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q074",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>Position&ndash;time graph of a body is given. (a) Estimate the velocity during the time interval $t = 2\\text{ s}$ to $t = 3\\text{ s}$.</p>",
+      "steps": [
+        "From the graph, read the positions at $t_1 = 2\\text{ s}$ and $t_2 = 3\\text{ s}$: $x_1 = 10\\text{ m}$ and $x_2 = 30\\text{ m}$.",
+        "Average velocity during this interval equals the chord slope: $v = \\frac{x_2 - x_1}{t_2 - t_1} = \\frac{30 - 10}{3 - 2} = 20\\text{ m}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>$20\\text{ m}\\,\\mathrm{s}^{-1}$</p>",
+      "boardTip": "Follow the dashed horizontal guide lines closely: at $t = 3\\text{ s}$, the line goes to $30\\text{ m}$ (not $35\\text{ m}$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2015-q18-xt-curve.png",
+          "alt": "Curved position-time graph starting at x = 5 m at t = 0, rising through 10 m at t = 2 s and 30 m at t = 3 s, then flattening near 40 m at t = 4 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "a",
+        "page": 13,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q075",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>(b) Displacement of an object is proportional to $t^3$. Show that its acceleration is increasing with time.</p>",
+      "steps": [
+        "Given $x \\propto t^3$, write $x = kt^3$ where $k$ is a positive constant.",
+        "Differentiate with respect to $t$ to find velocity: $v = \\frac{dx}{dt} = 3kt^2$.",
+        "Differentiate again to find acceleration: $a = \\frac{dv}{dt} = 6kt$. Since $a \\propto t$, acceleration increases linearly with time."
+      ],
+      "finalAnswer": "<p>$a = 6kt \\implies a \\propto t$, so acceleration increases linearly with time.</p>",
+      "boardTip": "Use a proportionality constant $k$ ($x = kt^3$) rather than differentiating $t^3$ without a constant.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2015,
+        "number": 18,
+        "part": "b",
+        "page": 13,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q076",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Velocity is defined as the rate of change of displacement. (a) Distinguish between average velocity and instantaneous velocity.</p>",
+      "steps": [
+        "Average velocity over a finite time interval $\\Delta t$ is the total displacement divided by the time interval: $v_{\\text{av}} = \\frac{\\Delta x}{\\Delta t}$.",
+        "Instantaneous velocity is the velocity at a specific instant $t$, given by the limit of average velocity as $\\Delta t \\to 0$: $v = \\lim_{\\Delta t \\to 0}\\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt}$."
+      ],
+      "finalAnswer": "<p>$v_{\\text{av}} = \\frac{\\Delta x}{\\Delta t}$ (over a time interval); $v = \\frac{dx}{dt}$ (at a specific instant, equal to the tangent slope of the $x$&ndash;$t$ graph).</p>",
+      "boardTip": "State both formulas and mention interval vs instant.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 19,
+        "part": "a",
+        "page": 13,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q077",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Velocity is defined as the rate of change of displacement. (b) When does the average velocity become equal to the instantaneous velocity?</p>",
+      "steps": [
+        "When an object moves with constant (uniform) velocity along a straight line, its velocity does not change with time.",
+        "In that case $\\frac{\\Delta x}{\\Delta t} = \\frac{dx}{dt} = \\text{constant}$, so average velocity equals instantaneous velocity at every instant."
+      ],
+      "finalAnswer": "<p>During uniform motion (when velocity is constant).</p>",
+      "boardTip": "Say \"during uniform motion\" or \"when velocity is constant\".",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 19,
+        "part": "b",
+        "page": 13,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q078",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Velocity is defined as the rate of change of displacement. (c) A car travels from $A$ to $B$ at $60\\text{ km}\\,\\mathrm{h}^{-1}$ and returns to $A$ at $90\\text{ km}\\,\\mathrm{h}^{-1}$. What is its average velocity and average speed?</p>",
+      "steps": [
+        "Since the car returns to its starting point $A$, total displacement $= 0$, so average velocity $= \\frac{0}{t} = 0$.",
+        "Let the one-way distance $AB$ be $d$. Total distance $= 2d$ and total time $= \\frac{d}{60} + \\frac{d}{90} = \\frac{5d}{180} = \\frac{d}{36}\\text{ h}$.",
+        "Average speed $= \\frac{2d}{d/36} = 72\\text{ km}\\,\\mathrm{h}^{-1}$ (or using harmonic mean $\\frac{2v_1 v_2}{v_1 + v_2} = \\frac{2 \\times 60 \\times 90}{60 + 90} = 72\\text{ km}\\,\\mathrm{h}^{-1} = 20\\text{ m}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>Average velocity $= 0$; average speed $= 72\\text{ km}\\,\\mathrm{h}^{-1}$ ($20\\text{ m}\\,\\mathrm{s}^{-1}$).</p>",
+      "boardTip": "Never take the arithmetic mean $\\frac{60+90}{2} = 75$; for equal distances use the harmonic mean $\\frac{2v_1 v_2}{v_1 + v_2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 19,
+        "part": "c",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q079",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>Acceleration is defined as the rate of change of velocity. (a) Is it possible for a body to have acceleration without velocity? Explain.</p>",
+      "steps": [
+        "Yes, it is possible for a body to have zero velocity at an instant while having non-zero acceleration.",
+        "For example, when a ball is thrown vertically upwards, at its highest point its velocity is momentarily zero ($v = 0$), while gravitational acceleration $a = -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward) still acts on it."
+      ],
+      "finalAnswer": "<p>Yes — for example, a ball thrown vertically upwards has $v = 0$ at its highest point while $a = -g$ acts downward.</p>",
+      "boardTip": "Give the \"Yes\" verdict plus the vertical-throw highest-point example.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "a",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q080",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration is defined as the rate of change of velocity. (b) Draw the velocity&ndash;time graph of a body moving with uniform acceleration $a$ and initial velocity $v_0$.</p>",
+      "steps": [
+        "For uniform acceleration $a$ with initial velocity $v_0$, $v = v_0 + at$.",
+        "Plot velocity on the vertical axis and time on the horizontal axis as a straight line starting at $(0, v_0)$ and rising to $(t, v)$ with constant positive slope $a$."
+      ],
+      "finalAnswer": "<p>A straight line inclined to the time axis starting at $v_0$ on the velocity axis and rising uniformly with slope $a$.</p>",
+      "boardTip": "Start the line at $v_0 > 0$ on the vertical axis (not at the origin), as the question specifies initial velocity $v_0$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-hspta-q16-vt-slope-ans.png",
+          "alt": "Velocity-time graph for uniformly accelerated motion showing an upward-sloping straight line starting above the origin with slope triangle ADE.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "b",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q081",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration is defined as the rate of change of velocity. (c) Using the above graph, obtain the equation for displacement in time $t$.</p>",
+      "steps": [
+        "Displacement $x$ equals the area under the $v$&ndash;$t$ graph between $0$ and $t$.",
+        "Decompose the area into a rectangle of height $v_0$ and width $t$ (area $= v_0 t$) and a triangle of base $t$ and height $(v - v_0)$ (area $= \\frac{1}{2}(v - v_0)t$).",
+        "Since $v - v_0 = at$, $x = v_0 t + \\frac{1}{2}at^2$."
+      ],
+      "finalAnswer": "$$x = v_0 t + \\frac{1}{2}at^2$$",
+      "boardTip": "Name the rectangle and triangle clearly and substitute $v - v_0 = at$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2014,
+        "number": 20,
+        "part": "c",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q082",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration&ndash;time graph of a body is shown below. (a) Draw the corresponding velocity&ndash;time graph.</p>",
+      "steps": [
+        "The $a$&ndash;$t$ graph is a horizontal line at a positive constant value, so the acceleration $a$ is uniform and positive.",
+        "Since the slope of the $v$&ndash;$t$ graph equals acceleration, the corresponding $v$&ndash;$t$ graph is a straight line with constant positive slope (starting at the origin if $u = 0$, or at $(0, v_0)$)."
+      ],
+      "finalAnswer": "<p>A straight line inclined upward to the time axis with constant positive slope.</p>",
+      "boardTip": "Constant positive $a$ integrates to a linearly increasing $v$&ndash;$t$ line.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2013-q21-at-const.png",
+          "alt": "Acceleration-time graph showing a horizontal line at positive constant acceleration.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 21,
+        "part": "a",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q083",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration&ndash;time graph of a body is shown below. (b) What does the area under the velocity&ndash;time graph represent?</p>",
+      "steps": [
+        "On a $v$&ndash;$t$ graph, the area of an element is $v\\,dt = dx$.",
+        "Thus the area under the velocity&ndash;time graph represents the displacement of the body in that time interval."
+      ],
+      "finalAnswer": "<p>Displacement</p>",
+      "boardTip": "Answer \"displacement\" (with sign).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 21,
+        "part": "b",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q084",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>Acceleration&ndash;time graph of a body is shown below. (c) Arrive at a relation connecting velocity ($v$) and time ($t$) for a uniformly accelerated body.</p>",
+      "steps": [
+        "For a body moving with uniform acceleration $a$ and initial velocity $u$ at $t = 0$, acceleration is the constant rate of change of velocity: $a = \\frac{v - u}{t}$.",
+        "Multiply both sides by $t$: $v - u = at \\implies v = u + at$ (or $v = v_0 + at$)."
+      ],
+      "finalAnswer": "$$v = u + at$$",
+      "boardTip": "Equivalently, you can read the slope $\\frac{v - u}{t} = a$ from the $v$&ndash;$t$ graph drawn in part (a).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 21,
+        "part": "c",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q085",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Figure given below shows the motion of a school bus starting from the point $O$ and travels along a straight line. (a) Complete the following table:</p><table class=\"data-table\"><thead><tr><th>Time taken</th><th>Displacement from $O$</th><th>Velocity</th></tr></thead><tbody><tr><td>$2\\text{ s}$</td><td>$10 - 0 = 10\\text{ m}$</td><td>&hellip;&hellip;&hellip;&hellip;</td></tr><tr><td>$10\\text{ s}$</td><td>&hellip;&hellip;&hellip;&hellip;</td><td>$5\\text{ m}\\,\\mathrm{s}^{-1}$</td></tr></tbody></table>",
+      "steps": [
+        "At $t = 2\\text{ s}$, displacement from $O$ is $10\\text{ m}$, so velocity $= \\frac{10\\text{ m}}{2\\text{ s}} = 5\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "At $t = 10\\text{ s}$ (marker $E$ on the number line, at $50\\text{ m}$), displacement from $O$ is $50 - 0 = 50\\text{ m}$ (also $\\text{velocity} \\times \\text{time} = 5 \\times 10 = 50\\text{ m}$)."
+      ],
+      "finalAnswer": "<p>Row 1 Velocity $= 5\\text{ m}\\,\\mathrm{s}^{-1}$; Row 2 Displacement from $O = 50\\text{ m}$.</p>",
+      "boardTip": "Cross-check both from the marker diagram ($E$ at $10\\text{ s}$ is $50\\text{ m}$) and from $x = vt$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2013-q22-bus.png",
+          "alt": "Diagram of a school bus moving along a straight line past markers O to G at 10 m intervals every 2 s from 0 s to 14 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "a",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q086",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Figure given below shows the motion of a school bus starting from the point $O$ and travels along a straight line. (b) Is the motion of the bus uniform or non-uniform? Justify your answer.</p>",
+      "steps": [
+        "From the marker diagram, the bus covers $10\\text{ m}$ in every $2\\text{ s}$ interval ($0\\text{–}10\\text{ m}$ in $0\\text{–}2\\text{ s}$, $10\\text{–}20\\text{ m}$ in $2\\text{–}4\\text{ s}$, etc.) along a straight line.",
+        "Because it covers equal displacements in equal intervals of time, its motion is uniform (constant velocity $5\\text{ m}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>Uniform motion, because the bus covers equal displacements ($10\\text{ m}$) in equal intervals of time ($2\\text{ s}$) along a straight line.</p>",
+      "boardTip": "Quote the numbers from the figure ($10\\text{ m}$ every $2\\text{ s}$) to justify your answer.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2013-q22-bus.png",
+          "alt": "Diagram of a school bus moving along a straight line past markers O to G at 10 m intervals every 2 s from 0 s to 14 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "b",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q087",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>Figure given below shows the motion of a school bus starting from the point $O$ and travels along a straight line. (c) Draw the position&ndash;time graph of the above motion.</p>",
+      "steps": [
+        "Since the bus moves with constant velocity $5\\text{ m}\\,\\mathrm{s}^{-1}$ starting from $x = 0$ at $t = 0$, $x = 5t$.",
+        "Plot $t$ ($0, 2, 4, \\dots, 14\\text{ s}$) on the horizontal axis and $x$ ($0, 10, 20, \\dots, 70\\text{ m}$) on the vertical axis: the graph is a straight line passing through the origin with constant positive slope $5\\text{ m}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>A straight line passing through the origin $(0,0)$ up to $(14\\text{ s}, 70\\text{ m})$ with constant positive slope $5\\text{ m}\\,\\mathrm{s}^{-1}$.</p>",
+      "boardTip": "Mark the plotted points $(2, 10), (4, 20), \\dots, (14, 70)$ along the straight line.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2013-q22-bus.png",
+          "alt": "Diagram of a school bus moving along a straight line past markers O to G at 10 m intervals every 2 s from 0 s to 14 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "c",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q088",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>Figure given below shows the motion of a school bus starting from the point $O$ and travels along a straight line. (d) A student in the school bus notices the speedometer of the bus. Which type of speed is shown by the speedometer?</p>",
+      "steps": [
+        "A vehicle's speedometer displays how fast it is moving at the exact moment of observation, rather than an average over a trip.",
+        "Therefore it shows the instantaneous speed of the bus."
+      ],
+      "finalAnswer": "<p>Instantaneous speed</p>",
+      "boardTip": "Write \"instantaneous speed\" (not instantaneous velocity, because a speedometer shows magnitude only, without direction).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2013-q22-bus.png",
+          "alt": "Diagram of a school bus moving along a straight line past markers O to G at 10 m intervals every 2 s from 0 s to 14 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2013,
+        "number": 22,
+        "part": "d",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q089",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>(a) State in the following cases whether the motion is one, two or three dimensions: (i) A butterfly flying around a flower. (ii) A bus moving along a long and straight road.</p>",
+      "steps": [
+        "(i) A butterfly flying around a flower changes all three spatial coordinates ($x, y, z$) with time, so its motion is three-dimensional (3D).",
+        "(ii) A bus moving along a long straight road changes only one coordinate along the road, so its motion is one-dimensional (1D)."
+      ],
+      "finalAnswer": "<p>(i) Three-dimensional motion; (ii) One-dimensional motion.</p>",
+      "boardTip": "Count how many independent coordinates are needed to specify the position at any instant.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 23,
+        "part": "a",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q090",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>(b) Derive the equations of motion for non-uniform motion in one dimension.</p>",
+      "steps": [
+        "Here non-uniform velocity with uniform acceleration $a$ in 1D is intended (initial velocity $v_0$ at $t = 0$, final velocity $v$ at time $t$, displacement $x$).",
+        "1. From $a = \\frac{v - v_0}{t}$, we get $v = v_0 + at$.",
+        "2. Average velocity $v_{\\text{av}} = \\frac{v_0 + v}{2}$, so displacement $x = \\left(\\frac{v_0 + v}{2}\\right)t = \\left(\\frac{2v_0 + at}{2}\\right)t = v_0 t + \\frac{1}{2}at^2$.",
+        "3. Eliminating $t = \\frac{v - v_0}{a}$ gives $x = \\frac{(v + v_0)(v - v_0)}{2a} \\implies v^2 = v_0^2 + 2ax$."
+      ],
+      "finalAnswer": "$$v = v_0 + at, \\qquad x = v_0 t + \\frac{1}{2}at^2, \\qquad v^2 = v_0^2 + 2ax$$",
+      "boardTip": "In +1 HSE phrasing, \"non-uniform motion\" here means non-uniform velocity with constant acceleration $a$ — derive all three standard kinematic equations.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 23,
+        "part": "b",
+        "page": 15,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q091",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>(c) Look at the graph in fig. (a) and fig. (b) carefully and state which of these can&rsquo;t possibly represent one-dimensional motion with reasons.</p>",
+      "steps": [
+        "A position&ndash;time ($x$&ndash;$t$) graph for any real particle must be a single-valued function of time $t$: at any given instant $t$, an object can occupy only one position $x$.",
+        "In both fig. (a) and fig. (b), a vertical line (constant $t$) cuts the curve at more than one value of $x$, meaning the object is at two (or more) positions at the same instant, which is physically impossible.",
+        "Hence neither fig. (a) nor fig. (b) can represent one-dimensional motion."
+      ],
+      "finalAnswer": "<p>Both fig. (a) and fig. (b) cannot represent one-dimensional motion, because a particle cannot have two different positions at the same instant of time.</p>",
+      "boardTip": "Apply the vertical-line test at a fixed time $t$ — two intersections mean two positions at one instant.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2012-q23-non1d-xt.png",
+          "alt": "Two position-time graphs fig. (a) and fig. (b) that are multi-valued in x for a single instant of time t.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 23,
+        "part": "c",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q092",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>A car is moving along the circumference of a circle of radius $r$. (a) What is the distance travelled in one revolution?</p>",
+      "steps": [
+        "Distance is the actual path length traversed along the circular track.",
+        "In one complete revolution around a circle of radius $r$, the path length equals the circumference $2\\pi r$."
+      ],
+      "finalAnswer": "$$2\\pi r$$",
+      "boardTip": "Do not confuse distance ($2\\pi r$) with displacement ($0$) over a complete circle.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "a",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q093",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>A car is moving along the circumference of a circle of radius $r$. (b) What is the displacement in one revolution?</p>",
+      "steps": [
+        "Displacement is the straight-line vector from the initial position to the final position.",
+        "After one complete revolution, the car returns to its starting point, so its net displacement is zero."
+      ],
+      "finalAnswer": "<p>Zero</p>",
+      "boardTip": "Whenever the final position coincides with the initial position, displacement is zero.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "b",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q094",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>A car is moving along the circumference of a circle of radius $r$. (c) What does the speedometer of the car measure?</p>",
+      "steps": [
+        "A speedometer registers how fast the car is travelling at the current moment without specifying direction.",
+        "Hence it measures the instantaneous speed of the car."
+      ],
+      "finalAnswer": "<p>Instantaneous speed</p>",
+      "boardTip": "Write \"instantaneous speed\" (not instantaneous velocity).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "c",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q095",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>A car is moving along the circumference of a circle of radius $r$. (d) Can a body have acceleration without velocity? Explain.</p>",
+      "steps": [
+        "Yes, acceleration depends on the rate of change of velocity ($\\frac{dv}{dt}$), not on the instantaneous value of velocity itself.",
+        "When a ball is thrown vertically upward, at the highest point its velocity is momentarily zero ($v = 0$), while gravitational acceleration $a = -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward) is non-zero."
+      ],
+      "finalAnswer": "<p>Yes. For instance, at the highest point of a vertical throw, $v = 0$ momentarily while $a = -g \\neq 0$.</p>",
+      "boardTip": "State clearly that acceleration is the rate of change of velocity, not proportional to velocity.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 24,
+        "part": "d",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q096",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration&ndash;time graph of a body starting from rest is shown below. (a) What is the use of the acceleration&ndash;time graph?</p>",
+      "steps": [
+        "An acceleration&ndash;time ($a$&ndash;$t$) graph shows the instantaneous acceleration of the body at any instant $t$.",
+        "The area enclosed between the $a$&ndash;$t$ curve and the time axis over an interval equals the change in velocity ($\\Delta v = \\int a\\,dt$) during that interval."
+      ],
+      "finalAnswer": "<p>(1) Gives instantaneous acceleration at any time $t$; (2) Area under the graph gives change in velocity ($\\Delta v$).</p>",
+      "boardTip": "Do not write that area under $a$&ndash;$t$ gives velocity directly; it gives *change in velocity* ($v - u$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2012-q25-at-step.png",
+          "alt": "Acceleration-time step graph showing +4 m/s^2 from t = 0 to 3 s and -4 m/s^2 from t = 3 to 6 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 25,
+        "part": "a",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q097",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration&ndash;time graph of a body starting from rest is shown below. (b) Draw the velocity&ndash;time graph using the above graph.</p>",
+      "steps": [
+        "At $t = 0$, the body starts from rest so $v(0) = 0$. From $t = 0$ to $t = 3\\text{ s}$, $a = +4\\text{ m}\\,\\mathrm{s}^{-2}$, so velocity increases linearly to $v(3) = 0 + 4 \\times 3 = 12\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "From $t = 3\\text{ s}$ to $t = 6\\text{ s}$, $a = -4\\text{ m}\\,\\mathrm{s}^{-2}$, so velocity decreases linearly by $4 \\times 3 = 12\\text{ m}\\,\\mathrm{s}^{-1}$ back to $v(6) = 0$.",
+        "Thus the $v$&ndash;$t$ graph is an inverted-V triangle joining $(0,0) \\to (3, 12) \\to (6, 0)$."
+      ],
+      "finalAnswer": "<p>A triangular $v$&ndash;$t$ graph rising linearly from $(0, 0)$ to $(3\\text{ s}, 12\\text{ m}\\,\\mathrm{s}^{-1})$ and falling linearly to $(6\\text{ s}, 0)$.</p>",
+      "boardTip": "Velocity is continuous across $t = 3\\text{ s}$: it peaks at $+12\\text{ m}\\,\\mathrm{s}^{-1}$ and returns to $0$ at $6\\text{ s}$, without jumping to negative values.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2012-q25-at-step.png",
+          "alt": "Acceleration-time step graph showing +4 m/s^2 from t = 0 to 3 s and -4 m/s^2 from t = 3 to 6 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 25,
+        "part": "b",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q098",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Acceleration&ndash;time graph of a body starting from rest is shown below. (c) Find the displacement in the given interval of time from $0$ to $3\\text{ seconds}$.</p>",
+      "steps": [
+        "Using the $v$&ndash;$t$ graph from part (b), velocity increases linearly from $0$ to $12\\text{ m}\\,\\mathrm{s}^{-1}$ over $0$ to $3\\text{ s}$.",
+        "Displacement equals the area of that triangle: $s = \\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} \\times 3 \\times 12 = 18\\text{ m}$ (equivalently $s = 0 + \\frac{1}{2}(4)(3^2) = 18\\text{ m}$)."
+      ],
+      "finalAnswer": "<p>$18\\text{ m}$</p>",
+      "boardTip": "Do not take the area of the $a$&ndash;$t$ rectangle ($4 \\times 3 = 12$) as displacement; that is the change in velocity ($12\\text{ m}\\,\\mathrm{s}^{-1}$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2012-q25-at-step.png",
+          "alt": "Acceleration-time step graph showing +4 m/s^2 from t = 0 to 3 s and -4 m/s^2 from t = 3 to 6 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2012,
+        "number": 25,
+        "part": "c",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q099",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>Acceleration is the time rate of change of velocity. Give an example of a body possessing zero velocity and still accelerating.</p>",
+      "steps": [
+        "Throw a ball vertically upwards: its speed decreases due to gravity until it reaches the maximum height, where its velocity is momentarily zero ($v = 0$).",
+        "At that instant the gravitational acceleration $a = -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward) is still acting, so it is accelerating despite having zero instantaneous velocity."
+      ],
+      "finalAnswer": "<p>A body at the highest point when thrown vertically upwards ($v = 0$, $a = -g$).</p>",
+      "boardTip": "Always name the exact instant (\"at the maximum height\") of the vertical throw.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 26,
+        "part": "",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q100",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>Graphs representing the motion of two bodies are shown below. State with reason whether they can represent one-dimensional motion.</p>",
+      "steps": [
+        "Left graph ($v$&ndash;$t$ circle): a vertical line at a fixed time $t$ intersects the curve at two velocities, meaning the particle has two different velocities at the same instant — impossible.",
+        "Right graph (Total path length vs $t$): total path length is cumulative distance travelled, which can never decrease with time, yet the curve slopes downward in the middle segment — impossible.",
+        "Hence neither graph can represent one-dimensional motion."
+      ],
+      "finalAnswer": "<p>Neither graph can represent 1D motion: in the left graph velocity is multi-valued at a single instant, and in the right graph total path length decreases with time.</p>",
+      "boardTip": "Give the specific physical impossibility for each of the two graphs separately.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-imp2011-q27-non1d-vt-len.png",
+          "alt": "Two graphs representing impossible 1D motion: a circle in the v-t plane and a total path length vs time graph that decreases.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 27,
+        "part": "",
+        "page": 15,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q101",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>The figure shows the position&ndash;time graph of a body moving along a straight line. (a)(i) Draw the velocity&ndash;time graph of the body.</p>",
+      "steps": [
+        "Velocity is the slope of the $x$&ndash;$t$ graph in each time segment:",
+        "From $0$ to $5\\text{ s}$: $v = \\frac{10 - 0}{5 - 0} = +2\\text{ m}\\,\\mathrm{s}^{-1}$. From $5$ to $15\\text{ s}$: $v = \\frac{10 - 10}{15 - 5} = 0$. From $15$ to $20\\text{ s}$: $v = \\frac{0 - 10}{20 - 15} = -2\\text{ m}\\,\\mathrm{s}^{-1}$.",
+        "Plot these three horizontal steps on the $v$&ndash;$t$ graph (shown in the answer figure)."
+      ],
+      "finalAnswer": "<p>Step $v$&ndash;$t$ graph: $+2\\text{ m}\\,\\mathrm{s}^{-1}$ for $0$&ndash;$5\\text{ s}$, $0$ for $5$&ndash;$15\\text{ s}$, and $-2\\text{ m}\\,\\mathrm{s}^{-1}$ for $15$&ndash;$20\\text{ s}$.</p>",
+      "boardTip": "Keep the horizontal middle segment ($5$&ndash;$15\\text{ s}$) at $v = 0$ along the time axis.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2011-q28-xt-trap.png",
+          "alt": "Position-time trapezoid graph rising linearly from 0 to 10 m at t = 5 s, staying at 10 m until t = 15 s, and returning to 0 at t = 20 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        },
+        {
+          "src": "assets/figures/ch02-aptnum-q05-vt-step-ans.png",
+          "alt": "Velocity-time step graph showing +2 m/s from 0 to 5 s, 0 from 5 to 15 s, and -2 m/s from 15 to 20 s.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 28,
+        "part": "a-i",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q102",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>The figure shows the position&ndash;time graph of a body moving along a straight line. (a)(ii) From the graph, find the displacement in $20\\text{ seconds}$.</p>",
+      "steps": [
+        "From the $x$&ndash;$t$ graph, initial position at $t = 0$ is $x_i = 0$ and final position at $t = 20\\text{ s}$ is $x_f = 0$.",
+        "Displacement $= x_f - x_i = 0 - 0 = 0\\text{ m}$. (Equivalently, area under the $v$&ndash;$t$ graph $= (2 \\times 5) + 0 + (-2 \\times 5) = 0\\text{ m}$.)"
+      ],
+      "finalAnswer": "<p>$0\\text{ m}$</p>",
+      "boardTip": "Both the $x$&ndash;$t$ endpoints ($x_f - x_i = 0$) and the signed area under $v$&ndash;$t$ give zero displacement.",
+      "figures": [
+        {
+          "src": "assets/figures/ch02-march2011-q28-xt-trap.png",
+          "alt": "Position-time trapezoid graph rising linearly from 0 to 10 m at t = 5 s, staying at 10 m until t = 15 s, and returning to 0 at t = 20 s.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 28,
+        "part": "a-ii",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q103",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>(b) From the velocity&ndash;time graph of a body moving with uniform acceleration, deduce the velocity&ndash;time relation and the velocity&ndash;displacement relation.</p>",
+      "steps": [
+        "Draw the straight-line $v$&ndash;$t$ graph from $(0, u)$ to $(t, v)$. Its constant slope equals acceleration: $a = \\frac{v - u}{t} \\implies v = u + at$ (velocity&ndash;time relation).",
+        "Displacement $s$ equals the area of the trapezium under the graph: $s = \\frac{1}{2}(u + v)t$.",
+        "Substitute $t = \\frac{v - u}{a}$ from the first relation: $s = \\frac{1}{2}(v + u)\\frac{v - u}{a} = \\frac{v^2 - u^2}{2a} \\implies v^2 = u^2 + 2as$ (velocity&ndash;displacement relation)."
+      ],
+      "finalAnswer": "$$v = u + at, \\qquad v^2 = u^2 + 2as$$",
+      "boardTip": "Include the labelled $v$&ndash;$t$ graph; start the velocity&ndash;time relation from slope and the velocity&ndash;displacement relation from trapezium area.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 28,
+        "part": "b",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q104",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch02-t06"
+      ],
+      "question": "<p>When brakes are applied on a moving vehicle, it stops after travelling a distance. This distance is called stopping distance. (a) Write an expression for stopping distance in terms of initial velocity ($u$) and retardation ($a$).</p>",
+      "steps": [
+        "When a vehicle moving with initial speed $u$ decelerates uniformly at retardation $a$ (acceleration $-a$) until it comes to rest ($v = 0$), apply $v^2 = u^2 + 2(-a)S$.",
+        "Setting $v = 0$ gives $0 = u^2 - 2aS \\implies S = \\frac{u^2}{2a}$."
+      ],
+      "finalAnswer": "$$S = \\frac{u^2}{2a}$$",
+      "boardTip": "Show the derivation from $v^2 = u^2 + 2as$ in two lines so the sign of retardation $a$ is clear.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 29,
+        "part": "a",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q105",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch02-t06"
+      ],
+      "question": "<p>When brakes are applied on a moving vehicle, it stops after travelling a distance. This distance is called stopping distance. (b) If the initial speed is doubled keeping the retardation same, by how much will the stopping distance change?</p>",
+      "steps": [
+        "Initial stopping distance is $S = \\frac{u^2}{2a}$.",
+        "If initial speed is doubled to $u' = 2u$ with the same retardation $a$, the new stopping distance is $S' = \\frac{(2u)^2}{2a} = 4\\left(\\frac{u^2}{2a}\\right) = 4S$.",
+        "Thus the stopping distance becomes $4$ times the original distance (increases by $3S$)."
+      ],
+      "finalAnswer": "<p>The stopping distance becomes $4$ times the original distance ($S' = 4S$, an increase of $3S$).</p>",
+      "boardTip": "State both \"$4$ times\" ($4S$) and \"increases by $3S$\" so there is no ambiguity.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2011,
+        "number": 29,
+        "part": "b",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q106",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>If $v$ is the velocity and $a$ is the acceleration, give an example of a physical situation for the case: (a) $v \\neq 0, a = 0$.</p>",
+      "steps": [
+        "$v \\neq 0, a = 0$ describes an object moving with constant non-zero velocity (uniform motion along a straight line).",
+        "Example: a car or train moving along a straight track at constant speed."
+      ],
+      "finalAnswer": "<p>A car moving along a straight level road with constant velocity.</p>",
+      "boardTip": "Specify \"along a straight line\" so velocity direction does not change (circular motion has $a \\neq 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 30,
+        "part": "a",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q107",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>If $v$ is the velocity and $a$ is the acceleration, give an example of a physical situation for the case: (b) $v = 0, a \\neq 0$.</p>",
+      "steps": [
+        "$v = 0, a \\neq 0$ occurs when an object is instantaneously at rest while a net force (hence acceleration) acts on it.",
+        "Example: a ball thrown vertically upwards at the highest point of its path ($v = 0$, while $a = -g$ downward)."
+      ],
+      "finalAnswer": "<p>A ball thrown vertically upwards at the highest point of its trajectory.</p>",
+      "boardTip": "Always mention \"at the highest point\", not just \"a ball thrown up\".",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 30,
+        "part": "b",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q108",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>If $v$ is the velocity and $a$ is the acceleration, give an example of a physical situation for the case: (c) $v > 0, a < 0$.</p>",
+      "steps": [
+        "$v > 0, a < 0$ means velocity and acceleration point in opposite directions, so the body moves in the positive direction while slowing down.",
+        "Example (taking upward as positive): a ball moving upwards after being thrown vertically up ($v > 0$ upward, $a = -g < 0$ downward), or a forward-moving car applying brakes."
+      ],
+      "finalAnswer": "<p>A ball moving upwards after being thrown vertically up (taking upward as positive), or a forward-moving car slowing down under braking.</p>",
+      "boardTip": "State your positive direction explicitly whenever signs ($v > 0, a < 0$) are given.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 30,
+        "part": "c",
+        "page": 16,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q109",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>If $v$ is the velocity and $a$ is the acceleration, give an example of a physical situation for the case: (d) $v < 0, a > 0$.</p>",
+      "steps": [
+        "When $v < 0$ and $a > 0$, velocity and acceleration have opposite signs, so the body moves in the negative direction while slowing down (its velocity increases algebraically toward zero).",
+        "Example (taking downward as positive): a stone thrown vertically upwards while rising ($v < 0$ upward, $a = +g > 0$ downward); or a car reversing in the negative direction while braking."
+      ],
+      "finalAnswer": "<p>A stone moving upwards after being thrown vertically up (taking downward as positive), or a reversing car slowing down under braking.</p>",
+      "boardTip": "When $v < 0$ and $a > 0$, speed decreases (unlike APT Numerical's wording \"increasing velocity\" — speed decreases because $v$ and $a$ oppose each other).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 30,
+        "part": "d",
+        "page": 16,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q110",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>A ball is thrown horizontally from the top of a tower with a velocity of $40\\text{ m}\\,\\mathrm{s}^{-1}$. Take $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$. (a) Find the horizontal and vertical displacement after $1, 2, 3, 4, 5\\text{ seconds}$, then the path of the motion of ball.</p>",
+      "steps": [
+        "Horizontal motion has zero acceleration ($u_x = 40\\text{ m}\\,\\mathrm{s}^{-1}, a_x = 0$), so $x(t) = 40t$. Vertical motion starts from rest ($u_y = 0, a_y = g = 10\\text{ m}\\,\\mathrm{s}^{-2}$ downward), so $y(t) = \\frac{1}{2}gt^2 = 5t^2$.",
+        "Compute $(x, y)$ at $t = 1, 2, 3, 4, 5\\text{ s}$: $x = 40, 80, 120, 160, 200\\text{ m}$; and $y = 5, 20, 45, 80, 125\\text{ m}$ downward.",
+        "Eliminating $t = \\frac{x}{40}$ gives $y = 5\\left(\\frac{x}{40}\\right)^2 = \\frac{x^2}{320}$, which is the equation of a parabola."
+      ],
+      "finalAnswer": "<p>At $t = 1, 2, 3, 4, 5\\text{ s}$: horizontal displacements $x = 40, 80, 120, 160, 200\\text{ m}$; vertical downward displacements $y = 5, 20, 45, 80, 125\\text{ m}$. Path: parabolic ($y = x^2/320$).</p>",
+      "boardTip": "Treat horizontal ($x = u_x t$) and vertical ($y = \\frac{1}{2}gt^2$) motions independently, then eliminate $t$ to prove the parabolic path.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2010,
+        "number": 31,
+        "part": "a",
+        "page": 16,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q111",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>A ball is thrown horizontally from the top of a tower with a velocity of $40\\text{ m}\\,\\mathrm{s}^{-1}$. Take $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$. (b) If the ball reaches the ground in $4\\text{ seconds}$, find the height of the tower.</p>",
+      "steps": [
+        "For vertical fall from rest ($u_y = 0$) over $t = 4\\text{ s}$ with $g = 10\\text{ m}\\,\\mathrm{s}^{-2}$:",
+        "$h = u_y t + \\frac{1}{2}gt^2 = 0 + \\frac{1}{2} \\times 10 \\times 4^2 = 5 \\times 16 = 80\\text{ m}$."
+      ],
+      "finalAnswer": "<p>$80\\text{ m}$</p>",
+      "boardTip": "The horizontal projection speed ($40\\text{ m}\\,\\mathrm{s}^{-1}$) does not affect the time of fall or vertical height.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2010,
+        "number": 31,
+        "part": "b",
+        "page": 16,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q112",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t05"
+      ],
+      "question": "<p>(a) Acceleration is the time rate at which velocity of a body changes. Show that for a car moving with constant acceleration for a period of time, the distance travelled in the second half is three times of that in the first half.</p>",
+      "steps": [
+        "Consider a car starting from rest ($u = 0$) with constant acceleration $a$ for a total time $2t$ (two equal halves of duration $t$ each).",
+        "Distance in the first half ($0$ to $t$): $s_1 = 0 + \\frac{1}{2}at^2 = \\frac{1}{2}at^2$. Total distance in time $2t$: $s_{\\text{total}} = \\frac{1}{2}a(2t)^2 = 2at^2$.",
+        "Distance in the second half ($t$ to $2t$): $s_2 = s_{\\text{total}} - s_1 = 2at^2 - \\frac{1}{2}at^2 = \\frac{3}{2}at^2 = 3s_1$."
+      ],
+      "finalAnswer": "<p>$s_1 = \\frac{1}{2}at^2$ and $s_2 = \\frac{3}{2}at^2 = 3s_1$, so the distance in the second half is three times that in the first half (starting from rest).</p>",
+      "boardTip": "State clearly that the $1:3$ ratio (Galileo's law of odd numbers) holds for a body starting from rest ($u = 0$); subtract $s_1$ from $s(2t)$ rather than plugging $t$ alone into $\\frac{1}{2}at^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 32,
+        "part": "a",
+        "page": 16,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q113",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>(b) The acceleration caused by the earth&rsquo;s attraction towards its centre is known as acceleration due to gravity. It is always directed towards the centre of earth. Show that in the absence of air resistance, for a ball thrown upwards, the time of ascent is equal to the time of descent.</p>",
+      "steps": [
+        "Let the ball be projected upward with initial speed $u$. Taking upward as positive ($a = -g$), at the highest point $v = 0$, so $0 = u - g t_1 \\implies t_1 = \\frac{u}{g}$, and maximum height $h = \\frac{u^2}{2g}$.",
+        "For the descent from height $h$ starting from rest ($u' = 0$, downward positive, $a = +g$): $h = \\frac{1}{2}g t_2^2 \\implies t_2 = \\sqrt{\\frac{2h}{g}} = \\sqrt{\\frac{2}{g} \\cdot \\frac{u^2}{2g}} = \\frac{u}{g}$.",
+        "Comparing the two gives $t_1 = t_2$: time of ascent equals time of descent."
+      ],
+      "finalAnswer": "$$t_{\\text{ascent}} = t_{\\text{descent}} = \\frac{u}{g}$$",
+      "boardTip": "Compute $t_1 = u/g$ and $h = u^2/(2g)$ for the ascent, then substitute $h$ into $h = \\frac{1}{2}gt_2^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 32,
+        "part": "b",
+        "page": 16,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q114",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>(c) Show that when air resistance is also taken into account, the time of descent is greater than the time of ascent.</p>",
+      "steps": [
+        "During ascent, both gravity ($mg$) and air resistance ($f_{\\text{air}}$) act downward against the motion, so the magnitude of downward deceleration is $a_{\\text{up}} = g + \\frac{f_{\\text{air}}}{m} > g$.",
+        "During descent, gravity acts downward while air resistance acts upward against the motion, so the magnitude of downward acceleration is $a_{\\text{down}} = g - \\frac{f_{\\text{air}}}{m} < g$.",
+        "Since both journeys cover the same vertical distance $h$ with smaller average acceleration during descent ($a_{\\text{down}} < a_{\\text{up}}$), $t_{\\text{descent}} > t_{\\text{ascent}}$."
+      ],
+      "finalAnswer": "<p>Because $a_{\\text{up}} = g + f_{\\text{air}}/m$ exceeds $a_{\\text{down}} = g - f_{\\text{air}}/m$ over the same height $h$, $t_{\\text{descent}} > t_{\\text{ascent}}$.</p>",
+      "boardTip": "Contrast the directions of air resistance in the two halves: aiding gravity on the way up, opposing gravity on the way down.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 32,
+        "part": "c",
+        "page": 16,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q115",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t09"
+      ],
+      "question": "<p>(a) A ball is thrown vertically upwards from the top of a tower with a velocity $V$. Another ball is thrown vertically downwards with the same velocity $V$. Which ball will hit the ground with greater velocity?</p>",
+      "steps": [
+        "Using $v^2 = u^2 + 2as$ with tower height $h$ (downward positive, $s = +h$, $a = +g$):",
+        "For the ball thrown upwards ($u = -V$): $v_1^2 = (-V)^2 + 2gh = V^2 + 2gh$.",
+        "For the ball thrown downwards ($u = +V$): $v_2^2 = (+V)^2 + 2gh = V^2 + 2gh$.",
+        "Both balls hit the ground downward with the exact same velocity magnitude $\\sqrt{V^2 + 2gh}$ (the upward ball simply passes the launch height moving downward at speed $V$)."
+      ],
+      "finalAnswer": "<p>Both balls hit the ground with the same velocity ($\\sqrt{V^2 + 2gh}$ downward).</p>",
+      "boardTip": "Do not assume the downward-thrown ball lands faster; the upward ball returns past the tower top with speed $V$ downward.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 33,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q116",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t07"
+      ],
+      "question": "<p>(b) A boy drops a ball through the window of a train, which is moving with uniform velocity. What will be the path of the ball as observed by: (1) The same boy sitting in the train? (2) Another boy standing on the platform? (3) A third boy sitting in a train moving in the opposite direction on a parallel track?</p>",
+      "steps": [
+        "(1) Relative to the boy in the train, the ball starts with zero horizontal velocity and accelerates straight downward under gravity, so its path is a vertical straight line.",
+        "(2) Relative to the boy on the platform, the ball keeps the train's constant horizontal velocity $v$ while accelerating downward at $g$, so its path is a parabola.",
+        "(3) Relative to the boy in the opposite-moving train (speed $v'$), the ball has constant relative horizontal velocity $(v + v')$ and downward acceleration $g$, so its path is also a parabola (wider than in case 2)."
+      ],
+      "finalAnswer": "<p>(1) Vertical straight line; (2) Parabola; (3) Parabola.</p>",
+      "boardTip": "Explain why (2) and (3) are parabolic: non-zero constant relative horizontal velocity combined with vertical free fall $y = \\frac{1}{2}gt^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 33,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q117",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>(a) To describe the motion of a body we require a frame of reference. What are inertial and non-inertial frames of reference?</p>",
+      "steps": [
+        "An inertial frame of reference is one in which Newton's first law (law of inertia) holds: a body with zero net external force remains at rest or moves with constant velocity (any unaccelerated frame).",
+        "A non-inertial frame of reference is an accelerated (or rotating) frame in which Newton's first law does not hold without introducing pseudo-forces."
+      ],
+      "finalAnswer": "<p>Inertial frame: unaccelerated frame in which Newton's first law holds. Non-inertial frame: accelerated frame in which Newton's first law does not hold directly.</p>",
+      "boardTip": "Mention Newton's first law (or zero acceleration vs non-zero acceleration of the frame).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 34,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q118",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>(b) Can a frame of reference fixed at a point on the surface of earth be truly inertial? Why?</p>",
+      "steps": [
+        "No, a frame fixed on the Earth's surface is not truly inertial.",
+        "The Earth rotates daily about its own axis and revolves annually around the Sun, so every point on its surface has centripetal acceleration."
+      ],
+      "finalAnswer": "<p>No, because the Earth rotates about its axis and revolves around the Sun, giving a surface frame non-zero acceleration (though it is approximately inertial for short experiments).</p>",
+      "boardTip": "State both \"No\" and the reason (Earth's rotation and orbital revolution produce centripetal acceleration).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 34,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q119",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch02-t06"
+      ],
+      "question": "<p>In situations demanding our immediate action, normally it takes sometime before we really respond. This time is known as reaction time. A truck is moving forward at a constant speed of $20\\text{ m}\\,\\mathrm{s}^{-1}$. The driver sees a car in front of him at a distance of $110\\text{ m}$ stopping suddenly. After a reaction time he applies the brakes which give the truck an acceleration of $-3\\text{ m}\\,\\mathrm{s}^{-2}$. What will be the maximum allowable reaction time to avoid a collision and what distance the truck would have moved before the brakes take hold?</p>",
+      "steps": [
+        "During the braking phase ($u = 20\\text{ m}\\,\\mathrm{s}^{-1}, v = 0, a = -3\\text{ m}\\,\\mathrm{s}^{-2}$), find the braking distance $s_b$ from $v^2 = u^2 + 2as_b$: $0 = 20^2 + 2(-3)s_b \\implies s_b = \\frac{400}{6} = 66.67\\text{ m}$.",
+        "To avoid hitting the car $110\\text{ m}$ ahead, the maximum distance moved during the reaction time before braking is $s_r = 110 - 66.67 = 43.33\\text{ m}$ (exact $\\frac{130}{3}\\text{ m}$).",
+        "Since the truck moves at constant speed $u = 20\\text{ m}\\,\\mathrm{s}^{-1}$ during reaction time $t_r$, $t_r = \\frac{s_r}{u} = \\frac{130/3}{20} = \\frac{13}{6}\\text{ s} \\approx 2.17\\text{ s}$."
+      ],
+      "finalAnswer": "<p>Maximum allowable reaction time $= 2.17\\text{ s}$ ($\\frac{13}{6}\\text{ s}$); distance moved before brakes take hold $= 43.33\\text{ m}$ ($\\frac{130}{3}\\text{ m}$).</p>",
+      "boardTip": "Split total distance ($110\\text{ m}$) into reaction distance ($u t_r$) plus braking distance ($\\frac{u^2}{2|a|}$).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 35,
+        "part": "",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q120",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch02-t01"
+      ],
+      "question": "<p>Motion is common to everything in the Universe. It is the change of position of an object with time. (a) The slope of position&ndash;time graph of a particle gives:</p><ul><li>A. Acceleration</li><li>B. Displacement</li><li>C. Velocity</li><li>D. Momentum</li></ul>",
+      "steps": [
+        "The slope of a position&ndash;time ($x$&ndash;$t$) graph is $\\frac{\\Delta x}{\\Delta t}$ (or $\\frac{dx}{dt}$).",
+        "Rate of change of position (displacement per unit time) is velocity, so option C is correct."
+      ],
+      "finalAnswer": "<p>C. Velocity</p>",
+      "boardTip": "Slope of $x$&ndash;$t$ = velocity; slope of $v$&ndash;$t$ = acceleration.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2009,
+        "number": 36,
+        "part": "a",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q121",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch02-t04"
+      ],
+      "question": "<p>(b) Give an example of a body possessing zero velocity and that is still accelerating.</p>",
+      "steps": [
+        "When a body is projected vertically upwards, it slows down under gravity and momentarily comes to rest ($v = 0$) at its maximum height.",
+        "Gravity continues to act there, so its acceleration is $a = -g$ ($9.8\\text{ m}\\,\\mathrm{s}^{-2}$ downward) while $v = 0$."
+      ],
+      "finalAnswer": "<p>A ball at the highest point of a vertical throw ($v = 0$, $a = -g$).</p>",
+      "boardTip": "Specify \"at the highest point\" of vertical upward projection.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2009,
+        "number": 36,
+        "part": "b",
+        "page": 17,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch02-q122",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch02-t02"
+      ],
+      "question": "<p>(c) A car starts accelerating from rest for some time, moves with a uniform velocity for some time and comes to rest with a uniform retardation. Draw the velocity&ndash;time graph of the car.</p>",
+      "steps": [
+        "Plot velocity $v$ on the vertical axis and time $t$ on the horizontal axis.",
+        "1. Uniform acceleration from rest: a straight line starting at $(0, 0)$ with positive slope up to peak velocity $v_{\\max}$.",
+        "2. Uniform velocity: a horizontal straight line at $v = v_{\\max}$.",
+        "3. Uniform retardation to rest: a straight line with negative slope returning from $v_{\\max}$ down to $0$ on the time axis (forming a trapezoid)."
+      ],
+      "finalAnswer": "<p>A trapezoidal $v$&ndash;$t$ graph rising linearly from $(0,0)$ to $v_{\\max}$, staying horizontal at $v_{\\max}$, and sloping linearly down to $0$.</p>",
+      "boardTip": "Label the three stages on the graph (uniform acceleration, uniform velocity, uniform retardation).",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2009,
+        "number": 36,
+        "part": "c",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch02-q123",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch02-t03"
+      ],
+      "question": "<p>(d) A car covers the first half of the distance between two places at a speed of $40\\text{ km}\\,\\mathrm{h}^{-1}$ and the second half at $60\\text{ km}\\,\\mathrm{h}^{-1}$. Calculate the average speed of the car.</p>",
+      "steps": [
+        "Let the total distance be $2d$, so each half has length $d$.",
+        "Time for first half: $t_1 = \\frac{d}{40}\\text{ h}$; time for second half: $t_2 = \\frac{d}{60}\\text{ h}$. Total time $t = \\frac{d}{40} + \\frac{d}{60} = \\frac{5d}{120} = \\frac{d}{24}\\text{ h}$.",
+        "Average speed $= \\frac{\\text{Total distance}}{\\text{Total time}} = \\frac{2d}{d/24} = 48\\text{ km}\\,\\mathrm{h}^{-1}$ ($\\approx 13.33\\text{ m}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>$48\\text{ km}\\,\\mathrm{h}^{-1}$ ($13.33\\text{ m}\\,\\mathrm{s}^{-1}$)</p>",
+      "boardTip": "Use the harmonic mean $\\frac{2v_1 v_2}{v_1 + v_2} = \\frac{2 \\times 40 \\times 60}{40 + 60} = 48\\text{ km}\\,\\mathrm{h}^{-1}$, not the arithmetic mean $50\\text{ km}\\,\\mathrm{h}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 2,
+        "kind": "march",
+        "year": 2009,
+        "number": 36,
+        "part": "d",
+        "page": 17,
+        "keyStatus": "authored"
+      }
+    }
+  ]
+}

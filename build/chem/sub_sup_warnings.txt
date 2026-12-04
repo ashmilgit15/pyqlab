@@ -1,0 +1,312 @@
+PYQ Lab Chemistry — Subscript/Superscript/Standard-State Warnings
+=================================================================
+Flagged parts: 308 / 776
+
+c01-q001-a     p01 | flattened_formula_or_orbital: O2; flattened_exponent_or_unit: 1023
+c01-q002       p01 | flattened_formula_or_orbital: O2; flattened_exponent_or_unit: mol-1
+c01-q003-a     p01 | flattened_exponent_or_unit: 100
+c01-q004-a     p01 | flattened_formula_or_orbital: C12
+c01-q004-b     p01 | flattened_formula_or_orbital: H2O; flattened_exponent_or_unit: 1000
+c01-q005-b     p01 | flattened_formula_or_orbital: H2, O2
+c01-q005-c     p01 | flattened_exponent_or_unit: 1000
+c01-q007-a     p01 | flattened_formula_or_orbital: H2O
+c01-q007-c     p01 | flattened_formula_or_orbital: H2, N2
+c01-q009-a     p01 | flattened_formula_or_orbital: C12
+c01-q009-b     p01 | flattened_exponent_or_unit: 1023
+c01-q009-c     p01 | flattened_formula_or_orbital: H2O
+c01-q010-a     p01 | flattened_formula_or_orbital: C12
+c01-q010-b     p02 | flattened_formula_or_orbital: B2
+c01-q010-c     p02 | flattened_exponent_or_unit: 1000
+c01-q011-b     p02 | flattened_formula_or_orbital: N2, O2
+c01-q012-a     p02 | flattened_formula_or_orbital: H2O, H2O2
+c01-q012-ci    p02 | flattened_formula_or_orbital: H2O, H2O2
+c01-q013-bi    p02 | flattened_formula_or_orbital: N2; flattened_exponent_or_unit: 1023
+c01-q014-a     p02 | flattened_exponent_or_unit: 1023
+c01-q014-c     p02 | flattened_formula_or_orbital: H2, N2, N2(g
+c01-q015-b     p02 | flattened_formula_or_orbital: A2B3
+c01-q017-ai    p02 | flattened_exponent_or_unit: 10-25, 10-28, 1023
+c01-q017-b     p02 | flattened_formula_or_orbital: C6H12O6, C6H6, C6H6Cl6
+c01-q017-c     p03 | flattened_formula_or_orbital: C2H2, C2H4, C2H6
+c01-q018-b     p03 | flattened_exponent_or_unit: 1023
+c01-q019       p03 | flattened_formula_or_orbital: C6H12O6; flattened_exponent_or_unit: 1023
+c01-q020       p03 | flattened_formula_or_orbital: C6H6; flattened_exponent_or_unit: mol-1
+c01-q021       p03 | flattened_formula_or_orbital: H2C2O4; flattened_exponent_or_unit: 1000
+c01-q022       p03 | flattened_exponent_or_unit: 10-3, 103, 105
+c01-q024       p03 | flattened_formula_or_orbital: H2O, O2
+c01-q026       p03 | flattened_formula_or_orbital: H2, N2, N2(g
+c01-q027       p03 | flattened_formula_or_orbital: H2, N2
+c01-q028       p03 | flattened_formula_or_orbital: O2, O2(g
+c01-q030-a     p03 | flattened_formula_or_orbital: H2O, H2O2
+c01-q031-b     p03 | flattened_formula_or_orbital: O2(g
+c01-q032       p03 | flattened_formula_or_orbital: Fe2O3
+c01-q033-i     p03 | flattened_exponent_or_unit: 1023
+c01-q036-i     p03 | flattened_formula_or_orbital: O2, O2(g
+c01-q036-ii    p03 | flattened_formula_or_orbital: O2
+c01-q038-i     p04 | flattened_formula_or_orbital: H2, O2
+c01-q038-ii    p04 | flattened_formula_or_orbital: H2, H2O, O2
+c01-q043-i     p04 | flattened_formula_or_orbital: H2O(g, O2, O2(g
+c01-q043-ii    p04 | flattened_formula_or_orbital: H2O(g, O2, O2(g
+c01-q046-ii    p04 | flattened_formula_or_orbital: H2, H2O, O2
+c01-q048-i     p04 | flattened_formula_or_orbital: H2O, H2O2
+c01-q052-i     p04 | flattened_exponent_or_unit: 100
+c01-q052-iia   p04 | flattened_exponent_or_unit: 100, 1000
+c02-q001       p01 | source_char_or_typo: Ɩ
+c02-q002-a     p01 | flattened_exponent_or_unit: 10-34, 106
+c02-q003-c     p01 | flattened_exponent_or_unit: 109677, cm-1; source_char_or_typo: ῡ
+c02-q005-c     p01 | standard_state_zero: ν0; flattened_exponent_or_unit: 10-30, 10-34, 104, s-1
+c02-q006-a     p01 | flattened_formula_or_orbital: 1s2, 2p6, 2s2, 3s1
+c02-q007-b     p01 | temp_or_degree_zero: 1.2 A0; flattened_formula_or_orbital: A0; flattened_exponent_or_unit: 10-10, 10-21, 10-3, 10-34
+c02-q008-b     p01 | flattened_exponent_or_unit: 10-34, 108, s-1
+c02-q010-b     p02 | flattened_exponent_or_unit: 10-31, 10-34, 10-7, 104, s-1
+c02-q011-b     p02 | flattened_formula_or_orbital: Li2; flattened_charge: i2+
+c02-q013-b     p02 | flattened_exponent_or_unit: 109677, cm-1; source_char_or_typo: ῡ
+c02-q015-ai    p02 | flattened_formula_or_orbital: 1s2, 2p6, 2s2, 3d10, 3p6, 3s2, 4s1
+c02-q015-c     p03 | temp_or_degree_zero: 0.4 A0; flattened_formula_or_orbital: A0; flattened_exponent_or_unit: 10-10, 10-31, 10-34, 107
+c02-q016-a     p03 | flattened_charge: Cl-
+c02-q018-b     p03 | temp_or_degree_zero: 3.5 A0; flattened_formula_or_orbital: A0; flattened_exponent_or_unit: 10-10, 10-33, 10-34, 108
+c02-q019-b     p03 | flattened_exponent_or_unit: 10-31, 10-34, 10-6, 103, 106
+c02-q020-a     p03 | source_char_or_typo: Ɩ
+c02-q021-b     p04 | flattened_exponent_or_unit: 10-5, 109677, cm-1; source_char_or_typo: ῡ
+c02-q022-a     p04 | flattened_formula_or_orbital: 1s2, 2s2
+c02-q023-ai    p04 | flattened_formula_or_orbital: 1s2, 2p6, 2s2, 3d5, 3p6, 3s2, 4s1
+c02-q023-aii   p04 | source_char_or_typo: Ɩ
+c02-q024-b     p04 | flattened_formula_or_orbital: 1s2, 2p6, 2s2, 3d5, 3p6, 3s2, 4s1
+c02-q030       p04 | flattened_formula_or_orbital: E1, E2
+c02-q035       p04 | standard_state_zero: ν0; flattened_exponent_or_unit: 10-20, 10-34, 1014, 1015, s-1
+c02-q044       p05 | flattened_formula_or_orbital: 1s2, 2p6, 2s2, 3d10, 3d9, 3p6, 3s2, 4s1, 4s2
+c02-q050-i     p05 | flattened_exponent_or_unit: 10-34
+c02-q050-ii    p05 | flattened_exponent_or_unit: 10-34
+c02-q052       p05 | flattened_exponent_or_unit: 10-31, 10-34, 10-5
+c02-q058-ii    p06 | flattened_formula_or_orbital: 1s2, 2s2
+c02-q065       p06 | flattened_exponent_or_unit: 106
+c02-q071-i     p06 | source_char_or_typo: Ɩ
+c02-q072-ii    p06 | temp_or_degree_zero: 0.1 A0; flattened_formula_or_orbital: A0; flattened_exponent_or_unit: 10-10, 10-31, 10-34, 106, s-1
+c03-q007-c     p02 | flattened_formula_or_orbital: Al2, Mg2, O2; flattened_charge: F-, Na+, O2-, g2+, l2+
+c03-q008-b     p02 | flattened_exponent_or_unit: 109
+c03-q009-b     p02 | flattened_formula_or_orbital: Mg2, O2; flattened_charge: F-, Na+, O2-, g2+
+c03-q011-a     p03 | flattened_exponent_or_unit: 100, 104
+c03-q012-c     p03 | flattened_formula_or_orbital: 3s1
+c03-q014-ai    p03 | flattened_exponent_or_unit: 100
+c03-q014-b     p03 | flattened_formula_or_orbital: 4s1
+c03-q015-b     p03 | flattened_charge: ]3-
+c03-q016-b     p03 | flattened_formula_or_orbital: Al3, Ca2; flattened_charge: Na+, a2+, l3+
+c03-q017-bi    p04 | flattened_formula_or_orbital: 1s2, 2p1, 2s2
+c03-q018-c     p04 | flattened_charge: ]3-
+c03-q019-b     p04 | flattened_charge: F-, Mg+, Na+
+c03-q020       p04 | flattened_formula_or_orbital: Cl2O7, Na2O
+c03-q021       p04 | flattened_formula_or_orbital: Al3; flattened_charge: I3+, l3+
+c03-q022       p04 | flattened_formula_or_orbital: Al3, N3, O2; flattened_charge: F-, I3+, N3-, Na+, O2-, l3+
+c03-q023       p04 | flattened_formula_or_orbital: 1s2, 2p4, 2s2
+c03-q025       p04 | flattened_formula_or_orbital: 3p1, 3p4, 3s2, Al2S3
+c03-q027-a     p04 | flattened_charge: F-
+c03-q028       p04 | flattened_formula_or_orbital: 3d5, 4s1
+c03-q029-a     p04 | flattened_formula_or_orbital: 3d5, 4s1
+c03-q029-b     p04 | flattened_formula_or_orbital: Li2O
+c03-q033       p04 | flattened_formula_or_orbital: Cl2O7, H2O, Na2O
+c03-q040-iiia  p05 | flattened_formula_or_orbital: O2; flattened_charge: F-, O2-
+c03-q042       p05 | flattened_exponent_or_unit: 104
+c03-q043       p05 | flattened_formula_or_orbital: Ca2, O2; flattened_charge: F-, O2-, a2+
+c03-q046-i     p05 | flattened_charge: Na+
+c03-q047       p05 | flattened_exponent_or_unit: 109
+c03-q052-i     p05 | flattened_exponent_or_unit: 105
+c04-q001-a     p01 | flattened_formula_or_orbital: H2S
+c04-q002-b     p01 | flattened_formula_or_orbital: H2O
+c04-q003-b     p01 | flattened_formula_or_orbital: 1s2, 2s2, O2
+c04-q003-c     p01 | flattened_formula_or_orbital: O2
+c04-q004-b     p01 | flattened_formula_or_orbital: H2O; flattened_exponent_or_unit: 104
+c04-q005-a     p01 | flattened_formula_or_orbital: H2
+c04-q005-b     p01 | flattened_formula_or_orbital: 1s2, 2s2, Ne2, O2
+c04-q005-c     p01 | flattened_formula_or_orbital: 1s2, 2s2, N2
+c04-q007-a     p01 | flattened_formula_or_orbital: sp2, sp3, sp3d
+c04-q007-c     p01 | flattened_formula_or_orbital: 1s2, 2s2, C2
+c04-q008-ai    p01 | flattened_charge: Cl-, Li+
+c04-q010-c     p02 | flattened_formula_or_orbital: 1s2, 2s2, O2, O22; flattened_charge: O22-
+c04-q011-a     p02 | flattened_formula_or_orbital: He2
+c04-q012-b     p02 | flattened_formula_or_orbital: sp3d
+c04-q013-b     p02 | source_char_or_typo: tinter
+c04-q014-a     p02 | source_char_or_typo: Mullikken
+c04-q014-bi    p02 | flattened_formula_or_orbital: 1s2, 2s2, N2; source_char_or_typo: Mullikken
+c04-q014-bii   p02 | flattened_formula_or_orbital: N2; source_char_or_typo: Mullikken
+c04-q015-bii   p02 | flattened_formula_or_orbital: sp3
+c04-q016-a     p02 | source_char_or_typo: rnoment
+c04-q016-b     p02 | flattened_formula_or_orbital: sp3
+c04-q017-b     p02 | flattened_formula_or_orbital: 1s2, 2s2, O2
+c04-q018-ai    p02 | flattened_formula_or_orbital: 2s2, F2
+c04-q018-cii   p02 | flattened_charge: H4+
+c04-q019-b     p03 | flattened_exponent_or_unit: 1070
+c04-q020-c     p03 | flattened_formula_or_orbital: O2; flattened_charge: N+, O+, O2-
+c04-q021-ai    p03 | flattened_formula_or_orbital: sp2, sp3, sp3d
+c04-q021-b     p03 | flattened_formula_or_orbital: sp3d2
+c04-q021-c     p03 | flattened_formula_or_orbital: Li2
+c04-q023       p03 | flattened_formula_or_orbital: H2O, sp3
+c04-q024       p03 | flattened_formula_or_orbital: 1s2, 2s2, N2, O2
+c04-q027       p03 | flattened_formula_or_orbital: 2s2, Ne2; flattened_charge: e2-
+c04-q028       p03 | flattened_formula_or_orbital: O3
+c04-q030       p03 | flattened_formula_or_orbital: N2, O2
+c04-q031       p03 | flattened_formula_or_orbital: H2O
+c04-q033       p03 | flattened_formula_or_orbital: 2s2, F2
+c04-q034-bii   p03 | flattened_formula_or_orbital: Cl2
+c04-q035-a     p03 | flattened_formula_or_orbital: sp3d
+c04-q035-c     p03 | flattened_formula_or_orbital: O2
+c04-q036-b     p03 | flattened_exponent_or_unit: 10-30
+c04-q037-c     p03 | flattened_formula_or_orbital: 1s2, 2s2, N2
+c04-q039-ii    p04 | flattened_formula_or_orbital: He2
+c04-q041-i     p04 | flattened_formula_or_orbital: sp2, sp3, sp3d
+c04-q041-iii   p04 | flattened_formula_or_orbital: 1s2, 2s2, O2
+c04-q045-i     p04 | flattened_formula_or_orbital: 1s2, 2s2, O2
+c04-q045-ii    p04 | flattened_formula_or_orbital: O2
+c04-q046       p04 | flattened_charge: Cl-, Li+
+c04-q047       p04 | flattened_formula_or_orbital: sp2, sp3, sp3d2
+c04-q048       p04 | flattened_formula_or_orbital: N2
+c04-q049       p04 | flattened_formula_or_orbital: O2, O22; flattened_charge: O22-
+c04-q051-b     p04 | flattened_formula_or_orbital: sp2
+c04-q056-ii    p05 | flattened_formula_or_orbital: sp3d2
+c04-q063       p05 | flattened_formula_or_orbital: Sp2, Sp3, sp2, sp3, sp3d, sp3d2
+c04-q065       p06 | flattened_formula_or_orbital: 1s2, 2s2, N2, Ne2
+c05-q001-c     p01 | flattened_exponent_or_unit: 100
+c05-q002-b     p01 | temp_or_degree_zero: 300K; standard_state_zero: ΔG0; flattened_exponent_or_unit: mol-1
+c05-q004-b     p01 | standard_state_zero: ΔfH0, ΔiH0; flattened_formula_or_orbital: Cl2(g; flattened_charge: Cl-, Na+
+c05-q005-a     p01 | flattened_formula_or_orbital: G1, G2
+c05-q006-b     p01 | temp_or_degree_zero: 270C, 300 K; flattened_formula_or_orbital: V1, V2, dm3
+c05-q007-c     p01 | temp_or_degree_zero: 250C; flattened_formula_or_orbital: V1, V2; flattened_exponent_or_unit: mol-1
+c05-q008-a     p01 | flattened_formula_or_orbital: O2(g; flattened_exponent_or_unit: mol-1
+c05-q009-b     p01 | temp_or_degree_zero: 270C, 300K; standard_state_zero: ΔG0; flattened_exponent_or_unit: 108, mol-1
+c05-q010-c     p02 | standard_state_zero: ΔrG0, ΔrH0, ΔrS0; flattened_exponent_or_unit: 103, mol-1
+c05-q011-a     p02 | flattened_formula_or_orbital: H2(g, H2O(l, O2(g; flattened_exponent_or_unit: mol-1
+c05-q012-a     p02 | standard_state_zero: ΔG0, ΔH0, ΔS0, ΔrH0; flattened_formula_or_orbital: O2(g; flattened_exponent_or_unit: 103, mol-1; source_char_or_typo: Inspite
+c05-q014-b     p02 | standard_state_zero: ΔG0; flattened_formula_or_orbital: O2(g, O3(g; flattened_exponent_or_unit: 10-29, mol-1
+c05-q015-b     p02 | flattened_formula_or_orbital: H2(g, N2(g; flattened_exponent_or_unit: 103, K-1, mol-1
+c05-q016-bi    p02 | flattened_formula_or_orbital: H2(g, H2O(l, O2(g
+c05-q018-b     p03 | standard_state_zero: ΔG0, ΔH0, ΔS0, ΔU0; flattened_exponent_or_unit: 103, mol-1
+c05-q019-ai    p03 | standard_state_zero: ΔCH0, ΔfH0; flattened_formula_or_orbital: O2
+c05-q021       p03 | standard_state_zero: ΔfH0; flattened_formula_or_orbital: C6H6, H2; flattened_exponent_or_unit: mol-1
+c05-q022       p03 | flattened_formula_or_orbital: H2O(l, N2(g, O2(g; flattened_exponent_or_unit: 103, mol-1
+c05-q025       p03 | standard_state_zero: ΔfH0, ΔrH0; flattened_formula_or_orbital: N2O, N2O(g, N2O4
+c05-q028-b     p03 | standard_state_zero: ΔrH0; flattened_formula_or_orbital: H2, H2(g, H2O, H2O(l, O2, O2(g; flattened_exponent_or_unit: mol-1
+c05-q030       p03 | standard_state_zero: ΔfH0, ΔrH0; flattened_formula_or_orbital: H2O, O2, O2(g; flattened_exponent_or_unit: mol-1
+c05-q031-b     p04 | standard_state_zero: ΔG0, ΔH0, ΔS0; flattened_formula_or_orbital: Fe2O3; flattened_exponent_or_unit: 103, K-1, mol-1; source_char_or_typo: Inspite
+c05-q034       p04 | standard_state_zero: ΔfH0, ΔrH0
+c05-q041       p04 | temp_or_degree_zero: 300 K; flattened_exponent_or_unit: 103, mol-1
+c05-q042-i     p04 | flattened_formula_or_orbital: V1, V2
+c05-q042-ii    p04 | flattened_formula_or_orbital: V1, V2
+c05-q045-iia   p04 | standard_state_zero: ΔrH0; flattened_formula_or_orbital: C2H6(g, H2(g, H2O(l, O2, O2(g; source_char_or_typo: ⁄
+c05-q048-ii    p05 | flattened_formula_or_orbital: H2(g, H2O(l, O2(g; source_char_or_typo: ⁄
+c05-q050-ii    p05 | flattened_exponent_or_unit: 103, K-1, mol-1
+c05-q051-ii    p05 | temp_or_degree_zero: 300 K; flattened_exponent_or_unit: K-1, mol-1
+c05-q056       p05 | standard_state_zero: ΔG0; flattened_formula_or_orbital: N2O4(g; flattened_exponent_or_unit: mol-1
+c05-q057-ii    p05 | flattened_charge: Cl-
+c06-q001-a     p01 | flattened_formula_or_orbital: Cl2(g
+c06-q004-b     p01 | flattened_formula_or_orbital: S2; flattened_charge: Ag+, Cl-; flattened_exponent_or_unit: 10-10, 10-5, L-1
+c06-q004-c     p01 | flattened_charge: Ag+, Cl-
+c06-q005-a     p01 | flattened_charge: Cl-, H+, H4+
+c06-q005-c     p01 | flattened_formula_or_orbital: H2O; flattened_charge: H-
+c06-q006-a     p01 | flattened_charge: H+, O-
+c06-q006-b     p01 | flattened_exponent_or_unit: 10-3
+c06-q006-c     p01 | flattened_charge: H+, H-
+c06-q007-a     p01 | flattened_charge: Le-
+c06-q007-b     p01 | flattened_formula_or_orbital: H2, H2(g, N2, N2(g
+c06-q007-c     p01 | flattened_formula_or_orbital: O2(g
+c06-q008       p01 | flattened_formula_or_orbital: H2(g, H2O(g
+c06-q009-a     p01 | flattened_charge: Cl-, H-
+c06-q009-b     p01 | flattened_charge: Cl-, H4+
+c06-q012-a     p02 | flattened_formula_or_orbital: H2O, H2O(l, O2, O2(g
+c06-q013-a     p02 | flattened_formula_or_orbital: H3O; flattened_exponent_or_unit: 10-10, 10-4, 10-8
+c06-q014-b     p02 | flattened_formula_or_orbital: Ca2, S2; flattened_charge: O42-, a2+; flattened_exponent_or_unit: 10-3, 10-6
+c06-q015-a     p02 | flattened_charge: Cl-, H4+
+c06-q015-b     p02 | flattened_formula_or_orbital: H3O
+c06-q015-c     p02 | flattened_formula_or_orbital: H2SO4, Na2SO4
+c06-q016-a     p02 | flattened_formula_or_orbital: Ag2O, Ag2O(s, H2O, H2O(l
+c06-q016-c     p02 | flattened_charge: H+; flattened_exponent_or_unit: 10-3
+c06-q017-b     p02 | flattened_formula_or_orbital: N2(g, O2(g
+c06-q017-c     p02 | flattened_formula_or_orbital: H2CO3, H2SO4; flattened_charge: O3-, O32-, O4-, O42-
+c06-q018-ai    p02 | flattened_formula_or_orbital: H3O; flattened_charge: H+, H-, O+
+c06-q018-bi    p02 | flattened_formula_or_orbital: Cl2(g
+c06-q018-bii   p03 | temp_or_degree_zero: 600 K, 600K; flattened_exponent_or_unit: 10-2, 10-4, mol-1
+c06-q019-c     p03 | flattened_formula_or_orbital: H2(g, H2O(g
+c06-q020-a     p03 | flattened_formula_or_orbital: H2O, H2O(g
+c06-q020-b     p03 | flattened_formula_or_orbital: Al3, S4; flattened_charge: l3+; flattened_exponent_or_unit: 10-36, 10-9
+c06-q021-b     p03 | flattened_exponent_or_unit: 10-6
+c06-q022-ai    p03 | flattened_formula_or_orbital: Ba2, S2; flattened_charge: O42-, a2+
+c06-q022-aii   p03 | flattened_exponent_or_unit: 10-10, 10-5
+c06-q022-b     p03 | flattened_formula_or_orbital: N2(g
+c06-q023-c     p03 | flattened_formula_or_orbital: Mg2; flattened_charge: H-, g2+; flattened_exponent_or_unit: 10-11, 10-4
+c06-q024-aii   p03 | flattened_formula_or_orbital: H2O; flattened_charge: H+
+c06-q024-c     p03 | flattened_charge: H+; flattened_exponent_or_unit: 10-13
+c06-q025       p03 | flattened_formula_or_orbital: N2O4(g
+c06-q027       p03 | flattened_exponent_or_unit: 10-3, 103
+c06-q028       p03 | flattened_formula_or_orbital: Cl2(g
+c06-q029       p03 | flattened_formula_or_orbital: H2O, H2SO4, H3O; flattened_charge: H-, O+, O4-
+c06-q030       p03 | flattened_formula_or_orbital: H2O, H3O; flattened_charge: O+, O2+, O2-; flattened_exponent_or_unit: 10-4, 106
+c06-q031       p04 | flattened_formula_or_orbital: H2SO4; flattened_charge: H+, O42-; flattened_exponent_or_unit: 10-2
+c06-q032       p04 | flattened_formula_or_orbital: H2O, H2O(l, O2, O2(g
+c06-q034-a     p04 | flattened_exponent_or_unit: 10-3
+c06-q035       p04 | temp_or_degree_zero: 500 K, 500K; flattened_formula_or_orbital: Cl2(g; flattened_exponent_or_unit: 10-2, 10-4
+c06-q036       p04 | flattened_formula_or_orbital: H2O
+c06-q037       p04 | flattened_formula_or_orbital: H2O
+c06-q039-b     p04 | flattened_charge: H+; flattened_exponent_or_unit: 10-3
+c06-q039-c     p04 | flattened_formula_or_orbital: H2O(g
+c06-q040       p04 | flattened_formula_or_orbital: H2SO4
+c06-q043       p04 | flattened_formula_or_orbital: H2, H2(g, I2, I2(g, N2, N2(g
+c06-q045-i     p04 | flattened_formula_or_orbital: H2(g, I2(g
+c06-q046-i     p04 | flattened_formula_or_orbital: H3O; flattened_charge: H+, H-, O+
+c06-q046-iia   p04 | flattened_formula_or_orbital: H2O, H3O; flattened_charge: O+
+c06-q048-i     p05 | flattened_charge: H+
+c06-q048-ii    p05 | flattened_formula_or_orbital: H2O, H3O; flattened_charge: O+
+c06-q049-ii    p05 | flattened_formula_or_orbital: N2(g
+c06-q050-i     p05 | flattened_formula_or_orbital: H3O
+c06-q050-ii    p05 | flattened_charge: H+; flattened_exponent_or_unit: 10-12
+c06-q051-ii    p05 | flattened_formula_or_orbital: N2(g
+c06-q052-i     p05 | flattened_charge: F-, O-
+c06-q054-ii    p05 | flattened_exponent_or_unit: 10-3
+c06-q057-i     p05 | flattened_formula_or_orbital: N2(g
+c06-q057-ii    p05 | flattened_formula_or_orbital: H2, I2
+c06-q058       p05 | flattened_formula_or_orbital: H2SO4; flattened_charge: O4-
+c06-q060-iii   p05 | flattened_charge: H-, Na+
+c06-q063-i     p06 | flattened_formula_or_orbital: H3O
+c06-q065       p06 | flattened_formula_or_orbital: H2O; flattened_charge: H-
+c06-q067-i     p06 | flattened_formula_or_orbital: N2(g; flattened_exponent_or_unit: mol-1
+c06-q068-i     p06 | flattened_formula_or_orbital: H2O(l, H2O(s
+c06-q068-ii    p06 | flattened_exponent_or_unit: 10-3, 10-4
+c07-q004-a     p01 | flattened_formula_or_orbital: Cr2O72, Cr3, Fe2, Fe3; flattened_charge: O72-, e2+, e3+, r3+
+c07-q004-b     p01 | flattened_formula_or_orbital: Fe2; flattened_charge: e2+
+c07-q004-c     p01 | flattened_formula_or_orbital: Cr2O72, Cr3, Fe2, Fe3; flattened_charge: O72-, e2+, e3+, r3+
+c07-q006       p01 | flattened_formula_or_orbital: Cr2O72, Cr3, Fe2, Fe3, H2O(l; flattened_charge: H+, O72-, e2+, e3+, r3+
+c07-q007-b     p01 | flattened_formula_or_orbital: Cu2; flattened_charge: u2+
+c07-q007-c     p01 | flattened_formula_or_orbital: Zn2; flattened_charge: n2+
+c07-q008-b     p02 | flattened_formula_or_orbital: O2
+c07-q009-a     p02 | flattened_formula_or_orbital: O2
+c07-q009-b     p02 | flattened_formula_or_orbital: Cl2(g, H2(g
+c07-q010-a     p02 | flattened_formula_or_orbital: Co2, Ni2; flattened_charge: i2+, o2+
+c07-q010-b     p02 | flattened_formula_or_orbital: H2O(l
+c07-q011-a     p02 | flattened_formula_or_orbital: Cr2O3, H2SO4
+c07-q011-b     p02 | flattened_formula_or_orbital: H2O, H2PO2, P4; flattened_charge: H-, O2-
+c07-q012-b     p02 | flattened_formula_or_orbital: F2(g, H2O(s
+c07-q013-a     p02 | flattened_formula_or_orbital: Cl4, O2
+c07-q013-bii   p02 | flattened_formula_or_orbital: Cl2, Cl2(g
+c07-q014-ai    p02 | flattened_formula_or_orbital: H2, H2(g, H2O(g
+c07-q014-b     p02 | flattened_formula_or_orbital: H2(g, Mg3N2(s, N2(g
+c07-q015       p02 | flattened_formula_or_orbital: Br2, Br2(l, H2O, H2O(l, Mn2; flattened_charge: Br-, H+, O4-, n2+
+c07-q016-c     p02 | flattened_formula_or_orbital: H2P2O5, K2Cr2O7
+c07-q017-a     p02 | flattened_formula_or_orbital: Cu2, Zn2; flattened_charge: n2+, u2+
+c07-q018       p03 | flattened_charge: Br-, O3-, O4-
+c07-q019-a     p03 | flattened_charge: O42-
+c07-q019-b     p03 | flattened_formula_or_orbital: Cr2O72, Cr3; flattened_charge: O32-, O42-, O72-, r3+
+c07-q020       p03 | flattened_formula_or_orbital: Cr2O72, Cr3; flattened_charge: O32-, O42-, O72-, r3+
+c07-q021       p03 | flattened_formula_or_orbital: O2
+c07-q022       p03 | flattened_formula_or_orbital: P4, P4(s; flattened_charge: H-, O2-
+c07-q025-a     p03 | flattened_formula_or_orbital: Cl2(g, H2S(g
+c07-q025-b     p03 | flattened_formula_or_orbital: O2
+c07-q027       p03 | flattened_formula_or_orbital: Cl2O7, Cl2O7(g, H2O2, O2, O2(g; flattened_charge: H+
+c07-q028-i     p03 | flattened_formula_or_orbital: O2
+c07-q028-ii    p03 | flattened_formula_or_orbital: Cu2O, Cu2S
+c07-q030       p03 | flattened_formula_or_orbital: Cr2O72, Cr3, Fe2, Fe3; flattened_charge: O72-, e2+, e3+, r3+
+c07-q031-ii    p03 | flattened_formula_or_orbital: O2(g
+c07-q032       p03 | flattened_formula_or_orbital: H2(g
+c07-q033       p03 | flattened_formula_or_orbital: Cr2O72, Cr3, Fe2, Fe3; flattened_charge: O72-, e2+, e3+, r3+
+c07-q034-i     p03 | flattened_formula_or_orbital: O2
+c07-q034-ii    p03 | flattened_formula_or_orbital: K2Cr2O7
+c07-q035       p03 | flattened_formula_or_orbital: Fe2, Fe3, Mn2; flattened_charge: O4-, e2+, e3+, n2+
+c07-q037       p04 | flattened_formula_or_orbital: I2; flattened_charge: I-, O4-
+c07-q038       p04 | flattened_formula_or_orbital: Cl4, O2
+c07-q042       p04 | flattened_formula_or_orbital: Cl2
+c07-q043       p04 | flattened_formula_or_orbital: Cr2O72, Cr3, Fe2, Fe3, H2O(l; flattened_charge: H+, O72-, e2+, e3+, r3+

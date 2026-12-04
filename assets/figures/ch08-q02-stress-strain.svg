@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" role="img" aria-labelledby="title desc">
+  <title id="title">Typical stress-strain curve for a metal</title>
+  <desc id="desc">The curve rises linearly to the proportional limit P, bends to the elastic limit E, passes a yield point Y, reaches the ultimate tensile strength U and falls to the fracture point F.</desc>
+  <rect width="600" height="380" fill="#ffffff"/>
+  <line x1="70" y1="300" x2="560" y2="300" stroke="#1e2328" stroke-width="1.6"/>
+  <line x1="70" y1="300" x2="70" y2="50" stroke="#1e2328" stroke-width="1.6"/>
+  <polygon points="560,300 551,296 551,304" fill="#1e2328"/>
+  <polygon points="70,50 66,59 74,59" fill="#1e2328"/>
+  <text x="315" y="345" font-family="Georgia, serif" font-size="14" text-anchor="middle" fill="#1e2328">strain →</text>
+  <text x="28" y="185" font-family="Georgia, serif" font-size="14" text-anchor="middle" transform="rotate(-90 28 185)" fill="#1e2328">stress →</text>
+  <text x="315" y="26" font-family="Georgia, serif" font-size="15" text-anchor="middle" fill="#1e2328">Typical stress-strain curve</text>
+  <!-- curve -->
+  <path d="M70,300 L190,120 Q235,105 260,130 Q280,150 305,150 L345,120 L400,105 L455,250 L470,292"
+        fill="none" stroke="#7b1e2b" stroke-width="2.8" stroke-linejoin="round"/>
+  <!-- points -->
+  <circle cx="190" cy="120" r="4.5" fill="#1f3a5f"/>
+  <text x="178" y="108" font-family="Segoe UI, sans-serif" font-size="13" fill="#1f3a5f">P</text>
+  <circle cx="260" cy="130" r="4.5" fill="#1f3a5f"/>
+  <text x="268" y="122" font-family="Segoe UI, sans-serif" font-size="13" fill="#1f3a5f">E</text>
+  <circle cx="305" cy="150" r="4.5" fill="#1f3a5f"/>
+  <text x="313" y="146" font-family="Segoe UI, sans-serif" font-size="13" fill="#1f3a5f">Y</text>
+  <circle cx="400" cy="105" r="4.5" fill="#1f3a5f"/>
+  <text x="389" y="92" font-family="Segoe UI, sans-serif" font-size="13" fill="#1f3a5f">U</text>
+  <circle cx="470" cy="292" r="4.5" fill="#7b1e2b"/>
+  <text x="478" y="288" font-family="Segoe UI, sans-serif" font-size="13" fill="#7b1e2b">F</text>
+  <!-- dashed guides -->
+  <line x1="190" y1="120" x2="190" y2="300" stroke="#cfc1a6" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="70" y1="120" x2="190" y2="120" stroke="#cfc1a6" stroke-width="1" stroke-dasharray="4 4"/>
+</svg>

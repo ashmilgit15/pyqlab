@@ -1,0 +1,4377 @@
+{
+  "unit": 1,
+  "title": "Units and Measurements",
+  "counts": {
+    "aneesh": 49,
+    "aneeshPhysicalWorld": 13,
+    "saju": 28,
+    "sajuUnmatchedInAneesh": 1,
+    "kamilPyq": 17,
+    "kamilExtra": 10,
+    "aptKozhikode": 18,
+    "hspta": 28,
+    "aptNumerical": 20,
+    "march2021_2024": 12
+  },
+  "pageRanges": {
+    "aneesh": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "saju": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "kamilPdf": "07_kamil_ch01.pdf",
+    "kamilPyqStartPage": 5,
+    "aptKozhikode": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "hspta": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "aptNumerical": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  "aneesh": [
+    {
+      "id": "aneesh-u01-ch01-q1",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Gravitational force",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Electromagnetic force",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Strong nuclear force",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Weak nuclear force",
+          "page": 1
+        }
+      ],
+      "text": "Which one of the following fundamental forces in nature binds protons and neutrons together in a nucleus ? (a) Gravitational force (b) Electromagnetic force (c) Strong nuclear force (d) Weak nuclear force",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q2",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Gravitational force",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Electro-magnetic force",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Strong nuclear force",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Weak nuclear force",
+          "page": 1
+        }
+      ],
+      "text": "Which one of the following fundamental forces in nature binds protons and neutrons in a nucleus ? (a) Gravitational force (b) Electro-magnetic force (c) Strong nuclear force (d) Weak nuclear force",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q3",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Select the strongest force from the following list. (Electromagnetic force, Gravitational force, Weak nuclear force)",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q4",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "\"The weak nuclear force is stronger than gravitational force\". State whether this statement is TRUE or FALSE.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q5",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "State TRUE or FALSE. \"Some conservation laws are true for one fundamental force, but not for the others\".",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q6",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Optics",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Thermodynamics",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Electronics",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Electrodynamics",
+          "page": 1
+        }
+      ],
+      "text": "The branch of Physics that was developed to understand and improve the working of heat engines is ......... a. Optics b. Thermodynamics c. Electronics d. Electrodynamics",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q7",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "10 -19",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "10 19",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "10 36",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "10 -36",
+          "page": 1
+        }
+      ],
+      "text": "The gravitational force is always attractive whereas electro static force is attractive as well as repulsive. The ratio of electro static force and gravitational force between two protons is....... a. 10 -19 b. 10 19 c. 10 36 d. 10 -36",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q8",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Gravitational force",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Weak nuclear force",
+          "page": 2
+        },
+        {
+          "label": "c",
+          "text": "Viscous force",
+          "page": 2
+        },
+        {
+          "label": "d",
+          "text": "Electromagnetic force",
+          "page": 2
+        }
+      ],
+      "text": "Pick the odd one out among the following forces: a. Gravitational force b. Weak nuclear force c. Viscous force d. Electromagnetic force",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q9",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Gravitational force",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Electromagnetic force",
+          "page": 2
+        },
+        {
+          "label": "c",
+          "text": "Strong nuclear force",
+          "page": 2
+        },
+        {
+          "label": "d",
+          "text": "Weak nuclear force",
+          "page": 2
+        }
+      ],
+      "text": "Which one of the following fundamental forces in nature binds Protons and neutrons in a nucleus? a. Gravitational force b. Electromagnetic force c. Strong nuclear force d. Weak nuclear force",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q10",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Electromagnetic force",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Magnetic force",
+          "page": 2
+        },
+        {
+          "label": "c",
+          "text": "Gravitational force",
+          "page": 2
+        },
+        {
+          "label": "d",
+          "text": "Strong nuclear force",
+          "page": 2
+        }
+      ],
+      "text": "Which one of the following is present between all object in universe? a. Electromagnetic force b. Magnetic force c. Gravitational force d. Strong nuclear force",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q11",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Electromagnetic force is the force between charged particles.",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Electrostatic force can be attractive or repulsive.",
+          "page": 2
+        },
+        {
+          "label": "c",
+          "text": "Nuclear force binds protons and neutrons in a nucleus.",
+          "page": 2
+        },
+        {
+          "label": "d",
+          "text": "Gravitational force is one of the strongest forces among fundamental forces in nature.",
+          "page": 2
+        }
+      ],
+      "text": "Choose the WRONG statement from the following statements. a. Electromagnetic force is the force between charged particles. b. Electrostatic force can be attractive or repulsive. c. Nuclear force binds protons and neutrons in a nucleus. d. Gravitational force is one of the strongest forces among fundamental forces in nature.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q12",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Choose the correct answer from the brackets: Weakest force in nature is.... (Strong nuclear force, Electromagnetic force, Gravitational force, Weak nuclear force)",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch01-q13",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Strong Nuclear Force",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Weak Nuclear Force",
+          "page": 2
+        },
+        {
+          "label": "c",
+          "text": "Gravitational Force",
+          "page": 2
+        },
+        {
+          "label": "d",
+          "text": "Electromagnetic Force",
+          "page": 2
+        }
+      ],
+      "text": "The weakest force found in nature a. Strong Nuclear Force b. Weak Nuclear Force c. Gravitational Force d. Electromagnetic Force",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q1",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following :",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q2",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle of homogeneity.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Using this principle, check whether the equation x = ut+ 1 2 at 2 is dimensionally correct.",
+          "page": 3
+        }
+      ],
+      "text": "The correctness of an equation can be checked using the principle of homogeneity in dimensions. (a) State the principle of homogeneity. (b) Using this principle, check whether the equation x = ut+ 1 2 at 2 is dimensionally correct.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q3",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle that can be used to check the dimensional correctness of this equation.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Check the correctness of the equation.",
+          "page": 3
+        }
+      ],
+      "text": "The volume of water flowing out through a pipe in a given time is V = KA2ut, where A is the area of cross- section of the pipe, u is the speed of flow, t is the time and K is a dimensionless constant. (a) Name the principle that can be used to check the dimensional correctness of this equation. (b) Check the correctness of the equation.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q4",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2020"
+      ],
+      "marks": [
+        "2"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the dimensional formula of force.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Using the formula of centripetal force write an equation to find percentage error in centripetal force.",
+          "page": 3
+        }
+      ],
+      "text": "The centripetal force on a body of mass 'm' and velocity 'v' moving in circular orbit of radius 'r' is given by mv 2 r (a) Write the dimensional formula of force. (b) Using the formula of centripetal force write an equation to find percentage error in centripetal force.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q5",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "marks": [
+        "1+2+2"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle of homogeneity.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Using this principle, check whether the equation f = 2Π√ l gis dimensionally correct where f-frequency, l-length and g-acceleration due to gravity.",
+          "page": 3
+        },
+        {
+          "label": "c",
+          "text": "The velocity V of a particle depends on time 't' as V = At 2 + Bt. Find the dimensions and units of A and B.",
+          "page": 3
+        }
+      ],
+      "text": "The correctness of equation can be checked using the principle of homogeneity in dimensions. (a) State the principle of homogeneity. (b) Using this principle, check whether the equation f = 2Π√ l gis dimensionally correct where f-frequency, l-length and g-acceleration due to gravity. (c) The velocity V of a particle depends on time 't' as V = At 2 + Bt. Find the dimensions and units of A and B.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q6",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The lengths of two bodies measured by a meter scale are l1 = (20 ± 0.5) cm and l2 = (15 ± 0.2) cm. Calculate (a) Sum of these lengths. (b) Difference between the lengths.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q7",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "March 2019"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "This is in accordance with which law of physics?",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "Check the dimensional correctness of the equation PV = F.x where P is the pressure, V is volume, F is force and x is displacement.",
+          "page": 4
+        }
+      ],
+      "text": "\"Velocity cannot be added to temperature\" (a) This is in accordance with which law of physics? (b) Check the dimensional correctness of the equation PV = F.x where P is the pressure, V is volume, F is force and x is displacement.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q8",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "marks": [
+        "3+2"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The centripetal force depends on the mass of the body, velocity, and radius of a circular path. Find the expression for the centripetal force acting on the body using the principle of dimensional analysis. (Take constant k= 1)",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "When the planet Jupiter is at a distance of 824.7 million kilometres from the Earth, its angular diameter is measured to be 35.72\" of an arc. Calculate the diameter of a Jupiter.",
+          "page": 4
+        }
+      ],
+      "text": "a. The centripetal force depends on the mass of the body, velocity, and radius of a circular path. Find the expression for the centripetal force acting on the body using the principle of dimensional analysis. (Take constant k= 1) b. When the planet Jupiter is at a distance of 824.7 million kilometres from the Earth, its angular diameter is measured to be 35.72\" of an arc. Calculate the diameter of a Jupiter.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q9",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A year and light year have the same dimensions.",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "The intensity of the gravitational field has the same dimensions as that of acceleration.",
+          "page": 4
+        },
+        {
+          "label": "c",
+          "text": "One angstrom is the mean distance between sun and earth.",
+          "page": 4
+        },
+        {
+          "label": "d",
+          "text": "Parsec is a unit of time.",
+          "page": 4
+        }
+      ],
+      "text": "Select a TRUE statement from the following: a. A year and light year have the same dimensions. b. The intensity of the gravitational field has the same dimensions as that of acceleration. c. One angstrom is the mean distance between sun and earth. d. Parsec is a unit of time.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q10",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "March 2018"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State whether the above statement is TRUE or FALSE.",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "A physical quantity P is related to four obsevables a, b, c and d as P = a 3b 2 √cd . The percentage errors in measurements of a, b, c, and d are 1%, 3%, 2%, and 3% respectively. What is the percentage error in the measurement of P?",
+          "page": 4
+        }
+      ],
+      "text": "\"The accuracy in measurement depends on the limit or the resolution of the measuring instrument\". a. State whether the above statement is TRUE or FALSE. b. A physical quantity P is related to four obsevables a, b, c and d as P = a 3b 2 √cd . The percentage errors in measurements of a, b, c, and d are 1%, 3%, 2%, and 3% respectively. What is the percentage error in the measurement of P?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q11",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "marks": [
+        "2+1+1"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Check the correctness of the equation v = v0 + at, by the method of dimensional analysis.",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "Besides the seven base units, there are two more units in SI. The unit of solid angle is...... i) radian ii) steradian iii) degree iv) candela",
+          "page": 4
+        },
+        {
+          "label": "c",
+          "text": "Which one of the following is a dimensional constant?",
+          "page": 4
+        },
+        {
+          "label": "i",
+          "text": "Relative error of a measurement",
+          "page": 4
+        },
+        {
+          "label": "ii",
+          "text": "Relative density",
+          "page": 4
+        },
+        {
+          "label": "iii",
+          "text": "Gravitational constant",
+          "page": 4
+        },
+        {
+          "label": "iv",
+          "text": "Strain",
+          "page": 4
+        }
+      ],
+      "text": "The nature of a physical quantity is described by its dimensions. a) Check the correctness of the equation v = v0 + at, by the method of dimensional analysis. b) Besides the seven base units, there are two more units in SI. The unit of solid angle is...... i) radian ii) steradian iii) degree iv) candela c) Which one of the following is a dimensional constant? i) Relative error of a measurement ii) Relative density iii) Gravitational constant iv) Strain",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q12",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2017"
+      ],
+      "marks": [
+        "2+2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The figure below shows the 'parallax method' to measure the distance 'D' of a planet 'S' from the earth. Mark the parallax angle 'θ' in the figure. Explain how the distance 'D' can be measured.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Check whether the equation mv 2 = mgh is dimensionally consistent. Based on the above equation, justify the following statement. \"A dimensionally correct equation need not be actually an exact equation\".",
+          "page": 5
+        }
+      ],
+      "text": "a. The figure below shows the 'parallax method' to measure the distance 'D' of a planet 'S' from the earth. Mark the parallax angle 'θ' in the figure. Explain how the distance 'D' can be measured. b. Check whether the equation mv 2 = mgh is dimensionally consistent. Based on the above equation, justify the following statement. \"A dimensionally correct equation need not be actually an exact equation\".",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q13",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "marks": [
+        "2+2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Length of a sheet is 17.3 ± 0.3 cm and breadth is 3.12 ± 0.08 cm. Calculate the percentage error in the area.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Using the principle of homogeneity of equations, check whether the equation is correct. T = 2π√ g l T → time, g → acceleration , l → length",
+          "page": 5
+        }
+      ],
+      "text": "a) Length of a sheet is 17.3 ± 0.3 cm and breadth is 3.12 ± 0.08 cm. Calculate the percentage error in the area. b) Using the principle of homogeneity of equations, check whether the equation is correct. T = 2π√ g l T → time, g → acceleration , l → length",
+      "solutionHint": {
+        "id": "hspta-u01-012",
+        "score": 0.629
+      }
+    },
+    {
+      "id": "aneesh-u01-ch02-q14",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2+1+1"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The error in the measurement of radius of a circle is 0.6%. Find the percentage error in the calculation of the area of the circle.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Name the principle used to check the correctness of an equation.",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "What is the number of significant figures in 0.00820 J?",
+          "page": 5
+        }
+      ],
+      "text": "a) The error in the measurement of radius of a circle is 0.6%. Find the percentage error in the calculation of the area of the circle. b) Name the principle used to check the correctness of an equation. c) What is the number of significant figures in 0.00820 J?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q15",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1+2+1"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle of homogeneity.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Using this principle, check whether the following equation is dimensionally correct. 1 2mv 2 = mgh , Where m is the mass of the body, v is its velocity, g is the acceleration due to gravity and h is the height.",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "If percentage errors of measurement in velocity and mass are 2% and 4% respectively, what is the percentage error in kinetic energy?",
+          "page": 5
+        }
+      ],
+      "text": "The correctness of equations can be checked using the principle of homogeneity. a) State the principle of homogeneity. b) Using this principle, check whether the following equation is dimensionally correct. 1 2mv 2 = mgh , Where m is the mass of the body, v is its velocity, g is the acceleration due to gravity and h is the height. c) If percentage errors of measurement in velocity and mass are 2% and 4% respectively, what is the percentage error in kinetic energy?",
+      "solutionHint": {
+        "id": "hspta-u01-012",
+        "score": 0.512
+      }
+    },
+    {
+      "id": "aneesh-u01-ch02-q16",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Suggest a method to measure the diameter of the Moon.",
+          "page": 5
+        },
+        {
+          "label": "b",
+          "text": "Length, breadth and thickness of a block is measured using Vernier callipers. The percentage errors in the measurements are 2%, 1% and 3% respectively. Estimate the percentage error in its volume.",
+          "page": 5
+        },
+        {
+          "label": "c",
+          "text": "A physical quantity is given by h =F v 2 l . F is the force, v is the velocity L and L is the angular momentum. Find the dimensions of h .",
+          "page": 5
+        }
+      ],
+      "text": "a) Suggest a method to measure the diameter of the Moon. b) Length, breadth and thickness of a block is measured using Vernier callipers. The percentage errors in the measurements are 2%, 1% and 3% respectively. Estimate the percentage error in its volume. c) A physical quantity is given by h =F v 2 l . F is the force, v is the velocity L and L is the angular momentum. Find the dimensions of h .",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q17",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle used for the above purpose.",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "Using dimensions, prove 1 Newton=10 5 dyne.",
+          "page": 6
+        }
+      ],
+      "text": "Dimensional method helps in converting the units from one system to another. a) Name the principle used for the above purpose. b) Using dimensions, prove 1 Newton=10 5 dyne.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q18",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "March 2014"
+      ],
+      "marks": [
+        "1+1+1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the dimension of force.",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "Using the above formula, write an equation to find % error in centripetal force.",
+          "page": 6
+        },
+        {
+          "label": "c",
+          "text": "What is the number of significant figures in 0.050 N?",
+          "page": 6
+        }
+      ],
+      "text": "The centripetal force on a body in circular motion is given by F =mv 2 r . a) Write the dimension of force. b) Using the above formula, write an equation to find % error in centripetal force. c) What is the number of significant figures in 0.050 N?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q19",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The correctness of an equation is checked using the principle of homogeneity. For an equation, x = a +bt +ct 2 where x is in metre and t in second. What will be the dimension of 'b'?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q20",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The radius of a sphere is given by R=1.03m. How many significant figures are there in it?",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "If the percentage error in calculating the radius of the sphere is 2% , what will be the percentage error in calculating the volume?",
+          "page": 6
+        }
+      ],
+      "text": "Significant figures determine the accuracy of the measurement of a physical quantity. a) The radius of a sphere is given by R=1.03m. How many significant figures are there in it? b) If the percentage error in calculating the radius of the sphere is 2% , what will be the percentage error in calculating the volume?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q21",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Pick out the fundamental unit from the following: Second, m/s, Newton, Joule",
+      "solutionHint": {
+        "id": "hspta-u01-019",
+        "score": 0.527
+      }
+    },
+    {
+      "id": "aneesh-u01-ch02-q22",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle of homogeneity",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "Using the above principle, arrive at an expression for the velocity of sound. (Take K=1).",
+          "page": 6
+        }
+      ],
+      "text": "Velocity of sound depends on density ρ and modulus of elasticity E. (The dimensional formula of E is ML -1 T -2 ). a) State the principle of homogeneity b) Using the above principle, arrive at an expression for the velocity of sound. (Take K=1).",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q23",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which measurement is most precise?",
+          "page": 6
+        },
+        {
+          "label": "i",
+          "text": "Vernier Calipers having 5 divisions on sliding scale.",
+          "page": 6
+        },
+        {
+          "label": "ii",
+          "text": "Vernier Calipers having 10 divisions on sliding scale.",
+          "page": 6
+        },
+        {
+          "label": "iii",
+          "text": "Vernier Calipers having 20 divisions on sliding scale.",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "What happened to the accuracy when the least count is decreased?",
+          "page": 6
+        }
+      ],
+      "text": "a) Which measurement is most precise? i. Vernier Calipers having 5 divisions on sliding scale. ii. Vernier Calipers having 10 divisions on sliding scale. iii. Vernier Calipers having 20 divisions on sliding scale. b) What happened to the accuracy when the least count is decreased?",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q24",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 24,
+      "qLabel": "24",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "3+2"
+      ],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A boy recalls the relativistic mass wrongly as m = m0 √1-v 2 . Using dimensional method put the missing 'c' at the proper place.",
+          "page": 6
+        },
+        {
+          "label": "b",
+          "text": "Name and state the principle used in solving the above problem.",
+          "page": 6
+        }
+      ],
+      "text": "a) A boy recalls the relativistic mass wrongly as m = m0 √1-v 2 . Using dimensional method put the missing 'c' at the proper place. b) Name and state the principle used in solving the above problem.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q25",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 25,
+      "qLabel": "25",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Light year is the unit of........... i) time ii) length iii) year iv) velocity",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "kilowatt-hour is the unit of ......... i) energy ii) power iii) time iv) mass",
+          "page": 7
+        }
+      ],
+      "text": "Select the correct answer: a) Light year is the unit of........... i) time ii) length iii) year iv) velocity b) kilowatt-hour is the unit of ......... i) energy ii) power iii) time iv) mass",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q26",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 26,
+      "qLabel": "26",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "1+3"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the physical quantities of the following dimensions: i) [ M 1 L 1 T -1 ] ii) [ M 1 L 2 T -2 ]",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "Check whether the equation T = 2π√ m g , Where T → Time period of a simple Pendulum, m → mass of the bob, g → acceleration due to gravity.",
+          "page": 7
+        }
+      ],
+      "text": "All physical quantities can be expressed in terms of dimension. a) Write the physical quantities of the following dimensions: i) [ M 1 L 1 T -1 ] ii) [ M 1 L 2 T -2 ] b) Check whether the equation T = 2π√ m g , Where T → Time period of a simple Pendulum, m → mass of the bob, g → acceleration due to gravity.",
+      "solutionHint": {
+        "id": "hspta-u01-011",
+        "score": 0.729
+      }
+    },
+    {
+      "id": "aneesh-u01-ch02-q27",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 27,
+      "qLabel": "27",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Kilometre",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "Astronomical unit",
+          "page": 7
+        },
+        {
+          "label": "c",
+          "text": "Light year",
+          "page": 7
+        },
+        {
+          "label": "d",
+          "text": "Parsec",
+          "page": 7
+        }
+      ],
+      "text": "To measure distance we use different units. Which of the following is the largest unit of the length? a) Kilometre b) Astronomical unit c) Light year d) Parsec",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q28",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 28,
+      "qLabel": "28",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Which of the following measurement is more accurate? Why? i. 500.00kg. ii. 0.0005kg. iii. 6.00kg.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q29",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 29,
+      "qLabel": "29",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "1+1"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Pick out the odd one in the given pairs.",
+          "page": 7
+        },
+        {
+          "label": "i",
+          "text": "Angular velocity and frequency.",
+          "page": 7
+        },
+        {
+          "label": "ii",
+          "text": "Work and energy.",
+          "page": 7
+        },
+        {
+          "label": "iii",
+          "text": "Angle and strain.",
+          "page": 7
+        },
+        {
+          "label": "iv",
+          "text": "Impulse and momentum.",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "1 light year = ......... m",
+          "page": 7
+        }
+      ],
+      "text": "a) Pick out the odd one in the given pairs. i. Angular velocity and frequency. ii. Work and energy. iii. Angle and strain. iv. Impulse and momentum. b) 1 light year = ......... m",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q30",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 30,
+      "qLabel": "30",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 7,
+      "pageEnd": 7,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A student was asked to write the equation for displacement at any instant in a simple harmonic motion of amplitude 'a'. He wrote the equation as y = a sin2Π v k t. Where 'v' is the velocity at instant's'. For the equation to be dimensionally correct, what should be the dimensions of k?",
+          "page": 7
+        },
+        {
+          "label": "b",
+          "text": "What is the area of a square of side 1.4 cm in proper significant figures?",
+          "page": 7
+        }
+      ],
+      "text": "a) A student was asked to write the equation for displacement at any instant in a simple harmonic motion of amplitude 'a'. He wrote the equation as y = a sin2Π v k t. Where 'v' is the velocity at instant's'. For the equation to be dimensionally correct, what should be the dimensions of k? b) What is the area of a square of side 1.4 cm in proper significant figures?",
+      "solutionHint": {
+        "id": "hspta-u01-010",
+        "score": 0.988
+      }
+    },
+    {
+      "id": "aneesh-u01-ch02-q31",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 31,
+      "qLabel": "31",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A dimensionless, unit less physical quantity.",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "A dimensionless physical quantity but having unit in SI system.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "Two physical quantities which have the same dimensions.",
+          "page": 8
+        }
+      ],
+      "text": "Give examples for the following: a) A dimensionless, unit less physical quantity. b) A dimensionless physical quantity but having unit in SI system. c) Two physical quantities which have the same dimensions.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q32",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 32,
+      "qLabel": "32",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle that can be used to check the dimensional correctness of this equation.",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Check the equation and state whether the claim can be correct.",
+          "page": 8
+        }
+      ],
+      "text": "A company manufacturing PVC pipes claims in an advertisement that the volume of water flowing out through the pipe in a given time is as per the equation V = KA 2 ut, where A is the area of cross section of the pipe, u is the speed of flow, t is the time and K is a dimensionless constant. a) Name the principle that can be used to check the dimensional correctness of this equation. b) Check the equation and state whether the claim can be correct.",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q33",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 33,
+      "qLabel": "33",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The dimensional formula of power is............",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Check the dimensional validity of the above equation.",
+          "page": 8
+        },
+        {
+          "label": "c",
+          "text": "Which of the following equations can't be obtained by the dimensional method?",
+          "page": 8
+        },
+        {
+          "label": "i",
+          "text": "T = K√ l g",
+          "page": 8
+        },
+        {
+          "label": "ii",
+          "text": "E = kmv 2",
+          "page": 8
+        },
+        {
+          "label": "iii",
+          "text": "P = h ρ g",
+          "page": 8
+        },
+        {
+          "label": "iv",
+          "text": "N = N 0 e -λt",
+          "page": 8
+        }
+      ],
+      "text": "Mechanical power is represented by P = Fv + Av3 ρ. where, F is the force, v is the velocity, A is the area and ρ is the density. a) The dimensional formula of power is............ b) Check the dimensional validity of the above equation. c) Which of the following equations can't be obtained by the dimensional method? i) T = K√ l g ii) E = kmv 2 iii) P = h ρ g iv) N = N 0 e -λt",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q34",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 34,
+      "qLabel": "34",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following:",
+      "solutionHint": null
+    },
+    {
+      "id": "aneesh-u01-ch02-q35",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 35,
+      "qLabel": "35",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 8,
+      "pageEnd": 8,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "I micron =.................m.",
+          "page": 8
+        },
+        {
+          "label": "b",
+          "text": "Hertz is the unit of .............",
+          "page": 8
+        }
+      ],
+      "text": "Fill in the blanks: a) I micron =.................m. b) Hertz is the unit of .............",
+      "solutionHint": {
+        "id": "apt-u01-q03",
+        "score": 0.5
+      }
+    },
+    {
+      "id": "aneesh-u01-ch02-q36",
+      "source": "aneesh",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 36,
+      "qLabel": "36",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 9,
+      "pageEnd": 9,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A student writes the equations for the relativistic variation of mass with velocity as m = m0 √ 1-x 2 c 2 Where 'mo ' is the rest mass and 'c' is the speed of light. What is the dimensional formula for 'x'?",
+          "page": 9
+        },
+        {
+          "label": "b",
+          "text": "If the percentage error in the measurement of radius 'R' of a sphere is 2%, then what is the percentage error in its volume?",
+          "page": 9
+        }
+      ],
+      "text": "a) A student writes the equations for the relativistic variation of mass with velocity as m = m0 √ 1-x 2 c 2 Where 'mo ' is the rest mass and 'c' is the speed of light. What is the dimensional formula for 'x'? b) If the percentage error in the measurement of radius 'R' of a sphere is 2%, then what is the percentage error in its volume?",
+      "solutionHint": null
+    }
+  ],
+  "saju": [
+    {
+      "id": "saju-u01-ch01-q1",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Gravitational force",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Electromagnetic force",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Strong nuclear force",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Weak nuclear force",
+          "page": 1
+        }
+      ],
+      "text": "Which one of the following fundamental forces in nature binds Protons and neutrons in a nucleus? a) Gravitational force b) Electromagnetic force c) Strong nuclear force d) Weak nuclear force",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch01-q9",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch01-q2",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Electromagnetic force",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Magnetic Force",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Gravitational force",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Strong nuclear force",
+          "page": 1
+        }
+      ],
+      "text": "Which one of the following is present between all object in universe? a) Electromagnetic force b) Magnetic Force c) Gravitational force d) Strong nuclear force",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch01-q10",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch01-q3",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Electromagnetic force is the force between charged particles.",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Electrostatic force can be attractive or repulsive.",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Nuclear force binds protons and neutrons in a nucleus.",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Gravitational force is one of the strongest forces among fundamental forces in nature.",
+          "page": 1
+        }
+      ],
+      "text": "Choose the WRONG statement from the following statements. a) Electromagnetic force is the force between charged particles. b) Electrostatic force can be attractive or repulsive. c) Nuclear force binds protons and neutrons in a nucleus. d) Gravitational force is one of the strongest forces among fundamental forces in nature.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch01-q11",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch01-q4",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Weakest force in nature is...... (Strong nuclear force Electromagnetic force Gravitational force, Weak nuclear force)",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "980 F = .............K (36.7, 40, 309.7, 371)",
+          "page": 1
+        }
+      ],
+      "text": "Choose the correct answer from the brackets: a) Weakest force in nature is...... (Strong nuclear force Electromagnetic force Gravitational force, Weak nuclear force) b) 980 F = .............K (36.7, 40, 309.7, 371)",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch01-q12",
+        "score": 0.91
+      }
+    },
+    {
+      "id": "saju-u01-ch01-q5",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 1,
+      "pre2023PhysicalWorld": true,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Strong Nuclear Force",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Weak Nuclear Force",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "Gravitational Force",
+          "page": 1
+        },
+        {
+          "label": "d",
+          "text": "Electromagnetic Force",
+          "page": 1
+        }
+      ],
+      "text": "The weakest force found in nature a) Strong Nuclear Force b) Weak Nuclear Force c) Gravitational Force d) Electromagnetic Force",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch01-q13",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q1",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 1,
+      "qLabel": "1",
+      "examTags": [
+        "September 2016"
+      ],
+      "marks": [
+        "2",
+        "2"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Length of a sheet is17.3 0.3cm ± and breadth is 3.12 0.08 . cm ± Calculate the percentage error in the area.",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Using the principle of homogeneity of equations, check whether the equation is correct. 2 g T l π = T time g acceleration → → l length →",
+          "page": 1
+        }
+      ],
+      "text": "a) Length of a sheet is17.3 0.3cm ± and breadth is 3.12 0.08 . cm ± Calculate the percentage error in the area. b) Using the principle of homogeneity of equations, check whether the equation is correct. 2 g T l π = T time g acceleration → → l length →",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q13",
+        "score": 0.917
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q2",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 2,
+      "qLabel": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "marks": [
+        "2",
+        "1",
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 1,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The error in the measurement of radius of a circle is 0.6%. Find the percentage error in the calculation of the area of the circle.",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Name the principle used to check the correctness of an equation.",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "What is the number of significant figures in 0.00820 J?",
+          "page": 1
+        }
+      ],
+      "text": "a) The error in the measurement of radius of a circle is 0.6%. Find the percentage error in the calculation of the area of the circle. b) Name the principle used to check the correctness of an equation. c) What is the number of significant figures in 0.00820 J?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q14",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q3",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 3,
+      "qLabel": "3",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "marks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 1,
+      "pageEnd": 2,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle of homogeneity.",
+          "page": 1
+        },
+        {
+          "label": "b",
+          "text": "Using this principle, check whether the following equation is dimensionally correct. 2 1 2 mv mgh = Where m is the mass of the body, v is its velocity, g is the acceleration due to gravity and h is the height.",
+          "page": 1
+        },
+        {
+          "label": "c",
+          "text": "If percentage errors of measurement in velocity and mass are 2% and 4% respectively, what is the percentage error in kinetic energy?",
+          "page": 1
+        }
+      ],
+      "text": "The correctness of equations can be checked using the principle of homogeneity. a) State the principle of homogeneity. b) Using this principle, check whether the following equation is dimensionally correct. 2 1 2 mv mgh = Where m is the mass of the body, v is its velocity, g is the acceleration due to gravity and h is the height. c) If percentage errors of measurement in velocity and mass are 2% and 4% respectively, what is the percentage error in kinetic energy?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q15",
+        "score": 0.963
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q4",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 4,
+      "qLabel": "4",
+      "examTags": [
+        "March 2015"
+      ],
+      "marks": [
+        "1",
+        "1",
+        "2"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Suggest a method to measure the diameter of the Moon.",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Length, breadth and thickness of a block is measured using Vernier callipers. The percentage errors in the measurements are 2%, 1% and 3% respectively. Estimate the percentage error in its volume.",
+          "page": 2
+        },
+        {
+          "label": "c",
+          "text": "A physical quantity is given by 2 Fv h L = . F is the force, v is the velocity and L is the angular momentum. Find the dimensions ofh .",
+          "page": 2
+        }
+      ],
+      "text": "a) Suggest a method to measure the diameter of the Moon. b) Length, breadth and thickness of a block is measured using Vernier callipers. The percentage errors in the measurements are 2%, 1% and 3% respectively. Estimate the percentage error in its volume. c) A physical quantity is given by 2 Fv h L = . F is the force, v is the velocity and L is the angular momentum. Find the dimensions ofh .",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q16",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q5",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 5,
+      "qLabel": "5",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "marks": [
+        "1+2"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle used for the above purpose.",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Using dimensions, prove 1 Newton=105 dyne.",
+          "page": 2
+        }
+      ],
+      "text": "Dimensional method helps in converting the units from one system to another. a) Name the principle used for the above purpose. b) Using dimensions, prove 1 Newton=105 dyne.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q17",
+        "score": 0.997
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q6",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 6,
+      "qLabel": "6",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "The correctness of an equation is checked using the principle of homogeneity. For an equation x a bt ct = + + 2 where x is in metre and t in second. What will be the dimension of 'b'?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q19",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q7",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 7,
+      "qLabel": "7",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "marks": [
+        "1",
+        "1"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The radius of a sphere is given by R=1.03m. How many significant figures are there in it?",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "If the percentage error in calculating the radius of the sphere is 2%,what will be the percentage error in calculating the volume?",
+          "page": 2
+        }
+      ],
+      "text": "Significant figures determine the accuracy of the measurement of a physical quantity. a) The radius of a sphere is given by R=1.03m. How many significant figures are there in it? b) If the percentage error in calculating the radius of the sphere is 2%,what will be the percentage error in calculating the volume?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q20",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q8",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 8,
+      "qLabel": "8",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Pick out the fundamental unit from the following: Second, m/s, Newton, Joule",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q21",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q9",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 9,
+      "qLabel": "9",
+      "examTags": [
+        "March 2013"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "State the principle of homogeneity",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Using the above principle, arrive at an expression for the velocity of sound. (Take K=1).",
+          "page": 2
+        }
+      ],
+      "text": "Velocity of sound depends on density (p) and modulus of elasticity (E). (the dimensional formula of E is ML-1T-2). a) State the principle of homogeneity b) Using the above principle, arrive at an expression for the velocity of sound. (Take K=1).",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q22",
+        "score": 0.993
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q10",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 10,
+      "qLabel": "10",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 5,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Which measurement is most precise?",
+          "page": 2
+        },
+        {
+          "label": "i",
+          "text": "Vernier Calipers having 5 divisions on sliding scale.",
+          "page": 2
+        },
+        {
+          "label": "ii",
+          "text": "Vernier Calipers having 10 divisions on sliding scale.",
+          "page": 2
+        },
+        {
+          "label": "iii",
+          "text": "Vernier Calipers having 20 divisions on sliding scale.",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "What happened to the accuracy when the least count is decreased?",
+          "page": 2
+        }
+      ],
+      "text": "a) Which measurement is most precise? i. Vernier Calipers having 5 divisions on sliding scale. ii. Vernier Calipers having 10 divisions on sliding scale. iii. Vernier Calipers having 20 divisions on sliding scale. b) What happened to the accuracy when the least count is decreased?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q23",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q11",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 11,
+      "qLabel": "11",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A boy recalls the relativistic mass wrongly as 0 2 1 m m V = - . Using dimensional method put the missing 'C' at the proper place.",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Name and state the principle used in solving the above problem.",
+          "page": 2
+        }
+      ],
+      "text": "a) A boy recalls the relativistic mass wrongly as 0 2 1 m m V = - . Using dimensional method put the missing 'C' at the proper place. b) Name and state the principle used in solving the above problem.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q24",
+        "score": 0.971
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q12",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 12,
+      "qLabel": "12",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "subpartCount": 8,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Light year is the unit of...........",
+          "page": 2
+        },
+        {
+          "label": "i",
+          "text": "time",
+          "page": 2
+        },
+        {
+          "label": "ii",
+          "text": "length",
+          "page": 2
+        },
+        {
+          "label": "iii",
+          "text": "year",
+          "page": 2
+        },
+        {
+          "label": "iv",
+          "text": "velocity",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "kilowatt-hour is the unit of ......... i) energy ii) power",
+          "page": 2
+        },
+        {
+          "label": "iii",
+          "text": "time",
+          "page": 2
+        },
+        {
+          "label": "iv",
+          "text": "mass",
+          "page": 2
+        }
+      ],
+      "text": "Select the correct answer: a) Light year is the unit of........... i) time ii) length iii) year iv) velocity b) kilowatt-hour is the unit of ......... i) energy ii) power iii) time iv) mass",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q25",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q13",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 13,
+      "qLabel": "13",
+      "examTags": [
+        "March 2012"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 3,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Write the physical quantities of the following dimensions: i) [ M 1 L 1T -1] ii) [ M 1 L 2T -2 ]",
+          "page": 2
+        },
+        {
+          "label": "b",
+          "text": "Check whether the equation 2 m T g π = is dimensionally correct. T → Time period of a simple Pendulum. m → mass of the bob. g → acceleration due to gravity.",
+          "page": 2
+        }
+      ],
+      "text": "All physical quantities can be expressed in terms of dimension. a) Write the physical quantities of the following dimensions: i) [ M 1 L 1T -1] ii) [ M 1 L 2T -2 ] b) Check whether the equation 2 m T g π = is dimensionally correct. T → Time period of a simple Pendulum. m → mass of the bob. g → acceleration due to gravity.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q26",
+        "score": 0.86
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q14",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 14,
+      "qLabel": "14",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 4,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Kilometre",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Astronomical unit",
+          "page": 3
+        },
+        {
+          "label": "c",
+          "text": "Light year",
+          "page": 3
+        },
+        {
+          "label": "d",
+          "text": "Parsec",
+          "page": 3
+        }
+      ],
+      "text": "To measure distance we use different units. Which of the following is the largest unit of the length? a) Kilometre b) Astronomical unit c) Light year d) Parsec",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q27",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q15",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 15,
+      "qLabel": "15",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "i",
+          "text": "500.00kg.",
+          "page": 3
+        },
+        {
+          "label": "ii",
+          "text": "0.0005kg.",
+          "page": 3
+        },
+        {
+          "label": "iii",
+          "text": "6.00kg.",
+          "page": 3
+        }
+      ],
+      "text": "Which of the following measurement is more accurate? Why? i. 500.00kg. ii. 0.0005kg. iii. 6.00kg.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q28",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q16",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 16,
+      "qLabel": "16",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 6,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Pick out the odd one in the given pairs.",
+          "page": 3
+        },
+        {
+          "label": "i",
+          "text": "Angular velocity and frequency.",
+          "page": 3
+        },
+        {
+          "label": "ii",
+          "text": "Work and energy.",
+          "page": 3
+        },
+        {
+          "label": "iii",
+          "text": "Angle and strain.",
+          "page": 3
+        },
+        {
+          "label": "iv",
+          "text": "Impulse and momentum.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "1 light year = ......... m",
+          "page": 3
+        }
+      ],
+      "text": "a) Pick out the odd one in the given pairs. i. Angular velocity and frequency. ii. Work and energy. iii. Angle and strain. iv. Impulse and momentum. b) 1 light year = ......... m",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q29",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q17",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 17,
+      "qLabel": "17",
+      "examTags": [
+        "March 2011"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A student was asked to write the equation for displacement at any instant in a simple harmonic motion of amplitude 'a'. He wrote the equation as 2 sin . v y a t k π = Where 'v' is the velocity at instant's'. For the equation to be dimensionally correct, what should be the dimensions of k?",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "What is the area of a square of side 1.4 cm in proper significant figures?",
+          "page": 3
+        }
+      ],
+      "text": "a) A student was asked to write the equation for displacement at any instant in a simple harmonic motion of amplitude 'a'. He wrote the equation as 2 sin . v y a t k π = Where 'v' is the velocity at instant's'. For the equation to be dimensionally correct, what should be the dimensions of k? b) What is the area of a square of side 1.4 cm in proper significant figures?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q30",
+        "score": 0.962
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q18",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 18,
+      "qLabel": "18",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 3,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A dimensionless, unit less physical quantity.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "A dimensionless physical quantity but having unit in SI system.",
+          "page": 3
+        },
+        {
+          "label": "c",
+          "text": "Two physical quantities which have the same dimensions.",
+          "page": 3
+        }
+      ],
+      "text": "Give examples for the following: a) A dimensionless, unit less physical quantity. b) A dimensionless physical quantity but having unit in SI system. c) Two physical quantities which have the same dimensions.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q31",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q19",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 19,
+      "qLabel": "19",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "Name the principle that can be used to check the dimensional correctness of this equation.",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Check the equation and state whether the claim can be correct.",
+          "page": 3
+        }
+      ],
+      "text": "A company manufacturing PVC pipes claims in an advertisement that the volume of water flowing out through the pipe in a given time is as per the equation V = KA2ut where A is the area of cross section of the pipe, u is the speed of flow, t is the time and K is a dimensionless constant. a) Name the principle that can be used to check the dimensional correctness of this equation. b) Check the equation and state whether the claim can be correct.",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q32",
+        "score": 0.992
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q20",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 20,
+      "qLabel": "20",
+      "examTags": [
+        "March 2010"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 7,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "The dimensional formula of power is............",
+          "page": 3
+        },
+        {
+          "label": "b",
+          "text": "Check the dimensional validity of the above equation.",
+          "page": 3
+        },
+        {
+          "label": "c",
+          "text": "Which of the following equations can't be obtained by the dimensional method?",
+          "page": 3
+        },
+        {
+          "label": "i",
+          "text": "lg T K l =",
+          "page": 3
+        },
+        {
+          "label": "ii",
+          "text": "2 E kmv =",
+          "page": 3
+        },
+        {
+          "label": "iii",
+          "text": "P h g ρ =",
+          "page": 3
+        },
+        {
+          "label": "iv",
+          "text": "0 t N N e λ - =",
+          "page": 3
+        }
+      ],
+      "text": "Mechanical power is represented by 3 P Fv Av ρ = + where, F is the force, v is the velocity, A is the area and ρis the density. a) The dimensional formula of power is............ b) Check the dimensional validity of the above equation. c) Which of the following equations can't be obtained by the dimensional method? i. lg T K l = ii. 2 E kmv = iii. P h g ρ = iv. 0 t N N e λ - =",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q33",
+        "score": 0.969
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q21",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 21,
+      "qLabel": "21",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "subpartCount": 0,
+      "subparts": [],
+      "text": "Match the following: a Coefficient of viscosity / Force area number ML-1 T-2 b Gravitational constant / Force area velocitygradient M-1L3 T-2 c Modulus of elasticity 2 ( tan ) ( ) Force dis ce mass × M L-1 T-1",
+      "aneeshMatch": null
+    },
+    {
+      "id": "saju-u01-ch02-q22",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 22,
+      "qLabel": "22",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "I micron =.................m.",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "Hertz is the unit of .............",
+          "page": 4
+        }
+      ],
+      "text": "Fill in the blanks: a) I micron =.................m. b) Hertz is the unit of .............",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q35",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "saju-u01-ch02-q23",
+      "source": "saju",
+      "unit": 1,
+      "pre2023Chapter": 2,
+      "pre2023PhysicalWorld": false,
+      "number": 23,
+      "qLabel": "23",
+      "examTags": [
+        "March 2009"
+      ],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "subpartCount": 2,
+      "subparts": [
+        {
+          "label": "a",
+          "text": "A student writes the equations for the relativistic variation of mass with velocity as m = 0 2 2 1 m x c - Where 'mo' is the rest mass and 'c' is the speed of light. What is the dimensional formula for 'x'?",
+          "page": 4
+        },
+        {
+          "label": "b",
+          "text": "If the percentage error in the measurement of radius 'R' of a sphere is 2% then what is the percentage error in its volume?",
+          "page": 4
+        }
+      ],
+      "text": "a) A student writes the equations for the relativistic variation of mass with velocity as m = 0 2 2 1 m x c - Where 'mo' is the rest mass and 'c' is the speed of light. What is the dimensional formula for 'x'? b) If the percentage error in the measurement of radius 'R' of a sphere is 2% then what is the percentage error in its volume?",
+      "aneeshMatch": {
+        "id": "aneesh-u01-ch02-q36",
+        "score": 0.952
+      }
+    }
+  ],
+  "kamil": {
+    "pdf": "07_kamil_ch01.pdf",
+    "pyqStartPage": 5,
+    "pyq": [
+      {
+        "id": "kamil-u01-pyq-q01-01",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 1,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "The centripetal force on a body of mass 'm' and velocity 'v' moving in circular orbit of radius 'r' is given by F= mv 2 r . Write the dimensional formula of force 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u01-pyq-q02-02",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 2,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) The volume of water flowing out through a pipe in a given time is V = KA 2 ut, where A is the area of cross-section of the pipe, u is the speed of flow, t is the time and K is a dimensionless constant. Name the principle that can be used to check the dimensional correctness of this equation. 1 2",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u01-pyq-q03-03",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 3,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) The correctness of an equation can be checked using the principle of homogeneity in dimensions. State principle of homogeneity Using this principle , check whether the equation s=ut +1 2 at 2 is dimension -ally correct 1 2",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u01-pyq-q04-04",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 4,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Define plane angle. 2",
+        "solutionHint": {
+          "id": "apt-u01-q01",
+          "score": 0.947
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q05-05",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 5,
+        "examTags": [
+          "March 2020"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Write the SI unit and dimensional formula of energy 2",
+        "solutionHint": {
+          "id": "apt-u01-q02",
+          "score": 0.981
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q06-06",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 6,
+        "examTags": [
+          "March 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Fill in the blankS Fundamental quantity Unit Length metre Mass ...................... ....................... second Electric current ........................ Temperature ......................... ......................... candela ......................... mole 3",
+        "solutionHint": {
+          "id": "apt-u01-q05",
+          "score": 0.689
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q07-07",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 7,
+        "examTags": [
+          "Improvement 2021"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) State the principle of Homogeneity of dimensions. A planet moves around the Sun in nearly circular orbits. Its period depends on radius (r) of the orbit mass of the Sun (M) and gravitation constant (G). Derive the expression 2 3 for its time period of the planet using method of dimensions.",
+        "solutionHint": {
+          "id": "apt-u01-q04",
+          "score": 0.946
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q08-08",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 8,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "The restoring force developed in a spring extended by a length x is F = -kx. The dimensional formula of k is ? 1",
+        "solutionHint": {
+          "id": "apt-u01-q07",
+          "score": 0.99
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q09-09",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 9,
+        "examTags": [
+          "March 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Check the dimensional correctness of the relation : v=√ GM R where v is orbital velocity, G is gravitational constant and R is radius of Earth. 3",
+        "solutionHint": {
+          "id": "apt-u01-q08",
+          "score": 0.948
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q10-10",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 10,
+        "examTags": [
+          "Improvement 2022"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "1 A0 = -------------- m 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u01-pyq-q11-11",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 11,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "1 A0 = -------------- m 1",
+        "solutionHint": null
+      },
+      {
+        "id": "kamil-u01-pyq-q12-12",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 12,
+        "examTags": [
+          "March 2023"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) c) State principle of homogeneity Using this principle , check whether the eqation 1 2 m v 2=mgh is dimensionally correct State the number of significant figures in the following : (i) 0.060607 m 2 (ii) 6.0320 N m -2 1 2 2",
+        "solutionHint": {
+          "id": "apt-u01-q11",
+          "score": 0.738
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q13-13",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 13,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "The dimensional formula of gravitational constant is ................ 1",
+        "solutionHint": {
+          "id": "apt-u01-q14",
+          "score": 0.722
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q14-14",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 14,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "State the number of significant figures in (i) 6.320 J (ii) 2370 gcm-3 2",
+        "solutionHint": {
+          "id": "apt-u01-q16",
+          "score": 0.947
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q15-15",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 15,
+        "examTags": [
+          "March 2024"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "Write two uses of dimensional analysis 2",
+        "solutionHint": {
+          "id": "apt-u01-q15",
+          "score": 0.974
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q16-16",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 16,
+        "examTags": [
+          "March 2025"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 5,
+        "text": "a) b) State the principle of homogeneity of dimensions. Consider a simple pendulum, having a bob attached to a string, that oscillates under the action of the force of gravity. Suppose that the period of oscillation of the simple pendulum depends on its length (l) mass of the bob (m) and acceleration due to gravity (g). Derive the expression for its time period using method of dimensions. 1 3",
+        "solutionHint": {
+          "id": "apt-u01-q18",
+          "score": 0.955
+        }
+      },
+      {
+        "id": "kamil-u01-pyq-q17-17",
+        "source": "kamil",
+        "section": "pyq",
+        "unit": 1,
+        "number": 17,
+        "examTags": [
+          "March 2026"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 5,
+        "pageEnd": 6,
+        "text": "a) What is meant by unit of a physical 1 b) quantity ? Distance moved by a body is expressed as x=a+bt+ct 2 where x is in metre and t is in seconds. What is the unit of c? 2",
+        "solutionHint": null
+      }
+    ],
+    "extra": [
+      {
+        "id": "kamil-u01-extra-q05-01",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 5,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Write the number of significant figures of the following numbers Number No of significant digits 1"
+      },
+      {
+        "id": "kamil-u01-extra-q09-02",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 9,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "000 m 2 4500 3 0.050 cm 4 2345 5 7.07 6 6.023 x 10 23 6.The length, breadth and thickness of a rectangular sheet of metal are 4.234 m, 1.005 m and 2.01 cm respectively. Give the area and volume of the sheet to correct significant figures. Soln) 8. Write the dimension of the following physical quantities a) Displacement b) Velocity c) Acceleration d) Force e) Momentum f) Pressure g) Stress h) Weight i) Solid angle j) Work 9. The van der waal equation is given as (P+ a V 2)(V-b)=RT . Where, a and b are constants. P, V, T are pressure, volume temperature respectively. Then find out the dimension of 'a' Soln) ADDITIONAL QUESTIONS"
+      },
+      {
+        "id": "kamil-u01-extra-q01-03",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 1,
+        "examTags": [
+          "Improvement 2012"
+        ],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "a) b) A boy recalls the relativistic mass wrongly as m= m0 √(1-V 2) . Using dimensional method put the missing 'C' at the proper place. Name and state the principle used in solving the above problem."
+      },
+      {
+        "id": "kamil-u01-extra-q02-04",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 2,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Check whether the equation T=2π√ m g is dimensionally correct. Where T - > Time period of a simple Pendulum. m - > mass of the bob. g -> acceleration due to gravity."
+      },
+      {
+        "id": "kamil-u01-extra-q03-05",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 3,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Find out the number of significant figures in the following (a) 3215 (b) 11.01 (c) 0.003 (d) 1.000 (e) 3100 (f) 007"
+      },
+      {
+        "id": "kamil-u01-extra-q04-06",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 4,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 6,
+        "text": "Report the result of the following with correct significant figures (a) 30.1 + 2.760 + 9.046 (b) 12.637 - 2.42 (c) 1.21 × 36.72 (d) 36.72 ÷ 1.2"
+      },
+      {
+        "id": "kamil-u01-extra-q05-07",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 5,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 6,
+        "pageEnd": 7,
+        "text": "If the velocity of sound through a medium depends on the bulk modulus , 'B' of the medium and density, 'ρ' of the medium obtain the relation connecting the velocity of sound, bulk modulus and the density of the medium. (Given that the bulk modulus has the dimension of force per area)"
+      },
+      {
+        "id": "kamil-u01-extra-q06-08",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 6,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "\" A dimensionally correct equation may not be a physically correct equation\" . Comment the statement."
+      },
+      {
+        "id": "kamil-u01-extra-q07-09",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 7,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": true,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Soln) Taking into account of the significant figures, what's the value of 9.99 m - 0.0099 m ? [NEET2020] (A) 9.9 m (B) 9.9801 m (C) 9.98 m (D) 9.980 m In subtraction the number of decimal places in the result should be equal to the number of decimal places of that term in the operation which contain lesser number of decimal places. 9.99 m - 0.0099 m =9.9801 m [Ans(C)]"
+      },
+      {
+        "id": "kamil-u01-extra-q08-10",
+        "source": "kamil",
+        "section": "extra",
+        "unit": 1,
+        "number": 8,
+        "examTags": [],
+        "marks": [
+          "Unprinted"
+        ],
+        "hasInlineSoln": false,
+        "pageStart": 7,
+        "pageEnd": 7,
+        "text": "Dimensions of stress are : [NEET2020] (A) [M L -1 T -2 ] (B) [M L T -2 ] (C) [M L 2 T -2 ] (D) [M L 0 T -2 ] [Ans(A)]"
+      }
+    ]
+  },
+  "aptKozhikode": [
+    {
+      "id": "apt-u01-q01",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 1,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "qText": "Define plane angle.",
+      "ansText": "Ans: Plane angle is the ratio of the length of an arc to the radius of the circle in which the arc lies."
+    },
+    {
+      "id": "apt-u01-q02",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 2,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "qText": "Write the SI unit and dimensional formula of energy.",
+      "ansText": "Ans: SI unit of energy is joule (J) Dimensional formula of energy is [ML 2T-2]"
+    },
+    {
+      "id": "apt-u01-q03",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 3,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "qText": "Fill in the blanks.",
+      "ansText": "Ans: Mass - kilogram Time - second Electric current - ampere Thermodynamic temperature - kelvin Amount of substance - mole Luminous intensity -- candela"
+    },
+    {
+      "id": "apt-u01-q04",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 4,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 2,
+      "pageEnd": 3,
+      "qText": "(a) State the principle of Homogeneity of dimensions. (b) A planet moves around the Sun in nearly circular orbits. Its period depends on radius (r) of the orbit, mass of the Sun (M) and gravitation constant (G). Derive the expression for its time period of the planet using method of dimensions.",
+      "ansText": "Ans: (a) Refer question 11.(a) (b) T α ra Mb Gc [T ]α [La] [Mb] [gc] [T ]α [La] [Mb] [M-1L3 T-2 ]c [T ]α [La] [Mb] [M-cL3c T-2c ] [M0L0 T] α [La+3c] [Mb-c] [T-2c ] Equating the powers of M,L and T on both sides c= - 1 2 b= - 1 2 a= 3 2 So equation for time period T α r 3 2 M-1 2 G-1 2 Or T = k √r3 GM [2021 MARCH]"
+    },
+    {
+      "id": "apt-u01-q05",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 5,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "qText": "Fill in the blanks in the table below: Quantity SI Unit Symbol of SI unit Time second Electric current A steradian Sr mole mol",
+      "ansText": "Ans: Quantity SI Unit Symbol of SI unit Time second s Electric current ampere A Solid angle steradian Sr Amount of substance mole mol"
+    },
+    {
+      "id": "apt-u01-q06",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 6,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "qText": "Centripetal force (F) depends on mass (m) of the object, its velocity (v) and radius (R) of the circle. Using the method of dimensions derive an equation for centripetal force.",
+      "ansText": "Ans: F α ma vb Rc [F ]α [ma] [vb] [Rc] [F ]α [ma] [vb] [Rc] [ML T-2] α [Ma ] [L T-1]]b[Lc]] [ML T-2] α [Ma Lb+c T-c]] equating the powers of M,L and T on both sides a = 1 b= 2 c= -1 so centripetal force , F α mv2 R or, F = k mv2 R [2021 IMPROVEMENT]"
+    },
+    {
+      "id": "apt-u01-q07",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 7,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "qText": "The restoring force developed in a spring extended by a length 'x' is , F= kx. The dimensional formula of 'k' is",
+      "ansText": "Ans: [K] = [MT-2]"
+    },
+    {
+      "id": "apt-u01-q08",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 8,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 3,
+      "qText": "Check the dimensional correctness of the relation: v = √G M R Where v is the orbital velocity, G is the gravitational constant and R is the radius of earth.",
+      "ansText": "Ans: According to the principle of homogeneity if the given equation is dimensionally correct [v] = [LT-1] [√G M R ] = √[M-1L3 T-2] [M] [L] = √[L2 T-2] = [LT-1] Which means [LHS] = [LT-1] [RHS] = [LT-1] So the given relation is dimensionally correct [2022 MARCH]"
+    },
+    {
+      "id": "apt-u01-q09",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 9,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 3,
+      "pageEnd": 4,
+      "qText": "Light year is the unit of _______ (a) time (b) distance (c) velocity",
+      "ansText": "Ans: distance"
+    },
+    {
+      "id": "apt-u01-q10",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 10,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "qText": "1 A (angstrom) = ________ (i) 1010 m (ii) 10-15 m (iii) 1015 m (iv) 10-10 m",
+      "ansText": "Ans: (iv) 10-10 m"
+    },
+    {
+      "id": "apt-u01-q11",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 11,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "qText": "(a) What do you mean by principle of homogeneity of dimensions ? (b) Using this principle, check whether the following equation is dimensionally correct : 1 2 mv2 = mgh (c) State the number of significant figures in the following : (i) 0.060607 m2 (ii) 6.0320 N m-2",
+      "ansText": "Ans: (a) According to the principle of homogeneity only quantities of the same dimensions can be added, subtracted, or equated (b) by principle of homogeneity Above equation is dimensionally correct if [ 1 2 mv2] = [mgh] [ 1 2 mv2] = [ML 2T-2] [mgh] = [ML 2T-2] So this equation is dimensionally correct (c) i) 5 ii) 5 [2023 MARCH]"
+    },
+    {
+      "id": "apt-u01-q12",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 12,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "qText": "Which of the following is a fundamental quantity ? (a) Volume (b) Mass (c) Density (d) Pressure",
+      "ansText": "Ans: Mass"
+    },
+    {
+      "id": "apt-u01-q13",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 13,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "qText": "(a) Using the principle of homogeneity of dimensions check whether the equation 1 2 mv2 = mgh is dimensionally correct. (b) There is a famous relation in physics which relates moving mass 'm' with rest mass 'm0' and velocity 'v'. A boy recalls the relation almost correctly as m = m0 (1 -v2) 1 2 but forget to put the velocity of light 'c' in the equation. Where is the correct position of 'c' in the above equation ?",
+      "ansText": "Ans: a) Refer Question 11.(b) b) m = m0 (1 -v2 c2) 1 2 [2023 IMPROVEMENT]"
+    },
+    {
+      "id": "apt-u01-q14",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 14,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "qText": "The dimensional formula of gravitational constant a) [MLT-2] b) [ML2T-2] c) [M-1L3 T-2] d) [M-1L2 T-2]",
+      "ansText": "Ans: [M-1L3 T-2]"
+    },
+    {
+      "id": "apt-u01-q15",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 15,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 4,
+      "pageEnd": 5,
+      "qText": "Write two uses of dimensional analysis",
+      "ansText": "Ans: 1. To check the correctness of a physical equation 2.To derive the relation between physical quantities"
+    },
+    {
+      "id": "apt-u01-q16",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 16,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "qText": "State number of significant figures in (i) 6.320 J ( ii) 2370 g cm-3",
+      "ansText": "Ans: i) 4 ii) 3 [2024 MARCH]"
+    },
+    {
+      "id": "apt-u01-q17",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 17,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "qText": "Find out the fundamental quantity from among the physical quantities given below: a) Velocity b) Temperature c) Force d) Density",
+      "ansText": "Ans:b) Temperature"
+    },
+    {
+      "id": "apt-u01-q18",
+      "source": "apt_kozhikode",
+      "unit": 1,
+      "number": 18,
+      "examTags": [],
+      "marks": [
+        "Unprinted"
+      ],
+      "pageStart": 5,
+      "pageEnd": 5,
+      "qText": "(a) State the principle of homogeneity of dimensions. (b) Consider a simple pendulum, having a bob attached to a string that oscillates under the action of the force of gravity. Suppose that the period of oscillation of the simple pendulum depends on its length (l), mass of the bob (m) and acceleration due to gravity (g). Derive the expression for its time period using method of dimensions.",
+      "ansText": "Ans: T α ma lb gc [T ]α [ma] [lb] [gc] [T ]α [Ma] [Lb] [ L cT-2c] [M0L0 T] α [Ma Lb+c T-2c]] Comparing the powers of M,L and T on both sides a = 0 b= 1 2 c= - 1 2 so time period of simple pendulum, T α l 1 2 g-1 2 or, T = k √ l g [2025 MARCH]"
+    }
+  ],
+  "hspta": [
+    {
+      "id": "hspta-u01-001",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 1,
+      "scoreSection": "One",
+      "page": 1,
+      "qText": "----------------is the area of physics concerned with the motions of physical objects, more specifically the relationships among force, matter, and motion.",
+      "ansText": "Ans: Mechanics 2 -----------------is a branch of physics that deals with the study of mechanical waves in gases, liquids, and solids ( including topics such as vibration, sound, ..etc) Ans: Acoustics. 3 -----------------is a branch of physics that deals with heat, work, and temperature, and their relation to energy, radiation, and physical properties of matter. Ans: Thermodynamics. 4 -----------------is the branch of physics which deals with rapidly changing electric and magnetic fields. Ans:Electrodynamics. 5 -----------------is the branch of physics that studies the behaviour and properties of light, including its interactions with matter and the construction of instruments that use or detect it. Ans: Optics 6 Relativistic mechanics and Quantum mechanics includes in -------------(Classical Physics/Modern Physics). Ans: Modern Physics. 7 -------------refers to mechanics compatible with special relativity (SR) and general relativity (GR). Ans: Relativistic Mechanics. 8 -------------deals with physical properties of atomic and Sub atomic particles. Ans: Quantum mechanics. 9 List the fundamental forces in nature. Ans: (i)Strong nuclear force (ii) weak nuclear force (iii)Gravitation force (iv) electromagnetic force 10 Which is the strongest force among fundamental forces? Ans: Strong nuclear force 11 The weakest force in nature (i)Strong nuclear force (ii) weak nuclear force (iii)Gravitation force (iv) electromagnetic force Ans: Gravitation force 12 The dimensional formula of force is ................ Ans : [ M1L1T-2] 13 Give two dimensionless quantities. Ans: Strain, Refractive Index 14 Define one radian. 15 \"All constants are dimensionless\". Do you agree the statement? 16 Pick out the odd one (a)Kilogram (b) second (c) ampere (d)candela (e) impulse 17 Find the odd one: (mass, luminous intensity, charge, temperature) Ans: Charge. 18 1 fermi (femto meter) (fm) = --------------m. Ans:10-15m 19 Find the odd one: (Kilogram, second, ampere, candela, newton.) Ans: newton. 20 1 angstrom (A0) = ------------m. Ans:10-10 m 21 Which is the largest practical unit of length (distance used in astronomy)? Ans: Parallactic second or Par second (Par sec). 22 1 Astronomical Unit (AU) = -----------m Ans:1 Astronomical Unit (AU) = 1.496x1011 m 23 1 light year (ly) = -------------m Ans:1 light year (ly) = 9.46x1015 m 24 1 par second (parallactic second) or par sec = ------m Ans:1 par second (parallactic second) or par sec = 3.08x1016 m 25 The powers to which the fundamental quantity must be raised to get a Physical quantity are called ---------of that quantity. Ans: Dimensions. 26 State true or false: \" A quantity have dimensions but still has no units\" Ans: False. 27 \"If an equation is correct all the terms will have the same dimension\". This is the ---- (a) Principle of moments. (b) Principle of homogeneity of dimensions. (c) Principle of continuity. (d) Principle of Bernaulli Ans:(b) Principle of homogeneity of dimensions. 28 1 micron = ----------m Ans:1 micron = 10-6 m 29 hertz is the unit of --------------- Ans: Frequency 30 1 amu (atomic mass unit) = -----kg Ans:1 amu = 1.66 x 10 -27 kg 31 Which of the following equations can't be obtained by the dimensional method? (a) T=k√ l g (b) N=N 0e(-λt) (c) E=kmv 2 (d) P=hρg Ans: (b) N=N 0e(-λt) 32 a)Pick out the odd one in the given pairs. i) Angular velocity and frequency. ii) Work and energy. iii) Angle and strain. iv) Impulse and momentum. Ans: Angle and Strain 33 Light year is the unit of ........... i) time ii)length iii) year iv)velocity Ans: Length. 34 kilowatt-hour is the unit of......... i) energy ii)power iii)time iv)mass Ans: Energy. 35 Pick out the fundamental unit from the following: (Second, m/s, Newton, Joule) Ans: second. 36 Select a true statement from the following: a) Year and light year have the same dimensions. b) Intensity of gravitational field has same dimensions as that of acceleration. c) One angstrom is the mean distance between sun and earth. d) parsec is a unit of time. Ans: b) Intensity of gravitational field has same dimensions as that of acceleration. 37 If the universe were shrunk to the size of earth,how large earth would the earth be on this scale? Ans: 10-11m (size of an atom) 38 Which is the most accurate clock? Ans: Caesium clock. It may differ by 1 sec after running for 5000 years. 39 The smallest mass measured indirectly so far is ..... Ans: Mass of an electron. 10-30 Kg. 40 The smallest distance measured indirectly so far is ..... Ans:Radius of proton . 10-15m. 41 The shortest time interval measured indirectly so far is ..... Ans:Time taken by light to cross a distance of nuclear size.10-22 sec 42 Name the technique used for measuring large time intervals. Ans: Radio carbon dating. 43 Method used to measure distant objects is called ......... Ans:Parallax method. 44 1 Parsec= .......light years. Sol: 3.26 Light year 45 What is the number of significant figures in 0.06070m? Ans:4 46 What is the number of significant figures in 0.0003cm? Ans:1 47 What is the number of significant figures in 201m? Ans:3 48 What is the number of significant figures in 2.1 x 10-3? Ans:2 49 What is the number of significant figures in 3.0800? Ans:5 50 What is the number of significant figures in 1200m? Ans:2 51 What is the number of significant figures in 2.303cm? Ans:4 52 What is the number of significant figures in 2.303x10-2m? Ans:4 53 What is the number of significant figures in .02303m? Ans:4 54 Area of square is (100±2) cm2. Find its side. Ans: (10±1) cm2 55 Find the percentage error in kinetic energy, if the percentage error in mass is 2% and that of velocity is 3%. Sol: %c change in KE = 2% + 2x3% = 8%. 56 The radius of a circle is 0.51cm. Calculate the area with proper significant figures. Sol: 0.82cm2 57 What is meant by error in a measurement? Sol: It is the difference between true value and observed value."
+    },
+    {
+      "id": "hspta-u01-002",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 1,
+      "scoreSection": "Two",
+      "page": 4,
+      "qText": "Explain briefly the two domains of Physics.",
+      "ansText": "Ans:In Physics, there are two domains of interest macroscopic and microscopic. Macroscopic domain: It includes phenomena at the laboratory, terrestrial and astronomical scales. Microscopic domain: It includes atomic, molecular and nuclear phenomena. 2 a) What do you mean by dimensions of a physical quantity? b) Give the dimensions of the following quantities. i) Momentum ii) Force Ans:(a)The dimensions of a physical quantity are the powers to which the fundamental quantity must be raised to get that quantity. (b) i) Momentum --> [M1L1T-1] ii) Force --> [ M1L1T-2]"
+    },
+    {
+      "id": "hspta-u01-003",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 3,
+      "scoreSection": "Two",
+      "page": 4,
+      "qText": "Give four pairs of physical quantities having the same dimensions.",
+      "ansText": "Ans: 1. Momentum and Impulse. 2. Work, energy , Torque 3. Angular momentum and Planck's constant 4. Pressure and Stress"
+    },
+    {
+      "id": "hspta-u01-004",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 4,
+      "scoreSection": "Two",
+      "page": 4,
+      "qText": "Give four examples for dimensionless physical quantities.",
+      "ansText": "Ans:. 1. Angle (Plane angle) 2. Solid angle. 3. Strain 4. Relative density."
+    },
+    {
+      "id": "hspta-u01-005",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 5,
+      "scoreSection": "Two",
+      "page": 4,
+      "qText": "Give two examples for dimensionless unit less physical quantities.",
+      "ansText": "Ans:1. Relative density. 2. Coefficient of friction"
+    },
+    {
+      "id": "hspta-u01-006",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 6,
+      "scoreSection": "Two",
+      "page": 5,
+      "qText": "Give four examples for the Physical constants having dimensions.",
+      "ansText": "Ans:1. Gravitational constant (G) [M-1L3T-2] 2. Planck's Constant (h) [ML2T-1] 3. Universal gas constant (R) [ML2T-2K-1mol-1] 4. Force Constant (k) [MT-2]"
+    },
+    {
+      "id": "hspta-u01-007",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 7,
+      "scoreSection": "Two",
+      "page": 5,
+      "qText": "Give two examples for dimensionless physical constants.",
+      "ansText": "Ans:1) Relative permittivity (or Dielectric constants). 2) Relative permeability. 3) Refractive index."
+    },
+    {
+      "id": "hspta-u01-008",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 8,
+      "scoreSection": "Two",
+      "page": 5,
+      "qText": "Can a quantity have units but still be dimensionless? Justify your answer.",
+      "ansText": "Ans:Yes. A quantity having units may be dimensionless. For example , the quantity 'angle' has no dimension but it has the unit 'radian'."
+    },
+    {
+      "id": "hspta-u01-009",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 9,
+      "scoreSection": "Two",
+      "page": 5,
+      "qText": "What are the uses of dimensional analysis (method) ?",
+      "ansText": "Ans:a) To check the correctness of an equation. b) To derive a relation for a physical quantity. c) To convert a unit from one system into another."
+    },
+    {
+      "id": "hspta-u01-010",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 10,
+      "scoreSection": "Two",
+      "page": 5,
+      "qText": "A student was asked to write the equation for displacement at any instant in a simple harmonic motion of amplitude 'a'. He wrote the equation as y=a sin 2π v k t Where 'v' is the velocity at instant't'. For the equation to be dimensionally correct, what should be the dimensions of k?",
+      "ansText": "Ans:Dimension of [k] = Dimension of [vt] = [L1T-1 T1] = [L1]"
+    },
+    {
+      "id": "hspta-u01-011",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 11,
+      "scoreSection": "Two",
+      "page": 5,
+      "qText": "All physical quantities can be expressed in terms of dimension.Write the physical quantities of the following dimensions i) M 1 L 1 T -1 ii) M 1 L 2 T -2",
+      "ansText": "Ans: i) momentum or impulse. ii) work or energy or torque. 12 A physical quantity is given by h= Fv 2 L where 'F' is the force, 'v' is the velocity and 'L' is the angular momentum. Find the dimension of 'h'. Ans:Dimension of h, [h]=[F][v 2] [ L] = MLT -2(LT -1) 2 ML 2T -1 = MLT -2L 2T -2 ML2T-1 There fore dimension of h = [M 0 L 1 T -3 ]"
+    },
+    {
+      "id": "hspta-u01-012",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 13,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Using the principle of homogeneity of equations, check whether the equation is correct. T =2π√ g l T-time, g-acceleration due to gravity l-is the length of the pendulum",
+      "ansText": "Ans:Dimension of [T] = [T 1 ] Dimension of √ g l =√ L 1T -2 L 1 =[T -1 ] Dimension of LHS not equal to Dimension of RHS. Thus the equation is wrong."
+    },
+    {
+      "id": "hspta-u01-013",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 14,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Check whether the equation mv2 = mgh is dimensionally consistent. Based on the above equation justify the following statement. \"A dimensionally correct equation need not be actually an exact equation\"",
+      "ansText": "Ans:The equation mv2 = mgh is dimensionally consistent. But the exact equation is 1 2 m v 2 = mgh. Thus the given statement is correct. A dimensionally correct equation need not be physically true."
+    },
+    {
+      "id": "hspta-u01-014",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 15,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Mention any four limitations of dimensional analysis.",
+      "ansText": "Ans: 1. The method does not give any information about the dimensionless constant K. 2. It fails when a physical quantity depends on more than three physical quantities. 3. It fails when a physical quantity is the sum or difference of two or more quantities. 4. It fails to derive the equations involving trignometric, logarithmic and exponential functions."
+    },
+    {
+      "id": "hspta-u01-015",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 16,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Differentiate between plane angle and solid angle.",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-016",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 17,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Which are the fundamental forces in nature?",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-017",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 18,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "List any two physical quantities having same dimension.",
+      "ansText": "Ans: Momentum & Impulse"
+    },
+    {
+      "id": "hspta-u01-018",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 19,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Write two limitations of dimensional analysis.",
+      "ansText": "Ans: This method does not tell us how to determine the proportionality constant value. A formula containing trigonometric function, exponential function, and logarithmic function can not derive from it."
+    },
+    {
+      "id": "hspta-u01-019",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 20,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Give the dimensional formula of the following quantities a) energy- b) momentum",
+      "ansText": "Ans: a) M 1L 2T -2 b)M 1L 1T -1"
+    },
+    {
+      "id": "hspta-u01-020",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 21,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Differentiate between macroscopic domain and microscopic domain in physics.",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-021",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 22,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "Write the full form of MKS and FPS systems.",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-022",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 23,
+      "scoreSection": "Two",
+      "page": 6,
+      "qText": "If radius of earth is reduced by 4% of its original with out change in mass. Find the percentage change in acceleration due to gravity?",
+      "ansText": "Ans: g=GM/r2 r is reduced by 4% ,then percentage change in g = 2x4% = 8%."
+    },
+    {
+      "id": "hspta-u01-023",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 24,
+      "scoreSection": "Two",
+      "page": 7,
+      "qText": "An experiment measures quantities a,b,c and x is calculated from x= ab2/c3. If the percentage errors in a,b,c are 1%,3%and 2% respectively. Find the percentage error in x. Sol: x=ab2/c3 percentage error in x = 1x1% +2x3%+ 3x2% = 1%+ 6% + 6% = 13%.",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-024",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 25,
+      "scoreSection": "Two",
+      "page": 7,
+      "qText": "Complete following calculations in correct number of significant figures a) 2.345 + 9.84 = b) 1.35 × 5.4 = c) 72.4 - 5.234 = Ans a) 12.18 b) 7.3 c) 67.2",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-025",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 26,
+      "scoreSection": "Two",
+      "page": 7,
+      "qText": "Each side of a cube is measured to be 7.203 m. What are the total surface area and the volume of the cube to appropriate significant figures?",
+      "ansText": ""
+    },
+    {
+      "id": "hspta-u01-026",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 27,
+      "scoreSection": "Two",
+      "page": 7,
+      "qText": "The temperatures of two bodies measured by a thermometer are t1 = 20 0 C ± 0.5 0C and t2 = 50 0C ± 0.5 0C. Calculate the temperature difference and the error their in. 1 Match the following Coefficient of viscosity Force/area x number [ML-1T-2] Gravitational constant Force/area x velocity gradient [ML-1T-1] Modulus of elasticity Force x (distance)2/(mass)2 [M-1L3T-2]",
+      "ansText": "Ans: Coefficient of viscosity Force/area x velocity gradient [ML-1T-1] Gravitational constant Force x (distance)2/(mass)2 [M-1L3T-2] Modulus of elasticity Force/area x number [ML-1T-2] 2 Mechanical power is represented by P = Fv + Av3ρ. Where F is the force , v is the velocity, A is the area and ρ is the density. a) The dimensional formula of power is -------. b) Check the dimensional validity of the above equation. Ans:a) The dimensional formula for power is [ML2T-3] b)[P] = [ML2T-3] [Fv] = MLT-2 x LT-1 =[ML2T-3] [Av3ρ] =[L2 (LT-1)3]=[ML-3]= [L2 L3T-3ML-3]= [ML2T-3] All the terms have the same dimension. Therefore the equation is correct. 3 Give examples for following: a) A dimensionless unit less physical quantity. b) A dimensionless physical quantity but having unit in SI system. c) Two physical quantities which have the same dimensions. Ans:a) Strain. b) Angle. c) Work and Energy. 4 Check whether the equation T=2π√ m g is dimensionally correct. Where T is the time period m is the mass of the bob g is the acceleration due to gravity. Ans:Given T=2π√ m g There fore T 2=4π 2(m g ) Dimension of LHS , [T2] = M 0 L 0 T 2 Dimension of [RHS], m g = M 1 L 1T -2 = [M 1 L -1 T 2 ] Dimension of LHS and RHS are not equal. Thus according to principle of homogeneity the equation is wrong. 5 The correctness of equations can be checked using the principle of homogeneity. a) State the principle of homogeneity. b) Using this principle, check whether the following equation is dimensionally correct. 1 2 mv 2 = mgh Where m is the mass of the body, v is its velocity, g is the acceleration due to gravity and h is the height. Ans;a) It states that \" If an equation is correct all the terms will have the same dimension\". b) Dimension of [mv 2 ] = M 1 (L 1 T -1 ) 2 = [M 1 L 2 T -2 ] Dimension of [mgh] = [M 1 L 1 T -2 L 1 ] = [M 1 L 2 T -2 ] Both the terms have the same dimension. There fore by the principle of homogeneity the equation is correct. 6 The centripetal force on a body depends on mass of the body , velocity and radius of circular path. Find the expression for centripetal force acting on the body by using principle of dimensional analysis. (Take constant k = 1) Ans:Centripetal force F α ma vb rc ie., F = k ma vb rc --------(1) Taking dimensions M1L1T-2 = (M1)a (L1T-1)b (L1)c M1L1T-2 =Ma LbT-b Lc M1L1T-2 = Ma Lb+c T-b Equating dimensions on both sides a=1 b =2 c = -1 also given k=1 Thus equation (1) becomes F=mv 2 r 7 \" Velocity can not be added to temperature\" a)This is in accordance with which law of physics? b)Check the dimensional correctness of the equation PV =Fx where P is the pressure ,V is the volume, F is the force and x is the displacement. Ans:a) Principle of homogeneity of dimensions. b) Dimension of LHS [PV] = ML -1 T -2 L 3 = ML 2 T -2 Dimens ion of RHS [Fx] = ML 1 T -2 L 1 = ML 2 T -2 ie. Dimension of LHS = Dimension of RHS Thus the equation is correct. 8 Pair the physical quantities according to their dimensions a. Energy b. Pressure c. Momentum d. Work e. Energy density f. impulse 9 Check the correctness of given equation using the method of dimensions a) F=ma where F is force, m-mass, a -acceleration b) v=u+at where v-final velocity, u- initial velocity a-acceleration, t-time 10 One student doubts the expression for kinetic energy as K .E=mv 3 or K .E=1 2 m v 2 how can you help him with the method of dimension. 11 A company manufacturing PVC pipes claims in an advertisement that the volume of water flowing out through the pipe in a given time as per the equation V =KA 2 ut where A is the area of cross section of the pipe, u is the speed of flow, t is the time and K is a dimensionless constant. a) Name and State the principle that can be used to check the dimensional correctness of this equation. b) Check the equation and state whether the claim can be correct. Ans:a)The principle of homogeneity of dimensions. It states that \" If an equation is correct all the terms will have the same dimension\" (b)[V] = L 3 [A 2 ut] = (L 2 ) 2 LT -1 T 1 = L 4 LT -1 T 1 =L 5 Dimension of [V] is not equal to the dimension of [A 2 ut]. The equation is not correct . That is the claim cannot be correct. 12 If dimension of young modulus is [ML-1T-2], test by method of dimensions the correctness of the equation δ= Mgl 3 4 bd 3Y where δ is the depression at middle of a beam of length l, breadth b, and thickness d. and M is the mass It is placed over two knife edge symmetrically and loaded at the middle by a weight W. Ans: Applying the principle of homogeneity [δ]= [M ][ g][l] 3 4[b][d] 3[Y ] and [Y] is given [ML-1T-2] δ is depression so its dimension is [L] [δ]= [ M][LT -2][ L] 3 4[L][ L] 3[ M L -1T -2] by solving we get the result [L] which is the dimension of δ 13 The correctness of an equation is checked using the principle of homogeneity for an equation X= a + bt +ct2 , where 'X' is in meter and t in second. What will be the dimension of a,b and c? Ans: According to the principle of homogeneity [X]= [a] + [bt] +[ct2] [X]= [a]=[L] [X] =[bt] which means [b]= [X ] [t] =[ L] [T ]=LT -1 [b]=[LT-1] [X] =[ct2] which means [c]=[ X] [t 2] = [ L] [T 2] =LT -2 [c]=[LT-2] 14 State the Principle of homogeneity of dimensions. Find the dimensions of each terms in the equations given below and check whether the equations obeys the above principle. i) S= ut + 1/2 at2 ii) v2 = u2 + 2as Where u--> initial velocity. v--> final velocity a--> acceleration S--> displacement t--> time Ans:(a)It states that \" If an equation is correct all the terms will have the same dimension\" (b) (i) S= ut + 1/2 at 2 Dimension of [s] = L 1 Dimension of [ut] = L 1 T -1 T 1 = L 1 Dimension of [ at 2 ] = L 1 T -2 T 2 = L 1 All the terms have the same dimensions. Thus the equation obeys the principle of homogeneity of dimensions. (ii) V2 = u2 + 2as Dimension of [V2] = (L1T-1)2 = L2T-2 Dimension of [u2] = (L1T-1)2 = L2T-2 Dimension of [as] = L1T-2 L1 = L2T-2 All the terms have the same dimensions. Thus the equation obeys the principle of homogeneity of dimensions. 15 The correctness of equation can be checked using the principle of homogeneity in dimensions. (a) State the principle of homogeneity, (b) Using this principle, check whether the equation is dimensionally correct, f =2π√ l g where f-frequency, l - length and g-acceleration due to gravity. (c) The velocity V of a particle depends on time 't' as V = At 2 + Bt. Find the dimensions and units of A and B Ans:a) It states that \" If an equation is correct all the terms will have the same dimension\" b) Dimension of f = T-1 Dimension of √ l g=√ L 1 L 1T -2 = √T 2 = T1 Dimension of LHS not equal to RHS. There fore the equation is wrong. c) Dimension of A = L1T-3 unit of A = ms-3 Dimension of B = L1T-2 unit of B = ms-2 16 A physical quantity can be expressed in term of dimension a) Write the physical quantities of the following dimensions? i)[M1L1T-2.] ii)[M1L2T-2] b) Check whether the equation T=2π√ m g is dimensionally correct? T→time period of simple pendulum m→mass of the bob g→acceleration due to gravity 17 A boy recalls the relativistic Equation for mass almost correctly but forgets to put the constant 'c'.velocity of light . m= m0 √(1-v 2) Guess where to put the missing c using dimensional formula analysis. a) Ans: m= m0 √(1-v 2) By applying the principle of homogeneity [m]= [m0] √(1-[v 2]) since m and m0 having the same dimension the denominator term the equation √(1-v 2) must be dimensionless so in order to make it dimensionless c2 must be put as follows √ (1-v 2 c 2 ) so √ (1-[v] 2 [c] 2) [v]=[LT-1] and [c]=[LT-1] so cancel and become dimensionless so the equation to be corrected as follows [m]= [m0] √ (1-[v 2] [c2] ) 18 (P+ a V 2)(V -b)=RT P is the Pressure, V is the volume, R is the Universal as constant, T absolute temperature Find the dimension of 'a' and 'b' Ans: (V-b) = [L3] so b must be a volume(by homogenity principal) so [b] = [L3] P+ a V 2 so a V 2 must be pressure a (L 3) 2=M 1L -1T -2 [a]= M"
+    },
+    {
+      "id": "hspta-u01-027",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 1,
+      "scoreSection": "Three",
+      "page": 12,
+      "qText": "L 5T -2 19 The observed readings in an experiment are 2.63 s, 2.56 s, 2.42 s, 2.71 s and 2.80s.Calculate absolute error and % error",
+      "ansText": "Ans: 20 If x =a b ; Find the % error in x (% error in a = 1 % and % error in b is 3 %) Ans: 21 An equation is given as P= a 3b 2 c"
+    },
+    {
+      "id": "hspta-u01-028",
+      "source": "hspta_malappuram",
+      "unit": 1,
+      "number": 4,
+      "scoreSection": "Three",
+      "page": 13,
+      "qText": "Find the percentage error in P, if percentage errors in a,b and c are 2%,3%, and 5% respectively",
+      "ansText": "Ans:"
+    }
+  ],
+  "aptNumerical": [
+    {
+      "id": "aptnum-u01-q01-01",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 1,
+      "page": 2,
+      "qText": "A gas bubble from an explosion under water oscillates with a period T proportional to Pa db Ec , where P is the static pressure, d is the density of water and E is the total energy of explosion. Find the values of a,b,c? Solution T = k Pa db Ec [T] = [T1] [p] = [ ML-1T-2] [d] = [ML-3] [E] = [ML2T-2] [T1] = [ ML-1T-2]a [ML-3]b [ML2T-2]c [T1] = [ M a+b+c L-a-3b+2c T -2a-2c] Equating the powers on both sides a+b+c = 0 .........(1) -a - 3b+2c = 0 .......(2) - 2a - 2c =1 -2(a+c) =1 a+c = -½ -½ + b = 0, b = ½ eqn(1) +eqn(2) -2b +3c = 0 c = 1/3 from a+ c = -½ , a = -5/6 solving the equations, a = -5/6 b= 1/2 and c = 1/3 AN INITIATIVE BY APT KOZHIKODE",
+      "ansText": ""
+    },
+    {
+      "id": "aptnum-u01-q02-02",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 2,
+      "page": 3,
+      "qText": "The velocity V (in cm/s) of a particle is given in terms of time t(in s)by the equation v = at+ b t+c Find the dimensions of a, b and c?",
+      "ansText": "Solution: [v] = [at] = [ b t+c] [at] = [LT-1] , a = [LT-2] [ b t+c] = [LT-1] [c] = [T1] [b] = [L1]"
+    },
+    {
+      "id": "aptnum-u01-q03-03",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 3,
+      "page": 3,
+      "qText": "Find the dimensions of a and b? E = b-x2 at2 where E is the energy, x is the distance and t is the time.",
+      "ansText": "Solution: [b-x2] = [L2] [b] = [L2] L2 aT2= [ML2T-2] [a] = [M-1]"
+    },
+    {
+      "id": "aptnum-u01-q04-04",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 4,
+      "page": 3,
+      "qText": "Find the dimensions of a and b? F = a√x + bt2 where F is the force, x is the distance and t is the time. AN INITIATIVE BY APT KOZHIKODE",
+      "ansText": "Solution: [MLT-2] = a L1/2 +b T2 a L1/2 = [MLT-2] [a] = [ML1/2T-2] b T2 = [MLT-2] [b] = [MLT-4]"
+    },
+    {
+      "id": "aptnum-u01-q05-05",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 5,
+      "page": 4,
+      "qText": "Check the correctness of the equation ρ = 3g 4πrG where ρ is the density, r is the radius, g is acceleration due to gravity and G is the gravitational constant.",
+      "ansText": "Solution: [ML-3] = [LT-2] / [L1 M-1 L3 T-2] = [ML-3] This equation is dimensionally correct."
+    },
+    {
+      "id": "aptnum-u01-q06-06",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 6,
+      "page": 4,
+      "qText": "Time period of an oscillating drop of radius r, density ρ, k is a dimensionless constant t = k√ρr3 S check the correctness of the relation?",
+      "ansText": "Solution: [LHS] = [ T] [RHS] = √ [ML-3][L3] [ML0T-2] = [M0L0T1] Hence this equation is dimensionally correct. AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u01-q07-07",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 7,
+      "page": 5,
+      "qText": "Find the number of significant figures? a) 0.007 m2 b) 6.00320 J c)2.640 × 10 24 Kg d)91.000m e) 0.08240 N/m2 f)4.57 × 10 8 pa",
+      "ansText": "solution: a)1 b)6 c)4 d)5 e)4 f)3"
+    },
+    {
+      "id": "aptnum-u01-q08-08",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 8,
+      "page": 5,
+      "qText": "The length, breadth and thickness of a metal sheet are 4.234 m, 1.005 m and 2.01 cm respectively . Give the area and volume of the sheet to correct significant figures.",
+      "ansText": "Solution: area of metal sheet = l × b = 4.234 × 1.005 = 4.25517 m2 area of sheet to correct significant figures = 4.255 m2 volume of metal sheet = l × b × t = 4.234 × 1.005 × 2.01× 10 -2 = 0.0855289 m3 volume of sheet to correct significant figures = 0.0855 m3"
+    },
+    {
+      "id": "aptnum-u01-q09-09",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 9,
+      "page": 5,
+      "qText": "A jeweller puts a diamond in a box weighing 1.2 Kg. The weight of the diamond is 5.42 g. Find the total weight of the box to correct significant figures.",
+      "ansText": "Solution: Weight of box a = 1.2 Kg. Weight of diamond b = 0.00542 Kg. Total weight = a+b = 1.20542 Kg. Total weight of the box to correct significant figures = 1.2 Kg"
+    },
+    {
+      "id": "aptnum-u01-q10-10",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 10,
+      "page": 5,
+      "qText": "Check the correctness of the relation by dimensional analysis λ = h m×v",
+      "ansText": "Solution: [λ ] = [L] [ h m×v] = [ML2T-1] [M][LT-1]= [L] AN INITIATIVE BY APT KOZHIKODE This equation is dimensionally correct."
+    },
+    {
+      "id": "aptnum-u01-q11-11",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 11,
+      "page": 6,
+      "qText": "Check the correctness of the equation vc = Rη Dρ where vc is the critical velocity, R is dimensionless constant, D is diameter, ρ is the density,η is coefficient of viscosity([ML-1T-1].",
+      "ansText": "Solution: [vc] = [LT-1] [ Rη Dρ] = [ML-1T-1] [L][ML-3] = [LT-1] This equation is dimensionally correct."
+    },
+    {
+      "id": "aptnum-u01-q12-12",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 12,
+      "page": 6,
+      "qText": "The rotational energy of a body is given by E = 1 2Iw2,where w is the angular velocity of the body. Use this equation to get dimensional formula for I?",
+      "ansText": "Solution: I = 2E w2 [ I] = [ML2T-2] [T-1]2= [ML2]"
+    },
+    {
+      "id": "aptnum-u01-q13-13",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 13,
+      "page": 6,
+      "qText": "Check whether the given equation is dimensionally correct. Capillary rise h= rρg 2Scosθwhere r is the radius ,ρ is the density,g is acceleration due to gravity, S is the surface Tension.",
+      "ansText": "Solution: [h] = [L] [ rρg 2Scosθ] = [L][ML-3][LT-2] [MT-2] = [L-1] [LHS] not equal to [RHS]. This equation is not dimensionally correct. AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u01-q14-14",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 14,
+      "page": 7,
+      "qText": "Obtain an expression for the excess pressure P inside a liquid drop using dimensional analysis The factors depending are surface tension S and radius of liquid drop r?",
+      "ansText": "Solution: P = K Sa rb [P] = [MT-2]a [L]b [M1L-1T-2] = [Ma Lb T-2a] a = 1, b = -1 and substituting in the first equation P = KS rwhere K is constant"
+    },
+    {
+      "id": "aptnum-u01-q15-15",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 15,
+      "page": 7,
+      "qText": "The escape velocity of a body depends upon acceleration due to gravity g on the planet and Radius of the planet R . Derive an equation for escape velocity using dimensional analysis.",
+      "ansText": "Solution: Ve = K ga Rb Taking dimensions on both sides [LT-1] = [LT-2]a [L1]b [L1 T-1] = [La T-2a Lb ] = [La+b T-2a] Equating the powers on both sides, a+b =1 -2a = -1 , a = 1/2 b = 1/2 Ve = K√(gR)"
+    },
+    {
+      "id": "aptnum-u01-q16-16",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 16,
+      "page": 7,
+      "qText": "State the number of significant figures in the following (i) 0.0004 m2 (ii) 4.32 x 1024 Kg (iii) 0.2370 g/cm3 (iv) 6.320 J (v) 6.032 N (vi) 0.0006032",
+      "ansText": "Solution: (i) 1 (ii) 3 (iii) 4 (iv) 4 (v) 4 (vi) 4"
+    },
+    {
+      "id": "aptnum-u01-q17-17",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 17,
+      "page": 7,
+      "qText": "Round off to three significant figures (i) 20.96 metre (ii) 0.0003125 Kg",
+      "ansText": "Solution: (i) 21.0 m (ii) 3.13 x 10-4 Kg AN INITIATIVE BY APT KOZHIKODE"
+    },
+    {
+      "id": "aptnum-u01-q18-18",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 18,
+      "page": 8,
+      "qText": "A physical quantity is given by h = F×v2 L,F is the force,v is the velocity and L is the angular momentum. Find the dimension of h?",
+      "ansText": "Solution: [h] = [MLT-2] [LT-1]2 [ML2T-1]= [M0LT-3]"
+    },
+    {
+      "id": "aptnum-u01-q19-19",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 19,
+      "page": 8,
+      "qText": "Check the correctness of the equation using principle of homogeneity of dimension? V = KA2utwhere K is a dimensionless constant,A is the area,u is the velocityand t is the time.",
+      "ansText": "Solution: [LHS] = [L3] [RHS} = [L2]2[LT-1][T]= [L5 ] This equation is dimensionally wrong"
+    },
+    {
+      "id": "aptnum-u01-q20-20",
+      "source": "apt_numerical",
+      "unit": 1,
+      "number": 20,
+      "page": 8,
+      "qText": "Write the dimensions of a/b in the relation : F= a√x+ bt2where F is the force, x is the distance and t is the time.",
+      "ansText": "Solution: By principle of homogeneity of dimensions, [a√x] = [F] [a] = [ F √x]= [MLT-2] L 1 2 = [ML 1 2T-2] [bt2 ] = [F] [b] = [ F t2]= [MLT-2] [MLT-4] = [MLT-4 ] [ a b] = [ML 1 2T-2] [MLT-4] = [M0L -1 2T2] AN INITIATIVE BY APT KOZHIKODE"
+    }
+  ],
+  "march2021_2024": [
+    {
+      "id": "march2021-q06",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 6,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 1,
+      "classifyNote": "hits=['plane angle']",
+      "text": "Define plane angle.",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q04-04",
+        "score": 0.947
+      },
+      "aptMatch": {
+        "id": "apt-u01-q01",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2021-q11",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 11,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 4,
+      "pageEnd": 4,
+      "unitGuess": 1,
+      "classifyNote": "hits=['dimensional formula', 'si unit and dimensional formula of energy']",
+      "text": "Write the SI unit and dimensional formula of energy.",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q05-05",
+        "score": 0.981
+      },
+      "aptMatch": {
+        "id": "apt-u01-q02",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2021-q17",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 17,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 1,
+      "classifyNote": "hits=['base quantity']",
+      "text": "Fill in the blanks. Name of base quantity Name of SI unit Length metre Mass ......... ......... second Electric current ................ Thermodynamic temperature ......... ................ mole ................ candela",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q06-06",
+        "score": 0.8
+      },
+      "aptMatch": {
+        "id": "apt-u01-q05",
+        "score": 0.679
+      }
+    },
+    {
+      "id": "march2021-q36",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 36,
+      "sectionMarks": "5",
+      "partMarks": [],
+      "pageStart": 12,
+      "pageEnd": 12,
+      "unitGuess": 1,
+      "classifyNote": "hits=['principle of homogeneity', 'homogeneity of dimensions']",
+      "text": "(a) State the principle of Homogeneity of dimensions. (b) A planet moves around the Sun in nearly circular orbits. Its period depends on radius (r) of the orbit, mass of the Sun (M) and gravitation constant (G). Derive the expression for its time period of the planet using method of dimensions. (2 + 3 = 5)",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q07-07",
+        "score": 0.974
+      },
+      "aptMatch": {
+        "id": "apt-u01-q04",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2021-q40",
+      "year": 2021,
+      "printedSession": "September 2021",
+      "pdf": "march_2021_qp.pdf",
+      "number": 40,
+      "sectionMarks": "5",
+      "partMarks": [],
+      "pageStart": 14,
+      "pageEnd": 14,
+      "unitGuess": 1,
+      "classifyNote": "hits=['dimensional formula']",
+      "text": "(a) Write the unit and dimensional formula of gravitational constant. (b) Derive an expression for acceleration due to gravity at a depth below the surface of earth. (2 + 3 = 5)",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q13-13",
+        "score": 0.466
+      },
+      "aptMatch": {
+        "id": "apt-u01-q14",
+        "score": 0.455
+      }
+    },
+    {
+      "id": "march2022-q02",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 2,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 1,
+      "classifyNote": "hits=['dimensional formula']",
+      "text": "The restoring force developed in a spring extended by a length x is, F = -kx. The dimensional formula of k is ?",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q08-08",
+        "score": 0.99
+      },
+      "aptMatch": {
+        "id": "apt-u01-q07",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2022-q15",
+      "year": 2022,
+      "printedSession": "June 2022",
+      "pdf": "march_2022_qp.pdf",
+      "number": 15,
+      "sectionMarks": "3",
+      "partMarks": [],
+      "pageStart": 6,
+      "pageEnd": 6,
+      "unitGuess": 1,
+      "classifyNote": "hits=['dimensional correctness']",
+      "text": "Check the dimensional correctness of the relation : v = R GM where v is orbital velocity, G is gravitational constant and R is radius of Earth.",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q09-09",
+        "score": 0.978
+      },
+      "aptMatch": {
+        "id": "apt-u01-q08",
+        "score": 0.934
+      }
+    },
+    {
+      "id": "march2023-q01",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 1,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 1,
+      "classifyNote": "hits=['angstrom']",
+      "text": "1 A° (angstrom) = ________. (i) 1010 m (ii) 10-15 m (iii) 1015 m (iv) 10-10 m",
+      "kamilMatch": null,
+      "aptMatch": {
+        "id": "apt-u01-q10",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2023-q22",
+      "year": 2023,
+      "printedSession": "March 2023",
+      "pdf": "march_2023_qp.pdf",
+      "number": 22,
+      "sectionMarks": "4",
+      "partMarks": [
+        "1",
+        "2",
+        "1"
+      ],
+      "pageStart": 8,
+      "pageEnd": 10,
+      "unitGuess": 1,
+      "classifyNote": "hits=['principle of homogeneity', 'homogeneity of dimensions', 'significant figure']",
+      "text": "(a) What do you mean by principle of homogeneity of dimensions ? (b) Using this principle, check whether the following equation is dimensionally correct : 2 1 mv2 = mgh (c) State the number of significant figures in the following : (i) 0.060607 m2 (ii) 6.0320 N m-2 10",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q12-12",
+        "score": 0.721
+      },
+      "aptMatch": {
+        "id": "apt-u01-q11",
+        "score": 0.986
+      }
+    },
+    {
+      "id": "march2024-q01",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 1,
+      "sectionMarks": "1",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 1,
+      "classifyNote": "hits=['dimensional formula']",
+      "text": "The dimensional formula for gravitational constant (a) MLT-2 (b) ML2T-2 (c) M-1L3T-2 (d) M-1L2T-2",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q13-13",
+        "score": 0.713
+      },
+      "aptMatch": {
+        "id": "apt-u01-q14",
+        "score": 0.972
+      }
+    },
+    {
+      "id": "march2024-q08",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 8,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 2,
+      "unitGuess": 1,
+      "classifyNote": "hits=['dimensional analysis']",
+      "text": "Write two uses of dimensional analysis.",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q15-15",
+        "score": 0.974
+      },
+      "aptMatch": {
+        "id": "apt-u01-q15",
+        "score": 1.0
+      }
+    },
+    {
+      "id": "march2024-q09",
+      "year": 2024,
+      "printedSession": "March 2024",
+      "pdf": "march_2024_qp.pdf",
+      "number": 9,
+      "sectionMarks": "2",
+      "partMarks": [],
+      "pageStart": 2,
+      "pageEnd": 4,
+      "unitGuess": 1,
+      "classifyNote": "hits=['significant figure']",
+      "text": "State the number of significant figures in (i) 6.320 J (ii) 2370 g cm-3. 4",
+      "kamilMatch": {
+        "id": "kamil-u01-pyq-q14-14",
+        "score": 0.978
+      },
+      "aptMatch": {
+        "id": "apt-u01-q16",
+        "score": 0.955
+      }
+    }
+  ]
+}

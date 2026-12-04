@@ -1,0 +1,73 @@
+﻿=== CH 10: 8 topics, 13 raw questions ===
+
+-- TOPICS --
+ch10-t01 | MEDIUM | marks 1     | years [2019, 2022, 2025]
+    Newton's law of cooling: statement, graph, limitation; cooling-time problems.
+ch10-t02 | MEDIUM | marks 1–2   | years [2020, 2022, 2023]
+    Modes of heat transfer: sea breeze, blackened vessels, fastest mode.
+ch10-t03 | MEDIUM | marks 1     | years [2019, 2025]
+    Name the substance with the highest specific heat capacity.
+ch10-t04 | SINGLE | marks 1     | years [2018]
+    Write the equation for coefficient of linear expansion.
+ch10-t05 | SINGLE | marks 2     | years [2018]
+    Show that the coefficient of volume expansion is thrice its coefficient of linear expansion.
+ch10-t06 | SINGLE | marks 1     | years [2018]
+    The absolute zero is ......... (-273.15 C, -273.15 K, -273.15 F, 0 C)
+ch10-t07 | SINGLE | marks 1     | years [2023]
+    The change of state from liquid to solid is called _________.
+ch10-t08 | NUMERICAL | marks 2–3   | years [2019, 2022]
+    Newton's law of cooling: statement, graph, limitation; cooling-time problems.
+
+-- RAW QUESTIONS --
+#1 [] page 43
+  Q: Name the substance which has the highest specific heat capacity.(1)
+  A: Ans:water
+
+#2 [2024 March] page 43
+  Q: a) State Newton's law of cooling. b) Draw the graph showing the cooling of hot water with time. c)Specify the drawback of Newton's law of cooling. (1+1+1)
+  A: Ans: a)The rate of loss of heat of a body is directly proportional to the temperature difference between the body and its surroundings. b) c)Temperature difference should be small 2024 March
+
+#3 [] page 43
+  Q: Explain anomalous behaviour of water related to thermal expansion.(2)
+  A: Ans: Most substances expand when heated and contract when cooled. However, water behaves differently between 0°C and 4°C. When water is heated from 0°C to 4°C, it contracts instead of expanding, and When cooled from 4°C to 0°C, it expands instead of contracting. Thus water has maximum density at 4°C.
+
+#4 [2023 March] page 43
+  Q: State Newton's law of cooling.(2)
+  A: Ans: The rate of loss of heat of a body is directly proportional to the temperature difference between the body and its surroundings. 2023 MARCH
+
+#5 [] page 43
+  Q: The change of state from liquid to solid is called ……(1)
+  A: Ans: Fusion or Freezing or Solidification
+
+#6 [] page 43
+  Q: The modes of heat transfer is shown below.Identify A and B.(2)
+  A: Ans: A- conduction B-convection 2022
+
+#7 [] page 44
+  Q: a) Among the various modes of heat transfer which one is fastest. b) A pan filled with hot water cools from 94°C to 86°C in 2 minutes, when the room temperature is at 20°C. How long will it take to cool from 71°C to 69°C (1+2)
+  A: Ans: a)Radiation b) The average temperature of 94 °C and 86 °C is 90 °C, which is 70 °C above the room temperature. Under these conditions the pan cools 8 °C in 2 minutes. 𝐶ℎ𝑎𝑛𝑔𝑒 𝑖𝑛 𝑡𝑒𝑚𝑝𝑒𝑟𝑎𝑡𝑢𝑟𝑒 𝑇𝑖𝑚𝑒 = 𝐾∆𝑇 8°𝐶 2 𝑚𝑖𝑛 = K (70°C) ……..(1) The average of 69 °C and 71 °C is 70 °C, which is 50 °C above room temperature. K is the same for this situation as for the original. 2 °𝐶 𝑇𝑖𝑚𝑒 = K (50°C) ……..(2) (1) (2) => 8°𝐶/2 𝑚𝑖𝑛 2 °𝐶/𝑡𝑖𝑚𝑒 = 𝐾 (70°𝐶) 𝐾 (50°𝐶) Time = 0.7 min = 42 s 2021
+
+#8 [] page 44
+  Q: a) What is the difference between latent heat of fusion and latent heat of vaporization? b) Why burns from steam are usually more serious than those from boiling water.(3+1)
+  A: Ans: a)Latent heat of fusion- It is the heat required to convert one kilogram of a solid into liquid at its melting point without change in temperature. Latent heat of vaporization- It is the heat required to convert one kilogram of a liquid into vapour at its boiling point without change in temperature. b) The heat content of water vapour is more than that of the same amount of boiling water. 2023 IMP
+
+#9 [] page 44
+  Q: At what temperature does water have maximum density and minimum volume?(1)
+  A: Ans: 4°C
+
+#10 [] page 44
+  Q: Heat is transferred from one place to another due to temperature difference. a) What is convection? b) How does sea breeze occur, explain?(1+2)
+  A: Ans: a)It is the mode of transfer of heat in liquids and gases by the actual movement of their particles from one place to another. b)During day time land heats up faster than the sea. The air above the land becomes hot and rises. Cooler air from the sea moves towards the land. This movement of cool air from the sea to the land is called sea breeze. 2022 IMP
+
+#11 [] page 44
+  Q: What is sublimation(1)
+  A: Ans: Sublimation is the process of transition of solid state to vapour state without passing through the liquid state.
+
+#12 [] page 45
+  Q: Why do metal utensils have wooden handles (2)
+  A: Ans: Metal utensils have wooden handles because wood has very low thermal conductivity. So heat does not easily pass through the wooden handle, and we can hold the utensil without burning our hands. 2021 IMP
+
+#13 [] page 45
+  Q: A transition of matter from any one state to another is called a change of state. a) The temperature at which the solid and the liquid states of a substance are in thermal equilibrium is called its ….. b)“The value of latent heat of a substance depends on its pressure.” State whether the statement is true or false. c) 0.3 kg of ice melts completely by absorbing 105J of heat. Calculate heat of fusion of ice.(1+1+2)
+  A: Ans: a)Melting point b)True c)m= 0.3Kg Q = 105J Q = mL L= Q/m = 105𝐽 𝑂.3 𝐾𝑔 = 3.33×𝟏𝟎𝟓J/Kg
+
