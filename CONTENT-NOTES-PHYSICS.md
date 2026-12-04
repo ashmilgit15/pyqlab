@@ -8,7 +8,7 @@ Working notes for the Kerala State Board +1 Physics PYQ bank (`content/ch01.json
 
 ## 1. Source Provenance & Hybrid Scope
 
-- **Hybrid bank structure (14 chapters, 1,163 cards, 120 topics):**
+- **Hybrid bank structure (14 chapters, 1,163 cards; 120 syllabus topics, 106 covered):**
   - **Units 1–9 (rebuilt all-years PYQ bank, 2009–2026; 1,103 cards):** Rebuilt as one card per sub-part from session-wise and chapter-wise HSSLive compilations under `phy_pyq_until_mech_properties_of_fluids/` (authoring-only, excluded from deployment in `.vercelignore`):
     - **Aneesh G (`03_aneesh_g_pyqs.pdf`):** 2009–2020 March & Improvement PYQs across Units 1–9.
     - **Saju K. John (`04_saju_k_john_pyqs.pdf`):** 2009–2016 cross-reference confirming OR pairs, `[SEPT-2016]` (`Improvement 2016`), and per-part marks on 2015–2016 items.
@@ -19,7 +19,7 @@ Working notes for the Kerala State Board +1 Physics PYQ bank (`content/ch01.json
   - **Chapters 10–14 (curated six-paper set; 60 cards):** Retained from the existing curated bank (**2018, 2019, 2020, 2022, 2023, 2025** topic-frequency selection; compiled by **Muhammed Siyad MP** / **APT Kozhikode**), migrated to the unified `source` schema without altering content. Both the UI and About page label this Units 1–9 vs Chapters 10–14 distinction explicitly.
 - **Text-extraction & authoring conventions:** Because raw PDF text extraction flattens exponents (`m/s2`, `10-2`), drops vector arrows/hats (`\vec`, `\hat`), splits stacked fractions, and emits Symbol-font PUA glyphs alongside HSSLive URLs and the shared `1080×1080` page watermark (`13f777a869`), every Unit 1–9 card was authored from rendered page PNGs using `$…$` / `$$…$$` (`tools/mathmini.py`) and `<table class="data-table">` HTML tables.
 
-### Bank Summary (1,163 active cards across 14 chapters, 120 syllabus topics)
+### Bank Summary (1,163 active cards across 14 chapters; 120 syllabus topics, 106 covered)
 
 | Ch | Title | Cards | `key` | `authored` | `Unprinted` | Shipped Figs (Attachments) | HTML Tables (Cards) | Year Range / Notes |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -28,18 +28,18 @@ Working notes for the Kerala State Board +1 Physics PYQ bank (`content/ch01.json
 | 03 | Motion in a Plane | 130 | 48 | 82 | 42 | 15 (28) | 1 (1) | 2009–2026 (+ 2 un-yeared APT parts) |
 | 04 | Laws of Motion | 141 | 101 | 40 | 34 | 10 (19) | 2 (1) | 2009–2026 (+ 2 un-yeared APT items) |
 | 05 | Work, Energy and Power | 101 | 72 | 29 | 30 | 11 (17) | 6 (6) | 2009–2026 (+ 3 un-yeared Kamil parts) |
-| 06 | System of Particles and Rotational Motion | 131 | 109 | 22 | 52 | 13 (15) | 0 (0) | 2009–2026 (includes Model 2022–2026) |
+| 06 | System of Particles and Rotational Motion | 131 | 109 | 22 | 52 | 13 (15) | 4 (2) | 2009-2026 (includes Model 2022-2026) |
 | 07 | Gravitation | 137 | 113 | 24 | 42 | 5 (20) | 2 (2) | 2009–2026 |
 | 08 | Mechanical Properties of Solids | 75 | 44 | 31 | 16 | 19 (32) | 2 (2) | 2010–2026 (no 2009 PYQ in sources) |
 | 09 | Mechanical Properties of Fluids | 165 | 54 | 111 | 59 | 30 (62) | 8 (5) | 2009–2026 |
-| **Subtotal (Units 1–9)** | | **1,103** | **711** | **392** | **344** | **132 (243)** | **29 (25)** | **All-years PYQ bank** |
+| **Subtotal (Units 1-9)** | | **1,103** | **711** | **392** | **344** | **132 (243)** | **33 (27)** | **All-years PYQ bank** |
 | 10 | Thermal Properties of Matter | 13 | 13 | 0 | 0 | 2 (2) | 0 (0) | Curated set (`examTags` 2021–2024; 6 untagged) |
 | 11 | Thermodynamics | 13 | 13 | 0 | 0 | 1 (1) | 0 (0) | Curated set (`examTags` 2021–2024; 6 untagged) |
 | 12 | Kinetic Theory | 13 | 13 | 0 | 13 | 0 (0) | 0 (0) | Curated set (`examTags` 2021–2025; 5 untagged) |
 | 13 | Oscillations | 10 | 10 | 0 | 0 | 3 (3) | 0 (0) | Curated set (`examTags` 2021–2025) |
 | 14 | Waves | 11 | 11 | 0 | 5 | 0 (0) | 0 (0) | Curated set (`examTags` 2021–2024; 5 untagged) |
 | **Subtotal (Ch 10–14)** | | **60** | **60** | **0** | **18** | **6 (6)** | **0 (0)** | **Curated 6-paper selection** |
-| **Total** | | **1,163** | **771** | **392** | **362** | **138 (249)** | **29 (25)** | **0 `none`, 86 + 34 = 120 topics** |
+| **Total** | | **1,163** | **771** | **392** | **362** | **138 (249)** | **33 (27)** | **106 of 120 topics covered (85/86 + 21/34); 0 `none`** |
 
 *(Detailed per-chapter audit logs for Units 1–9 are preserved in `build/phys/notes-ch01.md` through `notes-ch09.md`, excluded from deployment.)*
 
@@ -85,6 +85,7 @@ Every numerical calculation, dimensional formula, vector expression, and concept
 3. **March 2010 Q35(a) (`ch06-q117`, `authored`):** HSPTA forgot to square $r$ ($16 \times 0.5 = 8$); recomputed $I = 16 \times (0.5)^2 = 4\ \mathrm{kg\,m}^2$.
 4. **March 2016 Q22(b) (`ch06-q082`):** Corrected HSPTA's unit `2 J` for torque to `2 N m`.
 5. **March 2013 Q29(c) (`ch06-q101`) & March 2010 Q36(a) (`ch06-q120`):** Corrected HSPTA's inverted claims (hard-boiled egg spins longer than raw egg; folding hands back **decreases** moment of inertia).
+6. **Table markup fix (`ch06-q044`, `ch06-q058`):** both match-the-following tables shipped with an over-escaped `class` attribute (`class=\"data-table\"`), which silently disabled every `.data-table` style on screen and in print; corrected to `class="data-table"`, and `tools/validate.py` now rejects a stray `\"` escape in rendered HTML.
 
 ### Unit 7 — Gravitation (`ch07.json`)
 1. **Improvement 2019 Q6(b) (`ch07-q052`, `authored`):** `aneesh` (and APT Numerical Q2) misprints Earth–Sun distance as $1.5 \times 10^9\ \mathrm{km}$ (typo for $1.5 \times 10^8\ \mathrm{km}$), and APT Numerical Q2 substitutes $1.9 \times 10^9$. Preserved printed $1.5 \times 10^9\ \mathrm{km}$ ($\to 1.43 \times 10^{10}\ \mathrm{km}$) and documented the true astronomical value ($1.5 \times 10^8\ \mathrm{km} \to 1.43 \times 10^9\ \mathrm{km}$).
@@ -99,7 +100,7 @@ Every numerical calculation, dimensional formula, vector expression, and concept
 ### Unit 9 — Mechanical Properties of Fluids (`ch09.json`)
 1. **March 2018 Q15(b) (`ch09-q069`, `authored`):** Handwritten `2018_key` omitted the decimal point (`691 × 10⁵ N m⁻²`); recomputed true pressure **$P \approx 6.92 \times 10^5\ \mathrm{N\,m}^{-2}$**.
 2. **March 2026 Q28(b) & Kamil session fixes:** Corrected Kamil `p10` angle typo `1400` → `140°` against `2026_qp` ($h = -2.62\ \mathrm{mm}$); corrected Kamil `Q18` (`[MARCH 2024, MARCH 2025]` → March 2024 Q29 only) and `Q3`/`Q6` (`[IMP 2021]` → March 2021 Q32/Q31).
-3. **Aneesh/Saju missing data & wording fixes:** Imp 2018 Q11(a)–(b) fixed inverted pressure wording (*concave* side has higher pressure than *convex* side) and `"cool soap wafer"` → `"cold soap water"`; Imp 2010 Q49(b) (`ch09-q150`) solved for the printed thin ring ($r = 3\ \mathrm{cm} \implies S = 7.88 \times 10^{-2}\ \mathrm{N\,m}^{-1}$) and noted the textbook external-radius ($3.2\ \mathrm{cm} \implies 7.62 \times 10^{-2}\ \mathrm{N\,m}^{-1}$) variant; Imp 2010 Q50(b) (`ch09-q151`) derived symbolic $v_2 = \frac{25}{3}v_1$ and noted NCERT's $v_1 = 1.2\ \mathrm{m\,s}^{-1} \implies 10\ \mathrm{m\,s}^{-1}$.
+3. **Aneesh/Saju missing data & wording fixes:** Imp 2018 Q11(a)–(b) fixed inverted pressure wording (*concave* side has higher pressure than *convex* side) and `"cool soap wafer"` → `"cold soap water"`; Imp 2010 Q49(b) (`ch09-q147`) solved for the printed thin ring ($r = 3\ \mathrm{cm} \implies S = 7.88 \times 10^{-2}\ \mathrm{N\,m}^{-1}$) and noted the textbook external-radius ($3.2\ \mathrm{cm} \implies 7.62 \times 10^{-2}\ \mathrm{N\,m}^{-1}$) variant; Imp 2010 Q50(b) (`ch09-q150`) derived symbolic $v_2 = \frac{25}{3}v_1$ and noted NCERT's $v_1 = 1.2\ \mathrm{m\,s}^{-1} \implies 10\ \mathrm{m\,s}^{-1}$.
 
 ---
 
@@ -112,7 +113,7 @@ Every numerical calculation, dimensional formula, vector expression, and concept
   - Marks are taken strictly from the printed question paper (or official key where the QP omits them). Where no mark is printed per sub-part (primarily March/Imp 2009–March 2013 in Aneesh, APT Model 2022–2026 in Ch 6, combined multi-part totals such as Imp 2017 Q16–Q17 in Ch 9 or Imp 2021 Q15–Q16 in Ch 4, and 18 curated cards in Ch 12 & Ch 14), `marks` is set to **`"Unprinted"`**.
   - Across the 1,163 cards: `1` × 378, `2` × 265, `3` × 96, `4` × 30, `5` × 2, `1½` × 6, `1.5` × 1, `2.5` × 1, `½` × 1, `2½` × 1, combined legacy Ch 10–14 / multi-mark strings × 20 (`1+2` × 5, `2+2` × 3, `2+1` × 2, `1+2+1` × 2, and singletons of `1+1`, `1+1+1`, `3+1`, `1+1+2`, `1+3+1`, `2+1+2`, `4+1`, `1+1+1+1`), and `"Unprinted"` × 362.
 - **Exclusions logged across Units 1–9:**
-  - **Pre-2023 Chapter 1 *Physical World* (deleted in NCERT 2023+):** Excluded all *Physical World* items (`aneesh` Ch 1 Q1–Q13, `saju` Ch 1 Q1–Q5, `march_2020_key` Q1, `march_2021_qp` Q1–Q2, `march_2022_qp` Q1, and `apt-u07-q01`–`q02`; `ch01-t10` remains in `topics.json` with 0 active questions).
+  - **Pre-2023 Chapter 1 *Physical World* (deleted in NCERT 2023+):** Excluded all *Physical World* items (`aneesh` Ch 1 Q1–Q13, `saju` Ch 1 Q1–Q5, `march_2020_key` Q1, `march_2021_qp` Q1–Q2, `march_2022_qp` Q1, and `apt-u07-q01`–`q02`; `ch01-t10` and 13 curated Ch 10–14 topics remain in `topics.json` with 0 active questions, so 106 of 120 syllabus topics are covered).
   - **Non-HSE & un-yeared practice items:** Excluded all `[NEET 2020]` / `[NEET 2023]` items, Kamil `"Do Yourself"` and un-yeared `"Additional Questions"`, NCERT Examples, and undated HSPTA Malappuram / APT Numerical Q&A 2026 textbook drills (retaining only matched HSE PYQ solution references).
   - **Cross-unit duplicates & unverified claims:** Cross-chapter questions (e.g., March 2021 Q40(a) in Unit 1 vs Q40(b) in Unit 7; March 2025 Q9(a) in Unit 2 vs Q9(b) in Unit 3; March 2026 Q29 in Unit 8 vs Unit 5; March 2021 Q21 in Unit 3 vs Unit 6; March 2021 Q3 in Unit 3 vs Unit 4) are assigned to a single canonical unit. Kamil items whose printed year tag could not be verified in the corresponding official DHSE QP/Key (e.g., Kamil Ch 7 `MAR 2022` Q11, Kamil Ch 9 `MAR 2022` Q12) were excluded or reassigned to their true session; genuinely un-yeared items from APT/Kamil (8 cards across Ch 1, Ch 3, Ch 4, Ch 5) are preserved honestly with `kind: "curated"`, `year: 0`, `examTags: []`.
 
@@ -122,8 +123,8 @@ Every numerical calculation, dimensional formula, vector expression, and concept
 
 - **Xref-extracted diagram PNGs (`138` unique figure assets, `249` card attachments):**
   - All new figures in Units 1–9 (`132` unique assets across `243` attachments, plus `6` unique / `6` attachments in Ch 10–14) are extracted **by PDF `xref`** via `tools/crop_figures.py` (with `/SMask` transparency composited onto white where present) so the shared `1080×1080` HSSLive page watermark never enters any figure.
-  - Every shipped figure carries physics-specific `alt` text and a truthful source `caption` (`Source: HSSLive (...)` or `Diagram by PYQ Lab` for clean SVGs). Unused/practice entries in `content/figures.json` (`153` total entries vs `138` shipped) are excluded from card attachments.
-- **HTML `<table class="data-table">` rebuilds (`29` tables across `25` cards):**
-  - Match-the-following grids, fill-in-the-blank tables, and telemetry/comparison tables in Units 1–9 (Ch 1: 4, Ch 2: 4, Ch 3: 1, Ch 4: 2 on 1 card, Ch 5: 6, Ch 7: 2, Ch 8: 2, Ch 9: 8 on 5 cards) are rebuilt as accessible, searchable `<table class="data-table">` HTML instead of shipping table screenshots.
+  - Every shipped figure carries physics-specific `alt` text and a truthful source `caption` (`Source: HSSLive (...)` for xref-extracted diagrams; the 13 redrawn/rebuilt figures instead carry `Model answer: ...`, `Question figure: ...`, or a descriptive sentence). Unused/practice entries in `content/figures.json` (`153` total entries vs `138` shipped) are excluded from card attachments.
+- **HTML `<table class="data-table">` rebuilds (`33` tables across `27` cards):**
+  - Match-the-following grids, fill-in-the-blank tables, and telemetry/comparison tables in Units 1-9 (Ch 1: 4, Ch 2: 4, Ch 3: 1, Ch 4: 2 on 1 card, Ch 5: 6, Ch 6: 4 on 2 cards, Ch 7: 2, Ch 8: 2, Ch 9: 8 on 5 cards) are rebuilt as accessible, searchable `<table class="data-table">` HTML instead of shipping table screenshots.
 - **Offline & deployment compliance:**
   - Zero `http(s)://` URLs in shipped assets or data (only `www.w3.org` SVG namespaces exempt), zero PUA glyphs, and `phy_pyq_until_mech_properties_of_fluids/`, `build/`, `content/`, `tools/`, and `*.md` are excluded from deployment in `.vercelignore`.

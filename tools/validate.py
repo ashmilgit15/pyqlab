@@ -114,8 +114,8 @@ def check_fragment(label: str, value: str) -> None:
         errors.append(f"{label}: {problem}")
     if "<p><div" in value.replace(" ", ""):
         errors.append(f"{label}: block equation inside <p>")
-    if re.search(r"\\(?:[A-Za-z]+|[{}|])", value):
-        errors.append(f"{label}: unrendered math command")
+    if re.search(r"\\(?:[A-Za-z]+|[{}|\"])", value):
+        errors.append(f"{label}: unrendered math command or stray backslash escape")
     if "$" in value:
         warnings.append(f"{label}: contains a literal $")
 
