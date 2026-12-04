@@ -28,11 +28,11 @@ Working notes for the Kerala State Board +1 Physics PYQ bank (`content/ch01.json
 | 03 | Motion in a Plane | 130 | 48 | 82 | 42 | 15 (28) | 1 (1) | 2009–2026 (+ 2 un-yeared APT parts) |
 | 04 | Laws of Motion | 141 | 101 | 40 | 34 | 10 (19) | 2 (1) | 2009–2026 (+ 2 un-yeared APT items) |
 | 05 | Work, Energy and Power | 101 | 72 | 29 | 30 | 11 (17) | 6 (6) | 2009–2026 (+ 3 un-yeared Kamil parts) |
-| 06 | System of Particles and Rotational Motion | 131 | 109 | 22 | 52 | 13 (15) | 4 (2) | 2009-2026 (includes Model 2022-2026) |
+| 06 | System of Particles and Rotational Motion | 131 | 109 | 22 | 52 | 13 (15) | 4 (2) | 2009–2026 (includes Model 2022–2026) |
 | 07 | Gravitation | 137 | 113 | 24 | 42 | 5 (20) | 2 (2) | 2009–2026 |
 | 08 | Mechanical Properties of Solids | 75 | 44 | 31 | 16 | 19 (32) | 2 (2) | 2010–2026 (no 2009 PYQ in sources) |
 | 09 | Mechanical Properties of Fluids | 165 | 54 | 111 | 59 | 30 (62) | 8 (5) | 2009–2026 |
-| **Subtotal (Units 1-9)** | | **1,103** | **711** | **392** | **344** | **132 (243)** | **33 (27)** | **All-years PYQ bank** |
+| **Subtotal (Units 1–9)** | | **1,103** | **711** | **392** | **344** | **132 (243)** | **33 (27)** | **All-years PYQ bank** |
 | 10 | Thermal Properties of Matter | 13 | 13 | 0 | 0 | 2 (2) | 0 (0) | Curated set (`examTags` 2021–2024; 6 untagged) |
 | 11 | Thermodynamics | 13 | 13 | 0 | 0 | 1 (1) | 0 (0) | Curated set (`examTags` 2021–2024; 6 untagged) |
 | 12 | Kinetic Theory | 13 | 13 | 0 | 13 | 0 (0) | 0 (0) | Curated set (`examTags` 2021–2025; 5 untagged) |
@@ -125,6 +125,6 @@ Every numerical calculation, dimensional formula, vector expression, and concept
   - All new figures in Units 1–9 (`132` unique assets across `243` attachments, plus `6` unique / `6` attachments in Ch 10–14) are extracted **by PDF `xref`** via `tools/crop_figures.py` (with `/SMask` transparency composited onto white where present) so the shared `1080×1080` HSSLive page watermark never enters any figure.
   - Every shipped figure carries physics-specific `alt` text and a truthful source `caption`: `Source: HSSLive (...)` for xref-extracted diagrams, while 13 attachments (8 unique assets) carry descriptive captions instead (`Model answer: ...`, `Question figure: ...`, or a descriptive sentence). Unused/practice entries in `content/figures.json` (`153` total entries vs `138` shipped) are excluded from card attachments.
 - **HTML `<table class="data-table">` rebuilds (`33` tables across `27` cards):**
-  - Match-the-following grids, fill-in-the-blank tables, and telemetry/comparison tables in Units 1-9 (Ch 1: 4, Ch 2: 4, Ch 3: 1, Ch 4: 2 on 1 card, Ch 5: 6, Ch 6: 4 on 2 cards, Ch 7: 2, Ch 8: 2, Ch 9: 8 on 5 cards) are rebuilt as accessible, searchable `<table class="data-table">` HTML instead of shipping table screenshots.
+  - Match-the-following grids, fill-in-the-blank tables, and telemetry/comparison tables in Units 1–9 (Ch 1: 4, Ch 2: 4, Ch 3: 1, Ch 4: 2 on 1 card, Ch 5: 6, Ch 6: 4 on 2 cards, Ch 7: 2, Ch 8: 2, Ch 9: 8 on 5 cards) are rebuilt as accessible, searchable `<table class="data-table">` HTML instead of shipping table screenshots.
 - **Offline & deployment compliance:**
-  - Zero `http(s)://` URLs in shipped assets or data (only `www.w3.org` SVG namespaces exempt), zero PUA glyphs, and `phy_pyq_until_mech_properties_of_fluids/`, `build/`, `content/`, `tools/`, and `*.md` are excluded from deployment in `.vercelignore`.
+  - Zero `http(s)://` URLs in shipped assets or data (only `www.w3.org` SVG namespaces exempt), zero PUA glyphs, and the four source-PDF folders plus `build/`, `content/`, `tools/` and `*.md` are excluded from deployment in `.vercelignore`.

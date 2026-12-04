@@ -8,13 +8,14 @@ A static, offline practice site for **Kerala State Board +1 (Class XI)** previou
 
 ## What is inside
 
-| Subject | Scope | Chapters / Units | Questions | Topics | Figures | Mock Exam |
+| Subject | Scope | Chapters / Units | Questions | Syllabus topics | Figures | Mock Exam |
 |---|---|---:|---:|---:|---:|---|
 | **+1 Physics** | Ch 1–9 all-years PYQs (2009–2026) · Ch 10–14 curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025) | 14 | 1,163 | 120 | 249 | `#/exam` |
 | **+1 Mathematics** | Ch 1–12 PYQs (2008–2026) | 12 | 1,030 | 109 | 81 | — |
 | **+1 Chemistry** | Units 1–7 PYQs (2008–2025, through Redox Reactions) | 7 | 778 | 65 | 59 | `#/chem/exam` |
 
 - Reveal-only model answers with numbered steps, boxed final answers, and board tips.
+- Topic coverage: Physics 106 of 120 syllabus topics, Mathematics 99 of 109, Chemistry all 65 (uncovered topics stay listed with no questions rather than being dropped).
 - Solutions follow published HSSLive answer keys where available; uncovered papers/parts carry badged PYQ Lab-authored solutions.
 - Search and filter by keyword, chapter, printed marks, or exam year.
 - Printable A4 **practice sheets** (answers hidden) and separate **answer keys** per chapter and for mock exams.
@@ -28,7 +29,7 @@ Prefix routes with `#/maths/...` for +1 Mathematics or `#/chem/...` for +1 Chemi
 |---|---|
 | `#/` | Home, chapter grid, search |
 | `#/chapter/4` | One chapter: topics + questions |
-| `#/chapter/4/q/ch04-q03` | Deep link to one question |
+| `#/chapter/4/q/ch04-q003` | Deep link to one question |
 | `#/search?q=banked&chapter=4&marks=3&year=2022` | Filtered search |
 | `#/print/4` | Practice sheet (answers hidden) |
 | `#/print/4/key` | Answer key |
@@ -49,7 +50,7 @@ data/questlab-data.js      GENERATED Physics data — do not edit directly
 data/maths-data.js         GENERATED Mathematics data — do not edit directly
 data/chem-data.js          GENERATED Chemistry data — do not edit directly
 content/                   curated Physics (ch01–ch14), maths/, and chem/ JSON sources
-assets/                    favicon and PNG/SVG figures (figures/, figures-maths/, figures-chem/)
+assets/                    favicon; figures/ (physics), figures-maths/, figures-chem/, and shared maths diagram SVGs in maths/
 tools/                     build.py, validate.py, mathmini.py, selftest_math.py, PDF parsers
 build/                     extracted source inventories and authoring notes
 LICENSE                    MIT License (site code)
