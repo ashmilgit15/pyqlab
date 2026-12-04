@@ -1,158 +1,89 @@
-# PYQ Lab — Kerala +1 Physics
+# PYQ Lab — Kerala +1 Physics, Mathematics & Chemistry
 
-A static, offline practice site for **Kerala State Board +1 Physics** (NCERT Class XI, 14 chapters).
-Each chapter pairs the repeated-question topics from the HSSLIVE repeated-question bank (PDF 1)
-with solved previous-year questions from the HSSLIVE solved-PYQ compilation (PDF 2), organised
-**per topic: each covered topic carries 2–4 questions, and every question belongs to one topic**.
+A static, offline practice site for **Kerala State Board +1 (Class XI)** previous-year questions across **Physics**, **Mathematics**, and **Chemistry**. Questions are organised chapter-wise, grouped by exam year, and tagged to NCERT/SCERT syllabus topics with step-by-step solutions, boxed final answers, and board tips.
 
-**Open `index.html` in a browser — no server, no install, no internet required.**
+- **Live site:** https://pyqlab-lyart.vercel.app
+- **Repository:** https://github.com/ashmilgit15/pyqlab
+- **Offline use:** Open `index.html` directly in a browser — no server, no install, no internet required.
 
 ## What is inside
 
-- 14 chapters, **215 questions** (2–4 per covered topic), **127 repeated topics** and **10 figures**.
-- Every chapter shows the PDF 1 topic table (frequency, marks, years) and marks which topics the
-  chapter's questions cover.
-- Each question has a reveal-only model answer, numbered steps, a boxed final answer and a board tip.
-- Search all questions by keyword, chapter, printed marks, or the year a topic was repeated.
-- Per-chapter printable **practice sheet** (answers hidden) and separate **answer key**.
-- Full HSSLIVE credit and a “personal study use” note in the footer and on the About page.
+| Subject | Scope | Chapters / Units | Questions | Topics | Figures | Mock Exam |
+|---|---|---:|---:|---:|---:|---|
+| **+1 Physics** | Ch 1–9 all-years PYQs (2009–2026) · Ch 10–14 curated set (2018–2025) | 14 | 1,163 | 120 | 249 | `#/exam` |
+| **+1 Mathematics** | Ch 1–12 PYQs (2008–2026) | 12 | 1,030 | 109 | 81 | — |
+| **+1 Chemistry** | Units 1–7 PYQs (2008–2025, through Redox Reactions) | 7 | 778 | 65 | 59 | `#/chem/exam` |
+
+- Reveal-only model answers with numbered steps, boxed final answers, and board tips.
+- Solutions follow published HSSLive answer keys where available; uncovered papers/parts carry badged PYQ Lab-authored solutions.
+- Search and filter by keyword, chapter, printed marks, or exam year.
+- Printable A4 **practice sheets** (answers hidden) and separate **answer keys** per chapter and for mock exams.
+- Full source attributions in the footer and on `#/about` (`About & credits`).
 
 ## Routes
+
+Prefix routes with `#/maths/...` for +1 Mathematics or `#/chem/...` for +1 Chemistry (Physics uses `#/...`).
 
 | Hash | Page |
 |---|---|
 | `#/` | Home, chapter grid, search |
-| `#/chapter/4` | One chapter: topic table + questions |
+| `#/chapter/4` | One chapter: topics + questions |
 | `#/chapter/4/q/ch04-q03` | Deep link to one question |
 | `#/search?q=banked&chapter=4&marks=3&year=2022` | Filtered search |
 | `#/print/4` | Practice sheet (answers hidden) |
 | `#/print/4/key` | Answer key |
-| `#/exam` | Mock exam: shuffled mixed-chapter paper generator |
+| `#/exam` | Mock exam: shuffled mixed-chapter paper generator (Physics & Chemistry) |
 | `#/exam/print?preset=half&total=60&time=150&seed=CODE` | Mock exam practice sheet (answers hidden) |
 | `#/exam/print/key?preset=half&total=60&time=150&seed=CODE` | Mock exam answer key |
-| `#/about` | Sources, method, corrections |
+| `#/about` | Sources, method, credits & corrections |
 
 ## Project layout
 
-```
-index.html                 shell; loads data then app.js as classic scripts
+```text
+index.html                 shell; loads subject data scripts and app.js
 css/theme.css              layout, cards, topic table, footer
 css/math.css               offline fraction / sqrt / vector primitives
 css/print.css              A4 practice sheet and answer key
-js/app.js                  hash router, rendering, reveal, search, print
-data/questlab-data.js      GENERATED — do not edit
-content/topics.json        PDF 1 topics (127)
-content/ch01.json … ch14.json
-content/figures.json       PDF page/xref references for cropped figures
-assets/figures/            PNG crops and hand-drawn SVG diagrams
-tools/                     authoring scripts (not needed to use the site)
-build/                     source-question inventory and authoring notes
+js/app.js                  hash router, rendering, reveal, search, mock exam, print
+data/questlab-data.js      GENERATED Physics data — do not edit directly
+data/maths-data.js         GENERATED Mathematics data — do not edit directly
+data/chem-data.js          GENERATED Chemistry data — do not edit directly
+content/                   curated Physics (ch01–ch14), maths/, and chem/ JSON sources
+assets/                    favicon and PNG/SVG figures (figures/, figures-maths/, figures-chem/)
+tools/                     build.py, validate.py, mathmini.py, selftest_math.py, PDF parsers
+build/                     extracted source inventories and authoring notes
+LICENSE                    MIT License (site code)
 ```
 
-## Rebuild after editing content
+## Rebuild & validate
 
-Python 3.11+ is enough for the site builder; PyMuPDF is only needed to re-parse the PDFs.
+Python 3.11+ is enough to build and validate the runtime data files (`pymupdf` / Pillow are only needed to re-parse source PDFs or re-crop figures).
 
 ```powershell
-python tools/build.py       # content/*.json + topics.json -> data/questlab-data.js
-python tools/validate.py    # counts, topic coverage, figures, HTML, offline check
-node --check js/app.js      # optional JS syntax check
+python tools/build.py --subject all        # build Physics, Maths, and Chemistry data/*.js
+python tools/validate.py                   # validate counts, coverage, figures, HTML, offline rules
+python tools/selftest_math.py              # math rendering and CSS self-tests
+node --check js/app.js                     # JS syntax check
 ```
 
-The 2026 per-topic rebuild (all 215 PDF 2 questions, one topic per question) was a one-off:
-`build/new_content.py` holds the curated text for the added questions and `build/apply_rebuild.py`
-merges them and re-topics the existing rows. They are authoring aids; ordinary edits go straight
-into `content/chNN.json`.
-
-Parsing the source PDFs (already done; paths are set at the top of each script):
-
-```powershell
-python tools/parse_pdf1.py "C:\path\to\repeated-question.pdf"
-python tools/parse_pdf2.py "C:\path\to\solved-pyq.pdf"
-python tools/crop_figures.py
-```
-
-`build.py` will **fail loudly** if any covered topic has fewer than 2 or more than 4 questions, a
-question maps to more than one topic, a topic id is wrong, a figure file is missing, ids are
-duplicated, a PDF 2 source is reused, or the mini-math syntax is unknown. `validate.py` additionally
-checks HTML fragments, coverage flags and external URLs.
-
-## Editing questions
-
-`content/chNN.json`:
-
-```json
-{
-  "number": 4,
-  "title": "Laws of Motion",
-  "blurb": "One or two sentences for the chapter header.",
-  "questions": [{
-    "id": "ch04-q03",
-    "pdf2": { "chapter": 4, "question": 12, "page": 16 },
-    "examTags": ["October 2022"],
-    "topicIds": ["ch04-t01"],
-    "marks": "3",
-    "question": "Derive … $v_{\\max} = \\sqrt{\\dots}$",
-    "steps": ["First step…", "Second step…"],
-    "finalAnswer": "$$v_{\\max} = \\dots$$",
-    "boardTip": "Draw the forces before resolving.",
-    "figures": [{
-      "src": "assets/figures/ch04-q03.png",
-      "alt": "Banked road with weight, normal reaction and friction",
-      "caption": "Source: HSSLIVE",
-      "placement": "question"
-    }]
-  }]
-}
-```
-
-- `marks` is optional. Without it the site shows the PDF 1 topic weight and labels it
-  “(topic weight)”.
-- `examTags` must come from the source PDF. Never invent a month or year.
-- `topicIds` must exist in `content/topics.json`, belong to the same chapter, and contain
-  exactly one id.
-- `placement` is `question` or `answer`; a question may have several figures.
-
-## Mock exam papers
-
-`#/exam` deals a shuffled, real-exam-style practice paper from the same 215-question bank —
-no extra content files, everything is generated client-side in `js/app.js`:
-
-- **Scope:** Half-Yearly preset (Ch 1–7), Annual preset (all 14), or Custom chapter checkboxes.
-- **Layout:** Sections A–E grouped by marks (1/2/3/4/5+) with “answer any N” internal choice;
-  the generator targets the chosen maximum marks (default 60) and shrinks sections gracefully
-  when a mark bucket or chapter selection is short.
-- **Marks convention:** a question's printed mark is used when PDF 2 gives one; otherwise the
-  PDF 1 topic weight (lower end of a range, ½-mark topics count as 1 in Section A). No mark is
-  invented. These are practice papers, not official board papers.
-- **Reproducibility:** every paper has a code (seed) carried in the URL; the same code and
-  settings always deal the same paper. “New shuffle” generates a fresh code.
-- **Practice sheet feature:** printable A4 practice sheet (answers hidden, writing space) and a
-  separate answer key covering every printed question including the choice questions, plus
-  on-screen reveal and a countdown timer.
+You can also target a single subject with `--subject physics`, `--subject maths`, or `--subject chem`.
 
 ## Math syntax (offline, no KaTeX)
 
 - `$ … $` inline math, `$$ … $$` display math.
-- Supported: `\frac{}{}`, `\sqrt{}`, `^{}`, `_{}`, `\vec{}`, `\bar{}`, `\hat{}`,
-  `\int_{}^{}`, `\sum`, `\text{}`, `\mathrm{}`, `\left(`, `\right)`, `\times`, `\cdot`, `\pm`,
-  `\to`, `\Rightarrow`, `\approx`, `\propto`, `\infty`, `\partial`, `\circ`, Greek names.
-- Plain HTML passes through. Unknown commands make `build.py` fail, so broken math never ships.
+- Implemented in `tools/mathmini.py` using CSS primitives in `css/math.css` (fractions, roots, limits, vectors, matrices/cases, Greek symbols, and chemistry/physics notation).
+- Plain HTML passes through; unknown LaTeX commands fail `build.py` so broken math never ships.
 
-## Sources and credit
+## Credits & sources
 
-Questions and solutions are adapted from HSSLIVE’s Kerala +1 Physics repeated-question bank
-(compiled by Muhammed Siyad MP) and HSSLIVE’s solved previous-year question compilation.
-For personal study use; not affiliated with HSSLIVE. See `#/about` and `CONTENT-NOTES.md` for
-the method, limitations and any corrections.
+- **Created by:** Ashmil P (Instagram: [@4_shmil](https://www.instagram.com/4_shmil/))
+- **GitHub:** [ashmilgit15/pyqlab](https://github.com/ashmilgit15/pyqlab)
+- **License:** Site code is released under the [MIT License](LICENSE).
 
-No tracking, accounts, CDN, web fonts or network requests.
+All question papers, compilations, and published answer keys are adapted from HSSLIVE resources for personal study use only (not affiliated with HSSLIVE):
 
-## Known limitations
+- **+1 Physics:** Aneesh G, Kamil Katil Veetil, APT Kozhikode / SUMITH P, HSPTA Malappuram, Saju K. John, and Muhammed Siyad MP.
+- **+1 Mathematics:** Remesh Chennessery.
+- **+1 Chemistry:** Anil Kumar K L (PHSS Vandiperiyar, Idukki).
 
-- PDF 1 analysed six papers (2018, 2019, 2020, 2022, 2023, 2025); 2021, 2024, 2026 and earlier
-  papers were not available, so “repeated” is limited to those six.
-- Some PDF 2 answers were partial or missing; those questions were replaced or corrected.
-  Substantive changes are listed in `CONTENT-NOTES.md`.
-- The figures are crops from PDF 2 or hand-drawn SVGs; the source watermark is credited.
-- The site is designed for modern Chrome, Edge, Firefox and Safari. It is tested at 360–390 px.
+No tracking, accounts, CDN assets, web fonts, or runtime network requests.

@@ -1396,6 +1396,18 @@
 
   /* ---------------- about ---------------- */
 
+  function creatorAboutCard() {
+    return (
+      '<section class="about-card about-card-wide"><h2>Credits &amp; repository</h2>' +
+        "<p>Created by <strong>Ashmil P</strong> " +
+        '(Instagram: <a href="https://www.instagram.com/4_shmil/" target="_blank" rel="noopener noreferrer">@4_shmil</a>). ' +
+        'Source code and study-bank build scripts are on GitHub at ' +
+        '<a href="https://github.com/ashmilgit15/pyqlab" target="_blank" rel="noopener noreferrer">github.com/ashmilgit15/pyqlab</a>.</p>' +
+        '<p class="small">Site code licensed under the MIT License. Questions, compilations, and answer keys remain credited to HSSLIVE and their respective compilers for personal study use.</p>' +
+      "</section>"
+    );
+  }
+
   function renderAbout() {
     if (SUBJECT.key === "chem") {
       main.innerHTML =
@@ -1429,6 +1441,7 @@
               "<p>Every substantive correction to a published answer key and every PYQ Lab-authored solution is logged in <code>CONTENT-NOTES-CHEM.md</code> in the project folder, with the source page and verification notes. If you spot a chemistry error, treat the NCERT/SCERT textbook as the authority and note it for the next update.</p>" +
               '<p class="small">Built as a static, offline site: no tracking, no accounts, no network requests.</p>' +
             "</section>" +
+            creatorAboutCard() +
           "</div>" +
         "</div>";
       setTitle("About");
@@ -1468,6 +1481,7 @@
               "<p>Every substantive correction to a published answer key and every PYQ Lab-authored solution is logged in <code>CONTENT-NOTES-MATHS.md</code> in the project folder, with the source page and verification notes. If you spot a mathematical error, treat the textbook as the authority and note it for the next update.</p>" +
               '<p class="small">Built as a static, offline site: no tracking, no accounts, no network requests.</p>' +
             "</section>" +
+            creatorAboutCard() +
           "</div>" +
         "</div>";
       setTitle("About");
@@ -1507,6 +1521,7 @@
             "<p>Substantive corrections to source answers and PYQ Lab-authored solutions are logged in <code>CONTENT-NOTES.md</code> and <code>CONTENT-NOTES-PHYSICS.md</code> in the project folder, with the source page and reason. If you spot a physics error, treat the NCERT/SCERT textbook as the authority and note it for the next update.</p>" +
             '<p class="small">Built as a static, offline site: no tracking, no accounts, no network requests.</p>' +
           "</section>" +
+          creatorAboutCard() +
         "</div>" +
       "</div>";
     setTitle("About");

@@ -285,7 +285,7 @@ def check_offline(configs: list[build_mod.SubjectConfig], *, partial: bool = Fal
             url = match.group(0)
             if "www.w3.org" in url:
                 continue
-            if path == ROOT / "index.html" and url in ALLOWED_EXTERNAL_LINKS:
+            if path in (ROOT / "index.html", ROOT / "js" / "app.js") and url in ALLOWED_EXTERNAL_LINKS:
                 continue
             errors.append(f"{path.relative_to(ROOT)}: external URL {url}")
 
