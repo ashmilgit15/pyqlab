@@ -1,99 +1,409 @@
 {
   "number": 8,
   "title": "Mechanical Properties of Solids",
-  "blurb": "Organised topic by topic: the stress-strain curve, Hooke's law, Young's modulus, bulk modulus and the true-or-false elasticity checks, with two to four questions on each topic the board keeps repeating.",
+  "blurb": "Elasticity and plasticity, stress and strain, Hooke's law, stress–strain curves, elastomers, Young's, shear and bulk moduli, compressibility, elastic potential energy, and structural beam design — 75 board sub-parts from March 2010 to March 2026.",
   "questions": [
     {
-      "id": "ch08-q10",
+      "id": "ch08-q001",
       "marks": "1",
-      "examTags": [],
+      "examTags": [
+        "March 2026"
+      ],
       "topicIds": [
-        "ch08-t06"
+        "ch08-t03"
       ],
-      "question": "<p>State true or false: the stretching of a coil is determined by its shear modulus.</p>",
+      "question": "<p>Steel is more elastic than rubber. (True / False)</p>",
       "steps": [
-        "When a coil is stretched, its wire is twisted and its shape changes; the deformation is primarily a shear deformation.",
-        "The shear modulus measures the resistance of a material to a change of shape at constant volume.",
-        "Therefore the stretching of a coil is indeed determined mainly by its shear modulus."
+        "Elasticity of a material is measured by its modulus of elasticity (Young's modulus $Y = \\frac{\\text{stress}}{\\text{strain}}$), which expresses resistance to deformation.",
+        "For the same applied tensile stress, steel undergoes a much smaller longitudinal strain than rubber, so $Y_{\\text{steel}} \\gg Y_{\\text{rubber}}$ and steel regains its original shape more strongly once the load is removed."
       ],
-      "finalAnswer": "<p>True.</p>",
-      "boardTip": "Explain that stretching a coil changes its shape (shear), whereas stretching a straight wire changes its length (Young's modulus).",
+      "finalAnswer": "<p>True &mdash; steel is more elastic than rubber.</p>",
+      "boardTip": "Do not confuse large stretchability with elasticity: a material is more elastic when it resists deformation more strongly (smaller strain for a given stress, hence larger Young's modulus).",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 1,
+        "kind": "march",
+        "year": 2026,
+        "number": 6,
         "part": "",
-        "page": 33,
+        "page": 2,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 1,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q01",
-      "marks": "1+2",
+      "id": "ch08-q002",
+      "marks": "2",
       "examTags": [
-        "March 2024"
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch08-t04"
+      ],
+      "question": "<p>Define modulus of elasticity. Give its SI unit and dimensions.</p>",
+      "steps": [
+        "For small deformations within the elastic limit, Hooke's law states that stress is directly proportional to strain: $\\text{stress} = E \\times \\text{strain}$.",
+        "The proportionality constant $E = \\frac{\\text{stress}}{\\text{strain}}$ is called the <strong>modulus of elasticity</strong>.",
+        "Since strain is dimensionless ($\\frac{\\Delta L}{L}$ or $\\frac{\\Delta V}{V}$), the SI unit and dimensions of modulus of elasticity are the same as those of stress: SI unit $\\mathrm{N}\\,\\mathrm{m}^{-2}$ (or pascal, $\\mathrm{Pa}$) and dimensional formula $[ML^{-1}T^{-2}]$."
+      ],
+      "finalAnswer": "<p><strong>Modulus of elasticity</strong> is the ratio of stress to strain within the elastic limit ($E = \\frac{\\text{stress}}{\\text{strain}}$). SI unit: $\\mathrm{N}\\,\\mathrm{m}^{-2}$ (or $\\mathrm{Pa}$); dimensions: $[ML^{-1}T^{-2}]$.</p>",
+      "boardTip": "State the elastic-limit condition in the definition, then give both the SI unit ($\\mathrm{N}\\,\\mathrm{m}^{-2}$ or $\\mathrm{Pa}$) and the dimensional formula $[ML^{-1}T^{-2}]$ cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2026,
+        "number": 16,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q003",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>What is an elastomer? Give an example.</p>",
+      "steps": [
+        "Materials that can be elastically stretched to very large strains (several times their original length) and still return to their original shape when the deforming force is removed are called <strong>elastomers</strong>.",
+        "Unlike metals, their stress&ndash;strain curve is non-linear and they do not obey Hooke's law over most of the range; examples include vulcanised rubber and the elastic tissue of the aorta."
+      ],
+      "finalAnswer": "<p>An <strong>elastomer</strong> is a material that can be stretched to produce large elastic strains without obeying Hooke's law (no plastic region). Example: rubber (or elastic tissue of the aorta).</p>",
+      "boardTip": "Mention large elastic strain (and/or non-Hookean behaviour) and give one standard textbook example such as rubber or the elastic tissue of the aorta.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2026,
+        "number": 16,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q004",
+      "marks": "1",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>State Hooke's law of elasticity.</p>",
+      "steps": [
+        "Hooke's law of elasticity states that for small deformations (within the elastic limit), the stress developed in a body is directly proportional to the strain produced in it.",
+        "Mathematically, $\\text{stress} \\propto \\text{strain}$, or $\\frac{\\text{stress}}{\\text{strain}} = \\text{constant}$ (the modulus of elasticity)."
+      ],
+      "finalAnswer": "<p>For small deformations within the elastic limit, stress is directly proportional to strain ($\\text{stress} \\propto \\text{strain}$).</p>",
+      "boardTip": "Always include the validity condition &ldquo;for small deformations&rdquo; or &ldquo;within the elastic limit&rdquo; alongside $\\text{stress} \\propto \\text{strain}$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2026,
+        "number": 29,
+        "part": "a",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch08-t05"
+      ],
+      "question": "<p>Derive an expression for potential energy stored in a stretched spring.</p>",
+      "steps": [
+        "Consider a spring of spring constant $k$ stretched by a small extension $x$ from its equilibrium length. By Hooke's law, the restoring force is proportional to extension: $F = kx$ in magnitude.",
+        "The small work done in stretching the spring by an infinitesimal displacement $dx$ is $dW = F\\,dx = kx\\,dx$.",
+        "Integrating from $0$ to the final extension $x$ (equivalently, taking the triangular area under the $F$&ndash;$x$ graph, $\\frac{1}{2} \\times \\text{base} \\times \\text{height} = \\frac{1}{2} x (kx)$): $W = \\int_0^x kx\\,dx = \\frac{1}{2}kx^2$.",
+        "This work is stored as elastic potential energy in the stretched spring: $U = \\frac{1}{2}kx^2$."
+      ],
+      "finalAnswer": "<p>Elastic potential energy stored in a stretched spring:</p>$$U = \\frac{1}{2}kx^2$$",
+      "boardTip": "Both the calculus integration $\\int_0^x kx\\,dx$ and the area-under-$F$-$x$-graph method ($\\frac{1}{2}Fx = \\frac{1}{2}kx^2$) earn full 2 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2026,
+        "number": 29,
+        "part": "b",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q006",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch08-t05"
+      ],
+      "question": "<p>The length of a steel wire increases by $0.5\\ \\mathrm{cm}$ when it is loaded with a mass of $5\\ \\mathrm{kg}$. Calculate the work done in stretching the wire.</p>",
+      "steps": [
+        "Given extension $\\Delta l = 0.5\\ \\mathrm{cm} = 0.5 \\times 10^{-2}\\ \\mathrm{m} = 5 \\times 10^{-3}\\ \\mathrm{m}$ and load $m = 5\\ \\mathrm{kg}$.",
+        "Taking $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$, the stretching force is $F = mg = 5 \\times 9.8 = 49\\ \\mathrm{N}$ (equivalent stiffness $k = \\frac{F}{\\Delta l} = \\frac{49}{5 \\times 10^{-3}} = 9800\\ \\mathrm{N}\\,\\mathrm{m}^{-1}$).",
+        "The work done in stretching the wire equals the elastic potential energy stored: $W = \\frac{1}{2}F\\,\\Delta l = \\frac{1}{2}k(\\Delta l)^2 = \\frac{1}{2} \\times 49 \\times (0.5 \\times 10^{-2}) = 0.1225\\ \\mathrm{J}$."
+      ],
+      "finalAnswer": "<p>$W = 0.1225\\ \\mathrm{J}$ (using $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$).</p>",
+      "boardTip": "Convert $0.5\\ \\mathrm{cm}$ to $0.5 \\times 10^{-2}\\ \\mathrm{m}$ before substituting, and remember the factor of $\\frac{1}{2}$ in $W = \\frac{1}{2}F\\,\\Delta l$ (or $\\frac{1}{2}kx^2$).",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2026,
+        "number": 29,
+        "part": "c",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q007",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch08-t06"
+      ],
+      "question": "<p>State true or false: &ldquo;The stretching of a coil is determined by its shear modulus.&rdquo;</p>",
+      "steps": [
+        "When a helical coil or spring is stretched along its axis, the wire itself undergoes twisting (torsion) rather than simple axial elongation.",
+        "Twisting changes the shape of the cross-sections relative to one another without changing volume, which is governed by the shear modulus (modulus of rigidity) of the wire material."
+      ],
+      "finalAnswer": "<p>True.</p>",
+      "boardTip": "Remember the contrast: stretching a straight wire involves Young's modulus, whereas stretching a helical coil twists the wire and involves its shear modulus.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2025,
+        "number": 5,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q008",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
       ],
       "topicIds": [
         "ch08-t01"
       ],
-      "question": "<p>(a) Draw a typical stress&ndash;strain graph for a metal.</p><p>(b) Mark on it the (i) proportional limit and (ii) fracture point.</p>",
+      "question": "<p>Draw a typical stress&ndash;strain graph.</p>",
       "steps": [
-        "(a) Plot stress on the vertical axis and strain on the horizontal axis.",
-        "From the origin O to P the graph is a straight line: stress is proportional to strain (Hooke's law region). Beyond P it bends and reaches the elastic limit E.",
-        "After E, a small increase in stress produces a large increase in strain; the material yields at Y.",
-        "The stress then rises to the ultimate tensile strength U, after which the specimen necks and finally breaks at F.",
-        "(b) Mark P (the end of the straight-line region) and F (the point where the curve ends at fracture), as shown."
+        "Plot tensile stress along the vertical ($y$) axis and longitudinal strain along the horizontal ($x$) axis, starting at the origin $O$.",
+        "Draw a straight line from $O$ up to the proportional limit $P$, followed by a gentle curve through the elastic/yield point $E$ and $Y$, rising to the peak ultimate tensile strength $U$ and curving downward to the fracture point $F$."
       ],
-      "finalAnswer": "<p>A linear region OP, then E, yield point Y, ultimate strength U, and fracture point F.</p>",
-      "boardTip": "Label both axes and mark P and F exactly. The straight region from the origin is the proportional-limit region; fracture is the end of the curve, not the peak.",
+      "finalAnswer": "<p>A stress&ndash;strain curve starting linearly from $O$ (proportional region), curving past the elastic limit and yield point to a maximum (ultimate tensile strength), and ending at the fracture point.</p>",
+      "boardTip": "Always label both axes (&ldquo;Stress&rdquo; on the vertical axis and &ldquo;Strain&rdquo; on the horizontal axis) and keep the initial portion visibly straight.",
       "figures": [
         {
           "src": "assets/figures/ch08-q02-stress-strain.svg",
-          "alt": "Stress-strain curve with proportional limit P, elastic limit E, yield point Y, ultimate strength U and fracture point F marked",
-          "caption": "Model answer: typical stress-strain curve with P and F marked.",
+          "alt": "Stress-strain curve with proportional limit P, elastic limit E, yield point Y, ultimate strength U and fracture point F marked.",
+          "caption": "Model answer: typical stress–strain curve for a metal.",
           "placement": "answer"
         }
       ],
       "source": {
         "chapter": 8,
         "kind": "march",
-        "year": 2024,
-        "number": 2,
-        "part": "",
-        "page": 33,
+        "year": 2025,
+        "number": 18,
+        "part": "a",
+        "page": 6,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 2,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q06",
+      "id": "ch08-q009",
+      "marks": "2",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Mark the following points on the stress&ndash;strain graph: (i) proportional limit, (ii) fracture point.</p>",
+      "steps": [
+        "(i) <strong>Proportional limit</strong> ($P$): mark the point where the initial straight-line region from the origin ends and the curve begins to bend (up to $P$, Hooke's law holds).",
+        "(ii) <strong>Fracture point</strong> ($F$): mark the terminal point at the far right end of the curve after the ultimate tensile strength peak, where the specimen breaks."
+      ],
+      "finalAnswer": "<p>Proportional limit $P$ is at the end of the straight-line portion; fracture point $F$ is the terminal end of the curve after the peak.</p>",
+      "boardTip": "Do not confuse the fracture point with the highest peak of the curve: the peak is the ultimate tensile strength ($U$), and fracture occurs slightly beyond and below it at $F$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-q02-stress-strain.svg",
+          "alt": "Stress-strain curve marking proportional limit P at the end of the linear segment and fracture point F at the end of the curve.",
+          "caption": "Model answer: proportional limit (P) and fracture point (F) on the stress–strain curve.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2025,
+        "number": 18,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q010",
       "marks": "3",
       "examTags": [
-        "March 2023"
+        "March 2024"
       ],
       "topicIds": [
         "ch08-t03"
       ],
-      "question": "<p>Explain Young's modulus and write its unit.</p>",
+      "question": "<p>Explain Young's modulus, write its unit.</p>",
       "steps": [
-        "When a wire is stretched along its length, the longitudinal stress is $F/A$ and the longitudinal strain is $\\Delta L/L$, where $A$ is the area of cross-section, $L$ the original length and $\\Delta L$ the elongation.",
-        "Young's modulus is the ratio of the longitudinal stress to the longitudinal strain, taken within the elastic limit.",
-        "$Y = \\frac{F/A}{\\Delta L/L} = \\frac{F L}{A\\,\\Delta L}$. For a wire of radius $r$ carrying a load $m$, $A = \\pi r^2$ and $F = mg$, so $Y = \\frac{m g L}{\\pi r^2 \\Delta L}$.",
-        "Its SI unit is N m$^{-2}$, also called the pascal (Pa); its dimensional formula is $[ML^{-1}T^{-2}]$."
+        "When a wire of length $L$ and cross-sectional area $A$ is stretched by a normal force $F$, the longitudinal (tensile) stress is $\\frac{F}{A}$ and the longitudinal strain is $\\frac{\\Delta L}{L}$.",
+        "Within the elastic limit, <strong>Young's modulus</strong> ($Y$) is defined as the ratio of longitudinal (tensile) stress to longitudinal strain: $Y = \\frac{\\text{longitudinal stress}}{\\text{longitudinal strain}} = \\frac{F/A}{\\Delta L/L} = \\frac{FL}{A\\,\\Delta L}$.",
+        "For a wire of radius $r$ loaded with mass $m$, $A = \\pi r^2$ and $F = mg$, so $Y = \\frac{mgL}{\\pi r^2 \\Delta L}$.",
+        "Its SI unit is $\\mathrm{N}\\,\\mathrm{m}^{-2}$ or pascal ($\\mathrm{Pa}$), and its dimensional formula is $[ML^{-1}T^{-2}]$."
       ],
-      "finalAnswer": "<p>$Y = \\frac{\\text{longitudinal stress}}{\\text{longitudinal strain}} = \\frac{F L}{A\\,\\Delta L}$, unit N m$^{-2}$ (pascal).</p>",
-      "boardTip": "Write the ratio in words first, then substitute (F/A)/(ΔL/L) and simplify. The unit is newton per square metre, which is the pascal.",
+      "finalAnswer": "<p>Young's modulus is the ratio of longitudinal stress to longitudinal strain within the elastic limit: $Y = \\frac{FL}{A\\,\\Delta L}$. Its SI unit is $\\mathrm{N}\\,\\mathrm{m}^{-2}$ (or $\\mathrm{Pa}$).</p>",
+      "boardTip": "Write the definition in words, derive $Y = \\frac{FL}{A\\,\\Delta L}$ (2 marks), and state the SI unit $\\mathrm{N}\\,\\mathrm{m}^{-2}$ or $\\mathrm{Pa}$ explicitly (1 mark).",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2024,
+        "number": 18,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q011",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch08-t08"
+      ],
+      "question": "<p>Reciprocal of Bulk modulus is _________.</p>",
+      "steps": [
+        "Bulk modulus $B = -\\frac{\\Delta p}{\\Delta V / V}$ measures a material's resistance to uniform compression.",
+        "Its reciprocal $k = \\frac{1}{B} = -\\frac{\\Delta V/V}{\\Delta p}$ is called <strong>compressibility</strong>, with SI unit $\\mathrm{m}^2\\,\\mathrm{N}^{-1}$ or $\\mathrm{Pa}^{-1}$."
+      ],
+      "finalAnswer": "<p>Compressibility ($k = \\frac{1}{B}$).</p>",
+      "boardTip": "Remember that a large bulk modulus (like solids) means very small compressibility, whereas gases have small bulk modulus and large compressibility.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 9,
+        "part": "",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q012",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>Stress&ndash;strain graph for two materials is shown below. (a) State the law which relates stress with strain.</p>",
+      "steps": [
+        "The initial straight-line portion of each stress&ndash;strain curve shows that stress is proportional to strain; this is governed by <strong>Hooke's law</strong>.",
+        "Hooke's law states that within the elastic limit (for small deformations), stress is directly proportional to strain: $\\text{stress} \\propto \\text{strain}$."
+      ],
+      "finalAnswer": "<p>Hooke's law: within the elastic limit, stress is directly proportional to strain.</p>",
+      "boardTip": "Name Hooke's law and include the elastic-limit condition in its statement.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-say2023-q10-two-materials.png",
+          "alt": "Stress-strain graph showing steeper linear curve A and shallower curve B for two different materials.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 10,
+        "part": "a",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q013",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Stress&ndash;strain graph for two materials is shown below. (b) Which of the materials has greater Young's Modulus, $A$ or $B$?</p>",
+      "steps": [
+        "Young's modulus equals the slope of the linear part of the stress&ndash;strain graph: $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "In the given plot, line $A$ is steeper than curve $B$ (for the same strain, $A$ has a larger stress, or for the same stress, $A$ has a smaller strain), so $Y_A > Y_B$."
+      ],
+      "finalAnswer": "<p>Material $A$ has the greater Young's modulus.</p>",
+      "boardTip": "Connect the visual steepness directly to $Y = \\text{stress}/\\text{strain}$ (slope of the stress&ndash;strain graph).",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-say2023-q10-two-materials.png",
+          "alt": "Stress-strain graph showing steeper linear curve A and shallower curve B for two different materials.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 10,
+        "part": "b",
+        "page": 34,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q014",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>True or False: Elastomers do not obey Hooke's law.</p>",
+      "steps": [
+        "Elastomers (such as rubber and aortic tissue) can undergo very large elastic deformations without any permanent plastic deformation.",
+        "Their stress&ndash;strain graph is curved from the outset and lacks a linear Hookean proportionality region, so they do not obey Hooke's law."
+      ],
+      "finalAnswer": "<p>True.</p>",
+      "boardTip": "Elastomers are the standard textbook exception to Hooke's law: they are elastic, yet their stress&ndash;strain curve is non-linear.",
       "figures": [],
       "source": {
         "chapter": 8,
@@ -101,333 +411,1882 @@
         "year": 2023,
         "number": 3,
         "part": "",
-        "page": 33,
+        "page": 2,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 3,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q05",
+      "id": "ch08-q015",
       "marks": "1",
-      "examTags": [],
+      "examTags": [
+        "March 2023"
+      ],
       "topicIds": [
-        "ch08-t06"
+        "ch08-t03"
       ],
-      "question": "<p>State true or false: “Elastomers do not obey Hooke's law.”</p>",
+      "question": "<p>Which type of elasticity is involved in stretching a wire?</p>",
       "steps": [
-        "Elastomers are rubber-like materials that can be stretched to very large strains and still return to their original shape when the load is removed.",
-        "Their stress&ndash;strain graph is curved, not a straight line through the origin, so the stress is not proportional to the strain.",
-        "Hooke's law holds only up to the proportional limit, and elastomers have no such straight-line region over their working range, so the statement is true."
+        "Stretching a wire along its length produces a longitudinal (tensile) stress and a corresponding longitudinal strain.",
+        "The elastic modulus governing longitudinal stretching is <strong>Young's modulus</strong> (longitudinal elasticity)."
       ],
-      "finalAnswer": "<p>True — elastomers do not obey Hooke's law.</p>",
-      "boardTip": "Elastomers are the standard exception to Hooke's law: rubber is elastic, but its stress–strain graph is not a straight line.",
+      "finalAnswer": "<p>Young's modulus (longitudinal elasticity).</p>",
+      "boardTip": "Match deformation to modulus: change in length $\\rightarrow$ Young's modulus; change in shape $\\rightarrow$ shear modulus; change in volume $\\rightarrow$ bulk modulus.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 4,
-        "part": "",
-        "page": 33,
+        "kind": "march",
+        "year": 2023,
+        "number": 17,
+        "part": "a",
+        "page": 6,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 4,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q09",
+      "id": "ch08-q016",
       "marks": "1",
       "examTags": [
-        "June 2022"
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Steel is more elastic than rubber. Why?</p>",
+      "steps": [
+        "Young's modulus is defined as $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "For the same applied deforming stress, the strain produced in steel is much smaller than the strain produced in rubber (alternatively, to produce the same strain, steel requires a much larger stress).",
+        "Therefore $Y_{\\text{steel}} > Y_{\\text{rubber}}$, meaning steel is more elastic than rubber."
+      ],
+      "finalAnswer": "<p>For a given applied stress, the strain produced in steel is much smaller than in rubber, so steel has a greater Young's modulus ($Y_{\\text{steel}} > Y_{\\text{rubber}}$).</p>",
+      "boardTip": "Use the key phrase &ldquo;for a given stress, strain is less for steel&rdquo; and back it up with $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2023,
+        "number": 17,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q017",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
       ],
       "topicIds": [
         "ch08-t08"
       ],
-      "question": "<p>If the bulk modulus of water is $2 \\times 10^9$ N m$^{-2}$, find its compressibility.</p>",
+      "question": "<p>If the bulk modulus of water is $2 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$, find its compressibility.</p>",
       "steps": [
-        "Compressibility is the reciprocal of the bulk modulus: $k = \\frac{1}{B}$.",
-        "Given $B = 2 \\times 10^9$ N m$^{-2}$.",
-        "$k = \\frac{1}{2 \\times 10^9} = 0.5 \\times 10^{-9} = 5 \\times 10^{-10}$ m$^2$ N$^{-1}$ (or Pa$^{-1}$)."
+        "Compressibility is the reciprocal of bulk modulus: $k = \\frac{1}{B}$.",
+        "Given $B = 2 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$: $k = \\frac{1}{2 \\times 10^9} = 0.5 \\times 10^{-9}\\ \\mathrm{m}^2\\,\\mathrm{N}^{-1} = 5 \\times 10^{-10}\\ \\mathrm{m}^2\\,\\mathrm{N}^{-1}$ (or $\\mathrm{Pa}^{-1}$)."
       ],
-      "finalAnswer": "<p>$k = 5 \\times 10^{-10}$ m$^2$ N$^{-1}$ (or Pa$^{-1}$).</p>",
-      "boardTip": "Write one over two times ten to the power nine as five times ten to the power minus ten. Quote the unit, pascal inverse or square metre per newton.",
+      "finalAnswer": "<p>$k = 0.5 \\times 10^{-9}\\ \\mathrm{m}^2\\,\\mathrm{N}^{-1}$ ($= 5 \\times 10^{-10}\\ \\mathrm{Pa}^{-1}$).</p>",
+      "boardTip": "Write the reciprocal formula $k = 1/B$ clearly and include the unit $\\mathrm{m}^2\\,\\mathrm{N}^{-1}$ or $\\mathrm{Pa}^{-1}$.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "june",
-        "year": 2022,
-        "number": 5,
-        "part": "",
-        "page": 33,
+        "kind": "march",
+        "year": 2023,
+        "number": 17,
+        "part": "c",
+        "page": 6,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 5,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q11",
-      "marks": "2",
-      "examTags": [],
+      "id": "ch08-q018",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
       "topicIds": [
-        "ch08-t01"
+        "ch08-t02"
       ],
-      "question": "<p>Draw a typical stress-strain curve for a steel wire and identify on it (i) the proportional limit, (ii) the yield point and (iii) the fracture point.</p>",
+      "question": "<p>State Hooke's Law.</p>",
       "steps": [
-        "The proportional limit is the point up to which stress is directly proportional to strain; the curve is a straight line from the origin to this point.",
-        "The yield point is the point at which the strain begins to increase rapidly without a proportional increase in stress; beyond it the material deforms plastically.",
-        "The fracture point is the end of the curve, where the wire breaks."
+        "Hooke's law states that within the elastic limit, the stress developed in a body is directly proportional to the strain produced in it.",
+        "In equation form, $\\text{stress} \\propto \\text{strain}$, or $\\text{stress} = E \\times \\text{strain}$, where $E$ is the modulus of elasticity."
       ],
-      "finalAnswer": "<p>Proportional limit: end of the straight-line region. Yield point: start of rapid plastic strain. Fracture point: end of the curve where the wire breaks.</p>",
-      "boardTip": "Mark the points on the curve, not just name them. The straight-line region ends at the proportional limit; the curve then bends towards the yield point.",
+      "finalAnswer": "<p>Within the elastic limit, stress is directly proportional to strain ($\\text{stress} \\propto \\text{strain}$).</p>",
+      "boardTip": "Do not omit &ldquo;within the elastic limit&rdquo;; that condition is essential for the 1-mark statement.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 6,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 11,
         "part": "",
-        "page": 33,
+        "page": 34,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 6,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q07",
-      "marks": "2",
-      "examTags": [],
+      "id": "ch08-q019",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
       "topicIds": [
         "ch08-t03"
       ],
-      "question": "<p>Define the terms (i) tensile stress and (ii) longitudinal strain.</p>",
+      "question": "<p>Two wires of diameter $0.25\\ \\mathrm{cm}$, one made of steel and the other made of brass, are loaded as shown in the figure. The unloaded length of steel wire is $1.5\\ \\mathrm{m}$ and that of brass wire is $1\\ \\mathrm{m}$. Compute the elongations of steel and brass wire.</p>",
       "steps": [
-        "When a wire is stretched by a force $F$ along its length, the restoring force set up per unit area of cross-section is the tensile (or longitudinal) stress.",
-        "This force acts normal to the cross-section, so tensile stress $= F/A$; its SI unit is N m$^{-2}$ (pascal).",
-        "Longitudinal strain is the change in length per unit original length, $\\Delta L/L$.",
-        "It is a ratio of two lengths, so it has no unit and no dimensions."
+        "From the diagram, a $4\\ \\mathrm{kg}$ mass hangs below the steel wire and a $6\\ \\mathrm{kg}$ mass hangs below the brass wire. Thus the steel wire supports the combined load $m_s = 4 + 6 = 10\\ \\mathrm{kg}$, while the brass wire supports $m_b = 6\\ \\mathrm{kg}$.",
+        "Using standard NCERT values $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$, $Y_s = 2.0 \\times 10^{11}\\ \\mathrm{Pa}$, and $Y_b = 0.91 \\times 10^{11}\\ \\mathrm{Pa}$: $F_s = 10 \\times 9.8 = 98\\ \\mathrm{N}$ and $F_b = 6 \\times 9.8 = 58.8\\ \\mathrm{N}$.",
+        "Cross-sectional area of each wire ($d = 0.25\\ \\mathrm{cm} = 2.5 \\times 10^{-3}\\ \\mathrm{m}$, $r = 1.25 \\times 10^{-3}\\ \\mathrm{m}$): $A = \\pi r^2 = \\pi (1.25 \\times 10^{-3})^2 \\approx 4.909 \\times 10^{-6}\\ \\mathrm{m}^2$.",
+        "Elongation of steel wire: $\\Delta L_s = \\frac{F_s L_s}{A Y_s} = \\frac{98 \\times 1.5}{(4.909 \\times 10^{-6})(2.0 \\times 10^{11})} \\approx 1.50 \\times 10^{-4}\\ \\mathrm{m}$.",
+        "Elongation of brass wire: $\\Delta L_b = \\frac{F_b L_b}{A Y_b} = \\frac{58.8 \\times 1.0}{(4.909 \\times 10^{-6})(0.91 \\times 10^{11})} \\approx 1.32 \\times 10^{-4}\\ \\mathrm{m}$."
       ],
-      "finalAnswer": "<p>(i) Tensile stress $= F/A$, the force per unit area normal to the cross-section. (ii) Longitudinal strain $= \\Delta L/L$, the fractional change in length (dimensionless).</p>",
-      "boardTip": "Say “force per unit area of cross-section” for stress, and make clear that strain is a ratio of two lengths, so it has no unit.",
+      "finalAnswer": "<p>Using $Y_s = 2.0 \\times 10^{11}\\ \\mathrm{Pa}$, $Y_b = 0.91 \\times 10^{11}\\ \\mathrm{Pa}$, and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$:</p>$$\\Delta L_s \\approx 1.50 \\times 10^{-4}\\ \\mathrm{m}, \\qquad \\Delta L_b \\approx 1.32 \\times 10^{-4}\\ \\mathrm{m}$$",
+      "boardTip": "Notice that the upper steel wire carries both masses ($4 + 6 = 10\\ \\mathrm{kg}$), whereas the lower brass wire carries only the $6\\ \\mathrm{kg}$ mass. Convert diameter $0.25\\ \\mathrm{cm}$ to radius $1.25 \\times 10^{-3}\\ \\mathrm{m}$ carefully.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-say2022-q11-steel-brass.png",
+          "alt": "A 1.5 m steel wire carrying a 4 kg mass connected in series below to a 1 m brass wire carrying a 6 kg mass suspended from a rigid support.",
+          "caption": "Source: HSSLive (APT Kozhikode)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 12,
+        "part": "",
+        "page": 34,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q020",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Stress&ndash;strain curve of steel wire is shown below. From the plot, identify the following: (a) $A$, (b) $B$, (c) $E$, (d) $OO'$.</p>",
+      "steps": [
+        "In the stress&ndash;strain curve for a ductile metal wire from the origin $O$:",
+        "(a) $A$ marks the end of the linear Hookean segment $OA$: the <strong>proportional limit</strong>.",
+        "(b) $B$ marks the <strong>yield point</strong> (also called the <strong>elastic limit</strong> in the DHSE key), beyond which plastic deformation begins.",
+        "(c) $E$ is the terminal end of the curve after the peak $D$: the <strong>fracture point</strong> (breaking point).",
+        "(d) $OO'$ is the residual strain remaining when the wire is unloaded from $C$: the <strong>permanent set</strong> (residual strain)."
+      ],
+      "finalAnswer": "<p>(a) $A$: Proportional limit; (b) $B$: Yield point (elastic limit); (c) $E$: Fracture point (breaking point); (d) $OO'$: Permanent set (residual strain).</p>",
+      "boardTip": "Memorise the five standard labels along the curve: $A$ proportional limit, $B$ elastic/yield point, $D$ ultimate tensile strength, $E$ fracture point, and $OO'$ permanent set.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2022-q12-stress-strain.png",
+          "alt": "Stress-strain curve of a steel wire marking points A, B, C, D, E and residual strain OO'.",
+          "caption": "Source: HSSLive (DHSE March 2022)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2022,
+        "number": 12,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q021",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2021"
+      ],
+      "topicIds": [
+        "ch08-t04"
+      ],
+      "question": "<p>Define the terms: (i) tensile stress and (ii) longitudinal strain.</p>",
+      "steps": [
+        "(i) <strong>Tensile stress</strong>: When a cylinder or wire is stretched by two equal forces applied normal to its cross-sectional areas, the restoring force developed per unit cross-sectional area is called tensile stress: $\\text{tensile stress} = \\frac{F}{A}$ (SI unit: $\\mathrm{N}\\,\\mathrm{m}^{-2}$ or $\\mathrm{Pa}$).",
+        "(ii) <strong>Longitudinal strain</strong>: The ratio of the change in length $\\Delta L$ to the original length $L$ of the body under tensile or compressive stress is called longitudinal strain: $\\text{longitudinal strain} = \\frac{\\Delta L}{L}$ (dimensionless, no unit)."
+      ],
+      "finalAnswer": "<p>(i) <strong>Tensile stress</strong> $= \\frac{F}{A}$ (restoring force per unit normal cross-sectional area). (ii) <strong>Longitudinal strain</strong> $= \\frac{\\Delta L}{L}$ (change in length per unit original length, dimensionless).</p>",
+      "boardTip": "State both the formula and the physical meaning for each term, and note that strain is dimensionless with no unit.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
+        "kind": "improvement",
+        "year": 2021,
         "number": 7,
         "part": "",
         "page": 33,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 7,
-        "page": 33
       }
     },
     {
-      "id": "ch08-q02",
+      "id": "ch08-q022",
       "marks": "2",
       "examTags": [
-        "SAY 2023"
+        "Improvement 2021"
       ],
       "topicIds": [
         "ch08-t01"
       ],
       "question": "<p>Draw a typical stress&ndash;strain curve for a metal and mark the proportional limit.</p>",
       "steps": [
-        "Take stress along the vertical axis and strain along the horizontal axis, and start the curve at the origin O.",
-        "The first part OP is a straight line: here the stress is directly proportional to the strain, so the slope is the Young's modulus of the metal.",
-        "Beyond P the graph bends away from the straight line, so P is the proportional limit.",
-        "Mark P at the end of the linear portion and label the region OP as the region in which Hooke's law holds."
+        "Draw stress along the vertical axis and strain along the horizontal axis, starting from the origin $O$.",
+        "Draw the initial straight-line segment $OP$ (Hooke's law region) and label its end point $P$ as the <strong>proportional limit</strong>.",
+        "Continue the curve past the elastic limit $E$ and yield point $Y$ up to the ultimate tensile strength $U$ and down to the fracture point $F$."
       ],
-      "finalAnswer": "<p>A straight line from O up to the proportional limit P, then a curve that bends away; P is marked at the end of the linear part.</p>",
-      "boardTip": "The proportional limit is where the straight-line part ends, not the top of the curve. Draw the curve from the origin and label the point P clearly.",
-      "figures": [],
+      "finalAnswer": "<p>A typical metal stress&ndash;strain curve starting with a straight line $OP$ from the origin, with the proportional limit $P$ marked at the end of the linear segment.</p>",
+      "boardTip": "Make sure the proportional limit is marked clearly at the end of the straight-line portion $OP$, before the curve bends toward the yield point.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-q02-stress-strain.svg",
+          "alt": "Stress-strain curve with proportional limit P, elastic limit E, yield point Y, ultimate strength U and fracture point F marked.",
+          "caption": "Model answer: typical stress–strain curve with proportional limit P marked.",
+          "placement": "answer"
+        }
+      ],
       "source": {
         "chapter": 8,
-        "kind": "say",
-        "year": 2023,
+        "kind": "improvement",
+        "year": 2021,
         "number": 8,
         "part": "",
         "page": 34,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 8,
-        "page": 34
       }
     },
     {
-      "id": "ch08-q08",
-      "marks": "1",
-      "examTags": [],
+      "id": "ch08-q023",
+      "marks": "2",
+      "examTags": [
+        "March 2021"
+      ],
       "topicIds": [
-        "ch08-t08"
+        "ch08-t02"
       ],
-      "question": "<p>The reciprocal of bulk modulus is ______.</p>",
+      "question": "<p>State Hooke's Law.</p>",
       "steps": [
-        "Bulk modulus measures a body's resistance to a change of volume: $B = -\\frac{p}{\\Delta V/V}$, the minus sign being taken because the volume decreases as the pressure increases.",
-        "Its reciprocal is the compressibility $k = \\frac{1}{B} = -\\frac{\\Delta V/V}{p}$.",
-        "The SI unit of compressibility is m$^2$ N$^{-1}$ (Pa$^{-1}$), and a stiff material has a small compressibility."
+        "Hooke's law states that for small deformations (within the elastic limit), the stress developed in a body is directly proportional to the strain produced.",
+        "Mathematically, $\\text{stress} \\propto \\text{strain}$, i.e., $\\frac{\\text{stress}}{\\text{strain}} = \\text{constant}$ (modulus of elasticity)."
       ],
-      "finalAnswer": "<p>Compressibility, $k = 1/B$.</p>",
-      "boardTip": "Bulk modulus and compressibility are reciprocals: a large bulk modulus means a small compressibility, as for steel compared with air.",
+      "finalAnswer": "<p>For small deformations within the elastic limit, stress is directly proportional to strain ($\\frac{\\text{stress}}{\\text{strain}} = \\text{constant}$).</p>",
+      "boardTip": "Write both the verbal statement (including &ldquo;within the elastic limit&rdquo;) and the ratio $\\frac{\\text{stress}}{\\text{strain}} = \\text{constant}$ to secure both marks.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 9,
+        "kind": "march",
+        "year": 2021,
+        "number": 13,
         "part": "",
-        "page": 34,
+        "page": 4,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 9,
-        "page": 34
       }
     },
     {
-      "id": "ch08-q03",
-      "marks": "1+1",
+      "id": "ch08-q024",
+      "marks": "2",
       "examTags": [
-        "SAY 2022"
+        "March 2021"
       ],
       "topicIds": [
         "ch08-t01"
       ],
-      "question": "<p>The stress&ndash;strain graphs for two materials $A$ and $B$ are straight lines through the origin. For the same stress, the strain produced in $A$ is smaller than that produced in $B$.</p><p>(a) State the law which relates stress with strain.</p><p>(b) Which of the materials has the greater Young's modulus?</p>",
+      "question": "<p>A typical stress&ndash;strain curve for a metal is given below. What is denoted by the points $A$ and $B$?</p>",
       "steps": [
-        "(a) Within the elastic limit, the stress developed in a body is directly proportional to the strain produced: this is Hooke's law.",
-        "The straight-line stress&ndash;strain graph through the origin is exactly the statement of Hooke's law, so the constant slope is the modulus of elasticity.",
-        "(b) Young's modulus is the slope of the stress&ndash;strain graph: $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
-        "For the same stress, material $A$ has the smaller strain, so the ratio stress/strain, and hence $Y$, is larger for $A$.",
-        "Therefore material $A$ has the greater Young's modulus."
+        "Point $A$ is at the end of the linear straight-line region from the origin $O$, where Hooke's law ceases to hold: it denotes the <strong>proportional limit</strong> (proportionality limit).",
+        "Point $B$ lies just beyond $A$ where the curve bends and the body returns to its original dimensions on unloading up to this point: it denotes the <strong>elastic limit</strong> (or <strong>yield point</strong>)."
       ],
-      "finalAnswer": "<p>(a) Hooke's law: within the elastic limit, stress $\\propto$ strain. (b) Material $A$.</p>",
-      "boardTip": "State Hooke's law with its elastic-limit condition, then compare the slopes: the material that strains less for the same stress has the larger Young's modulus.",
-      "figures": [],
+      "finalAnswer": "<p>$A$: Proportionality limit (proportional limit); $B$: Elastic limit (or yield point).</p>",
+      "boardTip": "On the standard NCERT metal stress&ndash;strain figure, $A$ is the proportionality limit and $B$ is the elastic limit / yield point (1 mark each in the DHSE key).",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2021-q14-stress-strain.png",
+          "alt": "Typical stress-strain curve for a metal marking points A (proportional limit), B (elastic/yield point), C, D (ultimate tensile strength), E (fracture point), and permanent set.",
+          "caption": "Source: HSSLive (DHSE March 2021)",
+          "placement": "question"
+        }
+      ],
       "source": {
         "chapter": 8,
-        "kind": "say",
-        "year": 2022,
-        "number": 10,
+        "kind": "march",
+        "year": 2021,
+        "number": 14,
         "part": "",
-        "page": 34,
+        "page": 4,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 10,
-        "page": 34
       }
     },
     {
-      "id": "ch08-q04",
+      "id": "ch08-q025",
       "marks": "1",
-      "examTags": [],
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>For small deformations the stress and strain are proportional to each other. This is the statement of ________. (Pascal's law, Newton's law, Hooke's law, Stokes' law)</p>",
+      "steps": [
+        "The proportionality between stress and strain for small deformations within the elastic limit is an empirical relation discovered by Robert Hooke.",
+        "Pascal's law relates to static fluid pressure, Newton's laws govern motion/cooling/viscosity, and Stokes' law gives viscous drag on a sphere; hence the correct choice is <strong>Hooke's law</strong>."
+      ],
+      "finalAnswer": "<p>Hooke's law.</p>",
+      "boardTip": "Direct NCERT statement of Hooke's law: &ldquo;For small deformations the stress and strain are proportional to each other.&rdquo;",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "",
+        "page": 54,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q026",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>A steel wire has a radius of $10\\ \\mathrm{mm}$ and a length of $1\\ \\mathrm{m}$. A $100\\ \\mathrm{kN}$ force stretches it along its length. Calculate the stress and elongation on the wire. Young's modulus of steel is $2 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.</p>",
+      "steps": [
+        "Convert given values to SI units: $r = 10\\ \\mathrm{mm} = 10^{-2}\\ \\mathrm{m}$, $L = 1\\ \\mathrm{m}$, $F = 100\\ \\mathrm{kN} = 10^5\\ \\mathrm{N}$, $Y = 2 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.",
+        "Cross-sectional area: $A = \\pi r^2 = 3.1416 \\times (10^{-2})^2 = 3.1416 \\times 10^{-4}\\ \\mathrm{m}^2$.",
+        "Tensile stress: $\\sigma = \\frac{F}{A} = \\frac{10^5}{3.1416 \\times 10^{-4}} \\approx 3.18 \\times 10^8\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.",
+        "Elongation: $\\Delta L = \\frac{FL}{AY} = \\frac{\\sigma L}{Y} = \\frac{3.183 \\times 10^8 \\times 1}{2 \\times 10^{11}} \\approx 1.59 \\times 10^{-3}\\ \\mathrm{m} = 1.59\\ \\mathrm{mm}$."
+      ],
+      "finalAnswer": "<p>Stress $\\approx 3.18 \\times 10^8\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ ($\\mathrm{Pa}$); elongation $\\Delta L \\approx 1.59 \\times 10^{-3}\\ \\mathrm{m}$ ($1.59\\ \\mathrm{mm}$).</p>",
+      "boardTip": "Convert $10\\ \\mathrm{mm}$ to $10^{-2}\\ \\mathrm{m}$ and $100\\ \\mathrm{kN}$ to $10^5\\ \\mathrm{N}$ first; computing stress $= F/A$ first makes finding $\\Delta L = \\frac{\\text{stress} \\times L}{Y}$ much quicker.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q027",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>The Young's modulus of rubber is:</p><ul><li>(a) greater than that of steel.</li><li>(b) less than that of steel.</li><li>(c) equal to that of steel.</li></ul>",
+      "steps": [
+        "Young's modulus is $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "For the same applied stress, rubber stretches far more than steel (much larger strain), so $Y_{\\text{rubber}} < Y_{\\text{steel}}$."
+      ],
+      "finalAnswer": "<p>(b) less than that of steel.</p>",
+      "boardTip": "Steel is much more elastic than rubber, which means its Young's modulus is far greater than that of rubber.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q028",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch08-t07"
+      ],
+      "question": "<p>Beams of different cross-sectional shapes are shown in figure. Why is beam $B$ used in the construction of bridges?</p>",
+      "steps": [
+        "When a horizontal beam of length $L$, breadth $b$, and depth $d$ carries a central load $W$, the depression (sagging) is $\\delta = \\frac{W L^3}{4 b d^3 Y}$. To minimise sagging and prevent buckling, a large depth $d$ and large load-bearing surfaces at the top and bottom are needed.",
+        "In a beam under bending, the top and bottom layers experience maximum compressive and tensile stresses, whereas the middle neutral layer carries very little stress.",
+        "Beam $B$ (an <strong>I-section girder</strong>) concentrates material at the top and bottom flanges and uses a thin vertical web in the middle, giving high strength against bending/buckling with reduced weight and lower cost."
+      ],
+      "finalAnswer": "<p>Beam $B$ (I-section girder) provides a large load-bearing surface and high bending strength (reducing sagging and buckling) while reducing the beam's weight and cost.</p>",
+      "boardTip": "Mention both key ideas from the DHSE key: large load-bearing surface/depth (reduces bending and buckling) and reduced weight/material cost.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2020-q04-beams.png",
+          "alt": "Cross-sectional shapes of two beams: rectangular beam A and I-shaped girder beam B.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        },
+        {
+          "src": "assets/figures/ch08-kamil-buckling-girder.png",
+          "alt": "Beam bending diagrams showing (a) rectangular cross-section b x d, (b) buckling under load, and (c) I-section girder design.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "",
+        "page": 54,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q029",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>The stress&ndash;strain graphs of two materials $A$ and $B$ are shown below. (a) State the law which relates stress with strain.</p>",
+      "steps": [
+        "The straight-line portion from the origin in both graphs represents <strong>Hooke's law</strong>.",
+        "Hooke's law states that within the elastic limit, the stress developed in a body is directly proportional to the strain produced ($\\text{stress} \\propto \\text{strain}$)."
+      ],
+      "finalAnswer": "<p>Hooke's law: within the elastic limit, stress is directly proportional to strain.</p>",
+      "boardTip": "Always include &ldquo;within the elastic limit&rdquo; when stating Hooke's law.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2020-q05-ab-curves.png",
+          "alt": "Two separate stress-strain graphs for materials A and B, with A having a steeper initial slope and larger plastic region and B fracturing closer to its peak.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "a",
+        "page": 54,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q030",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>The stress&ndash;strain graphs of two materials $A$ and $B$ are shown below. (b) Which of the two materials has the greater Young's modulus?</p>",
+      "steps": [
+        "Young's modulus is given by the slope of the initial straight-line portion of the stress&ndash;strain graph: $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "Comparing the two graphs, the initial straight line of material $A$ is steeper than that of material $B$, so material $A$ has the greater Young's modulus."
+      ],
+      "finalAnswer": "<p>Material $A$ has the greater Young's modulus.</p>",
+      "boardTip": "Compare the angles made by the initial straight segments with the strain axis: a steeper slope means a higher Young's modulus.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2020-q05-ab-curves.png",
+          "alt": "Two separate stress-strain graphs for materials A and B, with A having a steeper initial slope and larger plastic region and B fracturing closer to its peak.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "b",
+        "page": 55,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q031",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>The stress&ndash;strain graphs of two materials $A$ and $B$ are shown below. (c) Which of the two materials is more ductile?</p>",
+      "steps": [
+        "Ductility is indicated by the extent of the plastic deformation region between the yield point (elastic limit) and the fracture point.",
+        "Material $A$ shows a much longer plastic curve beyond the yield point before fracturing, whereas material $B$ fractures shortly after its peak; hence material $A$ is more ductile."
+      ],
+      "finalAnswer": "<p>Material $A$ is more ductile.</p>",
+      "boardTip": "Look at the length of the curve beyond the proportional/yield point: a wide plastic region indicates a ductile material.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2020-q05-ab-curves.png",
+          "alt": "Two separate stress-strain graphs for materials A and B, with A having a steeper initial slope and larger plastic region and B fracturing closer to its peak.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "c",
+        "page": 55,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q032",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Figure shows the stress&ndash;strain curve for a material. What is the Young's modulus of the material?</p>",
+      "steps": [
+        "Young's modulus equals the slope of the linear stress&ndash;strain graph: $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "Reading a grid intersection from the graph: at $\\text{strain} = 0.002$, $\\text{stress} = 150 \\times 10^6\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ (similarly at $\\text{strain} = 0.003$, $\\text{stress} = 225 \\times 10^6\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$).",
+        "Substitute: $Y = \\frac{150 \\times 10^6}{0.002} = 7.5 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$."
+      ],
+      "finalAnswer": "$$Y = 7.5 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$$",
+      "boardTip": "Read the vertical axis multiplier ($10^6\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$) carefully and pick a point where the line crosses an exact grid intersection such as $(0.002,\\ 150)$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2019-q06-numeric-curve.png",
+          "alt": "Linear stress-strain graph with stress in 10^6 N/m^2 from 0 to 250 against strain from 0 to 0.004, passing through (0.002, 150).",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2019,
+        "number": 6,
+        "part": "a",
+        "page": 55,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q033",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Young's modulus of aluminium is $70 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ and that of copper is $120 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$. Same strain is to be produced on an aluminium wire and a copper wire of equal cross-section. Which wire requires more force?</p>",
+      "steps": [
+        "From Young's modulus, $Y = \\frac{\\text{stress}}{\\text{strain}} = \\frac{F/A}{\\text{strain}}$, so the required force is $F = Y \\cdot A \\cdot (\\text{strain})$.",
+        "Since both the cross-sectional area $A$ and the strain are the same for the two wires, $F \\propto Y$.",
+        "Because $Y_{\\text{Cu}} = 120 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2} > Y_{\\text{Al}} = 70 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$, the <strong>copper wire</strong> requires more force."
+      ],
+      "finalAnswer": "<p>Copper wire requires more force (since $F \\propto Y$ for equal $A$ and strain, and $Y_{\\text{Cu}} > Y_{\\text{Al}}$).</p>",
+      "boardTip": "Show $F = Y A \\times \\text{strain}$ so the proportionality $F \\propto Y$ is immediate for equal area and strain.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2019,
+        "number": 6,
+        "part": "b",
+        "page": 55,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q034",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>The stress required to double the length of a wire of Young's modulus $Y$ is _________.</p><ul><li>(a) $Y/2$</li><li>(b) $2Y$</li><li>(c) $Y$</li><li>(d) $4Y$</li></ul>",
+      "steps": [
+        "If the original length is $L$ and the wire's length is doubled to $2L$, the change in length is $\\Delta L = 2L - L = L$.",
+        "The longitudinal strain is $\\frac{\\Delta L}{L} = \\frac{L}{L} = 1$.",
+        "Since $\\text{stress} = Y \\times \\text{strain}$, the required stress is $Y \\times 1 = Y$ (assuming ideal Hookean behaviour)."
+      ],
+      "finalAnswer": "<p>(c) $Y$</p>",
+      "boardTip": "Doubling the length means $\\Delta L = L$ (not $2L$), so strain $= 1$ and stress $= Y$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 7,
+        "part": "",
+        "page": 55,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q035",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>A steel wire of length $1.5\\ \\mathrm{m}$ and diameter $25\\ \\mathrm{cm}$ [intended $0.25\\ \\mathrm{cm}$] is loaded with a force of $98\\ \\mathrm{N}$. The increase in the length of the wire is $1.5 \\times 10^{-4}\\ \\mathrm{m}$ [printed $1.5 \\times 10^4\\ \\mathrm{m}$ in source]. Calculate the tensile stress and the fractional change in length of the wire.</p>",
+      "steps": [
+        "Fractional change in length (longitudinal strain): using $\\Delta L = 1.5 \\times 10^{-4}\\ \\mathrm{m}$ and $L = 1.5\\ \\mathrm{m}$, $\\frac{\\Delta L}{L} = \\frac{1.5 \\times 10^{-4}}{1.5} = 10^{-4}$. (Aneesh G omits the minus sign in $10^{-4}\\ \\mathrm{m}$.)",
+        "For tensile stress $\\sigma = \\frac{F}{A} = \\frac{F}{\\pi r^2}$ with $F = 98\\ \\mathrm{N}$: using the literally printed diameter $d = 25\\ \\mathrm{cm}$ ($r = 0.125\\ \\mathrm{m}$), $A = \\pi (0.125)^2 = 4.909 \\times 10^{-2}\\ \\mathrm{m}^2$, giving $\\sigma = \\frac{98}{4.909 \\times 10^{-2}} \\approx 2.00 \\times 10^3\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.",
+        "Using the standard NCERT wire diameter $d = 0.25\\ \\mathrm{cm}$ ($r = 1.25 \\times 10^{-3}\\ \\mathrm{m}$, which matches the compiler solutions' value): $A = \\pi (1.25 \\times 10^{-3})^2 = 4.909 \\times 10^{-6}\\ \\mathrm{m}^2$, giving $\\sigma = \\frac{98}{4.909 \\times 10^{-6}} \\approx 2.00 \\times 10^7\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ ($1.99 \\times 10^7\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ with $\\pi = 3.14$)."
+      ],
+      "finalAnswer": "<p>Fractional change in length $= 10^{-4}$; tensile stress $= 2.00 \\times 10^3\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ for the printed $d = 25\\ \\mathrm{cm}$ (or $1.99 \\times 10^7\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ for the intended $d = 0.25\\ \\mathrm{cm}$).</p>",
+      "boardTip": "Note the source misprints ($10^4\\ \\mathrm{m}$ for $10^{-4}\\ \\mathrm{m}$, and $25\\ \\mathrm{cm}$ for $0.25\\ \\mathrm{cm}$): always substitute the exact radius in metres into $\\sigma = F / (\\pi r^2)$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 8,
+        "part": "",
+        "page": 55,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q036",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>A typical stress&ndash;strain graph of a metallic wire is shown below. (a) Write the name of the point $B$ labelled in the graph.</p>",
+      "steps": [
+        "On this standard NCERT stress&ndash;strain curve, $A$ is the proportional limit at the top of the straight line.",
+        "Point $B$ lies at the end of the elastic region where plastic yielding begins; it is the <strong>yield point</strong> (also known as the <strong>elastic limit</strong>)."
+      ],
+      "finalAnswer": "<p>Yield point (or elastic limit).</p>",
+      "boardTip": "The DHSE March 2018 key awards full 1 mark for either &ldquo;Yield point&rdquo; or &ldquo;Elastic limit&rdquo;.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2018-q09-metal-wire.png",
+          "alt": "Stress-strain curve marking points A, B, C, D, E and permanent set up to 30% strain.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2018,
+        "number": 9,
+        "part": "a",
+        "page": 55,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q037",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>A typical stress&ndash;strain graph of a metallic wire is shown below. (b) For materials like copper, the points $D$ and $E$ are _________ (close/far apart).</p>",
+      "steps": [
+        "Point $D$ is the ultimate tensile strength and point $E$ is the fracture point.",
+        "Copper is a ductile metal that undergoes substantial plastic necking after reaching its ultimate tensile strength before breaking, so $D$ and $E$ are <strong>far apart</strong>."
+      ],
+      "finalAnswer": "<p>Far apart.</p>",
+      "boardTip": "Ductile metals (like copper and mild steel) have points $D$ and $E$ far apart; brittle materials (like glass and cast iron) have $D$ and $E$ close together.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2018-q09-metal-wire.png",
+          "alt": "Stress-strain curve marking points A, B, C, D, E and permanent set up to 30% strain.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2018,
+        "number": 9,
+        "part": "b",
+        "page": 55,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q038",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>The stress&ndash;strain curves of two bodies $A$ and $B$ are given in the figure. Which of the materials has greater Young's modulus? Which of the two materials is preferable to be used as a rope in a crane? Substantiate your answers.</p>",
+      "steps": [
+        "Young's modulus equals the slope of the initial linear portion of the stress&ndash;strain graph. Curve $A$ has a noticeably steeper linear slope than curve $B$, so <strong>material $A$</strong> has the greater Young's modulus.",
+        "For a crane rope, the material must withstand large loads (high ultimate tensile strength) with minimal stretching (high Young's modulus) and without sudden brittle failure.",
+        "Because $A$ has both a higher ultimate tensile stress peak and a higher Young's modulus than $B$, <strong>material $A$</strong> is preferable for a crane rope."
+      ],
+      "finalAnswer": "<p><strong>Material $A$</strong> has the greater Young's modulus (steeper linear slope) and is preferable for a crane rope because it has a higher ultimate tensile strength and resists stretching better.</p>",
+      "boardTip": "Answer both questions explicitly and substantiate each: steeper initial slope $\\rightarrow$ greater $Y$; higher ultimate stress peak $\\rightarrow$ safer crane rope.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2017-q10-ab-ductile.png",
+          "alt": "Two stress-strain plots A (steeper slope and higher ultimate stress) and B (shallower slope and lower peak).",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 10,
+        "part": "",
+        "page": 55,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q039",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch08-t06"
+      ],
+      "question": "<p>A metal cube of side $10\\ \\mathrm{cm}$ is subjected to a shear stress $10^4\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$. Calculate the rigidity modulus, if the top of the cube is displaced by $0.05\\ \\mathrm{cm}$ with respect to its bottom.</p>",
+      "steps": [
+        "Given side length $L = 10\\ \\mathrm{cm} = 0.10\\ \\mathrm{m}$, lateral displacement $\\Delta x = 0.05\\ \\mathrm{cm} = 5 \\times 10^{-4}\\ \\mathrm{m}$, and shear stress $= 10^4\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.",
+        "Shear strain is $\\theta = \\frac{\\Delta x}{L} = \\frac{0.05\\ \\mathrm{cm}}{10\\ \\mathrm{cm}} = 0.005 = 5 \\times 10^{-3}$.",
+        "Rigidity (shear) modulus: $G = \\frac{\\text{shear stress}}{\\text{shear strain}} = \\frac{10^4}{5 \\times 10^{-3}} = 2 \\times 10^6\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ ($= 0.2 \\times 10^7\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$)."
+      ],
+      "finalAnswer": "$$G = 2 \\times 10^6\\ \\mathrm{N}\\,\\mathrm{m}^{-2}\\ (\\mathrm{Pa})$$",
+      "boardTip": "Since shear strain $\\Delta x / L$ is a ratio of two lengths, both $\\Delta x$ and $L$ can be kept in centimetres to simplify $0.05 / 10 = 0.005$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2017,
+        "number": 11,
+        "part": "",
+        "page": 56,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q040",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch08-t06"
+      ],
+      "question": "<p>The ratio of shear stress to shear strain is _________.</p><ul><li>(i) Poisson's ratio</li><li>(ii) Young's modulus</li><li>(iii) Bulk modulus</li><li>(iv) Rigidity modulus</li></ul>",
+      "steps": [
+        "When a tangential force produces a shearing deformation without changing volume, the elastic modulus is the ratio of shearing stress to shearing strain.",
+        "This ratio is called the shear modulus or <strong>rigidity modulus</strong> ($G$ or $\\eta$)."
+      ],
+      "finalAnswer": "<p>(iv) Rigidity modulus.</p>",
+      "boardTip": "Remember that &ldquo;shear modulus&rdquo; and &ldquo;rigidity modulus&rdquo; are two names for the same quantity $G = \\frac{\\text{shear stress}}{\\text{shear strain}}$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 12,
+        "part": "a",
+        "page": 56,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q041",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
       "topicIds": [
         "ch08-t02"
       ],
       "question": "<p>State Hooke's law.</p>",
       "steps": [
-        "Hooke's law states that, within the elastic limit, the stress developed in a body is directly proportional to the strain produced.",
-        "In symbols, stress $\\propto$ strain, or stress $= E \\times$ strain, where $E$ is the modulus of elasticity.",
-        "The law is valid only up to the proportional limit."
+        "Hooke's law states that within the elastic limit, the stress produced in a body is directly proportional to the strain.",
+        "In mathematical form, $\\text{stress} \\propto \\text{strain}$, or $\\text{stress} = E \\times \\text{strain}$."
       ],
-      "finalAnswer": "<p>Within the elastic limit, stress $\\propto$ strain (stress $= E\\times$ strain).</p>",
-      "boardTip": "The phrase “within the elastic limit” is part of the law, not decoration. Without it the statement is incomplete and can lose the mark.",
+      "finalAnswer": "<p>Within the elastic limit, stress is directly proportional to strain ($\\text{stress} \\propto \\text{strain}$).</p>",
+      "boardTip": "Keep the phrase &ldquo;within the elastic limit&rdquo; in every Hooke's law answer.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 11,
-        "part": "",
-        "page": 34,
-        "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 11,
-        "page": 34
+        "kind": "improvement",
+        "year": 2016,
+        "number": 12,
+        "part": "b",
+        "page": 56,
+        "keyStatus": "authored"
       }
     },
     {
-      "id": "ch08-q12",
-      "marks": "3",
-      "examTags": [],
+      "id": "ch08-q042",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>The stress&ndash;strain graph for wires of two materials $A$ and $B$ are given below. (a) Which material is more ductile?</p>",
+      "steps": [
+        "A ductile material undergoes a large plastic deformation between its yield point and fracture point.",
+        "On the graph, curve $A$ extends across a much wider strain range beyond the elastic region before breaking, whereas $B$ breaks soon after yielding; thus <strong>material $A$</strong> is more ductile."
+      ],
+      "finalAnswer": "<p>Material $A$ is more ductile.</p>",
+      "boardTip": "Compare the plastic strain span on the horizontal axis: the curve that stretches farther before breaking is more ductile.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2016-q13-ab-overlay.png",
+          "alt": "Overlaid stress-strain curves for wires A and B, where A reaches higher stress and larger strain before fracture than B.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2016,
+        "number": 13,
+        "part": "a",
+        "page": 56,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q043",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch08-t04"
+      ],
+      "question": "<p>When spring balances are continuously used for a long time, they show wrong readings. Explain why.</p>",
+      "steps": [
+        "Repeated stretching and relaxation over a long period subjects the spring inside the balance to continuous alternating strains.",
+        "This causes <strong>elastic fatigue</strong>&mdash;a temporary loss of elastic strength of the material&mdash;so the spring develops a slight permanent deformation or reduced restoring force and gives incorrect readings."
+      ],
+      "finalAnswer": "<p>Due to <strong>elastic fatigue</strong> from repeated alternating strains, the spring loses part of its elastic strength and fails to return completely to its zero position, causing wrong readings.</p>",
+      "boardTip": "Use the exact term &ldquo;elastic fatigue&rdquo; and explain that repeated alternating stress/strain reduces the spring's elastic strength.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2016,
+        "number": 13,
+        "part": "b",
+        "page": 56,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q044",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
       "topicIds": [
         "ch08-t03"
       ],
-      "question": "<p>A steel wire of unloaded length $1.5$ m hangs from a rigid support. A $4.0$ kg load is attached to its lower end, and a brass wire of unloaded length $1.0$ m hangs from this load with a further $6.0$ kg load at its lower end. Both wires have diameter $0.25$ cm. Compute the elongations of the steel and the brass wires.</p><p>Take $Y_s = 2.0 \\times 10^{11}$ Pa, $Y_b = 0.91 \\times 10^{11}$ Pa and $g = 9.8\\ \\text{m s}^{-2}$.</p>",
+      "question": "<p>Young's moduli of three materials are given in the table below.</p><table class=\"data-table\"><thead><tr><th>Substance</th><th>Young's Modulus ($\\mathrm{N}\\,\\mathrm{m}^{-2}$)</th></tr></thead><tbody><tr><td>$X$</td><td>$70 \\times 10^9$</td></tr><tr><td>$Y$</td><td>$120 \\times 10^9$</td></tr><tr><td>$Z$</td><td>$200 \\times 10^9$</td></tr></tbody></table><p>(a) What do you mean by Young's modulus? Write a mathematical expression for it.</p>",
       "steps": [
-        "The cross-sectional area of each wire is $A = \\frac{\\pi d^2}{4} = \\frac{\\pi(0.0025)^2}{4} = 4.91 \\times 10^{-6}\\ \\text{m}^2$.",
-        "The steel wire carries both loads: $F_s = (4.0 + 6.0) \\times 9.8 = 98$ N. The brass wire carries only the lower load: $F_b = 6.0 \\times 9.8 = 58.8$ N.",
-        "For steel: $\\Delta L_s = \\frac{F_s L_s}{A Y_s} = \\frac{98 \\times 1.5}{(4.91 \\times 10^{-6})(2.0 \\times 10^{11})} \\approx 1.50 \\times 10^{-4}$ m.",
-        "For brass: $\\Delta L_b = \\frac{F_b L_b}{A Y_b} = \\frac{58.8 \\times 1.0}{(4.91 \\times 10^{-6})(0.91 \\times 10^{11})} \\approx 1.32 \\times 10^{-4}$ m."
+        "Within the elastic limit, <strong>Young's modulus</strong> is defined as the ratio of longitudinal (tensile) stress to longitudinal strain.",
+        "If a wire of length $L$ and cross-sectional area $A$ stretches by $\\Delta L$ under a normal force $F$, then $\\text{longitudinal stress} = \\frac{F}{A}$ and $\\text{longitudinal strain} = \\frac{\\Delta L}{L}$.",
+        "Hence $Y = \\frac{F/A}{\\Delta L/L} = \\frac{FL}{A\\,\\Delta L}$."
       ],
-      "finalAnswer": "<p>$$\\Delta L_s \\approx 1.5 \\times 10^{-4}\\ \\text{m}, \\qquad \\Delta L_b \\approx 1.3 \\times 10^{-4}\\ \\text{m}$$</p>",
-      "boardTip": "The steel wire carries both loads, while the brass wire carries only the lower load. Convert the diameter to metres before finding the area.",
+      "finalAnswer": "<p>Young's modulus is the ratio of longitudinal stress to longitudinal strain within the elastic limit:</p>$$Y = \\frac{FL}{A\\,\\Delta L}$$",
+      "boardTip": "Define the ratio in words for the first mark, and write $Y = \\frac{FL}{A\\,\\Delta L}$ defining $F, L, A, \\Delta L$ for the second mark.",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 12,
-        "part": "",
-        "page": 34,
-        "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 8,
-        "question": 12,
-        "page": 34
+        "kind": "improvement",
+        "year": 2015,
+        "number": 14,
+        "part": "a",
+        "page": 56,
+        "keyStatus": "authored"
       }
     },
     {
-      "id": "ch08-q13",
-      "marks": "2",
-      "examTags": [],
+      "id": "ch08-q045",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
       "topicIds": [
-        "ch08-t02"
+        "ch08-t03"
       ],
-      "question": "<p>What is denoted by the points A and B on a stress-strain curve?</p>",
+      "question": "<p>Young's moduli of three materials are given in the table below.</p><table class=\"data-table\"><thead><tr><th>Substance</th><th>Young's Modulus ($\\mathrm{N}\\,\\mathrm{m}^{-2}$)</th></tr></thead><tbody><tr><td>$X$</td><td>$70 \\times 10^9$</td></tr><tr><td>$Y$</td><td>$120 \\times 10^9$</td></tr><tr><td>$Z$</td><td>$200 \\times 10^9$</td></tr></tbody></table><p>(b) Select the material from the table, which shows more elasticity.</p>",
       "steps": [
-        "Point A, at the end of the straight-line region, is the proportional limit: up to this point stress is proportional to strain (Hooke's law holds).",
-        "Point B is the yield point: beyond it the strain increases rapidly for little increase in stress, and the material shows plastic deformation."
+        "A material with a larger Young's modulus undergoes smaller strain for a given stress and therefore shows greater elasticity.",
+        "Comparing the table values, substance $Z$ has the highest Young's modulus ($200 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$), so $Z$ is the most elastic."
       ],
-      "finalAnswer": "<p>A: proportional limit; B: yield point.</p>",
-      "boardTip": "Link A to Hooke's law and B to plastic deformation. A one-line definition for each is enough.",
+      "finalAnswer": "<p>Substance $Z$ (highest Young's modulus, $200 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$).</p>",
+      "boardTip": "Larger Young's modulus means greater elasticity (for example, $200 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ corresponds to steel, compared with $70 \\times 10^9$ for aluminium and $120 \\times 10^9$ for copper).",
       "figures": [],
       "source": {
         "chapter": 8,
-        "kind": "curated",
-        "year": 0,
-        "number": 13,
-        "part": "",
-        "page": 34,
-        "keyStatus": "key"
-      },
-      "legacy": {
+        "kind": "improvement",
+        "year": 2015,
+        "number": 14,
+        "part": "b",
+        "page": 56,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q046",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>A rubber band can be pulled to several times its original length. (a) Draw the stress&ndash;strain graph of a rubber band.</p>",
+      "steps": [
+        "A rubber band is an elastomer, so it does not obey Hooke's law and its stress&ndash;strain graph is non-linear from the origin with no plastic region.",
+        "Following the standard NCERT convention (plotting stress on the horizontal axis and strain on the vertical axis, as shown), the curve is concave-upward: it starts with a gentle slope at small stresses and rises more steeply in strain at larger stresses (whereas with stress plotted vertically, the curve bends upward more steeply as rubber stiffens)."
+      ],
+      "finalAnswer": "<p>A smooth non-linear curve starting from the origin showing large elastic strain without a yield or plastic region.</p>",
+      "boardTip": "Keep the curve non-linear from the origin with no straight Hookean segment and no plastic plateau; label both axes clearly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-hspta-q18a-rubber-ans.png",
+          "alt": "Upward-curving non-linear strain-stress graph for a rubber band showing large elastic strain without a plastic region.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
         "chapter": 8,
-        "question": 13,
-        "page": 34
+        "kind": "march",
+        "year": 2015,
+        "number": 15,
+        "part": "a",
+        "page": 56,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q047",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch08-t07"
+      ],
+      "question": "<p>Rope of cranes is made of a number of thin wires braided together. Why?</p>",
+      "steps": [
+        "Braiding a large number of thin wires together instead of using a single solid thick rod greatly increases the rope's flexibility so it can bend smoothly over pulleys.",
+        "At the same time, the large combined cross-sectional area $A$ keeps tensile stress $\\sigma = F/A$ well below the elastic limit, and if one strand frays it does not cause sudden complete failure."
+      ],
+      "finalAnswer": "<p>Braiding thin wires together increases flexibility (making the rope easy to wind over pulleys) while keeping the combined cross-sectional area large enough to reduce stress and prevent breaking.</p>",
+      "boardTip": "Give both reasons &mdash; increased flexibility and reduced stress from larger combined area &mdash; in one crisp sentence.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2015,
+        "number": 15,
+        "part": "b",
+        "page": 56,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q048",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch08-t04"
+      ],
+      "question": "<p>A rigid body is a body with a perfectly unchanging shape under the influence of an external force. (a) What do you mean by the centre of mass of a rigid body?</p>",
+      "steps": [
+        "For any system of particles or extended rigid body, there is a unique point whose translational motion represents the overall motion of the body when all external forces act as if concentrated there.",
+        "The <strong>centre of mass</strong> of a rigid body is the point where the entire mass of the body can be supposed to be concentrated for describing its translational motion."
+      ],
+      "finalAnswer": "<p>The <strong>centre of mass</strong> of a rigid body is the point at which the whole mass of the body is assumed to be concentrated when describing its translational motion under external forces.</p>",
+      "boardTip": "State clearly that the whole mass of the body is supposed to be concentrated at that point for translational motion.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "a",
+        "page": 56,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q049",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch08-t07"
+      ],
+      "question": "<p>A rigid beam of length $L$, breadth $b$ and depth $d$ is supported near its ends as shown in the figure. A load $W$ is suspended at its centre of mass. Write the expression for the amount of sagging.</p>",
+      "steps": [
+        "When a rectangular bar of length $L$, breadth $b$, depth $d$, and Young's modulus $Y$ is supported at both ends and loaded with weight $W$ at its centre, it bends downward by a depression $\\delta$.",
+        "The standard elasticity expression for central sagging is $\\delta = \\frac{W L^3}{4 b d^3 Y}$."
+      ],
+      "finalAnswer": "<p>Amount of sagging:</p>$$\\delta = \\frac{W L^3}{4 b d^3 Y}$$",
+      "boardTip": "Notice the cubic dependence on depth ($d^3$) in the denominator: increasing depth $d$ cuts sagging far more effectively than increasing breadth $b$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2015-q16b-beam-sag.png",
+          "alt": "Rigid horizontal beam supported near both ends with a central load W causing downward sagging.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2015,
+        "number": 16,
+        "part": "b",
+        "page": 57,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q050",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>When a force is applied to a spring, it gets extended by an amount $\\Delta x$ as shown. (a) Name the law relating stress and strain.</p>",
+      "steps": [
+        "For small elastic deformations, the restoring force (or stress) developed in the spring is directly proportional to its extension (or strain).",
+        "This relation is known as <strong>Hooke's law</strong>."
+      ],
+      "finalAnswer": "<p>Hooke's law.</p>",
+      "boardTip": "A 1-mark &ldquo;Name the law&rdquo; prompt only requires naming Hooke's law clearly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2014-q17-spring-load.png",
+          "alt": "Unloaded spring of length l beside the same spring extended by Δx when loaded with mass m (weight mg).",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 17,
+        "part": "a",
+        "page": 57,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q051",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Calculate the stress developed in a metal wire when it is strained by $30\\%$. Given Young's modulus of material is $200\\ \\mathrm{GPa}$.</p>",
+      "steps": [
+        "Convert percentage strain and gigapascal modulus to standard values: $\\text{strain} = 30\\% = \\frac{30}{100} = 0.30$, and $Y = 200\\ \\mathrm{GPa} = 200 \\times 10^9\\ \\mathrm{Pa} = 2 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.",
+        "Using $Y = \\frac{\\text{stress}}{\\text{strain}}$, we have $\\text{stress} = Y \\times \\text{strain}$.",
+        "Substitute: $\\text{stress} = (2 \\times 10^{11}) \\times 0.30 = 6 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ ($= 60\\ \\mathrm{GPa}$)."
+      ],
+      "finalAnswer": "$$\\text{Stress} = 6 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}\\ (60\\ \\mathrm{GPa})$$",
+      "boardTip": "Remember $1\\ \\mathrm{GPa} = 10^9\\ \\mathrm{Pa}$ and convert $30\\%$ to $0.30$ before multiplying by $Y$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 17,
+        "part": "b",
+        "page": 57,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q052",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Which is more elastic, steel or rubber? Why?</p>",
+      "steps": [
+        "<strong>Steel</strong> is more elastic than rubber.",
+        "Young's modulus is $Y = \\frac{\\text{stress}}{\\text{strain}}$. When the same tensile stress is applied to identical wires of steel and rubber, the strain produced in steel is far smaller than that in rubber (equivalently, steel requires a much larger stress to produce the same strain).",
+        "Thus $Y_{\\text{steel}} \\gg Y_{\\text{rubber}}$, proving steel is more elastic."
+      ],
+      "finalAnswer": "<p><strong>Steel</strong> is more elastic because for a given stress, the strain produced in steel is much smaller than in rubber ($Y_{\\text{steel}} > Y_{\\text{rubber}}$).</p>",
+      "boardTip": "Define $Y = \\text{stress}/\\text{strain}$ first, then compare strains at equal stress to earn both marks cleanly.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 17,
+        "part": "c",
+        "page": 57,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q053",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>The graph below shows how the force applied to a metal wire is related to the extension of the wire. (a) Write the letter that corresponds to: (i) Elastic limit, (ii) Fracture point.</p>",
+      "steps": [
+        "On the force&ndash;extension curve, $A$ is the end of the straight-line Hookean segment (proportional limit), and $B$ just above $A$ marks the <strong>elastic limit</strong> where permanent plastic deformation begins.",
+        "Point $C$ is the maximum load (ultimate tensile force), $D$ lies in the necking region, and $E$ at the end of the curve is the <strong>fracture point</strong> where the wire snaps."
+      ],
+      "finalAnswer": "<p>(i) Elastic limit: $B$; (ii) Fracture point: $E$.</p>",
+      "boardTip": "Distinguish $A$ (proportional limit at the end of the straight line) from $B$ (elastic limit where the curve bends appreciably), and take $E$ as the final point of fracture.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2014-q18-force-ext.png",
+          "alt": "Force (N) versus extension (mm) grid plot for a metal wire with points A, B, C, D, and E marked.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2014,
+        "number": 18,
+        "part": "a",
+        "page": 57,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q054",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>The graph below shows how the force applied to a metal wire is related to the extension of the wire. (b) The wire has an unstretched length of $2.40\\ \\mathrm{m}$ and an area of cross-section of $3.90 \\times 10^{-7}\\ \\mathrm{m}^2$. Determine the Young's modulus $Y$ of the material.</p>",
+      "steps": [
+        "Read a point on the initial linear segment $OA$ of the force&ndash;extension graph: at extension $\\Delta L = 5.0\\ \\mathrm{mm} = 5.0 \\times 10^{-3}\\ \\mathrm{m}$ (point $A$), the applied force is $F = 90\\ \\mathrm{N}$ (each small vertical division is $5\\ \\mathrm{N}$ and each horizontal division is $1\\ \\mathrm{mm}$).",
+        "Thus the slope of the linear region is $\\frac{F}{\\Delta L} = \\frac{90\\ \\mathrm{N}}{5.0 \\times 10^{-3}\\ \\mathrm{m}} = 1.80 \\times 10^4\\ \\mathrm{N}\\,\\mathrm{m}^{-1}$.",
+        "Using $Y = \\frac{F L}{A\\,\\Delta L}$ with $L = 2.40\\ \\mathrm{m}$ and $A = 3.90 \\times 10^{-7}\\ \\mathrm{m}^2$:",
+        "$Y = \\frac{(1.80 \\times 10^4) \\times 2.40}{3.90 \\times 10^{-7}} = \\frac{4.32 \\times 10^4}{3.90 \\times 10^{-7}} \\approx 1.11 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$."
+      ],
+      "finalAnswer": "$$Y \\approx 1.11 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}\\ (\\mathrm{Pa})$$",
+      "boardTip": "Read the grid subdivisions carefully: 4 squares per $20\\ \\mathrm{N}$ gives $5\\ \\mathrm{N}$ per vertical square, and 5 squares per $5\\ \\mathrm{mm}$ gives $1\\ \\mathrm{mm}$ per horizontal square.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2014-q18-force-ext.png",
+          "alt": "Force (N) versus extension (mm) grid plot for a metal wire with points A, B, C, D, and E marked.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2014,
+        "number": 18,
+        "part": "b",
+        "page": 57,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q055",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>Stress&ndash;strain graph of two materials is shown below. (a) State the law which relates stress with strain.</p>",
+      "steps": [
+        "The initial straight-line relation between stress and strain is given by <strong>Hooke's law</strong>.",
+        "Hooke's law states that within the elastic limit, the stress developed in a body is directly proportional to the strain produced ($\\text{stress} \\propto \\text{strain}$)."
+      ],
+      "finalAnswer": "<p>Hooke's law: within the elastic limit, stress is directly proportional to strain.</p>",
+      "boardTip": "Include &ldquo;within the elastic limit&rdquo; to make the statement complete.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2013-q19-ab-slope.png",
+          "alt": "Stress-strain graph showing curves A (steeper linear slope and higher peak) and B (shallower slope with a longer plastic tail).",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 19,
+        "part": "a",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q056",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Stress&ndash;strain graph of two materials is shown below. (b) Which material is more ductile ($A$ or $B$)?</p>",
+      "steps": [
+        "Ductility is measured by the size of the plastic deformation region extending from the yield/ultimate point to the fracture point.",
+        "In the given plot, curve $B$ stretches across a noticeably longer plastic tail before ending at fracture, whereas curve $A$ stops sooner after its peak; therefore <strong>material $B$</strong> is more ductile."
+      ],
+      "finalAnswer": "<p>Material $B$ is more ductile (larger plastic deformation range before fracture).</p>",
+      "boardTip": "Do not assume $A$ is always more ductile across different exam diagrams&mdash;always inspect which curve extends farther plastically after its yield/peak point.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2013-q19-ab-slope.png",
+          "alt": "Stress-strain graph showing curves A (steeper linear slope and higher peak) and B (shallower slope with a longer plastic tail).",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 19,
+        "part": "b",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q057",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Stress&ndash;strain graph of two materials is shown below. (c) Which material is preferred for making springs ($A$ or $B$)? Why?</p>",
+      "steps": [
+        "A good spring material must have a high Young's modulus (large restoring force for small strain) and a high elastic limit so it can sustain large stresses without permanent deformation.",
+        "Curve $A$ has a steeper linear slope (greater Young's modulus) and a higher yield/ultimate stress than $B$, so <strong>material $A$</strong> is preferred for making springs."
+      ],
+      "finalAnswer": "<p>Material $A$, because it has a higher Young's modulus (steeper slope) and higher elastic strength, so it can bear larger stress without permanent deformation.</p>",
+      "boardTip": "Link springs to high Young's modulus and high elastic limit: steeper initial slope and higher peak both point to material $A$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2013-q19-ab-slope.png",
+          "alt": "Stress-strain graph showing curves A (steeper linear slope and higher peak) and B (shallower slope with a longer plastic tail).",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 19,
+        "part": "c",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q058",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>Hooke's law states that $\\text{stress} \\propto \\text{strain}$. (a) What is the necessary condition for the above law to be valid?</p>",
+      "steps": [
+        "Hooke's law is an empirical relation valid only for small deformations.",
+        "Specifically, the applied stress must not exceed the <strong>proportional limit</strong> (or within the <strong>elastic limit</strong> for small strains)."
+      ],
+      "finalAnswer": "<p>The law is valid only for small deformations within the elastic limit (strictly up to the proportional limit).</p>",
+      "boardTip": "Both &ldquo;small deformations&rdquo; and &ldquo;within the elastic limit&rdquo; (or &ldquo;up to the proportional limit&rdquo;) should appear in your answer.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2013,
+        "number": 20,
+        "part": "a",
+        "page": 58,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q059",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>Hooke's law states that $\\text{stress} \\propto \\text{strain}$. (b) Explain with the help of a graph, the relation between stress and strain for a given solid material under increasing tensile stress.</p>",
+      "steps": [
+        "Plot tensile stress on the vertical axis and longitudinal strain on the horizontal axis from origin $O$ to fracture point $F$:",
+        "1. <strong>Region $OP$ (proportional limit):</strong> The graph is a straight line; stress is proportional to strain (Hooke's law holds) and the body is completely elastic.",
+        "2. <strong>Region $PE$ (elastic limit / yield point $Y$):</strong> Stress is no longer proportional to strain, yet the body still returns to its original length upon unloading up to $E$. Beyond $Y$, strain increases rapidly with little extra stress (plastic deformation begins).",
+        "3. <strong>Region $YU$ to $F$ (ultimate tensile strength &amp; fracture):</strong> Stress reaches a maximum at $U$ (ultimate tensile strength). Beyond $U$, necking occurs and the specimen breaks at fracture point $F$."
+      ],
+      "finalAnswer": "<p>Under increasing tensile stress, the curve rises linearly to proportional limit $P$, bends to elastic limit $E$ and yield point $Y$, reaches ultimate tensile strength $U$, and ends at fracture point $F$.</p>",
+      "boardTip": "Sketch the curve cleanly with labelled landmarks $P, E, Y, U, F$ and write one crisp line describing each region.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-q02-stress-strain.svg",
+          "alt": "Stress-strain curve with proportional limit P, elastic limit E, yield point Y, ultimate strength U and fracture point F marked.",
+          "caption": "Model answer: stress–strain curve showing Hookean region OP, elastic limit E, yield point Y, ultimate strength U, and fracture point F.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2013,
+        "number": 20,
+        "part": "b",
+        "page": 58,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q060",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>When a wire is stretched with a very large force it breaks. (a) Represent the variation of extension with load on a graph.</p>",
+      "steps": [
+        "Since $\\text{stress} = \\frac{\\text{load}}{A}$ and $\\text{strain} = \\frac{\\text{extension}}{L}$, plotting load ($F$) against extension ($\\Delta L$) has the same characteristic shape as the stress&ndash;strain curve.",
+        "Draw load (or stress) along the vertical axis and extension (or strain) along the horizontal axis: a straight line from $O$ to proportional limit $P$, curving past elastic limit $E$ and yield point $Y$ to peak load $U$ and down to breaking point $F$."
+      ],
+      "finalAnswer": "<p>A load&ndash;extension graph rising linearly from $O$ to proportional limit $P$, curving through elastic limit $E$ and yield point $Y$ to maximum load $U$, and ending at breaking point $F$.</p>",
+      "boardTip": "Label the axes explicitly as Load ($F$) and Extension ($\\Delta L$) when sketching the curve requested by the question.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-q02-stress-strain.svg",
+          "alt": "Typical stress-strain (load-extension) curve with proportional limit P, elastic limit E, yield point Y, peak U and fracture point F marked.",
+          "caption": "Model answer: characteristic curve shape (plot load on vertical axis and extension on horizontal axis).",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 21,
+        "part": "a",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q061",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>When a wire is stretched with a very large force it breaks. (b) Discuss the behaviour of the wire at various stages.</p>",
+      "steps": [
+        "<strong>Proportional stage ($OP$):</strong> Extension is directly proportional to load; Hooke's law is obeyed and the wire regains its original length on unloading.",
+        "<strong>Elastic stage ($PE$):</strong> Beyond $P$ up to elastic limit $E$, load and extension are not proportional, yet the wire still returns to its original length when the load is removed.",
+        "<strong>Yield &amp; plastic stage ($EYU$):</strong> Beyond yield point $Y$, extension increases rapidly for small increases in load; unloading leaves a permanent set.",
+        "<strong>Necking &amp; fracture ($UF$):</strong> After the maximum load (ultimate tensile strength $U$), the wire develops thin necks and finally snaps at fracture point $F$."
+      ],
+      "finalAnswer": "<p>The wire progresses through (1) linear Hookean elasticity up to $P$, (2) non-linear elasticity up to elastic limit $E$, (3) permanent plastic deformation past yield point $Y$ up to maximum load $U$, and (4) necking and fracture at $F$.</p>",
+      "boardTip": "Organise the answer into the four standard named stages ($OP$, $PE$, $EYU$, and $UF$) so every key point is clearly visible.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 21,
+        "part": "b",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q062",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>When a wire is stretched with a very large force it breaks. (c) State Hooke's law. For which part of the above graph is this applicable?</p>",
+      "steps": [
+        "<strong>Hooke's law:</strong> Within the elastic limit (for small deformations), the stress developed in a body is directly proportional to the strain produced ($\\text{stress} \\propto \\text{strain}$).",
+        "On the load&ndash;extension (or stress&ndash;strain) graph, Hooke's law is applicable only along the initial <strong>straight-line portion $OP$</strong> from the origin up to the proportional limit."
+      ],
+      "finalAnswer": "<p>Within the elastic limit, stress $\\propto$ strain. It applies to the initial straight-line region ($OP$) from the origin up to the proportional limit.</p>",
+      "boardTip": "Specify the linear segment $OP$ up to the proportional limit, not the entire elastic region up to $E$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 21,
+        "part": "c",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q063",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>When a wire is stretched with a very large force it breaks. (d) Which is more elastic: steel or rubber? Why?</p>",
+      "steps": [
+        "<strong>Steel</strong> is more elastic than rubber.",
+        "Since Young's modulus $Y = \\frac{\\text{stress}}{\\text{strain}}$, for the same applied stress steel suffers a much smaller strain than rubber, giving $Y_{\\text{steel}} > Y_{\\text{rubber}}$."
+      ],
+      "finalAnswer": "<p>Steel, because for the same applied stress the strain produced in steel is much smaller than in rubber ($Y_{\\text{steel}} > Y_{\\text{rubber}}$).</p>",
+      "boardTip": "Always back up &ldquo;Steel&rdquo; with $Y = \\text{stress}/\\text{strain}$ and the smaller strain produced in steel.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 21,
+        "part": "d",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q064",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch08-t02"
+      ],
+      "question": "<p>When a mass is suspended on a metallic wire, the length of the wire increases slightly. (a) Name and state the law that relates the restoring force developed in the wire and its deformation.</p>",
+      "steps": [
+        "The law relating restoring stress (restoring force per unit area) and deformation (strain) is <strong>Hooke's law</strong>.",
+        "<strong>Statement:</strong> Within the elastic limit (for small deformations), the stress developed in a body is directly proportional to the strain produced in it ($\\text{stress} \\propto \\text{strain}$)."
+      ],
+      "finalAnswer": "<p><strong>Hooke's law:</strong> Within the elastic limit, stress is directly proportional to strain.</p>",
+      "boardTip": "Notice the two parts in the prompt: first <em>name</em> the law (Hooke's law), then <em>state</em> it with the elastic-limit condition.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2012,
+        "number": 22,
+        "part": "a",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q065",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch08-t01"
+      ],
+      "question": "<p>When a mass is suspended on a metallic wire, the length of the wire increases slightly. (b) Draw the stress&ndash;strain graph of a loaded wire. Mark the following points/regions: (i) Elastic limit, (ii) Fracture point, (iii) Plastic region, (iv) Elastic region.</p>",
+      "steps": [
+        "Plot stress vertically against strain horizontally from the origin $O$.",
+        "Mark the <strong>elastic region</strong> from $O$ to $E$ (with proportional limit $P$ at the end of the linear segment $OP$) and label $E$ as the <strong>elastic limit</strong>.",
+        "Mark the <strong>plastic region</strong> extending beyond the yield point $Y$ through the ultimate tensile strength $U$ down to the end of the curve $F$, and label $F$ as the <strong>fracture point</strong>."
+      ],
+      "finalAnswer": "<p>Stress&ndash;strain curve showing the elastic region ($OE$) up to the elastic limit $E$, followed by the plastic region ($YF$) ending at the fracture point $F$.</p>",
+      "boardTip": "Draw brackets or clear arrows along the curve to distinguish the two <em>regions</em> (elastic region $OE$, plastic region $YF$) from the two <em>points</em> ($E$ and $F$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-q02-stress-strain.svg",
+          "alt": "Stress-strain curve with proportional limit P, elastic limit E, yield point Y, ultimate strength U and fracture point F marked.",
+          "caption": "Model answer: stress–strain curve showing elastic limit E, fracture point F, elastic region OE, and plastic region YF.",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2012,
+        "number": 22,
+        "part": "b",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q066",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>If the Young's moduli of iron and glass are $190 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ and $65 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ respectively, which is more elastic? Justify your answer.</p>",
+      "steps": [
+        "Young's modulus $Y = \\frac{\\text{stress}}{\\text{strain}}$ measures a material's resistance to elastic deformation: for the same stress, a higher $Y$ means smaller strain and stronger restoring tendency.",
+        "Since $Y_{\\text{iron}} = 190 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2} > Y_{\\text{glass}} = 65 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$, <strong>iron</strong> is more elastic than glass."
+      ],
+      "finalAnswer": "<p><strong>Iron</strong> is more elastic because its Young's modulus ($190 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$) is greater than that of glass ($65 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$), so iron undergoes less strain for the same stress.</p>",
+      "boardTip": "Always state the inequality $Y_{\\text{iron}} > Y_{\\text{glass}}$ and explain that larger $Y$ gives smaller strain for the same stress.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2012,
+        "number": 22,
+        "part": "c",
+        "page": 58,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q067",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Elasticity is the property of a body by which it regains its original state on the removal of the deforming force. (a) Why is steel more elastic than rubber?</p>",
+      "steps": [
+        "Young's modulus is defined as $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "For a given applied stress, the strain produced in steel is much smaller than that produced in rubber, so $Y_{\\text{steel}} > Y_{\\text{rubber}}$ and steel is more elastic."
+      ],
+      "finalAnswer": "<p>For a given stress, steel undergoes much smaller strain than rubber, so steel has a greater Young's modulus ($Y_{\\text{steel}} > Y_{\\text{rubber}}$).</p>",
+      "boardTip": "Compare strain for the same stress (or stress needed for the same strain) using $Y = \\text{stress}/\\text{strain}$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 23,
+        "part": "a",
+        "page": 58,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q068",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>The figure given below shows the stress&ndash;strain curve for a given material. What are the Young's modulus and approximate yield strength for this material?</p>",
+      "steps": [
+        "<strong>Yield strength:</strong> Looking at the vertical stress axis ($\\times 10^{10}\\ \\mathrm{Pa}$), the curve bends at the yield plateau just below $8$ units, around $7.5 \\times 10^{10}\\ \\mathrm{Pa}$ (between $7 \\times 10^{10}$ and $8 \\times 10^{10}\\ \\mathrm{Pa}$).",
+        "<strong>Young's modulus:</strong> In the linear region, the line is marked at angle $\\theta = 60^\\circ$ to the horizontal strain axis, while no numerical ticks are printed on the strain axis. Using the slope $\\tan 60^\\circ = \\sqrt{3} \\approx 1.73$ along with the vertical axis unit $10^{10}\\ \\mathrm{Pa}$ gives $Y = \\tan 60^\\circ \\times 10^{10} \\approx 1.73 \\times 10^{10}\\ \\mathrm{Pa}$ (noting that a true dimensional slope cannot be uniquely determined without a printed numerical scale on the strain axis; in the standard NCERT source problem with stress in $10^6\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ and strain ticks $0.001, 0.002, \\dots$, $Y = 7.5 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$)."
+      ],
+      "finalAnswer": "<p>Approximate yield strength $\\approx 7.5 \\times 10^{10}\\ \\mathrm{Pa}$; from the marked $60^\\circ$ angle and vertical scale ($\\times 10^{10}\\ \\mathrm{Pa}$), slope $= \\sqrt{3} \\times 10^{10} \\approx 1.73 \\times 10^{10}\\ \\mathrm{Pa}$ (strain-axis scale unprinted in source).</p>",
+      "boardTip": "Read the yield plateau directly off the stress axis ($\\approx 7.5 \\times 10^{10}\\ \\mathrm{Pa}$), and note explicitly that the strain-axis scale is omitted in the printed figure when using $\\text{slope} = \\tan 60^\\circ$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-imp2011-q23b-numeric-angle.png",
+          "alt": "Stress (x 10^10 Pa) versus strain plot inclined at 60 degrees with plateau near 7-8 x 10^10 Pa.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 23,
+        "part": "b",
+        "page": 59,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q069",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch08-t08"
+      ],
+      "question": "<p>When the pressure on a sphere is increased by $80\\ \\mathrm{atmospheres}$, its volume decreases by $0.01\\%$. Find the bulk modulus of elasticity of the material of the sphere.</p>",
+      "steps": [
+        "Convert pressure increase to pascals ($1\\ \\mathrm{atm} = 1.013 \\times 10^5\\ \\mathrm{Pa}$): $\\Delta p = 80 \\times 1.013 \\times 10^5 = 8.104 \\times 10^6\\ \\mathrm{Pa}$.",
+        "Volume strain: $-\\frac{\\Delta V}{V} = 0.01\\% = \\frac{0.01}{100} = 10^{-4}$.",
+        "Bulk modulus: $B = -\\frac{\\Delta p}{\\Delta V / V} = \\frac{8.104 \\times 10^6}{10^{-4}} = 8.104 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$ ($\\approx 8.11 \\times 10^{10}\\ \\mathrm{Pa}$ using $1\\ \\mathrm{atm} = 1.01325 \\times 10^5\\ \\mathrm{Pa}$)."
+      ],
+      "finalAnswer": "$$B \\approx 8.10 \\times 10^{10}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}\\ (\\mathrm{Pa})$$",
+      "boardTip": "Be careful with percentages: $0.01\\% = 0.01 / 100 = 10^{-4}$ (not $10^{-3}$), so dividing $8.104 \\times 10^6$ by $10^{-4}$ gives $8.104 \\times 10^{10}\\ \\mathrm{Pa}$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 24,
+        "part": "",
+        "page": 59,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q070",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch08-t08"
+      ],
+      "question": "<p>Elasticity is an internal property of matter. Fluids possess volume elasticity. Which is more elastic, air or water? Why?</p>",
+      "steps": [
+        "<strong>Water</strong> is more elastic than air.",
+        "For fluids, elasticity is measured by the bulk modulus $B = -\\frac{\\Delta p}{\\Delta V / V}$.",
+        "For the same increase in pressure $\\Delta p$, the fractional decrease in volume $\\frac{|\\Delta V|}{V}$ of water is much smaller than that of air (air is highly compressible whereas water is nearly incompressible), so $B_{\\text{water}} \\gg B_{\\text{air}}$."
+      ],
+      "finalAnswer": "<p><strong>Water</strong> is more elastic than air because for the same applied pressure, water undergoes a much smaller fractional volume change (much lower compressibility and hence a much higher bulk modulus $B$).</p>",
+      "boardTip": "Fluids have only volume elasticity (bulk modulus $B$): state $B = -\\frac{\\Delta p}{\\Delta V/V}$ and compare compressibility of water versus air.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2011,
+        "number": 25,
+        "part": "",
+        "page": 59,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q071",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch08-t04"
+      ],
+      "question": "<p>Modulus of elasticity of a material is the ratio of stress and strain. (a) Young's modulus for a perfectly rigid body is _________.</p>",
+      "steps": [
+        "A perfectly rigid body undergoes zero deformation ($\\Delta L = 0$, hence longitudinal strain $= 0$) under any finite deforming force.",
+        "Therefore $Y = \\frac{\\text{stress}}{\\text{strain}} = \\frac{\\text{stress}}{0} \\to \\infty$ (infinity)."
+      ],
+      "finalAnswer": "<p>Infinity ($\\infty$).</p>",
+      "boardTip": "Contrast the two extremes: Young's modulus is infinity ($\\infty$) for a perfectly rigid body (zero strain) and zero ($0$) for a perfectly plastic body.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 26,
+        "part": "a",
+        "page": 59,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q072",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>One end of a rope of length $4.5\\ \\mathrm{m}$ and diameter $6\\ \\mathrm{mm}$ is fixed to the branch of a tree. A monkey weighing $100\\ \\mathrm{N}$ jumps to catch the free end and stays there. Find the elongation of the rope. (Young's modulus $= 4.8 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$).</p>",
+      "steps": [
+        "Given $L = 4.5\\ \\mathrm{m}$, diameter $d = 6\\ \\mathrm{mm} \\Rightarrow r = 3\\ \\mathrm{mm} = 3 \\times 10^{-3}\\ \\mathrm{m}$, $F = 100\\ \\mathrm{N}$, $Y = 4.8 \\times 10^{11}\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$.",
+        "Cross-sectional area: $A = \\pi r^2 = \\pi (3 \\times 10^{-3})^2 = 9\\pi \\times 10^{-6} \\approx 2.827 \\times 10^{-5}\\ \\mathrm{m}^2$.",
+        "From $Y = \\frac{F L}{A\\,\\Delta L}$, the elongation is $\\Delta L = \\frac{F L}{A Y} = \\frac{100 \\times 4.5}{(2.827 \\times 10^{-5})(4.8 \\times 10^{11})} = \\frac{450}{1.357 \\times 10^7} \\approx 3.32 \\times 10^{-5}\\ \\mathrm{m}$."
+      ],
+      "finalAnswer": "$$\\Delta L \\approx 3.32 \\times 10^{-5}\\ \\mathrm{m}$$",
+      "boardTip": "Halve the diameter $6\\ \\mathrm{mm}$ to get radius $r = 3 \\times 10^{-3}\\ \\mathrm{m}$ before computing $A = \\pi r^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 26,
+        "part": "b",
+        "page": 59,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q073",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch08-t03"
+      ],
+      "question": "<p>Elasticity is the property of matter that is characterized by atomic packing. For an elastic solid, stress applied is directly proportional to the strain produced in it. The stress versus strain graph for three materials $A$, $B$ and $C$ is shown below. (a) Which is more elastic $A$, $B$ or $C$? Justify your answer.</p>",
+      "steps": [
+        "For an elastic solid obeying Hooke's law, Young's modulus is the slope of the stress&ndash;strain line: $Y = \\frac{\\text{stress}}{\\text{strain}}$.",
+        "On the graph, line $A$ has the greatest slope (for a given stress, $A$ suffers the smallest strain; equivalently, for a given strain, $A$ develops the largest stress).",
+        "Therefore $Y_A > Y_B > Y_C$, so <strong>material $A$</strong> is the most elastic."
+      ],
+      "finalAnswer": "<p><strong>Material $A$</strong> is the most elastic because it has the steepest stress&ndash;strain slope ($Y_A > Y_B > Y_C$), giving the smallest strain for a given stress.</p>",
+      "boardTip": "State clearly that slope $= Y = \\text{stress}/\\text{strain}$, and note $Y_A > Y_B > Y_C$ from the graph.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-march2010-q27-abc-lines.png",
+          "alt": "Three straight stress-strain lines A, B, and C from the origin, with A steepest and C shallowest.",
+          "caption": "Source: HSSLive (Aneesh G)",
+          "placement": "question"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2010,
+        "number": 27,
+        "part": "a",
+        "page": 59,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch08-q074",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch08-t08"
+      ],
+      "question": "<p>If the bulk modulus of water is $2 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$, find its compressibility.</p>",
+      "steps": [
+        "Compressibility is the reciprocal of bulk modulus: $k = \\frac{1}{B}$.",
+        "Given $B = 2 \\times 10^9\\ \\mathrm{N}\\,\\mathrm{m}^{-2}$: $k = \\frac{1}{2 \\times 10^9} = 0.5 \\times 10^{-9} = 5 \\times 10^{-10}\\ \\mathrm{m}^2\\,\\mathrm{N}^{-1}$ (or $\\mathrm{Pa}^{-1}$)."
+      ],
+      "finalAnswer": "$$k = 5 \\times 10^{-10}\\ \\mathrm{m}^2\\,\\mathrm{N}^{-1}\\ (\\mathrm{Pa}^{-1})$$",
+      "boardTip": "Quote the unit $\\mathrm{m}^2\\,\\mathrm{N}^{-1}$ (or $\\mathrm{Pa}^{-1}$) with the numerical value.",
+      "figures": [],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2010,
+        "number": 27,
+        "part": "b",
+        "page": 59,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch08-q075",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch08-t07"
+      ],
+      "question": "<p>Why are girders for supporting roofs formed in the shape of I?</p>",
+      "steps": [
+        "The depression (sagging) of a centrally loaded rectangular beam of length $L$, breadth $b$, and depth $d$ is $\\delta = \\frac{W L^3}{4 b d^3 Y}$.",
+        "An I-shaped cross-section provides a large depth $d$ and wide top/bottom flanges to bear maximum tensile and compressive stresses, minimising bending and buckling.",
+        "Removing material from the middle neutral region (leaving a thin web) reduces the weight of the girder without sacrificing strength, lowering material cost."
+      ],
+      "finalAnswer": "<p>The I-shape provides a large load-bearing surface and high depth to prevent bending and buckling, while reducing weight and cost without sacrificing strength.</p>",
+      "boardTip": "Highlight the three advantages: prevents bending/buckling (large depth $d$), provides large load-bearing flanges, and reduces weight and cost.",
+      "figures": [
+        {
+          "src": "assets/figures/ch08-kamil-buckling-girder.png",
+          "alt": "Beam bending diagrams showing (a) rectangular cross-section b x d, (b) buckling under load, and (c) I-section girder design.",
+          "caption": "Source: HSSLive (Kamil Katil Veetil)",
+          "placement": "answer"
+        }
+      ],
+      "source": {
+        "chapter": 8,
+        "kind": "march",
+        "year": 2010,
+        "number": 27,
+        "part": "c",
+        "page": 59,
+        "keyStatus": "key"
       }
     }
   ]

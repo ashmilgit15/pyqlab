@@ -1,363 +1,323 @@
 {
   "number": 7,
   "title": "Gravitation",
-  "blurb": "Escape speed, Kepler's laws, the variation of g with height and depth, and the orbital motion of a satellite — grouped topic by topic, with two to four questions on each.",
+  "blurb": "Newton's universal law of gravitation, Kepler's laws, variation of g with altitude, depth, and latitude, gravitational potential and potential energy, escape speed, and Earth satellites — 137 board sub-parts from March 2009 to March 2026.",
   "questions": [
     {
-      "id": "ch07-q12",
-      "marks": "Unprinted",
+      "id": "ch07-q001",
+      "marks": "1",
       "examTags": [
-        "September 2021"
+        "March 2026"
       ],
       "topicIds": [
-        "ch07-t02"
+        "ch07-t06"
       ],
-      "question": "<p>Identify the fundamental force in nature from the following: (i) gravitational force, (ii) elastic force, (iii) restoring force, (iv) frictional force.</p>",
+      "question": "<p>At the centre of Earth, the value of $g$ is ______.</p>",
       "steps": [
-        "The four fundamental forces are gravitational, electromagnetic, strong nuclear and weak nuclear forces.",
-        "Elastic, restoring and frictional forces are all derived from electromagnetic interactions between atoms and molecules.",
-        "Gravitational force is itself one of the fundamental forces."
+        "The acceleration due to gravity at a depth $d$ below the Earth's surface (assuming uniform density) is $g_d = g\\left(1 - \\frac{d}{R}\\right)$.",
+        "At the centre of the Earth, $d = R$, so $g_d = g\\left(1 - \\frac{R}{R}\\right) = 0$."
       ],
-      "finalAnswer": "<p>(i) Gravitational force.</p>",
-      "boardTip": "Do not call friction fundamental. It is a contact force arising from electromagnetic interactions.",
+      "finalAnswer": "<p>Zero.</p>",
+      "boardTip": "Equivalently, at the centre of a uniform sphere the gravitational pulls from all directions cancel by symmetry, so $g = 0$.",
       "figures": [],
       "source": {
         "chapter": 7,
-        "kind": "september",
-        "year": 2021,
+        "kind": "march",
+        "year": 2026,
         "number": 1,
         "part": "",
-        "page": 28,
+        "page": 1,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 1,
-        "page": 28
       }
     },
     {
-      "id": "ch07-q13",
-      "marks": "Unprinted",
+      "id": "ch07-q002",
+      "marks": "2",
       "examTags": [
-        "September 2021"
+        "March 2026"
       ],
       "topicIds": [
-        "ch07-t02"
+        "ch07-t01"
       ],
-      "question": "<p>Name the branch of science that deals with the study of stars.</p>",
+      "question": "<p>What is escape speed? Obtain the relation between escape speed and orbital velocity of a satellite.</p>",
       "steps": [
-        "Astrophysics applies the laws of physics to the study of stars, galaxies and other astronomical objects.",
-        "Astronomy is the broader study of celestial objects and phenomena; cosmology studies the universe as a whole."
+        "Escape speed ($v_e$) is the minimum speed with which a body must be projected from the surface of a planet so that it escapes the planet's gravitational pull and never returns.",
+        "For an object orbiting close to the Earth ($R + h \\approx R$), centripetal force equals gravitational pull: $\\frac{mv_o^2}{R} = \\frac{GMm}{R^2} \\implies v_o = \\sqrt{\\frac{GM}{R}} = \\sqrt{gR}$.",
+        "From conservation of energy, the escape speed from the surface is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$.",
+        "Dividing the two expressions gives $\\frac{v_e}{v_o} = \\sqrt{2}$, so $v_e = \\sqrt{2}\\,v_o$."
       ],
-      "finalAnswer": "<p>Astrophysics.</p>",
-      "boardTip": "If both astronomy and astrophysics are options, choose astrophysics for the physics of stars; astronomy is the wider observational subject.",
+      "finalAnswer": "$$v_e = \\sqrt{2}\\,v_o$$",
+      "boardTip": "The official key also accepts writing $v_e = \\sqrt{\\frac{2GM}{R+h}}$ and $v_o = \\sqrt{\\frac{GM}{R+h}}$ at orbital radius $R+h$, which likewise gives $v_e = \\sqrt{2}\\,v_o$.",
       "figures": [],
       "source": {
         "chapter": 7,
-        "kind": "september",
-        "year": 2021,
-        "number": 2,
+        "kind": "march",
+        "year": 2026,
+        "number": 13,
         "part": "",
-        "page": 28,
+        "page": 2,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 2,
-        "page": 28
       }
     },
     {
-      "id": "ch07-q06",
-      "marks": "Unprinted",
+      "id": "ch07-q003",
+      "marks": "1",
       "examTags": [
-        "September 2021",
-        "Improvement 2022",
-        "Improvement 2023"
+        "March 2026"
       ],
       "topicIds": [
         "ch07-t04"
       ],
-      "question": "<p>(a) State Newton's universal law of gravitation.</p><p>(b) Derive an expression for the acceleration due to gravity at a point above the surface of the Earth.</p>",
+      "question": "<p>Define acceleration due to gravity at a place.</p>",
       "steps": [
-        "(a) Every particle of matter attracts every other particle with a force directly proportional to the product of their masses and inversely proportional to the square of the distance between them: $F = \\frac{Gm_1m_2}{r^2}$, directed along the line joining them.",
-        "(b) Consider a body of mass $m$ at a height $h$ above the Earth's surface, so its distance from the centre of the Earth is $r = R + h$.",
-        "The gravitational force on the body is $F = \\frac{GMm}{(R+h)^2}$, and this force is its weight $mg_h$.",
-        "Therefore $g_h = \\frac{GM}{(R+h)^2}$. On the surface $h = 0$, so $g = \\frac{GM}{R^2}$.",
-        "Dividing the two expressions: $\\frac{g_h}{g} = \\frac{R^2}{(R+h)^2}$, so $g_h = g\\left(1 + \\frac{h}{R}\\right)^{-2}$.",
-        "For $h \\ll R$, the binomial approximation gives $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$: $g$ decreases with height."
+        "When a body falls freely near a planet's surface under gravity alone, the planet's gravitational attraction produces a constant downward acceleration.",
+        "This acceleration produced in a freely falling body due to the gravitational force of the Earth (or planet) is called the acceleration due to gravity ($g$)."
       ],
-      "finalAnswer": "<p>$$g_h = \\frac{GM}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$</p>",
-      "boardTip": "Start from Newton's law and put the body at distance R + h from the centre. State the approximation h ≪ R when you quote the 1 − 2h/R form.",
+      "finalAnswer": "<p><strong>Acceleration due to gravity</strong> is the acceleration produced in a freely falling body due to the gravitational force of attraction of the Earth (or planet).</p>",
+      "boardTip": "Keep the definition concise and mention 'freely falling body' and 'gravitational force'; on Earth's surface $g \\approx 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.",
       "figures": [],
       "source": {
         "chapter": 7,
-        "kind": "september",
-        "year": 2021,
+        "kind": "march",
+        "year": 2026,
+        "number": 26,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q004",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>Obtain the value of acceleration due to gravity near the surface of Earth. ($G = 6.67 \\times 10^{-11}\\ \\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$, Mass of Earth $= 6 \\times 10^{24}\\ \\mathrm{kg}$, Radius of Earth $= 6400\\ \\mathrm{km}$)</p>",
+      "steps": [
+        "Near the Earth's surface, Newton's law of gravitation gives $mg = \\frac{GMm}{R^2}$, so $g = \\frac{GM}{R^2}$.",
+        "Convert radius to metres: $R = 6400\\ \\mathrm{km} = 6.4 \\times 10^6\\ \\mathrm{m}$.",
+        "Substitute the given values: $g = \\frac{6.67 \\times 10^{-11} \\times 6 \\times 10^{24}}{(6.4 \\times 10^6)^2} = \\frac{4.002 \\times 10^{14}}{4.096 \\times 10^{13}}$.",
+        "Evaluating the quotient: $g = 9.7705\\ \\mathrm{m}\\,\\mathrm{s}^{-2} \\approx 9.77\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$."
+      ],
+      "finalAnswer": "$$g \\approx 9.77\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$$",
+      "boardTip": "Do not blindly write $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ without computing from the given numbers: $6.67 \\times 6 / 6.4^2 = 9.77\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$, and convert $6400\\ \\mathrm{km}$ to $6.4 \\times 10^6\\ \\mathrm{m}$ first.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2026,
+        "number": 26,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q005",
+      "marks": "2",
+      "examTags": [
+        "March 2026"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Show that the acceleration due to gravity varies with altitude.</p>",
+      "steps": [
+        "On the surface of the Earth of mass $M$ and radius $R$, $g = \\frac{GM}{R^2}$.",
+        "At an altitude $h$ above the surface, the distance from the Earth's centre is $r = R + h$, so $g_h = \\frac{GM}{(R + h)^2}$.",
+        "Dividing the two equations: $\\frac{g_h}{g} = \\frac{R^2}{(R + h)^2} = \\left(1 + \\frac{h}{R}\\right)^{-2}$.",
+        "For $h \\ll R$, binomial expansion gives $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$, showing that $g$ decreases as altitude $h$ increases."
+      ],
+      "finalAnswer": "$$g_h = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "Always write the exact inverse-square expression first and then state the $h \\ll R$ condition for the linear approximation.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2026,
+        "number": 26,
+        "part": "c",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q006",
+      "marks": "1",
+      "examTags": [
+        "March 2025"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Acceleration due to gravity is independent of ______. (mass of earth / mass of body)</p>",
+      "steps": [
+        "Near the surface of the Earth, $g = \\frac{GM}{R^2}$, where $M$ is the mass of the Earth and $R$ is its radius.",
+        "The mass $m$ of the falling body cancels out when equating $mg = \\frac{GMm}{R^2}$, so $g$ does not depend on the mass of the body."
+      ],
+      "finalAnswer": "<p>Mass of the body.</p>",
+      "boardTip": "All objects—light or heavy—experience the same acceleration due to gravity in vacuum because $m$ cancels out.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2025,
         "number": 3,
         "part": "",
-        "page": 28,
+        "page": 2,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 3,
-        "page": 28
       }
     },
     {
-      "id": "ch07-q01",
-      "marks": "Unprinted",
+      "id": "ch07-q007",
+      "marks": "1",
       "examTags": [
-        "September 2021",
-        "March 2023",
-        "March 2024"
+        "March 2025"
       ],
       "topicIds": [
         "ch07-t01"
       ],
-      "question": "<p>Define escape speed and derive an expression for the escape speed of an object from the surface of the Earth.</p>",
+      "question": "<p>Define escape speed.</p>",
       "steps": [
-        "Escape speed is the minimum speed that must be given to a body at the surface of a planet so that it just escapes the planet's gravitational pull and never returns.",
-        "At the surface, let the speed be $v_e$. Then $K = \\frac{1}{2}mv_e^2$ and $U = -\\frac{GMm}{R}$.",
-        "At infinity, both the kinetic energy and the potential energy are taken as zero.",
-        "By conservation of mechanical energy: $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$.",
-        "Solving: $v_e = \\sqrt{\\frac{2GM}{R}}$. Since $g = \\frac{GM}{R^2}$, this can also be written $v_e = \\sqrt{2gR}$.",
-        "For the Earth, $v_e \\approx 11.2$ km s$^{-1}$."
+        "Escape speed is the minimum initial speed with which an object must be projected from the surface of a planet so that it overcomes the planet's gravitational pull and reaches infinity with zero speed.",
+        "Its formula for a planet of mass $M$ and radius $R$ is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$ ($\\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$ for Earth)."
       ],
-      "finalAnswer": "<p>$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} \\approx 11.2\\ \\text{km s}^{-1}$$</p>",
-      "boardTip": "This is an energy-conservation derivation: write both surface energies and set the total at infinity to zero. State the definition first; it often carries a separate mark.",
+      "finalAnswer": "<p><strong>Escape speed</strong> is the minimum speed with which an object must be projected from the surface of a planet so that it just escapes the planet's gravitational pull and never returns.</p>",
+      "boardTip": "Mention 'minimum speed' and 'escapes gravitational pull / never returns'; quoting $v_e = \\sqrt{2gR}$ is helpful.",
       "figures": [],
       "source": {
         "chapter": 7,
-        "kind": "september",
-        "year": 2021,
-        "number": 5,
-        "part": "",
-        "page": 28,
+        "kind": "march",
+        "year": 2025,
+        "number": 12,
+        "part": "a",
+        "page": 4,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 5,
-        "page": 28
       }
     },
     {
-      "id": "ch07-q07",
-      "marks": "Unprinted",
+      "id": "ch07-q008",
+      "marks": "1",
       "examTags": [
-        "September 2021",
-        "March 2022",
-        "Improvement 2022"
-      ],
-      "topicIds": [
-        "ch07-t04"
-      ],
-      "question": "<p>(a) Write the unit and the dimensional formula of the gravitational constant $G$.</p><p>(b) Derive an expression for the acceleration due to gravity at a depth $d$ below the surface of the Earth.</p><p>(c) What is the weight of a body at the centre of the Earth?</p>",
-      "steps": [
-        "(a) From $F = \\frac{Gm_1m_2}{r^2}$, we get $G = \\frac{Fr^2}{m_1m_2}$; its SI unit is $\\text{N m}^2\\text{kg}^{-2}$.",
-        "Its dimensions are $[G] = \\frac{[MLT^{-2}][L^2]}{[M][M]} = [M^{-1}L^3T^{-2}]$.",
-        "(b) At a depth $d$ the point is at a distance $R - d$ from the centre. The shell of matter outside this radius exerts no net force on the body, so only the inner sphere of radius $R - d$ attracts it.",
-        "Mass inside that sphere: $M' = \\frac{4}{3}\\pi(R-d)^3\\rho$, so $g' = \\frac{GM'}{(R-d)^2} = \\frac{4}{3}\\pi G\\rho(R-d)$.",
-        "On the surface $g = \\frac{4}{3}\\pi G\\rho R$. Dividing, $\\frac{g'}{g} = \\frac{R-d}{R}$, that is $g' = g\\left(1 - \\frac{d}{R}\\right)$.",
-        "(c) At the centre $d = R$, so $g' = 0$ and the weight $mg'$ of the body is zero."
-      ],
-      "finalAnswer": "<p>(a) Unit $\\text{N m}^2\\text{kg}^{-2}$, dimensions $[M^{-1}L^3T^{-2}]$. (b) $g' = g\\left(1 - \\frac{d}{R}\\right)$. (c) Weight at the centre $= 0$.</p>",
-      "boardTip": "The depth result comes from a shrinking sphere: the mass inside radius R − d falls as the cube while the square of the distance divides it. Keep the radius R − d in the denominator, not R.",
-      "figures": [],
-      "source": {
-        "chapter": 7,
-        "kind": "september",
-        "year": 2021,
-        "number": 6,
-        "part": "",
-        "page": 29,
-        "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 6,
-        "page": 29
-      }
-    },
-    {
-      "id": "ch07-q02",
-      "marks": "Unprinted",
-      "examTags": [
-        "March 2022"
+        "March 2025"
       ],
       "topicIds": [
         "ch07-t01"
       ],
-      "question": "<p>Write the value of the escape speed of an object from the surface of the Moon.</p>",
+      "question": "<p>Moon has no atmosphere. Give reasons.</p>",
       "steps": [
-        "Escape speed is the launch speed for which the total mechanical energy of the body is just zero, so $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$.",
-        "For the Moon, the acceleration due to gravity is $g_m \\approx 1.6\\ \\text{m s}^{-2}$ and the radius is $R_m \\approx 1.7 \\times 10^6\\ \\text{m}$.",
-        "Substituting: $v_e = \\sqrt{2 \\times 1.6 \\times 1.7 \\times 10^6} \\approx 2.3 \\times 10^3\\ \\text{m s}^{-1}$.",
-        "So the escape speed from the Moon is about $2.3\\ \\text{km s}^{-1}$, roughly one-fifth of the Earth's $11.2\\ \\text{km s}^{-1}$."
+        "The escape speed on the surface of the Moon is only about $2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$ because of its small mass and small radius.",
+        "The root-mean-square ($v_{\\text{rms}}$) speed of gas molecules at lunar surface temperatures is greater than this low escape speed, so gas molecules easily escape into space."
       ],
-      "finalAnswer": "<p>$v_e \\approx 2.3\\ \\text{km s}^{-1}$ on the Moon.</p>",
-      "boardTip": "Remember the pair of values: 11.2 km/s for the Earth and 2.3 km/s for the Moon. The low value follows from the Moon's small mass and radius.",
+      "finalAnswer": "<p>The Moon has no atmosphere because the escape speed on its surface ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) is less than the root-mean-square speed of gas molecules, allowing gases to escape.</p>",
+      "boardTip": "Compare the Moon's low escape speed ($2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) directly with the rms thermal speed of gas molecules.",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "march",
-        "year": 2022,
-        "number": 7,
-        "part": "",
-        "page": 29,
+        "year": 2025,
+        "number": 12,
+        "part": "b",
+        "page": 4,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 7,
-        "page": 29
       }
     },
     {
-      "id": "ch07-q11",
-      "marks": "Unprinted",
+      "id": "ch07-q009",
+      "marks": "1",
       "examTags": [
-        "March 2022"
+        "March 2025"
       ],
       "topicIds": [
-        "ch07-t05"
+        "ch07-t08"
       ],
-      "question": "<p>Check the dimensional correctness of the relation $v = \\sqrt{\\frac{GM}{R}}$, where $v$ is the orbital velocity, $G$ is the gravitational constant and $R$ is the radius of the Earth.</p>",
+      "question": "<p>Potential energy is an energy relative to conservative force.</p><p>Define gravitational potential energy.</p>",
       "steps": [
-        "The left-hand side is a velocity: $[v] = [LT^{-1}]$.",
-        "The gravitational constant has dimensions $[G] = [M^{-1}L^3T^{-2}]$.",
-        "Therefore $\\left[\\frac{GM}{R}\\right] = \\frac{[M^{-1}L^3T^{-2}][M]}{[L]} = [L^2T^{-2}]$.",
-        "Taking the square root halves each power: $\\left[\\sqrt{\\frac{GM}{R}}\\right] = [LT^{-1}]$.",
-        "Both sides have the dimensions of velocity, so the relation is dimensionally correct."
+        "Gravitational force is conservative, so work done against it depends only on the initial and final positions, with zero potential energy chosen by convention at infinity.",
+        "Gravitational potential energy of a body at a point in a gravitational field is defined as the work done in bringing the body from infinity to that point without acceleration."
       ],
-      "finalAnswer": "<p>Correct: both sides have dimensions $[LT^{-1}]$.</p>",
-      "boardTip": "Halve every power when you take the square root. Dimensional correctness confirms the form, not the numerical factor.",
+      "finalAnswer": "<p><strong>Gravitational potential energy</strong> at a point is the work done in bringing a body from infinity to that point in the gravitational field (with zero reference at infinity).</p>",
+      "boardTip": "Always specify the reference point as infinity; bringing a mass from infinity without acceleration gives $U = -\\frac{GMm}{r}$.",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "march",
-        "year": 2022,
-        "number": 8,
-        "part": "",
-        "page": 30,
+        "year": 2025,
+        "number": 28,
+        "part": "a",
+        "page": 10,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 8,
-        "page": 30
       }
     },
     {
-      "id": "ch07-q10",
-      "marks": "Unprinted",
+      "id": "ch07-q010",
+      "marks": "3",
       "examTags": [
-        "March 2022"
+        "March 2025"
       ],
       "topicIds": [
-        "ch07-t05"
+        "ch07-t08"
       ],
-      "question": "<p>A satellite moves in a circular orbit of radius $R + h$ around the Earth. Obtain expressions for (i) its orbital velocity, (ii) its time period and (iii) its total energy.</p>",
+      "question": "<p>Potential energy is an energy relative to conservative force.</p><p>Derive the equation for gravitational potential energy of a particle on Earth's surface.</p>",
       "steps": [
-        "The gravitational force provides the centripetal force: $\\frac{GMm}{(R+h)^2} = \\frac{mv^2}{R+h}$.",
-        "Solving for the orbital velocity: $v = \\sqrt{\\frac{GM}{R+h}}$.",
-        "The time period is $T = \\frac{2\\pi(R+h)}{v} = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$.",
-        "The kinetic energy is $K = \\frac{1}{2}mv^2 = \\frac{GMm}{2(R+h)}$.",
-        "The potential energy is $U = -\\frac{GMm}{R+h}$.",
-        "Total energy $E = K + U = -\\frac{GMm}{2(R+h)}$."
+        "Consider a particle of mass $m$ at a distance $x$ from the centre of the Earth (mass $M$, radius $R$). The magnitude of the gravitational force on it is $F = \\frac{GMm}{x^2}$ directed towards the Earth.",
+        "To move the particle slowly towards the Earth through an inward displacement $dx$ (decreasing $x$), the work done by the external agent against gravity (or the change $dU = -\\vec{F}_g \\cdot d\\vec{r} = \\frac{GMm}{x^2}\\,dx$) integrates from $x = \\infty$ to $x = R$.",
+        "Integrating: $W = \\int_{\\infty}^{R} \\frac{GMm}{x^2}\\,dx = GMm\\left[-\\frac{1}{x}\\right]_{\\infty}^{R} = -GMm\\left(\\frac{1}{R} - \\frac{1}{\\infty}\\right) = -\\frac{GMm}{R}$.",
+        "This work is stored as the gravitational potential energy on the Earth's surface: $U = -\\frac{GMm}{R}$."
       ],
-      "finalAnswer": "<p>$$v = \\sqrt{\\frac{GM}{R+h}}, \\quad T = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}, \\quad E = -\\frac{GMm}{2(R+h)}$$</p>",
-      "boardTip": "Start from the force equation, not from the final formula. The negative total energy is a standard one-mark point; say that it indicates a bound orbit.",
+      "finalAnswer": "$$U = -\\frac{GMm}{R}$$",
+      "boardTip": "Keep careful track of limits ($\\infty$ to $R$) and the antiderivative $\\int x^{-2}\\,dx = -1/x$ so the negative sign emerges cleanly.",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "march",
-        "year": 2022,
-        "number": 9,
-        "part": "",
-        "page": 30,
+        "year": 2025,
+        "number": 28,
+        "part": "b",
+        "page": 10,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 9,
-        "page": 30
       }
     },
     {
-      "id": "ch07-q05",
-      "marks": "Unprinted",
+      "id": "ch07-q011",
+      "marks": "1",
       "examTags": [
-        "March 2023"
+        "March 2025"
       ],
       "topicIds": [
-        "ch07-t02"
+        "ch07-t08"
       ],
-      "question": "<p>A planet moves in an elliptical orbit around the Sun. The times taken to go from $P_1$ to $P_2$ and from $P_3$ to $P_4$ are $t_1$ and $t_2$, and the two shaded regions swept out have equal area. Then</p><p>(i) $t_1 < t_2$ &nbsp; (ii) $t_1 = t_2$ &nbsp; (iii) $t_1 > t_2$ &nbsp; (iv) $t_2 = -t_1$</p><p>State the law that explains this result.</p>",
+      "question": "<p>Potential energy is an energy relative to conservative force.</p><p>Is gravitational potential energy positive or negative? Comment on it.</p>",
       "steps": [
-        "Kepler's second law (law of areas) states that the line joining the planet to the Sun sweeps out equal areas in equal intervals of time.",
-        "Equivalently, the areal velocity is constant: $\\frac{dA}{dt} = \\text{constant}$.",
-        "When the two shaded areas are equal, the corresponding time intervals must therefore be equal: $t_1 = t_2$.",
-        "Hence the correct option is (ii), and the law involved is Kepler's second law."
+        "From $U = -\\frac{GMm}{R}$, gravitational potential energy is always negative when the zero of potential energy is taken at infinity.",
+        "The negative sign reflects that the gravitational force is purely attractive and the particle–Earth system is a bound system: external positive work must be supplied to separate the body to infinity."
       ],
-      "finalAnswer": "<p>(ii) $t_1 = t_2$; this is Kepler's second law (law of areas).</p>",
-      "boardTip": "Read equal areas as equal times. Do not confuse it with the first law (ellipse) or the third law (T² ∝ a³).",
+      "finalAnswer": "<p>Gravitational potential energy is <strong>negative</strong>; this shows that the gravitational force is attractive and the system is bound.</p>",
+      "boardTip": "Saying both 'negative' and 'indicates a bound system / attractive force' covers both accepted points in the DHSE key.",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "march",
-        "year": 2023,
-        "number": 10,
-        "part": "",
-        "page": 30,
+        "year": 2025,
+        "number": 28,
+        "part": "c",
+        "page": 10,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 10,
-        "page": 30
       }
     },
     {
-      "id": "ch07-q03",
-      "marks": "Unprinted",
-      "examTags": [
-        "March 2023"
-      ],
-      "topicIds": [
-        "ch07-t01"
-      ],
-      "question": "<p>The escape speed from the surface of the Earth for a body of mass $m$ is $11\\ \\text{km s}^{-1}$. If the body is projected at an angle of $45^\\circ$ with the vertical, the escape speed will be</p><p>(i) $\\frac{11}{\\sqrt{2}}\\ \\text{km s}^{-1}$ &nbsp; (ii) $22\\sqrt{2}\\ \\text{km s}^{-1}$ &nbsp; (iii) $22\\ \\text{km s}^{-1}$ &nbsp; (iv) $11\\ \\text{km s}^{-1}$</p>",
-      "steps": [
-        "Escape speed is fixed by the energy condition $\\frac{1}{2}mv^2 - \\frac{GMm}{R} \\geq 0$, which gives $v \\geq \\sqrt{\\frac{2GM}{R}}$.",
-        "The mass $m$ cancels out of this condition, so escape speed does not depend on the mass of the body.",
-        "The energy depends on $v^2$, not on the direction of projection, so projecting the body at $45^\\circ$ to the vertical does not change its total energy.",
-        "Therefore the same speed $11\\ \\text{km s}^{-1}$ is needed: option (iv)."
-      ],
-      "finalAnswer": "<p>(iv) $11\\ \\text{km s}^{-1}$ — escape speed is independent of the mass of the body and of the direction of projection.</p>",
-      "boardTip": "Escape speed is a scalar energy condition. Mass and angle do not enter it; only the planet's mass and radius do.",
-      "figures": [],
-      "source": {
-        "chapter": 7,
-        "kind": "march",
-        "year": 2023,
-        "number": 11,
-        "part": "",
-        "page": 30,
-        "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 11,
-        "page": 30
-      }
-    },
-    {
-      "id": "ch07-q04",
-      "marks": "Unprinted",
+      "id": "ch07-q012",
+      "marks": "3",
       "examTags": [
         "March 2024"
       ],
@@ -366,149 +326,224 @@
       ],
       "question": "<p>State Kepler's laws of planetary motion.</p>",
       "steps": [
-        "First law (law of orbits): every planet moves in an ellipse with the Sun at one of the foci.",
-        "Second law (law of areas): the line joining the planet to the Sun sweeps out equal areas in equal intervals of time; the areal velocity $\\frac{dA}{dt}$ is constant.",
-        "Third law (law of periods): the square of the orbital period is proportional to the cube of the semi-major axis, $T^2 \\propto a^3$."
+        "<strong>First law (Law of orbits):</strong> Every planet moves around the Sun in an elliptical orbit with the Sun situated at one of the two foci.",
+        "<strong>Second law (Law of areas):</strong> The line joining any planet to the Sun sweeps out equal areas in equal intervals of time, i.e., areal velocity $\\frac{dA}{dt} = \\text{constant}$.",
+        "<strong>Third law (Law of periods):</strong> The square of the time period of revolution of a planet is directly proportional to the cube of the semi-major axis of its elliptical orbit: $T^2 \\propto a^3$."
       ],
-      "finalAnswer": "<p>Elliptical orbit with the Sun at a focus; equal areas in equal times; $T^2 \\propto a^3$.</p>",
-      "boardTip": "Name each law and give its one-line statement. The third law is often asked as a calculation, so remember T² ∝ a³, not T ∝ a.",
+      "finalAnswer": "<p>1. Elliptical orbits with the Sun at one focus; 2. Equal areas swept in equal times ($\\frac{dA}{dt} = \\text{const}$); 3. $T^2 \\propto a^3$.</p>",
+      "boardTip": "Each law carries 1 mark; naming each law and adding its brief equation or sketch secures full marks.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-hspta-q25-ellipse-axes.png",
+          "placement": "answer",
+          "alt": "Elliptical orbit with semi-major axis 2a along PA, semi-minor axis 2b along BC, and foci S and S'.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2024,
+        "number": 17,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q013",
+      "marks": "1",
+      "examTags": [
+        "March 2024"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>What do you mean by escape speed?</p>",
+      "steps": [
+        "Escape speed is the minimum launch speed required for an object at the surface of a planet so that it just escapes the planet's gravitational attraction without falling back.",
+        "At this speed, the object reaches infinity with zero kinetic and zero potential energy."
+      ],
+      "finalAnswer": "<p><strong>Escape speed</strong> is the minimum speed with which a body must be projected from a planet's surface to escape its gravitational field completely.</p>",
+      "boardTip": "State 'minimum speed' and 'escape the gravitational field / reach infinity'; for Earth $v_e \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "march",
         "year": 2024,
-        "number": 13,
-        "part": "",
-        "page": 31,
+        "number": 24,
+        "part": "a",
+        "page": 6,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 13,
-        "page": 31
       }
     },
     {
-      "id": "ch07-q14",
-      "marks": "Unprinted",
+      "id": "ch07-q014",
+      "marks": "3",
       "examTags": [
-        "March 2025"
+        "March 2024"
       ],
       "topicIds": [
-        "ch07-t04"
+        "ch07-t01"
       ],
-      "question": "<p>Acceleration due to gravity is independent of ______. (mass of the earth / mass of the body)</p>",
+      "question": "<p>Derive the expression for escape speed of a body from the Earth.</p>",
       "steps": [
-        "Near the Earth's surface, $g = \\frac{GM}{R^2}$, where $M$ and $R$ are the mass and radius of the Earth.",
-        "The mass of the falling body does not appear in this expression.",
-        "Therefore all bodies, irrespective of their mass, fall with the same acceleration in vacuum."
+        "Let a body of mass $m$ be projected from the surface of the Earth (mass $M$, radius $R$) with minimum speed $v_e$.",
+        "Total mechanical energy at the surface is $E_i = \\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "At infinity (just escaping), both kinetic and gravitational potential energies are zero, so $E_f = 0$.",
+        "By conservation of mechanical energy, $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}}$.",
+        "Using $g = \\frac{GM}{R^2}$ (so $GM = gR^2$), we obtain $v_e = \\sqrt{2gR}$."
       ],
-      "finalAnswer": "<p>Mass of the body.</p>",
-      "boardTip": "Explain that g depends on the planet's mass and radius, not on the mass of the object being attracted.",
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Write both equivalent forms $\\sqrt{2GM/R}$ and $\\sqrt{2gR}$ via $GM = gR^2$.",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "march",
-        "year": 2025,
-        "number": 14,
-        "part": "",
-        "page": 31,
+        "year": 2024,
+        "number": 24,
+        "part": "b",
+        "page": 6,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 14,
-        "page": 31
       }
     },
     {
-      "id": "ch07-q15",
-      "marks": "Unprinted",
-      "examTags": [
-        "March 2025"
-      ],
-      "topicIds": [
-        "ch07-t08"
-      ],
-      "question": "<p>(a) Define gravitational potential energy.</p><p>(b) Derive an expression for the gravitational potential energy of a particle on the Earth's surface, and hence derive the gravitational potential.</p><p>(c) Is gravitational potential energy positive or negative? Comment on it.</p>",
-      "steps": [
-        "(a) The gravitational potential energy at a point is the work done in bringing the body from infinity to that point against the gravitational force.",
-        "(b) The force at distance $x$ is $F = \\frac{GMm}{x^2}$. The work done in bringing the body from infinity to $R$ is $W = \\int_{\\infty}^{R}\\frac{GMm}{x^2}dx = -\\frac{GMm}{R}$.",
-        "This work is stored as gravitational potential energy: $U = -\\frac{GMm}{R}$.",
-        "Gravitational potential is the potential energy per unit mass: $V = \\frac{U}{m} = -\\frac{GM}{R}$.",
-        "(c) $U$ is negative. The negative sign shows that the body is bound to the Earth; work must be done on it to take it to infinity."
-      ],
-      "finalAnswer": "<p>$$U = -\\frac{GMm}{R}, \\qquad V = -\\frac{GM}{R}$$</p><p>$U$ is negative: the system is bound.</p>",
-      "boardTip": "The zero of potential energy is taken at infinity. Keep the negative sign throughout the integration; it is the reason the final answer is negative.",
-      "figures": [],
-      "source": {
-        "chapter": 7,
-        "kind": "march",
-        "year": 2025,
-        "number": 15,
-        "part": "",
-        "page": 31,
-        "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 15,
-        "page": 31
-      }
-    },
-    {
-      "id": "ch07-q08",
-      "marks": "Unprinted",
-      "examTags": [
-        "Improvement 2022"
-      ],
-      "topicIds": [
-        "ch07-t04"
-      ],
-      "question": "<p>At what height above the Earth's surface is the value of $g$ the same as at a depth of $80$ km below the surface?</p>",
-      "steps": [
-        "For a height $h$ small compared with the Earth's radius $R$: $g_h = g\\left(1 - \\frac{2h}{R}\\right)$.",
-        "For a depth $d$: $g_d = g\\left(1 - \\frac{d}{R}\\right)$.",
-        "Given $g_h = g_d$: $g\\left(1 - \\frac{2h}{R}\\right) = g\\left(1 - \\frac{d}{R}\\right)$.",
-        "Therefore $\\frac{2h}{R} = \\frac{d}{R}$, so $h = \\frac{d}{2}$.",
-        "With $d = 80$ km, $h = 40$ km."
-      ],
-      "finalAnswer": "<p>$$h = \\frac{d}{2} = 40\\ \\text{km}$$</p>",
-      "boardTip": "Quote both approximations (height and depth) before equating. The factor of 2 in the height formula is the whole question — a missing 2 gives 80 km.",
-      "figures": [],
-      "source": {
-        "chapter": 7,
-        "kind": "improvement",
-        "year": 2022,
-        "number": 16,
-        "part": "",
-        "page": 31,
-        "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 16,
-        "page": 31
-      }
-    },
-    {
-      "id": "ch07-q16",
+      "id": "ch07-q015",
       "marks": "Unprinted",
       "examTags": [
         "Improvement 2023"
       ],
       "topicIds": [
-        "ch07-t01"
+        "ch07-t04"
       ],
-      "question": "<p>At what height above the Earth's surface is the value of $g$ half of that on the surface?</p>",
+      "question": "<p>Derive the expression for acceleration due to gravity at any point above the surface of Earth.</p>",
       "steps": [
-        "The exact variation with height is $g_h = \\frac{GM}{(R + h)^2} = g\\frac{R^2}{(R + h)^2}$.",
-        "Set $g_h = \\frac{g}{2}$: $(R + h)^2 = 2R^2$, so $R + h = \\sqrt{2}R$.",
-        "Therefore $h = (\\sqrt{2} - 1)R \\approx 0.414R$.",
-        "For small heights, the approximation $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$ gives $h = \\frac{R}{4}$; the board usually expects this approximate result when the question says 'near the surface'."
+        "On the surface of the Earth of mass $M$ and radius $R$, acceleration due to gravity is $g = \\frac{GM}{R^2}$.",
+        "At height $h$ above the surface, the distance from the centre is $R + h$, so $g' = \\frac{GM}{(R + h)^2}$.",
+        "Dividing gives $\\frac{g'}{g} = \\frac{R^2}{(R + h)^2} = \\left(1 + \\frac{h}{R}\\right)^{-2}$.",
+        "For $h \\ll R$, binomial expansion gives $g' \\approx g\\left(1 - \\frac{2h}{R}\\right)$."
       ],
-      "finalAnswer": "<p>Exactly, $h = (\\sqrt{2} - 1)R \\approx 0.414R$; using the small-height approximation, $h = \\frac{R}{4}$.</p>",
-      "boardTip": "The board answer often uses g_h = g(1 − 2h/R) and gets h = R/4. If the question says 'near the surface', that is the expected route; the exact result is (√2 − 1)R.",
+      "finalAnswer": "$$g' = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "Distinguish the exact formula $g R^2/(R+h)^2$ (valid at all $h$) from the linear approximation $g(1 - 2h/R)$ (valid only when $h \\ll R$).",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 4,
+        "part": "",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q016",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch07-t08"
+      ],
+      "question": "<p>Potential energy is an energy relative to conservative force.</p><p>Define gravitational potential energy.</p>",
+      "steps": [
+        "Taking gravitational potential energy to be zero at infinity, the gravitational potential energy of a body at a point is the work done in bringing it from infinity to that point against the gravitational field.",
+        "Since gravity is attractive, this work (and hence $U$) is negative at any finite distance."
+      ],
+      "finalAnswer": "<p><strong>Gravitational potential energy</strong> at a point is the work done in bringing a body from infinity to that point in a gravitational field.</p>",
+      "boardTip": "State infinity as the zero-potential-energy reference.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 15,
+        "part": "a",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q017",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch07-t08"
+      ],
+      "question": "<p>Potential energy is an energy relative to conservative force.</p><p>Derive the equation for gravitational potential energy of a particle on Earth's surface and hence derive gravitational potential.</p>",
+      "steps": [
+        "At distance $x$ from the centre of the Earth (mass $M$, radius $R$), the gravitational force on mass $m$ is $F = \\frac{GMm}{x^2}$ radially inward.",
+        "The work done in bringing the mass from infinity to the Earth's surface ($x = R$) is $W = \\int_{\\infty}^{R} \\frac{GMm}{x^2}\\,dx = GMm\\left[-\\frac{1}{x}\\right]_{\\infty}^{R} = -\\frac{GMm}{R}$.",
+        "This stored energy is the gravitational potential energy: $U = -\\frac{GMm}{R}$.",
+        "Gravitational potential $V$ is gravitational potential energy per unit mass: $V = \\frac{U}{m} = -\\frac{GM}{R}$."
+      ],
+      "finalAnswer": "$$U = -\\frac{GMm}{R}, \\qquad V = -\\frac{GM}{R}$$",
+      "boardTip": "Note that Improvement 2023 asks for both $U$ and $V = U/m$; remember to divide by $m$ at the end for gravitational potential.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 15,
+        "part": "b",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q018",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch07-t08"
+      ],
+      "question": "<p>Potential energy is an energy relative to conservative force.</p><p>Is gravitational potential energy positive or negative? Comment on it.</p>",
+      "steps": [
+        "Gravitational potential energy $U = -\\frac{GMm}{R}$ is negative.",
+        "The negative sign signifies that the gravitational force is attractive and the body is bound to the Earth; external energy equal to $+\\frac{GMm}{R}$ is needed to free it to infinity."
+      ],
+      "finalAnswer": "<p>Gravitational potential energy is <strong>negative</strong>, indicating an attractive force and a bound system.</p>",
+      "boardTip": "Zero at infinity minus positive binding energy leaves a negative potential energy at all finite separations.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2023,
+        "number": 15,
+        "part": "c",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q019",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2023"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>At what height will the value of $g$ be half of that on the surface of Earth?</p>",
+      "steps": [
+        "Using the exact altitude relation $g_h = g\\frac{R^2}{(R + h)^2}$ and setting $g_h = \\frac{g}{2}$: $\\frac{R^2}{(R + h)^2} = \\frac{1}{2}$.",
+        "Taking square roots: $\\frac{R}{R + h} = \\frac{1}{\\sqrt{2}} \\implies R + h = \\sqrt{2}\\,R \\implies h = (\\sqrt{2} - 1)R \\approx 0.414\\,R$.",
+        "With Earth's radius $R = 6400\\ \\mathrm{km}$, $h \\approx 0.4142 \\times 6400 \\approx 2651\\ \\mathrm{km}$ (often rounded to $2650\\ \\mathrm{km}$).",
+        "Note: Some compiled keys (including APT Kozhikode) apply the small-height approximation $g_h \\approx g(1 - \\frac{2h}{R})$ to get $h = \\frac{R}{4} = 1600\\ \\mathrm{km}$, even though $h$ is not small compared with $R$."
+      ],
+      "finalAnswer": "<p>Exact: $h = (\\sqrt{2} - 1)R \\approx 0.414R \\approx 2650\\ \\mathrm{km}$ (small-height approximation gives $h = \\frac{R}{4}$).</p>",
+      "boardTip": "Because $g$ drops by $50\\%$, $h$ is a large fraction of $R$, so the exact inverse-square formula is physically required; mention $h = R/4$ only as the approximate board-key variant.",
       "figures": [],
       "source": {
         "chapter": 7,
@@ -518,45 +553,3382 @@
         "part": "",
         "page": 31,
         "keyStatus": "key"
-      },
-      "legacy": {
-        "chapter": 7,
-        "question": 17,
-        "page": 31
       }
     },
     {
-      "id": "ch07-q09",
+      "id": "ch07-q020",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>Consider a planet moving in an elliptical orbit around the sun as shown in the figure. If $t_1$ and $t_2$ be the time taken by the planet to go from $P_1$ to $P_2$ and from $P_3$ to $P_4$ respectively, and the two shaded parts have equal area, then</p><ul><li>(i) $t_1 < t_2$</li><li>(ii) $t_1 = t_2$</li><li>(iii) $t_1 > t_2$</li><li>(iv) $t_2 = -t_1$</li></ul>",
+      "steps": [
+        "By Kepler's second law (law of areas), the radius vector joining a planet to the Sun sweeps out equal areas in equal intervals of time ($\\frac{dA}{dt} = \\text{constant}$).",
+        "Because the shaded sector $P_1\\text{–Sun–}P_2$ and sector $P_3\\text{–Sun–}P_4$ have equal area, the planet takes equal time intervals to traverse them: $t_1 = t_2$."
+      ],
+      "finalAnswer": "<p>(ii) $t_1 = t_2$</p>",
+      "boardTip": "Even though the planet moves faster near perihelion ($P_1 P_2$) and slower near aphelion ($P_3 P_4$), equal swept areas always mean equal elapsed times.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-march2023-q12-kepler.png",
+          "placement": "question",
+          "alt": "Elliptical planetary orbit around the Sun at one focus, showing two equal shaded sector areas swept between P1-P2 and P3-P4.",
+          "caption": "Source: HSSLive (DHSE March 2023)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2023,
+        "number": 12,
+        "part": "a",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q021",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>State the law which explains the equal-area orbital motion of a planet around the Sun.</p>",
+      "steps": [
+        "The equal-area property is Kepler's second law of planetary motion, also called the law of areas.",
+        "Statement: The line joining a planet to the Sun sweeps out equal areas in equal intervals of time (i.e., areal velocity $\\frac{dA}{dt}$ is constant)."
+      ],
+      "finalAnswer": "<p><strong>Kepler's second law (Law of areas):</strong> The line joining any planet to the Sun sweeps out equal areas in equal intervals of time.</p>",
+      "boardTip": "Write the full statement (not just the name) for the guaranteed 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2023,
+        "number": 12,
+        "part": "b",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q022",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Escape velocity from the earth for a body of mass $m$ is $11\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>If the body is projected at an angle of $45^\\circ$ with the vertical, the escape velocity will be</p><ul><li>(i) $11/\\sqrt{2}\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$</li><li>(ii) $22\\sqrt{2}\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$</li><li>(iii) $22\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$</li><li>(iv) $11\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$</li></ul>",
+      "steps": [
+        "Escape speed is determined by setting the total mechanical energy to zero: $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}}$.",
+        "Kinetic energy $\\frac{1}{2}mv^2$ is scalar and depends only on speed, not on the angle of projection.",
+        "Hence the escape speed remains $11\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$ regardless of the $45^\\circ$ launch angle."
+      ],
+      "finalAnswer": "<p>(iv) $11\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$</p>",
+      "boardTip": "Do not multiply or divide $v_e$ by $\\cos 45^\\circ$ or $\\sin 45^\\circ$: escape speed is independent of both the body's mass and the projection angle.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2023,
+        "number": 28,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q023",
+      "marks": "3",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Escape velocity from the earth for a body of mass $m$ is $11\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>Derive an expression for the escape velocity of an object from the surface of the earth.</p>",
+      "steps": [
+        "Let an object of mass $m$ be projected from the surface of the Earth (mass $M$, radius $R$) with escape speed $v_e$.",
+        "At the surface, kinetic energy is $K_i = \\frac{1}{2}mv_e^2$ and gravitational potential energy is $U_i = -\\frac{GMm}{R}$.",
+        "At infinity (just escaping), $K_f = 0$ and $U_f = 0$, so total energy is $0$.",
+        "By conservation of mechanical energy, $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Write the energy conservation step clearly before solving for $v_e$, and substitute $GM = gR^2$ to get $\\sqrt{2gR}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2023,
+        "number": 28,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q024",
+      "marks": "1",
+      "examTags": [
+        "March 2023"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Escape velocity from the earth for a body of mass $m$ is $11\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>The moon has no atmosphere. Why?</p>",
+      "steps": [
+        "The escape speed on the surface of the Moon is small ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) due to the Moon's low mass and small radius.",
+        "The rms speed of gas molecules is greater than this escape speed ($v_{\\text{rms}} > v_e$), so gas molecules escape into space, leaving the Moon without an atmosphere."
+      ],
+      "finalAnswer": "<p>The rms velocity of gas molecules on the Moon exceeds its low escape velocity ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$), so all gases escape into space.</p>",
+      "boardTip": "Use the key inequality $v_{\\text{rms}} > v_e$ for the Moon.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2023,
+        "number": 28,
+        "part": "c",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q025",
       "marks": "Unprinted",
       "examTags": [
         "Improvement 2022"
       ],
       "topicIds": [
-        "ch07-t08"
+        "ch07-t04"
       ],
-      "question": "<p>The acceleration due to gravity depends on the mass and the radius of the planet.</p><p>(a) Write an equation for the acceleration due to gravity in terms of the mass and radius of the planet.</p><p>(b) A body weighs $63$ N on the surface of the Earth. What is the gravitational force on it due to the Earth at a height equal to half the radius of the Earth?</p>",
+      "question": "<p>Derive the expression for acceleration due to gravity at any point above the surface of Earth.</p>",
       "steps": [
-        "(a) For a planet of mass $M$ and radius $R$, the acceleration due to gravity at its surface is $g = \\frac{GM}{R^2}$.",
-        "(b) At a height $h = \\frac{R}{2}$ the distance from the centre of the Earth is $R + h = \\frac{3R}{2}$.",
-        "So $g' = \\frac{GM}{(3R/2)^2} = \\frac{4GM}{9R^2} = \\frac{4}{9}g$.",
-        "The weight on the surface is $mg = 63$ N, so at that height it becomes $mg' = \\frac{4}{9} \\times 63 = 28$ N."
+        "On Earth's surface (mass $M$, radius $R$), $g = \\frac{GM}{R^2}$.",
+        "At altitude $h$ above the surface, distance from the centre is $R + h$, giving $g_h = \\frac{GM}{(R+h)^2}$.",
+        "Dividing: $\\frac{g_h}{g} = \\frac{R^2}{(R+h)^2} = \\left(1 + \\frac{h}{R}\\right)^{-2}$.",
+        "For $h \\ll R$, binomial expansion yields $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$."
       ],
-      "finalAnswer": "<p>(a) $g = \\frac{GM}{R^2}$. (b) $F = \\frac{4}{9} \\times 63 = 28$ N.</p>",
-      "boardTip": "Substitute r = R + h with h = R/2 and square the whole 3R/2. The familiar slip is writing 1/4 instead of 4/9.",
+      "finalAnswer": "$$g_h = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "Remember the factor of $2$ in $1 - 2h/R$ when $h \\ll R$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 4,
+        "part": "",
+        "page": 28,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q026",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The minimum speed with which an object is projected such that it permanently escapes from the gravitational field of the earth is called escape speed.</p><p>Obtain an expression for the escape speed from the earth.</p>",
+      "steps": [
+        "At the Earth's surface (radius $R$, mass $M$), an object of mass $m$ projected with speed $v_e$ has total energy $E = \\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "At infinity, both kinetic and potential energy vanish, so $E = 0$.",
+        "Equating by conservation of energy: $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R} \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Note that $g = GM/R^2$ converts the mass-radius form to the surface-gravity form $\\sqrt{2gR}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 5,
+        "part": "a",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q027",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>The minimum speed with which an object is projected such that it permanently escapes from the gravitational field of the earth is called escape speed.</p><p>Show that escape speed is $\\sqrt{2}$ times the orbital speed.</p>",
+      "steps": [
+        "For a satellite orbiting close to the Earth's surface ($R + h \\approx R$), orbital speed is $v_o = \\sqrt{\\frac{GM}{R}} = \\sqrt{gR}$.",
+        "Escape speed from the surface is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$.",
+        "Comparing the two: $v_e = \\sqrt{2}\\,v_o$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{2}\\,v_o$$",
+      "boardTip": "Quote both $v_o = \\sqrt{gR}$ and $v_e = \\sqrt{2gR}$ so the $\\sqrt{2}$ factor is immediate.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 5,
+        "part": "b",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q028",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The value of acceleration due to gravity decreases with depth.</p><p>Derive an expression for acceleration due to gravity at a depth '$d$' below the surface of Earth.</p>",
+      "steps": [
+        "Assuming uniform Earth density $\\rho$, mass $M = \\frac{4}{3}\\pi R^3\\rho$, so surface gravity is $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$.",
+        "At depth $d$ below the surface, only the inner concentric sphere of radius $R - d$ (mass $M' = \\frac{4}{3}\\pi (R-d)^3\\rho$) exerts net gravitational attraction (the outer shell exerts zero net force).",
+        "Thus $g_d = \\frac{GM'}{(R-d)^2} = \\frac{4}{3}\\pi G\\rho(R - d)$.",
+        "Dividing by $g$: $\\frac{g_d}{g} = \\frac{R - d}{R} = 1 - \\frac{d}{R} \\implies g_d = g\\left(1 - \\frac{d}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g_d = g\\left(1 - \\frac{d}{R}\\right)$$",
+      "boardTip": "Write $M' = \\frac{4}{3}\\pi (R-d)^3\\rho$ first—the common error is keeping $M$ constant instead of shrinking the enclosed mass.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+          "placement": "answer",
+          "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 6,
+        "part": "b-i",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q029",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>The value of acceleration due to gravity decreases with depth.</p><p>What is the weight of a body at the centre of Earth?</p>",
+      "steps": [
+        "Using $g_d = g\\left(1 - \\frac{d}{R}\\right)$, at the centre of the Earth $d = R$, so $g_d = 0$.",
+        "Therefore the weight $W = mg_d = 0$."
+      ],
+      "finalAnswer": "<p>Zero ($W = 0$).</p>",
+      "boardTip": "State that $g = 0$ at the centre ($d = R$), so weight $mg = 0$ while mass $m$ remains unchanged.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 6,
+        "part": "b-ii",
+        "page": 29,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q030",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>At what height above the Earth's surface is the value of $g$ the same as that in a mine $80\\ \\mathrm{km}$ deep?</p>",
+      "steps": [
+        "For small heights ($h \\ll R$), $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$; at depth $d$, $g_d = g\\left(1 - \\frac{d}{R}\\right)$.",
+        "Setting $g_h = g_d$: $g\\left(1 - \\frac{2h}{R}\\right) = g\\left(1 - \\frac{d}{R}\\right) \\implies 2h = d$.",
+        "For $d = 80\\ \\mathrm{km}$, $h = \\frac{80}{2} = 40\\ \\mathrm{km}$."
+      ],
+      "finalAnswer": "$$h = 40\\ \\mathrm{km}$$",
+      "boardTip": "Here $d = 80\\ \\mathrm{km} \\ll 6400\\ \\mathrm{km}$, so the small-$h$ formula is accurate; $g$ falls twice as fast with height as with depth.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2022,
+        "number": 16,
+        "part": "",
+        "page": 31,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q031",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Acceleration due to gravity depends on mass and radius of the planet.</p><p>Write an equation for acceleration due to gravity in terms of mass and radius of the planet.</p>",
+      "steps": [
+        "By Newton's universal law of gravitation, a mass $m$ on the surface of a planet of mass $M$ and radius $R$ experiences force $F = \\frac{GMm}{R^2}$.",
+        "Equating to its weight $mg$ gives $g = \\frac{GM}{R^2}$."
+      ],
+      "finalAnswer": "$$g = \\frac{GM}{R^2}$$",
+      "boardTip": "Define the symbols $G$ (universal gravitational constant), $M$ (mass of planet), and $R$ (radius of planet).",
       "figures": [],
       "source": {
         "chapter": 7,
         "kind": "improvement",
         "year": 2022,
         "number": 18,
-        "part": "",
+        "part": "a",
         "page": 32,
         "keyStatus": "key"
-      },
-      "legacy": {
+      }
+    },
+    {
+      "id": "ch07-q032",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2022"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>Acceleration due to gravity depends on mass and radius of the planet.</p><p>A body weighs $63\\ \\mathrm{N}$ on the surface of the Earth. What is the gravitational force on it due to the Earth at a height equal to half the radius of the Earth?</p>",
+      "steps": [
+        "At height $h = \\frac{R}{2}$, the distance from Earth's centre is $R + h = R + \\frac{R}{2} = \\frac{3R}{2}$.",
+        "Using the exact inverse-square formula: $g' = \\frac{GM}{(R+h)^2} = \\frac{GM}{(3R/2)^2} = \\frac{4}{9}\\frac{GM}{R^2} = \\frac{4}{9}g$.",
+        "Given surface weight $mg = 63\\ \\mathrm{N}$, the gravitational force at height $h = R/2$ is $mg' = \\frac{4}{9} \\times 63 = 28\\ \\mathrm{N}$."
+      ],
+      "finalAnswer": "$$F = 28\\ \\mathrm{N}$$",
+      "boardTip": "Do not use $1 - 2h/R$ here because $h = R/2$ is not small compared with $R$ (that would wrongly give $0\\ \\mathrm{N}$!).",
+      "figures": [],
+      "source": {
         "chapter": 7,
-        "question": 18,
-        "page": 32
+        "kind": "improvement",
+        "year": 2022,
+        "number": 18,
+        "part": "b",
+        "page": 32,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q033",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Write the value of escape velocity of an object from the surface of moon.</p>",
+      "steps": [
+        "Using $v_e = \\sqrt{2g_m R_m}$ with lunar surface gravity $g_m \\approx 1.62\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ and radius $R_m \\approx 1.74 \\times 10^6\\ \\mathrm{m}$ gives $v_e \\approx 2.37\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.",
+        "In Kerala HSE board keys and NCERT, this standard value is quoted as $2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$ (or $2.38\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "$$v_e \\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$$",
+      "boardTip": "DHSE June 2022 official key prints $2.3\\ \\mathrm{km}/\\mathrm{s}$ (about one-fifth of Earth's $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2022,
+        "number": 4,
+        "part": "",
+        "page": 2,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q034",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The value of acceleration due to gravity decreases with depth.</p><p>Derive an expression for acceleration due to gravity ($g$) at a depth '$d$' below the surface of Earth.</p>",
+      "steps": [
+        "Assuming uniform density $\\rho$ and Earth mass $M = \\frac{4}{3}\\pi R^3\\rho$, surface gravity is $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$.",
+        "At depth $d$ below the surface, the body lies at distance $R - d$ from the centre; only the inner sphere of radius $R - d$ (mass $M' = \\frac{4}{3}\\pi (R-d)^3\\rho$) attracts it.",
+        "Hence $g' = \\frac{GM'}{(R-d)^2} = \\frac{4}{3}\\pi G\\rho(R-d)$.",
+        "Dividing by $g$: $\\frac{g'}{g} = \\frac{R-d}{R} \\implies g' = g\\left(1 - \\frac{d}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g' = g\\left(1 - \\frac{d}{R}\\right)$$",
+      "boardTip": "Notice this expression is exact for a uniform sphere—no $d \\ll R$ approximation is needed.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+          "placement": "answer",
+          "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2022,
+        "number": 18,
+        "part": "a",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q035",
+      "marks": "1",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>The value of acceleration due to gravity decreases with depth.</p><p>What is the weight of a body at the centre of Earth?</p>",
+      "steps": [
+        "At the centre of the Earth, the depth is $d = R$.",
+        "Substituting into $g' = g\\left(1 - \\frac{d}{R}\\right)$ gives $g' = 0$, so the weight $W = mg' = 0$."
+      ],
+      "finalAnswer": "<p>Zero ($W = 0$).</p>",
+      "boardTip": "Weight vanishes at the centre because $g = 0$, though the mass of the body remains non-zero.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2022,
+        "number": 18,
+        "part": "b",
+        "page": 8,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q036",
+      "marks": "3",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Assuming satellite orbits around a planet to be circular,</p><p>Obtain expressions for orbital velocity and time period of a satellite around Earth.</p>",
+      "steps": [
+        "For a satellite of mass $m$ in a circular orbit of radius $r = R + h$ around Earth (mass $M$), gravitational force provides the centripetal force: $\\frac{mv_o^2}{r} = \\frac{GMm}{r^2}$.",
+        "Solving for orbital velocity: $v_o = \\sqrt{\\frac{GM}{r}} = \\sqrt{\\frac{GM}{R+h}}$.",
+        "Time period is the circumference divided by orbital speed: $T = \\frac{2\\pi r}{v_o} = \\frac{2\\pi r}{\\sqrt{GM/r}} = 2\\pi\\sqrt{\\frac{r^3}{GM}} = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$."
+      ],
+      "finalAnswer": "$$v_o = \\sqrt{\\frac{GM}{R+h}}, \\qquad T = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$$",
+      "boardTip": "DHSE June 2022 key awards 1 mark each for the force balance $\\frac{mv^2}{r} = \\frac{GMm}{r^2}$, the orbital velocity $v_o$, and the time period $T$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2022,
+        "number": 29,
+        "part": "a",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q037",
+      "marks": "2",
+      "examTags": [
+        "March 2022"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>Assuming satellite orbits around a planet to be circular,</p><p>Write one use each for geostationary and polar satellites.</p>",
+      "steps": [
+        "<strong>Geostationary satellites</strong> remain fixed over one spot on the equator ($T = 24\\ \\mathrm{h}$), making them ideal for telecommunications, television broadcasting, and continuous regional weather monitoring.",
+        "<strong>Polar satellites</strong> pass over both poles in low orbits scanning the entire Earth strip by strip, making them ideal for remote sensing, environmental/crop monitoring, meteorology, and military surveillance."
+      ],
+      "finalAnswer": "<p><strong>Geostationary:</strong> telecommunication and broadcasting. <strong>Polar:</strong> remote sensing and weather forecasting.</p>",
+      "boardTip": "Give one clear application for each type (1 + 1 marks).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2022,
+        "number": 29,
+        "part": "b",
+        "page": 12,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q038",
+      "marks": "2",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch07-t03"
+      ],
+      "question": "<p>State Newton's Universal Law of Gravitation.</p>",
+      "steps": [
+        "Every particle of matter in the universe attracts every other particle with a force that is directly proportional to the product of their masses and inversely proportional to the square of the distance between them, acting along the line joining the two masses.",
+        "Mathematically, for two masses $m_1$ and $m_2$ separated by distance $r$: $F = \\frac{Gm_1 m_2}{r^2}$, where $G = 6.67 \\times 10^{-11}\\ \\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$ is the universal gravitational constant."
+      ],
+      "finalAnswer": "<p>Every particle attracts every other particle with a force $F = \\frac{Gm_1 m_2}{r^2}$ directed along the line joining them.</p>",
+      "boardTip": "Include both the verbal statement and the mathematical formula $F = \\frac{Gm_1m_2}{r^2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "september",
+        "year": 2021,
+        "number": 12,
+        "part": "",
+        "page": 4,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q039",
+      "marks": "3",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Derive an expression for acceleration due to gravity at any point above the surface of Earth.</p>",
+      "steps": [
+        "On the Earth's surface (mass $M$, radius $R$), $g = \\frac{GM}{R^2}$.",
+        "At a point at height $h$ above the surface, the distance from Earth's centre is $R + h$, so $g' = \\frac{GM}{(R+h)^2}$.",
+        "Taking the ratio: $\\frac{g'}{g} = \\frac{R^2}{(R+h)^2} = \\left(1 + \\frac{h}{R}\\right)^{-2}$.",
+        "When $h \\ll R$, binomial approximation yields $g' \\approx g\\left(1 - \\frac{2h}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g' = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "DHSE 2021 key splits 3 marks as: $g = GM/R^2$ (1), $g' = GM/(R+h)^2$ (1), and ratio/final derivation (1).",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "september",
+        "year": 2021,
+        "number": 23,
+        "part": "",
+        "page": 6,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q040",
+      "marks": "4",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Derive an expression for escape velocity of an object from the surface of Earth.</p>",
+      "steps": [
+        "Escape speed ($v_e$) is the minimum speed required at Earth's surface so that the object escapes gravitational attraction and never returns.",
+        "At the surface (mass $M$, radius $R$), total mechanical energy of mass $m$ is $E_i = \\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "At infinity (where $K = 0$ and $U = 0$), $E_f = 0$.",
+        "By conservation of mechanical energy, $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$$",
+      "boardTip": "Define escape velocity briefly first and cite its Earth value ($11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) alongside the derivation for full 4 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "september",
+        "year": 2021,
+        "number": 30,
+        "part": "",
+        "page": 10,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q041",
+      "marks": "3",
+      "examTags": [
+        "September 2021"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Derive an expression for acceleration due to gravity at a depth below the surface of Earth.</p>",
+      "steps": [
+        "Assuming uniform Earth density $\\rho$, $M = \\frac{4}{3}\\pi R^3\\rho$, giving surface gravity $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$.",
+        "At depth $d$ below the surface, only the inner sphere of radius $R - d$ and mass $M' = \\frac{4}{3}\\pi(R - d)^3\\rho$ produces net gravity.",
+        "Thus $g_d = \\frac{GM'}{(R-d)^2} = \\frac{4}{3}\\pi G\\rho(R - d)$.",
+        "Dividing by $g$ yields $g_d = g\\left(1 - \\frac{d}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g_d = g\\left(1 - \\frac{d}{R}\\right)$$",
+      "boardTip": "Note: Part (a) of March 2021 Q40 (unit and dimensions of $G$, 2 marks) is covered in Unit 1 (ch01-q026).",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+          "placement": "answer",
+          "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "september",
+        "year": 2021,
+        "number": 40,
+        "part": "b",
+        "page": 14,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q042",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>State Kepler's Law of orbits and Law of periods.</p>",
+      "steps": [
+        "<strong>Law of orbits (Kepler's first law):</strong> Every planet revolves around the Sun in an elliptical orbit with the Sun located at one of its foci.",
+        "<strong>Law of periods (Kepler's third law):</strong> The square of the time period of revolution of a planet around the Sun is directly proportional to the cube of the semi-major axis of its elliptical orbit ($T^2 \\propto a^3$)."
+      ],
+      "finalAnswer": "<p><strong>Law of orbits:</strong> Planets move in ellipses with the Sun at one focus. <strong>Law of periods:</strong> $T^2 \\propto a^3$.</p>",
+      "boardTip": "State both laws distinctly (1 + 1 marks) and include $T^2 \\propto a^3$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-hspta-q25-ellipse-axes.png",
+          "placement": "answer",
+          "alt": "Elliptical orbit with semi-major axis 2a along PA, semi-minor axis 2b along BC, and foci S and S'.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 1,
+        "part": "",
+        "page": 47,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q043",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The minimum speed with which an object is projected such that it permanently escapes from gravitational field of earth is called escape speed.</p><p>Obtain an expression for escape speed from earth.</p>",
+      "steps": [
+        "At Earth's surface (mass $M$, radius $R$), total energy of mass $m$ launched at $v_e$ is $E_i = \\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "Just reaching infinity means $K_f = 0$ and $U_f = 0$, so total energy $E_f = 0$.",
+        "By energy conservation, $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R} \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Write the energy conservation statement explicitly before cancelling $m$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "a",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q044",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>The minimum speed with which an object is projected such that it permanently escapes from gravitational field of earth is called escape speed.</p><p>Show that escape speed is $\\sqrt{2}$ times orbital speed.</p>",
+      "steps": [
+        "For an orbit close to the Earth's surface, orbital speed is $v_o = \\sqrt{\\frac{GM}{R}} = \\sqrt{gR}$.",
+        "Escape speed from the surface is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} = \\sqrt{2}\\,v_o$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{2}\\,v_o$$",
+      "boardTip": "Both formulas use the same $g$ and $R$, making the $\\sqrt{2}$ ratio immediate.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "b",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q045",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2020"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>The minimum speed with which an object is projected such that it permanently escapes from gravitational field of earth is called escape speed.</p><p>Write one difference between geostationary and polar satellites.</p>",
+      "steps": [
+        "A <strong>geostationary satellite</strong> orbits in the equatorial plane at high altitude ($\\approx 35{,}800\\ \\mathrm{km}$) from west to east with a $24\\ \\mathrm{h}$ period, appearing stationary over one point on Earth.",
+        "A <strong>polar satellite</strong> orbits in a north–south plane over the poles at low altitude ($\\sim 500\\text{–}800\\ \\mathrm{km}$) with a short period ($\\sim 100\\ \\mathrm{min}$), scanning the whole Earth."
+      ],
+      "finalAnswer": "<p>Geostationary satellites orbit in the equatorial plane ($T = 24\\ \\mathrm{h}$, high altitude); polar satellites pass over the poles in low north–south orbits ($T \\approx 100\\ \\mathrm{min}$).</p>",
+      "boardTip": "State one crisp contrast (orbital plane, altitude, or period) for 1 mark.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2020,
+        "number": 2,
+        "part": "c",
+        "page": 48,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q046",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed of an object from the earth is $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>Define escape speed of an object.</p>",
+      "steps": [
+        "Escape speed is the minimum speed with which a body must be projected from the surface of a planet so that it overcomes gravitational attraction and never returns.",
+        "Equivalently, $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "<p><strong>Escape speed</strong> is the minimum speed of projection required for an object to escape a planet's gravitational pull permanently.</p>",
+      "boardTip": "DHSE March 2020 key gives 1 mark for the definition or formula.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "a",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q047",
+      "marks": "1",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed of an object from the earth is $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>How is escape speed related to the mass of the object?</p>",
+      "steps": [
+        "In $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$, $M$ is the mass of the Earth/planet, not the mass $m$ of the projected object.",
+        "Therefore, escape speed is independent of the mass of the object."
+      ],
+      "finalAnswer": "<p>Escape speed does <strong>not</strong> depend on the mass of the projected object.</p>",
+      "boardTip": "State clearly 'independent of the mass of the object'—it depends only on the planet's mass and radius.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2020,
+        "number": 3,
+        "part": "b",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q048",
+      "marks": "3",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Choose the correct alternative:</p><ul><li>(i) Acceleration due to gravity increases/decreases with increasing altitude.</li><li>(ii) Acceleration due to gravity increases/decreases with increasing depth.</li><li>(iii) The total energy of an orbiting satellite is negative of its kinetic/potential energy.</li><li>(iv) The polar satellite goes around the earth in a north-south direction/east-west direction.</li></ul>",
+      "steps": [
+        "(i) Since $g_h = \\frac{gR^2}{(R+h)^2}$, acceleration due to gravity <strong>decreases</strong> with increasing altitude.",
+        "(ii) Since $g_d = g\\left(1 - \\frac{d}{R}\\right)$, acceleration due to gravity <strong>decreases</strong> with increasing depth.",
+        "(iii) For a circular orbit, $K = \\frac{GMm}{2r}$ and $E = -\\frac{GMm}{2r} = -K$, so total energy is the negative of its <strong>kinetic energy</strong>.",
+        "(iv) Polar satellites pass over both poles in a <strong>north–south direction</strong>."
+      ],
+      "finalAnswer": "<p>(i) decreases; (ii) decreases; (iii) kinetic energy; (iv) north–south direction.</p>",
+      "boardTip": "In March 2020 key, answering any three of the four parts earns the full 3 marks.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "a",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q049",
+      "marks": "2",
+      "examTags": [
+        "March 2020"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>State Kepler's law of time periods.</p>",
+      "steps": [
+        "Kepler's third law (law of periods) states that the square of the time period of revolution of any planet around the Sun is directly proportional to the cube of the semi-major axis of its elliptical orbit.",
+        "Mathematically, $T^2 \\propto a^3$."
+      ],
+      "finalAnswer": "<p>The square of the orbital period is proportional to the cube of the semi-major axis: $T^2 \\propto a^3$.</p>",
+      "boardTip": "Write both the full sentence and $T^2 \\propto a^3$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2020,
+        "number": 4,
+        "part": "b",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q050",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Derive an expression for the variation of $g$ with height ($h$) above the surface of the earth.</p>",
+      "steps": [
+        "On the surface of the Earth (mass $M$, radius $R$), $g = \\frac{GM}{R^2}$.",
+        "At height $h$ above the surface, $g_h = \\frac{GM}{(R+h)^2}$.",
+        "Dividing gives $\\frac{g_h}{g} = \\frac{R^2}{(R+h)^2} = \\left(1 + \\frac{h}{R}\\right)^{-2}$.",
+        "For $h \\ll R$, binomial expansion gives $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g_h = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "Include the diagram showing distance $R + h$ from Earth's centre O.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 5,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q051",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>Kepler formulated three laws of planetary motion.</p><p>State the Kepler's law of periods.</p>",
+      "steps": [
+        "Kepler's law of periods (third law) states that the square of the orbital period of a planet around the Sun is proportional to the cube of the semi-major axis of its elliptical orbit.",
+        "In symbols: $T^2 \\propto a^3$."
+      ],
+      "finalAnswer": "<p>$T^2 \\propto a^3$ (square of the time period is proportional to the cube of the semi-major axis).</p>",
+      "boardTip": "Do not confuse semi-major axis $a$ with semi-minor axis $b$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "a",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q052",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch07-t09"
+      ],
+      "question": "<p>Kepler formulated three laws of planetary motion.</p><p>A Saturn year is $29.5$ times the earth year. How far is the Saturn from the sun if the earth is $1.5 \\times 10^9\\ \\mathrm{km}$ away from the sun?</p>",
+      "steps": [
+        "By Kepler's third law, $T^2 \\propto r^3$, so $\\left(\\frac{T_S}{T_E}\\right)^2 = \\left(\\frac{r_S}{r_E}\\right)^3 \\implies r_S = r_E\\left(\\frac{T_S}{T_E}\\right)^{2/3}$.",
+        "Given $\\frac{T_S}{T_E} = 29.5$, the factor is $(29.5)^{2/3} = (870.25)^{1/3} \\approx 9.547$.",
+        "Using the printed value $r_E = 1.5 \\times 10^9\\ \\mathrm{km}$: $r_S = 1.5 \\times 10^9 \\times 9.547 \\approx 1.43 \\times 10^{10}\\ \\mathrm{km}$.",
+        "Note: The actual Earth–Sun distance is $1.5 \\times 10^8\\ \\mathrm{km}$ ($1.5 \\times 10^{11}\\ \\mathrm{m}$), which gives Saturn's true distance $r_S = 1.5 \\times 10^8 \\times 9.547 \\approx 1.43 \\times 10^9\\ \\mathrm{km}$ ($1.43 \\times 10^{12}\\ \\mathrm{m}$); the printed $10^9\\ \\mathrm{km}$ is a paper misprint of $10^8\\ \\mathrm{km}$."
+      ],
+      "finalAnswer": "<p>For the printed $1.5 \\times 10^9\\ \\mathrm{km}$: $r_S \\approx 1.43 \\times 10^{10}\\ \\mathrm{km}$ (with the true Earth–Sun distance $1.5 \\times 10^8\\ \\mathrm{km}$, $r_S \\approx 1.43 \\times 10^9\\ \\mathrm{km}$).</p>",
+      "boardTip": "Always check powers of ten against $1\\ \\mathrm{AU} = 1.5 \\times 10^8\\ \\mathrm{km} = 1.5 \\times 10^{11}\\ \\mathrm{m}$; show the printed calculation cleanly and note the standard NCERT value $1.43 \\times 10^9\\ \\mathrm{km}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "b",
+        "page": 48,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q053",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2019"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>Kepler formulated three laws of planetary motion.</p><p>Of which conservation law is the Kepler's second law of planetary motion a consequence?</p>",
+      "steps": [
+        "The gravitational force on a planet acts radially towards the Sun, so it exerts zero torque ($\\vec{\\tau} = \\vec{r} \\times \\vec{F} = 0$) about the Sun.",
+        "Hence angular momentum $\\vec{L}$ is conserved, and areal velocity $\\frac{dA}{dt} = \\frac{L}{2m}$ remains constant."
+      ],
+      "finalAnswer": "<p>Law of conservation of angular momentum.</p>",
+      "boardTip": "Areal velocity $\\frac{dA}{dt} = \\frac{L}{2m}$, so constant areal velocity is directly equivalent to constant angular momentum $L$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2019,
+        "number": 6,
+        "part": "c",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q054",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>Earth satellites are objects which revolve around the earth.</p><p>Time period of a geostationary satellite is ______.</p>",
+      "steps": [
+        "A geostationary satellite stays over the same point on Earth's equator by matching Earth's rotation period.",
+        "Therefore its orbital time period is $24\\ \\mathrm{hours}$ ($1\\ \\text{day} = 86{,}400\\ \\mathrm{s}$)."
+      ],
+      "finalAnswer": "<p>$24\\ \\mathrm{hours}$ (same as that of Earth / $1\\ \\text{day}$).</p>",
+      "boardTip": "Always include the unit 'hours' (24 hours), not just the bare number 24.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "a",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q055",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Earth satellites are objects which revolve around the earth.</p><p>Derive an expression for the time period of a satellite.</p>",
+      "steps": [
+        "For a satellite in a circular orbit of radius $r = R + h$ around Earth (mass $M$), centripetal force is provided by gravity: $\\frac{mv_o^2}{R+h} = \\frac{GMm}{(R+h)^2} \\implies v_o = \\sqrt{\\frac{GM}{R+h}}$.",
+        "The time period is the orbital circumference divided by $v_o$: $T = \\frac{2\\pi(R+h)}{v_o}$.",
+        "Substituting $v_o$: $T = \\frac{2\\pi(R+h)}{\\sqrt{GM/(R+h)}} = \\frac{2\\pi(R+h)^{3/2}}{\\sqrt{GM}} = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$."
+      ],
+      "finalAnswer": "$$T = \\frac{2\\pi(R+h)^{3/2}}{\\sqrt{GM}} = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$$",
+      "boardTip": "March 2019 key awards $\\frac{1}{2}$ for force balance, $\\frac{1}{2}$ for $v_o^2 = GM/(R+h)$, and $1$ for $T$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "b",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q056",
+      "marks": "1",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch07-t09"
+      ],
+      "question": "<p>Earth satellites are objects which revolve around the earth.</p><p>By using the expression you derived above, show that motion of satellite obeys Kepler's law of periods.</p>",
+      "steps": [
+        "From $T = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$, squaring both sides gives $T^2 = \\frac{4\\pi^2}{GM}(R+h)^3$.",
+        "Since $\\frac{4\\pi^2}{GM}$ is a constant for Earth, letting $r = R + h$ gives $T^2 \\propto r^3$, which is Kepler's third law (law of periods)."
+      ],
+      "finalAnswer": "$$T^2 = \\frac{4\\pi^2}{GM}r^3 \\implies T^2 \\propto r^3$$",
+      "boardTip": "Square the derived expression for $T$ so the proportionality $T^2 \\propto (R+h)^3$ is explicit.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2019,
+        "number": 7,
+        "part": "c",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q057",
+      "marks": "2",
+      "examTags": [
+        "March 2019"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Derive an expression for escape speed from a planet.</p>",
+      "steps": [
+        "Consider a body of mass $m$ launched from the surface of a planet of mass $M$ and radius $R$ with escape speed $v_e$.",
+        "At the surface, total energy is $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$; at infinity, total energy is $0$.",
+        "By conservation of energy, $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "March 2019 key awards 1 mark for the energy equation and 1 mark for solving $v_e = \\sqrt{2GM/R}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2019,
+        "number": 8,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q058",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch07-t03"
+      ],
+      "question": "<p>Three objects with a mass of $40\\ \\mathrm{kg}$ each are placed in a straight line $50\\ \\mathrm{cm}$ apart. What is the net gravitational force at the centre object due to the other two?</p>",
+      "steps": [
+        "Let the three $40\\ \\mathrm{kg}$ masses $A$, $B$, $C$ lie on a straight line with $AB = BC = 50\\ \\mathrm{cm} = 0.50\\ \\mathrm{m}$.",
+        "The centre mass $B$ is attracted towards $A$ with magnitude $F_{BA} = \\frac{G(40)(40)}{(0.50)^2}$ and towards $C$ with equal magnitude $F_{BC} = \\frac{G(40)(40)}{(0.50)^2}$ in the opposite direction.",
+        "Hence the vector sum is $\\vec{F}_{\\text{net}} = \\vec{F}_{BA} + \\vec{F}_{BC} = 0$."
+      ],
+      "finalAnswer": "<p>$0\\ \\mathrm{N}$ (zero).</p>",
+      "boardTip": "Because the two outer masses are equal and equidistant on opposite sides, their gravitational pulls cancel exactly.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 9,
+        "part": "",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q059",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>Satellites are objects which revolve around the earth.</p><p>The direction of revolution of a geosynchronous satellite is from</p><ul><li>(i) east to west</li><li>(ii) west to east</li><li>(iii) north to south</li><li>(iv) south to north</li></ul>",
+      "steps": [
+        "To appear stationary (or have the same angular sense) relative to a rotating Earth, a geosynchronous satellite must rotate in the same direction as the Earth spins on its axis.",
+        "Since the Earth rotates from west to east, the satellite revolves from west to east."
+      ],
+      "finalAnswer": "<p>(ii) west to east.</p>",
+      "boardTip": "Remember: Sun rises in the east because Earth rotates west to east; geostationary satellites follow that same west-to-east sense.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "a",
+        "page": 48,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q060",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Satellites are objects which revolve around the earth.</p><p>Derive an expression for total energy of an orbiting satellite.</p>",
+      "steps": [
+        "For a satellite of mass $m$ in a circular orbit of radius $r = R + h$ around Earth (mass $M$), $\\frac{mv_o^2}{r} = \\frac{GMm}{r^2} \\implies mv_o^2 = \\frac{GMm}{r}$.",
+        "Its kinetic energy is $K = \\frac{1}{2}mv_o^2 = \\frac{GMm}{2r} = \\frac{GMm}{2(R+h)}$.",
+        "Its gravitational potential energy is $U = -\\frac{GMm}{r} = -\\frac{GMm}{R+h}$.",
+        "Total mechanical energy is $E = K + U = \\frac{GMm}{2(R+h)} - \\frac{GMm}{R+h} = -\\frac{GMm}{2(R+h)}$."
+      ],
+      "finalAnswer": "$$E = -\\frac{GMm}{2(R+h)}$$",
+      "boardTip": "Check the three signs: $K > 0$, $U = -2K < 0$, and $E = -K < 0$ (bound orbit).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "b",
+        "page": 49,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q061",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2018"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>Satellites are objects which revolve around the earth.</p><p>What is the magnitude of the angular velocity for a geosynchronous satellite?</p>",
+      "steps": [
+        "The time period of a geosynchronous satellite equals the Earth's rotation period, $T = 24\\ \\mathrm{h} = 24 \\times 3600 = 86{,}400\\ \\mathrm{s}$.",
+        "Its angular speed is $\\omega = \\frac{2\\pi}{T} = \\frac{2\\pi}{86{,}400} \\approx 7.27 \\times 10^{-5}\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "$$\\omega = \\frac{2\\pi}{86{,}400\\ \\mathrm{s}} \\approx 7.27 \\times 10^{-5}\\ \\mathrm{rad}\\,\\mathrm{s}^{-1}$$",
+      "boardTip": "Converting $24\\ \\mathrm{h}$ to $86{,}400\\ \\mathrm{s}$ is essential to get $\\mathrm{rad}\\,\\mathrm{s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2018,
+        "number": 10,
+        "part": "c",
+        "page": 49,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q062",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>If the zero of potential energy is at infinity, the total energy of an orbiting satellite is negative of its ______ energy.</p>",
+      "steps": [
+        "In a circular orbit of radius $r$, $K = \\frac{GMm}{2r}$ and $U = -\\frac{GMm}{r}$.",
+        "Hence total energy $E = K + U = -\\frac{GMm}{2r} = -K$, which is the negative of its kinetic energy."
+      ],
+      "finalAnswer": "<p>Kinetic energy.</p>",
+      "boardTip": "This holds for any bound circular orbit under an inverse-square force: $E = -K = \\frac{U}{2}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2018,
+        "number": 11,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q063",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Derive an expression for the escape velocity of an object from the surface of a planet.</p>",
+      "steps": [
+        "For an object of mass $m$ launched from the surface of a planet (mass $M$, radius $R$) with escape speed $v_e$, total energy at the surface is $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "At infinity both kinetic and potential energy are zero, so by conservation of energy $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$.",
+        "Solving gives $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "March 2018 key awards 1 mark for $-\\frac{GMm}{R} + \\frac{1}{2}mv^2 = 0$ and 1 mark for $v = \\sqrt{2GM/R}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2018,
+        "number": 12,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q064",
+      "marks": "2",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Acceleration due to gravity decreases with depth.</p><p>Prove the above statement by deriving the proper equation.</p>",
+      "steps": [
+        "Assuming uniform density $\\rho$, $M = \\frac{4}{3}\\pi R^3\\rho$, so surface gravity is $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$.",
+        "At depth $d$ below the surface, only the inner sphere of radius $R - d$ (mass $M' = \\frac{4}{3}\\pi(R-d)^3\\rho$) attracts the body.",
+        "Thus $g_d = \\frac{GM'}{(R-d)^2} = \\frac{4}{3}\\pi G\\rho(R-d)$.",
+        "Dividing by $g$ yields $g_d = g\\left(1 - \\frac{d}{R}\\right)$, which decreases linearly as $d$ increases."
+      ],
+      "finalAnswer": "$$g_d = g\\left(1 - \\frac{d}{R}\\right)$$",
+      "boardTip": "Because $1 - d/R < 1$ for $d > 0$, $g_d < g$, proving $g$ decreases with depth.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+          "placement": "answer",
+          "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2018,
+        "number": 13,
+        "part": "a",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q065",
+      "marks": "1",
+      "examTags": [
+        "March 2018"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Acceleration due to gravity decreases with depth.</p><p>Using the equation, show that acceleration due to gravity is maximum at the surface and zero at the centre of the earth.</p>",
+      "steps": [
+        "From $g_d = g\\left(1 - \\frac{d}{R}\\right)$ (and $g_h < g$ above the surface), at the Earth's surface $d = 0$, giving the maximum value $g_d = g$.",
+        "At the centre of the Earth, $d = R$, giving $g_d = g\\left(1 - \\frac{R}{R}\\right) = 0$."
+      ],
+      "finalAnswer": "<p>At the surface ($d = 0$): $g_d = g$ (maximum); at the centre ($d = R$): $g_d = 0$.</p>",
+      "boardTip": "Show both substitutions explicitly: $d = 0 \\implies g_d = g$ and $d = R \\implies g_d = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2018,
+        "number": 13,
+        "part": "b",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q066",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The value of acceleration due to gravity ($g$) is same for all objects at a given place. Derive an equation for the acceleration due to gravity in terms of radius ($R$) and mass ($M$) of the earth. Arrive at mathematical expressions for variation of $g$ below and above the surface of the earth.</p>",
+      "steps": [
+        "<strong>Surface $g$:</strong> Gravitational force on mass $m$ at the surface is $F = \\frac{GMm}{R^2}$. Equating to $mg$ gives $g = \\frac{GM}{R^2}$ (independent of $m$).",
+        "<strong>Below surface (depth $d$):</strong> With uniform density $\\rho$, $g = \\frac{4}{3}\\pi G\\rho R$ and at distance $R - d$ from the centre $g_d = \\frac{4}{3}\\pi G\\rho(R-d)$, giving $g_d = g\\left(1 - \\frac{d}{R}\\right)$.",
+        "<strong>Above surface (height $h$):</strong> At distance $R + h$ from the centre, $g_h = \\frac{GM}{(R+h)^2} = \\frac{gR^2}{(R+h)^2}$.",
+        "For $h \\ll R$, binomial expansion gives $g_h \\approx g\\left(1 - \\frac{2h}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g = \\frac{GM}{R^2}, \\qquad g_d = g\\left(1 - \\frac{d}{R}\\right), \\qquad g_h = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right)$$",
+      "boardTip": "Organise this 4-mark answer under three clear subheadings: surface $g$, variation with depth $d$, and variation with height $h$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 14,
+        "part": "",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q067",
+      "marks": "4",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch07-t08"
+      ],
+      "question": "<p>What is gravitational potential energy? Derive an expression for the gravitational potential energy and gravitational potential?</p>",
+      "steps": [
+        "<strong>Definition:</strong> Gravitational potential energy at a point is the work done in bringing a body from infinity to that point in the gravitational field without acceleration.",
+        "<strong>Derivation of $U$:</strong> At distance $x$ from the centre of mass $M$, the attractive force on mass $m$ is $F = \\frac{GMm}{x^2}$.",
+        "Work done in bringing $m$ from $\\infty$ to distance $r$ is $W = \\int_{\\infty}^{r} \\frac{GMm}{x^2}\\,dx = GMm\\left[-\\frac{1}{x}\\right]_{\\infty}^{r} = -\\frac{GMm}{r}$, so $U = -\\frac{GMm}{r}$.",
+        "<strong>Gravitational potential $V$:</strong> Potential is potential energy per unit mass, $V = \\frac{U}{m} = -\\frac{GM}{r}$."
+      ],
+      "finalAnswer": "$$U = -\\frac{GMm}{r}, \\qquad V = -\\frac{GM}{r}$$",
+      "boardTip": "Write the general distance $r$ (or $R$ at Earth's surface) and show $V = U/m$ clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 15,
+        "part": "",
+        "page": 49,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q068",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2017"
+      ],
+      "topicIds": [
+        "ch07-t08"
+      ],
+      "question": "<p>The maximum value of gravitational potential is ______</p><ul><li>(a) one</li><li>(b) zero</li><li>(c) between one and zero</li><li>(d) infinite</li></ul>",
+      "steps": [
+        "Gravitational potential at distance $r$ from a mass $M$ is $V = -\\frac{GM}{r}$.",
+        "For all finite $r > 0$, $V$ is negative; as $r \\to \\infty$, $V$ increases towards $0$. Hence its maximum value is zero."
+      ],
+      "finalAnswer": "<p>(b) zero.</p>",
+      "boardTip": "Since $V \\le 0$ everywhere (with zero at infinity), $0$ is greater than any negative value.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2017,
+        "number": 16,
+        "part": "",
+        "page": 49,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q069",
+      "marks": "1",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed from the surface of the earth is given by ______</p><ul><li>(i) $\\sqrt{2gR_E}$</li><li>(ii) $\\sqrt{gR_E}$</li><li>(iii) $\\sqrt{3gR_E}$</li><li>(iv) $\\sqrt{g^2 R_E}$</li></ul>",
+      "steps": [
+        "From conservation of mechanical energy, escape speed from Earth's surface is $v_e = \\sqrt{\\frac{2GM_E}{R_E}}$.",
+        "Using $g = \\frac{GM_E}{R_E^2}$ gives $v_e = \\sqrt{2gR_E}$, which is option (i)."
+      ],
+      "finalAnswer": "<p>(i) $\\sqrt{2gR_E}$</p>",
+      "boardTip": "Do not confuse escape speed $\\sqrt{2gR_E}$ with near-Earth orbital speed $\\sqrt{gR_E}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2017,
+        "number": 17,
+        "part": "a",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q070",
+      "marks": "3",
+      "examTags": [
+        "March 2017"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>An artificial satellite circulating the earth is at a height $3400\\ \\mathrm{km}$ from the surface of the earth. If the radius of the earth is $6400\\ \\mathrm{km}$ and $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$, calculate the orbital velocity of the satellite.</p>",
+      "steps": [
+        "Orbital velocity at height $h$ is $v_o = \\sqrt{\\frac{GM_E}{R_E + h}}$. Using $GM_E = gR_E^2$, we have $v_o = \\sqrt{\\frac{gR_E^2}{R_E + h}} = R_E\\sqrt{\\frac{g}{R_E + h}}$.",
+        "Convert distances to SI units: $R_E = 6400\\ \\mathrm{km} = 6.4 \\times 10^6\\ \\mathrm{m}$ and $h = 3400\\ \\mathrm{km} = 3.4 \\times 10^6\\ \\mathrm{m}$, so $R_E + h = 9800\\ \\mathrm{km} = 9.8 \\times 10^6\\ \\mathrm{m}$.",
+        "Substitute: $v_o = 6.4 \\times 10^6 \\sqrt{\\frac{9.8}{9.8 \\times 10^6}} = 6.4 \\times 10^6 \\times 10^{-3} = 6.4 \\times 10^3\\ \\mathrm{m}\\,\\mathrm{s}^{-1} = 6.4\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "$$v_o = 6.4 \\times 10^3\\ \\mathrm{m}\\,\\mathrm{s}^{-1} = 6.4\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$$",
+      "boardTip": "Notice $6400 + 3400 = 9800\\ \\mathrm{km} = 9.8 \\times 10^6\\ \\mathrm{m}$ cancels $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ cleanly!",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2017,
+        "number": 17,
+        "part": "b",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q071",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch07-t02"
+      ],
+      "question": "<p>State Kepler's second law of planetary motion (Law of areas).</p>",
+      "steps": [
+        "Kepler's second law governs the rate at which a planet sweeps out area around the Sun.",
+        "Statement: The line joining the planet to the Sun sweeps out equal areas in equal intervals of time ($\\frac{dA}{dt} = \\text{constant}$)."
+      ],
+      "finalAnswer": "<p>The line joining a planet to the Sun sweeps out equal areas in equal intervals of time.</p>",
+      "boardTip": "State both 'equal areas' and 'equal intervals of time' clearly.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "a",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q072",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Derive an equation for the orbital velocity of a satellite.</p>",
+      "steps": [
+        "Consider a satellite of mass $m$ moving with speed $v_o$ in a circular orbit at height $h$ above Earth (mass $M$, radius $R$).",
+        "The gravitational force provides the required centripetal force: $\\frac{mv_o^2}{R+h} = \\frac{GMm}{(R+h)^2}$.",
+        "Solving for $v_o$: $v_o = \\sqrt{\\frac{GM}{R+h}} = \\sqrt{\\frac{gR^2}{R+h}}$."
+      ],
+      "finalAnswer": "$$v_o = \\sqrt{\\frac{GM}{R+h}} = \\sqrt{\\frac{gR^2}{R+h}}$$",
+      "boardTip": "Notice $v_o$ is independent of the satellite's mass $m$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "b",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q073",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2016"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>Escape velocity of a planet is $20\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$. Find the orbital velocity of the smallest possible orbit.</p>",
+      "steps": [
+        "For the smallest possible orbit (just grazing the planet's surface), $v_e = \\sqrt{2}\\,v_o$.",
+        "Therefore $v_o = \\frac{v_e}{\\sqrt{2}} = \\frac{20}{\\sqrt{2}} = 10\\sqrt{2} \\approx 14.14\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "$$v_o = \\frac{20}{\\sqrt{2}} \\approx 14.14\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$$",
+      "boardTip": "'Smallest possible orbit' means $h \\approx 0$ (radius $\\approx R$), where $v_e = \\sqrt{2}\\,v_o$ holds.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2016,
+        "number": 18,
+        "part": "c",
+        "page": 49,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q074",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration due to gravity may vary with altitude and depth.</p><p>Arrive at an expression for acceleration due to gravity at a height $h$ ($h \\ll R_E$).</p>",
+      "steps": [
+        "On Earth's surface, $g = \\frac{GM}{R_E^2}$; at height $h$, $g_h = \\frac{GM}{(R_E + h)^2}$.",
+        "Taking the ratio: $\\frac{g_h}{g} = \\frac{R_E^2}{(R_E + h)^2} = \\left(1 + \\frac{h}{R_E}\\right)^{-2}$.",
+        "Since $h \\ll R_E$, binomial expansion gives $g_h \\approx g\\left(1 - \\frac{2h}{R_E}\\right)$."
+      ],
+      "finalAnswer": "$$g_h \\approx g\\left(1 - \\frac{2h}{R_E}\\right)$$",
+      "boardTip": "Keep only the first-order term $-2h/R_E$ once the condition $h \\ll R_E$ is invoked.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "a",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q075",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>The acceleration due to gravity may vary with altitude and depth.</p><p>Why does a satellite need no fuel to go around a planet in its fixed orbit?</p>",
+      "steps": [
+        "In a stable circular orbit, the gravitational attraction of the planet acts radially inward, providing the exact centripetal force needed to bend the satellite's path continuously.",
+        "Because this gravitational force is always perpendicular to the instantaneous velocity (displacement), it does zero work ($W = F\\,ds\\cos 90^\\circ = 0$), and in the near-vacuum of space there is negligible air drag—so no fuel is needed to maintain orbital speed."
+      ],
+      "finalAnswer": "<p>The planet's gravitational force provides the necessary centripetal force perpendicular to the motion (doing zero work), and there is negligible atmospheric drag in space.</p>",
+      "boardTip": "Mention both that gravity supplies the centripetal force and that it does no work perpendicular to velocity.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "b",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q076",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration due to gravity may vary with altitude and depth.</p><p>Acceleration due to gravity is independent of ______ (mass of earth / mass of body).</p>",
+      "steps": [
+        "Since $g = \\frac{GM}{R^2}$, $g$ depends on the mass $M$ and radius $R$ of the Earth.",
+        "The mass of the falling body does not appear in $g = \\frac{GM}{R^2}$."
+      ],
+      "finalAnswer": "<p>Mass of body.</p>",
+      "boardTip": "All objects fall at the same rate in vacuum regardless of their mass.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2016,
+        "number": 19,
+        "part": "c",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q077",
+      "marks": "1",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a particle to overcome the gravitational pull of earth, it is projected with a minimum velocity.</p><p>Name the minimum velocity.</p>",
+      "steps": [
+        "The minimum speed needed for a projectile to leave a planet's gravitational pull and never return is defined as escape velocity (or escape speed).",
+        "For Earth, this minimum speed is about $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Escape velocity (or escape speed).</p>",
+      "boardTip": "Either 'escape velocity' or 'escape speed' is accepted; speed is strictly the scalar magnitude.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "a",
+        "page": 50,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q078",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a particle to overcome the gravitational pull of earth, it is projected with a minimum velocity.</p><p>Obtain an expression for the above minimum velocity.</p>",
+      "steps": [
+        "At the Earth's surface (mass $M$, radius $R$), total energy of mass $m$ launched at $v_e$ is $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "Setting total energy at infinity to zero: $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Show the energy conservation step explicitly before writing $\\sqrt{2gR}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "b",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q079",
+      "marks": "2",
+      "examTags": [
+        "March 2016"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>For a particle to overcome the gravitational pull of earth, it is projected with a minimum velocity.</p><p>A ball bounces more on the surface of the moon than on the earth. Explain why.</p>",
+      "steps": [
+        "For an upward rebound speed $u$, the maximum height reached is $H = \\frac{u^2}{2g}$, which is inversely proportional to $g$.",
+        "On the Moon, $g_{\\text{moon}} \\approx \\frac{1}{6}g_{\\text{earth}}$, so the ball's weight is six times smaller and it rises much higher on each bounce."
+      ],
+      "finalAnswer": "<p>Acceleration due to gravity on the Moon is about $\\frac{1}{6}$ of that on Earth, so for the same rebound speed $H = \\frac{u^2}{2g}$ is much greater on the Moon.</p>",
+      "boardTip": "Quoting $g_{\\text{moon}} \\approx \\frac{1}{6}g_{\\text{earth}}$ and $H = \\frac{u^2}{2g}$ gives a crisp 2-mark explanation.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2016,
+        "number": 20,
+        "part": "c",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q080",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a body to leave from earth's gravitational field, it should be projected with a minimum velocity.</p><p>Name the velocity.</p>",
+      "steps": [
+        "The minimum velocity needed to escape Earth's gravitational field permanently is called escape velocity (escape speed).",
+        "At Earth's surface its value is approximately $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Escape velocity (escape speed).</p>",
+      "boardTip": "One clear term answers this 1-mark sub-part.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 21,
+        "part": "a-i",
+        "page": 50,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q081",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a body to leave from earth's gravitational field, it should be projected with a minimum velocity.</p><p>Derive an expression for this velocity.</p>",
+      "steps": [
+        "Let mass $m$ be launched from Earth's surface (mass $M$, radius $R$) with escape speed $v_e$. Its surface energy is $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "By conservation of mechanical energy, equating to zero total energy at infinity gives $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R} \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Substitute $GM = gR^2$ to present both forms.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 21,
+        "part": "a-ii",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q082",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2015"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a body to leave from earth's gravitational field, it should be projected with a minimum velocity.</p><p>The moon does not have an atmosphere around it. Give reason.</p>",
+      "steps": [
+        "Because of the Moon's small mass and radius, its surface escape speed is very low ($v_e \\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$).",
+        "At lunar temperatures, the rms thermal speed of gas molecules exceeds $v_e$ ($v_{\\text{rms}} > v_e$), so gas molecules escape into space."
+      ],
+      "finalAnswer": "<p>The escape speed on the Moon ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) is smaller than the rms speed of gas molecules, so all gases escape.</p>",
+      "boardTip": "Contrast $v_e \\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$ with Earth's $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$ and $v_{\\text{rms}}$ of gases.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2015,
+        "number": 21,
+        "part": "b",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q083",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Our earth has several artificial satellites. But the moon is the only natural satellite.</p><p>If acceleration due to gravity at the surface of earth is '$g$', arrive at the expression for acceleration due to gravity at a depth '$d$'.</p>",
+      "steps": [
+        "Assuming uniform density $\\rho$, $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$.",
+        "At depth $d$, only the inner sphere of radius $R - d$ contributes, so $g_d = \\frac{4}{3}\\pi G\\rho(R-d)$.",
+        "Dividing gives $g_d = g\\left(1 - \\frac{d}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g_d = g\\left(1 - \\frac{d}{R}\\right)$$",
+      "boardTip": "Show the density substitution $M = \\frac{4}{3}\\pi R^3\\rho$ explicitly.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+          "placement": "answer",
+          "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2015,
+        "number": 22,
+        "part": "a",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q084",
+      "marks": "2",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>Our earth has several artificial satellites. But the moon is the only natural satellite.</p><p>Distance to the moon from the earth is $3.84 \\times 10^8\\ \\mathrm{m}$ and the time period of the moon's revolution is $27.3\\ \\mathrm{days}$. Obtain the mass of the earth. (Gravitational constant $G = 6.67 \\times 10^{-11}\\ \\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$)</p>",
+      "steps": [
+        "By Kepler's third law / circular orbital motion, $T^2 = \\frac{4\\pi^2 r^3}{GM_E} \\implies M_E = \\frac{4\\pi^2 r^3}{G T^2}$.",
+        "Convert period to seconds: $T = 27.3 \\times 24 \\times 3600 = 2.35872 \\times 10^6\\ \\mathrm{s}$.",
+        "Compute numerator and denominator: $r^3 = (3.84 \\times 10^8)^3 = 5.6623 \\times 10^{25}\\ \\mathrm{m}^3$; $T^2 = 5.5636 \\times 10^{12}\\ \\mathrm{s}^2$.",
+        "Substitute: $M_E = \\frac{4\\pi^2 \\times 5.6623 \\times 10^{25}}{6.67 \\times 10^{-11} \\times 5.5636 \\times 10^{12}} \\approx 6.02 \\times 10^{24}\\ \\mathrm{kg}$."
+      ],
+      "finalAnswer": "$$M_E \\approx 6.02 \\times 10^{24}\\ \\mathrm{kg}$$",
+      "boardTip": "Convert $27.3\\ \\mathrm{days}$ into seconds ($27.3 \\times 86{,}400$) before squaring $T$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2015,
+        "number": 22,
+        "part": "b",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q085",
+      "marks": "1",
+      "examTags": [
+        "March 2015"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>Our earth has several artificial satellites. But the moon is the only natural satellite.</p><p>How do you explain weightlessness in an artificial satellite?</p>",
+      "steps": [
+        "Both the satellite and the astronaut inside it fall freely towards the Earth with the exact same centripetal acceleration $g_{\\text{orbit}} = \\frac{GM}{(R+h)^2}$.",
+        "Consequently, the astronaut exerts no normal force on the satellite floor (and the floor exerts zero normal reaction $N = 0$), producing the sensation of weightlessness."
+      ],
+      "finalAnswer": "<p>Both the satellite and the astronaut are in a state of free fall with the same acceleration, so the normal reaction on the astronaut is zero.</p>",
+      "boardTip": "Do NOT say gravity is zero in orbit—gravity is non-zero and provides the centripetal acceleration; weightlessness means zero normal reaction ($N = 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2015,
+        "number": 22,
+        "part": "c",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q086",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch07-t03"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Column A</th><th>Column B</th></tr></thead><tbody><tr><td>(a) Kepler's laws</td><td>(i) Scalar</td></tr><tr><td>(b) Gravitational constant</td><td>(ii) Planetary motion</td></tr><tr><td>(c) Velocity</td><td>(iii) Inertia</td></tr><tr><td>(d) Newton's first law of motion</td><td>(iv) $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$</td></tr><tr><td>(e) Acceleration due to gravity</td><td>(v) $[LT^{-1}]$</td></tr><tr><td>(f) Distance</td><td>(vi) $6.67 \\times 10^{-11}\\ \\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$</td></tr></tbody></table>",
+      "steps": [
+        "(a) Kepler's three laws describe planetary motion around the Sun $\\rightarrow$ (ii).",
+        "(b) Universal gravitational constant $G = 6.67 \\times 10^{-11}\\ \\mathrm{N}\\,\\mathrm{m}^2\\,\\mathrm{kg}^{-2}$ $\\rightarrow$ (vi).",
+        "(c) Velocity has dimensional formula $[LT^{-1}]$ $\\rightarrow$ (v).",
+        "(d) Newton's first law is the law of inertia $\\rightarrow$ (iii).",
+        "(e) Standard value of acceleration due to gravity on Earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ $\\rightarrow$ (iv).",
+        "(f) Distance is a scalar quantity $\\rightarrow$ (i)."
+      ],
+      "finalAnswer": "<p>(a) $\\rightarrow$ (ii), (b) $\\rightarrow$ (vi), (c) $\\rightarrow$ (v), (d) $\\rightarrow$ (iii), (e) $\\rightarrow$ (iv), (f) $\\rightarrow$ (i).</p>",
+      "boardTip": "Saju K. John records the mark split as $6 \\times \\frac{1}{2} = 3$; double-check units vs dimensions when matching (e) and (c).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 23,
+        "part": "",
+        "page": 50,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q087",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>The velocity of a satellite in its orbit is called orbital velocity.</p><p>Find the relation between orbital velocity and escape velocity.</p>",
+      "steps": [
+        "For a satellite revolving close to Earth's surface ($R + h \\approx R$), orbital velocity is $v_o = \\sqrt{\\frac{GM}{R}} = \\sqrt{gR}$.",
+        "Escape velocity from the surface is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$.",
+        "Dividing gives $\\frac{v_e}{v_o} = \\sqrt{2}$, so $v_e = \\sqrt{2}\\,v_o$ (or $v_o = \\frac{v_e}{\\sqrt{2}}$)."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{2}\\,v_o$$",
+      "boardTip": "Write both $v_o = \\sqrt{gR}$ and $v_e = \\sqrt{2gR}$ before taking their ratio.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 24,
+        "part": "a",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q088",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>The velocity of a satellite in its orbit is called orbital velocity.</p><p>What is a geostationary satellite?</p>",
+      "steps": [
+        "A geostationary satellite is an artificial satellite revolving around the Earth in the equatorial plane from west to east with an orbital period equal to Earth's rotation period ($24\\ \\mathrm{hours}$).",
+        "Because its angular speed matches Earth's spin, it appears stationary from any point on Earth."
+      ],
+      "finalAnswer": "<p>A <strong>geostationary satellite</strong> is an equatorial satellite revolving west to east with a $24\\ \\mathrm{h}$ period, appearing stationary relative to a point on Earth.</p>",
+      "boardTip": "Mention equatorial plane, $24\\ \\mathrm{h}$ period, and west-to-east sense.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 24,
+        "part": "b",
+        "page": 50,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q089",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2014"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The velocity of a satellite in its orbit is called orbital velocity.</p><p>Moon has no atmosphere. Why?</p>",
+      "steps": [
+        "The escape speed on the Moon's surface is very small ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$).",
+        "The rms velocity of gas molecules is greater than this escape speed, so gas molecules escape into space."
+      ],
+      "finalAnswer": "<p>Gas molecules have rms speed greater than the Moon's low escape speed ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$), so they escape.</p>",
+      "boardTip": "State $v_{\\text{rms}} > v_e$ for the Moon.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2014,
+        "number": 24,
+        "part": "c",
+        "page": 50,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q090",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Choose the correct alternative.</p><p>Escape velocity is independent of the mass of the earth / the mass of the body.</p>",
+      "steps": [
+        "From $v_e = \\sqrt{\\frac{2GM_E}{R_E}}$, escape velocity depends directly on the Earth's mass $M_E$ and radius $R_E$.",
+        "The mass $m$ of the projected body cancels out of the energy equation, so $v_e$ is independent of the mass of the body."
+      ],
+      "finalAnswer": "<p>The mass of the body.</p>",
+      "boardTip": "Read the two alternatives carefully: $v_e$ depends on Earth's mass, and is independent of the body's mass.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 25,
+        "part": "a",
+        "page": 51,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q091",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t03"
+      ],
+      "question": "<p>Choose the correct alternative.</p><p>Gravitational force / weak nuclear force is the weakest fundamental force.</p>",
+      "steps": [
+        "The four fundamental forces in order of increasing relative strength are: gravitational ($\\sim 10^{-39}$), weak nuclear ($\\sim 10^{-13}$), electromagnetic ($\\sim 10^{-2}$), and strong nuclear ($1$).",
+        "Thus gravitational force is the weakest fundamental force in nature."
+      ],
+      "finalAnswer": "<p>Gravitational force.</p>",
+      "boardTip": "Gravitational force is weakest, even though it dominates on astronomical scales because it is always attractive and long-ranged.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 25,
+        "part": "b",
+        "page": 51,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q092",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Earth satellites are objects which revolve around the earth. Consider a satellite at a height '$h$' from the surface of the earth.</p><p>Give an equation for its orbital velocity.</p>",
+      "steps": [
+        "Equating centripetal force to gravitational force at radius $R + h$: $\\frac{mv_o^2}{R+h} = \\frac{GMm}{(R+h)^2}$.",
+        "Solving gives $v_o = \\sqrt{\\frac{GM}{R+h}}$."
+      ],
+      "finalAnswer": "$$v_o = \\sqrt{\\frac{GM}{R+h}}$$",
+      "boardTip": "Note $R + h$ in the denominator (not $R$), because the satellite is at height $h$ above the surface.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 26,
+        "part": "a",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q093",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Earth satellites are objects which revolve around the earth. Consider a satellite at a height '$h$' from the surface of the earth.</p><p>Obtain an equation for the period of the above satellite.</p>",
+      "steps": [
+        "The orbital period is the circumference $2\\pi(R+h)$ divided by orbital speed $v_o = \\sqrt{\\frac{GM}{R+h}}$.",
+        "Thus $T = \\frac{2\\pi(R+h)}{v_o} = \\frac{2\\pi(R+h)}{\\sqrt{GM/(R+h)}} = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$."
+      ],
+      "finalAnswer": "$$T = 2\\pi\\sqrt{\\frac{(R+h)^3}{GM}}$$",
+      "boardTip": "Also remember the surface-gravity substitution $GM = gR^2$, giving $T = 2\\pi\\sqrt{\\frac{(R+h)^3}{gR^2}}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 26,
+        "part": "b",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q094",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>Earth satellites are objects which revolve around the earth. Consider a satellite at a height '$h$' from the surface of the earth.</p><p>Distinguish between geostationary satellites and polar satellites.</p>",
+      "steps": [
+        "<strong>Geostationary satellites:</strong> Orbit in the equatorial plane (west to east) at $\\approx 35{,}800\\ \\mathrm{km}$ altitude with a $24\\ \\mathrm{h}$ period; used for telecommunications and broadcasting.",
+        "<strong>Polar satellites:</strong> Orbit over the north and south poles at low altitude ($500\\text{–}800\\ \\mathrm{km}$) with a $\\sim 100\\ \\mathrm{min}$ period; used for remote sensing and weather mapping."
+      ],
+      "finalAnswer": "<p>Geostationary satellites have a $24\\ \\mathrm{h}$ equatorial orbit at high altitude, whereas polar satellites follow low-altitude north–south polar orbits ($\\sim 100\\ \\mathrm{min}$ period).</p>",
+      "boardTip": "Give at least two contrasting points (plane/altitude or period/use) in a brief comparison.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 26,
+        "part": "c",
+        "page": 51,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q095",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The value of acceleration due to gravity is maximum on the surface of the earth.</p><p>Write the relation between acceleration due to gravity and gravitational constant.</p>",
+      "steps": [
+        "Equating the weight $mg$ of a mass $m$ on Earth's surface to the gravitational pull $\\frac{GMm}{R^2}$ gives $g = \\frac{GM}{R^2}$.",
+        "Here $M$ is Earth's mass, $R$ is Earth's radius, and $G$ is the universal gravitational constant."
+      ],
+      "finalAnswer": "$$g = \\frac{GM}{R^2}$$",
+      "boardTip": "Always distinguish clearly between small $g$ (acceleration due to gravity) and capital $G$ (universal gravitational constant).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "a",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q096",
+      "marks": "2",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The value of acceleration due to gravity is maximum on the surface of the earth.</p><p>Obtain an equation for the variation of '$g$' with height.</p>",
+      "steps": [
+        "At the surface, $g = \\frac{GM}{R^2}$; at height $h$ above the surface, $g_h = \\frac{GM}{(R+h)^2}$.",
+        "Dividing gives $g_h = g\\frac{R^2}{(R+h)^2} = g\\left(1 + \\frac{h}{R}\\right)^{-2} \\approx g\\left(1 - \\frac{2h}{R}\\right)$ for $h \\ll R$."
+      ],
+      "finalAnswer": "$$g_h = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "Show the exact form first, then state $h \\ll R$ before the binomial approximation.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "b",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q097",
+      "marks": "1",
+      "examTags": [
+        "March 2014"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The value of acceleration due to gravity is maximum on the surface of the earth.</p><p>Draw a graph showing the variation of '$g$' with depth and height from the surface of the earth. Assume that the density of earth is constant.</p>",
+      "steps": [
+        "Inside the Earth ($0 \\le r \\le R$), $g(r) = \\frac{g_s r}{R}$ rises linearly from $0$ at the centre ($r = 0$) to its maximum $g_s$ at the surface ($r = R$).",
+        "Outside the Earth ($r > R$), $g(r) = g_s\\frac{R^2}{r^2}$ falls inversely as $r^2$ ($\\frac{1}{4}g_s$ at $r = 2R$, $\\frac{1}{9}g_s$ at $r = 3R$)."
+      ],
+      "finalAnswer": "<p>Straight line rising from $0$ at $r = 0$ to $g_s$ at $r = R$, followed by a $1/r^2$ hyperbolic decay for $r > R$.</p>",
+      "boardTip": "Label $r = R$ (peak $g_s$), the linear portion $0 \\le r \\le R$, and the curved $1/r^2$ tail for $r > R$.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-hspta-q08-g-vs-r-ans.png",
+          "placement": "answer",
+          "alt": "Graph of acceleration due to gravity g versus distance r from Earth's centre, rising linearly to gs at r = R and falling as 1/r^2 for r > R.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2014,
+        "number": 27,
+        "part": "c",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q098",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a particle to leave from the earth's field, it should be projected with a minimum velocity.</p><p>Name the velocity.</p>",
+      "steps": [
+        "The minimum launch velocity required to escape a planet's gravitational field completely is called escape velocity (escape speed).",
+        "For Earth its value is about $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Escape velocity (escape speed).</p>",
+      "boardTip": "State 'escape velocity' or 'escape speed'.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "a",
+        "page": 51,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q099",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a particle to leave from the earth's field, it should be projected with a minimum velocity.</p><p>Obtain the expression for the above velocity.</p>",
+      "steps": [
+        "By conservation of mechanical energy between the surface ($r = R$) and infinity ($E_f = 0$): $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0$.",
+        "Solving gives $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "State conservation of energy and set $K_\\infty + U_\\infty = 0$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "b",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q100",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>For a particle to leave from the earth's field, it should be projected with a minimum velocity.</p><p>An elephant and an ant are to be projected from earth into space. Whether the velocities required for doing so are the same or different? Justify your answer.</p>",
+      "steps": [
+        "Escape speed from Earth is $v_e = \\sqrt{\\frac{2GM_E}{R_E}} = \\sqrt{2gR_E}$, where $M_E$ and $R_E$ are the Earth's mass and radius.",
+        "Because the mass $m$ of the projected body cancels out, the same escape speed ($11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) is required for both the elephant and the ant."
+      ],
+      "finalAnswer": "<p><strong>Same</strong>; escape velocity $v_e = \\sqrt{2gR_E}$ is independent of the mass of the projected body.</p>",
+      "boardTip": "Note that the *energy* or *force* needed differs for elephant vs ant, but the required *velocity* is identical.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "c",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q101",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>For a particle to leave from the earth's field, it should be projected with a minimum velocity.</p><p>Find the period of a simple pendulum, if this experiment is performed inside a satellite.</p>",
+      "steps": [
+        "The time period of a simple pendulum is $T = 2\\pi\\sqrt{\\frac{l}{g_{\\text{eff}}}}$.",
+        "Inside an orbiting satellite, bodies are in free fall (weightlessness), so the effective acceleration due to gravity is $g_{\\text{eff}} = 0$, giving $T = \\infty$ (the pendulum does not oscillate)."
+      ],
+      "finalAnswer": "<p>Infinite ($T = \\infty$; the pendulum does not oscillate).</p>",
+      "boardTip": "Specify $g_{\\text{eff}} = 0$ inside the free-falling satellite so $T = 2\\pi\\sqrt{l/g_{\\text{eff}}} \\to \\infty$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 28,
+        "part": "d",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q102",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration due to gravity ($g$) on the surface of the earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.</p><p>Define acceleration due to gravity ($g$).</p>",
+      "steps": [
+        "Every freely falling body near a planet accelerates downward under the planet's gravitational pull.",
+        "Acceleration due to gravity is the uniform acceleration produced in a body falling freely under the gravitational force of the Earth (or planet)."
+      ],
+      "finalAnswer": "<p>The acceleration produced in a freely falling body due to the gravitational attraction of the Earth.</p>",
+      "boardTip": "Mention 'freely falling body' and 'gravitational force of Earth'.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 29,
+        "part": "a",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q103",
+      "marks": "3",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration due to gravity ($g$) on the surface of the earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.</p><p>Derive an expression for the variation of ($g$) with height ($h$) above the surface of the earth.</p>",
+      "steps": [
+        "On Earth's surface (mass $M$, radius $R$), $g = \\frac{GM}{R^2}$.",
+        "At height $h$ above the surface, $g_h = \\frac{GM}{(R+h)^2}$.",
+        "Dividing gives $\\frac{g_h}{g} = \\frac{R^2}{(R+h)^2} = \\left(1 + \\frac{h}{R}\\right)^{-2} \\approx 1 - \\frac{2h}{R}$ for $h \\ll R$."
+      ],
+      "finalAnswer": "$$g_h = \\frac{gR^2}{(R+h)^2} \\approx g\\left(1 - \\frac{2h}{R}\\right) \\text{ for } h \\ll R$$",
+      "boardTip": "Write all three steps cleanly for full 3 marks.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q03-altitude-ans.png",
+          "placement": "answer",
+          "alt": "Spherical Earth of radius R and centre O with point mass at altitude h above the surface at total distance R + h.",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 29,
+        "part": "b",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q104",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2013"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>The acceleration due to gravity ($g$) on the surface of the earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.</p><p>At what height '$h$' will the value of '$g$' be half of that on the surface of the earth?</p>",
+      "steps": [
+        "Using the exact relation $g_h = g\\frac{R^2}{(R+h)^2}$ with $g_h = \\frac{g}{2}$: $\\frac{R^2}{(R+h)^2} = \\frac{1}{2}$.",
+        "Taking positive square roots: $\\frac{R}{R+h} = \\frac{1}{\\sqrt{2}} \\implies R + h = \\sqrt{2}\\,R \\implies h = (\\sqrt{2}-1)R \\approx 0.414\\,R$.",
+        "With $R = 6400\\ \\mathrm{km}$, $h \\approx 0.4142 \\times 6400 \\approx 2651\\ \\mathrm{km}$ (often rounded to $2650\\ \\mathrm{km}$)."
+      ],
+      "finalAnswer": "$$h = (\\sqrt{2} - 1)R \\approx 0.414R \\approx 2650\\ \\mathrm{km}$$",
+      "boardTip": "Do not use $g_h = g(1 - 2h/R)$ here because $h \\approx 0.414R$ is not small compared with $R$; using the approximation gives the less accurate $h = R/4 = 1600\\ \\mathrm{km}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2013,
+        "number": 29,
+        "part": "c",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q105",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed for an object from the earth is $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>What is meant by escape speed?</p>",
+      "steps": [
+        "Escape speed is the minimum speed with which an object must be projected from a planet's surface so that it escapes the planet's gravitational attraction and never falls back.",
+        "For Earth this speed is $v_e = \\sqrt{2gR} \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>The minimum initial speed needed for a body to escape a planet's gravitational pull permanently.</p>",
+      "boardTip": "State 'minimum speed' and 'never returns / escapes gravitational field'.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 30,
+        "part": "a",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q106",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed for an object from the earth is $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>Arrive at an expression for the escape speed from the earth.</p>",
+      "steps": [
+        "At Earth's surface (mass $M$, radius $R$), total energy of mass $m$ projected at speed $v_e$ is $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$.",
+        "At infinity total energy is zero, so $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Derive via energy conservation ($K_i + U_i = K_\\infty + U_\\infty = 0$).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 30,
+        "part": "b",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q107",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed for an object from the earth is $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>Explain whether the escape speed depends on the mass of the object or not.</p>",
+      "steps": [
+        "In the conservation equation $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R}$, the object's mass $m$ appears linearly on both sides and cancels out.",
+        "Hence $v_e = \\sqrt{\\frac{2GM}{R}}$ depends only on the mass and radius of the Earth, not on the mass of the projected object."
+      ],
+      "finalAnswer": "<p>No; escape speed is independent of the mass of the projected object.</p>",
+      "boardTip": "Point out that $m$ cancels out of $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 30,
+        "part": "c",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q108",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The escape speed for an object from the earth is $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p><p>The earth contains an atmosphere while the moon does not. Give the reason.</p>",
+      "steps": [
+        "On Earth, the escape speed is high ($11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$), far above the rms thermal speed of atmospheric gas molecules ($\\sim 0.5\\text{–}2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$), so Earth retains its atmosphere.",
+        "On the Moon, the escape speed is low ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$), smaller than the rms speed of light gas molecules, so gases escape into space."
+      ],
+      "finalAnswer": "<p>Earth's high escape speed ($11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) exceeds gas rms speeds so gases are retained, whereas the Moon's low escape speed ($\\approx 2.3\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$) is exceeded by gas rms speeds so gases escape.</p>",
+      "boardTip": "Compare $v_e$ vs $v_{\\text{rms}}$ for both Earth and Moon.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 30,
+        "part": "d",
+        "page": 51,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q109",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration due to gravity ($g$) on the surface of the earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.</p><p>Define the acceleration due to gravity ($g$).</p>",
+      "steps": [
+        "When an object falls freely under gravity alone near a planet, it accelerates towards the planet's centre.",
+        "This acceleration produced in a freely falling body due to the gravitational force of the Earth is called acceleration due to gravity ($g$)."
+      ],
+      "finalAnswer": "<p>The acceleration produced in a freely falling body due to Earth's gravitational attraction.</p>",
+      "boardTip": "Keep the definition brief and accurate.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 31,
+        "part": "a",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q110",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration due to gravity ($g$) on the surface of the earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.</p><p>Derive an expression for the variation of $g$ at a depth '$d$' below the surface of earth.</p>",
+      "steps": [
+        "Assuming uniform density $\\rho$, $g = \\frac{GM}{R^2} = \\frac{4}{3}\\pi G\\rho R$.",
+        "At depth $d$, only the inner sphere of radius $R - d$ contributes: $g_d = \\frac{4}{3}\\pi G\\rho(R - d)$.",
+        "Dividing gives $g_d = g\\left(1 - \\frac{d}{R}\\right)$."
+      ],
+      "finalAnswer": "$$g_d = g\\left(1 - \\frac{d}{R}\\right)$$",
+      "boardTip": "Express mass in terms of density ($M = \\frac{4}{3}\\pi R^3\\rho$) before dividing.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-sep2021-q06-depth-ans.png",
+          "placement": "answer",
+          "alt": "Cross-section of Earth of radius R and centre O with an inner concentric sphere at depth d below the surface (radius R - d).",
+          "caption": "Source: HSSLive (APT Kozhikode)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 31,
+        "part": "b",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q111",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2013"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>The acceleration due to gravity ($g$) on the surface of the earth is $9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$.</p><p>At what height '$h$' will the value of '$g$' be half of that on the surface of the earth?</p>",
+      "steps": [
+        "Setting $g_h = \\frac{g}{2}$ in the exact formula $g_h = g\\frac{R^2}{(R+h)^2}$ gives $\\left(\\frac{R}{R+h}\\right)^2 = \\frac{1}{2}$.",
+        "Hence $R + h = \\sqrt{2}\\,R \\implies h = (\\sqrt{2} - 1)R \\approx 0.414\\,R$.",
+        "For $R = 6400\\ \\mathrm{km}$, $h \\approx 0.4142 \\times 6400 \\approx 2651\\ \\mathrm{km}$ ($\\approx 2650\\ \\mathrm{km}$)."
+      ],
+      "finalAnswer": "$$h = (\\sqrt{2} - 1)R \\approx 0.414R \\approx 2650\\ \\mathrm{km}$$",
+      "boardTip": "Use the exact inverse-square formula whenever the fractional change in $g$ is large ($50\\%$).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2013,
+        "number": 31,
+        "part": "c",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q112",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch07-t03"
+      ],
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Column A</th><th>Column B</th></tr></thead><tbody><tr><td>Fundamental force</td><td>Planetary motion</td></tr><tr><td>Newton's first law</td><td>Centripetal force</td></tr><tr><td>Strong force</td><td>Recoil of the gun</td></tr><tr><td>Kepler's law</td><td>Nuclear force</td></tr><tr><td>Circular motion</td><td>Inertia</td></tr><tr><td>Newton's third law</td><td>Gravitational force</td></tr></tbody></table>",
+      "steps": [
+        "Fundamental force $\\rightarrow$ Gravitational force.",
+        "Newton's first law $\\rightarrow$ Inertia.",
+        "Strong force $\\rightarrow$ Nuclear force.",
+        "Kepler's law $\\rightarrow$ Planetary motion.",
+        "Circular motion $\\rightarrow$ Centripetal force.",
+        "Newton's third law $\\rightarrow$ Recoil of the gun."
+      ],
+      "finalAnswer": "<p>Fundamental force $\\rightarrow$ Gravitational force; Newton's first law $\\rightarrow$ Inertia; Strong force $\\rightarrow$ Nuclear force; Kepler's law $\\rightarrow$ Planetary motion; Circular motion $\\rightarrow$ Centripetal force; Newton's third law $\\rightarrow$ Recoil of the gun.</p>",
+      "boardTip": "Check each pair carefully so 'Strong force' goes to 'Nuclear force' and 'Fundamental force' goes to 'Gravitational force'.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 32,
+        "part": "",
+        "page": 52,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q113",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch07-t07"
+      ],
+      "question": "<p>Nowadays we are familiar with satellites.</p><p>Name any two satellites.</p>",
+      "steps": [
+        "Satellites can be natural (such as the Moon) or artificial (launched for communication, weather, or research).",
+        "Examples of Indian artificial satellites include Aryabhata, INSAT (e.g. INSAT-1A / INSAT-3D), GSAT, Edusat, and IRS."
+      ],
+      "finalAnswer": "<p>Moon (natural satellite) and INSAT / Aryabhata (artificial satellites).</p>",
+      "boardTip": "Giving two clear examples—or one natural and one artificial—is always safe.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 33,
+        "part": "a",
+        "page": 52,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q114",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Nowadays we are familiar with satellites.</p><p>Differentiate escape velocity from orbital velocity.</p>",
+      "steps": [
+        "<strong>Orbital velocity ($v_o$):</strong> The horizontal speed needed to keep a satellite revolving in a closed circular orbit around a planet ($v_o = \\sqrt{\\frac{GM}{R+h}}$; near surface $\\sqrt{gR} \\approx 7.9\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$).",
+        "<strong>Escape velocity ($v_e$):</strong> The minimum speed needed at the surface so a body breaks free from the planet's gravity permanently ($v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p>Orbital velocity keeps a body in a bound circular orbit ($v_o = \\sqrt{gR}$ near surface); escape velocity lets it escape gravity completely ($v_e = \\sqrt{2gR} = \\sqrt{2}\\,v_o$).</p>",
+      "boardTip": "Contrast their physical roles (bound orbit vs permanent escape) and their near-surface values.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 33,
+        "part": "b",
+        "page": 52,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q115",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2012"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Nowadays we are familiar with satellites.</p><p>For an earth satellite show that, $\\text{Escape Velocity} = \\sqrt{2} \\times \\text{Orbital Velocity}$.</p>",
+      "steps": [
+        "Near the Earth's surface ($R + h \\approx R$), orbital velocity is $v_o = \\sqrt{\\frac{GM}{R}} = \\sqrt{gR}$.",
+        "Escape velocity from the Earth's surface is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$.",
+        "Comparing both equations: $v_e = \\sqrt{2}\\,v_o$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{2}\\,v_o$$",
+      "boardTip": "State both formulas explicitly before taking the ratio.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2012,
+        "number": 33,
+        "part": "c",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q116",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>The value of acceleration due to gravity is maximum at the ______</p><ul><li>(i) Poles</li><li>(ii) Equator</li><li>(iii) Center of the earth</li></ul>",
+      "steps": [
+        "Due to Earth's equatorial bulge ($R_{\\text{pole}} < R_{\\text{equator}}$) and rotation ($g' = g - R\\omega^2\\cos^2\\lambda$), $g$ increases from the equator ($\\lambda = 0^\\circ$) to the poles ($\\lambda = 90^\\circ$).",
+        "At the centre of the Earth, $g = 0$. Therefore $g$ is maximum at the poles."
+      ],
+      "finalAnswer": "<p>(i) Poles.</p>",
+      "boardTip": "Both Earth's oblate shape (smaller polar radius) and zero centrifugal effect at the poles make $g$ largest at the poles.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2012,
+        "number": 34,
+        "part": "a",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q117",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>Find the height at which '$g$' is reduced to $g/2$.</p>",
+      "steps": [
+        "Using the exact height relation $g_h = g\\frac{R^2}{(R+h)^2}$ and setting $g_h = \\frac{g}{2}$ gives $\\left(\\frac{R}{R+h}\\right)^2 = \\frac{1}{2}$.",
+        "Taking square roots: $R + h = \\sqrt{2}\\,R \\implies h = (\\sqrt{2} - 1)R \\approx 0.414\\,R$.",
+        "Taking $R = 6400\\ \\mathrm{km}$, $h \\approx 0.4142 \\times 6400 \\approx 2651\\ \\mathrm{km}$ ($\\approx 2650\\ \\mathrm{km}$)."
+      ],
+      "finalAnswer": "$$h = (\\sqrt{2} - 1)R \\approx 0.414R \\approx 2650\\ \\mathrm{km}$$",
+      "boardTip": "Always use the exact inverse-square formula when $g$ drops by a large fraction such as $1/2$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2012,
+        "number": 34,
+        "part": "b",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q118",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2012"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>A rat and a horse are to be projected from earth into space. State whether the velocity is the same or different in projecting each animal. Justify.</p>",
+      "steps": [
+        "The minimum speed needed to escape Earth's gravity is $v_e = \\sqrt{\\frac{2GM_E}{R_E}} = \\sqrt{2gR_E}$.",
+        "Since the mass of the projected body cancels out, both the rat and the horse require the exact same escape velocity ($11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$)."
+      ],
+      "finalAnswer": "<p><strong>Same</strong>; escape velocity $v_e = \\sqrt{2gR_E}$ is independent of the mass of the projected body.</p>",
+      "boardTip": "Distinguish velocity (same) from kinetic energy (larger for the horse).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2012,
+        "number": 34,
+        "part": "c",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q119",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch07-t03"
+      ],
+      "question": "<p>Imagine a point mass '$m$' maintained at the centre of a shell of uniform density having mass '$M$'. If the radius of the shell is $R$, what will be the gravitational force exerted by the shell on the point mass? Explain.</p>",
+      "steps": [
+        "By the shell theorem (or spherical symmetry), every small mass element $dm$ on the uniform spherical shell pulls the central point mass $m$ with force $\\frac{G\\,m\\,dm}{R^2}$ radially outward.",
+        "Every such element is paired with an identical diametrically opposite element pulling with equal magnitude in the opposite direction, so all forces cancel pairwise: $F_{\\text{net}} = 0$."
+      ],
+      "finalAnswer": "<p>Zero ($F = 0$); gravitational forces from diametrically opposite elements of the uniform shell cancel out everywhere inside the shell.</p>",
+      "boardTip": "In fact, the net gravitational force on a mass anywhere inside a uniform hollow spherical shell is zero.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 35,
+        "part": "",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q120",
+      "marks": "1",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration of a body due to the force exerted by earth on it is known as acceleration due to gravity.</p><p>Why does earth impart same acceleration on all bodies?</p>",
+      "steps": [
+        "The gravitational force on a body of mass $m$ near Earth's surface is $F = \\frac{GM_E m}{R_E^2}$.",
+        "By Newton's second law, its acceleration is $g = \\frac{F}{m} = \\frac{GM_E}{R_E^2}$, which is independent of the body's mass $m$."
+      ],
+      "finalAnswer": "<p>Because $g = \\frac{GM_E}{R_E^2}$ does not depend on the mass of the falling body.</p>",
+      "boardTip": "Show that $m$ cancels in $g = F/m = GM_E/R_E^2$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 36,
+        "part": "a",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q121",
+      "marks": "2",
+      "examTags": [
+        "Improvement 2011"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>The acceleration of a body due to the force exerted by earth on it is known as acceleration due to gravity.</p><p>Show graphically the variation of strength with distance from the centre of the earth outwards.</p>",
+      "steps": [
+        "Inside a uniform Earth ($0 \\le r \\le R$), gravitational field strength $g(r) = \\frac{GM r}{R^3} = g_s\\frac{r}{R}$ increases linearly from $0$ at the centre to $g_s$ at $r = R$.",
+        "Outside the Earth ($r > R$), $g(r) = \\frac{GM}{r^2} = g_s\\frac{R^2}{r^2}$ decreases inversely as $r^2$, approaching $0$ asymptotically as $r \\to \\infty$."
+      ],
+      "finalAnswer": "<p>A straight line from $(0, 0)$ to $(R, g_s)$, followed by an inverse-square curve $g \\propto 1/r^2$ for $r > R$.</p>",
+      "boardTip": "Mark $r = R$ (where $g = g_s$ is maximum), $r = 2R$ ($g_s/4$), and $r = 3R$ ($g_s/9$) on the axes.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-hspta-q08-g-vs-r-ans.png",
+          "placement": "answer",
+          "alt": "Graph of acceleration due to gravity g versus distance r from Earth's centre, rising linearly to gs at r = R and falling as 1/r^2 for r > R.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2011,
+        "number": 36,
+        "part": "b",
+        "page": 52,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q122",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>A person in an artificial satellite of the earth experiences weightlessness. The moon is a natural satellite of the earth.</p><p>Can a person on the moon experience weight? Why?</p>",
+      "steps": [
+        "<strong>Yes</strong>, a person standing on the Moon experiences weight.",
+        "Although the Moon orbits the Earth, the Moon's own large mass attracts objects on its surface ($g_m \\approx 1.6\\ \\mathrm{m}\\,\\mathrm{s}^{-2} \\approx \\frac{1}{6}g$), and the solid lunar surface provides an upward normal reaction $N = mg_m$."
+      ],
+      "finalAnswer": "<p><strong>Yes</strong>; the Moon's large mass produces a non-zero surface gravity ($g_m \\approx \\frac{1}{6}g$) and the lunar surface exerts a normal reaction on the person.</p>",
+      "boardTip": "Contrast an artificial satellite (negligible self-gravity + free fall with zero normal reaction) with the Moon (significant self-gravity).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2011,
+        "number": 37,
+        "part": "a",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q123",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>A person in an artificial satellite of the earth experiences weightlessness. The moon is a natural satellite of the earth.</p><p>A satellite is revolving very close to earth. What is the percentage increase in velocity needed to make it escape from the gravitational field of the earth?</p>",
+      "steps": [
+        "For a satellite very close to Earth, orbital speed is $v_o = \\sqrt{gR}$ and escape speed is $v_e = \\sqrt{2gR} = \\sqrt{2}\\,v_o$.",
+        "Percentage increase in speed needed $= \\frac{v_e - v_o}{v_o} \\times 100\\% = (\\sqrt{2} - 1) \\times 100\\%$.",
+        "Since $\\sqrt{2} \\approx 1.414$, percentage increase $= 0.414 \\times 100\\% = 41.4\\%$."
+      ],
+      "finalAnswer": "$$(\\sqrt{2} - 1) \\times 100\\% \\approx 41.4\\%$$",
+      "boardTip": "Note: the kinetic energy must double ($100\\%$ increase), whereas the *velocity* needs only a $41.4\\%$ increase.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2011,
+        "number": 37,
+        "part": "b",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q124",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>A person in an artificial satellite of the earth experiences weightlessness. The moon is a natural satellite of the earth.</p><p>Acceleration due to gravity '$g$' depends on the distance '$r$' from the center of the earth. Draw a graph showing the variation of '$g$' with '$r$'.</p>",
+      "steps": [
+        "For $0 \\le r \\le R$ (inside Earth), $g \\propto r$ is a straight line from $0$ at $r = 0$ to $g_s$ at $r = R$.",
+        "For $r > R$ (outside Earth), $g \\propto \\frac{1}{r^2}$ decays smoothly towards zero."
+      ],
+      "finalAnswer": "<p>Linear increase from $(0, 0)$ to $(R, g_s)$, then $1/r^2$ decrease for $r > R$.</p>",
+      "boardTip": "Show the sharp peak at $r = R$ separating the linear interior region from the inverse-square exterior curve.",
+      "figures": [
+        {
+          "src": "assets/figures/ch07-hspta-q08-g-vs-r-ans.png",
+          "placement": "answer",
+          "alt": "Graph of acceleration due to gravity g versus distance r from Earth's centre, rising linearly to gs at r = R and falling as 1/r^2 for r > R.",
+          "caption": "Source: HSSLive (HSPTA Malappuram)"
+        }
+      ],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2011,
+        "number": 37,
+        "part": "c",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q125",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2011"
+      ],
+      "topicIds": [
+        "ch07-t09"
+      ],
+      "question": "<p>The earth revolves around the sun in an elliptical orbit. The closest approach of the earth with the sun is called perihelion. When the earth approaches the perihelion, its speed increases. Explain this principle.</p>",
+      "steps": [
+        "The gravitational force between the Sun and the Earth is a central force (directed along the line joining them), so it exerts zero torque about the Sun.",
+        "Hence the Earth's angular momentum $L = mvr$ (at perihelion/aphelion, or $m r^2 \\omega$ generally) is conserved, which is equivalent to Kepler's second law ($\\frac{dA}{dt} = \\frac{L}{2m} = \\text{constant}$).",
+        "Since $vr = \\text{constant}$, as the distance $r$ decreases towards perihelion, the orbital speed $v$ must increase."
+      ],
+      "finalAnswer": "<p>By conservation of angular momentum ($L = mvr = \\text{constant}$, Kepler's second law), speed $v$ increases as distance $r$ decreases at perihelion.</p>",
+      "boardTip": "Cite both 'conservation of angular momentum' and '$vr = \\text{constant}$' (or Kepler's second law).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2011,
+        "number": 39,
+        "part": "",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q126",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch07-t04"
+      ],
+      "question": "<p>Weight of a body is the force of gravitational attraction experienced by it. It is equal to the product of mass of the body and acceleration due to gravity.</p><p>Obtain an expression for the acceleration due to gravity of a body in terms of the mass of the earth.</p>",
+      "steps": [
+        "By Newton's universal law of gravitation, the force on a body of mass $m$ at Earth's surface (mass $M_E$, radius $R_E$) is $F = \\frac{GM_E m}{R_E^2}$.",
+        "By definition of weight, $F = mg$. Equating gives $mg = \\frac{GM_E m}{R_E^2} \\implies g = \\frac{GM_E}{R_E^2}$."
+      ],
+      "finalAnswer": "$$g = \\frac{GM_E}{R_E^2}$$",
+      "boardTip": "Write both $F = GM_E m / R_E^2$ and $F = mg$ before cancelling $m$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 40,
+        "part": "a",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q127",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2010"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>Weight of a body is the force of gravitational attraction experienced by it. It is equal to the product of mass of the body and acceleration due to gravity.</p><p>If you imagine the motion of a body from the centre of the earth to the surface of the moon, what change will you observe in the weight of the body during that motion? (Neglect the effect of all other objects).</p>",
+      "steps": [
+        "At the centre of the Earth ($r = 0$), $g = 0$, so the weight is <strong>zero</strong>.",
+        "Moving from the centre to the Earth's surface ($r = R_E$), $g$ increases linearly ($g \\propto r$), so the weight rises to its maximum value $mg$ on the Earth's surface.",
+        "Moving outward beyond Earth's surface towards the Moon, Earth's pull decreases as $1/r^2$ while the Moon's opposing pull grows; at the neutral point (where the two pulls cancel), the net weight becomes <strong>zero</strong> again.",
+        "Beyond the neutral point up to the Moon's surface, the Moon's attraction dominates and the weight increases again to about $\\frac{1}{6}mg$ on the Moon's surface."
+      ],
+      "finalAnswer": "<p>Zero at Earth's centre $\\rightarrow$ increases linearly to $mg$ at Earth's surface $\\rightarrow$ decreases to zero at the Earth–Moon neutral point $\\rightarrow$ increases to $\\approx \\frac{1}{6}mg$ at the Moon's surface.</p>",
+      "boardTip": "Do not stop at the neutral point—trace the full trip all the way to the Moon's surface, noting both zeros (Earth's centre and the null point).",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2010,
+        "number": 40,
+        "part": "b",
+        "page": 53,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q128",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2010"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>There are different types of forces in nature. We learnt their effects and applications. Give the exact reason for the following:</p><p>Why does a satellite revolve around the earth in a circular path?</p>",
+      "steps": [
+        "To stay on a curved circular path, a body requires a continuous radially inward centripetal force $\\frac{mv^2}{r}$ perpendicular to its tangential velocity.",
+        "Earth's gravitational attraction $\\frac{GMm}{r^2}$ acts towards the centre of the Earth and provides this exact centripetal force, keeping the satellite in a circular orbit."
+      ],
+      "finalAnswer": "<p>Earth's gravitational attraction provides the necessary radially inward centripetal force perpendicular to the satellite's tangential velocity.</p>",
+      "boardTip": "Note: Part (b) of March 2010 Q41 ('Why is it easy to lift a heavy stone in water?') is a buoyancy question belonging to Unit 9 (Mechanical Properties of Fluids) and is excluded here.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2010,
+        "number": 41,
+        "part": "a",
+        "page": 53,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q129",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>The minimum velocity with which a body is to be projected so that it never returns to earth is called the escape velocity. Arrive at an expression for escape velocity of earth.</p>",
+      "steps": [
+        "Let a body of mass $m$ be projected from Earth's surface (mass $M$, radius $R$) with escape speed $v_e$.",
+        "Total mechanical energy at the surface is $E_i = \\frac{1}{2}mv_e^2 - \\frac{GMm}{R}$, and at infinity $E_f = 0$.",
+        "By conservation of mechanical energy, $\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0 \\implies v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$$",
+      "boardTip": "Using $GM = gR^2$ converts $\\sqrt{2GM/R}$ to $\\sqrt{2gR} \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 42,
+        "part": "a",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q130",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>Explain whether escape velocity depends on mass of the body or not.</p>",
+      "steps": [
+        "From $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR}$, only Earth's mass $M$ and radius $R$ appear.",
+        "The mass $m$ of the projected object cancels out of the energy conservation equation, so escape velocity does not depend on the mass of the body."
+      ],
+      "finalAnswer": "<p>No; escape velocity is independent of the mass of the projected body.</p>",
+      "boardTip": "State explicitly that $m$ cancels out of $\\frac{1}{2}mv_e^2 = \\frac{GMm}{R}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 42,
+        "part": "b",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q131",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch07-t05"
+      ],
+      "question": "<p>Show how escape velocity and orbital velocity are related.</p>",
+      "steps": [
+        "For a satellite in a minimum orbit close to Earth ($R + h \\approx R$), orbital velocity is $v_o = \\sqrt{\\frac{GM}{R}} = \\sqrt{gR}$.",
+        "Escape velocity from Earth's surface is $v_e = \\sqrt{\\frac{2GM}{R}} = \\sqrt{2gR} = \\sqrt{2}\\,v_o$."
+      ],
+      "finalAnswer": "$$v_e = \\sqrt{2}\\,v_o$$",
+      "boardTip": "Write both expressions side by side so the factor $\\sqrt{2}$ is unmistakable.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 42,
+        "part": "c",
+        "page": 53,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q132",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch07-t06"
+      ],
+      "question": "<p>What will happen to acceleration due to gravity:</p><ul><li>(i) If the earth stops rotating</li><li>(ii) If the rotational speed is increased?</li></ul>",
+      "steps": [
+        "Due to Earth's rotation at angular speed $\\omega$, the effective gravity at latitude $\\lambda$ is $g' = g - R\\omega^2\\cos^2\\lambda$.",
+        "(i) If the Earth stops rotating ($\\omega = 0$), the centrifugal reduction vanishes, so $g$ <strong>increases</strong> everywhere except at the poles ($\\lambda = 90^\\circ$, $\\cos\\lambda = 0$), where it remains unchanged.",
+        "(ii) If the rotational speed $\\omega$ increases, $R\\omega^2\\cos^2\\lambda$ grows, so $g$ <strong>decreases</strong> everywhere except at the poles, where it remains unchanged."
+      ],
+      "finalAnswer": "<p>(i) Increases at all places except the poles (unchanged at poles). (ii) Decreases at all places except the poles (unchanged at poles).</p>",
+      "boardTip": "Mention the poles exception ($\\cos 90^\\circ = 0$) along with $g' = g - R\\omega^2\\cos^2\\lambda$ for a complete answer.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 43,
+        "part": "a",
+        "page": 53,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q133",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>Keeping the mass of earth the same if the diameter is shrunk by $1\\%$, what will be the percentage change in acceleration due to gravity on the surface?</p>",
+      "steps": [
+        "In terms of diameter $D = 2R$, $g = \\frac{GM}{R^2} = \\frac{4GM}{D^2}$.",
+        "For small percentage changes at constant $M$, $\\frac{\\Delta g}{g} \\times 100\\% = -2\\left(\\frac{\\Delta D}{D} \\times 100\\%\\right) = -2(-1\\%) = +2\\%$.",
+        "Exact check: $\\frac{g'}{g} = \\frac{1}{(0.99)^2} = \\frac{1}{0.9801} \\approx 1.0203$, i.e. $g$ increases by $2.03\\%$ ($\\approx 2\\%$)."
+      ],
+      "finalAnswer": "<p>Acceleration due to gravity <strong>increases by $2\\%$</strong> (exact: $+2.03\\%$).</p>",
+      "boardTip": "Remember the exponent $-2$ in $g \\propto D^{-2}$: shrinking diameter by $1\\%$ increases $g$ by $2\\%$, not $1\\%$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 43,
+        "part": "b",
+        "page": 53,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q134",
+      "marks": "Unprinted",
+      "examTags": [
+        "Improvement 2009"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>If the radius of earth suddenly reduces to half its value, what will be its effect on the duration of the day?</p>",
+      "steps": [
+        "With no external torque acting on the Earth, its angular momentum $L = I\\omega = \\text{constant}$.",
+        "Treating Earth as a uniform solid sphere ($I = \\frac{2}{5}MR^2$) with $\\omega = \\frac{2\\pi}{T}$: $\\frac{2}{5}MR^2 \\frac{2\\pi}{T_1} = \\frac{2}{5}M\\left(\\frac{R}{2}\\right)^2 \\frac{2\\pi}{T_2}$.",
+        "Hence $T_2 = \\frac{T_1}{4} = \\frac{24\\ \\mathrm{h}}{4} = 6\\ \\mathrm{hours}$."
+      ],
+      "finalAnswer": "<p>The duration of the day decreases to one-fourth: $T_2 = 6\\ \\mathrm{hours}$.</p>",
+      "boardTip": "Since $I \\propto R^2$ and $T \\propto I$ at constant $L$, halving $R$ divides $T$ by $2^2 = 4$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "improvement",
+        "year": 2009,
+        "number": 43,
+        "part": "c",
+        "page": 53,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q135",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch07-t01"
+      ],
+      "question": "<p>When we throw a stone into the air, it comes back to the earth. But when we increase the speed of the stone, it may escape from the gravitational attraction of the earth.</p><p>Explain the term escape velocity. What is its value on the surface of the earth?</p>",
+      "steps": [
+        "Escape velocity is the minimum speed with which an object must be projected from a planet's surface so that it just overcomes gravitational pull and never returns.",
+        "From $v_e = \\sqrt{2gR}$ with $g = 9.8\\ \\mathrm{m}\\,\\mathrm{s}^{-2}$ and $R = 6.4 \\times 10^6\\ \\mathrm{m}$, $v_e = \\sqrt{2 \\times 9.8 \\times 6.4 \\times 10^6} \\approx 11.2 \\times 10^3\\ \\mathrm{m}\\,\\mathrm{s}^{-1} = 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$."
+      ],
+      "finalAnswer": "<p>Minimum launch speed to escape a planet's gravity permanently; on Earth's surface $v_e \\approx 11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.</p>",
+      "boardTip": "Answer both sub-questions: the definition and the Earth value $11.2\\ \\mathrm{km}\\,\\mathrm{s}^{-1}$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2009,
+        "number": 44,
+        "part": "a",
+        "page": 54,
+        "keyStatus": "key"
+      }
+    },
+    {
+      "id": "ch07-q136",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch07-t10"
+      ],
+      "question": "<p>When we throw a stone into the air, it comes back to the earth. But when we increase the speed of the stone, it may escape from the gravitational attraction of the earth.</p><p>The radius of the earth is reduced by $4\\%$ of its initial value. The mass of the earth remains unchanged. What will be the percentage of change in the escape velocity?</p>",
+      "steps": [
+        "Escape velocity is $v_e = \\sqrt{\\frac{2GM}{R}} \\propto R^{-1/2}$ at constant $M$.",
+        "For small fractional changes, $\\frac{\\Delta v_e}{v_e} \\times 100\\% = -\\frac{1}{2}\\left(\\frac{\\Delta R}{R} \\times 100\\%\\right) = -\\frac{1}{2}(-4\\%) = +2\\%$.",
+        "Exact check: $\\frac{v_e'}{v_e} = \\frac{1}{\\sqrt{0.96}} \\approx 1.0206$, so escape velocity increases by $2.06\\%$ ($\\approx 2\\%$)."
+      ],
+      "finalAnswer": "<p>Escape velocity <strong>increases by $2\\%$</strong> (exact: $+2.06\\%$).</p>",
+      "boardTip": "Because $v_e \\propto R^{-1/2}$, a $4\\%$ reduction in $R$ produces a $+2\\%$ increase in $v_e$.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2009,
+        "number": 44,
+        "part": "b",
+        "page": 54,
+        "keyStatus": "authored"
+      }
+    },
+    {
+      "id": "ch07-q137",
+      "marks": "Unprinted",
+      "examTags": [
+        "March 2009"
+      ],
+      "topicIds": [
+        "ch07-t09"
+      ],
+      "question": "<p>When we throw a stone into the air, it comes back to the earth. But when we increase the speed of the stone, it may escape from the gravitational attraction of the earth.</p><p>Assuming that planets move in circular orbits, derive Kepler's third law on planetary motion.</p>",
+      "steps": [
+        "Consider a planet of mass $m$ revolving around the Sun (mass $M_S$) in a circular orbit of radius $r$ with speed $v$ and period $T$.",
+        "Gravitational attraction provides the centripetal force: $\\frac{mv^2}{r} = \\frac{GM_S m}{r^2}$.",
+        "Substituting $v = \\frac{2\\pi r}{T}$ gives $\\frac{m}{r}\\left(\\frac{4\\pi^2 r^2}{T^2}\\right) = \\frac{GM_S m}{r^2}$.",
+        "Rearranging: $T^2 = \\left(\\frac{4\\pi^2}{GM_S}\\right)r^3$. Since $\\frac{4\\pi^2}{GM_S}$ is constant, $T^2 \\propto r^3$."
+      ],
+      "finalAnswer": "$$T^2 = \\left(\\frac{4\\pi^2}{GM_S}\\right)r^3 \\implies T^2 \\propto r^3$$",
+      "boardTip": "Equate centripetal force to gravitational force and substitute $v = 2\\pi r / T$; do not leave $v$ in the final formula.",
+      "figures": [],
+      "source": {
+        "chapter": 7,
+        "kind": "march",
+        "year": 2009,
+        "number": 44,
+        "part": "c",
+        "page": 54,
+        "keyStatus": "authored"
       }
     }
   ]

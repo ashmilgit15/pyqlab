@@ -6,8 +6,8 @@ window.PYQLAB_DATA = {
     "subject": "physics",
     "chapterCount": 14,
     "generatedAt": "2026-12-04",
-    "totalQuestions": 131,
-    "totalTopics": 10,
+    "totalQuestions": 165,
+    "totalTopics": 9,
     "years": [
       2009,
       2010,
@@ -32,118 +32,107 @@ window.PYQLAB_DATA = {
   },
   "chapters": [
     {
-      "number": 6,
-      "title": "System of Particles and Rotational Motion",
-      "blurb": "Centre of mass, torque and angular momentum, conservation of angular momentum, moment of inertia and radius of gyration, parallel and perpendicular axes theorems, rotational kinetic energy, equilibrium of rigid bodies, and rolling motion — 131 board sub-parts from March 2009 to March 2026.",
+      "number": 9,
+      "title": "Mechanical Properties of Fluids",
+      "blurb": "Fluid pressure and hydrostatic paradox, Pascal's law and hydraulic lifts, streamline flow and continuity, Bernoulli's principle and Torricelli's efflux, viscosity and terminal velocity, surface tension, excess pressure in drops and bubbles, angle of contact, and capillary rise — 165 board sub-parts from March 2009 to March 2026.",
       "topics": [
         {
-          "id": "ch06-t01",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Moment of inertia and radius of gyration",
-          "scope": "Moment of inertia as rotational analogue of mass, factors affecting MI, radius of gyration, and standard MI formulae for rod, ring, disc, cylinder, and sphere.",
+          "id": "ch09-t01",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Bernoulli's principle: statement and proof",
+          "scope": "Stating and deriving Bernoulli's equation P + ½ρv² + ρgh = constant for streamline flow of an ideal, incompressible, non-viscous fluid.",
           "years": [
-            2009,
-            2010,
-            2012,
+            2011,
+            2013,
             2014,
             2015,
             2016,
             2017,
+            2018,
             2019,
             2020,
             2021,
             2022,
             2023,
-            2024,
-            2025,
-            2026
+            2024
           ],
           "covered": true
         },
         {
-          "id": "ch06-t02",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Conservation of angular momentum applications",
-          "scope": "Law of conservation of angular momentum (statement and proof) and qualitative applications (ballet dancer, ice skater, swivel chair, diver).",
-          "years": [
-            2010,
-            2012,
-            2013,
-            2016,
-            2017,
-            2018,
-            2020,
-            2023,
-            2025,
-            2026
-          ],
-          "covered": true
-        },
-        {
-          "id": "ch06-t03",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Torque, angular momentum, and τ = dL/dt",
-          "scope": "Definitions of torque (τ = r × F) and angular momentum (L = r × p), deriving τ = dL/dt, and conditions for zero torque.",
-          "years": [
-            2010,
-            2011,
-            2015,
-            2016,
-            2017,
-            2018,
-            2020,
-            2022,
-            2023,
-            2024,
-            2025,
-            2026
-          ],
-          "covered": true
-        },
-        {
-          "id": "ch06-t04",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Kinematics of rotational motion",
-          "scope": "Angular displacement, angular velocity (same for all particles of a rigid body), angular acceleration, v = rω, and rotational kinematic equations.",
-          "years": [
-            2020,
-            2025
-          ],
-          "covered": true
-        },
-        {
-          "id": "ch06-t05",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Rotational kinetic energy and dynamics",
-          "scope": "Rotational kinetic energy K = ½Iω², work and power in rotational motion, τ = Iα, and numericals on rotating cylinders/flywheels.",
-          "years": [
-            2010,
-            2011,
-            2013,
-            2014,
-            2016,
-            2019,
-            2020,
-            2022,
-            2025
-          ],
-          "covered": true
-        },
-        {
-          "id": "ch06-t06",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Parallel and perpendicular axes theorems",
-          "scope": "Statements of parallel axes and perpendicular axes theorems and applying them to find MI of rings, discs, and rods about diameters or tangents.",
+          "id": "ch09-t02",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Viscosity, Stokes' law, and terminal velocity",
+          "scope": "Viscous drag, coefficient of viscosity η, temperature effect on viscosity, Stokes' law, terminal velocity derivation, and falling-sphere/raindrop numericals.",
           "years": [
             2009,
             2010,
             2011,
+            2012,
+            2014,
+            2016,
+            2018,
+            2019,
+            2020,
+            2022,
+            2023,
+            2024
+          ],
+          "covered": true
+        },
+        {
+          "id": "ch09-t03",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Surface tension and excess pressure in drops",
+          "scope": "Surface tension definition and unit, spherical drops and coalescing paintbrush bristles, and excess pressure inside a liquid drop (2S/R) and soap bubble (4S/R).",
+          "years": [
+            2009,
+            2010,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2023,
+            2024
+          ],
+          "covered": true
+        },
+        {
+          "id": "ch09-t04",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Pascal's law, hydraulic lift, and brakes",
+          "scope": "Statement of Pascal's law, principle and working of hydraulic lift and hydraulic brakes, mechanical advantage, and piston force numericals.",
+          "years": [
+            2011,
+            2012,
+            2014,
+            2015,
+            2017,
+            2018,
+            2020,
+            2021,
+            2022,
+            2024,
+            2025
+          ],
+          "covered": true
+        },
+        {
+          "id": "ch09-t05",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Angle of contact and capillary rise",
+          "scope": "Angle of contact (acute vs obtuse, wetting and waterproofing), capillarity, deriving capillary rise h = 2S cos θ / (ρgr), and capillary numericals.",
+          "years": [
+            2010,
+            2011,
+            2012,
             2013,
             2014,
             2015,
@@ -152,30 +141,37 @@ window.PYQLAB_DATA = {
             2018,
             2019,
             2020,
-            2021
-          ],
-          "covered": true
-        },
-        {
-          "id": "ch06-t07",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Centre of mass and particle systems",
-          "scope": "Definition and position of centre of mass (including bodies where CM lies outside), velocity/acceleration of CM, and external vs internal forces.",
-          "years": [
+            2022,
             2023,
             2026
           ],
           "covered": true
         },
         {
-          "id": "ch06-t08",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Rolling motion on level and inclined planes",
-          "scope": "Rolling without slipping, total KE of a rolling body, acceleration down an inclined plane, and comparing ring, disc, and sphere rolling times.",
+          "id": "ch09-t06",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Streamline flow and equation of continuity",
+          "scope": "Streamline vs turbulent flow, critical velocity and Reynolds number, and equation of continuity A₁v₁ = A₂v₂ from mass conservation.",
+          "years": [
+            2010,
+            2013,
+            2016,
+            2017,
+            2019,
+            2024
+          ],
+          "covered": true
+        },
+        {
+          "id": "ch09-t07",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Applications of Bernoulli's principle and efflux",
+          "scope": "Torricelli's law (speed of efflux), Venturimeter, atomizer/sprayer, aerofoil lift, Magnus effect, and pressure-drop phenomena (balls/discs in airflow).",
           "years": [
             2009,
+            2010,
             2011,
             2012,
             2013,
@@ -183,85 +179,49 @@ window.PYQLAB_DATA = {
             2016,
             2017,
             2018,
-            2019
+            2019,
+            2023
           ],
           "covered": true
         },
         {
-          "id": "ch06-t09",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Equilibrium of rigid bodies and moments",
-          "scope": "Translational and rotational equilibrium, principle of moments (lever/balanced meter stick problems), and rotational analogues table.",
+          "id": "ch09-t08",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Fluid pressure, depth variation, and paradox",
+          "scope": "Scalar nature of fluid pressure, gauge pressure and P = P₀ + ρgh, hydrostatic paradox (equal height in varied vessels), and barometer/depth numericals.",
           "years": [
-            2016,
-            2018,
-            2019
-          ],
-          "covered": true
-        },
-        {
-          "id": "ch06-t10",
-          "chapter": 6,
-          "chapterTitle": "SYSTEM OF PARTICLES AND ROTATIONAL MOTION",
-          "text": "Angular momentum conservation numericals",
-          "scope": "Quantitative problems on L = Iω conservation: shrinking Earth/star day-duration, rotating turntable, and changing radius/angular speed.",
-          "years": [
-            2010,
+            2009,
+            2012,
+            2013,
             2015,
-            2022
+            2016,
+            2025
+          ],
+          "covered": true
+        },
+        {
+          "id": "ch09-t09",
+          "chapter": 9,
+          "chapterTitle": "MECHANICAL PROPERTIES OF FLUIDS",
+          "text": "Surface energy, detergents, and temperature",
+          "scope": "Surface energy and its equivalence to surface tension, effect of temperature and impurities on surface tension, and cleansing action of detergents/antiseptics.",
+          "years": [
+            2009,
+            2010,
+            2012,
+            2018,
+            2020,
+            2022,
+            2026
           ],
           "covered": true
         }
       ],
       "questions": [
         {
-          "id": "ch06-q001",
+          "id": "ch09-q001",
           "number": 1,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2026"
-          ],
-          "topicIds": [
-            "ch06-t07"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t07",
-              "name": "Centre of mass and particle systems",
-              "fullName": "Centre of mass and particle systems"
-            }
-          ],
-          "topicYears": [
-            2026
-          ],
-          "questionHtml": "<p>For which of the following shapes, the centre of mass does not lie on the body?</p><ul><li>(a) Pencil</li><li>(b) Dice</li><li>(c) Shotput</li><li>(d) Bangle</li></ul>",
-          "questionPlain": "For which of the following shapes, the centre of mass does not lie on the body? (a) Pencil (b) Dice (c) Shotput (d) Bangle",
-          "stepsHtml": [
-            "For a solid uniform body such as a pencil, dice, or shotput, the mass is distributed throughout its interior and the centre of mass lies inside the material of the body.",
-            "A bangle is a thin circular ring; by symmetry, its centre of mass lies at its geometric centre, which is in the empty space outside the material of the bangle."
-          ],
-          "finalAnswerHtml": "<p>(d) Bangle</p>",
-          "boardTip": "The centre of mass does not have to lie within the material of a body; hollow symmetric objects such as rings, hollow spheres, and bangles have their centre of mass in empty space.",
-          "boardTipHtml": "The centre of mass does not have to lie within the material of a body; hollow symmetric objects such as rings, hollow spheres, and bangles have their centre of mass in empty space.",
-          "figure": null,
-          "figures": [],
-          "searchText": "for which of the following shapes, the centre of mass does not lie on the body? (a) pencil (b) dice (c) shotput (d) bangle system of particles and rotational motion centre of mass and particle systems march 2026 the centre of mass does not have to lie within the material of a body; hollow symmetric objects such as rings, hollow spheres, and bangles have their centre of mass in empty space.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2026,
-            "number": 5,
-            "part": "",
-            "page": 2,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q002",
-          "number": 2,
           "marks": "2",
           "marksLabel": "2 marks",
           "marksValue": 2,
@@ -269,42 +229,88 @@ window.PYQLAB_DATA = {
             "March 2026"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t09"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
             2026
           ],
-          "questionHtml": "<p>What is moment of inertia of a body? Name the factors on which moment of inertia of a body depend.</p>",
-          "questionPlain": "What is moment of inertia of a body? Name the factors on which moment of inertia of a body depend.",
+          "questionHtml": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Surface tension</td><td>(p) <span class=\"m\"><span class=\"mop\">J</span>/<span class=\"mop\">m</span><sup>2</sup></span></td></tr><tr><td>(b) Surface energy</td><td>(q) <span class=\"m\"><span class=\"mop\">m</span></span></td></tr><tr><td>(c) Pressure</td><td>(r) <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span></span></td></tr><tr><td>(d) Capillary rise</td><td>(s) <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span><sup>2</sup></span></td></tr></tbody></table>",
+          "questionPlain": "Match the following: A B (a) Surface tension (p) J / m 2 (b) Surface energy (q) m (c) Pressure (r) N / m (d) Capillary rise (s) N / m 2",
           "stepsHtml": [
-            "The <strong>moment of inertia</strong> of a rigid body about a given axis is the property by which it opposes any change in its state of rest or uniform rotational motion about that axis; quantitatively, <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup> = MK<sup>2</sup></span>.",
-            "It depends on: (i) the mass of the body, (ii) the distribution of mass about the axis of rotation, (iii) the position and orientation of the axis of rotation, and (iv) the size and shape of the body."
+            "Surface tension is force per unit length acting on a line in the liquid surface, so its SI unit is <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span></span> — matches (r).",
+            "Surface energy (energy per unit surface area) has the SI unit <span class=\"m\"><span class=\"mop\">J</span>/<span class=\"mop\">m</span><sup>2</sup></span> — matches (p).",
+            "Pressure is normal force per unit area, so its SI unit is <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span><sup>2</sup></span> (<span class=\"m\"><span class=\"mop\">Pa</span></span>) — matches (s).",
+            "Capillary rise <span class=\"m\">h</span> is a height (length), so its SI unit is <span class=\"m\"><span class=\"mop\">m</span></span> — matches (q)."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> is the rotational inertia of a body about a given axis. It depends on the mass of the body, the distribution of mass about the axis, the position and orientation of the axis, and the shape/size of the body.</p>",
-          "boardTip": "Include the phrase 'about a given axis' in the definition and list at least two clear factors (mass and mass distribution / axis position) for full 2 marks.",
-          "boardTipHtml": "Include the phrase 'about a given axis' in the definition and list at least two clear factors (mass and mass distribution / axis position) for full 2 marks.",
+          "finalAnswerHtml": "<table class=\"data-table\"><thead><tr><th>Column A</th><th>Matched Column B</th></tr></thead><tbody><tr><td>(a) Surface tension</td><td>(r) <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span></span></td></tr><tr><td>(b) Surface energy</td><td>(p) <span class=\"m\"><span class=\"mop\">J</span>/<span class=\"mop\">m</span><sup>2</sup></span></td></tr><tr><td>(c) Pressure</td><td>(s) <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span><sup>2</sup></span></td></tr><tr><td>(d) Capillary rise</td><td>(q) <span class=\"m\"><span class=\"mop\">m</span></span></td></tr></tbody></table>",
+          "boardTip": "Notice that $\\mathrm{N}/\\mathrm{m}$ and $\\mathrm{J}/\\mathrm{m}^2$ are dimensionally identical, so match surface tension with force/length ($\\mathrm{N}/\\mathrm{m}$) and surface energy with energy/area ($\\mathrm{J}/\\mathrm{m}^2$).",
+          "boardTipHtml": "Notice that <span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span></span> and <span class=\"m\"><span class=\"mop\">J</span>/<span class=\"mop\">m</span><sup>2</sup></span> are dimensionally identical, so match surface tension with force/length (<span class=\"m\"><span class=\"mop\">N</span>/<span class=\"mop\">m</span></span>) and surface energy with energy/area (<span class=\"m\"><span class=\"mop\">J</span>/<span class=\"mop\">m</span><sup>2</sup></span>).",
           "figure": null,
           "figures": [],
-          "searchText": "what is moment of inertia of a body? name the factors on which moment of inertia of a body depend. system of particles and rotational motion moment of inertia and radius of gyration march 2026 include the phrase 'about a given axis' in the definition and list at least two clear factors (mass and mass distribution / axis position) for full 2 marks.",
+          "searchText": "match the following: a b (a) surface tension (p) j / m 2 (b) surface energy (q) m (c) pressure (r) n / m (d) capillary rise (s) n / m 2 mechanical properties of fluids surface energy, detergents, and temperature march 2026 notice that n / m and j / m 2 are dimensionally identical, so match surface tension with force/length ( n / m ) and surface energy with energy/area ( j / m 2 ).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2026,
-            "number": 8,
+            "number": 11,
             "part": "",
             "page": 2,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q003",
+          "id": "ch09-q002",
+          "number": 2,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2026"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2026
+          ],
+          "questionHtml": "<p>What is capillary rise?</p>",
+          "questionPlain": "What is capillary rise?",
+          "stepsHtml": [
+            "When a narrow glass tube (capillary tube) open at both ends is dipped vertically into a wetting liquid such as water, the liquid level inside the tube rises above the surrounding free surface.",
+            "This ascent of a liquid in a narrow tube against gravity due to surface tension and adhesive forces is called capillary rise (capillarity)."
+          ],
+          "finalAnswerHtml": "<p><strong>Capillary rise</strong> is the rise of a liquid through a narrow (capillary) tube above the outside liquid level due to surface tension.</p>",
+          "boardTip": "Mention both key ideas—narrow tube and surface tension (or pressure difference across the curved meniscus)—in one concise sentence.",
+          "boardTipHtml": "Mention both key ideas—narrow tube and surface tension (or pressure difference across the curved meniscus)—in one concise sentence.",
+          "figure": null,
+          "figures": [],
+          "searchText": "what is capillary rise? mechanical properties of fluids angle of contact and capillary rise march 2026 mention both key ideas—narrow tube and surface tension (or pressure difference across the curved meniscus)—in one concise sentence.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2026,
+            "number": 28,
+            "part": "a",
+            "page": 5,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q003",
           "number": 3,
           "marks": "2",
           "marksLabel": "2 marks",
@@ -313,279 +319,159 @@ window.PYQLAB_DATA = {
             "March 2026"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2026
           ],
-          "questionHtml": "<p>State and prove law of conservation of angular momentum.</p>",
-          "questionPlain": "State and prove law of conservation of angular momentum.",
+          "questionHtml": "<p>With the help of a diagram, derive an expression for capillary rise inside a narrow tube of radius <span class=\"m\">r</span>.</p>",
+          "questionPlain": "With the help of a diagram, derive an expression for capillary rise inside a narrow tube of radius r .",
           "stepsHtml": [
-            "<strong>Statement:</strong> If the total external torque acting on a system of particles is zero, then the total angular momentum of the system remains constant (conserved).",
-            "<strong>Proof:</strong> The external torque <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub></span> equals the time rate of change of total angular momentum <span class=\"m\"><span class=\"vec\">L</span></span>: <div class=\"eq\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span>.</div>",
-            "When <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>, we have <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = 0</span>, which implies <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span> (or <span class=\"m\">I<sub>1</sub> ω<sub>1</sub> = I<sub>2</sub> ω<sub>2</sub></span> for rotation about a fixed axis)."
+            "Consider a vertical capillary tube of radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the accompanying diagram) dipped in a liquid of density <span class=\"m\">ρ</span>, surface tension <span class=\"m\">S</span>, and angle of contact <span class=\"m\">θ</span>. Let the liquid rise to a height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">R</span> (labelled <span class=\"m\">r</span> in the diagram).",
+            "From the geometry of the meniscus, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">r</span><span class=\"den\">R</span></span></span>, so <span class=\"m\">R = <span class=\"frac\"><span class=\"num\">r</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "At point <span class=\"m\">D</span> just above the meniscus, the pressure is atmospheric pressure <span class=\"m\">P<sub>a</sub></span>; at point <span class=\"m\">C</span> just below the concave meniscus, the pressure is <span class=\"m\">P<sub>C</sub> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span></span>.",
+            "Consider point <span class=\"m\">A</span> on the flat liquid surface outside and point <span class=\"m\">B</span> inside the tube at the same horizontal level (depth <span class=\"m\">h</span> below <span class=\"m\">C</span>). Since <span class=\"m\">P<sub>A</sub> = P<sub>B</sub> = P<sub>a</sub></span> and <span class=\"m\">P<sub>B</sub> = P<sub>C</sub> + hρ g</span>, we obtain <span class=\"m\">P<sub>a</sub> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span> + hρ g</span>, giving <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>When <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>, <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = 0 ⟹ <span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>.</p>",
-          "boardTip": "State the condition ($\\vec{\\tau}_{\\text{ext}} = 0$) clearly in words and prove it directly from $\\vec{\\tau}_{\\text{ext}} = d\\vec{L}/dt$.",
-          "boardTipHtml": "State the condition (<span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>) clearly in words and prove it directly from <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = d<span class=\"vec\">L</span>/dt</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state and prove law of conservation of angular momentum. system of particles and rotational motion conservation of angular momentum applications march 2026 state the condition ( τ ext = 0 ) clearly in words and prove it directly from τ ext = d l /dt .",
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></div>",
+          "boardTip": "Draw the meniscus diagram clearly showing contact angle $\\theta$ and points $A$ and $B$ at the same horizontal level; relate meniscus radius to tube radius using $\\cos\\theta = r_{\\text{tube}} / R_{\\text{meniscus}}$.",
+          "boardTipHtml": "Draw the meniscus diagram clearly showing contact angle <span class=\"m\">θ</span> and points <span class=\"m\">A</span> and <span class=\"m\">B</span> at the same horizontal level; relate meniscus radius to tube radius using <span class=\"m\"><span class=\"mop\">cos</span>θ = r<sub><span class=\"mtext\">tube</span></sub> / R<sub><span class=\"mtext\">meniscus</span></sub></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "with the help of a diagram, derive an expression for capillary rise inside a narrow tube of radius r . mechanical properties of fluids angle of contact and capillary rise march 2026 draw the meniscus diagram clearly showing contact angle θ and points a and b at the same horizontal level; relate meniscus radius to tube radius using cos θ = r tube / r meniscus .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2026,
-            "number": 21,
-            "part": "a",
-            "page": 6,
+            "number": 28,
+            "part": "b",
+            "page": 5,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q004",
+          "id": "ch09-q004",
           "number": 4,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
           "examTags": [
             "March 2026"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2026
           ],
-          "questionHtml": "<p>What happens when the spinning ice skater (i) stretches her hands and (ii) folds her hands as shown in the following figure:</p>",
-          "questionPlain": "What happens when the spinning ice skater (i) stretches her hands and (ii) folds her hands as shown in the following figure:",
+          "questionHtml": "<p>Mercury has an angle of contact equal to <span class=\"m\">140<sup>°</sup></span> with soda lime glass. A narrow tube of radius <span class=\"m\">2<span class=\"mtext\"> mm</span></span>, made of this glass is dipped in a trough containing mercury. By what amount does the mercury dip down in the tube relative to the liquid surface outside? (Surface tension of mercury <span class=\"m\">S = 0.456<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>, density of mercury <span class=\"m\">ρ = 13.6 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>)</p>",
+          "questionPlain": "Mercury has an angle of contact equal to 140° with soda lime glass. A narrow tube of radius 2 mm , made of this glass is dipped in a trough containing mercury. By what amount does the mercury dip down in the tube relative to the liquid surface outside? (Surface tension of mercury S = 0.456 N m -1 , density of mercury ρ = 13.6 × 103 kg m -3 )",
           "stepsHtml": [
-            "No external vertical torque acts on the spinning skater, so her angular momentum <span class=\"m\">L = Iω</span> remains constant.",
-            "(i) When she stretches her hands outward, mass moves farther from the axis of rotation, so moment of inertia <span class=\"m\">I</span> increases and angular velocity <span class=\"m\">ω</span> decreases (she spins slower).",
-            "(ii) When she folds her hands close to her body, <span class=\"m\">I</span> decreases and hence angular velocity <span class=\"m\">ω</span> increases (she spins faster)."
+            "Given: <span class=\"m\">θ = 140<sup>°</sup></span>, <span class=\"m\">r = 2<span class=\"mtext\"> mm</span> = 2 × 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">S = 0.456<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>, <span class=\"m\">ρ = 13.6 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, and <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "Use the capillary formula <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span>, noting <span class=\"m\"><span class=\"mop\">cos</span> 140<sup>°</sup> = -<span class=\"mop\">cos</span> 40<sup>°</sup> ≈ -0.7660</span>.",
+            "Substitute values: <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2 × 0.456 × (-0.7660)</span><span class=\"den\">(2 × 10<sup>-3</sup>) × (13.6 × 10<sup>3</sup>) × 9.8</span></span> = <span class=\"frac\"><span class=\"num\">-0.6986</span><span class=\"den\">266.56</span></span> ≈ -0.00262<span class=\"mtext\"> m</span> = -2.62<span class=\"mtext\"> mm</span></span>.",
+            "The negative sign indicates a depression (dip) of <span class=\"m\">2.62<span class=\"mtext\"> mm</span></span> below the outer mercury surface."
           ],
-          "finalAnswerHtml": "<p>(i) Moment of inertia <span class=\"m\">I</span> increases, so angular speed <span class=\"m\">ω</span> decreases (spins slower). (ii) Moment of inertia <span class=\"m\">I</span> decreases, so angular speed <span class=\"m\">ω</span> increases (spins faster).</p>",
-          "boardTip": "Mention both the change in $I$ and the opposite change in $\\omega$ based on $I\\omega = \\text{constant}$.",
-          "boardTipHtml": "Mention both the change in <span class=\"m\">I</span> and the opposite change in <span class=\"m\">ω</span> based on <span class=\"m\">Iω = <span class=\"mtext\">constant</span></span>.",
+          "finalAnswerHtml": "<p>Mercury dips down by <span class=\"m\">2.62<span class=\"mtext\"> mm</span></span> (<span class=\"m\">h = -2.62 × 10<sup>-3</sup><span class=\"mtext\"> m</span></span>).</p>",
+          "boardTip": "Because $\\theta = 140^\\circ > 90^\\circ$, $\\cos\\theta$ is negative, which naturally gives a capillary depression; convert radius from $\\text{mm}$ to $\\text{m}$ first.",
+          "boardTipHtml": "Because <span class=\"m\">θ = 140<sup>°</sup> &gt; 90<sup>°</sup></span>, <span class=\"m\"><span class=\"mop\">cos</span>θ</span> is negative, which naturally gives a capillary depression; convert radius from <span class=\"m\"><span class=\"mtext\">mm</span></span> to <span class=\"m\"><span class=\"mtext\">m</span></span> first.",
+          "figure": null,
+          "figures": [],
+          "searchText": "mercury has an angle of contact equal to 140° with soda lime glass. a narrow tube of radius 2 mm , made of this glass is dipped in a trough containing mercury. by what amount does the mercury dip down in the tube relative to the liquid surface outside? (surface tension of mercury s = 0.456 n m -1 , density of mercury ρ = 13.6 × 103 kg m -3 ) mechanical properties of fluids angle of contact and capillary rise march 2026 because θ = 140° > 90° , cos θ is negative, which naturally gives a capillary depression; convert radius from mm to m first.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2026,
+            "number": 28,
+            "part": "c",
+            "page": 5,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q005",
+          "number": 5,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2025"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2025
+          ],
+          "questionHtml": "<p>Three vessels A, B and C contain different amounts of liquids are shown. All up to the same height. This phenomenon is an illustration of ______.</p>",
+          "questionPlain": "Three vessels A, B and C contain different amounts of liquids are shown. All up to the same height. This phenomenon is an illustration of ______.",
+          "stepsHtml": [
+            "Hydrostatic pressure at depth <span class=\"m\">h</span> in a liquid at rest is <span class=\"m\">P = P<sub>a</sub> + ρ gh</span>, which depends only on the vertical depth <span class=\"m\">h</span> and liquid density <span class=\"m\">ρ</span>, not on the shape or cross-sectional area of the vessel.",
+            "Therefore, when vessels of different shapes are connected at the base, the liquid rises to the exact same horizontal level in all of them; this is known as the hydrostatic paradox."
+          ],
+          "finalAnswerHtml": "<p>Hydrostatic paradox.</p>",
+          "boardTip": "Write the exact term <em>hydrostatic paradox</em>; remember that base area and liquid weight differ, yet pressure at equal depth is identical.",
+          "boardTipHtml": "Write the exact term <em>hydrostatic paradox</em>; remember that base area and liquid weight differ, yet pressure at equal depth is identical.",
           "figure": {
-            "src": "assets/figures/ch06-march2023-q27b-dancer.png",
-            "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
-            "caption": "Source: HSSLive (DHSE March 2023)",
+            "src": "assets/figures/ch09-march2025-q04-vessels.png",
+            "alt": "Three connected vessels C (narrow), A (diverging), and B (converging) filled with different volumes of liquid to the exact same horizontal level.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-march2023-q27b-dancer.png",
-              "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
-              "caption": "Source: HSSLive (DHSE March 2023)",
+              "src": "assets/figures/ch09-march2025-q04-vessels.png",
+              "alt": "Three connected vessels C (narrow), A (diverging), and B (converging) filled with different volumes of liquid to the exact same horizontal level.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
               "placement": "question"
             }
           ],
-          "searchText": "what happens when the spinning ice skater (i) stretches her hands and (ii) folds her hands as shown in the following figure: system of particles and rotational motion conservation of angular momentum applications march 2026 mention both the change in i and the opposite change in ω based on iω = constant .",
+          "searchText": "three vessels a, b and c contain different amounts of liquids are shown. all up to the same height. this phenomenon is an illustration of ______. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2025 write the exact term hydrostatic paradox ; remember that base area and liquid weight differ, yet pressure at equal depth is identical.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2026,
-            "number": 21,
-            "part": "b",
-            "page": 6,
+            "year": 2025,
+            "number": 4,
+            "part": "",
+            "page": 2,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q005",
-          "number": 5,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2026"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2026
-          ],
-          "questionHtml": "<p>Define moment of inertia.</p>",
-          "questionPlain": "Define moment of inertia.",
-          "stepsHtml": [
-            "The moment of inertia of a rigid body about a given axis is its rotational inertia — its inability to change its state of rest or uniform rotation about that axis by itself.",
-            "For a system of particles, it is defined as <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span><span class=\"lim\"><span>i</span></span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, where <span class=\"m\">r<sub>i</sub></span> is the perpendicular distance of the <span class=\"m\">i<sup><span class=\"mtext\">th</span></sup></span> particle of mass <span class=\"m\">m<sub>i</sub></span> from the axis."
-          ],
-          "finalAnswerHtml": "<p>Moment of inertia about a given axis is <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, the measure of rotational inertia of the body about that axis.</p>",
-          "boardTip": "Always specify 'about a given axis' and write the defining sum $I = \\sum m_i r_i^2$.",
-          "boardTipHtml": "Always specify 'about a given axis' and write the defining sum <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "define moment of inertia. system of particles and rotational motion moment of inertia and radius of gyration model 2026 always specify 'about a given axis' and write the defining sum i = ∑ mi ri2 .",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2026,
-            "number": 1,
-            "part": "a",
-            "page": 22,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q006",
+          "id": "ch09-q006",
           "number": 6,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2026"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2026
-          ],
-          "questionHtml": "<p>State any two factors on which the moment of inertia of a rigid body depends.</p>",
-          "questionPlain": "State any two factors on which the moment of inertia of a rigid body depends.",
-          "stepsHtml": [
-            "From <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, moment of inertia depends on the total mass <span class=\"m\">M</span> of the body.",
-            "It also depends on the distribution of mass around the axis of rotation (and hence on the position and orientation of the axis, and the shape and size of the body)."
-          ],
-          "finalAnswerHtml": "<p>(i) Mass of the body; (ii) Distribution of mass about the axis of rotation (position and orientation of the axis, and shape/size of the body).</p>",
-          "boardTip": "Give two distinct factors clearly; avoid repeating 'size' and 'shape' as separate points if only two are asked.",
-          "boardTipHtml": "Give two distinct factors clearly; avoid repeating 'size' and 'shape' as separate points if only two are asked.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state any two factors on which the moment of inertia of a rigid body depends. system of particles and rotational motion moment of inertia and radius of gyration model 2026 give two distinct factors clearly; avoid repeating 'size' and 'shape' as separate points if only two are asked.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2026,
-            "number": 1,
-            "part": "b",
-            "page": 22,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q007",
-          "number": 7,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2026"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2026
-          ],
-          "questionHtml": "<p>The rotational analogue of mass in linear motion is ______.</p>",
-          "questionPlain": "The rotational analogue of mass in linear motion is ______.",
-          "stepsHtml": [
-            "In linear motion, mass <span class=\"m\">m</span> measures resistance to linear acceleration (<span class=\"m\"><span class=\"vec\">F</span> = m<span class=\"vec\">a</span></span>).",
-            "In rotational motion about a fixed axis, moment of inertia <span class=\"m\">I</span> measures resistance to angular acceleration (<span class=\"m\">τ = Iα</span>), so <span class=\"m\">I</span> is the rotational analogue of mass."
-          ],
-          "finalAnswerHtml": "<p>Moment of inertia</p>",
-          "boardTip": "Analogues: mass $\\leftrightarrow$ moment of inertia ($I$); force $\\leftrightarrow$ torque ($\\vec{\\tau}$); linear momentum $\\leftrightarrow$ angular momentum ($\\vec{L}$).",
-          "boardTipHtml": "Analogues: mass <span class=\"m\">↔</span> moment of inertia (<span class=\"m\">I</span>); force <span class=\"m\">↔</span> torque (<span class=\"m\"><span class=\"vec\">τ</span></span>); linear momentum <span class=\"m\">↔</span> angular momentum (<span class=\"m\"><span class=\"vec\">L</span></span>).",
-          "figure": null,
-          "figures": [],
-          "searchText": "the rotational analogue of mass in linear motion is ______. system of particles and rotational motion moment of inertia and radius of gyration model 2026 analogues: mass ↔ moment of inertia ( i ); force ↔ torque ( τ ); linear momentum ↔ angular momentum ( l ).",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2026,
-            "number": 2,
-            "part": "a",
-            "page": 22,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q008",
-          "number": 8,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2026"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2026
-          ],
-          "questionHtml": "<p>Derive the relation between torque and angular momentum.</p>",
-          "questionPlain": "Derive the relation between torque and angular momentum.",
-          "stepsHtml": [
-            "The angular momentum of a particle of linear momentum <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span> is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating with respect to time using the product rule: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span>.</div>",
-            "Since <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span></span> and <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span>, the first term is <span class=\"m\"><span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) = 0</span>.",
-            "By Newton's second law, <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">F</span></span>, so the second term is <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>. Hence <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "Keep the order of vectors in the cross product ($\\vec{r} \\times \\vec{p}$, not $\\vec{p} \\times \\vec{r}$) and explicitly show $\\vec{v} \\times \\vec{p} = 0$.",
-          "boardTipHtml": "Keep the order of vectors in the cross product (<span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>, not <span class=\"m\"><span class=\"vec\">p</span> × <span class=\"vec\">r</span></span>) and explicitly show <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = 0</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "derive the relation between torque and angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2026 keep the order of vectors in the cross product ( r × p , not p × r ) and explicitly show v × p = 0 .",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2026,
-            "number": 2,
-            "part": "b",
-            "page": 22,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q009",
-          "number": 9,
           "marks": "1",
           "marksLabel": "1 mark",
           "marksValue": 1,
@@ -593,131 +479,43 @@ window.PYQLAB_DATA = {
             "March 2025"
           ],
           "topicIds": [
-            "ch06-t04"
+            "ch09-t08"
           ],
           "topics": [
             {
-              "id": "ch06-t04",
-              "name": "Kinematics of rotational motion",
-              "fullName": "Kinematics of rotational motion"
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
             }
           ],
           "topicYears": [
             2025
           ],
-          "questionHtml": "<p>In rotation of a rigid body about a fixed axis, every particle of the body has same ______. (linear velocity / angular velocity)</p>",
-          "questionPlain": "In rotation of a rigid body about a fixed axis, every particle of the body has same ______. (linear velocity / angular velocity)",
+          "questionHtml": "<p>The pressure at depth below the surface of a liquid open to the atmosphere is greater than atmospheric pressure. Excess pressure at depth is called ______.</p>",
+          "questionPlain": "The pressure at depth below the surface of a liquid open to the atmosphere is greater than atmospheric pressure. Excess pressure at depth is called ______.",
           "stepsHtml": [
-            "In rigid-body rotation about a fixed axis, every particle turns through the same angle <span class=\"m\">Δθ</span> in the same time interval <span class=\"m\">Δ t</span>, so every particle has the same angular velocity <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">dθ</span><span class=\"den\">dt</span></span></span>.",
-            "By contrast, the linear velocity <span class=\"m\">v = rω</span> varies with the perpendicular distance <span class=\"m\">r</span> from the axis."
+            "Absolute pressure at depth <span class=\"m\">h</span> below an open liquid surface is <span class=\"m\">P = P<sub>a</sub> + ρ gh</span>, where <span class=\"m\">P<sub>a</sub></span> is atmospheric pressure.",
+            "The excess pressure above atmospheric pressure, <span class=\"m\">P - P<sub>a</sub> = ρ gh</span>, is defined as the gauge pressure."
           ],
-          "finalAnswerHtml": "<p>Angular velocity</p>",
-          "boardTip": "Angular velocity $\\omega$ is shared by the entire rigid body; linear speed $v = r\\omega$ increases with distance $r$ from the axis.",
-          "boardTipHtml": "Angular velocity <span class=\"m\">ω</span> is shared by the entire rigid body; linear speed <span class=\"m\">v = rω</span> increases with distance <span class=\"m\">r</span> from the axis.",
+          "finalAnswerHtml": "<p>Gauge pressure (also accepted in key: hydrostatic pressure).</p>",
+          "boardTip": "Distinguish clearly between absolute pressure ($P_a + \\rho gh$) and gauge pressure ($\\rho gh$).",
+          "boardTipHtml": "Distinguish clearly between absolute pressure (<span class=\"m\">P<sub>a</sub> + ρ gh</span>) and gauge pressure (<span class=\"m\">ρ gh</span>).",
           "figure": null,
           "figures": [],
-          "searchText": "in rotation of a rigid body about a fixed axis, every particle of the body has same ______. (linear velocity / angular velocity) system of particles and rotational motion kinematics of rotational motion march 2025 angular velocity ω is shared by the entire rigid body; linear speed v = rω increases with distance r from the axis.",
+          "searchText": "the pressure at depth below the surface of a liquid open to the atmosphere is greater than atmospheric pressure. excess pressure at depth is called ______. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2025 distinguish clearly between absolute pressure ( pa + ρ gh ) and gauge pressure ( ρ gh ).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2025,
-            "number": 11,
-            "part": "a",
-            "page": 4,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q010",
-          "number": 10,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2025"
-          ],
-          "topicIds": [
-            "ch06-t04"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t04",
-              "name": "Kinematics of rotational motion",
-              "fullName": "Kinematics of rotational motion"
-            }
-          ],
-          "topicYears": [
-            2025
-          ],
-          "questionHtml": "<p>The quantity angular velocity is ______. (scalar / vector)</p>",
-          "questionPlain": "The quantity angular velocity is ______. (scalar / vector)",
-          "stepsHtml": [
-            "Angular velocity has both magnitude (<span class=\"m\">ω = dθ/dt</span>) and a well-defined direction along the axis of rotation given by the right-hand screw rule.",
-            "Infinitesimal angular displacements obey vector addition, so angular velocity <span class=\"m\"><span class=\"vec\">ω</span></span> is a vector (specifically an axial vector)."
-          ],
-          "finalAnswerHtml": "<p>Vector</p>",
-          "boardTip": "Angular velocity $\\vec{\\omega}$ is an axial vector directed along the rotation axis by the right-hand rule.",
-          "boardTipHtml": "Angular velocity <span class=\"m\"><span class=\"vec\">ω</span></span> is an axial vector directed along the rotation axis by the right-hand rule.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the quantity angular velocity is ______. (scalar / vector) system of particles and rotational motion kinematics of rotational motion march 2025 angular velocity ω is an axial vector directed along the rotation axis by the right-hand rule.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2025,
-            "number": 11,
-            "part": "b",
-            "page": 4,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q011",
-          "number": 11,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2025"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2025
-          ],
-          "questionHtml": "<p>Write the expression for the kinetic energy of a rotating body.</p>",
-          "questionPlain": "Write the expression for the kinetic energy of a rotating body.",
-          "stepsHtml": [
-            "For a rigid body of moment of inertia <span class=\"m\">I</span> rotating about a fixed axis with angular speed <span class=\"m\">ω</span>, summing <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m<sub>i</sub>(r<sub>i</sub>ω)<sup>2</sup></span> over all particles gives the rotational kinetic energy.",
-            "The expression is <span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></div>",
-          "boardTip": "Compare directly with translational kinetic energy $\\frac{1}{2}mv^2$ ($m \\to I$, $v \\to \\omega$).",
-          "boardTipHtml": "Compare directly with translational kinetic energy <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup></span> (<span class=\"m\">m → I</span>, <span class=\"m\">v → ω</span>).",
-          "figure": null,
-          "figures": [],
-          "searchText": "write the expression for the kinetic energy of a rotating body. system of particles and rotational motion rotational kinetic energy and dynamics march 2025 compare directly with translational kinetic energy 1 2 mv2 ( m → i , v → ω ).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2025,
-            "number": 17,
+            "number": 19,
             "part": "a",
             "page": 6,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q012",
-          "number": 12,
+          "id": "ch09-q007",
+          "number": 7,
           "marks": "2",
           "marksLabel": "2 marks",
           "marksValue": 2,
@@ -725,220 +523,146 @@ window.PYQLAB_DATA = {
             "March 2025"
           ],
           "topicIds": [
-            "ch06-t05"
+            "ch09-t08"
           ],
           "topics": [
             {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
             }
           ],
           "topicYears": [
             2025
           ],
-          "questionHtml": "<p>A solid cylinder of mass <span class=\"m\">20&nbsp;<span class=\"mop\">kg</span></span> rotates about its axis with angular speed <span class=\"m\">100&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span>. The radius of the cylinder is <span class=\"m\">0.25&nbsp;<span class=\"mop\">m</span></span>. What is the kinetic energy associated with the rotation of the cylinder?</p>",
-          "questionPlain": "A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad\\,s -1 . The radius of the cylinder is 0.25 m . What is the kinetic energy associated with the rotation of the cylinder?",
+          "questionHtml": "<p>Calculate the pressure on a swimmer <span class=\"m\">10<span class=\"mtext\"> m</span></span> below the surface of a lake.</p>",
+          "questionPlain": "Calculate the pressure on a swimmer 10 m below the surface of a lake.",
           "stepsHtml": [
-            "Moment of inertia of a solid cylinder about its own symmetry axis: <div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 20 × (0.25)<sup>2</sup> = 10 × 0.0625 = 0.625&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>.</div>",
-            "Rotational kinetic energy: <div class=\"eq\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 0.625 × (100)<sup>2</sup> = 0.3125 × 10000 = 3125&nbsp;<span class=\"mop\">J</span>.</div>"
+            "The total (absolute) pressure on the swimmer at depth <span class=\"m\">h = 10<span class=\"mtext\"> m</span></span> is <span class=\"m\">P = P<sub>a</sub> + ρ gh</span>.",
+            "Take atmospheric pressure <span class=\"m\">P<sub>a</sub> = 1.013 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span>, density of lake water <span class=\"m\">ρ = 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, and <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "Compute: <span class=\"m\">P = 1.013 × 10<sup>5</sup> + (10<sup>3</sup>)(9.8)(10) = 1.013 × 10<sup>5</sup> + 0.98 × 10<sup>5</sup> = 1.993 × 10<sup>5</sup><span class=\"mtext\"> Pa</span> ≈ 2.0 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">K = 3125&nbsp;<span class=\"mop\">J</span></span> (with <span class=\"m\">I = 0.625&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>)</p>",
-          "boardTip": "First compute $I = \\frac{1}{2}MR^2$ for a solid cylinder (not $MR^2$ of a hollow cylinder), then substitute into $K = \\frac{1}{2}I\\omega^2$ and include the unit $\\mathrm{J}$.",
-          "boardTipHtml": "First compute <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span> for a solid cylinder (not <span class=\"m\">MR<sup>2</sup></span> of a hollow cylinder), then substitute into <span class=\"m\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span> and include the unit <span class=\"m\"><span class=\"mop\">J</span></span>.",
+          "finalAnswerHtml": "<p><span class=\"m\">P = 1.993 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span> (or <span class=\"m\">≈ 2 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span> if <span class=\"m\">P<sub>a</sub> ≈ 10<sup>5</sup><span class=\"mtext\"> Pa</span>, g = 10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>).</p>",
+          "boardTip": "Since the question asks for total pressure on the swimmer (not gauge pressure), remember to add $P_a = 1.013 \\times 10^5\\text{ Pa}$ to $\\rho gh$.",
+          "boardTipHtml": "Since the question asks for total pressure on the swimmer (not gauge pressure), remember to add <span class=\"m\">P<sub>a</sub> = 1.013 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span> to <span class=\"m\">ρ gh</span>.",
           "figure": null,
           "figures": [],
-          "searchText": "a solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad\\,s -1 . the radius of the cylinder is 0.25 m . what is the kinetic energy associated with the rotation of the cylinder? system of particles and rotational motion rotational kinetic energy and dynamics march 2025 first compute i = 1 2 mr2 for a solid cylinder (not mr2 of a hollow cylinder), then substitute into k = 1 2 iω2 and include the unit j .",
+          "searchText": "calculate the pressure on a swimmer 10 m below the surface of a lake. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2025 since the question asks for total pressure on the swimmer (not gauge pressure), remember to add pa = 1.013 × 105 pa to ρ gh .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2025,
-            "number": 17,
+            "number": 19,
             "part": "b",
             "page": 6,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q013",
-          "number": 13,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "id": "ch09-q008",
+          "number": 8,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
           "examTags": [
-            "Model 2025"
+            "March 2025"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
             2025
           ],
-          "questionHtml": "<p>Define moment of inertia.</p>",
-          "questionPlain": "Define moment of inertia.",
+          "questionHtml": "<p>Hydraulic lift and hydraulic brakes are application of a famous law. Name and state the law.</p>",
+          "questionPlain": "Hydraulic lift and hydraulic brakes are application of a famous law. Name and state the law.",
           "stepsHtml": [
-            "Moment of inertia of a rigid body about a given axis is the property by which it resists any change in its state of rest or uniform rotation about that axis.",
-            "For a collection of particles, <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, where <span class=\"m\">r<sub>i</sub></span> is the perpendicular distance of mass <span class=\"m\">m<sub>i</sub></span> from the axis."
+            "Hydraulic lifts and hydraulic brakes operate on <strong>Pascal's law</strong>.",
+            "Statement: Whenever external pressure is applied on any part of a fluid contained in a vessel, it is transmitted undiminished and equally in all directions throughout the fluid."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia about a given axis is <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, the rotational analogue of mass.</p>",
-          "boardTip": "Always state both the physical meaning (rotational inertia about a given axis) and the defining formula $I = \\sum m_i r_i^2$.",
-          "boardTipHtml": "Always state both the physical meaning (rotational inertia about a given axis) and the defining formula <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>.",
+          "finalAnswerHtml": "<p><strong>Pascal's law:</strong> Pressure applied to an enclosed, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid.</p>",
+          "boardTip": "Split your answer cleanly: name Pascal's law first (1 mark), then write its full statement mentioning <em>undiminished</em> and <em>all directions</em> (1 mark).",
+          "boardTipHtml": "Split your answer cleanly: name Pascal's law first (1 mark), then write its full statement mentioning <em>undiminished</em> and <em>all directions</em> (1 mark).",
           "figure": null,
           "figures": [],
-          "searchText": "define moment of inertia. system of particles and rotational motion moment of inertia and radius of gyration model 2025 always state both the physical meaning (rotational inertia about a given axis) and the defining formula i = ∑ mi ri2 .",
+          "searchText": "hydraulic lift and hydraulic brakes are application of a famous law. name and state the law. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2025 split your answer cleanly: name pascal's law first (1 mark), then write its full statement mentioning undiminished and all directions (1 mark).",
           "source": {
-            "chapter": 6,
-            "kind": "model",
+            "chapter": 9,
+            "kind": "march",
             "year": 2025,
-            "number": 3,
+            "number": 29,
             "part": "a",
-            "page": 22,
+            "page": 10,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q014",
-          "number": 14,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "id": "ch09-q009",
+          "number": 9,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
-            "Model 2025"
+            "March 2025"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
             2025
           ],
-          "questionHtml": "<p>What are the factors on which the moment of inertia of a rigid body depends?</p>",
-          "questionPlain": "What are the factors on which the moment of inertia of a rigid body depends?",
+          "questionHtml": "<p>Draw the schematic diagram illustrating the principle behind the hydraulic lift and obtain the relation for mechanical advantage.</p>",
+          "questionPlain": "Draw the schematic diagram illustrating the principle behind the hydraulic lift and obtain the relation for mechanical advantage.",
           "stepsHtml": [
-            "Moment of inertia <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> depends on the total mass of the body and the distribution of mass about the axis of rotation.",
-            "It also depends on the position and orientation of the axis of rotation, as well as the size and shape of the body."
+            "A hydraulic lift consists of two cylinders of cross-sectional areas <span class=\"m\">A<sub>1</sub></span> (small piston) and <span class=\"m\">A<sub>2</sub></span> (large piston) connected by a horizontal pipe filled with an incompressible liquid, as shown in the figure.",
+            "When a downward force <span class=\"m\">F<sub>1</sub></span> is applied on the small piston, the pressure produced is <span class=\"m\">P<sub>1</sub> = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.",
+            "By Pascal's law, this pressure is transmitted equally to the large piston at the same horizontal level: <span class=\"m\">P<sub>2</sub> = P<sub>1</sub> ⟹ <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>, so <span class=\"m\">F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.",
+            "The mechanical advantage is the ratio of output load force to input effort force: <span class=\"m\"><span class=\"mtext\">MA</span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">F<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>."
           ],
-          "finalAnswerHtml": "<p>(i) Mass of the body, (ii) distribution of mass about the axis, (iii) position and orientation of the axis, and (iv) size and shape of the body.</p>",
-          "boardTip": "Write all four standard factors cleanly for full marks.",
-          "boardTipHtml": "Write all four standard factors cleanly for full marks.",
-          "figure": null,
-          "figures": [],
-          "searchText": "what are the factors on which the moment of inertia of a rigid body depends? system of particles and rotational motion moment of inertia and radius of gyration model 2025 write all four standard factors cleanly for full marks.",
+          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span>,    <span class=\"mtext\">Mechanical advantage</span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">F<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></div>",
+          "boardTip": "Label $A_1, F_1$ on the narrow cylinder and $A_2, F_2$ on the wide cylinder carrying the car; state $\\text{MA} = A_2/A_1$ explicitly.",
+          "boardTipHtml": "Label <span class=\"m\">A<sub>1</sub>, F<sub>1</sub></span> on the narrow cylinder and <span class=\"m\">A<sub>2</sub>, F<sub>2</sub></span> on the wide cylinder carrying the car; state <span class=\"m\"><span class=\"mtext\">MA</span> = A<sub>2</sub>/A<sub>1</sub></span> explicitly.",
+          "figure": {
+            "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+            "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+              "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "draw the schematic diagram illustrating the principle behind the hydraulic lift and obtain the relation for mechanical advantage. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2025 label a1, f1 on the narrow cylinder and a2, f2 on the wide cylinder carrying the car; state ma = a2/a1 explicitly.",
           "source": {
-            "chapter": 6,
-            "kind": "model",
+            "chapter": 9,
+            "kind": "march",
             "year": 2025,
-            "number": 3,
+            "number": 29,
             "part": "b",
-            "page": 22,
+            "page": 10,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q015",
-          "number": 15,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2025"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2025
-          ],
-          "questionHtml": "<p>State the law of conservation of angular momentum.</p>",
-          "questionPlain": "State the law of conservation of angular momentum.",
-          "stepsHtml": [
-            "External torque on a system equals the rate of change of its total angular momentum: <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>.",
-            "Therefore, if no net external torque acts on a system (<span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>), the total angular momentum <span class=\"m\"><span class=\"vec\">L</span></span> of the system remains constant."
-          ],
-          "finalAnswerHtml": "<p>When no net external torque acts on a system, its total angular momentum remains conserved (<span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>).</p>",
-          "boardTip": "State clearly that *external* torque must be zero; internal torques cancel in pairs.",
-          "boardTipHtml": "State clearly that *external* torque must be zero; internal torques cancel in pairs.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state the law of conservation of angular momentum. system of particles and rotational motion conservation of angular momentum applications model 2025 state clearly that *external* torque must be zero; internal torques cancel in pairs.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2025,
-            "number": 4,
-            "part": "a",
-            "page": 22,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q016",
-          "number": 16,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2025"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2025
-          ],
-          "questionHtml": "<p>The angular momentum of a rotating body is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>. Using this relation, arrive at the equation <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span>.</p>",
-          "questionPlain": "The angular momentum of a rotating body is l = r × p . Using this relation, arrive at the equation d l dt = τ .",
-          "stepsHtml": [
-            "Differentiating <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span> with respect to time <span class=\"m\">t</span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span>.</div>",
-            "Here <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span></span> and <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span>, so <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = m(<span class=\"vec\">v</span> × <span class=\"vec\">v</span>) = 0</span>.",
-            "Since <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">F</span></span>, we get <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></div>",
-          "boardTip": "Show the product rule step and the cancellation $\\vec{v} \\times m\\vec{v} = 0$ explicitly.",
-          "boardTipHtml": "Show the product rule step and the cancellation <span class=\"m\"><span class=\"vec\">v</span> × m<span class=\"vec\">v</span> = 0</span> explicitly.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the angular momentum of a rotating body is l = r × p . using this relation, arrive at the equation d l dt = τ . system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2025 show the product rule step and the cancellation v × m v = 0 explicitly.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2025,
-            "number": 4,
-            "part": "b",
-            "page": 22,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q017",
-          "number": 17,
+          "id": "ch09-q010",
+          "number": 10,
           "marks": "1",
           "marksLabel": "1 mark",
           "marksValue": 1,
@@ -946,43 +670,43 @@ window.PYQLAB_DATA = {
             "March 2024"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
             2024
           ],
-          "questionHtml": "<p>The moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane:</p><ul><li>(a) <span class=\"m\">MR<sup>2</sup></span></li><li>(b) <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span></li><li>(c) <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>MR<sup>2</sup></span></li><li>(d) <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span></li></ul>",
-          "questionPlain": "The moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane: (a) MR2 (b) 1 2 MR2 (c) 2 3 MR2 (d) 2 5 MR2",
+          "questionHtml": "<p>The excess pressure inside a soap bubble is</p><ul><li>(a) <span class=\"m\">0</span></li><li>(b) <span class=\"m\"><span class=\"frac\"><span class=\"num\">S</span><span class=\"den\">R</span></span></span></li><li>(c) <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span></li><li>(d) <span class=\"m\"><span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span></li></ul>",
+          "questionPlain": "The excess pressure inside a soap bubble is (a) 0 (b) S R (c) 2S R (d) 4S R",
           "stepsHtml": [
-            "For a uniform circular disc of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span>, mass is spread from <span class=\"m\">r = 0</span> to <span class=\"m\">r = R</span>, so its moment of inertia about the perpendicular central axis is <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>.",
-            "(By comparison: <span class=\"m\">MR<sup>2</sup></span> is a ring, <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>MR<sup>2</sup></span> is a hollow sphere, and <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span> is a solid sphere about a diameter.)"
+            "A soap bubble in air is a thin spherical liquid film having two free surfaces (inner and outer), both of nearly the same radius <span class=\"m\">R</span>.",
+            "Each curved surface contributes a pressure excess <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>, so the total excess pressure inside the soap bubble is <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> + <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>(b) <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span></p>",
-          "boardTip": "Distinguish the standard coefficients: ring $1$, disc $\\frac{1}{2}$, hollow sphere $\\frac{2}{3}$, solid sphere $\\frac{2}{5}$.",
-          "boardTipHtml": "Distinguish the standard coefficients: ring <span class=\"m\">1</span>, disc <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span>, hollow sphere <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span></span>, solid sphere <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span>.",
+          "finalAnswerHtml": "<p>(d) <span class=\"m\"><span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span></p>",
+          "boardTip": "Soap bubble in air = 2 free surfaces = $\\frac{4S}{R}$; liquid drop (or air bubble inside a liquid) = 1 free surface = $\\frac{2S}{R}$.",
+          "boardTipHtml": "Soap bubble in air = 2 free surfaces = <span class=\"m\"><span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span>; liquid drop (or air bubble inside a liquid) = 1 free surface = <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>.",
           "figure": null,
           "figures": [],
-          "searchText": "the moment of inertia of a disc about an axis passing through the centre and perpendicular to its plane: (a) mr2 (b) 1 2 mr2 (c) 2 3 mr2 (d) 2 5 mr2 system of particles and rotational motion moment of inertia and radius of gyration march 2024 distinguish the standard coefficients: ring 1 , disc 1 2 , hollow sphere 2 3 , solid sphere 2 5 .",
+          "searchText": "the excess pressure inside a soap bubble is (a) 0 (b) s r (c) 2s r (d) 4s r mechanical properties of fluids surface tension and excess pressure in drops march 2024 soap bubble in air = 2 free surfaces = 4s r ; liquid drop (or air bubble inside a liquid) = 1 free surface = 2s r .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2024,
-            "number": 2,
+            "number": 3,
             "part": "",
             "page": 2,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q018",
-          "number": 18,
+          "id": "ch09-q011",
+          "number": 11,
           "marks": "3",
           "marksLabel": "3 marks",
           "marksValue": 3,
@@ -990,43 +714,57 @@ window.PYQLAB_DATA = {
             "March 2024"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
             2024
           ],
-          "questionHtml": "<p>State and explain: (i) Torque (ii) Angular momentum.</p>",
-          "questionPlain": "State and explain: (i) Torque (ii) Angular momentum.",
+          "questionHtml": "<p>Explain the working of a hydraulic lift.</p>",
+          "questionPlain": "Explain the working of a hydraulic lift.",
           "stepsHtml": [
-            "(i) <strong>Torque (moment of force):</strong> The turning effect of a force about an axis or reference point is called torque. It is defined as the vector product of the position vector <span class=\"m\"><span class=\"vec\">r</span></span> and force <span class=\"m\"><span class=\"vec\">F</span></span>: <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>, with magnitude <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span> and SI unit <span class=\"m\"><span class=\"mop\">N\\,m</span></span>.",
-            "(ii) <strong>Angular momentum (moment of linear momentum):</strong> The rotational analogue of linear momentum is angular momentum. For a particle with linear momentum <span class=\"m\"><span class=\"vec\">p</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span>, <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>, with magnitude <span class=\"m\">L = rp<span class=\"mop\">sin</span>θ = Iω</span> (for rigid-body rotation about a symmetry axis) and SI unit <span class=\"m\"><span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup></span>."
+            "A hydraulic lift consists of two vertical cylinders of unequal cross-sectional areas <span class=\"m\">A<sub>1</sub></span> (smaller) and <span class=\"m\">A<sub>2</sub></span> (larger) joined at the base and filled with an incompressible fluid (as shown in the diagram).",
+            "When a small downward force <span class=\"m\">F<sub>1</sub></span> is applied on the smaller piston of area <span class=\"m\">A<sub>1</sub></span>, it creates an excess pressure <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span> in the fluid.",
+            "According to Pascal's law, this pressure is transmitted equally throughout the fluid to the larger piston of area <span class=\"m\">A<sub>2</sub></span>, producing an upward force <span class=\"m\">F<sub>2</sub> = P A<sub>2</sub> = (<span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span>) F<sub>1</sub></span>.",
+            "Since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>, a small effort <span class=\"m\">F<sub>1</sub></span> lifts a heavy load <span class=\"m\">F<sub>2</sub></span>, with mechanical advantage <span class=\"m\"><span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span> (while <span class=\"m\">A<sub>1</sub> d<sub>1</sub> = A<sub>2</sub> d<sub>2</sub></span> keeps work done conserved)."
           ],
-          "finalAnswerHtml": "<p>(i) Torque <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span> (turning effect of force). (ii) Angular momentum <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span> (moment of linear momentum).</p>",
-          "boardTip": "Notice the official mark split ($1\\frac{1}{2} + 1\\frac{1}{2} = 3$): each part awards 1 mark for the statement/definition and $\\frac{1}{2}$ mark for the vector formula.",
-          "boardTipHtml": "Notice the official mark split (<span class=\"m\">1<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> + 1<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> = 3</span>): each part awards 1 mark for the statement/definition and <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> mark for the vector formula.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state and explain: (i) torque (ii) angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2024 notice the official mark split ( 1 1 2 + 1 1 2 = 3 ): each part awards 1 mark for the statement/definition and 1 2 mark for the vector formula.",
+          "finalAnswerHtml": "<p>Based on Pascal's law, <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> ⟹ F<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span> F<sub>1</sub></span>, enabling a small force on the narrow piston to lift a heavy load on the wide piston.</p>",
+          "boardTip": "The March 2024 key awards 1 mark for the diagram, 1 mark for naming/applying Pascal's law, and 1 mark for $F_2 = \\frac{A_2}{A_1} F_1$.",
+          "boardTipHtml": "The March 2024 key awards 1 mark for the diagram, 1 mark for naming/applying Pascal's law, and 1 mark for <span class=\"m\">F<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span> F<sub>1</sub></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+            "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+              "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "explain the working of a hydraulic lift. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2024 the march 2024 key awards 1 mark for the diagram, 1 mark for naming/applying pascal's law, and 1 mark for f2 = a2 a1 f1 .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2024,
-            "number": 23,
-            "part": "a",
+            "number": 19,
+            "part": "",
             "page": 4,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q019",
-          "number": 19,
+          "id": "ch09-q012",
+          "number": 12,
           "marks": "1",
           "marksLabel": "1 mark",
           "marksValue": 1,
@@ -1034,219 +772,543 @@ window.PYQLAB_DATA = {
             "March 2024"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t06"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
             }
           ],
           "topicYears": [
             2024
           ],
-          "questionHtml": "<p>Write the relation between torque and angular momentum.</p>",
-          "questionPlain": "Write the relation between torque and angular momentum.",
+          "questionHtml": "<p>What is streamline flow?</p>",
+          "questionPlain": "What is streamline flow?",
           "stepsHtml": [
-            "Torque equals the time rate of change of angular momentum of a particle or system.",
-            "In vector form, <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span> (the rotational analogue of Newton's second law <span class=\"m\"><span class=\"vec\">F</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span></span>)."
+            "The flow of a fluid is said to be streamline (steady) if at any given fixed point in space, the velocity of each passing fluid particle remains constant in time.",
+            "Consequently, every particle passing through a given point follows the exact same path (streamline) with the same speed and direction as the preceding particle, and two streamlines never intersect."
           ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "Write the vector relation $\\vec{\\tau} = \\frac{d\\vec{L}}{dt}$ clearly (1 mark requires no derivation here).",
-          "boardTipHtml": "Write the vector relation <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span> clearly (1 mark requires no derivation here).",
+          "finalAnswerHtml": "<p><strong>Streamline flow</strong> is steady fluid flow in which the velocity of every fluid particle passing a given point remains constant in time.</p>",
+          "boardTip": "State clearly that velocity <em>at any fixed point</em> does not vary with time (different points along the flow may still have different velocities).",
+          "boardTipHtml": "State clearly that velocity <em>at any fixed point</em> does not vary with time (different points along the flow may still have different velocities).",
           "figure": null,
           "figures": [],
-          "searchText": "write the relation between torque and angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2024 write the vector relation τ = d l dt clearly (1 mark requires no derivation here).",
+          "searchText": "what is streamline flow? mechanical properties of fluids streamline flow and equation of continuity march 2024 state clearly that velocity at any fixed point does not vary with time (different points along the flow may still have different velocities).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2024,
-            "number": 23,
-            "part": "b",
-            "page": 4,
+            "number": 29,
+            "part": "a",
+            "page": 6,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q020",
+          "id": "ch09-q013",
+          "number": 13,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2024"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2024
+          ],
+          "questionHtml": "<p>State Bernoulli's principle.</p>",
+          "questionPlain": "State Bernoulli's principle.",
+          "stepsHtml": [
+            "Bernoulli's principle applies to the steady, streamline flow of an incompressible, non-viscous (ideal) fluid.",
+            "It states that as we move along a streamline, the sum of the pressure (<span class=\"m\">P</span>), the kinetic energy per unit volume (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup></span>), and the potential energy per unit volume (<span class=\"m\">ρ gh</span>) remains constant: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<p>Along a streamline in steady flow of an ideal fluid, the sum of pressure, kinetic energy per unit volume, and potential energy per unit volume remains constant:</p><div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Write both the verbal statement (mentioning <em>along a streamline</em> and <em>per unit volume</em>) and the equation $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$.",
+          "boardTipHtml": "Write both the verbal statement (mentioning <em>along a streamline</em> and <em>per unit volume</em>) and the equation <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "state bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof march 2024 write both the verbal statement (mentioning along a streamline and per unit volume ) and the equation p + 1 2 ρ v2 + ρ gh = constant .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2024,
+            "number": 29,
+            "part": "b",
+            "page": 6,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q014",
+          "number": 14,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2024"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2024
+          ],
+          "questionHtml": "<p>What is viscous force and explain coefficient of viscosity.</p>",
+          "questionPlain": "What is viscous force and explain coefficient of viscosity.",
+          "stepsHtml": [
+            "<strong>Viscous force:</strong> When there is relative motion between adjacent layers of a fluid, an internal tangential frictional force opposes the relative sliding between the layers; this opposing force is called viscous force (for a sphere of radius <span class=\"m\">a</span> moving at speed <span class=\"m\">v</span>, Stokes' law gives <span class=\"m\">F = 6πη a v</span>).",
+            "<strong>Coefficient of viscosity (<span class=\"m\">η</span>):</strong> For a fluid layer of area <span class=\"m\">A</span> moving with velocity gradient <span class=\"m\"><span class=\"frac\"><span class=\"num\">dv</span><span class=\"den\">dx</span></span></span> (or <span class=\"m\"><span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">l</span></span></span> for uniform gradient), the viscous drag is <span class=\"m\">F = η A <span class=\"frac\"><span class=\"num\">dv</span><span class=\"den\">dx</span></span> = η A <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">l</span></span></span>.",
+            "Thus <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">F/A</span><span class=\"den\">v/l</span></span> = <span class=\"frac\"><span class=\"num\"><span class=\"mtext\">shearing stress</span></span><span class=\"den\"><span class=\"mtext\">strain rate</span></span></span> = <span class=\"frac\"><span class=\"num\">Fl</span><span class=\"den\">Av</span></span></span>. Its SI unit is <span class=\"m\"><span class=\"mop\">Pa</span> <span class=\"mop\">s</span></span> (or <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">s</span> <span class=\"mop\">m</span><sup>-2</sup></span>) and its dimensional formula is <span class=\"m\">[M L<sup>-1</sup> T<sup>-1</sup>]</span>."
+          ],
+          "finalAnswerHtml": "<p><strong>Viscous force</strong> is the internal fluid friction opposing relative motion between adjacent fluid layers. The <strong>coefficient of viscosity</strong> is <span class=\"m\">η = <span class=\"frac\"><span class=\"num\"><span class=\"mtext\">shearing stress</span></span><span class=\"den\"><span class=\"mtext\">strain rate</span></span></span> = <span class=\"frac\"><span class=\"num\">Fl</span><span class=\"den\">Av</span></span></span> (unit: <span class=\"m\"><span class=\"mop\">Pa</span> <span class=\"mop\">s</span></span>).</p>",
+          "boardTip": "The March 2024 key allocates 1 mark for viscous force explanation (or $F = 6\\pi\\eta a v$) and 1 mark for $\\eta = \\frac{\\text{stress}}{\\text{strain rate}} = \\frac{Fl}{Av}$.",
+          "boardTipHtml": "The March 2024 key allocates 1 mark for viscous force explanation (or <span class=\"m\">F = 6πη a v</span>) and 1 mark for <span class=\"m\">η = <span class=\"frac\"><span class=\"num\"><span class=\"mtext\">stress</span></span><span class=\"den\"><span class=\"mtext\">strain rate</span></span></span> = <span class=\"frac\"><span class=\"num\">Fl</span><span class=\"den\">Av</span></span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "what is viscous force and explain coefficient of viscosity. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2024 the march 2024 key allocates 1 mark for viscous force explanation (or f = 6πη a v ) and 1 mark for η = stress strain rate = fl av .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2024,
+            "number": 29,
+            "part": "c",
+            "page": 6,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q015",
+          "number": 15,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2023"
+          ],
+          "topicIds": [
+            "ch09-t03"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
+            }
+          ],
+          "topicYears": [
+            2023
+          ],
+          "questionHtml": "<p>The excess pressure inside a liquid drop is ______.</p>",
+          "questionPlain": "The excess pressure inside a liquid drop is ______.",
+          "stepsHtml": [
+            "A spherical liquid drop of radius <span class=\"m\">R</span> and surface tension <span class=\"m\">S</span> has a single curved liquid–air interface.",
+            "Balancing the outward force <span class=\"m\">Δ P · π R<sup>2</sup></span> due to excess pressure on a hemisphere against the inward surface-tension pull <span class=\"m\">S · 2π R</span> along the rim gives <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></div>",
+          "boardTip": "State $\\frac{2S}{R}$ (not $\\frac{4S}{R}$, which is for a soap bubble with two surfaces).",
+          "boardTipHtml": "State <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span> (not <span class=\"m\"><span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span>, which is for a soap bubble with two surfaces).",
+          "figure": null,
+          "figures": [],
+          "searchText": "the excess pressure inside a liquid drop is ______. mechanical properties of fluids surface tension and excess pressure in drops improvement 2023 state 2s r (not 4s r , which is for a soap bubble with two surfaces).",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2023,
+            "number": 10,
+            "part": "",
+            "page": 38,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q016",
+          "number": 16,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2023"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2023
+          ],
+          "questionHtml": "<p>State Bernoulli's principle.</p>",
+          "questionPlain": "State Bernoulli's principle.",
+          "stepsHtml": [
+            "Bernoulli's principle applies to steady streamline flow of a non-viscous, incompressible fluid.",
+            "It states that as we move along a streamline, the sum of pressure energy per unit volume, kinetic energy per unit volume, and potential energy per unit volume remains constant throughout the flow: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<p>Along a streamline:</p><div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Always include both the statement and the equation $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$.",
+          "boardTipHtml": "Always include both the statement and the equation <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "state bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2023 always include both the statement and the equation p + 1 2 ρ v2 + ρ gh = constant .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2023,
+            "number": 11,
+            "part": "",
+            "page": 38,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q017",
+          "number": 17,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2023"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2023
+          ],
+          "questionHtml": "<p>When a narrow tube is dipped in water, water rises in the tube to a height '<span class=\"m\">h</span>'. Name the phenomenon.</p>",
+          "questionPlain": "When a narrow tube is dipped in water, water rises in the tube to a height ' h '. Name the phenomenon.",
+          "stepsHtml": [
+            "Because water wets glass (adhesive force exceeds cohesive force), the meniscus inside the narrow tube is concave and the pressure just below it is lower than atmospheric pressure by <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "Atmospheric pressure outside pushes water up the tube until the hydrostatic head <span class=\"m\">hρ g</span> balances this pressure difference; this phenomenon is called capillary rise (capillarity)."
+          ],
+          "finalAnswerHtml": "<p>Capillary rise (capillarity).</p>",
+          "boardTip": "Either <em>capillary rise</em> or <em>capillarity</em> is accepted.",
+          "boardTipHtml": "Either <em>capillary rise</em> or <em>capillarity</em> is accepted.",
+          "figure": null,
+          "figures": [],
+          "searchText": "when a narrow tube is dipped in water, water rises in the tube to a height ' h '. name the phenomenon. mechanical properties of fluids angle of contact and capillary rise improvement 2023 either capillary rise or capillarity is accepted.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2023,
+            "number": 12,
+            "part": "a",
+            "page": 38,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q018",
+          "number": 18,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2023"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2023
+          ],
+          "questionHtml": "<p>When a narrow tube is dipped in water, water rises in the tube to a height '<span class=\"m\">h</span>'. Arrive at an expression for capillary rise '<span class=\"m\">h</span>' in the tube.</p>",
+          "questionPlain": "When a narrow tube is dipped in water, water rises in the tube to a height ' h '. Arrive at an expression for capillary rise ' h ' in the tube.",
+          "stepsHtml": [
+            "Consider a vertical capillary tube of radius <span class=\"m\">a</span> dipped in an open vessel of water (density <span class=\"m\">ρ</span>, surface tension <span class=\"m\">S</span>, contact angle <span class=\"m\">θ</span>). The concave meniscus has radius of curvature <span class=\"m\">r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "The pressure <span class=\"m\">P<sub>0</sub></span> just below the meniscus is less than atmospheric pressure <span class=\"m\">P<sub>i</sub></span> just above it by <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, so <span class=\"m\">P<sub>i</sub> - P<sub>0</sub> = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "At the horizontal level of the outside free surface, point <span class=\"m\">A</span> outside has pressure <span class=\"m\">P<sub>i</sub></span> and point <span class=\"m\">B</span> inside at depth <span class=\"m\">h</span> below the meniscus has pressure <span class=\"m\">P<sub>B</sub> = P<sub>0</sub> + hρ g</span>.",
+            "Equating <span class=\"m\">P<sub>A</sub> = P<sub>B</sub></span> gives <span class=\"m\">P<sub>i</sub> - P<sub>0</sub> = hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, whence <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Sketch the meniscus with contact angle $\\theta$ and write $\\cos\\theta = \\frac{a}{r}$ explicitly before equating the pressures at points $A$ and $B$.",
+          "boardTipHtml": "Sketch the meniscus with contact angle <span class=\"m\">θ</span> and write <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">r</span></span></span> explicitly before equating the pressures at points <span class=\"m\">A</span> and <span class=\"m\">B</span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "when a narrow tube is dipped in water, water rises in the tube to a height ' h '. arrive at an expression for capillary rise ' h ' in the tube. mechanical properties of fluids angle of contact and capillary rise improvement 2023 sketch the meniscus with contact angle θ and write cos θ = a r explicitly before equating the pressures at points a and b .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2023,
+            "number": 12,
+            "part": "b",
+            "page": 38,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q019",
+          "number": 19,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2023"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2023
+          ],
+          "questionHtml": "<p>When a narrow tube is dipped in water, water rises in the tube to a height '<span class=\"m\">h</span>'. Will the water overflow, if the tube is cut at level 'A' [below height '<span class=\"m\">h</span>']? Justify your answer.</p>",
+          "questionPlain": "When a narrow tube is dipped in water, water rises in the tube to a height ' h '. Will the water overflow, if the tube is cut at level 'A' [below height ' h ']? Justify your answer.",
+          "stepsHtml": [
+            "From the capillary equation, <span class=\"m\">h R = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">ρ g</span></span> = <span class=\"mtext\">constant</span></span> for a given liquid and tube material (taking <span class=\"m\"><span class=\"mop\">cos</span>θ ≈ 1</span> when wetted, or more generally <span class=\"m\">R</span> adjusts along with the contact angle at the rim).",
+            "If the tube is cut to a shorter height <span class=\"m\">h' &lt; h</span>, water rises up to the cut rim and cannot spill over because overflowing would create free energy continuously without an external work source.",
+            "Instead, the meniscus flattens—its radius of curvature <span class=\"m\">R'</span> increases so that <span class=\"m\">h' R' = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">ρ g</span></span></span> remains satisfied—and the water rests stably at the top edge."
+          ],
+          "finalAnswerHtml": "<p><strong>No</strong>, water will not overflow. At the shorter height, the meniscus flattens (its radius of curvature increases) so that the product of height and radius of curvature remains constant, and water stays at the cut rim.</p>",
+          "boardTip": "Do not just write 'No'—state that the meniscus flattens (radius of curvature increases) to balance the reduced hydrostatic head.",
+          "boardTipHtml": "Do not just write 'No'—state that the meniscus flattens (radius of curvature increases) to balance the reduced hydrostatic head.",
+          "figure": null,
+          "figures": [],
+          "searchText": "when a narrow tube is dipped in water, water rises in the tube to a height ' h '. will the water overflow, if the tube is cut at level 'a' [below height ' h ']? justify your answer. mechanical properties of fluids angle of contact and capillary rise improvement 2023 do not just write 'no'—state that the meniscus flattens (radius of curvature increases) to balance the reduced hydrostatic head.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2023,
+            "number": 12,
+            "part": "c",
+            "page": 38,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q020",
           "number": 20,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "Model 2024"
+            "March 2023"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2024
+            2023
           ],
-          "questionHtml": "<p>Define moment of inertia of a body.</p>",
-          "questionPlain": "Define moment of inertia of a body.",
+          "questionHtml": "<p>A drop of liquid under no external force is always spherical in shape. Why?</p>",
+          "questionPlain": "A drop of liquid under no external force is always spherical in shape. Why?",
           "stepsHtml": [
-            "Moment of inertia of a rigid body about a given axis is its rotational inertia — the opposition offered by the body to any change in its state of rest or uniform rotation about that axis.",
-            "Mathematically, for a system of particles, <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>."
+            "Due to surface tension, a free liquid surface tends to contract to the minimum possible surface area so as to minimise its surface energy (<span class=\"m\">U = S · A</span>).",
+            "For a given volume, a sphere has the smallest surface area of all geometric shapes, so an undisturbed drop assumes a spherical shape."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia about a given axis is <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>.</p>",
-          "boardTip": "State both the physical definition and the formula $I = \\sum m_i r_i^2$.",
-          "boardTipHtml": "State both the physical definition and the formula <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>.",
+          "finalAnswerHtml": "<p>Because surface tension minimises the free surface area, and for a given volume a <strong>sphere has the minimum surface area</strong>.</p>",
+          "boardTip": "Include both key phrases: <em>surface tension</em> and <em>sphere has minimum surface area for a given volume</em>.",
+          "boardTipHtml": "Include both key phrases: <em>surface tension</em> and <em>sphere has minimum surface area for a given volume</em>.",
           "figure": null,
           "figures": [],
-          "searchText": "define moment of inertia of a body. system of particles and rotational motion moment of inertia and radius of gyration model 2024 state both the physical definition and the formula i = ∑ mi ri2 .",
+          "searchText": "a drop of liquid under no external force is always spherical in shape. why? mechanical properties of fluids surface tension and excess pressure in drops march 2023 include both key phrases: surface tension and sphere has minimum surface area for a given volume .",
           "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2024,
-            "number": 7,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2023,
+            "number": 13,
             "part": "a",
-            "page": 23,
+            "page": 6,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q021",
+          "id": "ch09-q021",
           "number": 21,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "Model 2024"
+            "March 2023"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2024
+            2023
           ],
-          "questionHtml": "<p>Which physical quantity is represented by the product of moment of inertia and angular velocity?</p>",
-          "questionPlain": "Which physical quantity is represented by the product of moment of inertia and angular velocity?",
+          "questionHtml": "<p>When a painting brush dipped in water, its hairs cling together. Why?</p>",
+          "questionPlain": "When a painting brush dipped in water, its hairs cling together. Why?",
           "stepsHtml": [
-            "For a rigid body rotating about a fixed symmetry axis, the angular momentum is <span class=\"m\">L = Iω</span> (in vector form <span class=\"m\"><span class=\"vec\">L</span> = I<span class=\"vec\">ω</span></span>).",
-            "This is the rotational analogue of linear momentum <span class=\"m\">p = mv</span>."
+            "When the brush is inside water, its hairs remain spread out; on taking it out, a thin film of water with a free air–water surface forms between the bristles.",
+            "Because of surface tension, this free water film tends to contract to the smallest possible area, pulling the flexible bristles together so they cling into a fine tip."
           ],
-          "finalAnswerHtml": "<p>Angular momentum (<span class=\"m\">L = Iω</span>)</p>",
-          "boardTip": "Link it to linear momentum: $m \\to I$ and $v \\to \\omega$, so $mv \\to I\\omega = L$.",
-          "boardTipHtml": "Link it to linear momentum: <span class=\"m\">m → I</span> and <span class=\"m\">v → ω</span>, so <span class=\"m\">mv → Iω = L</span>.",
+          "finalAnswerHtml": "<p>When taken out of water, the thin water film formed between the bristles contracts due to <strong>surface tension</strong> to minimise its surface area, pulling the hairs together.</p>",
+          "boardTip": "Mention the contracting thin film of water and surface tension.",
+          "boardTipHtml": "Mention the contracting thin film of water and surface tension.",
           "figure": null,
           "figures": [],
-          "searchText": "which physical quantity is represented by the product of moment of inertia and angular velocity? system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2024 link it to linear momentum: m → i and v → ω , so mv → iω = l .",
+          "searchText": "when a painting brush dipped in water, its hairs cling together. why? mechanical properties of fluids surface tension and excess pressure in drops march 2023 mention the contracting thin film of water and surface tension.",
           "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2024,
-            "number": 7,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2023,
+            "number": 13,
             "part": "b",
-            "page": 23,
+            "page": 6,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q022",
+          "id": "ch09-q022",
           "number": 22,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
           "examTags": [
-            "Model 2024"
+            "March 2023"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t07"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
             }
           ],
           "topicYears": [
-            2024
+            2023
           ],
-          "questionHtml": "<p>The rotational analogue of mass in linear motion is ______.</p>",
-          "questionPlain": "The rotational analogue of mass in linear motion is ______.",
+          "questionHtml": "<p>&ldquo;When water flowing in a broader pipe enters into a narrow pipe, its pressure decreases.&rdquo; Do you agree with this statement? Explain.</p>",
+          "questionPlain": "“When water flowing in a broader pipe enters into a narrow pipe, its pressure decreases.” Do you agree with this statement? Explain.",
           "stepsHtml": [
-            "Moment of inertia <span class=\"m\">I</span> plays the same role in rotational dynamics (<span class=\"m\">τ = Iα</span>) that mass <span class=\"m\">m</span> plays in linear dynamics (<span class=\"m\">F = ma</span>).",
-            "Hence moment of inertia is the rotational analogue of mass."
+            "<strong>Yes</strong>, the statement is correct for steady streamline flow in a horizontal pipe.",
+            "By the equation of continuity (<span class=\"m\">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub></span>), as water moves from a wider section (<span class=\"m\">A<sub>1</sub></span>) to a narrower section (<span class=\"m\">A<sub>2</sub> &lt; A<sub>1</sub></span>), its flow speed increases (<span class=\"m\">v<sub>2</sub> &gt; v<sub>1</sub></span>).",
+            "By Bernoulli's principle for horizontal flow (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> = <span class=\"mtext\">constant</span></span>), an increase in speed <span class=\"m\">v</span> causes a corresponding decrease in pressure <span class=\"m\">P</span>."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia</p>",
-          "boardTip": "Remember: unlike mass, moment of inertia depends on the choice and orientation of the axis.",
-          "boardTipHtml": "Remember: unlike mass, moment of inertia depends on the choice and orientation of the axis.",
+          "finalAnswerHtml": "<p><strong>Yes.</strong> By the equation of continuity (<span class=\"m\">Av = <span class=\"mtext\">constant</span></span>), speed increases in the narrow pipe; by Bernoulli's principle (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> = <span class=\"mtext\">constant</span></span>), higher speed results in lower pressure.</p>",
+          "boardTip": "Write <em>Yes</em> first (1 mark), then link continuity ($Av = \\text{const}$) and Bernoulli's principle ($P + \\frac{1}{2}\\rho v^2 = \\text{const}$) in order (1 mark).",
+          "boardTipHtml": "Write <em>Yes</em> first (1 mark), then link continuity (<span class=\"m\">Av = <span class=\"mtext\">const</span></span>) and Bernoulli's principle (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> = <span class=\"mtext\">const</span></span>) in order (1 mark).",
           "figure": null,
           "figures": [],
-          "searchText": "the rotational analogue of mass in linear motion is ______. system of particles and rotational motion moment of inertia and radius of gyration model 2024 remember: unlike mass, moment of inertia depends on the choice and orientation of the axis.",
+          "searchText": "“when water flowing in a broader pipe enters into a narrow pipe, its pressure decreases.” do you agree with this statement? explain. mechanical properties of fluids applications of bernoulli's principle and efflux march 2023 write yes first (1 mark), then link continuity ( av = const ) and bernoulli's principle ( p + 1 2 ρ v2 = const ) in order (1 mark).",
           "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2024,
-            "number": 8,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2023,
+            "number": 18,
             "part": "a",
-            "page": 23,
+            "page": 8,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q023",
+          "id": "ch09-q023",
           "number": 23,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "Model 2024"
+            "March 2023"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t02"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
             }
           ],
           "topicYears": [
-            2024
+            2023
           ],
-          "questionHtml": "<p>The angular momentum of a rotating body is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>. Using this relation arrive at the equation <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span>.</p>",
-          "questionPlain": "The angular momentum of a rotating body is l = r × p . Using this relation arrive at the equation d l dt = τ .",
+          "questionHtml": "<p>Define coefficient of viscosity.</p>",
+          "questionPlain": "Define coefficient of viscosity.",
           "stepsHtml": [
-            "Differentiating <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span> with respect to time: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span>.</div>",
-            "Since <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span></span> and <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span>, <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = m(<span class=\"vec\">v</span> × <span class=\"vec\">v</span>) = 0</span>.",
-            "Also <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">F</span></span>, so <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>."
+            "Consider a fluid flowing steadily over a fixed horizontal surface; the viscous tangential force <span class=\"m\">F</span> between layers of area <span class=\"m\">A</span> is proportional to <span class=\"m\">A</span> and the velocity gradient <span class=\"m\"><span class=\"frac\"><span class=\"num\">dv</span><span class=\"den\">dx</span></span></span> (or <span class=\"m\"><span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">l</span></span></span>).",
+            "The coefficient of viscosity <span class=\"m\">η</span> is defined as the ratio of shearing stress (<span class=\"m\"><span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">A</span></span></span>) to the strain rate / velocity gradient (<span class=\"m\"><span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">l</span></span></span>): <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">F/A</span><span class=\"den\">v/l</span></span> = <span class=\"frac\"><span class=\"num\">Fl</span><span class=\"den\">Av</span></span></span>, with SI unit <span class=\"m\"><span class=\"mop\">Pa</span> <span class=\"mop\">s</span></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></div>",
-          "boardTip": "Show every step of the product rule and explain why the first cross product vanishes.",
-          "boardTipHtml": "Show every step of the product rule and explain why the first cross product vanishes.",
+          "finalAnswerHtml": "<p>The <strong>coefficient of viscosity</strong> is the ratio of shearing stress to the strain rate (velocity gradient):</p><div class=\"eq\">η = <span class=\"frac\"><span class=\"num\">F/A</span><span class=\"den\">dv/dx</span></span> = <span class=\"frac\"><span class=\"num\">Fl</span><span class=\"den\">Av</span></span>   (<span class=\"mtext\">SI unit: </span><span class=\"mop\">Pa</span> <span class=\"mop\">s</span>)</div>",
+          "boardTip": "Write the definition in words and the formula $\\eta = \\frac{\\text{shearing stress}}{\\text{strain rate}}$; avoid vague phrases like 'friction of liquid'.",
+          "boardTipHtml": "Write the definition in words and the formula <span class=\"m\">η = <span class=\"frac\"><span class=\"num\"><span class=\"mtext\">shearing stress</span></span><span class=\"den\"><span class=\"mtext\">strain rate</span></span></span></span>; avoid vague phrases like 'friction of liquid'.",
           "figure": null,
           "figures": [],
-          "searchText": "the angular momentum of a rotating body is l = r × p . using this relation arrive at the equation d l dt = τ . system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2024 show every step of the product rule and explain why the first cross product vanishes.",
+          "searchText": "define coefficient of viscosity. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2023 write the definition in words and the formula η = shearing stress strain rate ; avoid vague phrases like 'friction of liquid'.",
           "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2024,
-            "number": 8,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2023,
+            "number": 18,
             "part": "b",
-            "page": 23,
+            "page": 8,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q024",
+          "id": "ch09-q024",
           "number": 24,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -1255,86 +1317,100 @@ window.PYQLAB_DATA = {
             "March 2023"
           ],
           "topicIds": [
-            "ch06-t07"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t07",
-              "name": "Centre of mass and particle systems",
-              "fullName": "Centre of mass and particle systems"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2023
           ],
-          "questionHtml": "<p>The point at which the whole mass of the body is supposed to be concentrated is called ______.</p>",
-          "questionPlain": "The point at which the whole mass of the body is supposed to be concentrated is called ______.",
+          "questionHtml": "<p>Due to capillary action, water will rise inside a glass tube. The angle of contact in this case is ______</p><ul><li>(i) Acute</li><li>(ii) Obtuse</li><li>(iii) <span class=\"m\">90<sup>°</sup></span></li><li>(iv) Zero</li></ul>",
+          "questionPlain": "Due to capillary action, water will rise inside a glass tube. The angle of contact in this case is ______ (i) Acute (ii) Obtuse (iii) 90° (iv) Zero",
           "stepsHtml": [
-            "For describing translational motion of a system of particles or rigid body under external forces, the system behaves as if its entire mass were concentrated at a single point.",
-            "This mass-weighted average position <span class=\"m\"><span class=\"vec\">R</span><sub><span class=\"mtext\">cm</span></sub> = <span class=\"frac\"><span class=\"num\"><span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> <span class=\"vec\">r</span><sub>i</sub></span><span class=\"den\"><span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub></span></span></span> is called the <strong>centre of mass</strong>."
+            "Water wets clean glass because the adhesive attraction between water and glass molecules is stronger than the cohesive attraction among water molecules, forming a concave meniscus.",
+            "For a liquid that wets glass and rises in a capillary tube, <span class=\"m\"><span class=\"mop\">cos</span>θ &gt; 0</span>, so the angle of contact <span class=\"m\">θ</span> is <strong>acute</strong> (specifically very small, approaching <span class=\"m\">0<sup>°</sup></span> only for ultra-pure water and clean glass, and <span class=\"m\">∼ 8<sup>°</sup></span> for tap water)."
           ],
-          "finalAnswerHtml": "<p>Centre of mass</p>",
-          "boardTip": "Centre of mass is defined by mass distribution; in a uniform gravitational field it coincides with the centre of gravity.",
-          "boardTipHtml": "Centre of mass is defined by mass distribution; in a uniform gravitational field it coincides with the centre of gravity.",
+          "finalAnswerHtml": "<p>(i) Acute.</p>",
+          "boardTip": "Select (i) Acute per the official March 2023 key (tap water–glass is acute, $\\approx 8^\\circ$; only pure water on ultra-clean glass approaches $0^\\circ$).",
+          "boardTipHtml": "Select (i) Acute per the official March 2023 key (tap water–glass is acute, <span class=\"m\">≈ 8<sup>°</sup></span>; only pure water on ultra-clean glass approaches <span class=\"m\">0<sup>°</sup></span>).",
           "figure": null,
           "figures": [],
-          "searchText": "the point at which the whole mass of the body is supposed to be concentrated is called ______. system of particles and rotational motion centre of mass and particle systems march 2023 centre of mass is defined by mass distribution; in a uniform gravitational field it coincides with the centre of gravity.",
+          "searchText": "due to capillary action, water will rise inside a glass tube. the angle of contact in this case is ______ (i) acute (ii) obtuse (iii) 90° (iv) zero mechanical properties of fluids angle of contact and capillary rise march 2023 select (i) acute per the official march 2023 key (tap water–glass is acute, ≈ 8° ; only pure water on ultra-clean glass approaches 0° ).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2023,
-            "number": 4,
-            "part": "",
-            "page": 2,
+            "number": 29,
+            "part": "a",
+            "page": 14,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q025",
+          "id": "ch09-q025",
           "number": 25,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
             "March 2023"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2023
           ],
-          "questionHtml": "<p>What are the factors affecting moment of inertia of an object?</p>",
-          "questionPlain": "What are the factors affecting moment of inertia of an object?",
+          "questionHtml": "<p>Due to capillary action, water will rise inside a glass tube. Obtain an expression for the rise of liquid in the tube.</p>",
+          "questionPlain": "Due to capillary action, water will rise inside a glass tube. Obtain an expression for the rise of liquid in the tube.",
           "stepsHtml": [
-            "Moment of inertia <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> depends on: (1) mass of the body, and (2) distribution of mass about the axis of rotation.",
-            "It also depends on: (3) size and shape of the body, and (4) position and orientation of the axis of rotation (official key awards <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 4 = 2</span> marks for all four factors)."
+            "Consider a vertical glass capillary tube of radius <span class=\"m\">a</span> dipped in water of density <span class=\"m\">ρ</span> and surface tension <span class=\"m\">S</span>. Let water rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r</span> making angle of contact <span class=\"m\">θ</span> with the glass.",
+            "From the meniscus geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">r</span></span></span>, so <span class=\"m\">r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "The pressure <span class=\"m\">P<sub>0</sub></span> just below the concave meniscus is less than atmospheric pressure <span class=\"m\">P<sub>i</sub></span> just above it by <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span></span>: <span class=\"m\">P<sub>i</sub> - P<sub>0</sub> = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "Since points <span class=\"m\">A</span> (outside free surface) and <span class=\"m\">B</span> (inside tube at the same level, depth <span class=\"m\">h</span> below meniscus) are at the same pressure <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>, we get <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, so <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>(1) Mass of the body, (2) size and shape, (3) distribution of mass about the axis of rotation, and (4) position and orientation of the axis.</p>",
-          "boardTip": "List all four factors because the official 2023 key splits 2 marks as $\\frac{1}{2} \\times 4 = 2$.",
-          "boardTipHtml": "List all four factors because the official 2023 key splits 2 marks as <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 4 = 2</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "what are the factors affecting moment of inertia of an object? system of particles and rotational motion moment of inertia and radius of gyration march 2023 list all four factors because the official 2023 key splits 2 marks as 1 2 × 4 = 2 .",
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Include the labelled meniscus diagram (worth 1 mark even on its own per the March 2023 key) and show $r = a/\\cos\\theta$ clearly.",
+          "boardTipHtml": "Include the labelled meniscus diagram (worth 1 mark even on its own per the March 2023 key) and show <span class=\"m\">r = a/<span class=\"mop\">cos</span>θ</span> clearly.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "due to capillary action, water will rise inside a glass tube. obtain an expression for the rise of liquid in the tube. mechanical properties of fluids angle of contact and capillary rise march 2023 include the labelled meniscus diagram (worth 1 mark even on its own per the march 2023 key) and show r = a/ cos θ clearly.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2023,
-            "number": 11,
-            "part": "",
-            "page": 4,
+            "number": 29,
+            "part": "b",
+            "page": 14,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q026",
+          "id": "ch09-q026",
           "number": 26,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -1343,828 +1419,733 @@ window.PYQLAB_DATA = {
             "March 2023"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2023
           ],
-          "questionHtml": "<p>State the law of conservation of angular momentum.</p>",
-          "questionPlain": "State the law of conservation of angular momentum.",
+          "questionHtml": "<p>Water rises to different heights in glass tubes of different radii. Give reason.</p>",
+          "questionPlain": "Water rises to different heights in glass tubes of different radii. Give reason.",
           "stepsHtml": [
-            "The time rate of change of total angular momentum of a system equals the net external torque acting on it: <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>.",
-            "Hence, if no external torque acts on a system (<span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>), its total angular momentum remains constant."
+            "From the capillary ascent formula, <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span>.",
+            "For a given liquid and glass tube (<span class=\"m\">S, θ, ρ, g</span> constant), the capillary height is inversely proportional to the radius of the tube: <span class=\"m\">h ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">r</span></span></span>. Hence narrower tubes show greater rise."
           ],
-          "finalAnswerHtml": "<p>If the total external torque acting on a system is zero, its total angular momentum remains constant (<span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>).</p>",
-          "boardTip": "Write the statement in words and include $L = I\\omega = \\text{constant}$ for clarity.",
-          "boardTipHtml": "Write the statement in words and include <span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span> for clarity.",
+          "finalAnswerHtml": "<p>Capillary rise <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span> is inversely proportional to the tube radius (<span class=\"m\">h ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">r</span></span></span>), so water rises higher in narrower tubes and lower in wider tubes.</p>",
+          "boardTip": "Write both the formula $h = \\frac{2S\\cos\\theta}{r\\rho g}$ and the proportionality $h \\propto \\frac{1}{r}$.",
+          "boardTipHtml": "Write both the formula <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span> and the proportionality <span class=\"m\">h ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">r</span></span></span>.",
           "figure": null,
           "figures": [],
-          "searchText": "state the law of conservation of angular momentum. system of particles and rotational motion conservation of angular momentum applications march 2023 write the statement in words and include l = iω = constant for clarity.",
+          "searchText": "water rises to different heights in glass tubes of different radii. give reason. mechanical properties of fluids angle of contact and capillary rise march 2023 write both the formula h = 2s cos θ rρ g and the proportionality h ∝ 1 r .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2023,
-            "number": 27,
-            "part": "a",
-            "page": 12,
+            "number": 29,
+            "part": "c",
+            "page": 14,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q027",
+          "id": "ch09-q027",
           "number": 27,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
           "examTags": [
-            "March 2023"
+            "Improvement 2022"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
-            2023
+            2022
           ],
-          "questionHtml": "<p>Based on law of conservation of angular momentum, how does the speed of a ballet dancer vary when (i) outstretching her arms and legs, (ii) folding her arms and legs?</p>",
-          "questionPlain": "Based on law of conservation of angular momentum, how does the speed of a ballet dancer vary when (i) outstretching her arms and legs, (ii) folding her arms and legs?",
+          "questionHtml": "<p>The flow of an ideal fluid in a pipe of varying area of cross section is shown below. State and prove Bernoulli's principle.</p>",
+          "questionPlain": "The flow of an ideal fluid in a pipe of varying area of cross section is shown below. State and prove Bernoulli's principle.",
           "stepsHtml": [
-            "In the absence of external torque, angular momentum is conserved: <span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span>.",
-            "(i) When the dancer outstretches her arms and legs, mass moves farther from the axis of rotation, so her moment of inertia <span class=\"m\">I</span> increases and her angular speed <span class=\"m\">ω</span> decreases.",
-            "(ii) When she folds her arms and legs close to her body, <span class=\"m\">I</span> decreases and her angular speed <span class=\"m\">ω</span> increases."
+            "<strong>Statement:</strong> As we move along a streamline of a non-viscous, incompressible fluid in steady flow, the sum of pressure energy per unit volume, kinetic energy per unit volume, and gravitational potential energy per unit volume remains constant: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> Consider ideal fluid of density <span class=\"m\">ρ</span> flowing from region <span class=\"m\">1</span> (cross-section <span class=\"m\">A<sub>1</sub></span>, speed <span class=\"m\">v<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) to region <span class=\"m\">2</span> (<span class=\"m\">A<sub>2</sub>, v<sub>2</sub>, P<sub>2</sub>, h<sub>2</sub></span>). In a small time <span class=\"m\">Δ t</span>, the fluid advances by <span class=\"m\">v<sub>1</sub>Δ t</span> at <span class=\"m\">1</span> and <span class=\"m\">v<sub>2</sub>Δ t</span> at <span class=\"m\">2</span>, displacing equal volumes <span class=\"m\">Δ V = A<sub>1</sub> v<sub>1</sub> Δ t = A<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρ Δ V</span>.",
+            "Net work done by fluid pressure on this element: <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V = (P<sub>1</sub> - P<sub>2</sub>)Δ V</span>.",
+            "By the work–energy theorem, <span class=\"m\">W = Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span>. Dividing both sides by <span class=\"m\">Δ V</span> and substituting <span class=\"m\"><span class=\"frac\"><span class=\"num\">m</span><span class=\"den\">Δ V</span></span> = ρ</span> yields <span class=\"m\">P<sub>1</sub> - P<sub>2</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + ρ g(h<sub>2</sub> - h<sub>1</sub>)</span>, hence <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
           ],
-          "finalAnswerHtml": "<p>(i) <span class=\"m\">I</span> increases, so angular speed <span class=\"m\">ω</span> decreases. (ii) <span class=\"m\">I</span> decreases, so angular speed <span class=\"m\">ω</span> increases.</p>",
-          "boardTip": "Awarded $1 + 1 = 2$ marks in the official key: explicitly state $L = I\\omega = \\text{constant}$ and the $I \\leftrightarrow \\omega$ change for both poses.",
-          "boardTipHtml": "Awarded <span class=\"m\">1 + 1 = 2</span> marks in the official key: explicitly state <span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span> and the <span class=\"m\">I ↔ ω</span> change for both poses.",
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "State the theorem first, define the equal displaced volume $\\Delta V = A_1 v_1 \\Delta t = A_2 v_2 \\Delta t$, then equate pressure work $(P_1 - P_2)\\Delta V$ to $\\Delta K + \\Delta U$.",
+          "boardTipHtml": "State the theorem first, define the equal displaced volume <span class=\"m\">Δ V = A<sub>1</sub> v<sub>1</sub> Δ t = A<sub>2</sub> v<sub>2</sub> Δ t</span>, then equate pressure work <span class=\"m\">(P<sub>1</sub> - P<sub>2</sub>)Δ V</span> to <span class=\"m\">Δ K + Δ U</span>.",
           "figure": {
-            "src": "assets/figures/ch06-march2023-q27b-dancer.png",
-            "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
-            "caption": "Source: HSSLive (DHSE March 2023)",
+            "src": "assets/figures/ch09-march2021-q32-bernoulli.png",
+            "alt": "Flow of an ideal fluid through a pipe of varying cross-section from lower region BC (area A1, pressure P1, height h1) to upper region DE (area A2, pressure P2, height h2).",
+            "caption": "Source: HSSLive (DHSE March 2021)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-march2023-q27b-dancer.png",
-              "alt": "Spinning ballet dancer in two poses: arms and one leg outstretched (left) and arms and legs folded close to the rotation axis (right).",
-              "caption": "Source: HSSLive (DHSE March 2023)",
+              "src": "assets/figures/ch09-march2021-q32-bernoulli.png",
+              "alt": "Flow of an ideal fluid through a pipe of varying cross-section from lower region BC (area A1, pressure P1, height h1) to upper region DE (area A2, pressure P2, height h2).",
+              "caption": "Source: HSSLive (DHSE March 2021)",
               "placement": "question"
             }
           ],
-          "searchText": "based on law of conservation of angular momentum, how does the speed of a ballet dancer vary when (i) outstretching her arms and legs, (ii) folding her arms and legs? system of particles and rotational motion conservation of angular momentum applications march 2023 awarded 1 + 1 = 2 marks in the official key: explicitly state l = iω = constant and the i ↔ ω change for both poses.",
+          "searchText": "the flow of an ideal fluid in a pipe of varying area of cross section is shown below. state and prove bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2022 state the theorem first, define the equal displaced volume δ v = a1 v1 δ t = a2 v2 δ t , then equate pressure work (p1 - p2)δ v to δ k + δ u .",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2023,
-            "number": 27,
-            "part": "b",
-            "page": 12,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2022,
+            "number": 16,
+            "part": "a",
+            "page": 40,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q028",
+          "id": "ch09-q028",
           "number": 28,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
           "examTags": [
-            "March 2023"
+            "Improvement 2022"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
-            2023
+            2022
           ],
-          "questionHtml": "<p>Derive the relation connecting torque and angular momentum.</p>",
-          "questionPlain": "Derive the relation connecting torque and angular momentum.",
+          "questionHtml": "<p>Principle of hydraulic lift is ______.</p>",
+          "questionPlain": "Principle of hydraulic lift is ______.",
           "stepsHtml": [
-            "Start from angular momentum of a particle: <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating with respect to time: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) + <span class=\"vec\">r</span> × <span class=\"vec\">F</span>.</div>",
-            "Since <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">v</span> = 0</span> and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>, we obtain <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span></span> (and summing over a system gives <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>)."
+            "A hydraulic lift connects a narrow input cylinder and a wide load cylinder through an enclosed liquid.",
+            "Pressure applied on the small piston is transmitted equally and undiminished to the large piston according to Pascal's law."
           ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "Show the product rule and the cancellation $\\vec{v} \\times \\vec{p} = 0$; writing only the final formula earns 1 out of 2 marks.",
-          "boardTipHtml": "Show the product rule and the cancellation <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = 0</span>; writing only the final formula earns 1 out of 2 marks.",
+          "finalAnswerHtml": "<p>Pascal's law.</p>",
+          "boardTip": "Answer concisely: <em>Pascal's law</em>.",
+          "boardTipHtml": "Answer concisely: <em>Pascal's law</em>.",
           "figure": null,
           "figures": [],
-          "searchText": "derive the relation connecting torque and angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2023 show the product rule and the cancellation v × p = 0 ; writing only the final formula earns 1 out of 2 marks.",
+          "searchText": "principle of hydraulic lift is ______. mechanical properties of fluids pascal's law, hydraulic lift, and brakes improvement 2022 answer concisely: pascal's law .",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2023,
-            "number": 27,
-            "part": "c",
-            "page": 12,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2022,
+            "number": 17,
+            "part": "",
+            "page": 41,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q029",
+          "id": "ch09-q029",
           "number": 29,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Model 2023"
+            "Improvement 2022"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2023
+            2022
           ],
-          "questionHtml": "<p>What is moment of force?</p>",
-          "questionPlain": "What is moment of force?",
+          "questionHtml": "<p>Define angle of contact.</p>",
+          "questionPlain": "Define angle of contact.",
           "stepsHtml": [
-            "The turning effect of a force acting on a body about a point or axis is called the moment of force, or torque.",
-            "Mathematically, <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>, with magnitude <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span>."
+            "When a liquid surface meets a solid wall, the liquid meniscus curves near the contact line due to the balance of cohesive and adhesive forces.",
+            "The <strong>angle of contact (<span class=\"m\">θ</span>)</strong> is defined as the angle between the tangent drawn to the liquid surface at the point of contact and the solid surface <em>inside the liquid</em>.",
+            "Wetting liquids (e.g., water on glass) have an acute angle of contact (<span class=\"m\">θ &lt; 90<sup>°</sup></span>), whereas non-wetting liquids (e.g., mercury on glass) have an obtuse angle of contact (<span class=\"m\">θ &gt; 90<sup>°</sup></span>), as shown in the answer diagrams."
           ],
-          "finalAnswerHtml": "<p>Moment of force (torque) is the turning effect of a force about a point or axis, given by <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>.</p>",
-          "boardTip": "State both its physical name (torque / turning effect) and its cross-product definition $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$.",
-          "boardTipHtml": "State both its physical name (torque / turning effect) and its cross-product definition <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "what is moment of force? system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2023 state both its physical name (torque / turning effect) and its cross-product definition τ = r × f .",
+          "finalAnswerHtml": "<p>The angle between the tangent to the liquid surface at the point of contact and the solid surface <strong>inside the liquid</strong> (acute for wetting liquids, obtuse for non-wetting liquids).</p>",
+          "boardTip": "Always include the phrase <em>inside the liquid</em> and sketch or distinguish acute vs obtuse contact angles.",
+          "boardTipHtml": "Always include the phrase <em>inside the liquid</em> and sketch or distinguish acute vs obtuse contact angles.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2022-contact-acute.png",
+            "alt": "Liquid droplet on a solid surface making an acute angle of contact θ (wetting liquid).",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2022-contact-acute.png",
+              "alt": "Liquid droplet on a solid surface making an acute angle of contact θ (wetting liquid).",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            },
+            {
+              "src": "assets/figures/ch09-imp2022-contact-obtuse.png",
+              "alt": "Liquid droplet on a solid surface making an obtuse angle of contact θ (non-wetting liquid such as mercury on glass).",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "define angle of contact. mechanical properties of fluids angle of contact and capillary rise improvement 2022 always include the phrase inside the liquid and sketch or distinguish acute vs obtuse contact angles.",
           "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2023,
-            "number": 11,
-            "part": "a",
-            "page": 24,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2022,
+            "number": 18,
+            "part": "",
+            "page": 41,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q030",
+          "id": "ch09-q030",
           "number": 30,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Model 2023"
+            "Improvement 2022"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2023
+            2022
           ],
-          "questionHtml": "<p>Under what conditions is the torque due to an applied force zero?</p>",
-          "questionPlain": "Under what conditions is the torque due to an applied force zero?",
+          "questionHtml": "<p>Derive the expression for capillary height.</p>",
+          "questionPlain": "Derive the expression for capillary height.",
           "stepsHtml": [
-            "The magnitude of torque is <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span>, where <span class=\"m\">θ</span> is the angle between <span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">F</span></span>.",
-            "Thus <span class=\"m\">τ = 0</span> if: (i) <span class=\"m\">F = 0</span> (no force acts), (ii) <span class=\"m\">r = 0</span> (force is applied at the origin/axis of rotation), or (iii) <span class=\"m\">θ = 0<sup>°</sup></span> or <span class=\"m\">180<sup>°</sup></span> (the line of action of the force passes through the axis/origin)."
+            "Consider a vertical capillary tube of radius <span class=\"m\">a</span> immersed in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>. Let the liquid rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r</span>.",
+            "From geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">r</span></span> ⟹ r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "Pressure just below the meniscus is <span class=\"m\">P<sub>0</sub> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, where <span class=\"m\">P<sub>i</sub></span> is atmospheric pressure.",
+            "At the outside liquid level (depth <span class=\"m\">h</span> below the meniscus), hydrostatic equilibrium gives <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g ⟹ hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>Torque is zero when <span class=\"m\">F = 0</span>, <span class=\"m\">r = 0</span> (applied at the axis), or <span class=\"m\">θ = 0<sup>°</sup></span> / <span class=\"m\">180<sup>°</sup></span> (force parallel or antiparallel to <span class=\"m\"><span class=\"vec\">r</span></span>).</p>",
-          "boardTip": "Read off all three zero-factors directly from $\\tau = rF\\sin\\theta$.",
-          "boardTipHtml": "Read off all three zero-factors directly from <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "under what conditions is the torque due to an applied force zero? system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2023 read off all three zero-factors directly from τ = rf sin θ .",
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Draw the two-part meniscus diagram and show $r = a/\\cos\\theta$ clearly before equating pressures at $A$ and $B$.",
+          "boardTipHtml": "Draw the two-part meniscus diagram and show <span class=\"m\">r = a/<span class=\"mop\">cos</span>θ</span> clearly before equating pressures at <span class=\"m\">A</span> and <span class=\"m\">B</span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive the expression for capillary height. mechanical properties of fluids angle of contact and capillary rise improvement 2022 draw the two-part meniscus diagram and show r = a/ cos θ clearly before equating pressures at a and b .",
           "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2023,
-            "number": 11,
-            "part": "b",
-            "page": 24,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2022,
+            "number": 19,
+            "part": "",
+            "page": 41,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q031",
+          "id": "ch09-q031",
           "number": 31,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2023"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2023
-          ],
-          "questionHtml": "<p>State law of conservation of angular momentum.</p>",
-          "questionPlain": "State law of conservation of angular momentum.",
-          "stepsHtml": [
-            "Since <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>, if the net external torque on a system vanishes, <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = 0</span>.",
-            "Thus the total angular momentum of the system remains constant in magnitude and direction."
-          ],
-          "finalAnswerHtml": "<p>When no external torque acts on a body or system, its total angular momentum remains constant (<span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>).</p>",
-          "boardTip": "Remember to say *external* torque is zero.",
-          "boardTipHtml": "Remember to say *external* torque is zero.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state law of conservation of angular momentum. system of particles and rotational motion conservation of angular momentum applications model 2023 remember to say *external* torque is zero.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2023,
-            "number": 12,
-            "part": "a",
-            "page": 25,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q032",
-          "number": 32,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2023"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2023
-          ],
-          "questionHtml": "<p>What is the torque of the force <span class=\"m\"><span class=\"vec\">F</span> = (2<span class=\"hat\">i</span> - 5<span class=\"hat\">j</span> + 4<span class=\"hat\">k</span>)</span> acting at the point <span class=\"m\"><span class=\"vec\">r</span> = (3<span class=\"hat\">i</span> + 3<span class=\"hat\">j</span> + 3<span class=\"hat\">k</span>)</span> about the origin?</p>",
-          "questionPlain": "What is the torque of the force F = (2 i - 5 j + 4 k ) acting at the point r = (3 i + 3 j + 3 k ) about the origin?",
-          "stepsHtml": [
-            "Torque is <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>. Expand component-wise with <span class=\"m\"><span class=\"vec\">r</span> = (3, 3, 3)</span> and <span class=\"m\"><span class=\"vec\">F</span> = (2, -5, 4)</span>:",
-            "<span class=\"m\">τ<sub>x</sub> = r<sub>y</sub> F<sub>z</sub> - r<sub>z</sub> F<sub>y</sub> = (3)(4) - (3)(-5) = 12 + 15 = 27</span>.",
-            "<span class=\"m\">τ<sub>y</sub> = r<sub>z</sub> F<sub>x</sub> - r<sub>x</sub> F<sub>z</sub> = (3)(2) - (3)(4) = 6 - 12 = -6</span>.",
-            "<span class=\"m\">τ<sub>z</sub> = r<sub>x</sub> F<sub>y</sub> - r<sub>y</sub> F<sub>x</sub> = (3)(-5) - (3)(2) = -15 - 6 = -21</span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = 27<span class=\"hat\">i</span> - 6<span class=\"hat\">j</span> - 21<span class=\"hat\">k</span>&nbsp;<span class=\"mop\">N\\,m</span></div>",
-          "boardTip": "Write $\\vec{r}$ in the second row and $\\vec{F}$ in the third row of the determinant ($\\vec{r} \\times \\vec{F}$, never $\\vec{F} \\times \\vec{r}$), and watch the minus sign on the $\\hat{j}$ cofactor.",
-          "boardTipHtml": "Write <span class=\"m\"><span class=\"vec\">r</span></span> in the second row and <span class=\"m\"><span class=\"vec\">F</span></span> in the third row of the determinant (<span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>, never <span class=\"m\"><span class=\"vec\">F</span> × <span class=\"vec\">r</span></span>), and watch the minus sign on the <span class=\"m\"><span class=\"hat\">j</span></span> cofactor.",
-          "figure": null,
-          "figures": [],
-          "searchText": "what is the torque of the force f = (2 i - 5 j + 4 k ) acting at the point r = (3 i + 3 j + 3 k ) about the origin? system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2023 write r in the second row and f in the third row of the determinant ( r × f , never f × r ), and watch the minus sign on the j cofactor.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2023,
-            "number": 12,
-            "part": "b",
-            "page": 25,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q033",
-          "number": 33,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "Improvement 2022"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>What are the analogues of mass and force in rotational motion?</p>",
-          "questionPlain": "What are the analogues of mass and force in rotational motion?",
-          "stepsHtml": [
-            "In translational dynamics, Newton's second law is <span class=\"m\"><span class=\"vec\">F</span> = m<span class=\"vec\">a</span></span>, where mass <span class=\"m\">m</span> measures inertia and force <span class=\"m\"><span class=\"vec\">F</span></span> produces linear acceleration.",
-            "In rotational dynamics about a fixed axis, <span class=\"m\">τ = Iα</span>: moment of inertia <span class=\"m\">I</span> is the rotational analogue of mass, and torque <span class=\"m\"><span class=\"vec\">τ</span></span> (moment of force) is the rotational analogue of force."
-          ],
-          "finalAnswerHtml": "<p>Mass <span class=\"m\">→</span> Moment of inertia (<span class=\"m\">I</span>); Force <span class=\"m\">→</span> Torque (<span class=\"m\"><span class=\"vec\">τ</span></span>).</p>",
-          "boardTip": "Give both rotational analogues clearly in order (1 mark each).",
-          "boardTipHtml": "Give both rotational analogues clearly in order (1 mark each).",
-          "figure": null,
-          "figures": [],
-          "searchText": "what are the analogues of mass and force in rotational motion? system of particles and rotational motion moment of inertia and radius of gyration improvement 2022 give both rotational analogues clearly in order (1 mark each).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2022,
-            "number": 12,
-            "part": "a",
-            "page": 8,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q034",
-          "number": 34,
-          "marks": "3",
-          "marksLabel": "3 marks",
-          "marksValue": 3,
-          "examTags": [
-            "Improvement 2022"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>Derive an expression for the kinetic energy of a rotating body.</p>",
-          "questionPlain": "Derive an expression for the kinetic energy of a rotating body.",
-          "stepsHtml": [
-            "Consider a rigid body rotating about a fixed axis with angular speed <span class=\"m\">ω</span>, divided into <span class=\"m\">n</span> particles of masses <span class=\"m\">m<sub>1</sub>, m<sub>2</sub>, …, m<sub>n</sub></span> at perpendicular distances <span class=\"m\">r<sub>1</sub>, r<sub>2</sub>, …, r<sub>n</sub></span> from the axis.",
-            "The linear speed of the <span class=\"m\">i<sup><span class=\"mtext\">th</span></sup></span> particle is <span class=\"m\">v<sub>i</sub> = r<sub>i</sub> ω</span>, so its kinetic energy is <span class=\"m\">K<sub>i</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m<sub>i</sub> v<sub>i</sub><sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m<sub>i</sub> r<sub>i</sub><sup>2</sup> ω<sup>2</sup></span>.",
-            "Summing over all particles (with <span class=\"m\">ω</span> common to every particle): <div class=\"eq\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"op-limits\"><span class=\"op\">∑</span><span class=\"lim\"><span>n</span><span>i=1</span></span></span> <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m<sub>i</sub> r<sub>i</sub><sup>2</sup> ω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(<span class=\"op-limits\"><span class=\"op\">∑</span><span class=\"lim\"><span>n</span><span>i=1</span></span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup>)ω<sup>2</sup>.</div>",
-            "Since <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span><span class=\"lim\"><span>n</span><span>i=1</span></span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> is the moment of inertia about the axis, we obtain <span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></div>",
-          "boardTip": "State explicitly that every particle of the rigid body has the same $\\omega$, allowing $\\omega^2$ to be factored out of the sum.",
-          "boardTipHtml": "State explicitly that every particle of the rigid body has the same <span class=\"m\">ω</span>, allowing <span class=\"m\">ω<sup>2</sup></span> to be factored out of the sum.",
-          "figure": null,
-          "figures": [],
-          "searchText": "derive an expression for the kinetic energy of a rotating body. system of particles and rotational motion rotational kinetic energy and dynamics improvement 2022 state explicitly that every particle of the rigid body has the same ω , allowing ω2 to be factored out of the sum.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2022,
-            "number": 12,
-            "part": "b",
-            "page": 8,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q035",
-          "number": 35,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2022"
-          ],
-          "topicIds": [
-            "ch06-t10"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t10",
-              "name": "Angular momentum conservation numericals",
-              "fullName": "Angular momentum conservation numericals"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>The angular speed of a rotating body changes from <span class=\"m\">ω<sub>1</sub></span> to <span class=\"m\">ω<sub>2</sub></span> without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases.</p>",
-          "questionPlain": "The angular speed of a rotating body changes from ω1 to ω2 without applying an external torque but due to change in moment of inertia. Find the ratio of radii of gyration in the two cases.",
-          "stepsHtml": [
-            "Since no external torque acts on the body, angular momentum is conserved: <span class=\"m\">I<sub>1</sub> ω<sub>1</sub> = I<sub>2</sub> ω<sub>2</sub></span>.",
-            "Using <span class=\"m\">I = Mk<sup>2</sup></span> (mass <span class=\"m\">M</span> unchanged, radii of gyration <span class=\"m\">k<sub>1</sub></span> and <span class=\"m\">k<sub>2</sub></span>): <div class=\"eq\">Mk<sub>1</sub><sup>2</sup> ω<sub>1</sub> = Mk<sub>2</sub><sup>2</sup> ω<sub>2</sub> ⟹ <span class=\"frac\"><span class=\"num\">k<sub>1</sub><sup>2</sup></span><span class=\"den\">k<sub>2</sub><sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">ω<sub>2</sub></span><span class=\"den\">ω<sub>1</sub></span></span>.</div>",
-            "Taking the positive square root on both sides gives <span class=\"m\"><span class=\"frac\"><span class=\"num\">k<sub>1</sub></span><span class=\"den\">k<sub>2</sub></span></span> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">ω<sub>2</sub></span><span class=\"den\">ω<sub>1</sub></span></span></span></span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">k<sub>1</sub></span><span class=\"den\">k<sub>2</sub></span></span> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">ω<sub>2</sub></span><span class=\"den\">ω<sub>1</sub></span></span></span></span></div>",
-          "boardTip": "Write $I = Mk^2$ first so $M$ cancels cleanly; remember the square root in the final ratio.",
-          "boardTipHtml": "Write <span class=\"m\">I = Mk<sup>2</sup></span> first so <span class=\"m\">M</span> cancels cleanly; remember the square root in the final ratio.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the angular speed of a rotating body changes from ω1 to ω2 without applying an external torque but due to change in moment of inertia. find the ratio of radii of gyration in the two cases. system of particles and rotational motion angular momentum conservation numericals march 2022 write i = mk2 first so m cancels cleanly; remember the square root in the final ratio.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2022,
-            "number": 14,
-            "part": "",
-            "page": 6,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q036",
-          "number": 36,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2022"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>'<span class=\"m\">τ</span>' is the torque and '<span class=\"m\">L</span>' is the angular momentum of rotating rigid body, show that <span class=\"m\">τ = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></span>.</p>",
-          "questionPlain": "' τ ' is the torque and ' L ' is the angular momentum of rotating rigid body, show that τ = dL dt .",
-          "stepsHtml": [
-            "For a particle of momentum <span class=\"m\"><span class=\"vec\">p</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span>, angular momentum is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating with respect to time: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) + <span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span>,</div> since <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">v</span> = 0</span>.",
-            "Summing over all particles of the rigid body (internal torques cancel in action–reaction pairs), <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>, or in scalar magnitude about a fixed axis, <span class=\"m\">τ = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">τ = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "You may also show $\\tau = I\\alpha = I\\frac{d\\omega}{dt} = \\frac{d(I\\omega)}{dt} = \\frac{dL}{dt}$ for a fixed-axis rigid body (the official key accepts any valid method).",
-          "boardTipHtml": "You may also show <span class=\"m\">τ = Iα = I<span class=\"frac\"><span class=\"num\">dω</span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d(Iω)</span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></span> for a fixed-axis rigid body (the official key accepts any valid method).",
-          "figure": null,
-          "figures": [],
-          "searchText": "' τ ' is the torque and ' l ' is the angular momentum of rotating rigid body, show that τ = dl dt . system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2022 you may also show τ = iα = i dω dt = d(iω) dt = dl dt for a fixed-axis rigid body (the official key accepts any valid method).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2022,
-            "number": 25,
-            "part": "a",
-            "page": 10,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q037",
-          "number": 37,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2022"
-          ],
-          "topicIds": [
-            "ch06-t10"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t10",
-              "name": "Angular momentum conservation numericals",
-              "fullName": "Angular momentum conservation numericals"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>Calculate the duration of a day when Earth shrinks to <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span><sup><span class=\"mtext\">th</span></sup></span> of its initial volume.</p>",
-          "questionPlain": "Calculate the duration of a day when Earth shrinks to 1 8 th of its initial volume.",
-          "stepsHtml": [
-            "Since no external torque acts on the Earth during contraction, angular momentum is conserved: <span class=\"m\">I<sub>1</sub> ω<sub>1</sub> = I<sub>2</sub> ω<sub>2</sub></span>.",
-            "Volume of a sphere is <span class=\"m\">V = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π R<sup>3</sup> ∝ R<sup>3</sup></span>. Given <span class=\"m\">V<sub>2</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span>V<sub>1</sub></span>, the new radius is <span class=\"m\">R<sub>2</sub> = (<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span>)<sup>1/3</sup> R<sub>1</sub> = <span class=\"frac\"><span class=\"num\">R<sub>1</sub></span><span class=\"den\">2</span></span></span>.",
-            "Treating Earth as a uniform solid sphere (<span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span>) with <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">2π</span><span class=\"den\">T</span></span></span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sub>1</sub><sup>2</sup>(<span class=\"frac\"><span class=\"num\">2π</span><span class=\"den\">T<sub>1</sub></span></span>) = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sub>2</sub><sup>2</sup>(<span class=\"frac\"><span class=\"num\">2π</span><span class=\"den\">T<sub>2</sub></span></span>) ⟹ <span class=\"frac\"><span class=\"num\">R<sub>1</sub><sup>2</sup></span><span class=\"den\">T<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">R<sub>2</sub><sup>2</sup></span><span class=\"den\">T<sub>2</sub></span></span>.</div>",
-            "With <span class=\"m\">T<sub>1</sub> = 24&nbsp;<span class=\"mop\">h</span></span> and <span class=\"m\">R<sub>2</sub> = <span class=\"frac\"><span class=\"num\">R<sub>1</sub></span><span class=\"den\">2</span></span></span>, we get <span class=\"m\">T<sub>2</sub> = T<sub>1</sub>(<span class=\"frac\"><span class=\"num\">R<sub>2</sub></span><span class=\"den\">R<sub>1</sub></span></span>)<sup>2</sup> = 24 × <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span> = 6&nbsp;<span class=\"mop\">hours</span></span>."
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">T<sub>2</sub> = 6&nbsp;<span class=\"mop\">hours</span></span></p>",
-          "boardTip": "Convert the volume ratio $\\frac{1}{8}$ to radius ratio $\\frac{1}{2}$ via $V \\propto R^3$ before applying $I_1\\omega_1 = I_2\\omega_2$.",
-          "boardTipHtml": "Convert the volume ratio <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">8</span></span></span> to radius ratio <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> via <span class=\"m\">V ∝ R<sup>3</sup></span> before applying <span class=\"m\">I<sub>1</sub>ω<sub>1</sub> = I<sub>2</sub>ω<sub>2</sub></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "calculate the duration of a day when earth shrinks to 1 8 th of its initial volume. system of particles and rotational motion angular momentum conservation numericals march 2022 convert the volume ratio 1 8 to radius ratio 1 2 via v ∝ r3 before applying i1ω1 = i2ω2 .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2022,
-            "number": 25,
-            "part": "b",
-            "page": 10,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q038",
-          "number": 38,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2022"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>The angular momentum of a rotating body is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>. Using this relation arrive at the equation <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span>.</p>",
-          "questionPlain": "The angular momentum of a rotating body is l = r × p . Using this relation arrive at the equation d l dt = τ .",
-          "stepsHtml": [
-            "Differentiating <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span> with respect to time <span class=\"m\">t</span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span>.</div>",
-            "Because <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span></span> is parallel to <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span>, <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = 0</span>.",
-            "Using <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">F</span></span> and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>, we obtain <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></div>",
-          "boardTip": "Write out the product rule and state explicitly why $\\vec{v} \\times \\vec{p} = 0$.",
-          "boardTipHtml": "Write out the product rule and state explicitly why <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = 0</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the angular momentum of a rotating body is l = r × p . using this relation arrive at the equation d l dt = τ . system of particles and rotational motion torque, angular momentum, and τ = dl/dt model 2022 write out the product rule and state explicitly why v × p = 0 .",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2022,
-            "number": 16,
-            "part": "",
-            "page": 25,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q039",
-          "number": 39,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2022"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>What are analogues of mass and force in rotational motion?</p>",
-          "questionPlain": "What are analogues of mass and force in rotational motion?",
-          "stepsHtml": [
-            "In rotational motion about an axis, moment of inertia <span class=\"m\">I</span> resists angular acceleration just as mass <span class=\"m\">m</span> resists linear acceleration.",
-            "Torque <span class=\"m\"><span class=\"vec\">τ</span></span> produces angular acceleration just as force <span class=\"m\"><span class=\"vec\">F</span></span> produces linear acceleration."
-          ],
-          "finalAnswerHtml": "<p>Moment of inertia (<span class=\"m\">I</span>) and torque (<span class=\"m\"><span class=\"vec\">τ</span></span>)</p>",
-          "boardTip": "State both clearly in the order asked: mass $\\leftrightarrow$ moment of inertia; force $\\leftrightarrow$ torque.",
-          "boardTipHtml": "State both clearly in the order asked: mass <span class=\"m\">↔</span> moment of inertia; force <span class=\"m\">↔</span> torque.",
-          "figure": null,
-          "figures": [],
-          "searchText": "what are analogues of mass and force in rotational motion? system of particles and rotational motion moment of inertia and radius of gyration model 2022 state both clearly in the order asked: mass ↔ moment of inertia; force ↔ torque.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2022,
-            "number": 17,
-            "part": "i",
-            "page": 26,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q040",
-          "number": 40,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Model 2022"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2022
-          ],
-          "questionHtml": "<p>Derive an expression for kinetic energy of a rotating body.</p>",
-          "questionPlain": "Derive an expression for kinetic energy of a rotating body.",
-          "stepsHtml": [
-            "Let a rigid body rotate with angular velocity <span class=\"m\">ω</span> about a fixed axis, with <span class=\"m\">i<sup><span class=\"mtext\">th</span></sup></span> particle of mass <span class=\"m\">m<sub>i</sub></span> at perpendicular distance <span class=\"m\">r<sub>i</sub></span> moving at linear speed <span class=\"m\">v<sub>i</sub> = r<sub>i</sub>ω</span>.",
-            "Total rotational kinetic energy is <div class=\"eq\">K = <span class=\"op-limits\"><span class=\"op\">∑</span></span> <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m<sub>i</sub> v<sub>i</sub><sup>2</sup> = <span class=\"op-limits\"><span class=\"op\">∑</span></span> <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m<sub>i</sub> r<sub>i</sub><sup>2</sup> ω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(<span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup>)ω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></div>",
-          "boardTip": "Identify $I = \\sum m_i r_i^2$ after factoring $\\frac{1}{2}\\omega^2$ outside the summation.",
-          "boardTipHtml": "Identify <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> after factoring <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ω<sup>2</sup></span> outside the summation.",
-          "figure": null,
-          "figures": [],
-          "searchText": "derive an expression for kinetic energy of a rotating body. system of particles and rotational motion rotational kinetic energy and dynamics model 2022 identify i = ∑ mi ri2 after factoring 1 2 ω2 outside the summation.",
-          "source": {
-            "chapter": 6,
-            "kind": "model",
-            "year": 2022,
-            "number": 17,
-            "part": "ii",
-            "page": 26,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q041",
-          "number": 41,
           "marks": "1",
           "marksLabel": "1 mark",
           "marksValue": 1,
           "examTags": [
-            "March 2021"
+            "March 2022"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t09"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
-            2021
+            2022
           ],
-          "questionHtml": "<p>What is the analogue of mass in rotational motion?</p>",
-          "questionPlain": "What is the analogue of mass in rotational motion?",
+          "questionHtml": "<p>Pick the correct one: When the temperature of a liquid increases, its surface tension ______. (increases, decreases, remains the same)</p>",
+          "questionPlain": "Pick the correct one: When the temperature of a liquid increases, its surface tension ______. (increases, decreases, remains the same)",
           "stepsHtml": [
-            "In translational motion, mass <span class=\"m\">m</span> is the measure of inertia (<span class=\"m\"><span class=\"vec\">F</span> = m<span class=\"vec\">a</span></span>).",
-            "In rotational motion about a given axis, moment of inertia <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> measures rotational inertia (<span class=\"m\">τ = Iα</span>)."
+            "Surface tension arises from net inward cohesive attraction on surface molecules.",
+            "As temperature rises, thermal agitation increases and weakens the intermolecular attractive forces, so the surface tension of a liquid decreases (vanishing at the critical temperature)."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia</p>",
-          "boardTip": "A concise 1-mark direct answer: 'Moment of inertia'.",
-          "boardTipHtml": "A concise 1-mark direct answer: 'Moment of inertia'.",
+          "finalAnswerHtml": "<p>decreases</p>",
+          "boardTip": "Heating reduces both surface tension and viscosity of liquids (do not confuse with gases, whose viscosity increases with temperature).",
+          "boardTipHtml": "Heating reduces both surface tension and viscosity of liquids (do not confuse with gases, whose viscosity increases with temperature).",
           "figure": null,
           "figures": [],
-          "searchText": "what is the analogue of mass in rotational motion? system of particles and rotational motion moment of inertia and radius of gyration march 2021 a concise 1-mark direct answer: 'moment of inertia'.",
+          "searchText": "pick the correct one: when the temperature of a liquid increases, its surface tension ______. (increases, decreases, remains the same) mechanical properties of fluids surface energy, detergents, and temperature march 2022 heating reduces both surface tension and viscosity of liquids (do not confuse with gases, whose viscosity increases with temperature).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2021,
-            "number": 4,
+            "year": 2022,
+            "number": 5,
             "part": "",
             "page": 2,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q042",
-          "number": 42,
-          "marks": "3",
-          "marksLabel": "3 marks",
-          "marksValue": 3,
+          "id": "ch09-q032",
+          "number": 32,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "March 2021"
+            "March 2022"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
-            2021
+            2022
           ],
-          "questionHtml": "<p>What are the factors on which the moment of inertia of a rigid body depends?</p>",
-          "questionPlain": "What are the factors on which the moment of inertia of a rigid body depends?",
+          "questionHtml": "<p>State Pascal's law.</p>",
+          "questionPlain": "State Pascal's law.",
           "stepsHtml": [
-            "Since <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, moment of inertia depends on: (i) mass of the body, and (ii) distribution of mass about the axis of rotation.",
-            "It also depends on: (iii) size and shape of the body, and (iv) position and orientation of the axis of rotation."
+            "Pascal's law governs static fluids enclosed in a container.",
+            "It states that the pressure applied at any point of a continuous, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid."
           ],
-          "finalAnswerHtml": "<p>(i) Mass of the body, (ii) size and shape, (iii) distribution of mass about the axis, and (iv) position and orientation of the axis of rotation.</p>",
-          "boardTip": "Write at least three to four factors clearly; the official 2021 key notes any two factors earn full 3 marks, while writing $I = MR^2$ alone earns 2.",
-          "boardTipHtml": "Write at least three to four factors clearly; the official 2021 key notes any two factors earn full 3 marks, while writing <span class=\"m\">I = MR<sup>2</sup></span> alone earns 2.",
+          "finalAnswerHtml": "<p>For a continuous, incompressible fluid in equilibrium, the pressure applied at any point is transmitted equally and undiminished in all directions throughout the fluid.</p>",
+          "boardTip": "Include the keywords <em>incompressible fluid in equilibrium</em> and <em>transmitted equally/undiminished in all directions</em>.",
+          "boardTipHtml": "Include the keywords <em>incompressible fluid in equilibrium</em> and <em>transmitted equally/undiminished in all directions</em>.",
           "figure": null,
           "figures": [],
-          "searchText": "what are the factors on which the moment of inertia of a rigid body depends? system of particles and rotational motion moment of inertia and radius of gyration march 2021 write at least three to four factors clearly; the official 2021 key notes any two factors earn full 3 marks, while writing i = mr2 alone earns 2.",
+          "searchText": "state pascal's law. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2022 include the keywords incompressible fluid in equilibrium and transmitted equally/undiminished in all directions .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2021,
-            "number": 22,
-            "part": "",
-            "page": 6,
+            "year": 2022,
+            "number": 19,
+            "part": "a",
+            "page": 8,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q043",
-          "number": 43,
-          "marks": "5",
-          "marksLabel": "5 marks",
-          "marksValue": 5,
+          "id": "ch09-q033",
+          "number": 33,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
           "examTags": [
-            "March 2021"
+            "March 2022"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
-            2021
+            2022
           ],
-          "questionHtml": "<p>State theorem of perpendicular axes. Using this theorem derive moment of inertia of the given disc about one of its diameter. The moment of inertia of the disc about <span class=\"m\">Z</span> axis is <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>.</p>",
-          "questionPlain": "State theorem of perpendicular axes. Using this theorem derive moment of inertia of the given disc about one of its diameter. The moment of inertia of the disc about Z axis is MR2 2 .",
+          "questionHtml": "<p>The schematic diagram of a hydraulic lift is shown in figure. Using Pascal's law, find the value of <span class=\"m\">F<sub>2</sub></span> in terms of <span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span>. (<span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span> are the areas of pistons).</p>",
+          "questionPlain": "The schematic diagram of a hydraulic lift is shown in figure. Using Pascal's law, find the value of F2 in terms of A1 and A2 . ( A1 and A2 are the areas of pistons).",
           "stepsHtml": [
-            "<strong>Theorem of perpendicular axes:</strong> The moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two mutually perpendicular axes lying in the plane of the lamina and intersecting at the point where the perpendicular axis passes through it: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>.",
-            "For the circular disc in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane, the <span class=\"m\">x</span>-axis and <span class=\"m\">y</span>-axis are two mutually perpendicular diameters through the centre <span class=\"m\">O</span>.",
-            "By symmetry of the uniform circular disc, the moment of inertia about any diameter is the same: <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-            "Applying the perpendicular axes theorem with <span class=\"m\">I<sub>z</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>: <div class=\"eq\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub> ⟹ <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> = I<sub>d</sub> + I<sub>d</sub> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span>.</div>"
+            "The pressure exerted on the fluid by the smaller piston of area <span class=\"m\">A<sub>1</sub></span> under downward force <span class=\"m\">F<sub>1</sub></span> is <span class=\"m\">P<sub>1</sub> = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.",
+            "The upward pressure on the larger piston of area <span class=\"m\">A<sub>2</sub></span> supporting force <span class=\"m\">F<sub>2</sub></span> at the same level is <span class=\"m\">P<sub>2</sub> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span>.",
+            "By Pascal's law, <span class=\"m\">P<sub>1</sub> = P<sub>2</sub> ⟹ <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span>, hence <span class=\"m\">F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>; moment of inertia of the disc about a diameter is <span class=\"m\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.</p>",
-          "boardTip": "State the theorem carefully for a *planar lamina* with concurrent mutually perpendicular axes ($I_z = I_x + I_y$), then invoke symmetry $I_x = I_y = I_d$.",
-          "boardTipHtml": "State the theorem carefully for a *planar lamina* with concurrent mutually perpendicular axes (<span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>), then invoke symmetry <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
+          "finalAnswerHtml": "<div class=\"eq\">F<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span> F<sub>1</sub></div>",
+          "boardTip": "Equate $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$ directly from Pascal's law before solving for $F_2$ (note APT's printed key has an $A/a$ notation switch; keep $A_1$ and $A_2$ as printed in the question).",
+          "boardTipHtml": "Equate <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span> directly from Pascal's law before solving for <span class=\"m\">F<sub>2</sub></span> (note APT's printed key has an <span class=\"m\">A/a</span> notation switch; keep <span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span> as printed in the question).",
           "figure": {
-            "src": "assets/figures/ch06-march2021-q39-disc-axes.png",
-            "alt": "Thin circular disc centered at O with mutually perpendicular x and y axes in the plane of the disc and z axis perpendicular to the disc.",
-            "caption": "Source: HSSLive (DHSE March 2021)",
+            "src": "assets/figures/ch09-march2022-q19b-hydraulic.png",
+            "alt": "Schematic diagram of a hydraulic lift with small piston of area A1 under downward force F1 and large piston of area A2 experiencing upward force F2.",
+            "caption": "Source: HSSLive (DHSE March 2022)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-march2021-q39-disc-axes.png",
-              "alt": "Thin circular disc centered at O with mutually perpendicular x and y axes in the plane of the disc and z axis perpendicular to the disc.",
-              "caption": "Source: HSSLive (DHSE March 2021)",
+              "src": "assets/figures/ch09-march2022-q19b-hydraulic.png",
+              "alt": "Schematic diagram of a hydraulic lift with small piston of area A1 under downward force F1 and large piston of area A2 experiencing upward force F2.",
+              "caption": "Source: HSSLive (DHSE March 2022)",
               "placement": "question"
             }
           ],
-          "searchText": "state theorem of perpendicular axes. using this theorem derive moment of inertia of the given disc about one of its diameter. the moment of inertia of the disc about z axis is mr2 2 . system of particles and rotational motion parallel and perpendicular axes theorems march 2021 state the theorem carefully for a *planar lamina* with concurrent mutually perpendicular axes ( iz = ix + iy ), then invoke symmetry ix = iy = id .",
+          "searchText": "the schematic diagram of a hydraulic lift is shown in figure. using pascal's law, find the value of f2 in terms of a1 and a2 . ( a1 and a2 are the areas of pistons). mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2022 equate f1 a1 = f2 a2 directly from pascal's law before solving for f2 (note apt's printed key has an a/a notation switch; keep a1 and a2 as printed in the question).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2021,
-            "number": 39,
-            "part": "",
+            "year": 2022,
+            "number": 19,
+            "part": "b",
+            "page": 8,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q034",
+          "number": 34,
+          "marks": "1½",
+          "marksLabel": "1½ marks",
+          "marksValue": 1.5,
+          "examTags": [
+            "March 2022"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2022
+          ],
+          "questionHtml": "<p>A solid sphere of radius '<span class=\"m\">r</span>' and density '<span class=\"m\">ρ</span>' is falling through a viscous medium of density <span class=\"m\">σ</span> and coefficient of viscosity '<span class=\"m\">η</span>'. What are the different forces acting on the body?</p>",
+          "questionPlain": "A solid sphere of radius ' r ' and density ' ρ ' is falling through a viscous medium of density σ and coefficient of viscosity ' η '. What are the different forces acting on the body?",
+          "stepsHtml": [
+            "Three vertical forces act on the falling sphere of volume <span class=\"m\">V = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup></span>:",
+            "1. <strong>Gravitational force (weight):</strong> <span class=\"m\">F<sub>G</sub> = mg = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span>, acting vertically downwards.",
+            "2. <strong>Buoyant force (upthrust):</strong> <span class=\"m\">F<sub>B</sub> = Vσ g = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span>, acting vertically upwards.",
+            "3. <strong>Viscous drag force:</strong> <span class=\"m\">F<sub>v</sub> = 6πη r v</span> (by Stokes' law), acting vertically upwards opposing the motion."
+          ],
+          "finalAnswerHtml": "<p>Three forces act on the sphere: (1) downward weight <span class=\"m\">F<sub>G</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span>, (2) upward buoyant force <span class=\"m\">F<sub>B</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span>, and (3) upward viscous force <span class=\"m\">F<sub>v</sub> = 6πη r v</span>.</p>",
+          "boardTip": "Specify both the <em>name</em> and the <em>direction</em> (downward vs upward) of all three forces to earn all $1\\frac{1}{2}$ marks ($\\frac{1}{2}$ mark each).",
+          "boardTipHtml": "Specify both the <em>name</em> and the <em>direction</em> (downward vs upward) of all three forces to earn all <span class=\"m\">1<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> marks (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> mark each).",
+          "figure": null,
+          "figures": [],
+          "searchText": "a solid sphere of radius ' r ' and density ' ρ ' is falling through a viscous medium of density σ and coefficient of viscosity ' η '. what are the different forces acting on the body? mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2022 specify both the name and the direction (downward vs upward) of all three forces to earn all 1 1 2 marks ( 1 2 mark each).",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2022,
+            "number": 26,
+            "part": "a",
+            "page": 12,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q035",
+          "number": 35,
+          "marks": "2½",
+          "marksLabel": "2½ marks",
+          "marksValue": 2.5,
+          "examTags": [
+            "March 2022"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2022
+          ],
+          "questionHtml": "<p>A solid sphere of radius '<span class=\"m\">r</span>' and density '<span class=\"m\">ρ</span>' is falling through a viscous medium of density <span class=\"m\">σ</span> and coefficient of viscosity '<span class=\"m\">η</span>'. Derive an expression for terminal velocity.</p>",
+          "questionPlain": "A solid sphere of radius ' r ' and density ' ρ ' is falling through a viscous medium of density σ and coefficient of viscosity ' η '. Derive an expression for terminal velocity.",
+          "stepsHtml": [
+            "As the sphere accelerates downwards, the upward viscous drag <span class=\"m\">6πη r v</span> increases until the net downward force vanishes and the sphere falls at constant terminal velocity <span class=\"m\">v<sub>t</sub></span> (note: the answer diagram denotes the radius as <span class=\"m\">a</span>, corresponding to <span class=\"m\">r</span> here).",
+            "At terminal velocity, downward weight equals the sum of upward buoyant and viscous forces: <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g + 6πη r v<sub>t</sub></span>.",
+            "Rearrange: <span class=\"m\">6πη r v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> (ρ - σ) g</span>.",
+            "Divide by <span class=\"m\">6πη r</span>: <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">4 π r<sup>3</sup> (ρ - σ) g</span><span class=\"den\">18 π η r</span></span> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></div>",
+          "boardTip": "Write the force-balance equation clearly at equilibrium ($F_G = F_B + F_v$) before substituting $V = \\frac{4}{3}\\pi r^3$.",
+          "boardTipHtml": "Write the force-balance equation clearly at equilibrium (<span class=\"m\">F<sub>G</sub> = F<sub>B</sub> + F<sub>v</sub></span>) before substituting <span class=\"m\">V = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+            "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+              "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "a solid sphere of radius ' r ' and density ' ρ ' is falling through a viscous medium of density σ and coefficient of viscosity ' η '. derive an expression for terminal velocity. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2022 write the force-balance equation clearly at equilibrium ( fg = fb + fv ) before substituting v = 4 3 π r3 .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2022,
+            "number": 26,
+            "part": "b",
+            "page": 12,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q036",
+          "number": 36,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2022"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2022
+          ],
+          "questionHtml": "<p>The flow of an ideal fluid in a pipe of varying cross section is shown below: State and prove Bernoulli's principle.</p>",
+          "questionPlain": "The flow of an ideal fluid in a pipe of varying cross section is shown below: State and prove Bernoulli's principle.",
+          "stepsHtml": [
+            "<strong>Statement:</strong> Along a streamline of a non-viscous, incompressible fluid in steady flow, the sum of pressure, kinetic energy per unit volume, and gravitational potential energy per unit volume remains constant: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> In time <span class=\"m\">Δ t</span>, fluid of volume <span class=\"m\">Δ V = A<sub>1</sub> V<sub>1</sub> Δ t = A<sub>2</sub> V<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span> enters the lower end (area <span class=\"m\">A<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, speed <span class=\"m\">V<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) and leaves the upper end (<span class=\"m\">A<sub>2</sub>, P<sub>2</sub>, V<sub>2</sub>, h<sub>2</sub></span>).",
+            "Work done on the fluid by pressure forces at the two ends: <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V</span>.",
+            "By the work–energy theorem, <span class=\"m\">(P<sub>1</sub> - P<sub>2</sub>)Δ V = (<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mV<sub>2</sub><sup>2</sup> - <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mV<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span>. Dividing through by <span class=\"m\">Δ V</span> (using <span class=\"m\">ρ = m/Δ V</span>) gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ V<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ V<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "The March 2022 key assigns 2 marks for statement/equation and 2 marks for the derivation.",
+          "boardTipHtml": "The March 2022 key assigns 2 marks for statement/equation and 2 marks for the derivation.",
+          "figure": {
+            "src": "assets/figures/ch09-march2022-q30-bernoulli.png",
+            "alt": "Pipe of varying cross-section rising from area A1, pressure P1, velocity V1 at height h1 to area A2, pressure P2, velocity V2 at height h2.",
+            "caption": "Source: HSSLive (DHSE March 2022)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2022-q30-bernoulli.png",
+              "alt": "Pipe of varying cross-section rising from area A1, pressure P1, velocity V1 at height h1 to area A2, pressure P2, velocity V2 at height h2.",
+              "caption": "Source: HSSLive (DHSE March 2022)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "the flow of an ideal fluid in a pipe of varying cross section is shown below: state and prove bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof march 2022 the march 2022 key assigns 2 marks for statement/equation and 2 marks for the derivation.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2022,
+            "number": 30,
+            "part": "a",
             "page": 14,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q044",
-          "number": 44,
+          "id": "ch09-q037",
+          "number": 37,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2022"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2022
+          ],
+          "questionHtml": "<p>Write any two characteristics of a fluid that obey Bernoulli's principle.</p>",
+          "questionPlain": "Write any two characteristics of a fluid that obey Bernoulli's principle.",
+          "stepsHtml": [
+            "Bernoulli's equation is derived by assuming no energy dissipation due to internal friction, constant fluid density, and steady flow along fixed streamlines.",
+            "Therefore, the fluid must be: (1) <strong>non-viscous</strong> (zero internal friction), (2) <strong>incompressible</strong> (constant density), and undergoing (3) <strong>steady (streamline)</strong> and irrotational flow."
+          ],
+          "finalAnswerHtml": "<p>Any two: (1) Non-viscous fluid, (2) Incompressible fluid, (3) Steady (streamline) flow.</p>",
+          "boardTip": "State any two clearly (e.g., <em>non-viscous</em> and <em>incompressible</em>) as listed in the March 2022 key.",
+          "boardTipHtml": "State any two clearly (e.g., <em>non-viscous</em> and <em>incompressible</em>) as listed in the March 2022 key.",
+          "figure": null,
+          "figures": [],
+          "searchText": "write any two characteristics of a fluid that obey bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof march 2022 state any two clearly (e.g., non-viscous and incompressible ) as listed in the march 2022 key.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2022,
+            "number": 30,
+            "part": "b",
+            "page": 14,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q038",
+          "number": 38,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2021"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2021
+          ],
+          "questionHtml": "<p>State Pascal's law. Explain the working of a hydraulic lift by drawing figure.</p>",
+          "questionPlain": "State Pascal's law. Explain the working of a hydraulic lift by drawing figure.",
+          "stepsHtml": [
+            "<strong>Pascal's law:</strong> Pressure applied to any part of an enclosed, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid.",
+            "<strong>Schematic &amp; working:</strong> A hydraulic lift has two connected cylinders of cross-sectional areas <span class=\"m\">A<sub>1</sub></span> (narrow) and <span class=\"m\">A<sub>2</sub></span> (wide, <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>), fitted with frictionless pistons and filled with a liquid.",
+            "Applying a downward force <span class=\"m\">F<sub>1</sub></span> on the small piston creates pressure <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>. By Pascal's law, this same pressure acts upward on the large piston, exerting a force <span class=\"m\">F<sub>2</sub> = P A<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.",
+            "Since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>, <span class=\"m\">F<sub>2</sub> ≫ F<sub>1</sub></span>, allowing heavy vehicles to be lifted with a small applied force (mechanical advantage <span class=\"m\">= <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>)."
+          ],
+          "finalAnswerHtml": "<p>Pascal's law: pressure in an enclosed fluid is transmitted undiminished in all directions. Hydraulic lift: <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> ⟹ F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.</p>",
+          "boardTip": "In the March 2021 key: 2 marks for stating Pascal's law, 1 mark for the explanation/formula, and 1 mark for the labelled figure.",
+          "boardTipHtml": "In the March 2021 key: 2 marks for stating Pascal's law, 1 mark for the explanation/formula, and 1 mark for the labelled figure.",
+          "figure": {
+            "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+            "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+              "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "state pascal's law. explain the working of a hydraulic lift by drawing figure. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2021 in the march 2021 key: 2 marks for stating pascal's law, 1 mark for the explanation/formula, and 1 mark for the labelled figure.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2021,
+            "number": 31,
+            "part": "",
+            "page": 10,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q039",
+          "number": 39,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2021"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2021
+          ],
+          "questionHtml": "<p>With the help of given figure state and prove Bernoulli's theorem.</p>",
+          "questionPlain": "With the help of given figure state and prove Bernoulli's theorem.",
+          "stepsHtml": [
+            "<strong>Statement:</strong> Along a streamline of a steady, incompressible, non-viscous fluid, the sum of pressure, kinetic energy per unit volume, and potential energy per unit volume is constant: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> In time <span class=\"m\">Δ t</span>, fluid moves distance <span class=\"m\">v<sub>1</sub>Δ t</span> at region <span class=\"m\">BC</span> (area <span class=\"m\">A<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) and <span class=\"m\">v<sub>2</sub>Δ t</span> at region <span class=\"m\">DE</span> (area <span class=\"m\">A<sub>2</sub></span>, pressure <span class=\"m\">P<sub>2</sub></span>, height <span class=\"m\">h<sub>2</sub></span>), with equal volume <span class=\"m\">Δ V = A<sub>1</sub> v<sub>1</sub> Δ t = A<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span>.",
+            "Net work done on the fluid by pressure forces is <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V</span>.",
+            "Equating net work to <span class=\"m\">Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span> and dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Refer explicitly to the labelled regions $BC$ and $DE$ from the given figure while deriving the pressure work.",
+          "boardTipHtml": "Refer explicitly to the labelled regions <span class=\"m\">BC</span> and <span class=\"m\">DE</span> from the given figure while deriving the pressure work.",
+          "figure": {
+            "src": "assets/figures/ch09-march2021-q32-bernoulli.png",
+            "alt": "Flow of an ideal fluid through a pipe of varying cross-section from lower region BC (area A1, pressure P1, height h1) to upper region DE (area A2, pressure P2, height h2).",
+            "caption": "Source: HSSLive (DHSE March 2021)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2021-q32-bernoulli.png",
+              "alt": "Flow of an ideal fluid through a pipe of varying cross-section from lower region BC (area A1, pressure P1, height h1) to upper region DE (area A2, pressure P2, height h2).",
+              "caption": "Source: HSSLive (DHSE March 2021)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "with the help of given figure state and prove bernoulli's theorem. mechanical properties of fluids bernoulli's principle: statement and proof march 2021 refer explicitly to the labelled regions bc and de from the given figure while deriving the pressure work.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2021,
+            "number": 32,
+            "part": "",
+            "page": 10,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q040",
+          "number": 40,
           "marks": "2",
           "marksLabel": "2 marks",
           "marksValue": 2,
@@ -2172,370 +2153,451 @@ window.PYQLAB_DATA = {
             "Improvement 2020"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t04"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
             }
           ],
           "topicYears": [
             2020
           ],
-          "questionHtml": "<p>Fill in the blanks:</p><table class=\\\"data-table\\\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius <span class=\"m\">R</span></td><td>Perpendicular to disc at centre</td><td>............</td></tr><tr><td>Thin circular ring, radius <span class=\"m\">R</span></td><td>............</td><td><span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span></td></tr><tr><td>Thin rod, length <span class=\"m\">L</span></td><td>Perpendicular to rod, at mid-point</td><td>............</td></tr><tr><td>............</td><td>Perpendicular to plane, at centre</td><td><span class=\"m\">MR<sup>2</sup></span></td></tr></tbody></table>",
-          "questionPlain": "Fill in the blanks: Body Axis Moment of inertia Circular disc, radius R Perpendicular to disc at centre ............ Thin circular ring, radius R ............ MR2 2 Thin rod, length L Perpendicular to rod, at mid-point ............ ............ Perpendicular to plane, at centre MR2",
+          "questionHtml": "<p>A car having mass <span class=\"m\">1350<span class=\"mtext\"> kg</span></span> is placed in a hydraulic lift. If the radius of the small piston is <span class=\"m\">5<span class=\"mtext\"> cm</span></span> and the radius of the large piston is <span class=\"m\">15<span class=\"mtext\"> cm</span></span>, calculate the amount of force to be exerted on the small piston to lift the car. (<span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>)</p>",
+          "questionPlain": "A car having mass 1350 kg is placed in a hydraulic lift. If the radius of the small piston is 5 cm and the radius of the large piston is 15 cm , calculate the amount of force to be exerted on the small piston to lift the car. ( g = 9.8 m s -2 )",
           "stepsHtml": [
-            "Row 1 (Circular disc, perpendicular at centre): <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>.",
-            "Row 2 (Thin circular ring, <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>): Since <span class=\"m\">I<sub><span class=\"mtext\">perp</span></sub> = MR<sup>2</sup></span>, by perpendicular axes theorem <span class=\"m\">I<sub><span class=\"mtext\">diameter</span></sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>, so the axis is <strong>About diameter</strong> (any diameter in its plane).",
-            "Row 3 (Thin rod of length <span class=\"m\">L</span>, perpendicular at mid-point): <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span></span>.",
-            "Row 4 (<span class=\"m\">I = MR<sup>2</sup></span> about an axis perpendicular to plane at centre): <strong>Thin circular ring of radius <span class=\"m\">R</span></strong>."
+            "Given: <span class=\"m\">m = 1350<span class=\"mtext\"> kg</span></span>, <span class=\"m\">r<sub>1</sub> = 5<span class=\"mtext\"> cm</span> = 0.05<span class=\"mtext\"> m</span></span>, <span class=\"m\">r<sub>2</sub> = 15<span class=\"mtext\"> cm</span> = 0.15<span class=\"mtext\"> m</span></span>, <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "Load force on the large piston: <span class=\"m\">F<sub>2</sub> = mg = 1350 × 9.8 = 13230<span class=\"mtext\"> N</span></span>.",
+            "By Pascal's law, <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> ⟹ F<sub>1</sub> = F<sub>2</sub> <span class=\"frac\"><span class=\"num\">π r<sub>1</sub><sup>2</sup></span><span class=\"den\">π r<sub>2</sub><sup>2</sup></span></span> = F<sub>2</sub> (<span class=\"frac\"><span class=\"num\">r<sub>1</sub></span><span class=\"den\">r<sub>2</sub></span></span>)<sup>2</sup></span>.",
+            "Substitute values: <span class=\"m\">F<sub>1</sub> = 13230 × (<span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">15</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">13230</span><span class=\"den\">9</span></span> = 1470<span class=\"mtext\"> N</span></span>."
           ],
-          "finalAnswerHtml": "<table class=\\\"data-table\\\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius <span class=\"m\">R</span></td><td>Perpendicular to disc at centre</td><td><span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span></td></tr><tr><td>Thin circular ring, radius <span class=\"m\">R</span></td><td>About diameter</td><td><span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span></td></tr><tr><td>Thin rod, length <span class=\"m\">L</span></td><td>Perpendicular to rod, at mid-point</td><td><span class=\"m\"><span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span></span></td></tr><tr><td>Thin circular ring, radius <span class=\"m\">R</span></td><td>Perpendicular to plane, at centre</td><td><span class=\"m\">MR<sup>2</sup></span></td></tr></tbody></table>",
-          "boardTip": "Check each blank ($\\frac{1}{2}$ mark each): ring vs disc perpendicular axes ($MR^2$ vs $\\frac{1}{2}MR^2$), ring diameter ($\\frac{1}{2}MR^2$), and rod at mid-point ($\\frac{1}{12}ML^2$).",
-          "boardTipHtml": "Check each blank (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> mark each): ring vs disc perpendicular axes (<span class=\"m\">MR<sup>2</sup></span> vs <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>), ring diameter (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>), and rod at mid-point (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">12</span></span>ML<sup>2</sup></span>).",
+          "finalAnswerHtml": "<p><span class=\"m\">F<sub>1</sub> = 1470<span class=\"mtext\"> N</span></span></p>",
+          "boardTip": "Because $\\pi$ cancels in the area ratio $\\frac{A_1}{A_2} = \\left(\\frac{r_1}{r_2}\\right)^2$, you can simplify $\\frac{5}{15} = \\frac{1}{3}$ before squaring to avoid messy decimals.",
+          "boardTipHtml": "Because <span class=\"m\">π</span> cancels in the area ratio <span class=\"m\"><span class=\"frac\"><span class=\"num\">A<sub>1</sub></span><span class=\"den\">A<sub>2</sub></span></span> = (<span class=\"frac\"><span class=\"num\">r<sub>1</sub></span><span class=\"den\">r<sub>2</sub></span></span>)<sup>2</sup></span>, you can simplify <span class=\"m\"><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">15</span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">3</span></span></span> before squaring to avoid messy decimals.",
           "figure": null,
           "figures": [],
-          "searchText": "fill in the blanks: body axis moment of inertia circular disc, radius r perpendicular to disc at centre ............ thin circular ring, radius r ............ mr2 2 thin rod, length l perpendicular to rod, at mid-point ............ ............ perpendicular to plane, at centre mr2 system of particles and rotational motion moment of inertia and radius of gyration improvement 2020 check each blank ( 1 2 mark each): ring vs disc perpendicular axes ( mr2 vs 1 2 mr2 ), ring diameter ( 1 2 mr2 ), and rod at mid-point ( 1 12 ml2 ).",
+          "searchText": "a car having mass 1350 kg is placed in a hydraulic lift. if the radius of the small piston is 5 cm and the radius of the large piston is 15 cm , calculate the amount of force to be exerted on the small piston to lift the car. ( g = 9.8 m s -2 ) mechanical properties of fluids pascal's law, hydraulic lift, and brakes improvement 2020 because π cancels in the area ratio a1 a2 = ( r1 r2 )2 , you can simplify 5 15 = 1 3 before squaring to avoid messy decimals.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2020,
             "number": 1,
             "part": "",
-            "page": 39,
-            "keyStatus": "key"
+            "page": 60,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q045",
-          "number": 45,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
+          "id": "ch09-q041",
+          "number": 41,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
             "Improvement 2020"
           ],
           "topicIds": [
-            "ch06-t04"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t04",
-              "name": "Kinematics of rotational motion",
-              "fullName": "Kinematics of rotational motion"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2020
           ],
-          "questionHtml": "<p>In pure rotational motion every particle of the body has the same angular velocity at any instant of time. State whether this statement is True or False.</p>",
-          "questionPlain": "In pure rotational motion every particle of the body has the same angular velocity at any instant of time. State whether this statement is True or False.",
+          "questionHtml": "<p>Derive an expression for capillary rise of a liquid in a capillary tube.</p>",
+          "questionPlain": "Derive an expression for capillary rise of a liquid in a capillary tube.",
           "stepsHtml": [
-            "In pure rotation of a rigid body about a fixed axis, all particles rotate rigidly together through the same angle <span class=\"m\">θ</span> in the same time <span class=\"m\">t</span>.",
-            "Hence every particle has the exact same angular velocity <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">dθ</span><span class=\"den\">dt</span></span></span> at any instant (though their linear speeds <span class=\"m\">v = rω</span> differ). The statement is <strong>True</strong>."
+            "Consider a capillary tube of radius <span class=\"m\">a</span> dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>. The liquid rises to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r</span>.",
+            "From geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">r</span></span> ⟹ r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "The pressure <span class=\"m\">P<sub>0</sub></span> just below the meniscus is less than atmospheric pressure <span class=\"m\">P<sub>i</sub></span> just above it by <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "Equating pressures at the outside free-surface level (<span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>) yields <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>True</p>",
-          "boardTip": "True for angular velocity $\\omega$; remember it would be False for linear velocity $v = r\\omega$.",
-          "boardTipHtml": "True for angular velocity <span class=\"m\">ω</span>; remember it would be False for linear velocity <span class=\"m\">v = rω</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "in pure rotational motion every particle of the body has the same angular velocity at any instant of time. state whether this statement is true or false. system of particles and rotational motion kinematics of rotational motion improvement 2020 true for angular velocity ω ; remember it would be false for linear velocity v = rω .",
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Draw a neat meniscus diagram with points $A$ and $B$ at the outside surface level before writing the pressure balance.",
+          "boardTipHtml": "Draw a neat meniscus diagram with points <span class=\"m\">A</span> and <span class=\"m\">B</span> at the outside surface level before writing the pressure balance.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive an expression for capillary rise of a liquid in a capillary tube. mechanical properties of fluids angle of contact and capillary rise improvement 2020 draw a neat meniscus diagram with points a and b at the outside surface level before writing the pressure balance.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2020,
             "number": 2,
-            "part": "",
-            "page": 39,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q046",
-          "number": 46,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "Improvement 2020"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2020
-          ],
-          "questionHtml": "<p>Show that <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span> for rotational motion.</p>",
-          "questionPlain": "Show that τ = d L dt for rotational motion.",
-          "stepsHtml": [
-            "For a particle with linear momentum <span class=\"m\"><span class=\"vec\">p</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span>, angular momentum is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating with respect to time: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) + <span class=\"vec\">r</span> × <span class=\"vec\">F</span>.</div>",
-            "Since <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">v</span> = 0</span> and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>, we get <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span></span>; summing over all particles of a system (where internal torques cancel) gives <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "Show both the product rule and why $\\frac{d\\vec{r}}{dt} \\times \\vec{p} = 0$.",
-          "boardTipHtml": "Show both the product rule and why <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> = 0</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "show that τ = d l dt for rotational motion. system of particles and rotational motion torque, angular momentum, and τ = dl/dt improvement 2020 show both the product rule and why d r dt × p = 0 .",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2020,
-            "number": 3,
             "part": "a",
-            "page": 39,
-            "keyStatus": "key"
+            "page": 60,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q047",
-          "number": 47,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2020"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2020
-          ],
-          "questionHtml": "<p>State the law of conservation of angular momentum.</p>",
-          "questionPlain": "State the law of conservation of angular momentum.",
-          "stepsHtml": [
-            "From <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>, when <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>, <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = 0</span>.",
-            "Thus, if no external torque acts on a system, its total angular momentum remains constant."
-          ],
-          "finalAnswerHtml": "<p>If the total external torque acting on a system is zero, its total angular momentum remains constant.</p>",
-          "boardTip": "Always state the condition ($\\vec{\\tau}_{\\text{ext}} = 0$) alongside $\\vec{L} = \\text{constant}$.",
-          "boardTipHtml": "Always state the condition (<span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>) alongside <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state the law of conservation of angular momentum. system of particles and rotational motion conservation of angular momentum applications improvement 2020 always state the condition ( τ ext = 0 ) alongside l = constant .",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2020,
-            "number": 3,
-            "part": "b",
-            "page": 39,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q048",
-          "number": 48,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2020"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2020
-          ],
-          "questionHtml": "<p>Write an example for the motion in which angular momentum is conserved.</p>",
-          "questionPlain": "Write an example for the motion in which angular momentum is conserved.",
-          "stepsHtml": [
-            "A planet revolving around the Sun moves under a central gravitational force directed toward the Sun, so the torque about the Sun is zero (<span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span> = 0</span>) and its angular momentum is conserved.",
-            "Other common examples include a spinning ballet dancer / ice skater folding or stretching her arms, or a diver curling up in mid-air."
-          ],
-          "finalAnswerHtml": "<p>Planetary motion around the Sun (or a spinning ice skater / ballet dancer folding or stretching her arms).</p>",
-          "boardTip": "Give one crisp standard example (planetary motion or spinning ice skater/ballet dancer).",
-          "boardTipHtml": "Give one crisp standard example (planetary motion or spinning ice skater/ballet dancer).",
-          "figure": null,
-          "figures": [],
-          "searchText": "write an example for the motion in which angular momentum is conserved. system of particles and rotational motion conservation of angular momentum applications improvement 2020 give one crisp standard example (planetary motion or spinning ice skater/ballet dancer).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2020,
-            "number": 3,
-            "part": "c",
-            "page": 39,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q049",
-          "number": 49,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2020"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2020
-          ],
-          "questionHtml": "<p>The rotational analogue of force is ...............</p><ul><li>(a) energy</li><li>(b) work</li><li>(c) inertia</li><li>(d) torque</li></ul>",
-          "questionPlain": "The rotational analogue of force is ............... (a) energy (b) work (c) inertia (d) torque",
-          "stepsHtml": [
-            "In translational motion, force causes linear acceleration (<span class=\"m\"><span class=\"vec\">F</span> = d<span class=\"vec\">p</span>/dt</span>).",
-            "In rotational motion, torque (moment of force) causes angular acceleration (<span class=\"m\"><span class=\"vec\">τ</span> = d<span class=\"vec\">L</span>/dt</span>), so torque is the rotational analogue of force."
-          ],
-          "finalAnswerHtml": "<p>(d) torque</p>",
-          "boardTip": "Force $\\leftrightarrow$ torque; mass $\\leftrightarrow$ moment of inertia.",
-          "boardTipHtml": "Force <span class=\"m\">↔</span> torque; mass <span class=\"m\">↔</span> moment of inertia.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the rotational analogue of force is ............... (a) energy (b) work (c) inertia (d) torque system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2020 force ↔ torque; mass ↔ moment of inertia.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2020,
-            "number": 4,
-            "part": "",
-            "page": 39,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q050",
-          "number": 50,
+          "id": "ch09-q042",
+          "number": 42,
           "marks": "2",
           "marksLabel": "2 marks",
           "marksValue": 2,
           "examTags": [
-            "March 2020"
+            "Improvement 2020"
           ],
           "topicIds": [
-            "ch06-t05"
+            "ch09-t09"
           ],
           "topics": [
             {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
             2020
           ],
-          "questionHtml": "<p>A cord of negligible mass is wound round the rim of a flywheel mounted on a horizontal axle as shown in figure. Calculate the angular acceleration of the wheel if steady pull of <span class=\"m\">25&nbsp;<span class=\"mop\">N</span></span> is applied on the cord. Moment of inertia of flywheel about its axis <span class=\"m\">= <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>.</p>",
-          "questionPlain": "A cord of negligible mass is wound round the rim of a flywheel mounted on a horizontal axle as shown in figure. Calculate the angular acceleration of the wheel if steady pull of 25 N is applied on the cord. Moment of inertia of flywheel about its axis = MR2 2 .",
+          "questionHtml": "<p>Explain the action of detergents.</p>",
+          "questionPlain": "Explain the action of detergents.",
           "stepsHtml": [
-            "From the figure: mass <span class=\"m\">M = 20&nbsp;<span class=\"mop\">kg</span></span>, radius <span class=\"m\">R = 20&nbsp;<span class=\"mop\">cm</span> = 0.2&nbsp;<span class=\"mop\">m</span></span>, tangential pull <span class=\"m\">F = 25&nbsp;<span class=\"mop\">N</span></span>.",
-            "Moment of inertia of the flywheel about its axis: <div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> = <span class=\"frac\"><span class=\"num\">20 × (0.2)<sup>2</sup></span><span class=\"den\">2</span></span> = 10 × 0.04 = 0.4&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>.</div>",
-            "Torque applied by the pull: <span class=\"m\">τ = R F = 0.2 × 25 = 5&nbsp;<span class=\"mop\">N\\,m</span></span>.",
-            "Since <span class=\"m\">τ = Iα</span>, the angular acceleration is <div class=\"eq\">α = <span class=\"frac\"><span class=\"num\">τ</span><span class=\"den\">I</span></span> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">0.4</span></span> = 12.5&nbsp;<span class=\"mop\">rad\\,s</span><sup>-2</sup>.</div>"
+            "Plain water has high surface tension (<span class=\"m\">≈ 0.072<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>) and does not readily wet greasy or oily dirt particles on fabric.",
+            "Detergent molecules have a hairpin-like structure with a hydrophilic (water-loving) ionic head and a hydrophobic (oil-loving) hydrocarbon tail.",
+            "Adding detergent lowers the surface tension of water and the oil–water interfacial tension; the hydrophobic ends attach to grease globules while the hydrophilic ends remain in water, forming an emulsion so the dirt is lifted and washed away easily on rinsing."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">α = 12.5&nbsp;<span class=\"mop\">rad\\,s</span><sup>-2</sup></div>",
-          "boardTip": "Read $M = 20\\ \\mathrm{kg}$ and $R = 20\\ \\mathrm{cm} = 0.2\\ \\mathrm{m}$ directly from the diagram; convert $\\mathrm{cm}$ to $\\mathrm{m}$ before calculating $I$ and $\\tau$.",
-          "boardTipHtml": "Read <span class=\"m\">M = 20&nbsp;<span class=\"mop\">kg</span></span> and <span class=\"m\">R = 20&nbsp;<span class=\"mop\">cm</span> = 0.2&nbsp;<span class=\"mop\">m</span></span> directly from the diagram; convert <span class=\"m\"><span class=\"mop\">cm</span></span> to <span class=\"m\"><span class=\"mop\">m</span></span> before calculating <span class=\"m\">I</span> and <span class=\"m\">τ</span>.",
+          "finalAnswerHtml": "<p>Detergents lower the surface tension of water and oil–water interfacial tension; their hydrophobic tails bind to grease while hydrophilic heads stay in water, emulsifying and washing away the dirt.</p>",
+          "boardTip": "Mention both lowering of surface tension/interfacial tension and the formation of an oil–water emulsion by detergent molecules.",
+          "boardTipHtml": "Mention both lowering of surface tension/interfacial tension and the formation of an oil–water emulsion by detergent molecules.",
+          "figure": null,
+          "figures": [],
+          "searchText": "explain the action of detergents. mechanical properties of fluids surface energy, detergents, and temperature improvement 2020 mention both lowering of surface tension/interfacial tension and the formation of an oil–water emulsion by detergent molecules.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2020,
+            "number": 2,
+            "part": "b",
+            "page": 60,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q043",
+          "number": 43,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "Improvement 2020"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2020
+          ],
+          "questionHtml": "<p>Define terminal velocity. Write the equation for terminal velocity.</p>",
+          "questionPlain": "Define terminal velocity. Write the equation for terminal velocity.",
+          "stepsHtml": [
+            "<strong>Definition:</strong> Terminal velocity (<span class=\"m\">v<sub>t</sub></span>) is the constant maximum velocity attained by a body falling through a viscous fluid when the downward gravitational force is completely balanced by the sum of the upward buoyant force and upward viscous drag.",
+            "<strong>Equation:</strong> For a sphere of radius <span class=\"m\">r</span> and density <span class=\"m\">ρ</span> falling through a fluid of density <span class=\"m\">σ</span> and coefficient of viscosity <span class=\"m\">η</span>, <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p><strong>Terminal velocity</strong> is the constant steady velocity reached by a body falling through a viscous medium when net force on it becomes zero:</p><div class=\"eq\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></div>",
+          "boardTip": "Define every symbol ($r, \\rho, \\sigma, \\eta, g$) alongside the formula.",
+          "boardTipHtml": "Define every symbol (<span class=\"m\">r, ρ, σ, η, g</span>) alongside the formula.",
+          "figure": null,
+          "figures": [],
+          "searchText": "define terminal velocity. write the equation for terminal velocity. mechanical properties of fluids viscosity, stokes' law, and terminal velocity improvement 2020 define every symbol ( r, ρ, σ, η, g ) alongside the formula.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2020,
+            "number": 3,
+            "part": "",
+            "page": 60,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q044",
+          "number": 44,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2020"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2020
+          ],
+          "questionHtml": "<p>Consider a fluid moving in a pipe of varying cross-sectional area as shown in figure. <span class=\"m\">a<sub>1</sub>, a<sub>2</sub></span> are cross-sectional areas of pipe and <span class=\"m\">v<sub>1</sub>, v<sub>2</sub></span> are the velocities of fluid. State Bernoulli's principle.</p>",
+          "questionPlain": "Consider a fluid moving in a pipe of varying cross-sectional area as shown in figure. a1, a2 are cross-sectional areas of pipe and v1, v2 are the velocities of fluid. State Bernoulli's principle.",
+          "stepsHtml": [
+            "Bernoulli's principle describes conservation of mechanical energy in steady streamline flow of an ideal (non-viscous, incompressible) fluid.",
+            "It states that along a streamline, the sum of the pressure, the kinetic energy per unit volume, and the gravitational potential energy per unit volume remains constant: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<p>Along a streamline in steady ideal fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.</p>",
+          "boardTip": "State both the words and the equation $P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$.",
+          "boardTipHtml": "State both the words and the equation <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
           "figure": {
-            "src": "assets/figures/ch06-march2020-q05-flywheel.png",
-            "alt": "Flywheel of mass M = 20 kg and radius R = 20 cm mounted on a horizontal axle with a cord wound around its rim pulled downward by force F = 25 N.",
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
             "caption": "Source: HSSLive (Aneesh G)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-march2020-q05-flywheel.png",
-              "alt": "Flywheel of mass M = 20 kg and radius R = 20 cm mounted on a horizontal axle with a cord wound around its rim pulled downward by force F = 25 N.",
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
               "caption": "Source: HSSLive (Aneesh G)",
               "placement": "question"
             }
           ],
-          "searchText": "a cord of negligible mass is wound round the rim of a flywheel mounted on a horizontal axle as shown in figure. calculate the angular acceleration of the wheel if steady pull of 25 n is applied on the cord. moment of inertia of flywheel about its axis = mr2 2 . system of particles and rotational motion rotational kinetic energy and dynamics march 2020 read m = 20 kg and r = 20 cm = 0.2 m directly from the diagram; convert cm to m before calculating i and τ .",
+          "searchText": "consider a fluid moving in a pipe of varying cross-sectional area as shown in figure. a1, a2 are cross-sectional areas of pipe and v1, v2 are the velocities of fluid. state bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof march 2020 state both the words and the equation p + 1 2 ρ v2 + ρ gh = constant .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2020,
-            "number": 5,
-            "part": "",
-            "page": 39,
+            "number": 4,
+            "part": "a",
+            "page": 60,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q051",
-          "number": 51,
-          "marks": "4",
-          "marksLabel": "4 marks",
-          "marksValue": 4,
+          "id": "ch09-q045",
+          "number": 45,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
             "March 2020"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
             2020
           ],
-          "questionHtml": "<p>State theorem of perpendicular axes on moment of inertia. Derive an expression to find the moment of inertia of a circular disc about one of its diameters with the help of a neat diagram.</p>",
-          "questionPlain": "State theorem of perpendicular axes on moment of inertia. Derive an expression to find the moment of inertia of a circular disc about one of its diameters with the help of a neat diagram.",
+          "questionHtml": "<p>Consider a fluid moving in a pipe of varying cross-sectional area as shown in figure (<span class=\"m\">a<sub>1</sub>, a<sub>2</sub></span> are cross-sectional areas at <span class=\"m\">A</span> and <span class=\"m\">B</span>, and <span class=\"m\">v<sub>1</sub>, v<sub>2</sub></span> are velocities at heights <span class=\"m\">h<sub>1</sub>, h<sub>2</sub></span>). Derive Bernoulli's equation.</p>",
+          "questionPlain": "Consider a fluid moving in a pipe of varying cross-sectional area as shown in figure ( a1, a2 are cross-sectional areas at A and B , and v1, v2 are velocities at heights h1, h2 ). Derive Bernoulli's equation.",
           "stepsHtml": [
-            "<strong>Theorem of perpendicular axes:</strong> The moment of inertia of a planar lamina about an axis perpendicular to its plane (<span class=\"m\">z</span>-axis) equals the sum of its moments of inertia about two mutually perpendicular axes (<span class=\"m\">x</span> and <span class=\"m\">y</span>) in its plane intersecting at the point where the perpendicular axis meets it: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>.",
-            "Consider a uniform circular disc of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> lying in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane with centre <span class=\"m\">O</span>. Let <span class=\"m\">Ox</span> and <span class=\"m\">Oy</span> be two perpendicular diameters and <span class=\"m\">Oz</span> be the perpendicular central axis.",
-            "We know <span class=\"m\">I<sub>z</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>. By symmetry of the disc, <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span> (moment of inertia about any diameter).",
-            "By the perpendicular axes theorem: <div class=\"eq\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub> ⟹ <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span>.</div>"
+            "In a small time interval <span class=\"m\">Δ t</span>, an ideal fluid of density <span class=\"m\">ρ</span> entering at <span class=\"m\">A</span> travels <span class=\"m\">v<sub>1</sub>Δ t</span> and leaves at <span class=\"m\">B</span> travelling <span class=\"m\">v<sub>2</sub>Δ t</span>. By continuity, equal volume <span class=\"m\">Δ V = a<sub>1</sub> v<sub>1</sub> Δ t = a<sub>2</sub> v<sub>2</sub> Δ t</span> (mass <span class=\"m\">m = ρΔ V</span>) crosses both sections.",
+            "Net work done on the fluid by the pressures <span class=\"m\">P<sub>1</sub></span> and <span class=\"m\">P<sub>2</sub></span> at the two ends is <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V</span>.",
+            "By the work–energy theorem, <span class=\"m\">W = Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span>.",
+            "Dividing throughout by <span class=\"m\">Δ V</span> and using <span class=\"m\"><span class=\"frac\"><span class=\"num\">m</span><span class=\"den\">Δ V</span></span> = ρ</span> gives <span class=\"m\">P<sub>1</sub> - P<sub>2</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + ρ g(h<sub>2</sub> - h<sub>1</sub>)</span>, which rearranges to <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>; moment of inertia of the circular disc about a diameter is <span class=\"m\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.</p>",
-          "boardTip": "Draw a disc in the $x$-$y$ plane showing perpendicular axes $Ox, Oy$ (diameters) and $Oz$ through the centre, and verify $I_z = \\frac{1}{2}MR^2 \\implies I_d = \\frac{1}{4}MR^2$.",
-          "boardTipHtml": "Draw a disc in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane showing perpendicular axes <span class=\"m\">Ox, Oy</span> (diameters) and <span class=\"m\">Oz</span> through the centre, and verify <span class=\"m\">I<sub>z</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>MR<sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state theorem of perpendicular axes on moment of inertia. derive an expression to find the moment of inertia of a circular disc about one of its diameters with the help of a neat diagram. system of particles and rotational motion parallel and perpendicular axes theorems march 2020 draw a disc in the x - y plane showing perpendicular axes ox, oy (diameters) and oz through the centre, and verify iz = 1 2 mr2 ⟹ id = 1 4 mr2 .",
+          "finalAnswerHtml": "<div class=\"eq\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub> ⟹ P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Use the same symbols $a_1, a_2, v_1, v_2, P_1, P_2, h_1, h_2$ shown in the question diagram.",
+          "boardTipHtml": "Use the same symbols <span class=\"m\">a<sub>1</sub>, a<sub>2</sub>, v<sub>1</sub>, v<sub>2</sub>, P<sub>1</sub>, P<sub>2</sub>, h<sub>1</sub>, h<sub>2</sub></span> shown in the question diagram.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "consider a fluid moving in a pipe of varying cross-sectional area as shown in figure ( a1, a2 are cross-sectional areas at a and b , and v1, v2 are velocities at heights h1, h2 ). derive bernoulli's equation. mechanical properties of fluids bernoulli's principle: statement and proof march 2020 use the same symbols a1, a2, v1, v2, p1, p2, h1, h2 shown in the question diagram.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2020,
-            "number": 6,
-            "part": "",
-            "page": 40,
+            "number": 4,
+            "part": "b",
+            "page": 60,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q052",
-          "number": 52,
+          "id": "ch09-q046",
+          "number": 46,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2020"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2020
+          ],
+          "questionHtml": "<p>Write the equation of Stokes' law.</p>",
+          "questionPlain": "Write the equation of Stokes' law.",
+          "stepsHtml": [
+            "When a small smooth sphere of radius <span class=\"m\">r</span> moves with velocity <span class=\"m\">v</span> through a viscous fluid of coefficient of viscosity <span class=\"m\">η</span>, it experiences a backward viscous drag force <span class=\"m\">F</span>.",
+            "According to Stokes' law, this viscous force is <span class=\"m\">F = 6πη r v</span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">F = 6πη r v</div>",
+          "boardTip": "Write $F = 6\\pi\\eta r v$ and briefly note what $\\eta, r, v$ stand for.",
+          "boardTipHtml": "Write <span class=\"m\">F = 6πη r v</span> and briefly note what <span class=\"m\">η, r, v</span> stand for.",
+          "figure": null,
+          "figures": [],
+          "searchText": "write the equation of stokes' law. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2020 write f = 6πη r v and briefly note what η, r, v stand for.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2020,
+            "number": 4,
+            "part": "c",
+            "page": 60,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q047",
+          "number": 47,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2020"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2020
+          ],
+          "questionHtml": "<p>The given figure shows the principle behind the hydraulic lift. The radius of small piston is <span class=\"m\">5.0<span class=\"mtext\"> cm</span></span> and that of larger piston is <span class=\"m\">15<span class=\"mtext\"> cm</span></span>. Calculate the force <span class=\"m\">F</span>, if the mass of the car to be lifted is <span class=\"m\">1350<span class=\"mtext\"> kg</span></span> (<span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>).</p>",
+          "questionPlain": "The given figure shows the principle behind the hydraulic lift. The radius of small piston is 5.0 cm and that of larger piston is 15 cm . Calculate the force F , if the mass of the car to be lifted is 1350 kg ( g = 9.8 m s -2 ).",
+          "stepsHtml": [
+            "Given: <span class=\"m\">r<sub>1</sub> = 5.0<span class=\"mtext\"> cm</span> = 0.05<span class=\"mtext\"> m</span></span>, <span class=\"m\">r<sub>2</sub> = 15<span class=\"mtext\"> cm</span> = 0.15<span class=\"mtext\"> m</span></span>, <span class=\"m\">m = 1350<span class=\"mtext\"> kg</span></span>, <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "By Pascal's law, pressure at both pistons is equal: <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span>, where <span class=\"m\">F<sub>1</sub> = F</span> and <span class=\"m\">F<sub>2</sub> = mg = 1350 × 9.8 = 13230<span class=\"mtext\"> N</span></span>.",
+            "Substitute areas <span class=\"m\">A<sub>1</sub> = π (0.05)<sup>2</sup></span> and <span class=\"m\">A<sub>2</sub> = π (0.15)<sup>2</sup></span>: <span class=\"m\"><span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">π × 0.05<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1350 × 9.8</span><span class=\"den\">π × 0.15<sup>2</sup></span></span> ⟹ F = 13230 × (<span class=\"frac\"><span class=\"num\">0.05</span><span class=\"den\">0.15</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">13230</span><span class=\"den\">9</span></span> = 1470<span class=\"mtext\"> N</span></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">F = 1470<span class=\"mtext\"> N</span></span> (or <span class=\"m\">1500<span class=\"mtext\"> N</span></span> if <span class=\"m\">g</span> is taken as <span class=\"m\">10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>, per the March 2020 key).</p>",
+          "boardTip": "Always use the given $g = 9.8\\text{ m}\\,\\mathrm{s}^{-2}$ to get $1470\\text{ N}$; the March 2020 key awards 1 mark for $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$ and 1 mark for substitution and answer.",
+          "boardTipHtml": "Always use the given <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span> to get <span class=\"m\">1470<span class=\"mtext\"> N</span></span>; the March 2020 key awards 1 mark for <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span> and 1 mark for substitution and answer.",
+          "figure": {
+            "src": "assets/figures/ch09-march2020-q05-hydraulic.png",
+            "alt": "Hydraulic lift diagram showing downward force F on a small left piston lifting a car on the wide right piston.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2020-q05-hydraulic.png",
+              "alt": "Hydraulic lift diagram showing downward force F on a small left piston lifting a car on the wide right piston.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "the given figure shows the principle behind the hydraulic lift. the radius of small piston is 5.0 cm and that of larger piston is 15 cm . calculate the force f , if the mass of the car to be lifted is 1350 kg ( g = 9.8 m s -2 ). mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2020 always use the given g = 9.8 m s -2 to get 1470 n ; the march 2020 key awards 1 mark for f1 a1 = f2 a2 and 1 mark for substitution and answer.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2020,
+            "number": 5,
+            "part": "",
+            "page": 60,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q048",
+          "number": 48,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2020"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2020
+          ],
+          "questionHtml": "<p>What do you mean by capillary rise? What is the phenomenon responsible for it?</p>",
+          "questionPlain": "What do you mean by capillary rise? What is the phenomenon responsible for it?",
+          "stepsHtml": [
+            "<strong>Capillary rise:</strong> When a narrow tube (capillary tube) open at both ends is dipped into a wetting liquid such as water, the liquid rises in the tube above the outside liquid surface; this rise is called capillary rise.",
+            "<strong>Phenomenon responsible:</strong> <strong>Surface tension</strong> (resulting in a pressure difference <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span></span> across the curved meniscus, driven by adhesive attraction between liquid and tube walls exceeding liquid cohesion)."
+          ],
+          "finalAnswerHtml": "<p>Capillary rise is the upward rise of a liquid in a narrow tube above the surrounding free surface. The phenomenon responsible is <strong>surface tension</strong>.</p>",
+          "boardTip": "The March 2020 key awards 1 mark for the explanation/figure/equation of capillary rise and 1 mark for naming <em>surface tension</em>.",
+          "boardTipHtml": "The March 2020 key awards 1 mark for the explanation/figure/equation of capillary rise and 1 mark for naming <em>surface tension</em>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "what do you mean by capillary rise? what is the phenomenon responsible for it? mechanical properties of fluids angle of contact and capillary rise march 2020 the march 2020 key awards 1 mark for the explanation/figure/equation of capillary rise and 1 mark for naming surface tension .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2020,
+            "number": 6,
+            "part": "",
+            "page": 60,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q049",
+          "number": 49,
           "marks": "1",
           "marksLabel": "1 mark",
           "marksValue": 1,
@@ -2543,43 +2605,43 @@ window.PYQLAB_DATA = {
             "Improvement 2019"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t02"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>The rotational analogue of mass is called ...............</p>",
-          "questionPlain": "The rotational analogue of mass is called ...............",
+          "questionHtml": "<p>When a metallic sphere falls through castor oil, its velocity becomes uniform, called terminal velocity. Write the expression for terminal velocity.</p>",
+          "questionPlain": "When a metallic sphere falls through castor oil, its velocity becomes uniform, called terminal velocity. Write the expression for terminal velocity.",
           "stepsHtml": [
-            "In rotational motion, moment of inertia <span class=\"m\">I</span> plays the same role of inertia as mass <span class=\"m\">m</span> does in linear motion.",
-            "Hence the rotational analogue of mass is moment of inertia."
+            "For a solid sphere of radius <span class=\"m\">r</span> and density <span class=\"m\">ρ</span> falling through a viscous fluid of density <span class=\"m\">σ</span> and coefficient of viscosity <span class=\"m\">η</span>, terminal velocity occurs when weight balances upthrust plus viscous drag.",
+            "This gives <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia</p>",
-          "boardTip": "One-mark fill-in-the-blank: write 'Moment of inertia'.",
-          "boardTipHtml": "One-mark fill-in-the-blank: write 'Moment of inertia'.",
+          "finalAnswerHtml": "<div class=\"eq\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></div>",
+          "boardTip": "Define $\\rho$ (density of sphere), $\\sigma$ (density of fluid), $r$ (radius), and $\\eta$ (coefficient of viscosity) so the sign of $(\\rho - \\sigma)$ is unambiguous.",
+          "boardTipHtml": "Define <span class=\"m\">ρ</span> (density of sphere), <span class=\"m\">σ</span> (density of fluid), <span class=\"m\">r</span> (radius), and <span class=\"m\">η</span> (coefficient of viscosity) so the sign of <span class=\"m\">(ρ - σ)</span> is unambiguous.",
           "figure": null,
           "figures": [],
-          "searchText": "the rotational analogue of mass is called ............... system of particles and rotational motion moment of inertia and radius of gyration improvement 2019 one-mark fill-in-the-blank: write 'moment of inertia'.",
+          "searchText": "when a metallic sphere falls through castor oil, its velocity becomes uniform, called terminal velocity. write the expression for terminal velocity. mechanical properties of fluids viscosity, stokes' law, and terminal velocity improvement 2019 define ρ (density of sphere), σ (density of fluid), r (radius), and η (coefficient of viscosity) so the sign of (ρ - σ) is unambiguous.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2019,
             "number": 7,
-            "part": "",
-            "page": 40,
-            "keyStatus": "key"
+            "part": "a",
+            "page": 60,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q053",
-          "number": 53,
+          "id": "ch09-q050",
+          "number": 50,
           "marks": "2",
           "marksLabel": "2 marks",
           "marksValue": 2,
@@ -2587,55 +2649,133 @@ window.PYQLAB_DATA = {
             "Improvement 2019"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t02"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>The moment of inertia of a thin rod of mass <span class=\"m\">M</span> and length <span class=\"m\">l</span> about an axis perpendicular to the rod at its midpoint is <span class=\"m\"><span class=\"frac\"><span class=\"num\">Ml<sup>2</sup></span><span class=\"den\">12</span></span></span>. Find the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod.</p>",
-          "questionPlain": "The moment of inertia of a thin rod of mass M and length l about an axis perpendicular to the rod at its midpoint is Ml2 12 . Find the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod.",
+          "questionHtml": "<p>The terminal velocity of a copper ball of radius <span class=\"m\">2<span class=\"mtext\"> mm</span></span> falling through a tank of oil at <span class=\"m\">20<sup>°</sup><span class=\"mop\">C</span></span> is <span class=\"m\">6.5<span class=\"mtext\"> cm</span> <span class=\"mop\">s</span><sup>-1</sup></span>. Compute the viscosity of the oil at <span class=\"m\">20<sup>°</sup><span class=\"mop\">C</span></span>. Density of oil is <span class=\"m\">1.5 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>. Density of copper is <span class=\"m\">8.9 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>.</p>",
+          "questionPlain": "The terminal velocity of a copper ball of radius 2 mm falling through a tank of oil at 20° C is 6.5 cm s -1 . Compute the viscosity of the oil at 20° C . Density of oil is 1.5 × 103 kg m -3 . Density of copper is 8.9 × 103 kg m -3 .",
           "stepsHtml": [
-            "The axis through one end of the rod is parallel to the axis through its centre of mass (midpoint), at a perpendicular distance <span class=\"m\">d = <span class=\"frac\"><span class=\"num\">l</span><span class=\"den\">2</span></span></span>.",
-            "By the parallel axes theorem, <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>: <div class=\"eq\">I<sub><span class=\"mtext\">end</span></sub> = <span class=\"frac\"><span class=\"num\">Ml<sup>2</sup></span><span class=\"den\">12</span></span> + M(<span class=\"frac\"><span class=\"num\">l</span><span class=\"den\">2</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">Ml<sup>2</sup></span><span class=\"den\">12</span></span> + <span class=\"frac\"><span class=\"num\">Ml<sup>2</sup></span><span class=\"den\">4</span></span> = <span class=\"frac\"><span class=\"num\">Ml<sup>2</sup> + 3Ml<sup>2</sup></span><span class=\"den\">12</span></span> = <span class=\"frac\"><span class=\"num\">4Ml<sup>2</sup></span><span class=\"den\">12</span></span> = <span class=\"frac\"><span class=\"num\">Ml<sup>2</sup></span><span class=\"den\">3</span></span>.</div>"
+            "Convert given data to SI units: <span class=\"m\">r = 2<span class=\"mtext\"> mm</span> = 2 × 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">v<sub>t</sub> = 6.5<span class=\"mtext\"> cm</span> <span class=\"mop\">s</span><sup>-1</sup> = 6.5 × 10<sup>-2</sup><span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, <span class=\"m\">σ = 1.5 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, <span class=\"m\">ρ = 8.9 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "Rearrange the terminal velocity formula for <span class=\"m\">η</span>: <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9 v<sub>t</sub></span></span></span>.",
+            "Compute <span class=\"m\">ρ - σ = (8.9 - 1.5) × 10<sup>3</sup> = 7.4 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span> and <span class=\"m\">r<sup>2</sup> = 4 × 10<sup>-6</sup><span class=\"mtext\"> m</span><sup>2</sup></span>.",
+            "Substitute: <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 × (4 × 10<sup>-6</sup>) × (7.4 × 10<sup>3</sup>) × 9.8</span><span class=\"den\">9 × (6.5 × 10<sup>-2</sup>)</span></span> = <span class=\"frac\"><span class=\"num\">0.58016</span><span class=\"den\">0.585</span></span> ≈ 0.992<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span> ≈ 0.99<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub><span class=\"mtext\">end</span></sub> = <span class=\"frac\"><span class=\"num\">Ml<sup>2</sup></span><span class=\"den\">3</span></span></div>",
-          "boardTip": "Use $d = l/2$ (not $l$) in the parallel axes theorem $I = I_{\\text{cm}} + Md^2$.",
-          "boardTipHtml": "Use <span class=\"m\">d = l/2</span> (not <span class=\"m\">l</span>) in the parallel axes theorem <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>.",
-          "figure": {
-            "src": "assets/figures/ch06-hspta-q14-rod-axes-ans.png",
-            "alt": "Thin uniform rod of length L with perpendicular axis I through its midpoint and parallel axis I' at distance L/2 through one end.",
-            "caption": "Source: HSSLive (HSPTA Malappuram)",
-            "placement": "answer"
-          },
-          "figures": [
-            {
-              "src": "assets/figures/ch06-hspta-q14-rod-axes-ans.png",
-              "alt": "Thin uniform rod of length L with perpendicular axis I through its midpoint and parallel axis I' at distance L/2 through one end.",
-              "caption": "Source: HSSLive (HSPTA Malappuram)",
-              "placement": "answer"
-            }
-          ],
-          "searchText": "the moment of inertia of a thin rod of mass m and length l about an axis perpendicular to the rod at its midpoint is ml2 12 . find the moment of inertia of the rod about an axis perpendicular to it and passing through one end of the rod. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2019 use d = l/2 (not l ) in the parallel axes theorem i = i cm + md2 .",
+          "finalAnswerHtml": "<p><span class=\"m\">η ≈ 0.99<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span></span> (or <span class=\"m\">0.99<span class=\"mtext\"> N</span> <span class=\"mop\">s</span> <span class=\"mop\">m</span><sup>-2</sup></span>).</p>",
+          "boardTip": "Remember to convert both $r$ ($\\text{mm} \\to \\text{m}$) and $v_t$ ($\\text{cm}\\,\\mathrm{s}^{-1} \\to \\text{m}\\,\\mathrm{s}^{-1}$) to SI units before substituting.",
+          "boardTipHtml": "Remember to convert both <span class=\"m\">r</span> (<span class=\"m\"><span class=\"mtext\">mm</span> → <span class=\"mtext\">m</span></span>) and <span class=\"m\">v<sub>t</sub></span> (<span class=\"m\"><span class=\"mtext\">cm</span> <span class=\"mop\">s</span><sup>-1</sup> → <span class=\"mtext\">m</span> <span class=\"mop\">s</span><sup>-1</sup></span>) to SI units before substituting.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the terminal velocity of a copper ball of radius 2 mm falling through a tank of oil at 20° c is 6.5 cm s -1 . compute the viscosity of the oil at 20° c . density of oil is 1.5 × 103 kg m -3 . density of copper is 8.9 × 103 kg m -3 . mechanical properties of fluids viscosity, stokes' law, and terminal velocity improvement 2019 remember to convert both r ( mm → m ) and vt ( cm s -1 → m s -1 ) to si units before substituting.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2019,
-            "number": 8,
-            "part": "",
-            "page": 40,
-            "keyStatus": "key"
+            "number": 7,
+            "part": "b",
+            "page": 61,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q054",
-          "number": 54,
+          "id": "ch09-q051",
+          "number": 51,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2019"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2019
+          ],
+          "questionHtml": "<p>Rain drops falling under gravity do not acquire very high velocity. Why?</p>",
+          "questionPlain": "Rain drops falling under gravity do not acquire very high velocity. Why?",
+          "stepsHtml": [
+            "As a raindrop falls through air, the upward viscous drag (and air resistance) grows with speed (<span class=\"m\">F<sub>v</sub> = 6πη r v</span>).",
+            "Soon the upward viscous force plus small air buoyancy balances the downward weight of the drop, so net acceleration becomes zero and the drop continues falling at a small, constant terminal velocity (<span class=\"m\">v<sub>t</sub> ∝ r<sup>2</sup></span>)."
+          ],
+          "finalAnswerHtml": "<p>Because air resistance (viscous drag) increases with speed until it balances the drop's weight, making the net force zero so the drop falls with a constant, moderate <strong>terminal velocity</strong>.</p>",
+          "boardTip": "Key words: <em>viscous drag balances weight</em> and <em>attains terminal velocity</em>.",
+          "boardTipHtml": "Key words: <em>viscous drag balances weight</em> and <em>attains terminal velocity</em>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "rain drops falling under gravity do not acquire very high velocity. why? mechanical properties of fluids viscosity, stokes' law, and terminal velocity improvement 2019 key words: viscous drag balances weight and attains terminal velocity .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2019,
+            "number": 7,
+            "part": "c",
+            "page": 61,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q052",
+          "number": 52,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "Improvement 2019"
+          ],
+          "topicIds": [
+            "ch09-t06"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
+            }
+          ],
+          "topicYears": [
+            2019
+          ],
+          "questionHtml": "<p>What is the difference between streamline flow and turbulent flow?</p>",
+          "questionPlain": "What is the difference between streamline flow and turbulent flow?",
+          "stepsHtml": [
+            "<table class=\"data-table\"><thead><tr><th>Streamline flow</th><th>Turbulent flow</th></tr></thead><tbody><tr><td>Fluid velocity at any fixed point remains constant in time.</td><td>Fluid velocity at a point fluctuates irregularly in magnitude and direction.</td></tr><tr><td>Fluid layers slide smoothly along well-defined paths that never cross.</td><td>Eddies and vortices form and fluid paths mix irregularly.</td></tr><tr><td>Occurs at low speeds (below critical velocity, <span class=\"m\">R<sub>e</sub> &lt; 1000</span>).</td><td>Occurs at high speeds (above critical velocity, <span class=\"m\">R<sub>e</sub> &gt; 2000</span>).</td></tr></tbody></table>",
+            "The transition between the two regimes is governed by the dimensionless Reynolds number <span class=\"m\">R<sub>e</sub> = <span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p>In <strong>streamline flow</strong>, fluid velocity at any fixed point is steady and layers move smoothly without crossing; in <strong>turbulent flow</strong>, velocity fluctuates chaotically with eddies above the critical speed.</p>",
+          "boardTip": "Two clear contrasting points (velocity steadiness and path regularity/eddies) are enough for 2 marks.",
+          "boardTipHtml": "Two clear contrasting points (velocity steadiness and path regularity/eddies) are enough for 2 marks.",
+          "figure": null,
+          "figures": [],
+          "searchText": "what is the difference between streamline flow and turbulent flow? mechanical properties of fluids streamline flow and equation of continuity improvement 2019 two clear contrasting points (velocity steadiness and path regularity/eddies) are enough for 2 marks.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2019,
+            "number": 8,
+            "part": "a",
+            "page": 61,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q053",
+          "number": 53,
           "marks": "3",
           "marksLabel": "3 marks",
           "marksValue": 3,
@@ -2643,43 +2783,113 @@ window.PYQLAB_DATA = {
             "Improvement 2019"
           ],
           "topicIds": [
-            "ch06-t05"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>A solid cylinder of mass <span class=\"m\">20&nbsp;<span class=\"mop\">kg</span></span> rotates about its axis with angular speed <span class=\"m\">100&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span>. The radius of the cylinder is <span class=\"m\">0.25&nbsp;<span class=\"mop\">m</span></span>. What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?</p>",
-          "questionPlain": "A solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad\\,s -1 . The radius of the cylinder is 0.25 m . What is the kinetic energy associated with the rotation of the cylinder? What is the magnitude of angular momentum of the cylinder about its axis?",
+          "questionHtml": "<p>A fluid moving in a pipe of varying cross-sectional area is shown below. State and prove Bernoulli's principle.</p>",
+          "questionPlain": "A fluid moving in a pipe of varying cross-sectional area is shown below. State and prove Bernoulli's principle.",
           "stepsHtml": [
-            "Moment of inertia of the solid cylinder about its axis: <div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 20 × (0.25)<sup>2</sup> = 0.625&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>.</div>",
-            "Rotational kinetic energy: <div class=\"eq\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 0.625 × (100)<sup>2</sup> = 3125&nbsp;<span class=\"mop\">J</span>.</div>",
-            "Magnitude of angular momentum about its axis: <div class=\"eq\">L = Iω = 0.625 × 100 = 62.5&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup>&nbsp;(<span class=\"mtext\">or </span><span class=\"mop\">J\\,s</span>).</div>"
+            "<strong>Statement:</strong> Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> In time <span class=\"m\">Δ t</span>, fluid moves <span class=\"m\">v<sub>1</sub>Δ t</span> at <span class=\"m\">BC</span> (area <span class=\"m\">A<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) and <span class=\"m\">v<sub>2</sub>Δ t</span> at <span class=\"m\">DE</span> (area <span class=\"m\">A<sub>2</sub></span>, pressure <span class=\"m\">P<sub>2</sub></span>, height <span class=\"m\">h<sub>2</sub></span>), with volume <span class=\"m\">Δ V = A<sub>1</sub> v<sub>1</sub> Δ t = A<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span>.",
+            "Net pressure work on the fluid: <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V</span>. Equating this to <span class=\"m\">Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span> and dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">K = 3125&nbsp;<span class=\"mop\">J</span></span>; <span class=\"m\">L = 62.5&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup></span> (<span class=\"m\"><span class=\"mop\">J\\,s</span></span>).</p>",
-          "boardTip": "Notice both quantities are asked ($K$ and $L$); include SI units ($\\mathrm{J}$ and $\\mathrm{J\\,s}$ or $\\mathrm{kg\\,m}^2\\,\\mathrm{s}^{-1}$) for both.",
-          "boardTipHtml": "Notice both quantities are asked (<span class=\"m\">K</span> and <span class=\"m\">L</span>); include SI units (<span class=\"m\"><span class=\"mop\">J</span></span> and <span class=\"m\"><span class=\"mop\">J\\,s</span></span> or <span class=\"m\"><span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup></span>) for both.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a solid cylinder of mass 20 kg rotates about its axis with angular speed 100 rad\\,s -1 . the radius of the cylinder is 0.25 m . what is the kinetic energy associated with the rotation of the cylinder? what is the magnitude of angular momentum of the cylinder about its axis? system of particles and rotational motion rotational kinetic energy and dynamics improvement 2019 notice both quantities are asked ( k and l ); include si units ( j and j\\,s or kg\\,m 2 s -1 ) for both.",
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Label $BC$ and $DE$ consistently with the provided pipe diagram.",
+          "boardTipHtml": "Label <span class=\"m\">BC</span> and <span class=\"m\">DE</span> consistently with the provided pipe diagram.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2019-q08-bernoulli.png",
+            "alt": "Pipe of varying cross-section from BC (area A1, P1, h1) to DE (area A2, P2, h2) for Bernoulli derivation.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2019-q08-bernoulli.png",
+              "alt": "Pipe of varying cross-section from BC (area A1, P1, h1) to DE (area A2, P2, h2) for Bernoulli derivation.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "a fluid moving in a pipe of varying cross-sectional area is shown below. state and prove bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2019 label bc and de consistently with the provided pipe diagram.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2019,
+            "number": 8,
+            "part": "b",
+            "page": 61,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q054",
+          "number": 54,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2019"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2019
+          ],
+          "questionHtml": "<p>Derive Bernoulli's equation for the streamline flow of an incompressible liquid.</p>",
+          "questionPlain": "Derive Bernoulli's equation for the streamline flow of an incompressible liquid.",
+          "stepsHtml": [
+            "Consider an ideal (incompressible, non-viscous) liquid of density <span class=\"m\">ρ</span> flowing steadily through a tube of varying cross-section from lower region <span class=\"m\">BC</span> (area <span class=\"m\">A<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, speed <span class=\"m\">v<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) to upper region <span class=\"m\">DE</span> (<span class=\"m\">A<sub>2</sub>, P<sub>2</sub>, v<sub>2</sub>, h<sub>2</sub></span>), as shown in the answer figure.",
+            "In a small time <span class=\"m\">Δ t</span>, equal volume <span class=\"m\">Δ V = A<sub>1</sub> v<sub>1</sub> Δ t = A<sub>2</sub> v<sub>2</sub> Δ t</span> (mass <span class=\"m\">m = ρΔ V</span>) enters at <span class=\"m\">BC</span> and exits at <span class=\"m\">DE</span>.",
+            "Net work done by fluid pressure forces: <span class=\"m\">W = (P<sub>1</sub> A<sub>1</sub>)(v<sub>1</sub> Δ t) - (P<sub>2</sub> A<sub>2</sub>)(v<sub>2</sub> Δ t) = (P<sub>1</sub> - P<sub>2</sub>)Δ V</span>.",
+            "By the work–energy theorem, <span class=\"m\">(P<sub>1</sub> - P<sub>2</sub>)Δ V = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span>. Dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>, i.e., <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Even when the question asks only for the derivation (4 marks), draw a neat pipe diagram—the March 2019 key reserves 1 mark for the figure and 3 marks for the derivation.",
+          "boardTipHtml": "Even when the question asks only for the derivation (4 marks), draw a neat pipe diagram—the March 2019 key reserves 1 mark for the figure and 3 marks for the derivation.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive bernoulli's equation for the streamline flow of an incompressible liquid. mechanical properties of fluids bernoulli's principle: statement and proof march 2019 even when the question asks only for the derivation (4 marks), draw a neat pipe diagram—the march 2019 key reserves 1 mark for the figure and 3 marks for the derivation.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2019,
             "number": 9,
-            "part": "",
-            "page": 40,
+            "part": "a",
+            "page": 61,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q055",
+          "id": "ch09-q055",
           "number": 55,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -2688,87 +2898,99 @@ window.PYQLAB_DATA = {
             "March 2019"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t07"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>Starting from rest, a solid sphere rolls down an inclined plane of vertical height <span class=\"m\">h</span> without slipping. If <span class=\"m\">M</span> is the mass and <span class=\"m\">R</span> is the radius of the sphere, write an equation for the moment of inertia of the above sphere about a diameter.</p>",
-          "questionPlain": "Starting from rest, a solid sphere rolls down an inclined plane of vertical height h without slipping. If M is the mass and R is the radius of the sphere, write an equation for the moment of inertia of the above sphere about a diameter.",
+          "questionHtml": "<p>Figures (a) and (b) refer to the steady flow of a (non-viscous) liquid. Which one of the following two figures is INCORRECT?</p>",
+          "questionPlain": "Figures (a) and (b) refer to the steady flow of a (non-viscous) liquid. Which one of the following two figures is INCORRECT?",
           "stepsHtml": [
-            "A solid uniform sphere of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> has radius of gyration <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span></span>R</span> about any diameter.",
-            "Therefore its moment of inertia about a diameter is <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span>."
+            "By the equation of continuity (<span class=\"m\">Av = <span class=\"mtext\">constant</span></span>), the liquid flows faster at the narrow constriction than in the wider tube.",
+            "By Bernoulli's principle for a horizontal pipe (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> = <span class=\"mtext\">constant</span></span>), higher speed at the constriction produces lower pressure, so the liquid column in the vertical standpipe above the constriction must be <em>lower</em> than in the wider section.",
+            "In figure (a), the column above the constriction is shown <em>higher</em> instead of lower, whereas figure (b) correctly shows it lower. Therefore, <strong>figure (a)</strong> is incorrect."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></div>",
-          "boardTip": "Do not confuse solid sphere ($\\frac{2}{5}MR^2$) with hollow spherical shell ($\\frac{2}{3}MR^2$).",
-          "boardTipHtml": "Do not confuse solid sphere (<span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span>) with hollow spherical shell (<span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>MR<sup>2</sup></span>).",
-          "figure": null,
-          "figures": [],
-          "searchText": "starting from rest, a solid sphere rolls down an inclined plane of vertical height h without slipping. if m is the mass and r is the radius of the sphere, write an equation for the moment of inertia of the above sphere about a diameter. system of particles and rotational motion moment of inertia and radius of gyration march 2019 do not confuse solid sphere ( 2 5 mr2 ) with hollow spherical shell ( 2 3 mr2 ).",
+          "finalAnswerHtml": "<p><strong>Figure (a)</strong> is INCORRECT.</p>",
+          "boardTip": "Remember: narrow pipe $\\to$ higher speed $\\to$ lower pressure $\\to$ lower vertical standpipe level (so figure (a) violates Bernoulli's principle).",
+          "boardTipHtml": "Remember: narrow pipe <span class=\"m\">→</span> higher speed <span class=\"m\">→</span> lower pressure <span class=\"m\">→</span> lower vertical standpipe level (so figure (a) violates Bernoulli's principle).",
+          "figure": {
+            "src": "assets/figures/ch09-march2019-q09b-venturi.png",
+            "alt": "Two horizontal constricted pipes figure (a) and figure (b) with vertical pressure standpipes showing liquid levels at wide and narrow sections.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2019-q09b-venturi.png",
+              "alt": "Two horizontal constricted pipes figure (a) and figure (b) with vertical pressure standpipes showing liquid levels at wide and narrow sections.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "figures (a) and (b) refer to the steady flow of a (non-viscous) liquid. which one of the following two figures is incorrect? mechanical properties of fluids applications of bernoulli's principle and efflux march 2019 remember: narrow pipe → higher speed → lower pressure → lower vertical standpipe level (so figure (a) violates bernoulli's principle).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2019,
-            "number": 10,
-            "part": "a",
-            "page": 40,
+            "number": 9,
+            "part": "b",
+            "page": 61,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q056",
+          "id": "ch09-q056",
           "number": 56,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
             "March 2019"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>Prove that the velocity with which the sphere reaches the bottom of the plane is <span class=\"m\">1.2<span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span></span>.</p>",
-          "questionPlain": "Prove that the velocity with which the sphere reaches the bottom of the plane is 1.2 √ gh .",
+          "questionHtml": "<p>Define angle of contact.</p>",
+          "questionPlain": "Define angle of contact.",
           "stepsHtml": [
-            "By conservation of mechanical energy for pure rolling from rest down height <span class=\"m\">h</span>, loss in gravitational potential energy equals total kinetic energy at the bottom: <div class=\"eq\">Mgh = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup>.</div>",
-            "For rolling without slipping, <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span></span>, and for a solid sphere, <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span>: <div class=\"eq\">Mgh = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup>)<span class=\"frac\"><span class=\"num\">v<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = (<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">5</span></span>)Mv<sup>2</sup> = <span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">10</span></span>Mv<sup>2</sup>.</div>",
-            "Solving for <span class=\"m\">v</span>: <div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">1.4286 gh</span></span> ≈ 1.195<span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span> ≈ 1.2<span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span>.</div>"
+            "At the line where a liquid surface meets a solid surface, draw a tangent to the liquid surface.",
+            "The angle between this tangent to the liquid surface at the point of contact and the solid surface inside the liquid is called the angle of contact (<span class=\"m\">θ</span>)."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span> ≈ 1.2<span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span></div>",
-          "boardTip": "Write both the exact radical $\\sqrt{\\frac{10}{7}gh}$ and its numerical approximation $1.195\\sqrt{gh} \\approx 1.2\\sqrt{gh}$.",
-          "boardTipHtml": "Write both the exact radical <span class=\"m\"><span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span></span> and its numerical approximation <span class=\"m\">1.195<span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span> ≈ 1.2<span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span></span>.",
+          "finalAnswerHtml": "<p>The angle between the tangent drawn to the liquid surface at the point of contact and the solid surface <strong>inside the liquid</strong>.</p>",
+          "boardTip": "Per the March 2019 key, either a clear definition or a neat diagram marking $\\theta$ inside the liquid earns the 1 mark.",
+          "boardTipHtml": "Per the March 2019 key, either a clear definition or a neat diagram marking <span class=\"m\">θ</span> inside the liquid earns the 1 mark.",
           "figure": null,
           "figures": [],
-          "searchText": "prove that the velocity with which the sphere reaches the bottom of the plane is 1.2 √ gh . system of particles and rotational motion rolling motion on level and inclined planes march 2019 write both the exact radical √ 10 7 gh and its numerical approximation 1.195 √ gh ≈ 1.2 √ gh .",
+          "searchText": "define angle of contact. mechanical properties of fluids angle of contact and capillary rise march 2019 per the march 2019 key, either a clear definition or a neat diagram marking θ inside the liquid earns the 1 mark.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2019,
             "number": 10,
-            "part": "b",
-            "page": 40,
+            "part": "a",
+            "page": 61,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q057",
+          "id": "ch09-q057",
           "number": 57,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -2777,42 +2999,42 @@ window.PYQLAB_DATA = {
             "March 2019"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>If instead of sphere another object of the same mass and radius with a different shape is used in the above experiment, will it reach the bottom with the same or different velocity?</p>",
-          "questionPlain": "If instead of sphere another object of the same mass and radius with a different shape is used in the above experiment, will it reach the bottom with the same or different velocity?",
+          "questionHtml": "<p>Water proofing agents are added to create a ______ (large/small) angle of contact between the water and fibres.</p>",
+          "questionPlain": "Water proofing agents are added to create a ______ (large/small) angle of contact between the water and fibres.",
           "stepsHtml": [
-            "For any rolling body of radius of gyration <span class=\"m\">K</span>, energy conservation gives <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">2gh</span><span class=\"den\">1 + K<sup>2</sup>/R<sup>2</sup></span></span></span></span></span>.",
-            "Because the dimensionless ratio <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span> depends on the shape (mass distribution) of the body (for instance, <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span> for a solid sphere, <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> for a disc, <span class=\"m\">1</span> for a ring), another shape will reach the bottom with a <strong>different velocity</strong>."
+            "To prevent water from wetting and penetrating fabric, water must form beads rather than spreading.",
+            "Water-proofing agents therefore increase the angle of contact from acute to obtuse (a <strong>large</strong> angle of contact, <span class=\"m\">&gt; 90<sup>°</sup></span>), making the fibres water-repellent."
           ],
-          "finalAnswerHtml": "<p>Different velocity (since <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">2gh</span><span class=\"den\">1 + K<sup>2</sup>/R<sup>2</sup></span></span></span></span></span> depends on <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span>, i.e., the shape of the body).</p>",
-          "boardTip": "State 'Different velocity' and briefly point to $K^2/R^2$ dependence for completeness.",
-          "boardTipHtml": "State 'Different velocity' and briefly point to <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span> dependence for completeness.",
+          "finalAnswerHtml": "<p>large</p>",
+          "boardTip": "Small contact angle ($\\theta < 90^\\circ$) $\\implies$ wetting (detergents); large contact angle ($\\theta > 90^\\circ$) $\\implies$ non-wetting (water-proofing).",
+          "boardTipHtml": "Small contact angle (<span class=\"m\">θ &lt; 90<sup>°</sup></span>) <span class=\"m\">⟹</span> wetting (detergents); large contact angle (<span class=\"m\">θ &gt; 90<sup>°</sup></span>) <span class=\"m\">⟹</span> non-wetting (water-proofing).",
           "figure": null,
           "figures": [],
-          "searchText": "if instead of sphere another object of the same mass and radius with a different shape is used in the above experiment, will it reach the bottom with the same or different velocity? system of particles and rotational motion rolling motion on level and inclined planes march 2019 state 'different velocity' and briefly point to k2/r2 dependence for completeness.",
+          "searchText": "water proofing agents are added to create a ______ (large/small) angle of contact between the water and fibres. mechanical properties of fluids angle of contact and capillary rise march 2019 small contact angle ( θ < 90° ) ⟹ wetting (detergents); large contact angle ( θ > 90° ) ⟹ non-wetting (water-proofing).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2019,
             "number": 10,
-            "part": "c",
-            "page": 40,
+            "part": "b",
+            "page": 61,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q058",
+          "id": "ch09-q058",
           "number": 58,
           "marks": "2",
           "marksLabel": "2 marks",
@@ -2821,102 +3043,89 @@ window.PYQLAB_DATA = {
             "March 2019"
           ],
           "topicIds": [
-            "ch06-t09"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t09",
-              "name": "Equilibrium of rigid bodies and moments",
-              "fullName": "Equilibrium of rigid bodies and moments"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>Match the following:</p><table class=\\\"data-table\\\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque (<span class=\"m\"><span class=\"vec\">τ</span></span>)</td><td>(i) Perpendicular to <span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">p</span></span></td></tr><tr><td>(b) Angular Momentum (<span class=\"m\"><span class=\"vec\">L</span></span>)</td><td>(ii) <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">F</span> = 0</span></td></tr><tr><td>(c) Rotational equilibrium</td><td>(iii) <span class=\"m\"><span class=\"vec\">ω</span> × <span class=\"vec\">r</span></span></td></tr><tr><td>(d) Linear velocity (<span class=\"m\"><span class=\"vec\">v</span></span>)</td><td>(iv) <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span></span></td></tr><tr><td></td><td>(v) <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">τ</span> = 0</span></td></tr></tbody></table>",
-          "questionPlain": "Match the following: A B (a) Torque ( τ ) (i) Perpendicular to r and p (b) Angular Momentum ( L ) (ii) ∑ F = 0 (c) Rotational equilibrium (iii) ω × r (d) Linear velocity ( v ) (iv) r × F (v) ∑ τ = 0",
+          "questionHtml": "<p>Calculate the excess of pressure inside an air bubble of radius <span class=\"m\">1<span class=\"mtext\"> mm</span></span> formed just below the free surface of water. Given surface tension of water <span class=\"m\">72 × 10<sup>-3</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.</p>",
+          "questionPlain": "Calculate the excess of pressure inside an air bubble of radius 1 mm formed just below the free surface of water. Given surface tension of water 72 × 10-3 N m -1 .",
           "stepsHtml": [
-            "(a) Torque <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span> <span class=\"m\">→</span> (iv).",
-            "(b) Angular momentum <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span> is a cross product, so it is perpendicular to both <span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">p</span></span> <span class=\"m\">→</span> (i).",
-            "(c) Rotational equilibrium requires zero net torque, <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">τ</span> = 0</span> <span class=\"m\">→</span> (v) (whereas <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">F</span> = 0</span> is translational equilibrium).",
-            "(d) Linear velocity of a particle in rigid-body rotation is <span class=\"m\"><span class=\"vec\">v</span> = <span class=\"vec\">ω</span> × <span class=\"vec\">r</span></span> <span class=\"m\">→</span> (iii)."
+            "Given: <span class=\"m\">R = 1<span class=\"mtext\"> mm</span> = 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">S = 72 × 10<sup>-3</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.",
+            "An air bubble submerged inside water has only <strong>one</strong> air–water interface, so the excess pressure is <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>.",
+            "Substitute values: <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">2 × 72 × 10<sup>-3</sup></span><span class=\"den\">10<sup>-3</sup></span></span> = 144<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span> (or <span class=\"m\">144<span class=\"mtext\"> Pa</span></span>)."
           ],
-          "finalAnswerHtml": "<table class=\\\"data-table\\\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque (<span class=\"m\"><span class=\"vec\">τ</span></span>)</td><td>(iv) <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span></span></td></tr><tr><td>(b) Angular Momentum (<span class=\"m\"><span class=\"vec\">L</span></span>)</td><td>(i) Perpendicular to <span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">p</span></span></td></tr><tr><td>(c) Rotational equilibrium</td><td>(v) <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">τ</span> = 0</span></td></tr><tr><td>(d) Linear velocity (<span class=\"m\"><span class=\"vec\">v</span></span>)</td><td>(iii) <span class=\"m\"><span class=\"vec\">ω</span> × <span class=\"vec\">r</span></span></td></tr></tbody></table>",
-          "boardTip": "Watch the distractor $\\sum\\vec{F} = 0$ (translational equilibrium); rotational equilibrium specifically means $\\sum\\vec{\\tau} = 0$.",
-          "boardTipHtml": "Watch the distractor <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">F</span> = 0</span> (translational equilibrium); rotational equilibrium specifically means <span class=\"m\"><span class=\"op-limits\"><span class=\"op\">∑</span></span><span class=\"vec\">τ</span> = 0</span>.",
+          "finalAnswerHtml": "<p><span class=\"m\">Δ P = 144<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span> (<span class=\"m\">144<span class=\"mtext\"> Pa</span></span>).</p>",
+          "boardTip": "An air bubble <em>inside water</em> has only one surface ($\\Delta P = \\frac{2S}{R} = 144\\text{ Pa}$), unlike a soap bubble in air ($\\frac{4S}{R}$).",
+          "boardTipHtml": "An air bubble <em>inside water</em> has only one surface (<span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = 144<span class=\"mtext\"> Pa</span></span>), unlike a soap bubble in air (<span class=\"m\"><span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span>).",
           "figure": null,
           "figures": [],
-          "searchText": "match the following: a b (a) torque ( τ ) (i) perpendicular to r and p (b) angular momentum ( l ) (ii) ∑ f = 0 (c) rotational equilibrium (iii) ω × r (d) linear velocity ( v ) (iv) r × f (v) ∑ τ = 0 system of particles and rotational motion equilibrium of rigid bodies and moments march 2019 watch the distractor ∑ f = 0 (translational equilibrium); rotational equilibrium specifically means ∑ τ = 0 .",
+          "searchText": "calculate the excess of pressure inside an air bubble of radius 1 mm formed just below the free surface of water. given surface tension of water 72 × 10-3 n m -1 . mechanical properties of fluids surface tension and excess pressure in drops march 2019 an air bubble inside water has only one surface ( δ p = 2s r = 144 pa ), unlike a soap bubble in air ( 4s r ).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2019,
-            "number": 11,
-            "part": "",
-            "page": 40,
+            "number": 10,
+            "part": "c",
+            "page": 61,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q059",
+          "id": "ch09-q059",
           "number": 59,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
             "Improvement 2018"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
             2018
           ],
-          "questionHtml": "<p>A solid sphere of mass <span class=\"m\">m</span> and radius <span class=\"m\">R</span> starts from rest and rolls down along an inclined plane of height <span class=\"m\">h</span> without slipping as shown below. Calculate the kinetic energy of the sphere when it reaches the ground.</p>",
-          "questionPlain": "A solid sphere of mass m and radius R starts from rest and rolls down along an inclined plane of height h without slipping as shown below. Calculate the kinetic energy of the sphere when it reaches the ground.",
+          "questionHtml": "<p>For a liquid–gas interface, the convex side has a high pressure than the concave side. Derive an expression for excess pressure inside a drop.</p>",
+          "questionPlain": "For a liquid–gas interface, the convex side has a high pressure than the concave side. Derive an expression for excess pressure inside a drop.",
           "stepsHtml": [
-            "In rolling without slipping, the contact point is instantaneously at rest, so static friction does zero work and total mechanical energy is conserved.",
-            "At the top (height <span class=\"m\">h</span>, at rest), mechanical energy is purely potential: <span class=\"m\">E<sub>i</sub> = mgh</span>.",
-            "At the ground (height <span class=\"m\">0</span>), potential energy is converted completely into total kinetic energy (translational + rotational): <div class=\"eq\">K<sub><span class=\"mtext\">total</span></sub> = K<sub><span class=\"mtext\">trans</span></sub> + K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = mgh.</div>",
-            "Using <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>mR<sup>2</sup></span> and <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span></span>, the split is <span class=\"m\">K<sub><span class=\"mtext\">trans</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>mgh</span> and <span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">7</span></span>mgh</span>, summing to <span class=\"m\">K<sub><span class=\"mtext\">total</span></sub> = mgh</span>."
+            "<em>Note on the printed stem:</em> Physically, the pressure is always higher on the <strong>concave</strong> (inner) side of a curved liquid–gas interface than on the convex (outer) side.",
+            "Consider a spherical liquid drop of radius <span class=\"m\">R</span> and surface tension <span class=\"m\">S</span> in equilibrium, imagined cut into two hemispheres by a diametral plane.",
+            "Let the excess pressure inside the drop over the outside be <span class=\"m\">Δ P = P<sub>i</sub> - P<sub>o</sub></span>. The outward force pushing one hemisphere apart across the circular cross-section of area <span class=\"m\">π R<sup>2</sup></span> is <span class=\"m\">F<sub><span class=\"mtext\">out</span></sub> = Δ P · π R<sup>2</sup></span>.",
+            "Surface tension pulls the hemisphere inward along the circumference <span class=\"m\">2π R</span> with force <span class=\"m\">F<sub><span class=\"mtext\">in</span></sub> = S · 2π R</span>. At equilibrium, <span class=\"m\">Δ P · π R<sup>2</sup> = 2π R S ⟹ Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">K<sub><span class=\"mtext\">total</span></sub> = mgh   (K<sub><span class=\"mtext\">trans</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>mgh,&nbsp;K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">7</span></span>mgh)</div>",
-          "boardTip": "State energy conservation for pure rolling clearly: $K_{\\text{total}} = mgh$ directly equals the initial potential energy.",
-          "boardTipHtml": "State energy conservation for pure rolling clearly: <span class=\"m\">K<sub><span class=\"mtext\">total</span></sub> = mgh</span> directly equals the initial potential energy.",
-          "figure": {
-            "src": "assets/figures/ch06-imp2018-q12-sphere-incline.png",
-            "alt": "Solid sphere of mass m and radius R rolling down an inclined plane of height h and angle θ.",
-            "caption": "Source: HSSLive (Aneesh G)",
-            "placement": "question"
-          },
-          "figures": [
-            {
-              "src": "assets/figures/ch06-imp2018-q12-sphere-incline.png",
-              "alt": "Solid sphere of mass m and radius R rolling down an inclined plane of height h and angle θ.",
-              "caption": "Source: HSSLive (Aneesh G)",
-              "placement": "question"
-            }
-          ],
-          "searchText": "a solid sphere of mass m and radius r starts from rest and rolls down along an inclined plane of height h without slipping as shown below. calculate the kinetic energy of the sphere when it reaches the ground. system of particles and rotational motion rolling motion on level and inclined planes improvement 2018 state energy conservation for pure rolling clearly: k total = mgh directly equals the initial potential energy.",
+          "finalAnswerHtml": "<div class=\"eq\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></div>",
+          "boardTip": "Balance the outward pressure force $\\Delta P\\,\\pi R^2$ against the inward rim tension $2\\pi R S$ on a hemisphere (and note gently that the concave/inner side is at higher pressure).",
+          "boardTipHtml": "Balance the outward pressure force <span class=\"m\">Δ P π R<sup>2</sup></span> against the inward rim tension <span class=\"m\">2π R S</span> on a hemisphere (and note gently that the concave/inner side is at higher pressure).",
+          "figure": null,
+          "figures": [],
+          "searchText": "for a liquid–gas interface, the convex side has a high pressure than the concave side. derive an expression for excess pressure inside a drop. mechanical properties of fluids surface tension and excess pressure in drops improvement 2018 balance the outward pressure force δ p π r2 against the inward rim tension 2π r s on a hemisphere (and note gently that the concave/inner side is at higher pressure).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2018,
-            "number": 12,
+            "number": 11,
             "part": "a",
-            "page": 41,
+            "page": 61,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q060",
+          "id": "ch09-q060",
           "number": 60,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -2925,42 +3134,42 @@ window.PYQLAB_DATA = {
             "Improvement 2018"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t09"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
             2018
           ],
-          "questionHtml": "<p>Find the velocity when it reaches the base.</p>",
-          "questionPlain": "Find the velocity when it reaches the base.",
+          "questionHtml": "<p>Which is better, washing of cloth in cool soap water or warm soapy water? Why?</p>",
+          "questionPlain": "Which is better, washing of cloth in cool soap water or warm soapy water? Why?",
           "stepsHtml": [
-            "Equating total kinetic energy at the base to <span class=\"m\">mgh</span> with <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>mR<sup>2</sup></span> and <span class=\"m\">ω = v/R</span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>mR<sup>2</sup>)<span class=\"frac\"><span class=\"num\">v<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = mgh ⟹ <span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">10</span></span>mv<sup>2</sup> = mgh.</div>",
-            "Therefore <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span></span>."
+            "Surface tension of a liquid decreases with an increase in temperature, and dissolved soap further reduces surface tension.",
+            "Therefore, <strong>warm soapy water</strong> has a much lower surface tension than cool soap water, allowing it to wet the fabric fibres better and penetrate narrow pores to remove dirt more effectively."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span></div>",
-          "boardTip": "Check the factor: $\\frac{1}{2} + \\frac{1}{5} = \\frac{7}{10}$, which inverts to $\\frac{10}{7}$ inside the square root.",
-          "boardTipHtml": "Check the factor: <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">5</span></span> = <span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">10</span></span></span>, which inverts to <span class=\"m\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span></span> inside the square root.",
+          "finalAnswerHtml": "<p><strong>Warm soapy water</strong> is better because higher temperature further lowers the surface tension of the soap solution, improving wetting and penetration into cloth pores.</p>",
+          "boardTip": "Connect temperature rise $\\to$ lower surface tension $\\to$ better wetting/penetration.",
+          "boardTipHtml": "Connect temperature rise <span class=\"m\">→</span> lower surface tension <span class=\"m\">→</span> better wetting/penetration.",
           "figure": null,
           "figures": [],
-          "searchText": "find the velocity when it reaches the base. system of particles and rotational motion rolling motion on level and inclined planes improvement 2018 check the factor: 1 2 + 1 5 = 7 10 , which inverts to 10 7 inside the square root.",
+          "searchText": "which is better, washing of cloth in cool soap water or warm soapy water? why? mechanical properties of fluids surface energy, detergents, and temperature improvement 2018 connect temperature rise → lower surface tension → better wetting/penetration.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2018,
-            "number": 12,
+            "number": 11,
             "part": "b",
-            "page": 41,
+            "page": 61,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q061",
+          "id": "ch09-q061",
           "number": 61,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -2969,879 +3178,970 @@ window.PYQLAB_DATA = {
             "Improvement 2018"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
             2018
           ],
-          "questionHtml": "<p>A girl rotates on a swivel chair as shown below. What happens to her angular speed when she stretches her arms?</p>",
-          "questionPlain": "A girl rotates on a swivel chair as shown below. What happens to her angular speed when she stretches her arms?",
+          "questionHtml": "<p>The flow of an ideal fluid in a pipe of a varying cross-section is shown below. Write Bernoulli's equation.</p>",
+          "questionPlain": "The flow of an ideal fluid in a pipe of a varying cross-section is shown below. Write Bernoulli's equation.",
           "stepsHtml": [
-            "When the girl stretches her arms horizontally outward, mass moves farther from the axis of rotation, increasing her moment of inertia <span class=\"m\">I</span>.",
-            "Since angular momentum <span class=\"m\">L = Iω</span> is conserved, her angular speed <span class=\"m\">ω</span> <strong>decreases</strong>."
+            "For steady streamline flow of an incompressible, non-viscous fluid of density <span class=\"m\">ρ</span>, Bernoulli's equation relates pressure <span class=\"m\">P</span>, speed <span class=\"m\">v</span>, and height <span class=\"m\">h</span> along a streamline.",
+            "Between the two sections shown, <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>, or <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
           ],
-          "finalAnswerHtml": "<p>Her angular speed decreases.</p>",
-          "boardTip": "State both why $I$ changes (mass moves away from the axis) and the result ($\\omega$ decreases).",
-          "boardTipHtml": "State both why <span class=\"m\">I</span> changes (mass moves away from the axis) and the result (<span class=\"m\">ω</span> decreases).",
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Write the equation and briefly name $P$, $\\rho$, $v$, $g$, and $h$.",
+          "boardTipHtml": "Write the equation and briefly name <span class=\"m\">P</span>, <span class=\"m\">ρ</span>, <span class=\"m\">v</span>, <span class=\"m\">g</span>, and <span class=\"m\">h</span>.",
           "figure": {
-            "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
-            "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+            "src": "assets/figures/ch09-imp2018-q12-bernoulli.png",
+            "alt": "Uniformly expanding inclined pipe BC to DE with fluid displacements v1Δt and v2Δt at heights h1 and h2.",
             "caption": "Source: HSSLive (Aneesh G)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
-              "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+              "src": "assets/figures/ch09-imp2018-q12-bernoulli.png",
+              "alt": "Uniformly expanding inclined pipe BC to DE with fluid displacements v1Δt and v2Δt at heights h1 and h2.",
               "caption": "Source: HSSLive (Aneesh G)",
               "placement": "question"
             }
           ],
-          "searchText": "a girl rotates on a swivel chair as shown below. what happens to her angular speed when she stretches her arms? system of particles and rotational motion conservation of angular momentum applications improvement 2018 state both why i changes (mass moves away from the axis) and the result ( ω decreases).",
+          "searchText": "the flow of an ideal fluid in a pipe of a varying cross-section is shown below. write bernoulli's equation. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2018 write the equation and briefly name p , ρ , v , g , and h .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2018,
-            "number": 13,
+            "number": 12,
             "part": "a",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q062",
-          "number": 62,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "Improvement 2018"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2018
-          ],
-          "questionHtml": "<p>Name and state the conservation law applied for your justification.</p>",
-          "questionPlain": "Name and state the conservation law applied for your justification.",
-          "stepsHtml": [
-            "The law applied is the <strong>law of conservation of angular momentum</strong>.",
-            "<strong>Statement:</strong> If the total external torque acting on a system of particles is zero, the total angular momentum of the system remains constant (<span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>, or <span class=\"m\">Iω = <span class=\"mtext\">constant</span></span>)."
-          ],
-          "finalAnswerHtml": "<p>Law of conservation of angular momentum: when no external torque acts on a system, its total angular momentum remains constant (<span class=\"m\">Iω = <span class=\"mtext\">constant</span></span>).</p>",
-          "boardTip": "Name the law first (1 mark) and state the zero-external-torque condition accurately (1 mark).",
-          "boardTipHtml": "Name the law first (1 mark) and state the zero-external-torque condition accurately (1 mark).",
-          "figure": null,
-          "figures": [],
-          "searchText": "name and state the conservation law applied for your justification. system of particles and rotational motion conservation of angular momentum applications improvement 2018 name the law first (1 mark) and state the zero-external-torque condition accurately (1 mark).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2018,
-            "number": 13,
-            "part": "b",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q063",
-          "number": 63,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2018"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2018
-          ],
-          "questionHtml": "<p>State the theorem of parallel axes on a moment of inertia.</p>",
-          "questionPlain": "State the theorem of parallel axes on a moment of inertia.",
-          "stepsHtml": [
-            "The theorem of parallel axes relates the moment of inertia about any axis to that about a parallel axis through the centre of mass.",
-            "<strong>Statement:</strong> The moment of inertia of a body about any axis is equal to the sum of the moment of inertia of the body about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes: <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>, where <span class=\"m\">I<sub><span class=\"mtext\">cm</span></sub></span> is the moment of inertia about a parallel axis through the centre of mass and <span class=\"m\">d</span> is the perpendicular distance between the axes.</p>",
-          "boardTip": "Do not omit 'parallel axis passing through its centre of mass' — the formula $I = I_0 + Md^2$ fails if $I_0$ is not through the CM.",
-          "boardTipHtml": "Do not omit 'parallel axis passing through its centre of mass' — the formula <span class=\"m\">I = I<sub>0</sub> + Md<sup>2</sup></span> fails if <span class=\"m\">I<sub>0</sub></span> is not through the CM.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state the theorem of parallel axes on a moment of inertia. system of particles and rotational motion parallel and perpendicular axes theorems march 2018 do not omit 'parallel axis passing through its centre of mass' — the formula i = i0 + md2 fails if i0 is not through the cm.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2018,
-            "number": 14,
-            "part": "",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q064",
-          "number": 64,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2018"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2018
-          ],
-          "questionHtml": "<p>Write the equation connecting torque with force.</p>",
-          "questionPlain": "Write the equation connecting torque with force.",
-          "stepsHtml": [
-            "Torque (moment of force) about an origin is defined as the vector cross product of position vector <span class=\"m\"><span class=\"vec\">r</span></span> and force <span class=\"m\"><span class=\"vec\">F</span></span>.",
-            "In vector form, <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span> (with magnitude <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span>)."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></div>",
-          "boardTip": "Write the cross product $\\vec{r} \\times \\vec{F}$ in that order (not $\\vec{F} \\times \\vec{r}$).",
-          "boardTipHtml": "Write the cross product <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span></span> in that order (not <span class=\"m\"><span class=\"vec\">F</span> × <span class=\"vec\">r</span></span>).",
-          "figure": null,
-          "figures": [],
-          "searchText": "write the equation connecting torque with force. system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2018 write the cross product r × f in that order (not f × r ).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2018,
-            "number": 15,
-            "part": "a",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q065",
-          "number": 65,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2018"
-          ],
-          "topicIds": [
-            "ch06-t09"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t09",
-              "name": "Equilibrium of rigid bodies and moments",
-              "fullName": "Equilibrium of rigid bodies and moments"
-            }
-          ],
-          "topicYears": [
-            2018
-          ],
-          "questionHtml": "<p>A meter stick is balanced at its centre (<span class=\"m\">50&nbsp;<span class=\"mop\">cm</span></span>). When two coins, each of mass <span class=\"m\">5&nbsp;<span class=\"mop\">g</span></span>, are put one on the top of the other at the <span class=\"m\">12&nbsp;<span class=\"mop\">cm</span></span> mark, it is found to be balanced at <span class=\"m\">45&nbsp;<span class=\"mop\">cm</span></span>. What is the mass of the stick?</p>",
-          "questionPlain": "A meter stick is balanced at its centre ( 50 cm ). When two coins, each of mass 5 g , are put one on the top of the other at the 12 cm mark, it is found to be balanced at 45 cm . What is the mass of the stick?",
-          "stepsHtml": [
-            "The uniform metre stick's weight <span class=\"m\">mg</span> acts at its midpoint (<span class=\"m\">50&nbsp;<span class=\"mop\">cm</span></span> mark), at distance <span class=\"m\">d<sub>2</sub> = 50 - 45 = 5&nbsp;<span class=\"mop\">cm</span></span> to the right of the new knife-edge (<span class=\"m\">45&nbsp;<span class=\"mop\">cm</span></span> mark).",
-            "Total mass of the two coins is <span class=\"m\">m<sub>1</sub> = 2 × 5&nbsp;<span class=\"mop\">g</span> = 10&nbsp;<span class=\"mop\">g</span></span>, placed at the <span class=\"m\">12&nbsp;<span class=\"mop\">cm</span></span> mark, at distance <span class=\"m\">d<sub>1</sub> = 45 - 12 = 33&nbsp;<span class=\"mop\">cm</span></span> to the left of the knife-edge.",
-            "By the principle of moments for rotational equilibrium about the <span class=\"m\">45&nbsp;<span class=\"mop\">cm</span></span> mark: <div class=\"eq\">m<sub>1</sub> g d<sub>1</sub> = m g d<sub>2</sub> ⟹ 10 × 33 = m × 5 ⟹ m = <span class=\"frac\"><span class=\"num\">330</span><span class=\"den\">5</span></span> = 66&nbsp;<span class=\"mop\">g</span>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">m = 66&nbsp;<span class=\"mop\">g</span></div>",
-          "boardTip": "Draw a quick number-line sketch marking $12\\ \\mathrm{cm}$, $45\\ \\mathrm{cm}$ (pivot), and $50\\ \\mathrm{cm}$ (CM) so the lever arms $33\\ \\mathrm{cm}$ and $5\\ \\mathrm{cm}$ are obvious.",
-          "boardTipHtml": "Draw a quick number-line sketch marking <span class=\"m\">12&nbsp;<span class=\"mop\">cm</span></span>, <span class=\"m\">45&nbsp;<span class=\"mop\">cm</span></span> (pivot), and <span class=\"m\">50&nbsp;<span class=\"mop\">cm</span></span> (CM) so the lever arms <span class=\"m\">33&nbsp;<span class=\"mop\">cm</span></span> and <span class=\"m\">5&nbsp;<span class=\"mop\">cm</span></span> are obvious.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a meter stick is balanced at its centre ( 50 cm ). when two coins, each of mass 5 g , are put one on the top of the other at the 12 cm mark, it is found to be balanced at 45 cm . what is the mass of the stick? system of particles and rotational motion equilibrium of rigid bodies and moments march 2018 draw a quick number-line sketch marking 12 cm , 45 cm (pivot), and 50 cm (cm) so the lever arms 33 cm and 5 cm are obvious.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2018,
-            "number": 15,
-            "part": "b",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q066",
-          "number": 66,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2018"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2018
-          ],
-          "questionHtml": "<p>Derive the relation connecting torque with angular momentum.</p>",
-          "questionPlain": "Derive the relation connecting torque with angular momentum.",
-          "stepsHtml": [
-            "For a particle with linear momentum <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span>, angular momentum is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating with respect to time: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) + <span class=\"vec\">r</span> × <span class=\"vec\">F</span>.</div>",
-            "Since <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">v</span> = 0</span> and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>, we obtain <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span></span> (and <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span> for a system)."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "Show the product rule explicitly; writing only the final formula earns 1 out of 2 marks.",
-          "boardTipHtml": "Show the product rule explicitly; writing only the final formula earns 1 out of 2 marks.",
-          "figure": null,
-          "figures": [],
-          "searchText": "derive the relation connecting torque with angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2018 show the product rule explicitly; writing only the final formula earns 1 out of 2 marks.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2018,
-            "number": 15,
-            "part": "c",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q067",
-          "number": 67,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "Improvement 2017"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>A ring of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> rolls over a horizontal surface. Find the moment of inertia of the ring about its diameter.</p>",
-          "questionPlain": "A ring of mass M and radius R rolls over a horizontal surface. Find the moment of inertia of the ring about its diameter.",
-          "stepsHtml": [
-            "The moment of inertia of a thin circular ring of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> about an axis perpendicular to its plane through its centre is <span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span>.",
-            "Let <span class=\"m\">Ox</span> and <span class=\"m\">Oy</span> be two mutually perpendicular diameters in the plane of the ring. By symmetry, <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-            "By the perpendicular axes theorem, <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub> ⟹ MR<sup>2</sup> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></div>",
-          "boardTip": "State the perpendicular axes theorem ($I_z = I_x + I_y$) and $I_z = MR^2$ before dividing by 2.",
-          "boardTipHtml": "State the perpendicular axes theorem (<span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>) and <span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span> before dividing by 2.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a ring of mass m and radius r rolls over a horizontal surface. find the moment of inertia of the ring about its diameter. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2017 state the perpendicular axes theorem ( iz = ix + iy ) and iz = mr2 before dividing by 2.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2017,
-            "number": 16,
-            "part": "a",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q068",
-          "number": 68,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "Improvement 2017"
-          ],
-          "topicIds": [
-            "ch06-t08"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>In the case of this ring, show that both the translational and rotational kinetic energy have the same value.</p>",
-          "questionPlain": "In the case of this ring, show that both the translational and rotational kinetic energy have the same value.",
-          "stepsHtml": [
-            "Let the ring roll without slipping with centre-of-mass speed <span class=\"m\">v</span> and angular speed <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span></span>.",
-            "Translational kinetic energy: <span class=\"m\">K<sub><span class=\"mtext\">trans</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup></span>.",
-            "Since the ring rotates about its symmetry axis perpendicular to its plane (<span class=\"m\">I = MR<sup>2</sup></span>), rotational kinetic energy is <div class=\"eq\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(MR<sup>2</sup>)(<span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> = K<sub><span class=\"mtext\">trans</span></sub>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">K<sub><span class=\"mtext\">trans</span></sub> = K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup></div>",
-          "boardTip": "Note that for rolling, the rotation axis is the symmetry axis perpendicular to the ring ($I = MR^2$), not its diameter.",
-          "boardTipHtml": "Note that for rolling, the rotation axis is the symmetry axis perpendicular to the ring (<span class=\"m\">I = MR<sup>2</sup></span>), not its diameter.",
-          "figure": null,
-          "figures": [],
-          "searchText": "in the case of this ring, show that both the translational and rotational kinetic energy have the same value. system of particles and rotational motion rolling motion on level and inclined planes improvement 2017 note that for rolling, the rotation axis is the symmetry axis perpendicular to the ring ( i = mr2 ), not its diameter.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2017,
-            "number": 16,
-            "part": "b",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q069",
-          "number": 69,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2017"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>In translatory motion, angular momentum .........</p><ul><li>(i) is always zero</li><li>(ii) is always greater than one</li><li>(iii) may be present</li><li>(iv) is always infinite</li></ul>",
-          "questionPlain": "In translatory motion, angular momentum ......... (i) is always zero (ii) is always greater than one (iii) may be present (iv) is always infinite",
-          "stepsHtml": [
-            "Even in pure straight-line translatory motion with linear momentum <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span>, the angular momentum about a reference point <span class=\"m\">O</span> is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span> with magnitude <span class=\"m\">l = mvr<sub>⊥</sub></span>.",
-            "It is zero if <span class=\"m\">O</span> lies on the line of motion (<span class=\"m\">r<sub>⊥</sub> = 0</span>), and non-zero if <span class=\"m\">O</span> does not lie on the line of motion (<span class=\"m\">r<sub>⊥</sub> ≠ 0</span>). Therefore angular momentum <strong>may be present</strong>."
-          ],
-          "finalAnswerHtml": "<p>(iii) may be present</p>",
-          "boardTip": "Translatory motion can still carry angular momentum $mvr_\\perp$ about any point off the line of motion.",
-          "boardTipHtml": "Translatory motion can still carry angular momentum <span class=\"m\">mvr<sub>⊥</sub></span> about any point off the line of motion.",
-          "figure": null,
-          "figures": [],
-          "searchText": "in translatory motion, angular momentum ......... (i) is always zero (ii) is always greater than one (iii) may be present (iv) is always infinite system of particles and rotational motion torque, angular momentum, and τ = dl/dt improvement 2017 translatory motion can still carry angular momentum mvr⊥ about any point off the line of motion.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2017,
-            "number": 16,
-            "part": "c",
-            "page": 41,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q070",
-          "number": 70,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2017"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>The demonstration of conservation of angular momentum is schematically shown in the figures. Identify the figure which has more angular velocity.</p>",
-          "questionPlain": "The demonstration of conservation of angular momentum is schematically shown in the figures. Identify the figure which has more angular velocity.",
-          "stepsHtml": [
-            "With no external vertical torque on the turntable, angular momentum <span class=\"m\">L = Iω</span> is conserved.",
-            "In FIGURE.2, the person's arms are folded close to the rotation axis, so moment of inertia <span class=\"m\">I</span> is smaller and angular velocity <span class=\"m\">ω = L/I</span> is larger than in FIGURE.1."
-          ],
-          "finalAnswerHtml": "<p>FIGURE.2</p>",
-          "boardTip": "Arms folded $\\implies$ smaller $I$ $\\implies$ larger $\\omega$ by $I_1\\omega_1 = I_2\\omega_2$.",
-          "boardTipHtml": "Arms folded <span class=\"m\">⟹</span> smaller <span class=\"m\">I</span> <span class=\"m\">⟹</span> larger <span class=\"m\">ω</span> by <span class=\"m\">I<sub>1</sub>ω<sub>1</sub> = I<sub>2</sub>ω<sub>2</sub></span>.",
-          "figure": {
-            "src": "assets/figures/ch06-march2017-q17-turntable.png",
-            "alt": "Two schematic figures showing a person on a rotating turntable: FIGURE.1 with arms stretched horizontally outward and FIGURE.2 with arms folded inward.",
-            "caption": "Source: HSSLive (Aneesh G)",
-            "placement": "question"
-          },
-          "figures": [
-            {
-              "src": "assets/figures/ch06-march2017-q17-turntable.png",
-              "alt": "Two schematic figures showing a person on a rotating turntable: FIGURE.1 with arms stretched horizontally outward and FIGURE.2 with arms folded inward.",
-              "caption": "Source: HSSLive (Aneesh G)",
-              "placement": "question"
-            }
-          ],
-          "searchText": "the demonstration of conservation of angular momentum is schematically shown in the figures. identify the figure which has more angular velocity. system of particles and rotational motion conservation of angular momentum applications march 2017 arms folded ⟹ smaller i ⟹ larger ω by i1ω1 = i2ω2 .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2017,
-            "number": 17,
-            "part": "",
-            "page": 42,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q071",
-          "number": 71,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2017"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>The angular momentum of a particle is the rotational analogue of its linear momentum. The equation connecting angular momentum and linear momentum is ............</p><ul><li>(i) <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">p</span> × <span class=\"vec\">r</span></span></li><li>(ii) <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span></li><li>(iii) <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> · <span class=\"vec\">p</span></span></li><li>(iv) <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span><span class=\"vec\">r</span> × <span class=\"vec\">p</span></span></li></ul>",
-          "questionPlain": "The angular momentum of a particle is the rotational analogue of its linear momentum. The equation connecting angular momentum and linear momentum is ............ (i) l = p × r (ii) l = r × p (iii) l = r · p (iv) l = 1 2 r × p",
-          "stepsHtml": [
-            "Angular momentum of a particle about the origin is defined as the moment of linear momentum: <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Order matters in a cross product (<span class=\"m\"><span class=\"vec\">p</span> × <span class=\"vec\">r</span> = -<span class=\"vec\">l</span></span>), so option (ii) is correct."
-          ],
-          "finalAnswerHtml": "<p>(ii) <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span></p>",
-          "boardTip": "Remember 'r cross p' ($\\vec{r} \\times \\vec{p}$) — position vector comes first, just like $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$.",
-          "boardTipHtml": "Remember 'r cross p' (<span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>) — position vector comes first, just like <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the angular momentum of a particle is the rotational analogue of its linear momentum. the equation connecting angular momentum and linear momentum is ............ (i) l = p × r (ii) l = r × p (iii) l = r · p (iv) l = 1 2 r × p system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2017 remember 'r cross p' ( r × p ) — position vector comes first, just like τ = r × f .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2017,
-            "number": 18,
-            "part": "a",
-            "page": 42,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q072",
-          "number": 72,
-          "marks": "4",
-          "marksLabel": "4 marks",
-          "marksValue": 4,
-          "examTags": [
-            "March 2017"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>Starting from the equation connecting angular momentum and linear momentum, deduce the relation between torque and angular momentum.</p>",
-          "questionPlain": "Starting from the equation connecting angular momentum and linear momentum, deduce the relation between torque and angular momentum.",
-          "stepsHtml": [
-            "From part (a), angular momentum of a particle of linear momentum <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span> is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating both sides with respect to time <span class=\"m\">t</span> using the product rule: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d</span><span class=\"den\">dt</span></span>(<span class=\"vec\">r</span> × <span class=\"vec\">p</span>) = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span>.</div>",
-            "Here <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span></span> and <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span>, so the first term is <span class=\"m\"><span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) = 0</span>.",
-            "By Newton's second law, <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">F</span></span>, and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>. Therefore <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span> (and for a system of particles, <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub></span>)."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span>   (<span class=\"mtext\">and </span><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub>)</div>",
-          "boardTip": "Official 2017 key awards 2 marks for differentiating $\\vec{r} \\times \\vec{p}$, 1 mark for expanding both terms and cancelling $\\vec{v} \\times \\vec{p} = 0$, and 1 mark for $\\frac{d\\vec{l}}{dt} = \\vec{\\tau}$.",
-          "boardTipHtml": "Official 2017 key awards 2 marks for differentiating <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>, 1 mark for expanding both terms and cancelling <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">p</span> = 0</span>, and 1 mark for <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">τ</span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "starting from the equation connecting angular momentum and linear momentum, deduce the relation between torque and angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2017 official 2017 key awards 2 marks for differentiating r × p , 1 mark for expanding both terms and cancelling v × p = 0 , and 1 mark for d l dt = τ .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2017,
-            "number": 18,
-            "part": "b",
-            "page": 42,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q073",
-          "number": 73,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2017"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>Moment of inertia in rotational motion is analogous to mass in linear motion. The moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by ......</p><ul><li>(i) <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span></li><li>(ii) <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">6</span></span></span></li><li>(iii) <span class=\"m\"><span class=\"frac\"><span class=\"num\">3MR<sup>2</sup></span><span class=\"den\">2</span></span></span></li><li>(iv) <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span></li></ul>",
-          "questionPlain": "Moment of inertia in rotational motion is analogous to mass in linear motion. The moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by ...... (i) MR2 4 (ii) MR2 6 (iii) 3MR2 2 (iv) MR2 2",
-          "stepsHtml": [
-            "For a uniform circular disc of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span>, the moment of inertia about the central axis perpendicular to its plane is <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>.",
-            "(By comparison, <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span> is about a diameter, and <span class=\"m\"><span class=\"frac\"><span class=\"num\">3MR<sup>2</sup></span><span class=\"den\">2</span></span></span> is about a tangent perpendicular to the plane.)"
-          ],
-          "finalAnswerHtml": "<p>(iv) <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span></p>",
-          "boardTip": "Read the axis carefully: 'perpendicular to the plane, at the centre' is $\\frac{MR^2}{2}$; 'about a diameter' is $\\frac{MR^2}{4}$.",
-          "boardTipHtml": "Read the axis carefully: 'perpendicular to the plane, at the centre' is <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>; 'about a diameter' is <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "moment of inertia in rotational motion is analogous to mass in linear motion. the moment of inertia of a circular disc about an axis perpendicular to the plane, at the center is given by ...... (i) mr2 4 (ii) mr2 6 (iii) 3mr2 2 (iv) mr2 2 system of particles and rotational motion moment of inertia and radius of gyration march 2017 read the axis carefully: 'perpendicular to the plane, at the centre' is mr2 2 ; 'about a diameter' is mr2 4 .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2017,
-            "number": 19,
-            "part": "a",
-            "page": 42,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q074",
-          "number": 74,
-          "marks": "4",
-          "marksLabel": "4 marks",
-          "marksValue": 4,
-          "examTags": [
-            "March 2017"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2017
-          ],
-          "questionHtml": "<p>State perpendicular axis theorem and by using the theorem, deduce the moment of inertia of the circular disc about an axis passing through the diameter.</p>",
-          "questionPlain": "State perpendicular axis theorem and by using the theorem, deduce the moment of inertia of the circular disc about an axis passing through the diameter.",
-          "stepsHtml": [
-            "<strong>Perpendicular axis theorem:</strong> The moment of inertia of a planar body (lamina) about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two perpendicular axes concurrent with the perpendicular axis and lying in the plane of the body: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>.",
-            "Draw a circular disc of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane with centre <span class=\"m\">O</span>, diameters along <span class=\"m\">Ox</span> and <span class=\"m\">Oy</span>, and the perpendicular axis along <span class=\"m\">Oz</span>.",
-            "From part (a), <span class=\"m\">I<sub>z</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>. By circular symmetry, the moments of inertia about the two perpendicular diameters are equal: <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>D</sub></span>.",
-            "Substituting into <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> = I<sub>D</sub> + I<sub>D</sub> = 2I<sub>D</sub> ⟹ I<sub>D</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span>.</div>"
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>; moment of inertia of the disc about a diameter is <span class=\"m\">I<sub>D</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.</p>",
-          "boardTip": "Official 2017 key awards 2 marks for statement with diagram/equation, 1 mark for $\\frac{MR^2}{2} = I_D + I_D$, and 1 mark for $I_D = \\frac{MR^2}{4}$.",
-          "boardTipHtml": "Official 2017 key awards 2 marks for statement with diagram/equation, 1 mark for <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> = I<sub>D</sub> + I<sub>D</sub></span>, and 1 mark for <span class=\"m\">I<sub>D</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state perpendicular axis theorem and by using the theorem, deduce the moment of inertia of the circular disc about an axis passing through the diameter. system of particles and rotational motion parallel and perpendicular axes theorems march 2017 official 2017 key awards 2 marks for statement with diagram/equation, 1 mark for mr2 2 = id + id , and 1 mark for id = mr2 4 .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2017,
-            "number": 19,
-            "part": "b",
-            "page": 42,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q075",
-          "number": 75,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2016"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2016
-          ],
-          "questionHtml": "<p>Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them.</p>",
-          "questionPlain": "Classical dancers bring their hands closer to their body to rotate faster. Name the principle employed by them.",
-          "stepsHtml": [
-            "Bringing the hands closer decreases the dancer's moment of inertia <span class=\"m\">I</span> about the vertical axis.",
-            "Since external torque is zero, angular speed <span class=\"m\">ω</span> increases so that <span class=\"m\">L = Iω</span> stays constant — this is the <strong>law of conservation of angular momentum</strong>."
-          ],
-          "finalAnswerHtml": "<p>Law of conservation of angular momentum</p>",
-          "boardTip": "Name the principle directly ('Law of conservation of angular momentum').",
-          "boardTipHtml": "Name the principle directly ('Law of conservation of angular momentum').",
-          "figure": null,
-          "figures": [],
-          "searchText": "classical dancers bring their hands closer to their body to rotate faster. name the principle employed by them. system of particles and rotational motion conservation of angular momentum applications improvement 2016 name the principle directly ('law of conservation of angular momentum').",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2016,
-            "number": 20,
-            "part": "a",
-            "page": 43,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q076",
-          "number": 76,
-          "marks": "3",
-          "marksLabel": "3 marks",
-          "marksValue": 3,
-          "examTags": [
-            "Improvement 2016"
-          ],
-          "topicIds": [
-            "ch06-t08"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
-            }
-          ],
-          "topicYears": [
-            2016
-          ],
-          "questionHtml": "<p>A wheel rolls along a straight line. Derive an expression for its total kinetic energy.</p>",
-          "questionPlain": "A wheel rolls along a straight line. Derive an expression for its total kinetic energy.",
-          "stepsHtml": [
-            "A wheel rolling without slipping along a straight line undergoes both translation of its centre of mass with speed <span class=\"m\">v<sub><span class=\"mtext\">cm</span></sub></span> and rotation about its centre of mass with angular speed <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v<sub><span class=\"mtext\">cm</span></sub></span><span class=\"den\">R</span></span></span>.",
-            "Its total kinetic energy is the sum of translational and rotational kinetic energies: <div class=\"eq\">K = K<sub><span class=\"mtext\">trans</span></sub> + K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sub><span class=\"mtext\">cm</span></sub><sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup>.</div>",
-            "Writing <span class=\"m\">I = MK<sup>2</sup></span> (where <span class=\"m\">K</span> is the radius of gyration) and substituting <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v<sub><span class=\"mtext\">cm</span></sub></span><span class=\"den\">R</span></span></span>: <div class=\"eq\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sub><span class=\"mtext\">cm</span></sub><sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(MK<sup>2</sup>)<span class=\"frac\"><span class=\"num\">v<sub><span class=\"mtext\">cm</span></sub><sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sub><span class=\"mtext\">cm</span></sub><sup>2</sup>(1 + <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span>).</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sub><span class=\"mtext\">cm</span></sub><sup>2</sup>(1 + <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span>)</div>",
-          "boardTip": "Write $K = \\frac{1}{2}Mv_{\\text{cm}}^2 + \\frac{1}{2}I\\omega^2$, then substitute both $I = MK^2$ and the no-slip condition $\\omega = v_{\\text{cm}}/R$.",
-          "boardTipHtml": "Write <span class=\"m\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sub><span class=\"mtext\">cm</span></sub><sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span>, then substitute both <span class=\"m\">I = MK<sup>2</sup></span> and the no-slip condition <span class=\"m\">ω = v<sub><span class=\"mtext\">cm</span></sub>/R</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a wheel rolls along a straight line. derive an expression for its total kinetic energy. system of particles and rotational motion rolling motion on level and inclined planes improvement 2016 write k = 1 2 mv cm 2 + 1 2 iω2 , then substitute both i = mk2 and the no-slip condition ω = v cm /r .",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2016,
-            "number": 20,
-            "part": "b",
-            "page": 43,
+            "page": 62,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q077",
-          "number": 77,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2016"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2016
-          ],
-          "questionHtml": "<p>The rotational analogue of force is ....................</p>",
-          "questionPlain": "The rotational analogue of force is ....................",
-          "stepsHtml": [
-            "Torque (<span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"vec\">r</span> × <span class=\"vec\">F</span></span>) produces angular acceleration in rotational motion just as force produces linear acceleration in translational motion.",
-            "Hence the rotational analogue of force is torque (moment of force)."
-          ],
-          "finalAnswerHtml": "<p>Torque (moment of force)</p>",
-          "boardTip": "Do not confuse with moment of inertia (which is the analogue of mass).",
-          "boardTipHtml": "Do not confuse with moment of inertia (which is the analogue of mass).",
-          "figure": null,
-          "figures": [],
-          "searchText": "the rotational analogue of force is .................... system of particles and rotational motion torque, angular momentum, and τ = dl/dt improvement 2016 do not confuse with moment of inertia (which is the analogue of mass).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2016,
-            "number": 20,
-            "part": "c",
-            "page": 43,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q078",
-          "number": 78,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2016"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2016
-          ],
-          "questionHtml": "<p>Moment of inertia about a diameter of a ring is <span class=\"m\">I<sub>0</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>. Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter.</p>",
-          "questionPlain": "Moment of inertia about a diameter of a ring is I0 = MR2 2 . Name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter.",
-          "stepsHtml": [
-            "The tangent in the plane of the ring is parallel to a diameter and separated from it by a perpendicular distance equal to the radius <span class=\"m\">R</span>.",
-            "The theorem relating moments of inertia about two parallel axes (one through the centre of mass) is the <strong>parallel axes theorem</strong>."
-          ],
-          "finalAnswerHtml": "<p>Parallel axes theorem</p>",
-          "boardTip": "Check the wording: 'parallel to the diameter' signals the parallel axes theorem (not perpendicular axes theorem).",
-          "boardTipHtml": "Check the wording: 'parallel to the diameter' signals the parallel axes theorem (not perpendicular axes theorem).",
-          "figure": null,
-          "figures": [],
-          "searchText": "moment of inertia about a diameter of a ring is i0 = mr2 2 . name the theorem that helps to find the moment of inertia about a tangent parallel to the diameter. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2016 check the wording: 'parallel to the diameter' signals the parallel axes theorem (not perpendicular axes theorem).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2016,
-            "number": 21,
-            "part": "a",
-            "page": 43,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q079",
-          "number": 79,
+          "id": "ch09-q062",
+          "number": 62,
           "marks": "3",
           "marksLabel": "3 marks",
           "marksValue": 3,
           "examTags": [
-            "Improvement 2016"
+            "Improvement 2018"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t07"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
             }
           ],
           "topicYears": [
-            2016
+            2018
           ],
-          "questionHtml": "<p>Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring.</p>",
-          "questionPlain": "Draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring.",
+          "questionHtml": "<p>Find the speed of efflux using Bernoulli's principle.</p>",
+          "questionPlain": "Find the speed of efflux using Bernoulli's principle.",
           "stepsHtml": [
-            "Draw a circular ring of mass <span class=\"m\">M</span>, radius <span class=\"m\">R</span>, and centre <span class=\"m\">C</span>, showing a diameter axis (<span class=\"m\">I<sub><span class=\"mtext\">diameter</span></sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>) and a parallel tangent axis in the plane of the ring at perpendicular distance <span class=\"m\">d = R</span>.",
-            "By the parallel axes theorem, <span class=\"m\">I<sub><span class=\"mtext\">tangent</span></sub> = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>: <div class=\"eq\">I<sub><span class=\"mtext\">tangent</span></sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup>.</div>"
+            "Consider an open tank of large cross-sectional area <span class=\"m\">A<sub>2</sub></span> filled with liquid of density <span class=\"m\">ρ</span> up to height <span class=\"m\">y<sub>2</sub></span>, with a small orifice of area <span class=\"m\">A<sub>1</sub> ≪ A<sub>2</sub></span> at height <span class=\"m\">y<sub>1</sub></span> (depth <span class=\"m\">h = y<sub>2</sub> - y<sub>1</sub></span> below the free surface), as shown in the answer diagram.",
+            "By the equation of continuity, <span class=\"m\">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub></span>; since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>, the free surface falls negligibly slowly (<span class=\"m\">v<sub>2</sub> ≈ 0</span>). Both the free surface and the exiting jet are exposed to atmospheric pressure <span class=\"m\">P<sub>a</sub></span> (<span class=\"m\">P<sub>1</sub> = P<sub>2</sub> = P<sub>a</sub></span>).",
+            "Apply Bernoulli's theorem between point <span class=\"m\">1</span> (orifice) and point <span class=\"m\">2</span> (top surface): <span class=\"m\">P<sub>a</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ g y<sub>1</sub> = P<sub>a</sub> + 0 + ρ g y<sub>2</sub></span>.",
+            "Cancel <span class=\"m\">P<sub>a</sub></span> and <span class=\"m\">ρ</span>: <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>v<sub>1</sub><sup>2</sup> = g(y<sub>2</sub> - y<sub>1</sub>) = gh ⟹ v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub><span class=\"mtext\">tangent</span></sub> = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></div>",
-          "boardTip": "Draw the ring showing both the diameter through $C$ and the parallel tangent at distance $R$, then apply $I = I_{\\text{cm}} + MR^2$.",
-          "boardTipHtml": "Draw the ring showing both the diameter through <span class=\"m\">C</span> and the parallel tangent at distance <span class=\"m\">R</span>, then apply <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + MR<sup>2</sup></span>.",
+          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></div>",
+          "boardTip": "State both assumptions explicitly: $v_2 \\approx 0$ (since $A_2 \\gg A_1$) and $P_1 = P_2 = P_a$ (both open to the atmosphere).",
+          "boardTipHtml": "State both assumptions explicitly: <span class=\"m\">v<sub>2</sub> ≈ 0</span> (since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>) and <span class=\"m\">P<sub>1</sub> = P<sub>2</sub> = P<sub>a</sub></span> (both open to the atmosphere).",
           "figure": {
-            "src": "assets/figures/ch06-hspta-ring-tangent-ans.png",
-            "alt": "Circular ring of radius R and centre C showing a diameter axis and a parallel tangent axis in the plane of the ring.",
+            "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+            "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
             "caption": "Source: HSSLive (HSPTA Malappuram)",
             "placement": "answer"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-hspta-ring-tangent-ans.png",
-              "alt": "Circular ring of radius R and centre C showing a diameter axis and a parallel tangent axis in the plane of the ring.",
+              "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+              "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
               "caption": "Source: HSSLive (HSPTA Malappuram)",
               "placement": "answer"
             }
           ],
-          "searchText": "draw a diagram and find the moment of inertia about a tangent, parallel to the diameter of the ring. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2016 draw the ring showing both the diameter through c and the parallel tangent at distance r , then apply i = i cm + mr2 .",
+          "searchText": "find the speed of efflux using bernoulli's principle. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2018 state both assumptions explicitly: v2 ≈ 0 (since a2 ≫ a1 ) and p1 = p2 = pa (both open to the atmosphere).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2016,
-            "number": 21,
+            "year": 2018,
+            "number": 12,
             "part": "b",
-            "page": 43,
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q063",
+          "number": 63,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2018"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>State Torricelli's law.</p>",
+          "questionPlain": "State Torricelli's law.",
+          "stepsHtml": [
+            "Torricelli's law relates the efflux speed of a liquid emerging from a small hole in an open tank to the speed of free fall.",
+            "It states that the speed of efflux of a liquid from a small orifice at depth <span class=\"m\">h</span> below the free surface of an open tank is equal to the speed acquired by a body falling freely from rest through the vertical distance <span class=\"m\">h</span>: <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p><strong>Torricelli's law:</strong> The speed of efflux of a liquid through a small hole at depth <span class=\"m\">h</span> below the free surface in an open tank equals that of a freely falling body through height <span class=\"m\">h</span>, namely <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>.</p>",
+          "boardTip": "Include the comparison to a freely falling body through height $h$ and write $v = \\sqrt{2gh}$.",
+          "boardTipHtml": "Include the comparison to a freely falling body through height <span class=\"m\">h</span> and write <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "state torricelli's law. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2018 include the comparison to a freely falling body through height h and write v = √ 2gh .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2018,
+            "number": 12,
+            "part": "c",
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q064",
+          "number": 64,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2018"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>The terminal velocity of a copper ball of radius <span class=\"m\">2.0<span class=\"mtext\"> mm</span></span> falling through a tank of oil at <span class=\"m\">20<sup>°</sup><span class=\"mop\">C</span></span> is <span class=\"m\">6.5<span class=\"mtext\"> cm</span> <span class=\"mop\">s</span><sup>-1</sup></span>. Calculate the viscosity of the oil at <span class=\"m\">20<sup>°</sup><span class=\"mop\">C</span></span>. (Hints: Density of oil is <span class=\"m\">1.5 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, density of copper is <span class=\"m\">8.9 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>.) </p>",
+          "questionPlain": "The terminal velocity of a copper ball of radius 2.0 mm falling through a tank of oil at 20° C is 6.5 cm s -1 . Calculate the viscosity of the oil at 20° C . (Hints: Density of oil is 1.5 × 103 kg m -3 , density of copper is 8.9 × 103 kg m -3 .)",
+          "stepsHtml": [
+            "Convert given values to SI units: <span class=\"m\">a = 2.0<span class=\"mtext\"> mm</span> = 2.0 × 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">v = 6.5<span class=\"mtext\"> cm</span> <span class=\"mop\">s</span><sup>-1</sup> = 6.5 × 10<sup>-2</sup><span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, <span class=\"m\">σ = 1.5 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, <span class=\"m\">ρ = 8.9 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "From the terminal velocity relation <span class=\"m\">v = <span class=\"frac\"><span class=\"num\">2 a<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>, we get <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 a<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9 v</span></span></span>.",
+            "Substitute: <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 × (2.0 × 10<sup>-3</sup>)<sup>2</sup> × (8.9 - 1.5) × 10<sup>3</sup> × 9.8</span><span class=\"den\">9 × 6.5 × 10<sup>-2</sup></span></span> = <span class=\"frac\"><span class=\"num\">0.58016</span><span class=\"den\">0.585</span></span> ≈ 0.992<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span> ≈ 0.99<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">η ≈ 0.99<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span></span> (or <span class=\"m\">0.99<span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-1</sup> <span class=\"mop\">s</span><sup>-1</sup></span>).</p>",
+          "boardTip": "In the March 2018 key, 1 mark is for writing $v = \\frac{2}{9\\eta} a^2 (\\rho - \\sigma) g$ and 1 mark is for correct substitution and answer.",
+          "boardTipHtml": "In the March 2018 key, 1 mark is for writing <span class=\"m\">v = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">9η</span></span> a<sup>2</sup> (ρ - σ) g</span> and 1 mark is for correct substitution and answer.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the terminal velocity of a copper ball of radius 2.0 mm falling through a tank of oil at 20° c is 6.5 cm s -1 . calculate the viscosity of the oil at 20° c . (hints: density of oil is 1.5 × 103 kg m -3 , density of copper is 8.9 × 103 kg m -3 .) mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2018 in the march 2018 key, 1 mark is for writing v = 2 9η a2 (ρ - σ) g and 1 mark is for correct substitution and answer.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2018,
+            "number": 13,
+            "part": "",
+            "page": 62,
             "keyStatus": "key"
           }
         },
         {
-          "id": "ch06-q080",
+          "id": "ch09-q065",
+          "number": 65,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2018"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>Water rises up in a narrow tube in spite of gravity. This phenomenon is called ______.</p>",
+          "questionPlain": "Water rises up in a narrow tube in spite of gravity. This phenomenon is called ______.",
+          "stepsHtml": [
+            "When a thin glass tube is placed vertically in water, surface tension at the concave meniscus pulls the water column up against gravity.",
+            "This phenomenon is known as capillarity (or capillary rise)."
+          ],
+          "finalAnswerHtml": "<p>Capillarity (or capillary rise).</p>",
+          "boardTip": "Both <em>capillarity</em> and <em>capillary rise</em> are accepted in the March 2018 key.",
+          "boardTipHtml": "Both <em>capillarity</em> and <em>capillary rise</em> are accepted in the March 2018 key.",
+          "figure": null,
+          "figures": [],
+          "searchText": "water rises up in a narrow tube in spite of gravity. this phenomenon is called ______. mechanical properties of fluids angle of contact and capillary rise march 2018 both capillarity and capillary rise are accepted in the march 2018 key.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2018,
+            "number": 14,
+            "part": "a",
+            "page": 62,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q066",
+          "number": 66,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
+          "examTags": [
+            "March 2018"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>Derive an expression for the height of water in the tube in terms of the radius of the tube and surface tension of the liquid.</p>",
+          "questionPlain": "Derive an expression for the height of water in the tube in terms of the radius of the tube and surface tension of the liquid.",
+          "stepsHtml": [
+            "Consider a capillary tube of radius <span class=\"m\">a</span> dipped in water of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>. Let water rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r</span>, as shown in the figure.",
+            "From meniscus geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">r</span></span> ⟹ r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "The pressure <span class=\"m\">P<sub>0</sub></span> just below the concave meniscus is less than atmospheric pressure <span class=\"m\">P<sub>i</sub></span> just above it by <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "Equating hydrostatic pressure at the outside surface level (<span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>) yields <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span> (for pure water and glass, <span class=\"m\">θ ≈ 0<sup>°</sup> ⟹ h = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">aρ g</span></span></span>)."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span>   (<span class=\"mtext\">or </span> h = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">aρ g</span></span> <span class=\"mtext\"> for </span> θ ≈ 0<sup>°</sup>)</div>",
+          "boardTip": "Keep $\\cos\\theta$ in the general formula and optionally state $\\theta \\approx 0^\\circ \\implies h = \\frac{2S}{a\\rho g}$ for pure water in clean glass.",
+          "boardTipHtml": "Keep <span class=\"m\"><span class=\"mop\">cos</span>θ</span> in the general formula and optionally state <span class=\"m\">θ ≈ 0<sup>°</sup> ⟹ h = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">aρ g</span></span></span> for pure water in clean glass.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive an expression for the height of water in the tube in terms of the radius of the tube and surface tension of the liquid. mechanical properties of fluids angle of contact and capillary rise march 2018 keep cos θ in the general formula and optionally state θ ≈ 0° ⟹ h = 2s aρ g for pure water in clean glass.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2018,
+            "number": 14,
+            "part": "b",
+            "page": 62,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q067",
+          "number": 67,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2018"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>Water with detergent dissolved in it should have an angle of contact. (Small/large)</p>",
+          "questionPlain": "Water with detergent dissolved in it should have an angle of contact. (Small/large)",
+          "stepsHtml": [
+            "Detergents reduce the surface tension of water and improve its ability to wet fabric surfaces.",
+            "Better wetting corresponds to a <strong>small</strong> (acute) angle of contact."
+          ],
+          "finalAnswerHtml": "<p>Small</p>",
+          "boardTip": "Detergents $\\to$ better wetting $\\to$ small angle of contact; water-proofing agents $\\to$ non-wetting $\\to$ large angle of contact.",
+          "boardTipHtml": "Detergents <span class=\"m\">→</span> better wetting <span class=\"m\">→</span> small angle of contact; water-proofing agents <span class=\"m\">→</span> non-wetting <span class=\"m\">→</span> large angle of contact.",
+          "figure": null,
+          "figures": [],
+          "searchText": "water with detergent dissolved in it should have an angle of contact. (small/large) mechanical properties of fluids angle of contact and capillary rise march 2018 detergents → better wetting → small angle of contact; water-proofing agents → non-wetting → large angle of contact.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2018,
+            "number": 14,
+            "part": "c",
+            "page": 62,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q068",
+          "number": 68,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2018"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>A device used to lift automobiles is shown in the figure. Write the name of the device.</p>",
+          "questionPlain": "A device used to lift automobiles is shown in the figure. Write the name of the device.",
+          "stepsHtml": [
+            "The diagram shows two connected liquid-filled cylinders of unequal areas <span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span> with a small force <span class=\"m\">F<sub>1</sub></span> lifting a car with a large force <span class=\"m\">F<sub>2</sub></span>.",
+            "This device, working on Pascal's law, is a <strong>hydraulic lift</strong>."
+          ],
+          "finalAnswerHtml": "<p>Hydraulic lift.</p>",
+          "boardTip": "Answer directly: <em>Hydraulic lift</em>.",
+          "boardTipHtml": "Answer directly: <em>Hydraulic lift</em>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2018-q15-hydraulic-car.png",
+            "alt": "Hydraulic lift with piston areas A1 and A2, downward force F1 on left piston, and upward force F2 lifting a car.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2018-q15-hydraulic-car.png",
+              "alt": "Hydraulic lift with piston areas A1 and A2, downward force F1 on left piston, and upward force F2 lifting a car.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "a device used to lift automobiles is shown in the figure. write the name of the device. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2018 answer directly: hydraulic lift .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2018,
+            "number": 15,
+            "part": "a",
+            "page": 62,
+            "keyStatus": "key"
+          }
+        },
+        {
+          "id": "ch09-q069",
+          "number": 69,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2018"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2018
+          ],
+          "questionHtml": "<p>In the situation shown in the figure, mass of the car is <span class=\"m\">3000<span class=\"mtext\"> kg</span></span> and area of the piston carrying it is <span class=\"m\">425<span class=\"mtext\"> cm</span><sup>2</sup></span>. What pressure is to be applied to the smaller piston?</p>",
+          "questionPlain": "In the situation shown in the figure, mass of the car is 3000 kg and area of the piston carrying it is 425 cm 2 . What pressure is to be applied to the smaller piston?",
+          "stepsHtml": [
+            "Given: <span class=\"m\">m = 3000<span class=\"mtext\"> kg</span></span>, <span class=\"m\">A<sub>2</sub> = 425<span class=\"mtext\"> cm</span><sup>2</sup> = 425 × 10<sup>-4</sup><span class=\"mtext\"> m</span><sup>2</sup> = 4.25 × 10<sup>-2</sup><span class=\"mtext\"> m</span><sup>2</sup></span>, <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "Force needed on the large piston to support the car: <span class=\"m\">F<sub>2</sub> = mg = 3000 × 9.8 = 2.94 × 10<sup>4</sup><span class=\"mtext\"> N</span></span>.",
+            "By Pascal's law, the pressure on the smaller piston equals the pressure on the larger piston: <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> = <span class=\"frac\"><span class=\"num\">2.94 × 10<sup>4</sup></span><span class=\"den\">4.25 × 10<sup>-2</sup></span></span> ≈ 6.918 × 10<sup>5</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup> ≈ 6.92 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">P ≈ 6.92 × 10<sup>5</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span> (<span class=\"m\">6.92 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span>).</p>",
+          "boardTip": "Convert $425\\text{ cm}^2 = 425 \\times 10^{-4}\\text{ m}^2$ carefully (Note: the handwritten March 2018 key wrote $691 \\times 10^5$ missing the decimal point; the exact value is $6.92 \\times 10^5\\text{ N}\\,\\mathrm{m}^{-2}$).",
+          "boardTipHtml": "Convert <span class=\"m\">425<span class=\"mtext\"> cm</span><sup>2</sup> = 425 × 10<sup>-4</sup><span class=\"mtext\"> m</span><sup>2</sup></span> carefully (Note: the handwritten March 2018 key wrote <span class=\"m\">691 × 10<sup>5</sup></span> missing the decimal point; the exact value is <span class=\"m\">6.92 × 10<sup>5</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span>).",
+          "figure": {
+            "src": "assets/figures/ch09-march2018-q15-hydraulic-car.png",
+            "alt": "Hydraulic lift with piston areas A1 and A2, downward force F1 on left piston, and upward force F2 lifting a car.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2018-q15-hydraulic-car.png",
+              "alt": "Hydraulic lift with piston areas A1 and A2, downward force F1 on left piston, and upward force F2 lifting a car.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "in the situation shown in the figure, mass of the car is 3000 kg and area of the piston carrying it is 425 cm 2 . what pressure is to be applied to the smaller piston? mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2018 convert 425 cm 2 = 425 × 10-4 m 2 carefully (note: the handwritten march 2018 key wrote 691 × 105 missing the decimal point; the exact value is 6.92 × 105 n m -2 ).",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2018,
+            "number": 15,
+            "part": "b",
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q070",
+          "number": 70,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2017"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Bernoulli's principle has a large number of useful applications in our day-to-day life. State Bernoulli's principle.</p>",
+          "questionPlain": "Bernoulli's principle has a large number of useful applications in our day-to-day life. State Bernoulli's principle.",
+          "stepsHtml": [
+            "Bernoulli's principle governs steady streamline flow of an ideal (non-viscous, incompressible) fluid.",
+            "It states that along a streamline, the sum of pressure, kinetic energy per unit volume, and gravitational potential energy per unit volume remains constant: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<p>Along a streamline in steady flow of a non-viscous, incompressible fluid:</p><div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "State the three energy terms per unit volume and specify <em>along a streamline</em>.",
+          "boardTipHtml": "State the three energy terms per unit volume and specify <em>along a streamline</em>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "bernoulli's principle has a large number of useful applications in our day-to-day life. state bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2017 state the three energy terms per unit volume and specify along a streamline .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2017,
+            "number": 16,
+            "part": "a",
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q071",
+          "number": 71,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2017"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Explain with mathematical derivation how the venturimeter is helpful to measure the flow speed of a liquid.</p>",
+          "questionPlain": "Explain with mathematical derivation how the venturimeter is helpful to measure the flow speed of a liquid.",
+          "stepsHtml": [
+            "A venturimeter consists of a horizontal tube with a broad inlet of cross-sectional area <span class=\"m\">A</span> (fluid speed <span class=\"m\">v<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>) tapering to a narrow throat of area <span class=\"m\">a</span> (speed <span class=\"m\">v<sub>2</sub></span>, pressure <span class=\"m\">P<sub>2</sub></span>), with a U-tube manometer (density <span class=\"m\">ρ<sub>m</sub></span>) measuring the pressure drop <span class=\"m\">P<sub>1</sub> - P<sub>2</sub> = hρ<sub>m</sub> g</span> (or <span class=\"m\">hρ g</span> if vertical open standpipes of the flowing liquid are used).",
+            "By the equation of continuity, <span class=\"m\">A v<sub>1</sub> = a v<sub>2</sub> ⟹ v<sub>2</sub> = (<span class=\"frac\"><span class=\"num\">A</span><span class=\"den\">a</span></span>) v<sub>1</sub></span>.",
+            "Applying Bernoulli's principle to the horizontal axis: <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> ⟹ P<sub>1</sub> - P<sub>2</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ (v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> [(<span class=\"frac\"><span class=\"num\">A</span><span class=\"den\">a</span></span>)<sup>2</sup> - 1]</span>.",
+            "Substituting <span class=\"m\">P<sub>1</sub> - P<sub>2</sub> = ρ<sub>m</sub> g h</span> gives the flow speed at the wide section: <span class=\"m\">v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">2 ρ<sub>m</sub> g h</span><span class=\"den\">ρ [(A/a)<sup>2</sup> - 1]</span></span></span></span></span> (and volume flow rate <span class=\"m\">Q = A v<sub>1</sub></span>)."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">2 ρ<sub>m</sub> g h</span><span class=\"den\">ρ [(<span class=\"frac\"><span class=\"num\">A</span><span class=\"den\">a</span></span>)<sup>2</sup> - 1]</span></span></span></span></div>",
+          "boardTip": "Combine continuity $v_2 = \\frac{A}{a} v_1$ with horizontal Bernoulli $P_1 - P_2 = \\frac{1}{2}\\rho (v_2^2 - v_1^2)$ before substituting the manometer pressure difference $\\rho_m g h$.",
+          "boardTipHtml": "Combine continuity <span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A</span><span class=\"den\">a</span></span> v<sub>1</sub></span> with horizontal Bernoulli <span class=\"m\">P<sub>1</sub> - P<sub>2</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ (v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>)</span> before substituting the manometer pressure difference <span class=\"m\">ρ<sub>m</sub> g h</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "explain with mathematical derivation how the venturimeter is helpful to measure the flow speed of a liquid. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2017 combine continuity v2 = a a v1 with horizontal bernoulli p1 - p2 = 1 2 ρ (v22 - v12) before substituting the manometer pressure difference ρm g h .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2017,
+            "number": 16,
+            "part": "b",
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q072",
+          "number": 72,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2017"
+          ],
+          "topicIds": [
+            "ch09-t03"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Hairs of a paint brush do not cling together when dipped in water, but form a fine tip when taken out of it. The formation of the fine tip is due to the surface tension. What do you mean by surface tension?</p>",
+          "questionPlain": "Hairs of a paint brush do not cling together when dipped in water, but form a fine tip when taken out of it. The formation of the fine tip is due to the surface tension. What do you mean by surface tension?",
+          "stepsHtml": [
+            "Surface tension (<span class=\"m\">S</span>) is the property of a liquid at rest by virtue of which its free surface behaves like a stretched elastic membrane and tends to contract to the minimum possible surface area.",
+            "Quantitatively, surface tension is defined as the force acting per unit length perpendicular to an imaginary line drawn on the liquid surface (<span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">l</span></span></span>), or equivalently as the surface energy per unit area (<span class=\"m\">S = <span class=\"frac\"><span class=\"num\">Δ E</span><span class=\"den\">Δ A</span></span></span>). Its SI unit is <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span> (or <span class=\"m\"><span class=\"mop\">J</span> <span class=\"mop\">m</span><sup>-2</sup></span>)."
+          ],
+          "finalAnswerHtml": "<p><strong>Surface tension</strong> is the force per unit length acting perpendicularly on an imaginary line drawn in the free surface of a liquid (<span class=\"m\">S = F/l</span>, SI unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>), numerically equal to surface energy per unit area.</p>",
+          "boardTip": "Give the force-per-unit-length definition, formula $S = F/l$, and SI unit $\\mathrm{N}\\,\\mathrm{m}^{-1}$.",
+          "boardTipHtml": "Give the force-per-unit-length definition, formula <span class=\"m\">S = F/l</span>, and SI unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "hairs of a paint brush do not cling together when dipped in water, but form a fine tip when taken out of it. the formation of the fine tip is due to the surface tension. what do you mean by surface tension? mechanical properties of fluids surface tension and excess pressure in drops improvement 2017 give the force-per-unit-length definition, formula s = f/l , and si unit n m -1 .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2017,
+            "number": 17,
+            "part": "a",
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q073",
+          "number": 73,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2017"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Derive an expression for the capillary rise.</p>",
+          "questionPlain": "Derive an expression for the capillary rise.",
+          "stepsHtml": [
+            "Consider a capillary tube of radius <span class=\"m\">a</span> dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>. Let the liquid rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r</span>.",
+            "From meniscus geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\">r</span></span> ⟹ r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "Pressure just below the meniscus is <span class=\"m\">P<sub>0</sub> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, while at the outside liquid level <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>.",
+            "Equating gives <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Remember to draw the meniscus and show $r = a/\\cos\\theta$.",
+          "boardTipHtml": "Remember to draw the meniscus and show <span class=\"m\">r = a/<span class=\"mop\">cos</span>θ</span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive an expression for the capillary rise. mechanical properties of fluids angle of contact and capillary rise improvement 2017 remember to draw the meniscus and show r = a/ cos θ .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2017,
+            "number": 17,
+            "part": "b",
+            "page": 62,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q074",
+          "number": 74,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "Improvement 2017"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Portion <span class=\"m\">P</span> of a horizontal tube has uniform area of cross-section <span class=\"m\">A</span> and that of portion <span class=\"m\">Q</span> is <span class=\"m\">a</span>. Both portions have similar vertical capillaries fitted to them. A liquid of density <span class=\"m\">ρ</span> flows through <span class=\"m\">P</span> with the velocity <span class=\"m\">3<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> and through <span class=\"m\">Q</span> with <span class=\"m\">7<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>. Find the difference in levels of two vertical capillaries.</p>",
+          "questionPlain": "Portion P of a horizontal tube has uniform area of cross-section A and that of portion Q is a . Both portions have similar vertical capillaries fitted to them. A liquid of density ρ flows through P with the velocity 3 m s -1 and through Q with 7 m s -1 . Find the difference in levels of two vertical capillaries.",
+          "stepsHtml": [
+            "Given: <span class=\"m\">v<sub>P</sub> = 3<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, <span class=\"m\">v<sub>Q</sub> = 7<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, and the tube is horizontal (<span class=\"m\">h<sub>P</sub> = h<sub>Q</sub></span>).",
+            "Apply Bernoulli's theorem between sections <span class=\"m\">P</span> and <span class=\"m\">Q</span>: <span class=\"m\">P<sub>P</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>P</sub><sup>2</sup> = P<sub>Q</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>Q</sub><sup>2</sup></span>, so <span class=\"m\">P<sub>P</sub> - P<sub>Q</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ (v<sub>Q</sub><sup>2</sup> - v<sub>P</sub><sup>2</sup>)</span>.",
+            "The pressure difference equals the hydrostatic head <span class=\"m\">ρ g Δ h</span> between the two vertical capillaries: <span class=\"m\">ρ g Δ h = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ (7<sup>2</sup> - 3<sup>2</sup>) = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ (49 - 9) = 20ρ</span>.",
+            "Cancel <span class=\"m\">ρ</span> and solve: <span class=\"m\">Δ h = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">g</span></span></span>. Taking <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span> gives <span class=\"m\">Δ h = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">9.8</span></span> ≈ 2.04<span class=\"mtext\"> m</span></span> (or <span class=\"m\">Δ h = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">10</span></span> = 2<span class=\"mtext\"> m</span></span> for <span class=\"m\">g = 10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>)."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">Δ h = <span class=\"frac\"><span class=\"num\">20</span><span class=\"den\">g</span></span> ≈ 2.04<span class=\"mtext\"> m</span></span> (for <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>; or <span class=\"m\">2<span class=\"mtext\"> m</span></span> for <span class=\"m\">g = 10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>).</p>",
+          "boardTip": "Density $\\rho$ cancels out when equating $\\rho g \\Delta h = \\frac{1}{2}\\rho(v_Q^2 - v_P^2)$; note that the column in $P$ stands higher than in $Q$.",
+          "boardTipHtml": "Density <span class=\"m\">ρ</span> cancels out when equating <span class=\"m\">ρ g Δ h = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ(v<sub>Q</sub><sup>2</sup> - v<sub>P</sub><sup>2</sup>)</span>; note that the column in <span class=\"m\">P</span> stands higher than in <span class=\"m\">Q</span>.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2017-q18-tube-pq.png",
+            "alt": "Horizontal tube with wide section P and narrow section Q, each fitted with vertical capillary standpipes showing higher column in P.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2017-q18-tube-pq.png",
+              "alt": "Horizontal tube with wide section P and narrow section Q, each fitted with vertical capillary standpipes showing higher column in P.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "portion p of a horizontal tube has uniform area of cross-section a and that of portion q is a . both portions have similar vertical capillaries fitted to them. a liquid of density ρ flows through p with the velocity 3 m s -1 and through q with 7 m s -1 . find the difference in levels of two vertical capillaries. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2017 density ρ cancels out when equating ρ g δ h = 1 2 ρ(vq2 - vp2) ; note that the column in p stands higher than in q .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2017,
+            "number": 18,
+            "part": "",
+            "page": 63,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q075",
+          "number": 75,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2017"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Draw the schematic diagram of a hydraulic lift. Give its working principle.</p>",
+          "questionPlain": "Draw the schematic diagram of a hydraulic lift. Give its working principle.",
+          "stepsHtml": [
+            "<strong>Working principle:</strong> A hydraulic lift works on <strong>Pascal's law</strong>—any external pressure applied to an enclosed incompressible fluid in equilibrium is transmitted equally and undiminished in all directions.",
+            "With two connected cylinders of areas <span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span> (<span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>), applying a small force <span class=\"m\">F<sub>1</sub></span> on the small piston transmits pressure <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span> to the large piston, producing a magnified upward force <span class=\"m\">F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span> (as labelled in the diagram)."
+          ],
+          "finalAnswerHtml": "<p>Working principle: <strong>Pascal's law</strong> (<span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> ⟹ F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>), illustrated by the two-cylinder schematic.</p>",
+          "boardTip": "Label $A_1, F_1$ on the narrow piston and $A_2, F_2$ on the wide load-bearing piston.",
+          "boardTipHtml": "Label <span class=\"m\">A<sub>1</sub>, F<sub>1</sub></span> on the narrow piston and <span class=\"m\">A<sub>2</sub>, F<sub>2</sub></span> on the wide load-bearing piston.",
+          "figure": {
+            "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+            "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+              "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "draw the schematic diagram of a hydraulic lift. give its working principle. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2017 label a1, f1 on the narrow piston and a2, f2 on the wide load-bearing piston.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2017,
+            "number": 19,
+            "part": "",
+            "page": 63,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q076",
+          "number": 76,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2017"
+          ],
+          "topicIds": [
+            "ch09-t06"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>A region of streamline flow of an incompressible fluid is shown in the figure. By considering mass conservation in the fluid flow, arrive at the 'equation of continuity'.</p>",
+          "questionPlain": "A region of streamline flow of an incompressible fluid is shown in the figure. By considering mass conservation in the fluid flow, arrive at the 'equation of continuity'.",
+          "stepsHtml": [
+            "Consider steady streamline flow of an incompressible fluid of density <span class=\"m\">ρ</span> through a streamtube passing through cross-sections <span class=\"m\">P</span>, <span class=\"m\">R</span>, and <span class=\"m\">Q</span> of areas <span class=\"m\">A<sub>P</sub>, A<sub>R</sub>, A<sub>Q</sub></span> with flow speeds <span class=\"m\">v<sub>P</sub>, v<sub>R</sub>, v<sub>Q</sub></span>.",
+            "In a small time interval <span class=\"m\">Δ t</span>, the fluid travels a distance <span class=\"m\">v<sub>P</sub> Δ t</span> across <span class=\"m\">P</span>, so the volume and mass of fluid entering at <span class=\"m\">P</span> are <span class=\"m\">Δ V<sub>P</sub> = A<sub>P</sub> v<sub>P</sub> Δ t</span> and <span class=\"m\">Δ m<sub>P</sub> = ρ A<sub>P</sub> v<sub>P</sub> Δ t</span>.",
+            "Similarly, the masses crossing sections <span class=\"m\">R</span> and <span class=\"m\">Q</span> in the same time <span class=\"m\">Δ t</span> are <span class=\"m\">Δ m<sub>R</sub> = ρ A<sub>R</sub> v<sub>R</sub> Δ t</span> and <span class=\"m\">Δ m<sub>Q</sub> = ρ A<sub>Q</sub> v<sub>Q</sub> Δ t</span>.",
+            "By conservation of mass (no fluid enters or leaves through the walls of the streamtube, and <span class=\"m\">ρ</span> is constant for an incompressible fluid), <span class=\"m\">Δ m<sub>P</sub> = Δ m<sub>R</sub> = Δ m<sub>Q</sub> ⟹ A<sub>P</sub> v<sub>P</sub> = A<sub>R</sub> v<sub>R</sub> = A<sub>Q</sub> v<sub>Q</sub></span>, i.e., <span class=\"m\">Av = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub>   <span class=\"mtext\">or</span>   Av = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "State explicitly why mass entering equals mass leaving: streamlines do not cross, so no fluid crosses the lateral surface of the streamtube.",
+          "boardTipHtml": "State explicitly why mass entering equals mass leaving: streamlines do not cross, so no fluid crosses the lateral surface of the streamtube.",
+          "figure": {
+            "src": "assets/figures/ch09-march2017-q20-continuity.png",
+            "alt": "Converging-diverging streamtube showing cross-sections P, R (narrowest), and Q.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2017-q20-continuity.png",
+              "alt": "Converging-diverging streamtube showing cross-sections P, R (narrowest), and Q.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "a region of streamline flow of an incompressible fluid is shown in the figure. by considering mass conservation in the fluid flow, arrive at the 'equation of continuity'. mechanical properties of fluids streamline flow and equation of continuity march 2017 state explicitly why mass entering equals mass leaving: streamlines do not cross, so no fluid crosses the lateral surface of the streamtube.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2017,
+            "number": 20,
+            "part": "a",
+            "page": 63,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q077",
+          "number": 77,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2017"
+          ],
+          "topicIds": [
+            "ch09-t06"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>The onset of turbulence in a fluid is determined by 'Reynolds number', given as ______</p><ul><li>(i) <span class=\"m\"><span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">2η</span></span> = R<sub>e</sub></span></li><li>(ii) <span class=\"m\"><span class=\"frac\"><span class=\"num\">2ρ v d</span><span class=\"den\">η</span></span> = R<sub>e</sub></span></li><li>(iii) <span class=\"m\"><span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span> = R<sub>e</sub></span></li><li>(iv) <span class=\"m\"><span class=\"frac\"><span class=\"num\">ρ v m</span><span class=\"den\">d</span></span> = R<sub>e</sub></span></li></ul>",
+          "questionPlain": "The onset of turbulence in a fluid is determined by 'Reynolds number', given as ______ (i) ρ v d 2η = Re (ii) 2ρ v d η = Re (iii) ρ v d η = Re (iv) ρ v m d = Re",
+          "stepsHtml": [
+            "The Reynolds number <span class=\"m\">R<sub>e</sub></span> is a dimensionless ratio of inertial force to viscous force for fluid of density <span class=\"m\">ρ</span> and viscosity <span class=\"m\">η</span> flowing at speed <span class=\"m\">v</span> in a pipe of diameter <span class=\"m\">d</span>.",
+            "Checking dimensions: <span class=\"m\">[<span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span>] = <span class=\"frac\"><span class=\"num\">[ML<sup>-3</sup>][LT<sup>-1</sup>][L]</span><span class=\"den\">[ML<sup>-1</sup>T<sup>-1</sup>]</span></span> = [M<sup>0</sup> L<sup>0</sup> T<sup>0</sup>]</span>, so <span class=\"m\">R<sub>e</sub> = <span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p>(iii) <span class=\"m\"><span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span> = R<sub>e</sub></span></p>",
+          "boardTip": "Verify dimensions if unsure: $\\frac{\\rho v d}{\\eta}$ is dimensionless and has no numerical factor $2$.",
+          "boardTipHtml": "Verify dimensions if unsure: <span class=\"m\"><span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span></span> is dimensionless and has no numerical factor <span class=\"m\">2</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the onset of turbulence in a fluid is determined by 'reynolds number', given as ______ (i) ρ v d 2η = re (ii) 2ρ v d η = re (iii) ρ v d η = re (iv) ρ v m d = re mechanical properties of fluids streamline flow and equation of continuity march 2017 verify dimensions if unsure: ρ v d η is dimensionless and has no numerical factor 2 .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2017,
+            "number": 20,
+            "part": "b",
+            "page": 63,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q078",
+          "number": 78,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2017"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>Schematic diagram of capillary rise in a narrow tube is shown in the figure. Arrive at an expression for capillary height '<span class=\"m\">h</span>' in terms of the surface tension of the liquid.</p>",
+          "questionPlain": "Schematic diagram of capillary rise in a narrow tube is shown in the figure. Arrive at an expression for capillary height ' h ' in terms of the surface tension of the liquid.",
+          "stepsHtml": [
+            "Let a capillary tube of radius <span class=\"m\">a</span> be dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>, rising to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">R = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "At point <span class=\"m\">A</span> on the outside free surface, the pressure is atmospheric pressure <span class=\"m\">P<sub>a</sub></span>. Just above the meniscus inside the tube, the pressure is also <span class=\"m\">P<sub>a</sub></span>.",
+            "Just below the concave meniscus, the pressure is <span class=\"m\">P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "At point <span class=\"m\">B</span> inside the tube at the same horizontal level as <span class=\"m\">A</span> (depth <span class=\"m\">h</span> below the meniscus), hydrostatic equilibrium requires <span class=\"m\">P<sub>A</sub> = P<sub>B</sub></span>, so <span class=\"m\">P<sub>a</sub> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> + hρ g ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Use points $A$ and $B$ and symbol $P_a$ directly as marked in the question figure.",
+          "boardTipHtml": "Use points <span class=\"m\">A</span> and <span class=\"m\">B</span> and symbol <span class=\"m\">P<sub>a</sub></span> directly as marked in the question figure.",
+          "figure": {
+            "src": "assets/figures/ch09-march2017-q21-capillary.png",
+            "alt": "Capillary tube dipped in liquid showing capillary rise h and pressure Pa above the meniscus.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2017-q21-capillary.png",
+              "alt": "Capillary tube dipped in liquid showing capillary rise h and pressure Pa above the meniscus.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "schematic diagram of capillary rise in a narrow tube is shown in the figure. arrive at an expression for capillary height ' h ' in terms of the surface tension of the liquid. mechanical properties of fluids angle of contact and capillary rise march 2017 use points a and b and symbol pa directly as marked in the question figure.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2017,
+            "number": 21,
+            "part": "a",
+            "page": 63,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q079",
+          "number": 79,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2017"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2017
+          ],
+          "questionHtml": "<p>On the surface of the moon, the liquid in a capillary tube will rise to the ______</p><ul><li>(i) same height as on earth</li><li>(ii) less height as on earth</li><li>(iii) more height than that on earth</li><li>(iv) infinite height</li></ul>",
+          "questionPlain": "On the surface of the moon, the liquid in a capillary tube will rise to the ______ (i) same height as on earth (ii) less height as on earth (iii) more height than that on earth (iv) infinite height",
+          "stepsHtml": [
+            "Capillary rise is given by <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>, so for the same liquid and tube, <span class=\"m\">h ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">g</span></span></span>.",
+            "On the surface of the Moon, acceleration due to gravity is about one-sixth of that on Earth (<span class=\"m\">g<sub><span class=\"mtext\">moon</span></sub> ≈ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">6</span></span>g<sub><span class=\"mtext\">earth</span></sub> &gt; 0</span>), so <span class=\"m\">h<sub><span class=\"mtext\">moon</span></sub> ≈ 6 h<sub><span class=\"mtext\">earth</span></sub></span>—it rises to a <strong>more height than that on earth</strong> (infinite rise occurs only in zero-gravity free fall, not on the Moon's surface)."
+          ],
+          "finalAnswerHtml": "<p>(iii) more height than that on earth</p>",
+          "boardTip": "Do not confuse the Moon's surface ($g \\approx g_E / 6 \\neq 0$) with an orbiting satellite in free fall ($g_{\\text{eff}} = 0$).",
+          "boardTipHtml": "Do not confuse the Moon's surface (<span class=\"m\">g ≈ g<sub>E</sub> / 6 ≠ 0</span>) with an orbiting satellite in free fall (<span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = 0</span>).",
+          "figure": null,
+          "figures": [],
+          "searchText": "on the surface of the moon, the liquid in a capillary tube will rise to the ______ (i) same height as on earth (ii) less height as on earth (iii) more height than that on earth (iv) infinite height mechanical properties of fluids angle of contact and capillary rise march 2017 do not confuse the moon's surface ( g ≈ ge / 6 ≠ 0 ) with an orbiting satellite in free fall ( g eff = 0 ).",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2017,
+            "number": 21,
+            "part": "b",
+            "page": 63,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q080",
           "number": 80,
           "marks": "1",
           "marksLabel": "1 mark",
@@ -3850,267 +4150,497 @@ window.PYQLAB_DATA = {
             "Improvement 2016"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t06"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
             }
           ],
           "topicYears": [
             2016
           ],
-          "questionHtml": "<p>The rotational analogue of mass is ....................</p>",
-          "questionPlain": "The rotational analogue of mass is ....................",
+          "questionHtml": "<p>Consider the flow of a liquid through a pipe of varying cross section. Write the equation of continuity of flow.</p>",
+          "questionPlain": "Consider the flow of a liquid through a pipe of varying cross section. Write the equation of continuity of flow.",
           "stepsHtml": [
-            "In rotational motion, moment of inertia <span class=\"m\">I</span> measures rotational inertia just as mass <span class=\"m\">m</span> measures translational inertia.",
-            "Hence the rotational analogue of mass is moment of inertia."
+            "For steady streamline flow of an incompressible liquid through a pipe of varying cross-sectional area, the volume of liquid passing every cross-section per second is constant.",
+            "Thus, <span class=\"m\">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub></span> (or <span class=\"m\">Av = <span class=\"mtext\">constant</span></span>), where <span class=\"m\">A</span> is the cross-sectional area and <span class=\"m\">v</span> is the flow speed."
           ],
-          "finalAnswerHtml": "<p>Moment of inertia</p>",
-          "boardTip": "Mass $\\leftrightarrow$ moment of inertia; force $\\leftrightarrow$ torque.",
-          "boardTipHtml": "Mass <span class=\"m\">↔</span> moment of inertia; force <span class=\"m\">↔</span> torque.",
+          "finalAnswerHtml": "<div class=\"eq\">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub>   <span class=\"mtext\">or</span>   Av = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "State what $A$ and $v$ represent and note that the relation expresses conservation of mass for an incompressible fluid.",
+          "boardTipHtml": "State what <span class=\"m\">A</span> and <span class=\"m\">v</span> represent and note that the relation expresses conservation of mass for an incompressible fluid.",
           "figure": null,
           "figures": [],
-          "searchText": "the rotational analogue of mass is .................... system of particles and rotational motion moment of inertia and radius of gyration improvement 2016 mass ↔ moment of inertia; force ↔ torque.",
+          "searchText": "consider the flow of a liquid through a pipe of varying cross section. write the equation of continuity of flow. mechanical properties of fluids streamline flow and equation of continuity improvement 2016 state what a and v represent and note that the relation expresses conservation of mass for an incompressible fluid.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2016,
-            "number": 21,
-            "part": "c",
-            "page": 43,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q081",
-          "number": 81,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2016"
-          ],
-          "topicIds": [
-            "ch06-t03"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
-            }
-          ],
-          "topicYears": [
-            2016
-          ],
-          "questionHtml": "<p>The rotational analogue of force is moment of force, also called torque. The turning effect of force is maximum when the angle between <span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">F</span></span> is ............</p>",
-          "questionPlain": "The rotational analogue of force is moment of force, also called torque. The turning effect of force is maximum when the angle between r and F is ............",
-          "stepsHtml": [
-            "The magnitude of torque is <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span>, where <span class=\"m\">θ</span> is the angle between <span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">F</span></span>.",
-            "Since <span class=\"m\"><span class=\"mop\">sin</span>θ</span> takes its maximum value <span class=\"m\">1</span> at <span class=\"m\">θ = 90<sup>°</sup></span> (<span class=\"m\"><span class=\"frac\"><span class=\"num\">π</span><span class=\"den\">2</span></span>&nbsp;<span class=\"mop\">rad</span></span>), the turning effect is maximum at <span class=\"m\">90<sup>°</sup></span>."
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">90<sup>°</sup></span> (or <span class=\"m\"><span class=\"frac\"><span class=\"num\">π</span><span class=\"den\">2</span></span>&nbsp;<span class=\"mop\">rad</span></span>)</p>",
-          "boardTip": "From $\\tau = rF\\sin\\theta$, $\\tau_{\\max} = rF$ occurs when $\\sin\\theta = 1$, i.e., $\\theta = 90^\\circ$.",
-          "boardTipHtml": "From <span class=\"m\">τ = rF<span class=\"mop\">sin</span>θ</span>, <span class=\"m\">τ<sub><span class=\"mop\">max</span></sub> = rF</span> occurs when <span class=\"m\"><span class=\"mop\">sin</span>θ = 1</span>, i.e., <span class=\"m\">θ = 90<sup>°</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the rotational analogue of force is moment of force, also called torque. the turning effect of force is maximum when the angle between r and f is ............ system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2016 from τ = rf sin θ , τ max = rf occurs when sin θ = 1 , i.e., θ = 90° .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
             "year": 2016,
             "number": 22,
             "part": "a",
-            "page": 43,
-            "keyStatus": "key"
+            "page": 64,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q082",
-          "number": 82,
-          "marks": "3",
-          "marksLabel": "3 marks",
-          "marksValue": 3,
+          "id": "ch09-q081",
+          "number": 81,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
           "examTags": [
-            "March 2016"
+            "Improvement 2016"
           ],
           "topicIds": [
-            "ch06-t05"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
             2016
           ],
-          "questionHtml": "<p>A wheel starting from rest acquires an angular velocity of <span class=\"m\">10&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span> in two seconds. The moment of inertia of the wheel is <span class=\"m\">0.4&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>. Calculate the torque acting on it.</p>",
-          "questionPlain": "A wheel starting from rest acquires an angular velocity of 10 rad\\,s -1 in two seconds. The moment of inertia of the wheel is 0.4 kg\\,m 2 . Calculate the torque acting on it.",
+          "questionHtml": "<p>Draw a figure and derive Bernoulli's equation.</p>",
+          "questionPlain": "Draw a figure and derive Bernoulli's equation.",
           "stepsHtml": [
-            "Given: initial angular velocity <span class=\"m\">ω<sub>0</sub> = 0</span>, final angular velocity <span class=\"m\">ω = 10&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span>, time <span class=\"m\">t = 2&nbsp;<span class=\"mop\">s</span></span>, moment of inertia <span class=\"m\">I = 0.4&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>.",
-            "Angular acceleration: <div class=\"eq\">α = <span class=\"frac\"><span class=\"num\">ω - ω<sub>0</sub></span><span class=\"den\">t</span></span> = <span class=\"frac\"><span class=\"num\">10 - 0</span><span class=\"den\">2</span></span> = 5&nbsp;<span class=\"mop\">rad\\,s</span><sup>-2</sup>.</div>",
-            "Torque acting on the wheel: <div class=\"eq\">τ = Iα = 0.4 × 5 = 2&nbsp;<span class=\"mop\">N\\,m</span>.</div>"
+            "Consider steady streamline flow of an ideal (non-viscous, incompressible) fluid of density <span class=\"m\">ρ</span> through a pipe of varying cross-section from lower region <span class=\"m\">A</span> (area <span class=\"m\">a<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, speed <span class=\"m\">v<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) to upper region <span class=\"m\">B</span> (<span class=\"m\">a<sub>2</sub>, P<sub>2</sub>, v<sub>2</sub>, h<sub>2</sub></span>), as shown in the figure.",
+            "In time <span class=\"m\">Δ t</span>, fluid of equal volume <span class=\"m\">Δ V = a<sub>1</sub> v<sub>1</sub> Δ t = a<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span> enters at <span class=\"m\">A</span> and exits at <span class=\"m\">B</span>.",
+            "Net work done by pressure forces on this fluid volume is <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V</span>.",
+            "By the work–energy theorem, <span class=\"m\">(P<sub>1</sub> - P<sub>2</sub>)Δ V = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span>. Dividing by <span class=\"m\">Δ V</span> yields <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">τ = 2&nbsp;<span class=\"mop\">N\\,m</span></div>",
-          "boardTip": "The SI unit of torque is $\\mathrm{N\\,m}$ (not joule $\\mathrm{J}$, even though dimensions match work/energy).",
-          "boardTipHtml": "The SI unit of torque is <span class=\"m\"><span class=\"mop\">N\\,m</span></span> (not joule <span class=\"m\"><span class=\"mop\">J</span></span>, even though dimensions match work/energy).",
-          "figure": null,
-          "figures": [],
-          "searchText": "a wheel starting from rest acquires an angular velocity of 10 rad\\,s -1 in two seconds. the moment of inertia of the wheel is 0.4 kg\\,m 2 . calculate the torque acting on it. system of particles and rotational motion rotational kinetic energy and dynamics march 2016 the si unit of torque is n\\,m (not joule j , even though dimensions match work/energy).",
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Label the pipe cross-sections, pressures, speeds, and heights from the reference level clearly on the diagram.",
+          "boardTipHtml": "Label the pipe cross-sections, pressures, speeds, and heights from the reference level clearly on the diagram.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "draw a figure and derive bernoulli's equation. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2016 label the pipe cross-sections, pressures, speeds, and heights from the reference level clearly on the diagram.",
           "source": {
-            "chapter": 6,
-            "kind": "march",
+            "chapter": 9,
+            "kind": "improvement",
             "year": 2016,
             "number": 22,
             "part": "b",
-            "page": 43,
-            "keyStatus": "key"
+            "page": 64,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q083",
+          "id": "ch09-q082",
+          "number": 82,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "Improvement 2016"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2016
+          ],
+          "questionHtml": "<p>A tank of <span class=\"m\">5<span class=\"mtext\"> m</span></span> height is filled with water. Calculate the velocity of efflux through a hole, <span class=\"m\">3<span class=\"mtext\"> m</span></span> below the surface of water.</p>",
+          "questionPlain": "A tank of 5 m height is filled with water. Calculate the velocity of efflux through a hole, 3 m below the surface of water.",
+          "stepsHtml": [
+            "By Torricelli's law, the speed of efflux through a small hole at depth <span class=\"m\">h</span> below the free surface of water in an open tank is <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>.",
+            "Here the depth of the hole below the water surface is <span class=\"m\">h = 3<span class=\"mtext\"> m</span></span> (the <span class=\"m\">5<span class=\"mtext\"> m</span></span> tank height merely confirms the hole is above the bottom).",
+            "With <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>: <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2 × 9.8 × 3</span></span> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">58.8</span></span> ≈ 7.67<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> (or <span class=\"m\"><span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2 × 10 × 3</span></span> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">60</span></span> ≈ 7.75<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> if <span class=\"m\">g = 10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>)."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">58.8</span></span> ≈ 7.67<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> (for <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>).</p>",
+          "boardTip": "Use $h = 3\\text{ m}$ (depth <em>below the surface</em>), not $5\\text{ m}$ or $5 - 3 = 2\\text{ m}$.",
+          "boardTipHtml": "Use <span class=\"m\">h = 3<span class=\"mtext\"> m</span></span> (depth <em>below the surface</em>), not <span class=\"m\">5<span class=\"mtext\"> m</span></span> or <span class=\"m\">5 - 3 = 2<span class=\"mtext\"> m</span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "a tank of 5 m height is filled with water. calculate the velocity of efflux through a hole, 3 m below the surface of water. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2016 use h = 3 m (depth below the surface ), not 5 m or 5 - 3 = 2 m .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2016,
+            "number": 22,
+            "part": "c",
+            "page": 64,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q083",
           "number": 83,
           "marks": "1",
           "marksLabel": "1 mark",
           "marksValue": 1,
           "examTags": [
-            "March 2016"
+            "Improvement 2016"
           ],
           "topicIds": [
-            "ch06-t09"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t09",
-              "name": "Equilibrium of rigid bodies and moments",
-              "fullName": "Equilibrium of rigid bodies and moments"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
             2016
           ],
-          "questionHtml": "<p>The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.</p>",
-          "questionPlain": "The possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. Explain why.",
+          "questionHtml": "<p>Surface tension is a property of liquids and it causes capillary rise in small tubes. What do you mean by surface tension?</p>",
+          "questionPlain": "Surface tension is a property of liquids and it causes capillary rise in small tubes. What do you mean by surface tension?",
           "stepsHtml": [
-            "For a leaning ladder resting against a wall with its foot on the floor, climbing higher increases the horizontal distance (moment arm) of the person's weight from the wall/foot pivot and raises the combined centre of mass.",
-            "This produces a larger turning torque due to the person's weight about the point of contact with the floor (requiring a larger frictional force at the base to maintain rotational equilibrium), so the ladder is much more likely to slip and fall backward."
+            "Surface tension is the property of a liquid at rest by which its free surface behaves like a stretched elastic membrane and tends to acquire minimum surface area.",
+            "It is measured as force per unit length acting perpendicularly on a line in the liquid surface: <span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">l</span></span></span> (SI unit: <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>)."
           ],
-          "finalAnswerHtml": "<p>When high up on the ladder, the person's weight creates a larger turning torque about the point of contact with the floor (and raises the centre of gravity), increasing the tendency of the ladder to slip and fall backward.</p>",
-          "boardTip": "Connect height on the ladder directly to increased torque about the floor contact point (or raised centre of gravity).",
-          "boardTipHtml": "Connect height on the ladder directly to increased torque about the floor contact point (or raised centre of gravity).",
+          "finalAnswerHtml": "<p><strong>Surface tension</strong> is the force per unit length acting perpendicularly on an imaginary line drawn on the free surface of a liquid (<span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">l</span></span></span>, unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>).</p>",
+          "boardTip": "Write both the definition and its SI unit $\\mathrm{N}\\,\\mathrm{m}^{-1}$.",
+          "boardTipHtml": "Write both the definition and its SI unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.",
           "figure": null,
           "figures": [],
-          "searchText": "the possibility of falling backward with the ladder is more when you are high up on the ladder than when you just begin to climb. explain why. system of particles and rotational motion equilibrium of rigid bodies and moments march 2016 connect height on the ladder directly to increased torque about the floor contact point (or raised centre of gravity).",
+          "searchText": "surface tension is a property of liquids and it causes capillary rise in small tubes. what do you mean by surface tension? mechanical properties of fluids surface tension and excess pressure in drops improvement 2016 write both the definition and its si unit n m -1 .",
           "source": {
-            "chapter": 6,
-            "kind": "march",
+            "chapter": 9,
+            "kind": "improvement",
             "year": 2016,
-            "number": 22,
-            "part": "c",
-            "page": 43,
-            "keyStatus": "key"
+            "number": 23,
+            "part": "a",
+            "page": 64,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q084",
+          "id": "ch09-q084",
           "number": 84,
           "marks": "4",
           "marksLabel": "4 marks",
           "marksValue": 4,
           "examTags": [
-            "Improvement 2015"
+            "Improvement 2016"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2015
+            2016
           ],
-          "questionHtml": "<p>State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter.</p>",
-          "questionPlain": "State perpendicular axis theorem. Use this theorem to find the moment of inertia of a ring about its diameter.",
+          "questionHtml": "<p>Draw a figure and derive an equation for capillary rise in a tube of radius '<span class=\"m\">r</span>'.</p>",
+          "questionPlain": "Draw a figure and derive an equation for capillary rise in a tube of radius ' r '.",
           "stepsHtml": [
-            "<strong>Perpendicular axis theorem:</strong> The moment of inertia of a planar lamina about an axis perpendicular to its plane is equal to the sum of its moments of inertia about two mutually perpendicular axes in the plane of the lamina intersecting on the perpendicular axis: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>.",
-            "For a thin circular ring of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane, the moment of inertia about the central perpendicular <span class=\"m\">z</span>-axis is <span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span>.",
-            "By symmetry, the moments of inertia about two perpendicular diameters <span class=\"m\">Ox</span> and <span class=\"m\">Oy</span> are equal: <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-            "Applying <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>: <div class=\"eq\">MR<sup>2</sup> = I<sub>d</sub> + I<sub>d</sub> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span>.</div>"
+            "Consider a capillary tube of radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the accompanying diagram) dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>. Let the liquid rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">R</span> (labelled <span class=\"m\">r</span> in the diagram).",
+            "From geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">r</span><span class=\"den\">R</span></span> ⟹ R = <span class=\"frac\"><span class=\"num\">r</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "The pressure just below the concave meniscus is <span class=\"m\">P<sub>0</sub> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span></span>, where <span class=\"m\">P<sub>i</sub></span> is atmospheric pressure.",
+            "At the level of the outside free surface (depth <span class=\"m\">h</span> below the meniscus), <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g ⟹ hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>; moment of inertia of a ring about a diameter is <span class=\"m\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>.</p>",
-          "boardTip": "State the theorem for a planar body first, then use $I_z = MR^2$ and symmetry $I_x = I_y = I_d$.",
-          "boardTipHtml": "State the theorem for a planar body first, then use <span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span> and symmetry <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state perpendicular axis theorem. use this theorem to find the moment of inertia of a ring about its diameter. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2015 state the theorem for a planar body first, then use iz = mr2 and symmetry ix = iy = id .",
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></div>",
+          "boardTip": "Keep the tube radius symbol consistent ($r$ as asked in the prompt) and label the meniscus radius clearly so the two are not mixed up.",
+          "boardTipHtml": "Keep the tube radius symbol consistent (<span class=\"m\">r</span> as asked in the prompt) and label the meniscus radius clearly so the two are not mixed up.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "draw a figure and derive an equation for capillary rise in a tube of radius ' r '. mechanical properties of fluids angle of contact and capillary rise improvement 2016 keep the tube radius symbol consistent ( r as asked in the prompt) and label the meniscus radius clearly so the two are not mixed up.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2015,
+            "year": 2016,
             "number": 23,
-            "part": "a",
-            "page": 43,
+            "part": "b",
+            "page": 64,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q085",
+          "id": "ch09-q085",
           "number": 85,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
           "examTags": [
-            "Improvement 2015"
+            "Improvement 2016"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2015
+            2016
           ],
-          "questionHtml": "<p>Two identical concentric rings each of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system?</p><ul><li>(i) <span class=\"m\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></span></li><li>(ii) <span class=\"m\">2MR<sup>2</sup></span></li><li>(iii) <span class=\"m\">3MR<sup>2</sup></span></li><li>(iv) <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>MR<sup>2</sup></span></li></ul>",
-          "questionPlain": "Two identical concentric rings each of mass M and radius R are placed perpendicular to each other. What is the moment of inertia about an axis passing through the centre of mass of this system? (i) 3 2 MR2 (ii) 2MR2 (iii) 3MR2 (iv) 1 4 MR2",
+          "questionHtml": "<p>Excess pressure inside a liquid drop is <span class=\"m\">60<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span>. What will be the excess pressure inside a liquid bubble [soap bubble] of the same radius formed by the same liquid?</p>",
+          "questionPlain": "Excess pressure inside a liquid drop is 60 N m -2 . What will be the excess pressure inside a liquid bubble [soap bubble] of the same radius formed by the same liquid?",
           "stepsHtml": [
-            "Consider an axis passing through the common centre of mass perpendicular to the plane of the first ring; this same axis lies in the plane of the second ring along its diameter.",
-            "Moment of inertia of the first ring about this axis is <span class=\"m\">I<sub>1</sub> = MR<sup>2</sup></span>, and of the second ring (about its diameter) is <span class=\"m\">I<sub>2</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>.",
-            "Total moment of inertia of the system: <span class=\"m\">I = I<sub>1</sub> + I<sub>2</sub> = MR<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>."
+            "For a liquid drop of radius <span class=\"m\">R</span> and surface tension <span class=\"m\">S</span> (having 1 free surface), <span class=\"m\">Δ P<sub><span class=\"mtext\">drop</span></sub> = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = 60<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span>.",
+            "A soap/liquid bubble in air of the same radius <span class=\"m\">R</span> has 2 free surfaces (inner and outer), so <span class=\"m\">Δ P<sub><span class=\"mtext\">bubble</span></sub> = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span> = 2 × <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>.",
+            "Therefore, <span class=\"m\">Δ P<sub><span class=\"mtext\">bubble</span></sub> = 2 × 60 = 120<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span>."
           ],
-          "finalAnswerHtml": "<p>(i) <span class=\"m\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></span></p>",
-          "boardTip": "One ring has the axis perpendicular to its plane ($MR^2$) while the perpendicular ring has the axis along a diameter ($\\frac{1}{2}MR^2$).",
-          "boardTipHtml": "One ring has the axis perpendicular to its plane (<span class=\"m\">MR<sup>2</sup></span>) while the perpendicular ring has the axis along a diameter (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>).",
+          "finalAnswerHtml": "<p><span class=\"m\">Δ P<sub><span class=\"mtext\">bubble</span></sub> = 120<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span> (<span class=\"m\">120<span class=\"mtext\"> Pa</span></span>).</p>",
+          "boardTip": "Write $\\Delta P_{\\text{bubble}} = 2\\,\\Delta P_{\\text{drop}}$ explicitly before doubling $60\\text{ N}\\,\\mathrm{m}^{-2}$.",
+          "boardTipHtml": "Write <span class=\"m\">Δ P<sub><span class=\"mtext\">bubble</span></sub> = 2 Δ P<sub><span class=\"mtext\">drop</span></sub></span> explicitly before doubling <span class=\"m\">60<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-2</sup></span>.",
           "figure": null,
           "figures": [],
-          "searchText": "two identical concentric rings each of mass m and radius r are placed perpendicular to each other. what is the moment of inertia about an axis passing through the centre of mass of this system? (i) 3 2 mr2 (ii) 2mr2 (iii) 3mr2 (iv) 1 4 mr2 system of particles and rotational motion parallel and perpendicular axes theorems improvement 2015 one ring has the axis perpendicular to its plane ( mr2 ) while the perpendicular ring has the axis along a diameter ( 1 2 mr2 ).",
+          "searchText": "excess pressure inside a liquid drop is 60 n m -2 . what will be the excess pressure inside a liquid bubble [soap bubble] of the same radius formed by the same liquid? mechanical properties of fluids surface tension and excess pressure in drops improvement 2016 write δ p bubble = 2 δ p drop explicitly before doubling 60 n m -2 .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2015,
+            "year": 2016,
             "number": 23,
-            "part": "b",
-            "page": 43,
-            "keyStatus": "key"
+            "part": "c",
+            "page": 64,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q086",
+          "id": "ch09-q086",
           "number": 86,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2016"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2016
+          ],
+          "questionHtml": "<p>In case of fluids law of conservation of energy can be explained with Bernoulli's principle. State and prove Bernoulli's principle.</p>",
+          "questionPlain": "In case of fluids law of conservation of energy can be explained with Bernoulli's principle. State and prove Bernoulli's principle.",
+          "stepsHtml": [
+            "<strong>Statement:</strong> Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> Consider an ideal fluid of density <span class=\"m\">ρ</span> flowing through a pipe from cross-section <span class=\"m\">A</span> (area <span class=\"m\">a<sub>1</sub></span>, speed <span class=\"m\">v<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) to <span class=\"m\">B</span> (<span class=\"m\">a<sub>2</sub>, v<sub>2</sub>, P<sub>2</sub>, h<sub>2</sub></span>), as shown in the figure. In time <span class=\"m\">Δ t</span>, equal volume <span class=\"m\">Δ V = a<sub>1</sub> v<sub>1</sub> Δ t = a<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span> cross both sections.",
+            "Net pressure work on the fluid: <span class=\"m\">W = P<sub>1</sub> Δ V - P<sub>2</sub> Δ V</span>.",
+            "Equating <span class=\"m\">W = Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span> and dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Draw a neat labelled pipe diagram alongside the statement and energy-conservation proof.",
+          "boardTipHtml": "Draw a neat labelled pipe diagram alongside the statement and energy-conservation proof.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "in case of fluids law of conservation of energy can be explained with bernoulli's principle. state and prove bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof march 2016 draw a neat labelled pipe diagram alongside the statement and energy-conservation proof.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2016,
+            "number": 24,
+            "part": "a",
+            "page": 64,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q087",
+          "number": 87,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2016"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2016
+          ],
+          "questionHtml": "<p>While travelling in aeroplane, it is advisable to remove ink from fountain pen. Why?</p>",
+          "questionPlain": "While travelling in aeroplane, it is advisable to remove ink from fountain pen. Why?",
+          "stepsHtml": [
+            "At ground level, the air trapped inside the fountain pen reservoir is at normal atmospheric pressure (<span class=\"m\">≈ 1.01 × 10<sup>5</sup><span class=\"mtext\"> Pa</span></span>).",
+            "As the aeroplane climbs to high altitude, the outside atmospheric pressure decreases markedly, so the higher-pressure air inside the reservoir expands and pushes ink out through the nib, causing leakage."
+          ],
+          "finalAnswerHtml": "<p>At high altitude, outside atmospheric pressure decreases; the higher-pressure air trapped inside the pen reservoir expands and forces ink out through the nib.</p>",
+          "boardTip": "Explain the pressure difference between air trapped inside the pen (higher) and outside air at high altitude (lower).",
+          "boardTipHtml": "Explain the pressure difference between air trapped inside the pen (higher) and outside air at high altitude (lower).",
+          "figure": null,
+          "figures": [],
+          "searchText": "while travelling in aeroplane, it is advisable to remove ink from fountain pen. why? mechanical properties of fluids fluid pressure, depth variation, and paradox march 2016 explain the pressure difference between air trapped inside the pen (higher) and outside air at high altitude (lower).",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2016,
+            "number": 24,
+            "part": "b",
+            "page": 64,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q088",
+          "number": 88,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
+          "examTags": [
+            "March 2016"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2016
+          ],
+          "questionHtml": "<p>Viscosity is the frictional force in fluids. When a small metal ball is falling through a viscous medium, what are the various forces acting on it? Using this arrive at an expression for terminal velocity.</p>",
+          "questionPlain": "Viscosity is the frictional force in fluids. When a small metal ball is falling through a viscous medium, what are the various forces acting on it? Using this arrive at an expression for terminal velocity.",
+          "stepsHtml": [
+            "The three forces acting on a sphere of radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the diagram) and density <span class=\"m\">ρ</span> falling through a medium of density <span class=\"m\">σ</span> and viscosity <span class=\"m\">η</span> are: downward weight <span class=\"m\">F<sub>G</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span>, upward buoyant force <span class=\"m\">F<sub>B</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span>, and upward viscous drag <span class=\"m\">F<sub>v</sub> = 6πη r v</span>.",
+            "As the ball accelerates downward, <span class=\"m\">v</span> increases and hence <span class=\"m\">F<sub>v</sub></span> increases until the net force becomes zero and a constant terminal velocity <span class=\"m\">v<sub>t</sub></span> is reached.",
+            "At equilibrium: <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g + 6πη r v<sub>t</sub> ⟹ 6πη r v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> (ρ - σ) g</span>.",
+            "Solving for <span class=\"m\">v<sub>t</sub></span> yields <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p>Forces: downward weight <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span>, upward buoyancy <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span>, and upward viscous drag <span class=\"m\">6πη r v</span>.</p><div class=\"eq\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></div>",
+          "boardTip": "List all three forces with directions first before writing the equilibrium equation.",
+          "boardTipHtml": "List all three forces with directions first before writing the equilibrium equation.",
+          "figure": {
+            "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+            "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+              "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "viscosity is the frictional force in fluids. when a small metal ball is falling through a viscous medium, what are the various forces acting on it? using this arrive at an expression for terminal velocity. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2016 list all three forces with directions first before writing the equilibrium equation.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2016,
+            "number": 25,
+            "part": "a",
+            "page": 64,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q089",
+          "number": 89,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2016"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2016
+          ],
+          "questionHtml": "<p>Raindrops falling under gravity do not acquire very high velocity. Why?</p>",
+          "questionPlain": "Raindrops falling under gravity do not acquire very high velocity. Why?",
+          "stepsHtml": [
+            "A falling raindrop experiences downward gravity and upward viscous drag <span class=\"m\">F<sub>v</sub> = 6πη r v</span> from the air.",
+            "As speed increases, the viscous drag increases until it balances the weight of the drop (<span class=\"m\">F<sub><span class=\"mtext\">net</span></sub> = 0</span>), after which the drop falls with a steady, moderate terminal velocity <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p>Because upward viscous drag from the air grows with speed until it balances the weight, so the raindrop attains a small constant <strong>terminal velocity</strong>.</p>",
+          "boardTip": "State clearly that air resistance/viscous drag balances the drop's weight at terminal velocity.",
+          "boardTipHtml": "State clearly that air resistance/viscous drag balances the drop's weight at terminal velocity.",
+          "figure": null,
+          "figures": [],
+          "searchText": "raindrops falling under gravity do not acquire very high velocity. why? mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2016 state clearly that air resistance/viscous drag balances the drop's weight at terminal velocity.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2016,
+            "number": 25,
+            "part": "b",
+            "page": 64,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q090",
+          "number": 90,
           "marks": "4",
           "marksLabel": "4 marks",
           "marksValue": 4,
@@ -4118,2078 +4648,3521 @@ window.PYQLAB_DATA = {
             "Improvement 2015"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
             2015
           ],
-          "questionHtml": "<p>Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum.</p>",
-          "questionPlain": "Derive the mathematical relation between angular momentum and torque. State the law of conservation of angular momentum.",
+          "questionHtml": "<p>State and prove Bernoulli's theorem.</p>",
+          "questionPlain": "State and prove Bernoulli's theorem.",
           "stepsHtml": [
-            "Angular momentum of a particle is <span class=\"m\"><span class=\"vec\">l</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>. Differentiating with respect to time: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) + <span class=\"vec\">r</span> × <span class=\"vec\">F</span>.</div>",
-            "Since <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">v</span> = 0</span> and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">τ</span></span>, we get <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">l</span></span><span class=\"den\">dt</span></span></span> (and for a system, <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>).",
-            "<strong>Law of conservation of angular momentum:</strong> If no net external torque acts on a system (<span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>), then <span class=\"m\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = 0</span>, so the total angular momentum <span class=\"m\"><span class=\"vec\">L</span></span> of the system remains constant."
+            "<strong>Statement:</strong> Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> In time <span class=\"m\">Δ t</span>, ideal fluid of volume <span class=\"m\">Δ V = a<sub>1</sub> v<sub>1</sub> Δ t = a<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span> moves from section <span class=\"m\">A</span> (<span class=\"m\">a<sub>1</sub>, P<sub>1</sub>, v<sub>1</sub>, h<sub>1</sub></span>) to <span class=\"m\">B</span> (<span class=\"m\">a<sub>2</sub>, P<sub>2</sub>, v<sub>2</sub>, h<sub>2</sub></span>), as shown in the diagram.",
+            "Work done by pressure forces: <span class=\"m\">W = (P<sub>1</sub> - P<sub>2</sub>)Δ V</span>. Equating to <span class=\"m\">Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span> and dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>; if <span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>, <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"mtext\">constant</span></span>.</p>",
-          "boardTip": "Complete both tasks: first derive $\\vec{\\tau} = d\\vec{l}/dt$ via the product rule, then state the conservation law.",
-          "boardTipHtml": "Complete both tasks: first derive <span class=\"m\"><span class=\"vec\">τ</span> = d<span class=\"vec\">l</span>/dt</span> via the product rule, then state the conservation law.",
-          "figure": null,
-          "figures": [],
-          "searchText": "derive the mathematical relation between angular momentum and torque. state the law of conservation of angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt improvement 2015 complete both tasks: first derive τ = d l /dt via the product rule, then state the conservation law.",
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Draw the varying-cross-section pipe diagram and define $P$, $\\rho$, $v$, and $h$ clearly.",
+          "boardTipHtml": "Draw the varying-cross-section pipe diagram and define <span class=\"m\">P</span>, <span class=\"m\">ρ</span>, <span class=\"m\">v</span>, and <span class=\"m\">h</span> clearly.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "state and prove bernoulli's theorem. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2015 draw the varying-cross-section pipe diagram and define p , ρ , v , and h clearly.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2015,
-            "number": 24,
+            "number": 26,
             "part": "a",
-            "page": 43,
+            "page": 64,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q087",
-          "number": 87,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
+          "id": "ch09-q091",
+          "number": 91,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
           "examTags": [
             "Improvement 2015"
           ],
           "topicIds": [
-            "ch06-t10"
+            "ch09-t07"
           ],
           "topics": [
             {
-              "id": "ch06-t10",
-              "name": "Angular momentum conservation numericals",
-              "fullName": "Angular momentum conservation numericals"
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
             }
           ],
           "topicYears": [
             2015
           ],
-          "questionHtml": "<p>A solid sphere is rotating about a diameter at an angular velocity <span class=\"m\">ω</span>. If it cools so that the radius reduces to <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">n</span></span></span> of its original value, its angular velocity becomes ......</p><ul><li>(i) <span class=\"m\"><span class=\"frac\"><span class=\"num\">ω</span><span class=\"den\">n</span></span></span></li><li>(ii) <span class=\"m\"><span class=\"frac\"><span class=\"num\">ω</span><span class=\"den\">n<sup>2</sup></span></span></span></li><li>(iii) <span class=\"m\">nω</span></li><li>(iv) <span class=\"m\">n<sup>2</sup>ω</span></li></ul>",
-          "questionPlain": "A solid sphere is rotating about a diameter at an angular velocity ω . If it cools so that the radius reduces to 1 n of its original value, its angular velocity becomes ...... (i) ω n (ii) ω n2 (iii) nω (iv) n2ω",
+          "questionHtml": "<p>A steady flow of non-viscous liquids are shown in figures 1 and 2. Which one of the figures is INCORRECT? Why?</p>",
+          "questionPlain": "A steady flow of non-viscous liquids are shown in figures 1 and 2. Which one of the figures is INCORRECT? Why?",
           "stepsHtml": [
-            "No external torque acts during cooling, so angular momentum is conserved: <span class=\"m\">I<sub>1</sub> ω<sub>1</sub> = I<sub>2</sub> ω<sub>2</sub></span>.",
-            "With <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup></span> and <span class=\"m\">R<sub>2</sub> = <span class=\"frac\"><span class=\"num\">R</span><span class=\"den\">n</span></span></span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup> ω = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>M(<span class=\"frac\"><span class=\"num\">R</span><span class=\"den\">n</span></span>)<sup>2</sup> ω' ⟹ ω' = n<sup>2</sup>ω.</div>"
+            "By the equation of continuity (<span class=\"m\">Av = <span class=\"mtext\">constant</span></span>), the fluid moves faster through the narrow middle constriction than in the wide tube.",
+            "By Bernoulli's principle for horizontal flow (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> = <span class=\"mtext\">constant</span></span>), greater speed at the constriction corresponds to lower pressure, so the liquid column in the vertical tube over the constriction must be <em>lower</em> than in the wide section (as shown in Figure 2).",
+            "Figure 1 shows a <em>higher</em> liquid column over the constriction, which contradicts Bernoulli's principle; therefore <strong>Figure 1 is INCORRECT</strong>."
           ],
-          "finalAnswerHtml": "<p>(iv) <span class=\"m\">n<sup>2</sup>ω</span></p>",
-          "boardTip": "Since $I \\propto R^2$, reducing $R$ by a factor $n$ shrinks $I$ by $n^2$ and multiplies $\\omega$ by $n^2$.",
-          "boardTipHtml": "Since <span class=\"m\">I ∝ R<sup>2</sup></span>, reducing <span class=\"m\">R</span> by a factor <span class=\"m\">n</span> shrinks <span class=\"m\">I</span> by <span class=\"m\">n<sup>2</sup></span> and multiplies <span class=\"m\">ω</span> by <span class=\"m\">n<sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a solid sphere is rotating about a diameter at an angular velocity ω . if it cools so that the radius reduces to 1 n of its original value, its angular velocity becomes ...... (i) ω n (ii) ω n2 (iii) nω (iv) n2ω system of particles and rotational motion angular momentum conservation numericals improvement 2015 since i ∝ r2 , reducing r by a factor n shrinks i by n2 and multiplies ω by n2 .",
+          "finalAnswerHtml": "<p><strong>Figure 1 is INCORRECT</strong>, because higher flow speed in the narrow constriction reduces pressure (by continuity and Bernoulli's principle), so the vertical liquid level above the constriction must be lower (as in Figure 2).</p>",
+          "boardTip": "Cite both continuity (higher speed in narrow neck) and Bernoulli's theorem (lower pressure at higher speed) to justify why Figure 1 is wrong.",
+          "boardTipHtml": "Cite both continuity (higher speed in narrow neck) and Bernoulli's theorem (lower pressure at higher speed) to justify why Figure 1 is wrong.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2015-q26b-fig1.png",
+            "alt": "Horizontal constricted pipe Figure 1 showing higher liquid level in the vertical standpipe over the constricted narrow section.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2015-q26b-fig1.png",
+              "alt": "Horizontal constricted pipe Figure 1 showing higher liquid level in the vertical standpipe over the constricted narrow section.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            },
+            {
+              "src": "assets/figures/ch09-imp2015-q26b-fig2.png",
+              "alt": "Horizontal constricted pipe Figure 2 showing lower liquid level in the vertical standpipe over the constricted narrow section.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "a steady flow of non-viscous liquids are shown in figures 1 and 2. which one of the figures is incorrect? why? mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2015 cite both continuity (higher speed in narrow neck) and bernoulli's theorem (lower pressure at higher speed) to justify why figure 1 is wrong.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
             "year": 2015,
-            "number": 24,
-            "part": "b",
-            "page": 43,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q088",
-          "number": 88,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2015"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2015
-          ],
-          "questionHtml": "<p>Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane.</p>",
-          "questionPlain": "Moment of inertia is the rotational analogue of mass in linear dynamics. Write the equation of the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane.",
-          "stepsHtml": [
-            "For a uniform circular disc of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span>, its mass is distributed uniformly from <span class=\"m\">r = 0</span> to <span class=\"m\">r = R</span>.",
-            "About an axis through its centre and perpendicular to its plane, <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></div>",
-          "boardTip": "Define $M$ as mass and $R$ as radius of the disc when writing $I = \\frac{1}{2}MR^2$.",
-          "boardTipHtml": "Define <span class=\"m\">M</span> as mass and <span class=\"m\">R</span> as radius of the disc when writing <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "moment of inertia is the rotational analogue of mass in linear dynamics. write the equation of the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane. system of particles and rotational motion moment of inertia and radius of gyration march 2015 define m as mass and r as radius of the disc when writing i = 1 2 mr2 .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2015,
-            "number": 25,
-            "part": "a",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q089",
-          "number": 89,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2015"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2015
-          ],
-          "questionHtml": "<p>State the parallel axis theorem of moment of inertia.</p>",
-          "questionPlain": "State the parallel axis theorem of moment of inertia.",
-          "stepsHtml": [
-            "The moment of inertia of a body about any axis equals the sum of its moment of inertia about a parallel axis passing through its centre of mass and the product of its mass <span class=\"m\">M</span> and the square of the perpendicular distance <span class=\"m\">d</span> between the two parallel axes.",
-            "In equation form: <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span> (for an axis parallel to an axis through the centre of mass at distance <span class=\"m\">d</span>).</p>",
-          "boardTip": "Specify both 'parallel axis through the centre of mass' and the formula $I = I_{\\text{cm}} + Md^2$.",
-          "boardTipHtml": "Specify both 'parallel axis through the centre of mass' and the formula <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "state the parallel axis theorem of moment of inertia. system of particles and rotational motion parallel and perpendicular axes theorems march 2015 specify both 'parallel axis through the centre of mass' and the formula i = i cm + md2 .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2015,
-            "number": 25,
-            "part": "b",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q090",
-          "number": 90,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2015"
-          ],
-          "topicIds": [
-            "ch06-t08"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
-            }
-          ],
-          "topicYears": [
-            2015
-          ],
-          "questionHtml": "<p>A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?</p>",
-          "questionPlain": "A coin is rolling on a plane surface. What fraction of its total kinetic energy is rotational?",
-          "stepsHtml": [
-            "A coin behaves as a uniform circular disc rolling upright on its rim about its symmetry axis perpendicular to its plane, so <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span> and <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span></span>.",
-            "Rotational kinetic energy: <span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup>)(<span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>Mv<sup>2</sup></span>.",
-            "Total kinetic energy: <span class=\"m\">K<sub><span class=\"mtext\">total</span></sub> = K<sub><span class=\"mtext\">trans</span></sub> + K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>Mv<sup>2</sup> = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>Mv<sup>2</sup></span>.",
-            "Therefore the rotational fraction is <div class=\"eq\"><span class=\"frac\"><span class=\"num\">K<sub><span class=\"mtext\">rot</span></sub></span><span class=\"den\">K<sub><span class=\"mtext\">total</span></sub></span></span> = <span class=\"frac\"><span class=\"num\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>Mv<sup>2</sup></span><span class=\"den\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">4</span></span>Mv<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">3</span></span>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\"><span class=\"frac\"><span class=\"num\">K<sub><span class=\"mtext\">rot</span></sub></span><span class=\"den\">K<sub><span class=\"mtext\">total</span></sub></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">3</span></span></div>",
-          "boardTip": "A rolling coin rotates about the axis perpendicular to its face ($I = \\frac{1}{2}MR^2$), not a diameter ($I = \\frac{1}{4}MR^2$); the rotational fraction is $\\frac{1}{3}$ (about $33.3\\%$).",
-          "boardTipHtml": "A rolling coin rotates about the axis perpendicular to its face (<span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>), not a diameter (<span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>MR<sup>2</sup></span>); the rotational fraction is <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">3</span></span></span> (about <span class=\"m\">33.3%</span>).",
-          "figure": null,
-          "figures": [],
-          "searchText": "a coin is rolling on a plane surface. what fraction of its total kinetic energy is rotational? system of particles and rotational motion rolling motion on level and inclined planes march 2015 a rolling coin rotates about the axis perpendicular to its face ( i = 1 2 mr2 ), not a diameter ( i = 1 4 mr2 ); the rotational fraction is 1 3 (about 33.3% ).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2015,
-            "number": 25,
-            "part": "c",
-            "page": 44,
-            "keyStatus": "authored"
-          }
-        },
-        {
-          "id": "ch06-q091",
-          "number": 91,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2014"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2014
-          ],
-          "questionHtml": "<p>Moments of inertia of a ring about an axis passing through the centre is <span class=\"m\">MR<sup>2</sup></span>. The moment of inertia about a diameter can be found using the perpendicular axis theorem. State the perpendicular axis theorem.</p>",
-          "questionPlain": "Moments of inertia of a ring about an axis passing through the centre is MR2 . The moment of inertia about a diameter can be found using the perpendicular axis theorem. State the perpendicular axis theorem.",
-          "stepsHtml": [
-            "The theorem applies to any planar body (lamina) in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane.",
-            "<strong>Statement:</strong> The moment of inertia of a planar lamina about an axis perpendicular to its plane (<span class=\"m\">z</span>-axis) is equal to the sum of its moments of inertia about two mutually perpendicular axes (<span class=\"m\">x</span> and <span class=\"m\">y</span>) in its plane intersecting at the point where the perpendicular axis passes through it: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>."
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span> for a planar lamina with mutually perpendicular concurrent axes <span class=\"m\">Ox, Oy</span> in its plane and <span class=\"m\">Oz</span> perpendicular to it.</p>",
-          "boardTip": "Mention 'planar body / lamina' and 'mutually perpendicular axes concurrent at a point'.",
-          "boardTipHtml": "Mention 'planar body / lamina' and 'mutually perpendicular axes concurrent at a point'.",
-          "figure": null,
-          "figures": [],
-          "searchText": "moments of inertia of a ring about an axis passing through the centre is mr2 . the moment of inertia about a diameter can be found using the perpendicular axis theorem. state the perpendicular axis theorem. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2014 mention 'planar body / lamina' and 'mutually perpendicular axes concurrent at a point'.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2014,
             "number": 26,
-            "part": "a",
-            "page": 44,
+            "part": "b",
+            "page": 64,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q092",
+          "id": "ch09-q092",
           "number": 92,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "marks": "4",
+          "marksLabel": "4 marks",
+          "marksValue": 4,
           "examTags": [
-            "Improvement 2014"
+            "Improvement 2015"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2014
+            2015
           ],
-          "questionHtml": "<p>Obtain the expression for the moment of inertia of a ring about its diameter.</p>",
-          "questionPlain": "Obtain the expression for the moment of inertia of a ring about its diameter.",
+          "questionHtml": "<p>What is the SI unit of pressure? Derive a mathematical expression for excess pressure inside a liquid drop.</p>",
+          "questionPlain": "What is the SI unit of pressure? Derive a mathematical expression for excess pressure inside a liquid drop.",
           "stepsHtml": [
-            "Take the thin circular ring of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span> in the <span class=\"m\">x</span>-<span class=\"m\">y</span> plane with <span class=\"m\">Oz</span> perpendicular to its plane at the centre (<span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span>).",
-            "By circular symmetry, the moments of inertia about the two perpendicular diameters <span class=\"m\">Ox</span> and <span class=\"m\">Oy</span> are equal: <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-            "Using the perpendicular axis theorem, <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub> ⟹ MR<sup>2</sup> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>."
+            "<strong>SI unit of pressure:</strong> <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-2</sup></span>, also called the <strong>pascal (<span class=\"m\"><span class=\"mop\">Pa</span></span>)</strong>.",
+            "<strong>Derivation:</strong> Consider a spherical liquid drop of radius <span class=\"m\">R</span> and surface tension <span class=\"m\">S</span> cut into two hemispheres. Let the excess pressure inside over the outside be <span class=\"m\">Δ P = P<sub>i</sub> - P<sub>o</sub></span>.",
+            "The outward force on one hemisphere across the circular cross-section <span class=\"m\">π R<sup>2</sup></span> is <span class=\"m\">Δ P · π R<sup>2</sup></span>, balanced by the inward surface-tension pull <span class=\"m\">S · 2π R</span> along the circumference.",
+            "Equating the two forces: <span class=\"m\">Δ P · π R<sup>2</sup> = 2π R S ⟹ Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></div>",
-          "boardTip": "Use the figure's notation ($I_z = MR^2$, $I_x$ and $I_y$ along perpendicular diameters) directly in your derivation.",
-          "boardTipHtml": "Use the figure's notation (<span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span>, <span class=\"m\">I<sub>x</sub></span> and <span class=\"m\">I<sub>y</sub></span> along perpendicular diameters) directly in your derivation.",
-          "figure": {
-            "src": "assets/figures/ch06-imp2014-q26-ring-axes.png",
-            "alt": "Thin circular ring showing perpendicular axis Iz = MR^2 through its centre and in-plane diameter axes Ix and Iy.",
-            "caption": "Source: HSSLive (Aneesh G)",
-            "placement": "question"
-          },
-          "figures": [
-            {
-              "src": "assets/figures/ch06-imp2014-q26-ring-axes.png",
-              "alt": "Thin circular ring showing perpendicular axis Iz = MR^2 through its centre and in-plane diameter axes Ix and Iy.",
-              "caption": "Source: HSSLive (Aneesh G)",
-              "placement": "question"
-            }
-          ],
-          "searchText": "obtain the expression for the moment of inertia of a ring about its diameter. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2014 use the figure's notation ( iz = mr2 , ix and iy along perpendicular diameters) directly in your derivation.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2014,
-            "number": 26,
-            "part": "b",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q093",
-          "number": 93,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "March 2014"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2014
-          ],
-          "questionHtml": "<p>Moment of inertia is the analogue of mass in rotational motion. But unlike mass, it is not a fixed quantity. Moment of inertia can be regarded as a measure of rotational inertia. Why?</p>",
-          "questionPlain": "Moment of inertia is the analogue of mass in rotational motion. But unlike mass, it is not a fixed quantity. Moment of inertia can be regarded as a measure of rotational inertia. Why?",
-          "stepsHtml": [
-            "In linear motion, inertia is the tendency of a body to resist any change in its state of rest or uniform straight-line motion, and is measured by mass <span class=\"m\">m</span>.",
-            "In rotational motion, moment of inertia <span class=\"m\">I</span> resists any change in the state of rest or uniform rotation about an axis (<span class=\"m\">τ = Iα</span>): a larger <span class=\"m\">I</span> requires a larger torque for the same angular acceleration. Hence <span class=\"m\">I</span> is called rotational inertia."
-          ],
-          "finalAnswerHtml": "<p>Because moment of inertia <span class=\"m\">I</span> measures the opposition of a body to any change in its state of rest or uniform rotational motion about a given axis (<span class=\"m\">τ = Iα</span>).</p>",
-          "boardTip": "Link 'inertia = resistance to change' directly to 'rotational motion about an axis'.",
-          "boardTipHtml": "Link 'inertia = resistance to change' directly to 'rotational motion about an axis'.",
+          "finalAnswerHtml": "<p>SI unit of pressure: <span class=\"m\"><span class=\"mop\">Pa</span></span> (<span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-2</sup></span>).</p><div class=\"eq\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></div>",
+          "boardTip": "Do not miss the 1-mark opening question ('SI unit of pressure') before starting the derivation.",
+          "boardTipHtml": "Do not miss the 1-mark opening question ('SI unit of pressure') before starting the derivation.",
           "figure": null,
           "figures": [],
-          "searchText": "moment of inertia is the analogue of mass in rotational motion. but unlike mass, it is not a fixed quantity. moment of inertia can be regarded as a measure of rotational inertia. why? system of particles and rotational motion moment of inertia and radius of gyration march 2014 link 'inertia = resistance to change' directly to 'rotational motion about an axis'.",
+          "searchText": "what is the si unit of pressure? derive a mathematical expression for excess pressure inside a liquid drop. mechanical properties of fluids surface tension and excess pressure in drops improvement 2015 do not miss the 1-mark opening question ('si unit of pressure') before starting the derivation.",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2014,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2015,
             "number": 27,
             "part": "a",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q094",
-          "number": 94,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2014"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2014
-          ],
-          "questionHtml": "<p>Write any two factors on which the moment of inertia of a rigid body depends.</p>",
-          "questionPlain": "Write any two factors on which the moment of inertia of a rigid body depends.",
-          "stepsHtml": [
-            "From <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, moment of inertia depends on the mass of the body.",
-            "It also depends on the distribution of mass about the axis of rotation (the position/orientation of the axis and the shape/size of the body)."
-          ],
-          "finalAnswerHtml": "<p>(i) Mass of the body; (ii) distribution of mass about the axis of rotation (or position and orientation of the axis).</p>",
-          "boardTip": "Two clear factors are sufficient here; mass and mass distribution about the axis are the most direct.",
-          "boardTipHtml": "Two clear factors are sufficient here; mass and mass distribution about the axis are the most direct.",
-          "figure": null,
-          "figures": [],
-          "searchText": "write any two factors on which the moment of inertia of a rigid body depends. system of particles and rotational motion moment of inertia and radius of gyration march 2014 two clear factors are sufficient here; mass and mass distribution about the axis are the most direct.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2014,
-            "number": 27,
-            "part": "b",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q095",
-          "number": 95,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
-          "examTags": [
-            "March 2014"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2014
-          ],
-          "questionHtml": "<p>The moments of inertia of two rotating bodies <span class=\"m\">A</span> and <span class=\"m\">B</span> are <span class=\"m\">I<sub>A</sub></span> and <span class=\"m\">I<sub>B</sub></span> (<span class=\"m\">I<sub>A</sub> &gt; I<sub>B</sub></span>) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.</p>",
-          "questionPlain": "The moments of inertia of two rotating bodies A and B are IA and IB ( IA > IB ) and their angular momentum are equal. Which one has a greater kinetic energy? Explain.",
-          "stepsHtml": [
-            "Rotational kinetic energy is <span class=\"m\">K = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span>. Multiplying and dividing by <span class=\"m\">I</span> gives <div class=\"eq\">K = <span class=\"frac\"><span class=\"num\">(Iω)<sup>2</sup></span><span class=\"den\">2I</span></span> = <span class=\"frac\"><span class=\"num\">L<sup>2</sup></span><span class=\"den\">2I</span></span>.</div>",
-            "Since angular momentum <span class=\"m\">L</span> is the same for both bodies, <span class=\"m\">K ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">I</span></span></span>.",
-            "Given <span class=\"m\">I<sub>A</sub> &gt; I<sub>B</sub></span>, it follows that <span class=\"m\">K<sub>B</sub> &gt; K<sub>A</sub></span>: body <strong>B</strong> has greater kinetic energy."
-          ],
-          "finalAnswerHtml": "<p>Body <strong>B</strong> has greater kinetic energy (<span class=\"m\">K = <span class=\"frac\"><span class=\"num\">L<sup>2</sup></span><span class=\"den\">2I</span></span></span>, so <span class=\"m\">I<sub>A</sub> &gt; I<sub>B</sub> ⟹ K<sub>B</sub> &gt; K<sub>A</sub></span>).</p>",
-          "boardTip": "Always write $K = \\frac{L^2}{2I}$ when $L$ is held constant (just like $K = \\frac{p^2}{2m}$ in linear motion).",
-          "boardTipHtml": "Always write <span class=\"m\">K = <span class=\"frac\"><span class=\"num\">L<sup>2</sup></span><span class=\"den\">2I</span></span></span> when <span class=\"m\">L</span> is held constant (just like <span class=\"m\">K = <span class=\"frac\"><span class=\"num\">p<sup>2</sup></span><span class=\"den\">2m</span></span></span> in linear motion).",
-          "figure": null,
-          "figures": [],
-          "searchText": "the moments of inertia of two rotating bodies a and b are ia and ib ( ia > ib ) and their angular momentum are equal. which one has a greater kinetic energy? explain. system of particles and rotational motion rotational kinetic energy and dynamics march 2014 always write k = l2 2i when l is held constant (just like k = p2 2m in linear motion).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2014,
-            "number": 27,
-            "part": "c",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q096",
-          "number": 96,
-          "marks": "1",
-          "marksLabel": "1 mark",
-          "marksValue": 1,
-          "examTags": [
-            "Improvement 2013"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2013
-          ],
-          "questionHtml": "<p>A thin circular ring is rotating about an axis. State the theorem which will help you to find the moment of inertia about its diameter.</p>",
-          "questionPlain": "A thin circular ring is rotating about an axis. State the theorem which will help you to find the moment of inertia about its diameter.",
-          "stepsHtml": [
-            "The ring is a planar body whose known moment of inertia <span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span> is about an axis perpendicular to its plane through the centre.",
-            "To relate this perpendicular-axis moment of inertia to those along two perpendicular diameters in its plane, we use the <strong>perpendicular axes theorem</strong>: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>."
-          ],
-          "finalAnswerHtml": "<p>Perpendicular axes theorem: <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span> for a planar lamina.</p>",
-          "boardTip": "Name the perpendicular axes theorem and state $I_z = I_x + I_y$ for a planar lamina.",
-          "boardTipHtml": "Name the perpendicular axes theorem and state <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span> for a planar lamina.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a thin circular ring is rotating about an axis. state the theorem which will help you to find the moment of inertia about its diameter. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2013 name the perpendicular axes theorem and state iz = ix + iy for a planar lamina.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2013,
-            "number": 28,
-            "part": "a",
-            "page": 44,
+            "page": 64,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q097",
-          "number": 97,
+          "id": "ch09-q093",
+          "number": 93,
           "marks": "2",
           "marksLabel": "2 marks",
           "marksValue": 2,
           "examTags": [
-            "Improvement 2013"
+            "Improvement 2015"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2013
+            2015
           ],
-          "questionHtml": "<p>Using this theorem, find the moment of inertia of the ring about its diameter.</p>",
-          "questionPlain": "Using this theorem, find the moment of inertia of the ring about its diameter.",
+          "questionHtml": "<p>What will happen to two soap bubbles of [different] radii, which are in contact with each other? Why?</p>",
+          "questionPlain": "What will happen to two soap bubbles of [different] radii, which are in contact with each other? Why?",
           "stepsHtml": [
-            "For a thin circular ring of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span>, the moment of inertia about the central axis perpendicular to its plane is <span class=\"m\">I<sub>z</sub> = MR<sup>2</sup></span>.",
-            "By symmetry, the moments of inertia about two perpendicular diameters <span class=\"m\">Ox</span> and <span class=\"m\">Oy</span> are equal: <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-            "Applying <span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>: <div class=\"eq\">MR<sup>2</sup> = I<sub>d</sub> + I<sub>d</sub> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span>.</div>"
+            "The excess pressure inside a soap bubble of radius <span class=\"m\">R</span> is <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span>, so <span class=\"m\">Δ P ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">R</span></span></span> (assuming the two bubbles have unequal radii).",
+            "Hence the <strong>smaller</strong> bubble has a higher internal air pressure than the <strong>larger</strong> bubble. When connected/in contact with a shared opening or thinning film equilibrium, air flows from higher pressure (smaller bubble) to lower pressure (larger bubble): the smaller bubble shrinks and the larger bubble grows."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></div>",
-          "boardTip": "State symmetry ($I_x = I_y = I_d$) explicitly before solving $2I_d = MR^2$.",
-          "boardTipHtml": "State symmetry (<span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>) explicitly before solving <span class=\"m\">2I<sub>d</sub> = MR<sup>2</sup></span>.",
+          "finalAnswerHtml": "<p>Since <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span> ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">R</span></span></span>, the smaller bubble has higher internal pressure; air moves from the smaller bubble to the larger one, so the <strong>smaller bubble shrinks</strong> and the <strong>larger bubble grows</strong> (if they share an opening; if separated by a closed septum, the septum bulges toward the larger bubble).</p>",
+          "boardTip": "Mention $\\Delta P = \\frac{4S}{R} \\propto \\frac{1}{R}$: smaller radius means higher excess pressure.",
+          "boardTipHtml": "Mention <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span> ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">R</span></span></span>: smaller radius means higher excess pressure.",
           "figure": null,
           "figures": [],
-          "searchText": "using this theorem, find the moment of inertia of the ring about its diameter. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2013 state symmetry ( ix = iy = id ) explicitly before solving 2id = mr2 .",
+          "searchText": "what will happen to two soap bubbles of [different] radii, which are in contact with each other? why? mechanical properties of fluids surface tension and excess pressure in drops improvement 2015 mention δ p = 4s r ∝ 1 r : smaller radius means higher excess pressure.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2013,
-            "number": 28,
+            "year": 2015,
+            "number": 27,
             "part": "b",
-            "page": 44,
-            "keyStatus": "key"
+            "page": 64,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q098",
-          "number": 98,
-          "marks": "2",
-          "marksLabel": "2 marks",
-          "marksValue": 2,
+          "id": "ch09-q094",
+          "number": 94,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "Improvement 2013"
+            "March 2015"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t08"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
             }
           ],
           "topicYears": [
-            2013
+            2015
           ],
-          "questionHtml": "<p>A [ring] rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.</p>",
-          "questionPlain": "A [ring] rolls down the inclined plane without slipping. Find the velocity of the ring when it reaches the ground.",
+          "questionHtml": "<p>The pressure of the atmosphere at any point is the weight of the air column of a unit cross-sectional area. Its unit is bar. Identify the given diagram and write its use.</p>",
+          "questionPlain": "The pressure of the atmosphere at any point is the weight of the air column of a unit cross-sectional area. Its unit is bar. Identify the given diagram and write its use.",
           "stepsHtml": [
-            "Let the ring of mass <span class=\"m\">m</span> and radius <span class=\"m\">r</span> start from rest at vertical height <span class=\"m\">h</span>. By conservation of mechanical energy during pure rolling: <div class=\"eq\">mgh = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup>.</div>",
-            "For a ring rolling about its symmetry axis, <span class=\"m\">I = mr<sup>2</sup></span> and <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">r</span></span></span>: <div class=\"eq\">mgh = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(mr<sup>2</sup>)(<span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">r</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> = mv<sup>2</sup>.</div>",
-            "Solving for <span class=\"m\">v</span> gives <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span></span>."
+            "The figure shows a long glass tube closed at one end, filled with mercury and inverted into a dish of mercury (Torricelli's setup).",
+            "It is a <strong>mercury barometer</strong>, used to measure <strong>atmospheric pressure</strong> (<span class=\"m\">P<sub>a</sub> = hρ g</span>)."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span></div>",
-          "boardTip": "Notice that for a ring, translational and rotational kinetic energies are equal, so $v = \\sqrt{gh}$ (compared to $\\sqrt{2gh}$ for frictionless sliding).",
-          "boardTipHtml": "Notice that for a ring, translational and rotational kinetic energies are equal, so <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">gh</span></span></span> (compared to <span class=\"m\"><span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span> for frictionless sliding).",
-          "figure": null,
-          "figures": [],
-          "searchText": "a [ring] rolls down the inclined plane without slipping. find the velocity of the ring when it reaches the ground. system of particles and rotational motion rolling motion on level and inclined planes improvement 2013 notice that for a ring, translational and rotational kinetic energies are equal, so v = √ gh (compared to √ 2gh for frictionless sliding).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2013,
-            "number": 28,
-            "part": "c",
-            "page": 44,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q099",
-          "number": 99,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2013"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2013
-          ],
-          "questionHtml": "<p>In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). When string B is released, the rim keeps rotating in a vertical plane and the plane of rotation turns around the string A. Mention the law that explains the above result.</p>",
-          "questionPlain": "In an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). When string B is released, the rim keeps rotating in a vertical plane and the plane of rotation turns around the string A. Mention the law that explains the above result.",
-          "stepsHtml": [
-            "In the Kerala HSE board syllabus, the demonstration is explained using the <strong>law of conservation of angular momentum</strong> (more specifically, the torque <span class=\"m\"><span class=\"vec\">τ</span> = d<span class=\"vec\">L</span>/dt</span> produced by gravity when string B is released is perpendicular to the spin angular momentum <span class=\"m\"><span class=\"vec\">L</span></span>, causing <span class=\"m\"><span class=\"vec\">L</span></span> and the plane of rotation to precess horizontally about string A instead of toppling).",
-            "Thus the governing principle cited in the HSE key is the law of conservation of angular momentum (and the torque–angular momentum relation <span class=\"m\"><span class=\"vec\">τ</span> = d<span class=\"vec\">L</span>/dt</span>)."
-          ],
-          "finalAnswerHtml": "<p>Law of conservation of angular momentum (governing <span class=\"m\"><span class=\"vec\">τ</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span> / gyroscopic precession).</p>",
-          "boardTip": "In the HSE board exam, write 'Law of conservation of angular momentum' clearly; you may add one line noting that gravity's torque changes the direction of $\\vec{L}$ rather than toppling the wheel.",
-          "boardTipHtml": "In the HSE board exam, write 'Law of conservation of angular momentum' clearly; you may add one line noting that gravity's torque changes the direction of <span class=\"m\"><span class=\"vec\">L</span></span> rather than toppling the wheel.",
+          "finalAnswerHtml": "<p><strong>Mercury barometer</strong>; used to measure <strong>atmospheric pressure</strong>.</p>",
+          "boardTip": "Name both the instrument (<em>mercury barometer</em>) and its function (<em>measuring atmospheric pressure</em>).",
+          "boardTipHtml": "Name both the instrument (<em>mercury barometer</em>) and its function (<em>measuring atmospheric pressure</em>).",
           "figure": {
-            "src": "assets/figures/ch06-march2014-q29-bicycle-rim.png",
-            "alt": "Bicycle wheel rim held vertically in rotation with strings A and B attached to opposite ends of its axle.",
+            "src": "assets/figures/ch09-march2015-q28-barometer.png",
+            "alt": "Torricelli mercury barometer: closed inverted vertical glass tube standing in a dish of mercury.",
             "caption": "Source: HSSLive (Aneesh G)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-march2014-q29-bicycle-rim.png",
-              "alt": "Bicycle wheel rim held vertically in rotation with strings A and B attached to opposite ends of its axle.",
+              "src": "assets/figures/ch09-march2015-q28-barometer.png",
+              "alt": "Torricelli mercury barometer: closed inverted vertical glass tube standing in a dish of mercury.",
               "caption": "Source: HSSLive (Aneesh G)",
               "placement": "question"
             }
           ],
-          "searchText": "in an experiment with a bicycle rim, keeping the ring in the vertical position with both the strings in one hand, put the wheel in fast rotation (see fig). when string b is released, the rim keeps rotating in a vertical plane and the plane of rotation turns around the string a. mention the law that explains the above result. system of particles and rotational motion conservation of angular momentum applications march 2013 in the hse board exam, write 'law of conservation of angular momentum' clearly; you may add one line noting that gravity's torque changes the direction of l rather than toppling the wheel.",
+          "searchText": "the pressure of the atmosphere at any point is the weight of the air column of a unit cross-sectional area. its unit is bar. identify the given diagram and write its use. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2015 name both the instrument ( mercury barometer ) and its function ( measuring atmospheric pressure ).",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2013,
+            "year": 2015,
+            "number": 28,
+            "part": "a",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q095",
+          "number": 95,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
+          "examTags": [
+            "March 2015"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2015
+          ],
+          "questionHtml": "<p>State Pascal's law for transmission of fluid pressure and explain the principles of working of a hydraulic lift.</p>",
+          "questionPlain": "State Pascal's law for transmission of fluid pressure and explain the principles of working of a hydraulic lift.",
+          "stepsHtml": [
+            "<strong>Pascal's law:</strong> Pressure applied to an enclosed, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid.",
+            "<strong>Working of hydraulic lift:</strong> Two connected cylinders of cross-sectional areas <span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span> (<span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>) contain a liquid and pistons. Applying a small force <span class=\"m\">F<sub>1</sub></span> on <span class=\"m\">A<sub>1</sub></span> creates pressure <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.",
+            "By Pascal's law, this pressure acts on <span class=\"m\">A<sub>2</sub></span>, producing a large upward force <span class=\"m\">F<sub>2</sub> = P A<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span> to lift heavy loads (mechanical advantage <span class=\"m\"><span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>)."
+          ],
+          "finalAnswerHtml": "<p>Pascal's law: applied pressure is transmitted undiminished in all directions. In a hydraulic lift, <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span> ⟹ F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.</p>",
+          "boardTip": "Sketch the simple two-piston diagram alongside the Pascal's law statement and $F_2 = F_1 \\frac{A_2}{A_1}$.",
+          "boardTipHtml": "Sketch the simple two-piston diagram alongside the Pascal's law statement and <span class=\"m\">F<sub>2</sub> = F<sub>1</sub> <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+            "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+              "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "state pascal's law for transmission of fluid pressure and explain the principles of working of a hydraulic lift. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2015 sketch the simple two-piston diagram alongside the pascal's law statement and f2 = f1 a2 a1 .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2015,
+            "number": 28,
+            "part": "b",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q096",
+          "number": 96,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2015"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2015
+          ],
+          "questionHtml": "<p>The above arrangement [mercury barometer] is placed in an elevator which is accelerating upwards. What happens to the possible height of the liquid column in the tube? Justify.</p>",
+          "questionPlain": "The above arrangement [mercury barometer] is placed in an elevator which is accelerating upwards. What happens to the possible height of the liquid column in the tube? Justify.",
+          "stepsHtml": [
+            "When the elevator accelerates upwards with acceleration <span class=\"m\">a</span>, the effective acceleration due to gravity inside the elevator increases to <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = g + a</span>.",
+            "The mercury column of height <span class=\"m\">h'</span> balances the atmospheric pressure <span class=\"m\">P<sub>a</sub></span>: <span class=\"m\">P<sub>a</sub> = h' ρ g<sub><span class=\"mtext\">eff</span></sub> = h' ρ (g + a)</span>.",
+            "Since <span class=\"m\">P<sub>a</sub></span> (for an open/ventilated elevator) and <span class=\"m\">ρ</span> remain unchanged while <span class=\"m\">g + a &gt; g</span>, the column height <span class=\"m\">h' = <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ (g + a)</span></span> &lt; <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ g</span></span></span> <strong>decreases</strong>."
+          ],
+          "finalAnswerHtml": "<p>The height of the mercury column <strong>decreases</strong>, because effective gravity becomes <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = g + a &gt; g</span> and <span class=\"m\">h' = <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ(g + a)</span></span></span>.</p>",
+          "boardTip": "State $g_{\\text{eff}} = g + a$ clearly and write $h' = \\frac{P_a}{\\rho(g + a)}$ as the justification.",
+          "boardTipHtml": "State <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = g + a</span> clearly and write <span class=\"m\">h' = <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ(g + a)</span></span></span> as the justification.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the above arrangement [mercury barometer] is placed in an elevator which is accelerating upwards. what happens to the possible height of the liquid column in the tube? justify. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2015 state g eff = g + a clearly and write h' = pa ρ(g + a) as the justification.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2015,
+            "number": 28,
+            "part": "c",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q097",
+          "number": 97,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2015"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2015
+          ],
+          "questionHtml": "<p>The antiseptic used for cuts and wounds in human flesh have low surface tension. Due to low surface tension, they spread over the wounds easily. In the following figure, the angle of contact <span class=\"m\">θ</span> is ______.</p>",
+          "questionPlain": "The antiseptic used for cuts and wounds in human flesh have low surface tension. Due to low surface tension, they spread over the wounds easily. In the following figure, the angle of contact θ is ______.",
+          "stepsHtml": [
+            "The diagram shows a liquid droplet spreading on a solid surface with its tangent inside the liquid tilted toward the solid at an angle <span class=\"m\">θ &lt; 90<sup>°</sup></span>.",
+            "Because the liquid wets the surface and spreads easily, the angle of contact <span class=\"m\">θ</span> is <strong>acute</strong> (less than <span class=\"m\">90<sup>°</sup></span>; from horizontal force balance, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">S<sub>sa</sub> - S<sub>sl</sub></span><span class=\"den\">S<sub>la</sub></span></span> &gt; 0</span>)."
+          ],
+          "finalAnswerHtml": "<p>Acute (<span class=\"m\">θ &amp;lt; 90<sup>°</sup></span>).</p>",
+          "boardTip": "Look at the angle $\\theta$ marked inside the drop in the diagram: it is clearly less than $90^\\circ$ (acute).",
+          "boardTipHtml": "Look at the angle <span class=\"m\">θ</span> marked inside the drop in the diagram: it is clearly less than <span class=\"m\">90<sup>°</sup></span> (acute).",
+          "figure": {
+            "src": "assets/figures/ch09-imp2014-q29-contact-angle.png",
+            "alt": "Liquid drop resting on a solid surface showing acute contact angle θ and interfacial surface tension vectors Sla, Ssa, Ssl.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2014-q29-contact-angle.png",
+              "alt": "Liquid drop resting on a solid surface showing acute contact angle θ and interfacial surface tension vectors Sla, Ssa, Ssl.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "the antiseptic used for cuts and wounds in human flesh have low surface tension. due to low surface tension, they spread over the wounds easily. in the following figure, the angle of contact θ is ______. mechanical properties of fluids angle of contact and capillary rise march 2015 look at the angle θ marked inside the drop in the diagram: it is clearly less than 90° (acute).",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2015,
             "number": 29,
             "part": "a",
-            "page": 44,
-            "keyStatus": "key"
+            "page": 65,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q100",
-          "number": 100,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "id": "ch09-q098",
+          "number": 98,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
-            "March 2013"
+            "March 2015"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2013
+            2015
           ],
-          "questionHtml": "<p>Explain the practical example (shown in the fig) based on the law mentioned in (a).</p>",
-          "questionPlain": "Explain the practical example (shown in the fig) based on the law mentioned in (a).",
+          "questionHtml": "<p>Surface tension causes capillarity. Define capillarity and arrive at the expression for capillary rise in terms of surface tension.</p>",
+          "questionPlain": "Surface tension causes capillarity. Define capillarity and arrive at the expression for capillary rise in terms of surface tension.",
           "stepsHtml": [
-            "The figure shows a girl sitting on a rotating swivel chair with her arms outstretched.",
-            "Because no external torque acts about the vertical axis, angular momentum <span class=\"m\">L = Iω</span> is conserved: when she stretches her arms outward, <span class=\"m\">I</span> increases and <span class=\"m\">ω</span> decreases (spins slower); when she folds her arms close to her chest, <span class=\"m\">I</span> decreases and <span class=\"m\">ω</span> increases (spins faster)."
+            "<strong>Capillarity:</strong> The phenomenon of rise or fall of a liquid inside a narrow (capillary) tube relative to the surrounding liquid level due to surface tension is called capillarity.",
+            "<strong>Derivation:</strong> For a capillary tube of radius <span class=\"m\">a</span> dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>, the concave meniscus has radius of curvature <span class=\"m\">r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "Pressure just below the meniscus is <span class=\"m\">P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>. Equating pressure at the outside liquid level gives <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>With <span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span>, stretching her arms increases <span class=\"m\">I</span> and slows her rotation (<span class=\"m\">ω</span> decreases), whereas folding her arms decreases <span class=\"m\">I</span> and speeds up her rotation (<span class=\"m\">ω</span> increases).</p>",
-          "boardTip": "Describe both poses (arms stretched vs folded) using $L = I\\omega = \\text{constant}$.",
-          "boardTipHtml": "Describe both poses (arms stretched vs folded) using <span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span>.",
+          "finalAnswerHtml": "<p>Capillarity is the rise or fall of a liquid in a narrow tube due to surface tension.</p><div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Do not skip the definition of capillarity (mention both <em>rise or fall</em>) before deriving $h$.",
+          "boardTipHtml": "Do not skip the definition of capillarity (mention both <em>rise or fall</em>) before deriving <span class=\"m\">h</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "surface tension causes capillarity. define capillarity and arrive at the expression for capillary rise in terms of surface tension. mechanical properties of fluids angle of contact and capillary rise march 2015 do not skip the definition of capillarity (mention both rise or fall ) before deriving h .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2015,
+            "number": 29,
+            "part": "b",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q099",
+          "number": 99,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "March 2015"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2015
+          ],
+          "questionHtml": "<p>In a capillary tube, water rises to a height [<span class=\"m\">h</span>]. If the capillary tube is inclined at an angle <span class=\"m\">60<sup>°</sup></span> with the vertical, what will be the length of the water column in the tube?</p>",
+          "questionPlain": "In a capillary tube, water rises to a height [ h ]. If the capillary tube is inclined at an angle 60° with the vertical, what will be the length of the water column in the tube?",
+          "stepsHtml": [
+            "The vertical capillary rise <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span> depends only on the vertical hydrostatic head, so the vertical height of the meniscus above the outside surface remains <span class=\"m\">h</span> even when the tube is tilted.",
+            "If the tube is inclined at angle <span class=\"m\">α = 60<sup>°</sup></span> to the vertical and the liquid column occupies length <span class=\"m\">l</span> along the tube, then <span class=\"m\">l<span class=\"mop\">cos</span> 60<sup>°</sup> = h</span>.",
+            "Solve for <span class=\"m\">l</span>: <span class=\"m\">l = <span class=\"frac\"><span class=\"num\">h</span><span class=\"den\"><span class=\"mop\">cos</span> 60<sup>°</sup></span></span> = <span class=\"frac\"><span class=\"num\">h</span><span class=\"den\">1/2</span></span> = 2h</span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">l = 2h</span> (twice the vertical capillary rise <span class=\"m\">h</span>).</p>",
+          "boardTip": "Vertical height $h$ stays constant, so $l = h / \\cos\\alpha$; here $\\cos 60^\\circ = \\frac{1}{2}$ gives $l = 2h$.",
+          "boardTipHtml": "Vertical height <span class=\"m\">h</span> stays constant, so <span class=\"m\">l = h / <span class=\"mop\">cos</span>α</span>; here <span class=\"m\"><span class=\"mop\">cos</span> 60<sup>°</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> gives <span class=\"m\">l = 2h</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "in a capillary tube, water rises to a height [ h ]. if the capillary tube is inclined at an angle 60° with the vertical, what will be the length of the water column in the tube? mechanical properties of fluids angle of contact and capillary rise march 2015 vertical height h stays constant, so l = h / cos α ; here cos 60° = 1 2 gives l = 2h .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2015,
+            "number": 29,
+            "part": "c",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q100",
+          "number": 100,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2014"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2014
+          ],
+          "questionHtml": "<p>Law of conservation of energy is a universal law for all states of matter. Which theorem gives the law of conservation of energy for a flowing liquid?</p>",
+          "questionPlain": "Law of conservation of energy is a universal law for all states of matter. Which theorem gives the law of conservation of energy for a flowing liquid?",
+          "stepsHtml": [
+            "For a steady, non-viscous, incompressible fluid, mechanical work done by pressure forces equals the sum of changes in kinetic energy and gravitational potential energy.",
+            "This conservation of mechanical energy per unit volume along a streamline is expressed by <strong>Bernoulli's theorem</strong> (Bernoulli's principle)."
+          ],
+          "finalAnswerHtml": "<p>Bernoulli's theorem (Bernoulli's principle).</p>",
+          "boardTip": "Answer directly: <em>Bernoulli's theorem</em>.",
+          "boardTipHtml": "Answer directly: <em>Bernoulli's theorem</em>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "law of conservation of energy is a universal law for all states of matter. which theorem gives the law of conservation of energy for a flowing liquid? mechanical properties of fluids bernoulli's principle: statement and proof improvement 2014 answer directly: bernoulli's theorem .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2014,
+            "number": 30,
+            "part": "a",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q101",
+          "number": 101,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
+          "examTags": [
+            "Improvement 2014"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2014
+          ],
+          "questionHtml": "<p>State and prove the above theorem [Bernoulli's theorem].</p>",
+          "questionPlain": "State and prove the above theorem [Bernoulli's theorem].",
+          "stepsHtml": [
+            "<strong>Statement:</strong> Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> In time <span class=\"m\">Δ t</span>, equal volume <span class=\"m\">Δ V = a<sub>1</sub> v<sub>1</sub> Δ t = a<sub>2</sub> v<sub>2</sub> Δ t</span> (mass <span class=\"m\">m = ρΔ V</span>) moves from section <span class=\"m\">A</span> (<span class=\"m\">a<sub>1</sub>, P<sub>1</sub>, v<sub>1</sub>, h<sub>1</sub></span>) to <span class=\"m\">B</span> (<span class=\"m\">a<sub>2</sub>, P<sub>2</sub>, v<sub>2</sub>, h<sub>2</sub></span>) as shown.",
+            "Equating pressure work <span class=\"m\">(P<sub>1</sub> - P<sub>2</sub>)Δ V</span> to <span class=\"m\">Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span> and dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Include the diagram, statement, and work–energy derivation.",
+          "boardTipHtml": "Include the diagram, statement, and work–energy derivation.",
           "figure": {
-            "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
-            "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+            "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+            "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
             "caption": "Source: HSSLive (Aneesh G)",
-            "placement": "question"
+            "placement": "answer"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-imp2018-q13-swivel-chair.png",
-              "alt": "Girl seated on a rotating swivel chair with arms outstretched.",
+              "src": "assets/figures/ch09-imp2020-q04-bernoulli.png",
+              "alt": "Streamline flow through a curved pipe from cross-sectional area a1, velocity v1, pressure P1 at height h1 to area a2, velocity v2, pressure P2 at height h2 above reference level.",
               "caption": "Source: HSSLive (Aneesh G)",
-              "placement": "question"
+              "placement": "answer"
             }
           ],
-          "searchText": "explain the practical example (shown in the fig) based on the law mentioned in (a). system of particles and rotational motion conservation of angular momentum applications march 2013 describe both poses (arms stretched vs folded) using l = iω = constant .",
+          "searchText": "state and prove the above theorem [bernoulli's theorem]. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2014 include the diagram, statement, and work–energy derivation.",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2013,
-            "number": 29,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2014,
+            "number": 30,
             "part": "b",
-            "page": 45,
-            "keyStatus": "key"
+            "page": 65,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q101",
-          "number": 101,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2013"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2013
-          ],
-          "questionHtml": "<p>How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top?</p>",
-          "questionPlain": "How will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top?",
-          "stepsHtml": [
-            "Spin both eggs gently on a flat table top with the same effort. The <strong>hard-boiled egg</strong> spins faster and for a longer time, whereas the <strong>raw egg</strong> spins more slowly and stops quickly.",
-            "<em>Reason:</em> A hard-boiled egg is solid inside and rotates as a single rigid body with smaller moment of inertia <span class=\"m\">I</span>. In a raw egg, the liquid interior lags behind and is flung outward toward the shell, giving a larger effective <span class=\"m\">I</span> (smaller <span class=\"m\">ω</span> for the same angular momentum) and rapid energy dissipation due to internal fluid viscosity."
-          ],
-          "finalAnswerHtml": "<p>Spin each egg on a table: the hard-boiled egg spins faster and longer (solid rigid body, smaller <span class=\"m\">I</span>), while the raw egg spins more slowly and stops sooner (liquid interior increases effective <span class=\"m\">I</span> and dissipates energy).</p>",
-          "boardTip": "Be careful: the raw egg has larger effective $I$ and internal viscous drag, so it spins *slower* and stops *sooner*, not longer.",
-          "boardTipHtml": "Be careful: the raw egg has larger effective <span class=\"m\">I</span> and internal viscous drag, so it spins *slower* and stops *sooner*, not longer.",
-          "figure": null,
-          "figures": [],
-          "searchText": "how will you distinguish a hard-boiled egg and a raw egg by spinning each on a table top? system of particles and rotational motion conservation of angular momentum applications march 2013 be careful: the raw egg has larger effective i and internal viscous drag, so it spins *slower* and stops *sooner*, not longer.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2013,
-            "number": 29,
-            "part": "c",
-            "page": 45,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q102",
+          "id": "ch09-q102",
           "number": 102,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "March 2013"
+            "Improvement 2014"
           ],
           "topicIds": [
-            "ch06-t05"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2013
+            2014
           ],
-          "questionHtml": "<p>A solid cylinder of mass <span class=\"m\">20&nbsp;<span class=\"mop\">kg</span></span> rotates about its axis with an angular speed of <span class=\"m\">100&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span>. The radius of the cylinder is <span class=\"m\">0.25&nbsp;<span class=\"mop\">m</span></span>. What is the magnitude of angular momentum of the cylinder about its axis?</p>",
-          "questionPlain": "A solid cylinder of mass 20 kg rotates about its axis with an angular speed of 100 rad\\,s -1 . The radius of the cylinder is 0.25 m . What is the magnitude of angular momentum of the cylinder about its axis?",
+          "questionHtml": "<p>A liquid surface behaves like a stretched elastic membrane. Name the liquid property for the above behaviour.</p>",
+          "questionPlain": "A liquid surface behaves like a stretched elastic membrane. Name the liquid property for the above behaviour.",
           "stepsHtml": [
-            "Moment of inertia of the solid cylinder about its axis: <div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 20 × (0.25)<sup>2</sup> = 0.625&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>.</div>",
-            "Magnitude of angular momentum: <div class=\"eq\">L = Iω = 0.625 × 100 = 62.5&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup>&nbsp;(<span class=\"mtext\">or </span><span class=\"mop\">J\\,s</span>).</div>"
+            "Molecules at the free surface of a liquid experience a net inward cohesive attraction, causing the surface to tend to contract to minimum area.",
+            "This property is called <strong>surface tension</strong>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">L = 62.5&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup>&nbsp;(<span class=\"mtext\">or </span>62.5&nbsp;<span class=\"mop\">J\\,s</span>)</div>",
-          "boardTip": "Do not forget the factor $\\frac{1}{2}$ in $I = \\frac{1}{2}MR^2$ for a solid cylinder, and include the unit.",
-          "boardTipHtml": "Do not forget the factor <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> in <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup></span> for a solid cylinder, and include the unit.",
+          "finalAnswerHtml": "<p>Surface tension.</p>",
+          "boardTip": "One-phrase answer: <em>Surface tension</em>.",
+          "boardTipHtml": "One-phrase answer: <em>Surface tension</em>.",
           "figure": null,
           "figures": [],
-          "searchText": "a solid cylinder of mass 20 kg rotates about its axis with an angular speed of 100 rad\\,s -1 . the radius of the cylinder is 0.25 m . what is the magnitude of angular momentum of the cylinder about its axis? system of particles and rotational motion rotational kinetic energy and dynamics march 2013 do not forget the factor 1 2 in i = 1 2 mr2 for a solid cylinder, and include the unit.",
+          "searchText": "a liquid surface behaves like a stretched elastic membrane. name the liquid property for the above behaviour. mechanical properties of fluids surface tension and excess pressure in drops improvement 2014 one-phrase answer: surface tension .",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2013,
-            "number": 29,
-            "part": "d",
-            "page": 45,
-            "keyStatus": "key"
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2014,
+            "number": 31,
+            "part": "a",
+            "page": 65,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q103",
+          "id": "ch09-q103",
           "number": 103,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Improvement 2012"
+            "Improvement 2014"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2012
+            2014
           ],
-          "questionHtml": "<p>A solid sphere of mass '<span class=\"m\">m</span>' and radius '<span class=\"m\">r</span>' starts from rest and rolls down along an inclined plane as shown. Write an expression for the moment of inertia of the sphere about its axis passing through the centre.</p>",
-          "questionPlain": "A solid sphere of mass ' m ' and radius ' r ' starts from rest and rolls down along an inclined plane as shown. Write an expression for the moment of inertia of the sphere about its axis passing through the centre.",
+          "questionHtml": "<p>Define angle of contact. What is its value for pure water with glass?</p>",
+          "questionPlain": "Define angle of contact. What is its value for pure water with glass?",
           "stepsHtml": [
-            "For a solid uniform sphere of mass <span class=\"m\">m</span> and radius <span class=\"m\">r</span>, every axis passing through its centre is a diameter.",
-            "Its moment of inertia about a central axis (diameter) is <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>mr<sup>2</sup></span>."
+            "<strong>Definition:</strong> Angle of contact (<span class=\"m\">θ</span>) is the angle between the tangent to the liquid surface at the point of contact and the solid surface inside the liquid.",
+            "<strong>Value for pure water with clean glass:</strong> <span class=\"m\">θ ≈ 0<sup>°</sup></span> (zero)."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>mr<sup>2</sup></div>",
-          "boardTip": "Match the question's symbols ($m$ and $r$, lowercase) in your formula.",
-          "boardTipHtml": "Match the question's symbols (<span class=\"m\">m</span> and <span class=\"m\">r</span>, lowercase) in your formula.",
-          "figure": {
-            "src": "assets/figures/ch06-imp2012-q30-sphere-incline-abc.png",
-            "alt": "Solid sphere rolling down right-angled inclined plane ABC of height h and angle θ.",
-            "caption": "Source: HSSLive (Aneesh G)",
-            "placement": "question"
-          },
-          "figures": [
-            {
-              "src": "assets/figures/ch06-imp2012-q30-sphere-incline-abc.png",
-              "alt": "Solid sphere rolling down right-angled inclined plane ABC of height h and angle θ.",
-              "caption": "Source: HSSLive (Aneesh G)",
-              "placement": "question"
-            }
-          ],
-          "searchText": "a solid sphere of mass ' m ' and radius ' r ' starts from rest and rolls down along an inclined plane as shown. write an expression for the moment of inertia of the sphere about its axis passing through the centre. system of particles and rotational motion moment of inertia and radius of gyration improvement 2012 match the question's symbols ( m and r , lowercase) in your formula.",
+          "finalAnswerHtml": "<p>The angle between the tangent to the liquid surface at the point of contact and the solid surface inside the liquid. For pure water and clean glass, <span class=\"m\">θ ≈ 0<sup>°</sup></span> (for ordinary tap water on glass, acute <span class=\"m\">∼ 8<sup>°</sup></span>).</p>",
+          "boardTip": "Specify $0^\\circ$ for <em>pure water and clean glass</em>, as explicitly asked.",
+          "boardTipHtml": "Specify <span class=\"m\">0<sup>°</sup></span> for <em>pure water and clean glass</em>, as explicitly asked.",
+          "figure": null,
+          "figures": [],
+          "searchText": "define angle of contact. what is its value for pure water with glass? mechanical properties of fluids angle of contact and capillary rise improvement 2014 specify 0° for pure water and clean glass , as explicitly asked.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2012,
-            "number": 30,
-            "part": "a",
-            "page": 45,
-            "keyStatus": "key"
+            "year": 2014,
+            "number": 31,
+            "part": "b",
+            "page": 65,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q104",
+          "id": "ch09-q104",
           "number": 104,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Improvement 2012"
+            "Improvement 2014"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2012
+            2014
           ],
-          "questionHtml": "<p>Why moment of inertia is also called as rotational inertia?</p>",
-          "questionPlain": "Why moment of inertia is also called as rotational inertia?",
+          "questionHtml": "<p>Derive an expression for the rise of liquid in a capillary tube of radius <span class=\"m\">r</span>, having density <span class=\"m\">ρ</span> and surface tension <span class=\"m\">S</span>.</p>",
+          "questionPlain": "Derive an expression for the rise of liquid in a capillary tube of radius r , having density ρ and surface tension S .",
           "stepsHtml": [
-            "Inertia in linear motion is the tendency of a body to resist any change in its state of rest or uniform linear motion, measured by mass <span class=\"m\">m</span>.",
-            "In rotational motion, moment of inertia <span class=\"m\">I</span> resists any change in the body's state of rest or uniform rotation about an axis (<span class=\"m\">τ = Iα</span>); hence it is called rotational inertia."
+            "Consider a capillary tube of radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the diagram) dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>. Let the liquid rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">R</span> (labelled <span class=\"m\">r</span> in the diagram).",
+            "From geometry, <span class=\"m\"><span class=\"mop\">cos</span>θ = <span class=\"frac\"><span class=\"num\">r</span><span class=\"den\">R</span></span> ⟹ R = <span class=\"frac\"><span class=\"num\">r</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "Pressure just below the meniscus is <span class=\"m\">P<sub>0</sub> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span></span>, while hydrostatic balance at the outside surface level gives <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>.",
+            "Equating gives <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">r</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></span>."
           ],
-          "finalAnswerHtml": "<p>Because moment of inertia measures the resistance of a body to any change in its state of rest or uniform rotational motion about an axis.</p>",
-          "boardTip": "Contrast linear inertia (mass) with rotational inertia (moment of inertia).",
-          "boardTipHtml": "Contrast linear inertia (mass) with rotational inertia (moment of inertia).",
-          "figure": null,
-          "figures": [],
-          "searchText": "why moment of inertia is also called as rotational inertia? system of particles and rotational motion moment of inertia and radius of gyration improvement 2012 contrast linear inertia (mass) with rotational inertia (moment of inertia).",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2012,
-            "number": 30,
-            "part": "b",
-            "page": 45,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q105",
-          "number": 105,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2012"
-          ],
-          "topicIds": [
-            "ch06-t08"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
-            }
-          ],
-          "topicYears": [
-            2012
-          ],
-          "questionHtml": "<p>Find the velocity when it reaches the ground.</p>",
-          "questionPlain": "Find the velocity when it reaches the ground.",
-          "stepsHtml": [
-            "From the diagram, the sphere starts from rest at vertical height <span class=\"m\">h</span> and rolls without slipping (<span class=\"m\">ω = v/r</span>) to the base.",
-            "By conservation of mechanical energy: <div class=\"eq\">mgh = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(<span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>mr<sup>2</sup>)<span class=\"frac\"><span class=\"num\">v<sup>2</sup></span><span class=\"den\">r<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">10</span></span>mv<sup>2</sup>.</div>",
-            "Solving for <span class=\"m\">v</span> gives <span class=\"m\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">10</span><span class=\"den\">7</span></span>gh</span></span></div>",
-          "boardTip": "Show both $K_{\\text{trans}}$ and $K_{\\text{rot}}$ explicitly before solving for $v$.",
-          "boardTipHtml": "Show both <span class=\"m\">K<sub><span class=\"mtext\">trans</span></sub></span> and <span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub></span> explicitly before solving for <span class=\"m\">v</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "find the velocity when it reaches the ground. system of particles and rotational motion rolling motion on level and inclined planes improvement 2012 show both k trans and k rot explicitly before solving for v .",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2012,
-            "number": 30,
-            "part": "c",
-            "page": 45,
-            "keyStatus": "authored"
-          }
-        },
-        {
-          "id": "ch06-q106",
-          "number": 106,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2012"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2012
-          ],
-          "questionHtml": "<p>Rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. What do you mean by the radius of gyration of a rolling body?</p>",
-          "questionPlain": "Rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. What do you mean by the radius of gyration of a rolling body?",
-          "stepsHtml": [
-            "The <strong>radius of gyration</strong> <span class=\"m\">K</span> of a body about a given axis is the radial distance from the axis at which the entire mass <span class=\"m\">M</span> of the body could be concentrated as a point mass so that it would have the same moment of inertia <span class=\"m\">I</span> about that axis.",
-            "Mathematically, <span class=\"m\">I = MK<sup>2</sup></span>, so <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">I</span><span class=\"den\">M</span></span></span></span></span> (SI unit: <span class=\"m\"><span class=\"mop\">m</span></span>)."
-          ],
-          "finalAnswerHtml": "<p>Radius of gyration <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">I</span><span class=\"den\">M</span></span></span></span></span> is the distance from the axis of rotation at which the whole mass may be assumed concentrated to give the same moment of inertia <span class=\"m\">I = MK<sup>2</sup></span>.</p>",
-          "boardTip": "Include both the physical definition and the formula $K = \\sqrt{I/M}$ (mentioning it depends on axis and mass distribution).",
-          "boardTipHtml": "Include both the physical definition and the formula <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">I/M</span></span></span> (mentioning it depends on axis and mass distribution).",
-          "figure": null,
-          "figures": [],
-          "searchText": "rotational inertia is the tendency of a rotating body to resist any change in its state of rotational motion. what do you mean by the radius of gyration of a rolling body? system of particles and rotational motion moment of inertia and radius of gyration march 2012 include both the physical definition and the formula k = √ i/m (mentioning it depends on axis and mass distribution).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2012,
-            "number": 31,
-            "part": "a",
-            "page": 45,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q107",
-          "number": 107,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2012"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2012
-          ],
-          "questionHtml": "<p>Show that the disc has the moment of inertia <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span> about an axis perpendicular to the disc at its centre.</p>",
-          "questionPlain": "Show that the disc has the moment of inertia I = MR2 2 about an axis perpendicular to the disc at its centre.",
-          "stepsHtml": [
-            "Consider a uniform circular disc of mass <span class=\"m\">M</span>, radius <span class=\"m\">R</span>, and surface mass density <span class=\"m\">σ = <span class=\"frac\"><span class=\"num\">M</span><span class=\"den\">π R<sup>2</sup></span></span></span>.",
-            "Divide it into concentric thin rings; a ring of radius <span class=\"m\">r</span> and width <span class=\"m\">dr</span> has area <span class=\"m\">2π r dr</span> and mass <span class=\"m\">dm = σ(2π r dr) = <span class=\"frac\"><span class=\"num\">2M</span><span class=\"den\">R<sup>2</sup></span></span>r dr</span>.",
-            "The moment of inertia of this elementary ring about the central perpendicular axis is <span class=\"m\">dI = r<sup>2</sup> dm = <span class=\"frac\"><span class=\"num\">2M</span><span class=\"den\">R<sup>2</sup></span></span>r<sup>3</sup> dr</span>.",
-            "Integrating from <span class=\"m\">r = 0</span> to <span class=\"m\">r = R</span>: <div class=\"eq\">I = <span class=\"op-limits\"><span class=\"op\">∫</span><span class=\"lim\"><span>R</span><span>0</span></span></span> <span class=\"frac\"><span class=\"num\">2M</span><span class=\"den\">R<sup>2</sup></span></span>r<sup>3</sup> dr = <span class=\"frac\"><span class=\"num\">2M</span><span class=\"den\">R<sup>2</sup></span></span>[<span class=\"frac\"><span class=\"num\">r<sup>4</sup></span><span class=\"den\">4</span></span>]<sub>0</sub><sup>R</sup> = <span class=\"frac\"><span class=\"num\">2M</span><span class=\"den\">R<sup>2</sup></span></span>·<span class=\"frac\"><span class=\"num\">R<sup>4</sup></span><span class=\"den\">4</span></span> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></div>",
-          "boardTip": "Clearly define the elementary concentric ring ($dm = \\frac{2M}{R^2}r\\,dr$) and integrate $r^2\\,dm$ from $0$ to $R$.",
-          "boardTipHtml": "Clearly define the elementary concentric ring (<span class=\"m\">dm = <span class=\"frac\"><span class=\"num\">2M</span><span class=\"den\">R<sup>2</sup></span></span>r dr</span>) and integrate <span class=\"m\">r<sup>2</sup> dm</span> from <span class=\"m\">0</span> to <span class=\"m\">R</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "show that the disc has the moment of inertia i = mr2 2 about an axis perpendicular to the disc at its centre. system of particles and rotational motion moment of inertia and radius of gyration march 2012 clearly define the elementary concentric ring ( dm = 2m r2 r dr ) and integrate r2 dm from 0 to r .",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2012,
-            "number": 31,
-            "part": "b",
-            "page": 45,
-            "keyStatus": "authored"
-          }
-        },
-        {
-          "id": "ch06-q108",
-          "number": 108,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2012"
-          ],
-          "topicIds": [
-            "ch06-t02"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
-            }
-          ],
-          "topicYears": [
-            2012
-          ],
-          "questionHtml": "<p>The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.</p>",
-          "questionPlain": "The figure shows two different spinning poses of a ballet dancer. In which spinning pose does the ballet dancer have less angular velocity? Justify your answer.",
-          "stepsHtml": [
-            "No external torque acts on the spinning dancer about the vertical axis, so angular momentum <span class=\"m\">L = Iω</span> is conserved.",
-            "In <strong>Fig (a)</strong>, her arms are outstretched, placing mass farther from the axis of rotation and giving a larger moment of inertia <span class=\"m\">I</span> than in Fig (b).",
-            "Since <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">L</span><span class=\"den\">I</span></span></span>, a larger moment of inertia <span class=\"m\">I</span> results in a smaller angular velocity <span class=\"m\">ω</span>. Thus she has less angular velocity in <strong>Fig (a)</strong>."
-          ],
-          "finalAnswerHtml": "<p><strong>Fig (a)</strong> — with arms outstretched, her moment of inertia <span class=\"m\">I</span> is larger, so by conservation of angular momentum (<span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span>), her angular velocity <span class=\"m\">ω</span> is smaller.</p>",
-          "boardTip": "State 'Fig (a)' first and justify via $L = I\\omega = \\text{constant}$.",
-          "boardTipHtml": "State 'Fig (a)' first and justify via <span class=\"m\">L = Iω = <span class=\"mtext\">constant</span></span>.",
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">rρ g</span></span></div>",
+          "boardTip": "Use $r$ for tube radius as given in the question and a distinct symbol $R$ for the meniscus radius of curvature.",
+          "boardTipHtml": "Use <span class=\"m\">r</span> for tube radius as given in the question and a distinct symbol <span class=\"m\">R</span> for the meniscus radius of curvature.",
           "figure": {
-            "src": "assets/figures/ch06-march2012-q31c-dancer.png",
-            "alt": "Two spinning poses of a ballet dancer: Fig (a) with arms outstretched and Fig (b) with arms folded across the chest.",
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive an expression for the rise of liquid in a capillary tube of radius r , having density ρ and surface tension s . mechanical properties of fluids angle of contact and capillary rise improvement 2014 use r for tube radius as given in the question and a distinct symbol r for the meniscus radius of curvature.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2014,
+            "number": 31,
+            "part": "c",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q105",
+          "number": 105,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2014"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2014
+          ],
+          "questionHtml": "<p>Fill in the blanks.<br>Venturimeter : Bernoulli's theorem<br>Hydraulic lift : ______</p>",
+          "questionPlain": "Fill in the blanks. Venturimeter : Bernoulli's theorem Hydraulic lift : ______",
+          "stepsHtml": [
+            "A venturimeter measures fluid flow speed using Bernoulli's theorem.",
+            "Similarly, a hydraulic lift multiplies force using <strong>Pascal's law</strong>."
+          ],
+          "finalAnswerHtml": "<p>Pascal's law.</p>",
+          "boardTip": "Remember the standard analogy pair: Venturimeter $\\leftrightarrow$ Bernoulli's theorem; Hydraulic lift $\\leftrightarrow$ Pascal's law.",
+          "boardTipHtml": "Remember the standard analogy pair: Venturimeter <span class=\"m\">↔</span> Bernoulli's theorem; Hydraulic lift <span class=\"m\">↔</span> Pascal's law.",
+          "figure": null,
+          "figures": [],
+          "searchText": "fill in the blanks. venturimeter : bernoulli's theorem hydraulic lift : ______ mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2014 remember the standard analogy pair: venturimeter ↔ bernoulli's theorem; hydraulic lift ↔ pascal's law.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2014,
+            "number": 32,
+            "part": "",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q106",
+          "number": 106,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2014"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2014
+          ],
+          "questionHtml": "<p>The viscous force exists when there is a relative motion between the layers of the fluid. State true or false: &ldquo;The viscosity of gases decreases with an increase in temperature.&rdquo;</p>",
+          "questionPlain": "The viscous force exists when there is a relative motion between the layers of the fluid. State true or false: “The viscosity of gases decreases with an increase in temperature.”",
+          "stepsHtml": [
+            "In gases, viscosity arises mainly from molecular momentum transfer between adjacent layers moving at different speeds.",
+            "When temperature rises, gas molecules move faster (<span class=\"m\"><span class=\"bar\">v</span> ∝ <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">T</span></span></span>), increasing momentum transfer across layers, so the viscosity of gases <strong>increases</strong> with temperature. Hence the statement is <strong>False</strong>."
+          ],
+          "finalAnswerHtml": "<p><strong>False</strong> (viscosity of gases <em>increases</em> with increase in temperature, whereas that of liquids decreases).</p>",
+          "boardTip": "Liquids: viscosity decreases with $T$; gases: viscosity increases with $T$.",
+          "boardTipHtml": "Liquids: viscosity decreases with <span class=\"m\">T</span>; gases: viscosity increases with <span class=\"m\">T</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the viscous force exists when there is a relative motion between the layers of the fluid. state true or false: “the viscosity of gases decreases with an increase in temperature.” mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2014 liquids: viscosity decreases with t ; gases: viscosity increases with t .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2014,
+            "number": 33,
+            "part": "a",
+            "page": 65,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q107",
+          "number": 107,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
+          "examTags": [
+            "March 2014"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2014
+          ],
+          "questionHtml": "<p>Obtain the expression for the terminal velocity attained by an object falling through a viscous medium.</p>",
+          "questionPlain": "Obtain the expression for the terminal velocity attained by an object falling through a viscous medium.",
+          "stepsHtml": [
+            "Consider a solid sphere of radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the diagram) and density <span class=\"m\">ρ</span> falling through a viscous medium of density <span class=\"m\">σ</span> and coefficient of viscosity <span class=\"m\">η</span>.",
+            "At terminal velocity <span class=\"m\">v<sub>t</sub></span>, the downward weight <span class=\"m\">F<sub>G</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span> is balanced by the upward buoyant force <span class=\"m\">F<sub>B</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span> and upward viscous drag <span class=\"m\">F<sub>v</sub> = 6πη r v<sub>t</sub></span>.",
+            "Equating forces: <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g + 6πη r v<sub>t</sub> ⟹ 6πη r v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> (ρ - σ) g</span>, yielding <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></div>",
+          "boardTip": "Include the free-body diagram showing $F_G$ downward and $F_B, F_v$ upward.",
+          "boardTipHtml": "Include the free-body diagram showing <span class=\"m\">F<sub>G</sub></span> downward and <span class=\"m\">F<sub>B</sub>, F<sub>v</sub></span> upward.",
+          "figure": {
+            "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+            "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+              "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "obtain the expression for the terminal velocity attained by an object falling through a viscous medium. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2014 include the free-body diagram showing fg downward and fb, fv upward.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2014,
+            "number": 33,
+            "part": "b",
+            "page": 66,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q108",
+          "number": 108,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "March 2014"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2014
+          ],
+          "questionHtml": "<p>The speed–time graph of a falling sky diver is shown below. During the fall he opens his parachute. Which part of the graph shows the sky diver falling with terminal velocity?</p>",
+          "questionPlain": "The speed–time graph of a falling sky diver is shown below. During the fall he opens his parachute. Which part of the graph shows the sky diver falling with terminal velocity?",
+          "stepsHtml": [
+            "Terminal velocity corresponds to zero acceleration, which appears on a speed–time graph as a horizontal line (constant speed).",
+            "Region <span class=\"m\">A</span> shows initial acceleration, region <span class=\"m\">B</span> is a constant-speed plateau (terminal velocity before opening the parachute), region <span class=\"m\">C</span> is rapid deceleration when the parachute opens, and region <span class=\"m\">D</span> is the final constant-speed plateau at the lower terminal velocity with the parachute open."
+          ],
+          "finalAnswerHtml": "<p><strong>Region D</strong> (terminal velocity after opening the parachute; <strong>region B</strong> also represents the higher terminal velocity before the parachute opens).</p>",
+          "boardTip": "On a speed–time plot, a horizontal plateau means zero acceleration (terminal velocity); both $B$ (pre-parachute) and $D$ (post-parachute) are terminal-velocity plateaus.",
+          "boardTipHtml": "On a speed–time plot, a horizontal plateau means zero acceleration (terminal velocity); both <span class=\"m\">B</span> (pre-parachute) and <span class=\"m\">D</span> (post-parachute) are terminal-velocity plateaus.",
+          "figure": {
+            "src": "assets/figures/ch09-march2014-q33c-skydiver.png",
+            "alt": "Speed-time graph of a falling skydiver showing acceleration A, plateau B before parachute opens, sharp deceleration C, and lower terminal velocity D.",
             "caption": "Source: HSSLive (Aneesh G)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-march2012-q31c-dancer.png",
-              "alt": "Two spinning poses of a ballet dancer: Fig (a) with arms outstretched and Fig (b) with arms folded across the chest.",
+              "src": "assets/figures/ch09-march2014-q33c-skydiver.png",
+              "alt": "Speed-time graph of a falling skydiver showing acceleration A, plateau B before parachute opens, sharp deceleration C, and lower terminal velocity D.",
               "caption": "Source: HSSLive (Aneesh G)",
               "placement": "question"
             }
           ],
-          "searchText": "the figure shows two different spinning poses of a ballet dancer. in which spinning pose does the ballet dancer have less angular velocity? justify your answer. system of particles and rotational motion conservation of angular momentum applications march 2012 state 'fig (a)' first and justify via l = iω = constant .",
+          "searchText": "the speed–time graph of a falling sky diver is shown below. during the fall he opens his parachute. which part of the graph shows the sky diver falling with terminal velocity? mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2014 on a speed–time plot, a horizontal plateau means zero acceleration (terminal velocity); both b (pre-parachute) and d (post-parachute) are terminal-velocity plateaus.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2012,
-            "number": 31,
+            "year": 2014,
+            "number": 33,
             "part": "c",
-            "page": 45,
-            "keyStatus": "key"
+            "page": 66,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q109",
+          "id": "ch09-q109",
           "number": 109,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "Improvement 2011"
+            "March 2014"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2011
+            2014
           ],
-          "questionHtml": "<p>Moment of inertia plays the same role in rotational motion as mass in linear motion. The moment of inertia of a body changes when the axis of rotation changes. State the parallel axes theorem on moment of inertia.</p>",
-          "questionPlain": "Moment of inertia plays the same role in rotational motion as mass in linear motion. The moment of inertia of a body changes when the axis of rotation changes. State the parallel axes theorem on moment of inertia.",
+          "questionHtml": "<p>There is always an excess of pressure inside drops and bubbles. State true or false: &ldquo;A drop of liquid under no external forces is always spherical in shape.&rdquo;</p>",
+          "questionPlain": "There is always an excess of pressure inside drops and bubbles. State true or false: “A drop of liquid under no external forces is always spherical in shape.”",
           "stepsHtml": [
-            "The theorem of parallel axes states that the moment of inertia of a body about any axis is equal to the sum of its moment of inertia about a parallel axis passing through its centre of mass and the product of its mass and the square of the perpendicular distance between the two parallel axes.",
-            "In symbols: <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>."
+            "Surface tension causes any free liquid surface to minimise its surface area (and hence surface energy).",
+            "Since a sphere encloses a given volume with the smallest possible surface area, an undisturbed drop with no external forces is always spherical. Thus the statement is <strong>True</strong>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span> (for any axis parallel to an axis through the centre of mass at perpendicular distance <span class=\"m\">d</span>).</p>",
-          "boardTip": "Always mention that the reference axis $I_{\\text{cm}}$ passes through the centre of mass and is parallel to the chosen axis.",
-          "boardTipHtml": "Always mention that the reference axis <span class=\"m\">I<sub><span class=\"mtext\">cm</span></sub></span> passes through the centre of mass and is parallel to the chosen axis.",
+          "finalAnswerHtml": "<p><strong>True.</strong></p>",
+          "boardTip": "Without gravity or air drag, surface tension pulls a drop into an exact sphere.",
+          "boardTipHtml": "Without gravity or air drag, surface tension pulls a drop into an exact sphere.",
           "figure": null,
           "figures": [],
-          "searchText": "moment of inertia plays the same role in rotational motion as mass in linear motion. the moment of inertia of a body changes when the axis of rotation changes. state the parallel axes theorem on moment of inertia. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2011 always mention that the reference axis i cm passes through the centre of mass and is parallel to the chosen axis.",
+          "searchText": "there is always an excess of pressure inside drops and bubbles. state true or false: “a drop of liquid under no external forces is always spherical in shape.” mechanical properties of fluids surface tension and excess pressure in drops march 2014 without gravity or air drag, surface tension pulls a drop into an exact sphere.",
           "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2011,
-            "number": 32,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2014,
+            "number": 34,
             "part": "a",
-            "page": 46,
-            "keyStatus": "key"
+            "page": 66,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q110",
+          "id": "ch09-q110",
           "number": 110,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
           "examTags": [
-            "Improvement 2011"
+            "March 2014"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2011
+            2014
           ],
-          "questionHtml": "<p>Write the relation between moment of inertia and angular momentum.</p>",
-          "questionPlain": "Write the relation between moment of inertia and angular momentum.",
+          "questionHtml": "<p>Obtain an expression for excess pressure inside a drop of radius <span class=\"m\">r</span> and surface tension <span class=\"m\">S</span>.</p>",
+          "questionPlain": "Obtain an expression for excess pressure inside a drop of radius r and surface tension S .",
           "stepsHtml": [
-            "For a rigid body rotating about a fixed symmetry axis with angular velocity <span class=\"m\"><span class=\"vec\">ω</span></span>, each particle contributes <span class=\"m\">m<sub>i</sub> r<sub>i</sub><sup>2</sup> ω</span> to the axial angular momentum.",
-            "Summing over the body gives <span class=\"m\">L = Iω</span> (or in vector form <span class=\"m\"><span class=\"vec\">L</span> = I<span class=\"vec\">ω</span></span>)."
+            "Consider a spherical liquid drop of radius <span class=\"m\">r</span> and surface tension <span class=\"m\">S</span> divided into two hemispheres by a central plane.",
+            "Let <span class=\"m\">Δ P = P<sub>i</sub> - P<sub>o</sub></span> be the excess pressure inside the drop. The outward thrust on the flat circular face of one hemisphere is <span class=\"m\">F<sub><span class=\"mtext\">out</span></sub> = Δ P · π r<sup>2</sup></span>.",
+            "The inward force due to surface tension acting along the circular boundary of length <span class=\"m\">2π r</span> is <span class=\"m\">F<sub><span class=\"mtext\">in</span></sub> = S · 2π r</span>.",
+            "In equilibrium, <span class=\"m\">Δ P · π r<sup>2</sup> = 2π r S ⟹ Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span></span>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">L = Iω   (<span class=\"vec\">L</span> = I<span class=\"vec\">ω</span>)</div>",
-          "boardTip": "Define $I$ (moment of inertia about the axis) and $\\omega$ (angular velocity).",
-          "boardTipHtml": "Define <span class=\"m\">I</span> (moment of inertia about the axis) and <span class=\"m\">ω</span> (angular velocity).",
+          "finalAnswerHtml": "<div class=\"eq\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span></div>",
+          "boardTip": "You may alternatively derive it by virtual work ($P_{\\text{excess}}\\cdot 4\\pi r^2 dr = S\\cdot 8\\pi r dr$); both yield $\\frac{2S}{r}$.",
+          "boardTipHtml": "You may alternatively derive it by virtual work (<span class=\"m\">P<sub><span class=\"mtext\">excess</span></sub>· 4π r<sup>2</sup> dr = S· 8π r dr</span>); both yield <span class=\"m\"><span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span></span>.",
           "figure": null,
           "figures": [],
-          "searchText": "write the relation between moment of inertia and angular momentum. system of particles and rotational motion torque, angular momentum, and τ = dl/dt improvement 2011 define i (moment of inertia about the axis) and ω (angular velocity).",
+          "searchText": "obtain an expression for excess pressure inside a drop of radius r and surface tension s . mechanical properties of fluids surface tension and excess pressure in drops march 2014 you may alternatively derive it by virtual work ( p excess · 4π r2 dr = s· 8π r dr ); both yield 2s r .",
           "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2011,
-            "number": 32,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2014,
+            "number": 34,
             "part": "b",
-            "page": 46,
+            "page": 66,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q111",
+          "id": "ch09-q111",
           "number": 111,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "Improvement 2011"
+            "March 2014"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2011
+            2014
           ],
-          "questionHtml": "<p>If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span> (<span class=\"m\">M</span> is the mass of the disc and <span class=\"m\">R</span> is radius), determine its moment of inertia about a diameter and about a tangent.</p>",
-          "questionPlain": "If the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is MR2 2 ( M is the mass of the disc and R is radius), determine its moment of inertia about a diameter and about a tangent.",
+          "questionHtml": "<p>Two soap bubbles A and B are blown at the ends of a tube, as shown below. Choose the correct answer: When the block C is removed...</p><ul><li>(i) The size of A increases and that of B decreases</li><li>(ii) The size of B increases and that of A decreases</li><li>(iii) No change occurs in their sizes</li><li>(iv) Their sizes become equal</li></ul>",
+          "questionPlain": "Two soap bubbles A and B are blown at the ends of a tube, as shown below. Choose the correct answer: When the block C is removed... (i) The size of A increases and that of B decreases (ii) The size of B increases and that of A decreases (iii) No change occurs in their sizes (iv) Their sizes become equal",
           "stepsHtml": [
-            "<strong>About a diameter:</strong> By the perpendicular axes theorem (<span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>) with <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span> and <span class=\"m\">I<sub>z</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>, we get <span class=\"m\">2I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.",
-            "<strong>About a tangent in the plane of the disc (parallel to a diameter):</strong> By the parallel axes theorem with <span class=\"m\">d = R</span>, <div class=\"eq\">I<sub><span class=\"mtext\">tan, in-plane</span></sub> = I<sub>d</sub> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup>.</div>",
-            "<em>(Note: About a tangent perpendicular to the plane of the disc, parallel to <span class=\"m\">I<sub>z</sub></span>: <span class=\"m\">I<sub><span class=\"mtext\">tan, perp</span></sub> = I<sub>z</sub> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></span>.)</em>"
+            "From the diagram, soap bubble <span class=\"m\">A</span> is larger than soap bubble <span class=\"m\">B</span> (<span class=\"m\">R<sub>A</sub> &gt; R<sub>B</sub></span>).",
+            "Since excess pressure inside a soap bubble is <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span></span>, the smaller bubble <span class=\"m\">B</span> has a higher internal air pressure than the larger bubble <span class=\"m\">A</span>.",
+            "When block/stopcock <span class=\"m\">C</span> is removed, air flows from <span class=\"m\">B</span> (higher pressure) into <span class=\"m\">A</span> (lower pressure), so <span class=\"m\">A</span> grows larger and <span class=\"m\">B</span> shrinks."
           ],
-          "finalAnswerHtml": "<p>About a diameter: <span class=\"m\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>; about a tangent in the plane (parallel to a diameter): <span class=\"m\">I<sub><span class=\"mtext\">tan</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup></span> (or <span class=\"m\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></span> if perpendicular to the plane).</p>",
-          "boardTip": "Since 'about a tangent' does not specify its orientation, derive $\\frac{5}{4}MR^2$ (parallel to the diameter just found) and also state $\\frac{3}{2}MR^2$ for a tangent perpendicular to the plane.",
-          "boardTipHtml": "Since 'about a tangent' does not specify its orientation, derive <span class=\"m\"><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup></span> (parallel to the diameter just found) and also state <span class=\"m\"><span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>MR<sup>2</sup></span> for a tangent perpendicular to the plane.",
-          "figure": null,
-          "figures": [],
-          "searchText": "if the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is mr2 2 ( m is the mass of the disc and r is radius), determine its moment of inertia about a diameter and about a tangent. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2011 since 'about a tangent' does not specify its orientation, derive 5 4 mr2 (parallel to the diameter just found) and also state 3 2 mr2 for a tangent perpendicular to the plane.",
+          "finalAnswerHtml": "<p>(i) The size of A increases and that of B decreases.</p>",
+          "boardTip": "Check which bubble is drawn smaller in the figure ($B$ is smaller, so $B$ has higher pressure and pushes air into $A$).",
+          "boardTipHtml": "Check which bubble is drawn smaller in the figure (<span class=\"m\">B</span> is smaller, so <span class=\"m\">B</span> has higher pressure and pushes air into <span class=\"m\">A</span>).",
+          "figure": {
+            "src": "assets/figures/ch09-march2014-q34-soap-bubbles.png",
+            "alt": "Large soap bubble A and small soap bubble B connected through a horizontal tube with stopcock C in the middle.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2014-q34-soap-bubbles.png",
+              "alt": "Large soap bubble A and small soap bubble B connected through a horizontal tube with stopcock C in the middle.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "two soap bubbles a and b are blown at the ends of a tube, as shown below. choose the correct answer: when the block c is removed... (i) the size of a increases and that of b decreases (ii) the size of b increases and that of a decreases (iii) no change occurs in their sizes (iv) their sizes become equal mechanical properties of fluids surface tension and excess pressure in drops march 2014 check which bubble is drawn smaller in the figure ( b is smaller, so b has higher pressure and pushes air into a ).",
           "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2011,
-            "number": 32,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2014,
+            "number": 34,
             "part": "c",
-            "page": 46,
+            "page": 66,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q112",
+          "id": "ch09-q112",
           "number": 112,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "March 2011"
+            "Improvement 2013"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t07"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
             }
           ],
           "topicYears": [
-            2011
+            2013
           ],
-          "questionHtml": "<p>A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy <span class=\"m\">E</span>. Show that the kinetic energy of the body is <span class=\"m\">E(1 + <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span>)</span>, where <span class=\"m\">K</span> is the radius of gyration and <span class=\"m\">R</span> is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc.</p>",
-          "questionPlain": "A body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy E . Show that the kinetic energy of the body is E(1 + K2 R2 ) , where K is the radius of gyration and R is the radius of the body. Using the above relation, find the total kinetic energy of a circular disc.",
+          "questionHtml": "<p>Pick the odd one out from the following:</p><ul><li>(a) Atomiser</li><li>(b) Hydraulic Lift</li><li>(c) Venturimeter</li><li>(d) Aerofoil</li></ul>",
+          "questionPlain": "Pick the odd one out from the following: (a) Atomiser (b) Hydraulic Lift (c) Venturimeter (d) Aerofoil",
           "stepsHtml": [
-            "Given translational kinetic energy <span class=\"m\">E = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup></span>. For rolling without slipping, <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span></span> and <span class=\"m\">I = MK<sup>2</sup></span>.",
-            "Total kinetic energy: <div class=\"eq\">K<sub><span class=\"mtext\">total</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(MK<sup>2</sup>)<span class=\"frac\"><span class=\"num\">v<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup>(1 + <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span>) = E(1 + <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span>).</div>",
-            "For a circular disc rolling about its central perpendicular axis, <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = MK<sup>2</sup> ⟹ <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span>.",
-            "Substituting <span class=\"m\"><span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span> gives <span class=\"m\">K<sub><span class=\"mtext\">total, disc</span></sub> = E(1 + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>) = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>E</span>."
+            "Atomiser, venturimeter, and aerofoil all operate on Bernoulli's principle (pressure drop in regions of higher fluid velocity).",
+            "Hydraulic lift works on Pascal's law (equal transmission of pressure in a static enclosed fluid), so it is the odd one out."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">K<sub><span class=\"mtext\">total</span></sub> = E(1 + <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span>)</span>; for a circular disc, <span class=\"m\">K<sub><span class=\"mtext\">total</span></sub> = <span class=\"frac\"><span class=\"num\">3</span><span class=\"den\">2</span></span>E</span>.</p>",
-          "boardTip": "Remember to answer the second sentence ('find the total kinetic energy of a circular disc') by substituting $K^2/R^2 = \\frac{1}{2}$.",
-          "boardTipHtml": "Remember to answer the second sentence ('find the total kinetic energy of a circular disc') by substituting <span class=\"m\">K<sup>2</sup>/R<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span>.",
+          "finalAnswerHtml": "<p>(b) Hydraulic Lift</p>",
+          "boardTip": "Group the devices by governing law: Bernoulli's principle vs Pascal's law.",
+          "boardTipHtml": "Group the devices by governing law: Bernoulli's principle vs Pascal's law.",
           "figure": null,
           "figures": [],
-          "searchText": "a body rolls over a horizontal, smooth surface without slipping with a translational kinetic energy e . show that the kinetic energy of the body is e(1 + k2 r2 ) , where k is the radius of gyration and r is the radius of the body. using the above relation, find the total kinetic energy of a circular disc. system of particles and rotational motion rolling motion on level and inclined planes march 2011 remember to answer the second sentence ('find the total kinetic energy of a circular disc') by substituting k2/r2 = 1 2 .",
+          "searchText": "pick the odd one out from the following: (a) atomiser (b) hydraulic lift (c) venturimeter (d) aerofoil mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2013 group the devices by governing law: bernoulli's principle vs pascal's law.",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2011,
-            "number": 33,
-            "part": "a",
-            "page": 46,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q113",
-          "number": 113,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2011"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2011
-          ],
-          "questionHtml": "<p>A wheel of mass <span class=\"m\">1000&nbsp;<span class=\"mop\">kg</span></span> and radius <span class=\"m\">1&nbsp;<span class=\"mop\">m</span></span> is rotating at the rate of <span class=\"m\">420&nbsp;<span class=\"mop\">r.p.m.</span></span> What is the constant torque required to stop the wheel in <span class=\"m\">14</span> rotations, assuming the mass to be concentrated at the rim of the wheel?</p>",
-          "questionPlain": "A wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. What is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel?",
-          "stepsHtml": [
-            "Mass at the rim means the wheel behaves as a ring: <span class=\"m\">I = MR<sup>2</sup> = 1000 × (1)<sup>2</sup> = 1000&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>.",
-            "Initial frequency <span class=\"m\">f = <span class=\"frac\"><span class=\"num\">420</span><span class=\"den\">60</span></span> = 7&nbsp;<span class=\"mop\">rev\\,s</span><sup>-1</sup></span>, so initial angular speed <span class=\"m\">ω<sub>0</sub> = 2π f = 14π&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span>, and final angular speed <span class=\"m\">ω = 0</span>.",
-            "Angular displacement in <span class=\"m\">14</span> rotations: <span class=\"m\">θ = 14 × 2π = 28π&nbsp;<span class=\"mop\">rad</span></span>.",
-            "From <span class=\"m\">ω<sup>2</sup> = ω<sub>0</sub><sup>2</sup> - 2αθ</span>, the magnitude of angular deceleration is <div class=\"eq\">α = <span class=\"frac\"><span class=\"num\">ω<sub>0</sub><sup>2</sup></span><span class=\"den\">2θ</span></span> = <span class=\"frac\"><span class=\"num\">(14π)<sup>2</sup></span><span class=\"den\">2(28π)</span></span> = <span class=\"frac\"><span class=\"num\">196π<sup>2</sup></span><span class=\"den\">56π</span></span> = <span class=\"frac\"><span class=\"num\">7π</span><span class=\"den\">2</span></span>&nbsp;<span class=\"mop\">rad\\,s</span><sup>-2</sup> ≈ 11.0&nbsp;<span class=\"mop\">rad\\,s</span><sup>-2</sup>.</div>",
-            "Required retarding torque: <div class=\"eq\">τ = Iα = 1000 × <span class=\"frac\"><span class=\"num\">7π</span><span class=\"den\">2</span></span> = 3500π&nbsp;<span class=\"mop\">N\\,m</span> ≈ 1.10 × 10<sup>4</sup>&nbsp;<span class=\"mop\">N\\,m</span>&nbsp;(<span class=\"mtext\">exactly </span> 11000&nbsp;<span class=\"mop\">N\\,m</span>&nbsp;<span class=\"mtext\">using </span>π = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span>).</div>"
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">τ = 3500π&nbsp;<span class=\"mop\">N\\,m</span> ≈ 1.10 × 10<sup>4</sup>&nbsp;<span class=\"mop\">N\\,m</span></span> (<span class=\"m\">11000&nbsp;<span class=\"mop\">N\\,m</span></span> with <span class=\"m\">π = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span></span>).</p>",
-          "boardTip": "Work-energy theorem ($\\tau\\theta = \\frac{1}{2}I\\omega_0^2$) gives the exact same result; taking $\\pi = \\frac{22}{7}$ simplifies $\\frac{7\\pi}{2} = 11\\ \\mathrm{rad\\,s}^{-2}$ cleanly.",
-          "boardTipHtml": "Work-energy theorem (<span class=\"m\">τθ = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sub>0</sub><sup>2</sup></span>) gives the exact same result; taking <span class=\"m\">π = <span class=\"frac\"><span class=\"num\">22</span><span class=\"den\">7</span></span></span> simplifies <span class=\"m\"><span class=\"frac\"><span class=\"num\">7π</span><span class=\"den\">2</span></span> = 11&nbsp;<span class=\"mop\">rad\\,s</span><sup>-2</sup></span> cleanly.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a wheel of mass 1000 kg and radius 1 m is rotating at the rate of 420 r.p.m. what is the constant torque required to stop the wheel in 14 rotations, assuming the mass to be concentrated at the rim of the wheel? system of particles and rotational motion rotational kinetic energy and dynamics march 2011 work-energy theorem ( τθ = 1 2 iω02 ) gives the exact same result; taking π = 22 7 simplifies 7π 2 = 11 rad\\,s -2 cleanly.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2011,
-            "number": 33,
-            "part": "b",
-            "page": 46,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q114",
-          "number": 114,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2010"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2010
-          ],
-          "questionHtml": "<p>The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>, where <span class=\"m\">M</span> is the mass and <span class=\"m\">R</span> is the radius of the disc. There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem.</p>",
-          "questionPlain": "The moment of inertia of a uniform thin circular disc about a diametric axis of the disc is MR2 4 , where M is the mass and R is the radius of the disc. There is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. Give the statement of this theorem.",
-          "stepsHtml": [
-            "The theorem required is the <strong>theorem of parallel axes</strong>.",
-            "<strong>Statement:</strong> The moment of inertia of a body about any axis is equal to the sum of its moment of inertia about a parallel axis passing through its centre of mass and the product of its mass and the square of the distance between the two parallel axes (<span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>)."
-          ],
-          "finalAnswerHtml": "<p>Theorem of parallel axes: <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>.</p>",
-          "boardTip": "Name the theorem and give its full verbal statement along with $I = I_{\\text{cm}} + Md^2$.",
-          "boardTipHtml": "Name the theorem and give its full verbal statement along with <span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "the moment of inertia of a uniform thin circular disc about a diametric axis of the disc is mr2 4 , where m is the mass and r is the radius of the disc. there is a theorem which helps to find the moment of inertia of the disc about another axis parallel to this axis. give the statement of this theorem. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2010 name the theorem and give its full verbal statement along with i = i cm + md2 .",
-          "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2010,
-            "number": 34,
-            "part": "a",
-            "page": 46,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q115",
-          "number": 115,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2010"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2010
-          ],
-          "questionHtml": "<p>Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc.</p>",
-          "questionPlain": "Using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc.",
-          "stepsHtml": [
-            "A tangential axis in the plane of the disc is parallel to a diameter (<span class=\"m\">I<sub><span class=\"mtext\">cm</span></sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>) at a perpendicular distance <span class=\"m\">d = R</span>.",
-            "Applying the parallel axes theorem (<span class=\"m\">I = I<sub><span class=\"mtext\">cm</span></sub> + Md<sup>2</sup></span>): <div class=\"eq\">I<sub><span class=\"mtext\">tangent</span></sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub><span class=\"mtext\">tangent</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup></div>",
-          "boardTip": "Check the phrase 'in the plane of the disc': it is parallel to a diameter ($I_{\\text{cm}} = \\frac{1}{4}MR^2$), giving $\\frac{5}{4}MR^2$.",
-          "boardTipHtml": "Check the phrase 'in the plane of the disc': it is parallel to a diameter (<span class=\"m\">I<sub><span class=\"mtext\">cm</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>MR<sup>2</sup></span>), giving <span class=\"m\"><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "using the theorem find the moment of inertia of the disc about a tangential axis in the plane of the disc. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2010 check the phrase 'in the plane of the disc': it is parallel to a diameter ( i cm = 1 4 mr2 ), giving 5 4 mr2 .",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2010,
-            "number": 34,
-            "part": "b",
-            "page": 46,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q116",
-          "number": 116,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2010"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2010
-          ],
-          "questionHtml": "<p>A circular disc of mass <span class=\"m\">0.15&nbsp;<span class=\"mop\">kg</span></span> and radius <span class=\"m\">0.1&nbsp;<span class=\"mop\">m</span></span> makes <span class=\"m\">120</span> revolutions in one minute about its own axis. Calculate its angular momentum.</p>",
-          "questionPlain": "A circular disc of mass 0.15 kg and radius 0.1 m makes 120 revolutions in one minute about its own axis. Calculate its angular momentum.",
-          "stepsHtml": [
-            "Moment of inertia of the disc about its own symmetry axis: <div class=\"eq\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> × 0.15 × (0.1)<sup>2</sup> = 7.5 × 10<sup>-4</sup>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>.</div>",
-            "Frequency <span class=\"m\">f = <span class=\"frac\"><span class=\"num\">120</span><span class=\"den\">60</span></span> = 2&nbsp;<span class=\"mop\">rev\\,s</span><sup>-1</sup></span>, so angular speed <span class=\"m\">ω = 2π f = 4π&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup> ≈ 12.57&nbsp;<span class=\"mop\">rad\\,s</span><sup>-1</sup></span>.",
-            "Angular momentum: <div class=\"eq\">L = Iω = (7.5 × 10<sup>-4</sup>) × 4π = 3π × 10<sup>-3</sup>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup> ≈ 9.42 × 10<sup>-3</sup>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">L = 3π × 10<sup>-3</sup>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup> ≈ 9.42 × 10<sup>-3</sup>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup> <span class=\"mop\">s</span><sup>-1</sup></div>",
-          "boardTip": "Convert $120\\ \\mathrm{rev\\,min}^{-1}$ to $2\\ \\mathrm{Hz}$ before computing $\\omega = 2\\pi f$.",
-          "boardTipHtml": "Convert <span class=\"m\">120&nbsp;<span class=\"mop\">rev\\,min</span><sup>-1</sup></span> to <span class=\"m\">2&nbsp;<span class=\"mop\">Hz</span></span> before computing <span class=\"m\">ω = 2π f</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "a circular disc of mass 0.15 kg and radius 0.1 m makes 120 revolutions in one minute about its own axis. calculate its angular momentum. system of particles and rotational motion rotational kinetic energy and dynamics improvement 2010 convert 120 rev\\,min -1 to 2 hz before computing ω = 2π f .",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2010,
-            "number": 34,
-            "part": "c",
-            "page": 46,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q117",
-          "number": 117,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2010"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2010
-          ],
-          "questionHtml": "<p>In a hammer throw event, a solid sphere of mass <span class=\"m\">16&nbsp;<span class=\"mop\">kg</span></span> is tied to a light <span class=\"m\">50&nbsp;<span class=\"mop\">cm</span></span> long chain. A sportsman gives to it a constant moment of <span class=\"m\">30&nbsp;<span class=\"mop\">N\\,m</span></span> for <span class=\"m\">10</span> seconds and then throws the sphere. Consider the sphere as a point mass. Find the moment of inertia about the axis of rotation.</p>",
-          "questionPlain": "In a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long chain. A sportsman gives to it a constant moment of 30 N\\,m for 10 seconds and then throws the sphere. Consider the sphere as a point mass. Find the moment of inertia about the axis of rotation.",
-          "stepsHtml": [
-            "Treating the sphere as a point mass <span class=\"m\">m = 16&nbsp;<span class=\"mop\">kg</span></span> at radial distance <span class=\"m\">r = 50&nbsp;<span class=\"mop\">cm</span> = 0.5&nbsp;<span class=\"mop\">m</span></span> from the axis of rotation:",
-            "<div class=\"eq\">I = mr<sup>2</sup> = 16 × (0.5)<sup>2</sup> = 16 × 0.25 = 4&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>.</div>"
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I = 4&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></div>",
-          "boardTip": "Convert $50\\ \\mathrm{cm} = 0.5\\ \\mathrm{m}$ and remember to square $r$ in $I = mr^2$ ($0.5^2 = 0.25$, giving $4\\ \\mathrm{kg\\,m}^2$, not $8$).",
-          "boardTipHtml": "Convert <span class=\"m\">50&nbsp;<span class=\"mop\">cm</span> = 0.5&nbsp;<span class=\"mop\">m</span></span> and remember to square <span class=\"m\">r</span> in <span class=\"m\">I = mr<sup>2</sup></span> (<span class=\"m\">0.5<sup>2</sup> = 0.25</span>, giving <span class=\"m\">4&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>, not <span class=\"m\">8</span>).",
-          "figure": null,
-          "figures": [],
-          "searchText": "in a hammer throw event, a solid sphere of mass 16 kg is tied to a light 50 cm long chain. a sportsman gives to it a constant moment of 30 n\\,m for 10 seconds and then throws the sphere. consider the sphere as a point mass. find the moment of inertia about the axis of rotation. system of particles and rotational motion moment of inertia and radius of gyration march 2010 convert 50 cm = 0.5 m and remember to square r in i = mr2 ( 0.52 = 0.25 , giving 4 kg\\,m 2 , not 8 ).",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2010,
+            "year": 2013,
             "number": 35,
-            "part": "a",
-            "page": 46,
+            "part": "",
+            "page": 66,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q118",
-          "number": 118,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
+          "id": "ch09-q113",
+          "number": 113,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
           "examTags": [
-            "March 2010"
+            "Improvement 2013"
           ],
           "topicIds": [
-            "ch06-t03"
+            "ch09-t07"
           ],
           "topics": [
             {
-              "id": "ch06-t03",
-              "name": "Torque, angular momentum, and τ = dL/dt",
-              "fullName": "Torque, angular momentum, and τ = dL/dt"
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
             }
           ],
           "topicYears": [
-            2010
+            2013
           ],
-          "questionHtml": "<p>If '<span class=\"m\">L</span>' is the angular momentum and '<span class=\"m\">T</span>' is the torque, show that <span class=\"m\">T = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></span>.</p>",
-          "questionPlain": "If ' L ' is the angular momentum and ' T ' is the torque, show that T = dL dt .",
+          "questionHtml": "<p>When air is blown in between the two balls, will they attract or repel?</p>",
+          "questionPlain": "When air is blown in between the two balls, will they attract or repel?",
           "stepsHtml": [
-            "For a particle with linear momentum <span class=\"m\"><span class=\"vec\">p</span> = m<span class=\"vec\">v</span></span> at position <span class=\"m\"><span class=\"vec\">r</span></span>, angular momentum is <span class=\"m\"><span class=\"vec\">L</span> = <span class=\"vec\">r</span> × <span class=\"vec\">p</span></span>.",
-            "Differentiating with respect to time <span class=\"m\">t</span>: <div class=\"eq\"><span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">r</span></span><span class=\"den\">dt</span></span> × <span class=\"vec\">p</span> + <span class=\"vec\">r</span> × <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">p</span></span><span class=\"den\">dt</span></span> = <span class=\"vec\">v</span> × (m<span class=\"vec\">v</span>) + <span class=\"vec\">r</span> × <span class=\"vec\">F</span>.</div>",
-            "Since <span class=\"m\"><span class=\"vec\">v</span> × <span class=\"vec\">v</span> = 0</span> and <span class=\"m\"><span class=\"vec\">r</span> × <span class=\"vec\">F</span> = <span class=\"vec\">T</span></span> (torque <span class=\"m\"><span class=\"vec\">τ</span></span>), we obtain <span class=\"m\"><span class=\"vec\">T</span> = <span class=\"frac\"><span class=\"num\">d<span class=\"vec\">L</span></span><span class=\"den\">dt</span></span></span>, or in magnitude <span class=\"m\">T = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></span>."
+            "Blowing air between the two suspended balls increases the air speed in the gap between them while air on their outer sides remains nearly still.",
+            "By Bernoulli's principle, the pressure in the gap drops below the atmospheric pressure on the outer sides, pushing the two balls toward each other."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">T = <span class=\"frac\"><span class=\"num\">dL</span><span class=\"den\">dt</span></span></div>",
-          "boardTip": "Use the question's symbol $T$ for torque while explaining clearly that $T = |\\vec{\\tau}|$.",
-          "boardTipHtml": "Use the question's symbol <span class=\"m\">T</span> for torque while explaining clearly that <span class=\"m\">T = |<span class=\"vec\">τ</span>|</span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "if ' l ' is the angular momentum and ' t ' is the torque, show that t = dl dt . system of particles and rotational motion torque, angular momentum, and τ = dl/dt march 2010 use the question's symbol t for torque while explaining clearly that t = | τ | .",
+          "finalAnswerHtml": "<p>They will <strong>attract</strong> (move towards each other).</p>",
+          "boardTip": "Higher air speed in the gap $\\implies$ lower pressure between the balls $\\implies$ outer air pushes them together.",
+          "boardTipHtml": "Higher air speed in the gap <span class=\"m\">⟹</span> lower pressure between the balls <span class=\"m\">⟹</span> outer air pushes them together.",
+          "figure": {
+            "src": "assets/figures/ch09-imp2013-q36-two-balls.png",
+            "alt": "Two light balls suspended side by side by vertical strings.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2013-q36-two-balls.png",
+              "alt": "Two light balls suspended side by side by vertical strings.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "when air is blown in between the two balls, will they attract or repel? mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2013 higher air speed in the gap ⟹ lower pressure between the balls ⟹ outer air pushes them together.",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2010,
-            "number": 35,
-            "part": "b",
-            "page": 46,
-            "keyStatus": "key"
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2013,
+            "number": 36,
+            "part": "a",
+            "page": 66,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q119",
+          "id": "ch09-q114",
+          "number": 114,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2013"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>State the principle that explains your observation [two light balls moving toward each other when air is blown between them].</p>",
+          "questionPlain": "State the principle that explains your observation [two light balls moving toward each other when air is blown between them].",
+          "stepsHtml": [
+            "The pressure drop produced by faster-moving air between the balls is explained by <strong>Bernoulli's principle</strong>.",
+            "Statement: Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<p><strong>Bernoulli's principle:</strong> Along a streamline of steady ideal fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.</p>",
+          "boardTip": "Name Bernoulli's principle and write its statement/equation.",
+          "boardTipHtml": "Name Bernoulli's principle and write its statement/equation.",
+          "figure": null,
+          "figures": [],
+          "searchText": "state the principle that explains your observation [two light balls moving toward each other when air is blown between them]. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2013 name bernoulli's principle and write its statement/equation.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2013,
+            "number": 36,
+            "part": "b",
+            "page": 66,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q115",
+          "number": 115,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
+          "examTags": [
+            "Improvement 2013"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>Using this principle [Bernoulli's principle], derive Torricelli's equation (Speed of Efflux).</p>",
+          "questionPlain": "Using this principle [Bernoulli's principle], derive Torricelli's equation (Speed of Efflux).",
+          "stepsHtml": [
+            "Consider an open tank of large cross-section <span class=\"m\">A<sub>2</sub></span> containing liquid of density <span class=\"m\">ρ</span> up to height <span class=\"m\">y<sub>2</sub></span>, with a small orifice of area <span class=\"m\">A<sub>1</sub> ≪ A<sub>2</sub></span> at height <span class=\"m\">y<sub>1</sub></span> (depth <span class=\"m\">h = y<sub>2</sub> - y<sub>1</sub></span> below the free surface), as shown in the answer figure.",
+            "Since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>, continuity (<span class=\"m\">A<sub>1</sub> v<sub>1</sub> = A<sub>2</sub> v<sub>2</sub></span>) gives <span class=\"m\">v<sub>2</sub> ≈ 0</span>. Both the top surface and the emerging jet are at atmospheric pressure <span class=\"m\">P<sub>a</sub></span>.",
+            "Applying Bernoulli's principle between orifice (<span class=\"m\">1</span>) and top surface (<span class=\"m\">2</span>): <span class=\"m\">P<sub>a</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ g y<sub>1</sub> = P<sub>a</sub> + 0 + ρ g y<sub>2</sub></span>.",
+            "Simplifying gives <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>v<sub>1</sub><sup>2</sup> = g(y<sub>2</sub> - y<sub>1</sub>) = gh ⟹ v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></div>",
+          "boardTip": "Show clearly how $v_2 \\approx 0$ and $P_1 = P_2 = P_a$ reduce Bernoulli's equation to $v_1 = \\sqrt{2gh}$.",
+          "boardTipHtml": "Show clearly how <span class=\"m\">v<sub>2</sub> ≈ 0</span> and <span class=\"m\">P<sub>1</sub> = P<sub>2</sub> = P<sub>a</sub></span> reduce Bernoulli's equation to <span class=\"m\">v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+            "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+            "caption": "Source: HSSLive (HSPTA Malappuram)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+              "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+              "caption": "Source: HSSLive (HSPTA Malappuram)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "using this principle [bernoulli's principle], derive torricelli's equation (speed of efflux). mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2013 show clearly how v2 ≈ 0 and p1 = p2 = pa reduce bernoulli's equation to v1 = √ 2gh .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2013,
+            "number": 36,
+            "part": "c",
+            "page": 66,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q116",
+          "number": 116,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2013"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>When a thin tube is dipped in water, water rises in the tube through a height '<span class=\"m\">h</span>'. Name the phenomenon.</p>",
+          "questionPlain": "When a thin tube is dipped in water, water rises in the tube through a height ' h '. Name the phenomenon.",
+          "stepsHtml": [
+            "The ascent of water inside a narrow glass tube above the surrounding free surface due to surface tension is called <strong>capillary rise</strong> (or <strong>capillarity</strong>).",
+            "It occurs because water wets glass, forming a concave meniscus across which pressure drops."
+          ],
+          "finalAnswerHtml": "<p>Capillarity (capillary rise).</p>",
+          "boardTip": "Answer directly: <em>Capillarity</em> (or <em>capillary rise</em>).",
+          "boardTipHtml": "Answer directly: <em>Capillarity</em> (or <em>capillary rise</em>).",
+          "figure": {
+            "src": "assets/figures/ch09-imp2013-q37-capillary-cut.png",
+            "alt": "Thin capillary tube dipped in water showing water rising to height h and intermediate level A.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-imp2013-q37-capillary-cut.png",
+              "alt": "Thin capillary tube dipped in water showing water rising to height h and intermediate level A.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "when a thin tube is dipped in water, water rises in the tube through a height ' h '. name the phenomenon. mechanical properties of fluids angle of contact and capillary rise improvement 2013 answer directly: capillarity (or capillary rise ).",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2013,
+            "number": 37,
+            "part": "a",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q117",
+          "number": 117,
+          "marks": "3",
+          "marksLabel": "3 marks",
+          "marksValue": 3,
+          "examTags": [
+            "Improvement 2013"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>Arrive at an expression for the height of the water rise (<span class=\"m\">h</span>) in the tube.</p>",
+          "questionPlain": "Arrive at an expression for the height of the water rise ( h ) in the tube.",
+          "stepsHtml": [
+            "Let the capillary tube have radius <span class=\"m\">a</span> and water (surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, contact angle <span class=\"m\">θ</span>) rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">R = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "The pressure just below the meniscus is <span class=\"m\">P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>.",
+            "At the outside free-surface level (depth <span class=\"m\">h</span> below the meniscus), hydrostatic equilibrium requires <span class=\"m\">P<sub>a</sub> = P<sub>a</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> + hρ g</span>, giving <span class=\"m\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Write the excess pressure across the concave meniscus first, then equate pressures at the outside liquid level.",
+          "boardTipHtml": "Write the excess pressure across the concave meniscus first, then equate pressures at the outside liquid level.",
+          "figure": null,
+          "figures": [],
+          "searchText": "arrive at an expression for the height of the water rise ( h ) in the tube. mechanical properties of fluids angle of contact and capillary rise improvement 2013 write the excess pressure across the concave meniscus first, then equate pressures at the outside liquid level.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2013,
+            "number": 37,
+            "part": "b",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q118",
+          "number": 118,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2013"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>Will water overflow, if the tube is cut at level A [below height '<span class=\"m\">h</span>']? Justify your answer.</p>",
+          "questionPlain": "Will water overflow, if the tube is cut at level A [below height ' h ']? Justify your answer.",
+          "stepsHtml": [
+            "Since <span class=\"m\">h R = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">ρ g</span></span> = <span class=\"mtext\">constant</span></span> for a given liquid and tube, cutting the tube at a lower height <span class=\"m\">h' &lt; h</span> causes the meniscus at the rim to flatten so its radius of curvature <span class=\"m\">R'</span> increases.",
+            "Thus <span class=\"m\">h' R' = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">ρ g</span></span></span> holds at the top edge, and water stands at the cut rim without overflowing."
+          ],
+          "finalAnswerHtml": "<p><strong>No</strong>, water will not overflow; the meniscus flattens (radius of curvature increases) so that <span class=\"m\">hR</span> stays constant and water stops at the rim.</p>",
+          "boardTip": "Key justification: meniscus flattens (radius of curvature increases) to balance the shorter water column.",
+          "boardTipHtml": "Key justification: meniscus flattens (radius of curvature increases) to balance the shorter water column.",
+          "figure": null,
+          "figures": [],
+          "searchText": "will water overflow, if the tube is cut at level a [below height ' h ']? justify your answer. mechanical properties of fluids angle of contact and capillary rise improvement 2013 key justification: meniscus flattens (radius of curvature increases) to balance the shorter water column.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2013,
+            "number": 37,
+            "part": "c",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q119",
           "number": 119,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "March 2010"
+            "March 2013"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2010
+            2013
           ],
-          "questionHtml": "<p>Write an example for the motion in which an angular momentum remains constant.</p>",
-          "questionPlain": "Write an example for the motion in which an angular momentum remains constant.",
+          "questionHtml": "<p>A small water drop placed on a lotus leaf is spherical in shape. Define surface tension.</p>",
+          "questionPlain": "A small water drop placed on a lotus leaf is spherical in shape. Define surface tension.",
           "stepsHtml": [
-            "When a planet orbits the Sun, the gravitational force is directed toward the Sun (<span class=\"m\"><span class=\"vec\">r</span></span> and <span class=\"m\"><span class=\"vec\">F</span></span> are antiparallel), so external torque is zero and angular momentum remains constant.",
-            "Equivalently, a spinning ice skater or ballet dancer pulling her arms in conserves angular momentum."
+            "Surface tension is the property of a liquid at rest by virtue of which its free surface behaves like a stretched membrane and tends to shrink to the minimum surface area.",
+            "It is defined quantitatively as the tangential force per unit length acting perpendicularly on an imaginary line on the liquid surface: <span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">l</span></span></span> (SI unit: <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>)."
           ],
-          "finalAnswerHtml": "<p>Motion of a planet around the Sun (or a spinning ice skater pulling her arms inward).</p>",
-          "boardTip": "Any situation with zero net external torque ($\\vec{\\tau}_{\\text{ext}} = 0$) works.",
-          "boardTipHtml": "Any situation with zero net external torque (<span class=\"m\"><span class=\"vec\">τ</span><sub><span class=\"mtext\">ext</span></sub> = 0</span>) works.",
+          "finalAnswerHtml": "<p><strong>Surface tension</strong> is the force per unit length acting perpendicularly on an imaginary line on the free surface of a liquid (<span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">l</span></span></span>, SI unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>).</p>",
+          "boardTip": "State the definition, formula $S = F/l$, and SI unit $\\mathrm{N}\\,\\mathrm{m}^{-1}$.",
+          "boardTipHtml": "State the definition, formula <span class=\"m\">S = F/l</span>, and SI unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.",
           "figure": null,
           "figures": [],
-          "searchText": "write an example for the motion in which an angular momentum remains constant. system of particles and rotational motion conservation of angular momentum applications march 2010 any situation with zero net external torque ( τ ext = 0 ) works.",
+          "searchText": "a small water drop placed on a lotus leaf is spherical in shape. define surface tension. mechanical properties of fluids surface tension and excess pressure in drops march 2013 state the definition, formula s = f/l , and si unit n m -1 .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2010,
-            "number": 35,
-            "part": "c",
-            "page": 46,
+            "year": 2013,
+            "number": 38,
+            "part": "a",
+            "page": 67,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q120",
+          "id": "ch09-q120",
           "number": 120,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "March 2010"
+            "March 2013"
           ],
           "topicIds": [
-            "ch06-t02"
+            "ch09-t03"
           ],
           "topics": [
             {
-              "id": "ch06-t02",
-              "name": "Conservation of angular momentum applications",
-              "fullName": "Conservation of angular momentum applications"
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
             }
           ],
           "topicYears": [
-            2010
+            2013
           ],
-          "questionHtml": "<p>Remya stands at the centre of a turn-table with her two arms outstretched. The table rotates with an angular speed of <span class=\"m\">40</span> revolutions/minute. What will happen to the moment of inertia if she folds her hands back?</p>",
-          "questionPlain": "Remya stands at the centre of a turn-table with her two arms outstretched. The table rotates with an angular speed of 40 revolutions/minute. What will happen to the moment of inertia if she folds her hands back?",
+          "questionHtml": "<p>Why does the small water drop [placed on a lotus leaf] acquire a spherical shape?</p>",
+          "questionPlain": "Why does the small water drop [placed on a lotus leaf] acquire a spherical shape?",
           "stepsHtml": [
-            "Folding her hands back brings the mass of her arms closer to the vertical axis of rotation (reducing their perpendicular distances <span class=\"m\">r<sub>i</sub></span>).",
-            "Since <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span>, her moment of inertia <strong>decreases</strong>."
+            "Water does not wet the waxy lotus leaf (large obtuse angle of contact), and for a small drop, surface-tension forces dominate over gravity.",
+            "Because surface tension minimises surface energy (<span class=\"m\">U = S · A</span>) and a sphere has the least surface area for a given volume, the small drop takes a spherical shape."
           ],
-          "finalAnswerHtml": "<p>Her moment of inertia decreases.</p>",
-          "boardTip": "Keep $I = \\sum m_i r_i^2$ in mind: arms closer to the axis $\\implies$ smaller $r_i \\implies$ smaller $I$.",
-          "boardTipHtml": "Keep <span class=\"m\">I = <span class=\"op-limits\"><span class=\"op\">∑</span></span> m<sub>i</sub> r<sub>i</sub><sup>2</sup></span> in mind: arms closer to the axis <span class=\"m\">⟹</span> smaller <span class=\"m\">r<sub>i</sub> ⟹</span> smaller <span class=\"m\">I</span>.",
+          "finalAnswerHtml": "<p>Surface tension tends to minimise the free surface area of the drop, and for a given volume a <strong>sphere has the minimum surface area</strong>.</p>",
+          "boardTip": "Highlight that surface tension dominates gravity for small drops and a sphere minimises area for fixed volume.",
+          "boardTipHtml": "Highlight that surface tension dominates gravity for small drops and a sphere minimises area for fixed volume.",
           "figure": null,
           "figures": [],
-          "searchText": "remya stands at the centre of a turn-table with her two arms outstretched. the table rotates with an angular speed of 40 revolutions/minute. what will happen to the moment of inertia if she folds her hands back? system of particles and rotational motion conservation of angular momentum applications march 2010 keep i = ∑ mi ri2 in mind: arms closer to the axis ⟹ smaller ri ⟹ smaller i .",
+          "searchText": "why does the small water drop [placed on a lotus leaf] acquire a spherical shape? mechanical properties of fluids surface tension and excess pressure in drops march 2013 highlight that surface tension dominates gravity for small drops and a sphere minimises area for fixed volume.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
-            "year": 2010,
-            "number": 36,
-            "part": "a",
-            "page": 46,
-            "keyStatus": "key"
+            "year": 2013,
+            "number": 38,
+            "part": "b",
+            "page": 67,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q121",
+          "id": "ch09-q121",
           "number": 121,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "March 2010"
+            "March 2013"
           ],
           "topicIds": [
-            "ch06-t10"
+            "ch09-t08"
           ],
           "topics": [
             {
-              "id": "ch06-t10",
-              "name": "Angular momentum conservation numericals",
-              "fullName": "Angular momentum conservation numericals"
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
             }
           ],
           "topicYears": [
-            2010
+            2013
           ],
-          "questionHtml": "<p>If the angular speed is increased to <span class=\"m\">100</span> revolutions/minute, what will be the new moment of inertia?</p>",
-          "questionPlain": "If the angular speed is increased to 100 revolutions/minute, what will be the new moment of inertia?",
+          "questionHtml": "<p>Three vessels of different shapes are filled with water to the same height '<span class=\"m\">h</span>' and their bottom parts are connected to manometers measuring the pressure. The water levels in all the vessels remaining the same. Identify the above phenomenon.</p>",
+          "questionPlain": "Three vessels of different shapes are filled with water to the same height ' h ' and their bottom parts are connected to manometers measuring the pressure. The water levels in all the vessels remaining the same. Identify the above phenomenon.",
           "stepsHtml": [
-            "Since no external torque acts on the Remya–turntable system, angular momentum is conserved: <span class=\"m\">I<sub>1</sub> ω<sub>1</sub> = I<sub>2</sub> ω<sub>2</sub></span>.",
-            "Given <span class=\"m\">f<sub>1</sub> = 40&nbsp;<span class=\"mop\">rpm</span></span> and <span class=\"m\">f<sub>2</sub> = 100&nbsp;<span class=\"mop\">rpm</span></span> (and <span class=\"m\">ω = 2π f</span>): <div class=\"eq\">I<sub>1</sub> (40) = I<sub>2</sub> (100) ⟹ I<sub>2</sub> = <span class=\"frac\"><span class=\"num\">40</span><span class=\"den\">100</span></span>I<sub>1</sub> = 0.4 I<sub>1</sub>&nbsp;(<span class=\"mtext\">or </span><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>I<sub>1</sub>).</div>"
+            "Liquid pressure at depth <span class=\"m\">h</span> is <span class=\"m\">P = P<sub>a</sub> + ρ gh</span>, independent of vessel shape or total volume of liquid.",
+            "This equal pressure and equal liquid height across differently shaped vessels is known as the <strong>hydrostatic paradox</strong>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub>2</sub> = 0.4 I<sub>1</sub> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>I<sub>1</sub></div>",
-          "boardTip": "The $2\\pi/60$ conversion factor cancels on both sides of $I_1\\omega_1 = I_2\\omega_2$, so you can plug $\\mathrm{rpm}$ values directly.",
-          "boardTipHtml": "The <span class=\"m\">2π/60</span> conversion factor cancels on both sides of <span class=\"m\">I<sub>1</sub>ω<sub>1</sub> = I<sub>2</sub>ω<sub>2</sub></span>, so you can plug <span class=\"m\"><span class=\"mop\">rpm</span></span> values directly.",
-          "figure": null,
-          "figures": [],
-          "searchText": "if the angular speed is increased to 100 revolutions/minute, what will be the new moment of inertia? system of particles and rotational motion angular momentum conservation numericals march 2010 the 2π/60 conversion factor cancels on both sides of i1ω1 = i2ω2 , so you can plug rpm values directly.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2010,
-            "number": 36,
-            "part": "b",
-            "page": 46,
-            "keyStatus": "key"
-          }
-        },
-        {
-          "id": "ch06-q122",
-          "number": 122,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "March 2010"
-          ],
-          "topicIds": [
-            "ch06-t05"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t05",
-              "name": "Rotational kinetic energy and dynamics",
-              "fullName": "Rotational kinetic energy and dynamics"
-            }
-          ],
-          "topicYears": [
-            2010
-          ],
-          "questionHtml": "<p>Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.</p>",
-          "questionPlain": "Write the expression for the rotational kinetic energy of the system and explain the terms involved in it.",
-          "stepsHtml": [
-            "For a rigid system rotating about a fixed axis, rotational kinetic energy is <span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span>.",
-            "Here <span class=\"m\">I</span> is the moment of inertia of the system about the axis of rotation (<span class=\"m\"><span class=\"mop\">kg\\,m</span><sup>2</sup></span>), and <span class=\"m\">ω</span> is its angular velocity (<span class=\"m\"><span class=\"mop\">rad\\,s</span><sup>-1</sup></span>)."
-          ],
-          "finalAnswerHtml": "<p><span class=\"m\">K<sub><span class=\"mtext\">rot</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup></span>, where <span class=\"m\">I</span> is the moment of inertia about the axis of rotation and <span class=\"m\">ω</span> is the angular velocity.</p>",
-          "boardTip": "Explain every symbol ($I$ and $\\omega$) clearly — never leave bare letters unexplained when 'explain the terms' is asked.",
-          "boardTipHtml": "Explain every symbol (<span class=\"m\">I</span> and <span class=\"m\">ω</span>) clearly — never leave bare letters unexplained when 'explain the terms' is asked.",
-          "figure": null,
-          "figures": [],
-          "searchText": "write the expression for the rotational kinetic energy of the system and explain the terms involved in it. system of particles and rotational motion rotational kinetic energy and dynamics march 2010 explain every symbol ( i and ω ) clearly — never leave bare letters unexplained when 'explain the terms' is asked.",
-          "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2010,
-            "number": 36,
-            "part": "c",
-            "page": 46,
-            "keyStatus": "authored"
-          }
-        },
-        {
-          "id": "ch06-q123",
-          "number": 123,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2009"
-          ],
-          "topicIds": [
-            "ch06-t01"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
-            }
-          ],
-          "topicYears": [
-            2009
-          ],
-          "questionHtml": "<p>Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take <span class=\"m\">M</span> as the mass of the scale.</p>",
-          "questionPlain": "Moment of inertia of a particle is a measure of its rotational inertia. The moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. Find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. Take M as the mass of the scale.",
-          "stepsHtml": [
-            "A thin metre scale is a uniform thin rod of mass <span class=\"m\">M</span> and length <span class=\"m\">L = 1&nbsp;<span class=\"mop\">m</span></span>.",
-            "The moment of inertia of a thin rod of mass <span class=\"m\">M</span> and length <span class=\"m\">L</span> about a perpendicular axis through its centre is <span class=\"m\">I<sub><span class=\"mtext\">rod</span></sub> = <span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span></span>.",
-            "Substituting <span class=\"m\">L = 1&nbsp;<span class=\"mop\">m</span></span> for a metre scale gives <span class=\"m\">I<sub><span class=\"mtext\">scale</span></sub> = <span class=\"frac\"><span class=\"num\">M(1)<sup>2</sup></span><span class=\"den\">12</span></span> = <span class=\"frac\"><span class=\"num\">M</span><span class=\"den\">12</span></span>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub><span class=\"mtext\">scale</span></sub> = <span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span> = <span class=\"frac\"><span class=\"num\">M</span><span class=\"den\">12</span></span>&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup>  (L = 1&nbsp;<span class=\"mop\">m</span>)</div>",
-          "boardTip": "State the general rod formula $\\frac{ML^2}{12}$ and then substitute $L = 1\\ \\mathrm{m}$ for a metre scale.",
-          "boardTipHtml": "State the general rod formula <span class=\"m\"><span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span></span> and then substitute <span class=\"m\">L = 1&nbsp;<span class=\"mop\">m</span></span> for a metre scale.",
-          "figure": null,
-          "figures": [],
-          "searchText": "moment of inertia of a particle is a measure of its rotational inertia. the moment of inertia of a system will be the sum of the moment of inertia of the components translated to the particular axis mentioned. find the moment of inertia of a thin meter scale about a perpendicular axis through the centre. take m as the mass of the scale. system of particles and rotational motion moment of inertia and radius of gyration improvement 2009 state the general rod formula ml2 12 and then substitute l = 1 m for a metre scale.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2009,
-            "number": 37,
-            "part": "a",
-            "page": 47,
-            "keyStatus": "authored"
-          }
-        },
-        {
-          "id": "ch06-q124",
-          "number": 124,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2009"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2009
-          ],
-          "questionHtml": "<p>Find the moment of inertia of a thin circular disc of mass <span class=\"m\">m</span> and radius <span class=\"m\">R</span> about one of its diameters.</p>",
-          "questionPlain": "Find the moment of inertia of a thin circular disc of mass m and radius R about one of its diameters.",
-          "stepsHtml": [
-            "About the central axis perpendicular to the disc, <span class=\"m\">I<sub>z</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mR<sup>2</sup></span>.",
-            "By symmetry, the moments of inertia about two perpendicular diameters in the plane of the disc are equal: <span class=\"m\">I<sub>x</sub> = I<sub>y</sub> = I<sub>d</sub></span>.",
-            "By the perpendicular axes theorem (<span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>), <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mR<sup>2</sup> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mR<sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mR<sup>2</sup></div>",
-          "boardTip": "Use lowercase $m$ as given in this sub-question.",
-          "boardTipHtml": "Use lowercase <span class=\"m\">m</span> as given in this sub-question.",
-          "figure": null,
-          "figures": [],
-          "searchText": "find the moment of inertia of a thin circular disc of mass m and radius r about one of its diameters. system of particles and rotational motion parallel and perpendicular axes theorems improvement 2009 use lowercase m as given in this sub-question.",
-          "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2009,
-            "number": 37,
-            "part": "b",
-            "page": 47,
-            "keyStatus": "authored"
-          }
-        },
-        {
-          "id": "ch06-q125",
-          "number": 125,
-          "marks": "Unprinted",
-          "marksLabel": "Marks unprinted",
-          "marksValue": null,
-          "examTags": [
-            "Improvement 2009"
-          ],
-          "topicIds": [
-            "ch06-t06"
-          ],
-          "topics": [
-            {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
-            }
-          ],
-          "topicYears": [
-            2009
-          ],
-          "questionHtml": "<p>If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure, what will be the moment of inertia of the system?</p>",
-          "questionPlain": "If a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure, what will be the moment of inertia of the system?",
-          "stepsHtml": [
-            "From the figure, each disc is mounted perpendicular to the metre scale at its end (<span class=\"m\">d = <span class=\"frac\"><span class=\"num\">L</span><span class=\"den\">2</span></span> = 0.5&nbsp;<span class=\"mop\">m</span></span> from the central rotation axis), so the central axis is parallel to a diameter of each disc.",
-            "By the parallel axes theorem, the moment of inertia of each disc about the central axis is <div class=\"eq\">I<sub><span class=\"mtext\">disc</span></sub> = I<sub>d</sub> + m(<span class=\"frac\"><span class=\"num\">L</span><span class=\"den\">2</span></span>)<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mR<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mL<sup>2</sup>.</div>",
-            "Adding the metre scale (<span class=\"m\">I<sub><span class=\"mtext\">scale</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">12</span></span>ML<sup>2</sup></span>) and both identical discs: <div class=\"eq\">I<sub><span class=\"mtext\">system</span></sub> = <span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span> + 2(<span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mR<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mL<sup>2</sup>) = <span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mR<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mL<sup>2</sup>.</div>",
-            "With <span class=\"m\">L = 1&nbsp;<span class=\"mop\">m</span></span> for the metre scale: <span class=\"m\">I<sub><span class=\"mtext\">system</span></sub> = <span class=\"frac\"><span class=\"num\">M</span><span class=\"den\">12</span></span> + <span class=\"frac\"><span class=\"num\">m</span><span class=\"den\">2</span></span>(R<sup>2</sup> + 1)&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></span>."
-          ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub><span class=\"mtext\">system</span></sub> = <span class=\"frac\"><span class=\"num\">ML<sup>2</sup></span><span class=\"den\">12</span></span> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mR<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>mL<sup>2</sup> = <span class=\"frac\"><span class=\"num\">M</span><span class=\"den\">12</span></span> + <span class=\"frac\"><span class=\"num\">m</span><span class=\"den\">2</span></span>(R<sup>2</sup> + 1)&nbsp;<span class=\"mop\">kg\\,m</span><sup>2</sup></div>",
-          "boardTip": "Notice how the discs are oriented in the diagram: the rotation axis is parallel to a *diameter* ($I_d = \\frac{1}{4}mR^2$) of each disc, shifted by $d = L/2 = 0.5\\ \\mathrm{m}$.",
-          "boardTipHtml": "Notice how the discs are oriented in the diagram: the rotation axis is parallel to a *diameter* (<span class=\"m\">I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>mR<sup>2</sup></span>) of each disc, shifted by <span class=\"m\">d = L/2 = 0.5&nbsp;<span class=\"mop\">m</span></span>.",
+          "finalAnswerHtml": "<p>Hydrostatic paradox.</p>",
+          "boardTip": "Name the phenomenon directly: <em>Hydrostatic paradox</em>.",
+          "boardTipHtml": "Name the phenomenon directly: <em>Hydrostatic paradox</em>.",
           "figure": {
-            "src": "assets/figures/ch06-imp2009-q37c-dumbbell.png",
-            "alt": "Two circular discs fixed at opposite ends of a metre scale rotating about a perpendicular axis through its midpoint.",
+            "src": "assets/figures/ch09-march2013-q39-three-vessels.png",
+            "alt": "Three vessels A (flaring outward), B (tapering upward), and C (cylindrical) filled to the same liquid height.",
             "caption": "Source: HSSLive (Aneesh G)",
             "placement": "question"
           },
           "figures": [
             {
-              "src": "assets/figures/ch06-imp2009-q37c-dumbbell.png",
-              "alt": "Two circular discs fixed at opposite ends of a metre scale rotating about a perpendicular axis through its midpoint.",
+              "src": "assets/figures/ch09-march2013-q39-three-vessels.png",
+              "alt": "Three vessels A (flaring outward), B (tapering upward), and C (cylindrical) filled to the same liquid height.",
               "caption": "Source: HSSLive (Aneesh G)",
               "placement": "question"
             }
           ],
-          "searchText": "if a student fixes two such discs at the ends of the meter scale and rotates the system about an axis perpendicular to the length of the scale as in figure, what will be the moment of inertia of the system? system of particles and rotational motion parallel and perpendicular axes theorems improvement 2009 notice how the discs are oriented in the diagram: the rotation axis is parallel to a *diameter* ( id = 1 4 mr2 ) of each disc, shifted by d = l/2 = 0.5 m .",
+          "searchText": "three vessels of different shapes are filled with water to the same height ' h ' and their bottom parts are connected to manometers measuring the pressure. the water levels in all the vessels remaining the same. identify the above phenomenon. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2013 name the phenomenon directly: hydrostatic paradox .",
           "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2009,
-            "number": 37,
-            "part": "c",
-            "page": 47,
+            "chapter": 9,
+            "kind": "march",
+            "year": 2013,
+            "number": 39,
+            "part": "a",
+            "page": 67,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q126",
+          "id": "ch09-q122",
+          "number": 122,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2013"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>Predict the pressure level shown by the manometers [at the bottom of the three vessels of different shapes filled to the same height '<span class=\"m\">h</span>'].</p>",
+          "questionPlain": "Predict the pressure level shown by the manometers [at the bottom of the three vessels of different shapes filled to the same height ' h '].",
+          "stepsHtml": [
+            "Hydrostatic pressure at the bottom of each vessel is <span class=\"m\">P = P<sub>a</sub> + ρ gh</span> (gauge pressure <span class=\"m\">ρ gh</span>).",
+            "Since the height <span class=\"m\">h</span> and liquid density <span class=\"m\">ρ</span> are identical in vessels A, B, and C, all three manometers will show the <strong>exact same pressure level</strong>."
+          ],
+          "finalAnswerHtml": "<p>All three manometers show the <strong>same pressure level</strong> (<span class=\"m\">P = P<sub>a</sub> + ρ gh</span>).</p>",
+          "boardTip": "State clearly that all three readings are equal because $P$ depends only on vertical depth $h$.",
+          "boardTipHtml": "State clearly that all three readings are equal because <span class=\"m\">P</span> depends only on vertical depth <span class=\"m\">h</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "predict the pressure level shown by the manometers [at the bottom of the three vessels of different shapes filled to the same height ' h ']. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2013 state clearly that all three readings are equal because p depends only on vertical depth h .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2013,
+            "number": 39,
+            "part": "b",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q123",
+          "number": 123,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2013"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>Blood pressure in humans is greater at the feet than at the brain. Explain why.</p>",
+          "questionPlain": "Blood pressure in humans is greater at the feet than at the brain. Explain why.",
+          "stepsHtml": [
+            "Blood behaves approximately as a fluid column inside the human circulatory system, where hydrostatic pressure increases with depth according to <span class=\"m\">P = P<sub>0</sub> + ρ gh</span>.",
+            "Because the feet lie at a much greater vertical depth below the heart/brain than the head, the weight of the vertical blood column adds an extra hydrostatic pressure <span class=\"m\">ρ gh</span> at the feet, making blood pressure there greater than at the brain."
+          ],
+          "finalAnswerHtml": "<p>Due to the hydrostatic pressure <span class=\"m\">ρ gh</span> of the vertical blood column (<span class=\"m\">P = P<sub>0</sub> + ρ gh</span>), pressure increases with depth below the heart/brain, so blood pressure is higher at the feet than at the brain.</p>",
+          "boardTip": "Quote $P = P_0 + \\rho gh$ and relate $h$ to the vertical height of the blood column.",
+          "boardTipHtml": "Quote <span class=\"m\">P = P<sub>0</sub> + ρ gh</span> and relate <span class=\"m\">h</span> to the vertical height of the blood column.",
+          "figure": null,
+          "figures": [],
+          "searchText": "blood pressure in humans is greater at the feet than at the brain. explain why. mechanical properties of fluids fluid pressure, depth variation, and paradox march 2013 quote p = p0 + ρ gh and relate h to the vertical height of the blood column.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2013,
+            "number": 39,
+            "part": "c",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q124",
+          "number": 124,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2013"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>Pick the odd one out: Dentist chair, hydraulic brake, hydraulic press, venturimeter.</p>",
+          "questionPlain": "Pick the odd one out: Dentist chair, hydraulic brake, hydraulic press, venturimeter.",
+          "stepsHtml": [
+            "A dentist's chair, hydraulic brake, and hydraulic press all operate on <strong>Pascal's law</strong>.",
+            "A <strong>venturimeter</strong> operates on <strong>Bernoulli's principle</strong> (and equation of continuity), so it is the odd one out."
+          ],
+          "finalAnswerHtml": "<p>Venturimeter (works on Bernoulli's principle; the other three work on Pascal's law).</p>",
+          "boardTip": "Add one line stating why: venturimeter works on Bernoulli's principle while the others use Pascal's law.",
+          "boardTipHtml": "Add one line stating why: venturimeter works on Bernoulli's principle while the others use Pascal's law.",
+          "figure": null,
+          "figures": [],
+          "searchText": "pick the odd one out: dentist chair, hydraulic brake, hydraulic press, venturimeter. mechanical properties of fluids applications of bernoulli's principle and efflux march 2013 add one line stating why: venturimeter works on bernoulli's principle while the others use pascal's law.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2013,
+            "number": 39,
+            "part": "d",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q125",
+          "number": 125,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2013"
+          ],
+          "topicIds": [
+            "ch09-t06"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
+            }
+          ],
+          "topicYears": [
+            2013
+          ],
+          "questionHtml": "<p>The flow of an ideal fluid in a pipe of varying cross section is shown. Differentiate between streamline flow and turbulent flow.</p>",
+          "questionPlain": "The flow of an ideal fluid in a pipe of varying cross section is shown. Differentiate between streamline flow and turbulent flow.",
+          "stepsHtml": [
+            "<table class=\"data-table\"><thead><tr><th>Streamline flow</th><th>Turbulent flow</th></tr></thead><tbody><tr><td>Velocity of fluid at any fixed point remains constant with time.</td><td>Velocity at a point varies randomly in magnitude and direction.</td></tr><tr><td>Adjacent layers move smoothly without mixing or crossing paths.</td><td>Fluid forms eddies/whirls and layers intermix irregularly.</td></tr><tr><td>Occurs below critical velocity (<span class=\"m\">R<sub>e</sub> &lt; 1000</span>).</td><td>Occurs above critical velocity (<span class=\"m\">R<sub>e</sub> &gt; 2000</span>).</td></tr></tbody></table>",
+            "The transition is characterised by the Reynolds number <span class=\"m\">R<sub>e</sub> = <span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p><strong>Streamline flow</strong> has constant velocity at any given point and non-intersecting smooth paths; <strong>turbulent flow</strong> has irregular velocity fluctuations and eddies above critical speed.</p>",
+          "boardTip": "A clean two-column comparison table makes the contrast immediately clear.",
+          "boardTipHtml": "A clean two-column comparison table makes the contrast immediately clear.",
+          "figure": {
+            "src": "assets/figures/ch09-march2013-q40-bernoulli.png",
+            "alt": "Curved pipe of varying cross-section from BC (height h1) to DE (height h2) illustrating Bernoulli's principle.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2013-q40-bernoulli.png",
+              "alt": "Curved pipe of varying cross-section from BC (height h1) to DE (height h2) illustrating Bernoulli's principle.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "the flow of an ideal fluid in a pipe of varying cross section is shown. differentiate between streamline flow and turbulent flow. mechanical properties of fluids streamline flow and equation of continuity march 2013 a clean two-column comparison table makes the contrast immediately clear.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2013,
+            "number": 40,
+            "part": "a",
+            "page": 67,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q126",
           "number": 126,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Improvement 2009"
+            "March 2013"
           ],
           "topicIds": [
-            "ch06-t01"
+            "ch09-t01"
           ],
           "topics": [
             {
-              "id": "ch06-t01",
-              "name": "Moment of inertia and radius of gyration",
-              "fullName": "Moment of inertia and radius of gyration"
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
             }
           ],
           "topicYears": [
-            2009
+            2013
           ],
-          "questionHtml": "<p>Explain the term radius of gyration of a body.</p>",
-          "questionPlain": "Explain the term radius of gyration of a body.",
+          "questionHtml": "<p>The flow of an ideal fluid in a pipe of varying cross section is shown. State and prove Bernoulli's principle.</p>",
+          "questionPlain": "The flow of an ideal fluid in a pipe of varying cross section is shown. State and prove Bernoulli's principle.",
           "stepsHtml": [
-            "The radius of gyration <span class=\"m\">K</span> of a body about a given axis is the perpendicular distance from the axis to a point where the entire mass <span class=\"m\">M</span> of the body can be imagined to be concentrated so that the moment of inertia remains unchanged.",
-            "Thus <span class=\"m\">I = MK<sup>2</sup></span>, or <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">I</span><span class=\"den\">M</span></span></span></span></span> (unit: <span class=\"m\"><span class=\"mop\">m</span></span>)."
+            "<strong>Statement:</strong> Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.",
+            "<strong>Proof:</strong> In time <span class=\"m\">Δ t</span>, ideal fluid of volume <span class=\"m\">Δ V = A<sub>1</sub> v<sub>1</sub> Δ t = A<sub>2</sub> v<sub>2</sub> Δ t</span> and mass <span class=\"m\">m = ρΔ V</span> moves from <span class=\"m\">BC</span> (area <span class=\"m\">A<sub>1</sub></span>, pressure <span class=\"m\">P<sub>1</sub></span>, height <span class=\"m\">h<sub>1</sub></span>) to <span class=\"m\">DE</span> (<span class=\"m\">A<sub>2</sub>, P<sub>2</sub>, h<sub>2</sub></span>).",
+            "Net pressure work <span class=\"m\">W = (P<sub>1</sub> - P<sub>2</sub>)Δ V</span> equals <span class=\"m\">Δ K + Δ U = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>m(v<sub>2</sub><sup>2</sup> - v<sub>1</sub><sup>2</sup>) + mg(h<sub>2</sub> - h<sub>1</sub>)</span>. Dividing by <span class=\"m\">Δ V</span> gives <span class=\"m\">P<sub>1</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ gh<sub>1</sub> = P<sub>2</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>2</sub><sup>2</sup> + ρ gh<sub>2</sub></span>."
           ],
-          "finalAnswerHtml": "<p>Radius of gyration <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\"><span class=\"frac\"><span class=\"num\">I</span><span class=\"den\">M</span></span></span></span></span> is the effective distance from the axis at which the body's entire mass would give the same moment of inertia <span class=\"m\">I = MK<sup>2</sup></span>.</p>",
-          "boardTip": "State both the definition and $K = \\sqrt{I/M}$.",
-          "boardTipHtml": "State both the definition and <span class=\"m\">K = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">I/M</span></span></span>.",
-          "figure": null,
-          "figures": [],
-          "searchText": "explain the term radius of gyration of a body. system of particles and rotational motion moment of inertia and radius of gyration improvement 2009 state both the definition and k = √ i/m .",
+          "finalAnswerHtml": "<div class=\"eq\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></div>",
+          "boardTip": "Use $BC$, $DE$, $A_1, A_2, P_1, P_2, h_1, h_2$ matching the given figure.",
+          "boardTipHtml": "Use <span class=\"m\">BC</span>, <span class=\"m\">DE</span>, <span class=\"m\">A<sub>1</sub>, A<sub>2</sub>, P<sub>1</sub>, P<sub>2</sub>, h<sub>1</sub>, h<sub>2</sub></span> matching the given figure.",
+          "figure": {
+            "src": "assets/figures/ch09-march2013-q40-bernoulli.png",
+            "alt": "Curved pipe of varying cross-section from BC (height h1) to DE (height h2) illustrating Bernoulli's principle.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2013-q40-bernoulli.png",
+              "alt": "Curved pipe of varying cross-section from BC (height h1) to DE (height h2) illustrating Bernoulli's principle.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "the flow of an ideal fluid in a pipe of varying cross section is shown. state and prove bernoulli's principle. mechanical properties of fluids bernoulli's principle: statement and proof march 2013 use bc , de , a1, a2, p1, p2, h1, h2 matching the given figure.",
           "source": {
-            "chapter": 6,
-            "kind": "improvement",
-            "year": 2009,
-            "number": 38,
-            "part": "a",
-            "page": 47,
-            "keyStatus": "key"
+            "chapter": 9,
+            "kind": "march",
+            "year": 2013,
+            "number": 40,
+            "part": "b",
+            "page": 67,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q127",
+          "id": "ch09-q127",
           "number": 127,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Improvement 2009"
+            "Improvement 2012"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t09"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
-            2009
+            2012
           ],
-          "questionHtml": "<p>If the acceleration of a rolling body through an inclined plane is given by <span class=\"m\">a = <span class=\"frac\"><span class=\"num\">g<span class=\"mop\">sin</span>θ</span><span class=\"den\">1 + K<sup>2</sup>/R<sup>2</sup></span></span></span>, find the acceleration of a sphere of mass <span class=\"m\">M</span> and radius <span class=\"m\">R</span>. <span class=\"m\">K</span> is the radius of gyration.</p>",
-          "questionPlain": "If the acceleration of a rolling body through an inclined plane is given by a = g sin θ 1 + K2/R2 , find the acceleration of a sphere of mass M and radius R . K is the radius of gyration.",
+          "questionHtml": "<p>Surface tension changes with temperature. Hot soup is tastier than cold one. Why?</p>",
+          "questionPlain": "Surface tension changes with temperature. Hot soup is tastier than cold one. Why?",
           "stepsHtml": [
-            "For a solid sphere about a diameter, <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span>MR<sup>2</sup> = MK<sup>2</sup></span>, so <span class=\"m\"><span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span>.",
-            "Substituting into the rolling acceleration formula: <div class=\"eq\">a<sub><span class=\"mtext\">sphere</span></sub> = <span class=\"frac\"><span class=\"num\">g<span class=\"mop\">sin</span>θ</span><span class=\"den\">1 + <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span></span> = <span class=\"frac\"><span class=\"num\">g<span class=\"mop\">sin</span>θ</span><span class=\"den\"><span class=\"frac\"><span class=\"num\">7</span><span class=\"den\">5</span></span></span></span> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>g<span class=\"mop\">sin</span>θ.</div>"
+            "Surface tension of a liquid decreases when its temperature increases.",
+            "Because hot soup has lower surface tension than cold soup, it spreads easily over a much larger area of the tongue, stimulating more taste buds and tasting better."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">a<sub><span class=\"mtext\">sphere</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>g<span class=\"mop\">sin</span>θ</div>",
-          "boardTip": "Find $K^2/R^2$ directly from the coefficient of $MR^2$ in $I$: for a solid sphere it is $\\frac{2}{5}$.",
-          "boardTipHtml": "Find <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span> directly from the coefficient of <span class=\"m\">MR<sup>2</sup></span> in <span class=\"m\">I</span>: for a solid sphere it is <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span>.",
+          "finalAnswerHtml": "<p>Hot soup has lower surface tension than cold soup, so it spreads easily over a larger surface area of the tongue and stimulates more taste buds.</p>",
+          "boardTip": "State both steps: higher temperature $\\to$ lower surface tension $\\to$ spreads over a larger area of the tongue.",
+          "boardTipHtml": "State both steps: higher temperature <span class=\"m\">→</span> lower surface tension <span class=\"m\">→</span> spreads over a larger area of the tongue.",
           "figure": null,
           "figures": [],
-          "searchText": "if the acceleration of a rolling body through an inclined plane is given by a = g sin θ 1 + k2/r2 , find the acceleration of a sphere of mass m and radius r . k is the radius of gyration. system of particles and rotational motion rolling motion on level and inclined planes improvement 2009 find k2/r2 directly from the coefficient of mr2 in i : for a solid sphere it is 2 5 .",
+          "searchText": "surface tension changes with temperature. hot soup is tastier than cold one. why? mechanical properties of fluids surface energy, detergents, and temperature improvement 2012 state both steps: higher temperature → lower surface tension → spreads over a larger area of the tongue.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2009,
-            "number": 38,
-            "part": "b",
-            "page": 47,
+            "year": 2012,
+            "number": 41,
+            "part": "a",
+            "page": 68,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q128",
+          "id": "ch09-q128",
           "number": 128,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "Improvement 2009"
+            "Improvement 2012"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t05"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
             }
           ],
           "topicYears": [
-            2009
+            2012
           ],
-          "questionHtml": "<p>Using the above equation find the acceleration of a disc of radius <span class=\"m\">R</span> and mass <span class=\"m\">M</span>. If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.</p>",
-          "questionPlain": "Using the above equation find the acceleration of a disc of radius R and mass M . If a student allows the sphere and disc to roll down simultaneously, which will reach down first? Give the reason.",
+          "questionHtml": "<p>What is the value of the angle of contact for pure water [with clean glass]?</p>",
+          "questionPlain": "What is the value of the angle of contact for pure water [with clean glass]?",
           "stepsHtml": [
-            "For a circular disc about its central perpendicular axis, <span class=\"m\">I = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> = MK<sup>2</sup> ⟹ <span class=\"frac\"><span class=\"num\">K<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span>.",
-            "Substituting into <span class=\"m\">a = <span class=\"frac\"><span class=\"num\">g<span class=\"mop\">sin</span>θ</span><span class=\"den\">1 + K<sup>2</sup>/R<sup>2</sup></span></span></span>: <div class=\"eq\">a<sub><span class=\"mtext\">disc</span></sub> = <span class=\"frac\"><span class=\"num\">g<span class=\"mop\">sin</span>θ</span><span class=\"den\">1 + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span></span></span> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>g<span class=\"mop\">sin</span>θ.</div>",
-            "Comparing accelerations: <span class=\"m\">a<sub><span class=\"mtext\">sphere</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>g<span class=\"mop\">sin</span>θ ≈ 0.714 g<span class=\"mop\">sin</span>θ</span> and <span class=\"m\">a<sub><span class=\"mtext\">disc</span></sub> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>g<span class=\"mop\">sin</span>θ ≈ 0.667 g<span class=\"mop\">sin</span>θ</span>.",
-            "Since <span class=\"m\">a<sub><span class=\"mtext\">sphere</span></sub> &gt; a<sub><span class=\"mtext\">disc</span></sub></span> (smaller <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span>), the <strong>solid sphere</strong> reaches the bottom first."
+            "For pure water in contact with clean, grease-free glass, adhesive forces strongly dominate over cohesive forces.",
+            "The tangent to the liquid meniscus inside the water aligns almost parallel to the glass wall, so the angle of contact is <span class=\"m\">θ ≈ 0<sup>°</sup></span>."
           ],
-          "finalAnswerHtml": "<p><span class=\"m\">a<sub><span class=\"mtext\">disc</span></sub> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>g<span class=\"mop\">sin</span>θ</span>; the <strong>solid sphere</strong> reaches the bottom first because it has greater acceleration (<span class=\"m\"><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>g<span class=\"mop\">sin</span>θ &gt; <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>g<span class=\"mop\">sin</span>θ</span>, smaller <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span>).</p>",
-          "boardTip": "Compare $\\frac{5}{7} = \\frac{15}{21}$ with $\\frac{2}{3} = \\frac{14}{21}$ to prove clearly which acceleration is greater.",
-          "boardTipHtml": "Compare <span class=\"m\"><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span> = <span class=\"frac\"><span class=\"num\">15</span><span class=\"den\">21</span></span></span> with <span class=\"m\"><span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span> = <span class=\"frac\"><span class=\"num\">14</span><span class=\"den\">21</span></span></span> to prove clearly which acceleration is greater.",
+          "finalAnswerHtml": "<p><span class=\"m\">0<sup>°</sup></span> (zero; for ordinary tap water on glass it is small and acute, <span class=\"m\">∼ 8<sup>°</sup></span>).</p>",
+          "boardTip": "Quote $0^\\circ$ for pure water with clean glass.",
+          "boardTipHtml": "Quote <span class=\"m\">0<sup>°</sup></span> for pure water with clean glass.",
           "figure": null,
           "figures": [],
-          "searchText": "using the above equation find the acceleration of a disc of radius r and mass m . if a student allows the sphere and disc to roll down simultaneously, which will reach down first? give the reason. system of particles and rotational motion rolling motion on level and inclined planes improvement 2009 compare 5 7 = 15 21 with 2 3 = 14 21 to prove clearly which acceleration is greater.",
+          "searchText": "what is the value of the angle of contact for pure water [with clean glass]? mechanical properties of fluids angle of contact and capillary rise improvement 2012 quote 0° for pure water with clean glass.",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "improvement",
-            "year": 2009,
-            "number": 38,
-            "part": "c",
-            "page": 47,
+            "year": 2012,
+            "number": 41,
+            "part": "b",
+            "page": 68,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q129",
+          "id": "ch09-q129",
           "number": 129,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "March 2009"
+            "Improvement 2012"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t09"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
-            2009
+            2012
           ],
-          "questionHtml": "<p>A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipping from the same height, starting from rest. Which will reach the bottom first?</p>",
-          "questionPlain": "A solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipping from the same height, starting from rest. Which will reach the bottom first?",
+          "questionHtml": "<p>Calculate the work done in breaking a water drop of radius <span class=\"m\">1<span class=\"mtext\"> mm</span></span> to <span class=\"m\">1000</span> droplets. Surface tension of water is <span class=\"m\">72 × 10<sup>-3</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.</p>",
+          "questionPlain": "Calculate the work done in breaking a water drop of radius 1 mm to 1000 droplets. Surface tension of water is 72 × 10-3 N m -1 .",
           "stepsHtml": [
-            "The linear acceleration of a rolling body down an incline of angle <span class=\"m\">θ</span> is <span class=\"m\">a = <span class=\"frac\"><span class=\"num\">g<span class=\"mop\">sin</span>θ</span><span class=\"den\">1 + K<sup>2</sup>/R<sup>2</sup></span></span></span>.",
-            "Values of <span class=\"m\">K<sup>2</sup>/R<sup>2</sup></span>: solid sphere <span class=\"m\">= <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span> = 0.40</span>, circular disc <span class=\"m\">= <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span> = 0.50</span>, ring <span class=\"m\">= 1</span>.",
-            "Hence <span class=\"m\">a<sub><span class=\"mtext\">sphere</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>g<span class=\"mop\">sin</span>θ &gt; a<sub><span class=\"mtext\">disc</span></sub> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">3</span></span>g<span class=\"mop\">sin</span>θ &gt; a<sub><span class=\"mtext\">ring</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>g<span class=\"mop\">sin</span>θ</span>. The <strong>solid sphere</strong> reaches the bottom first."
+            "Given: initial radius <span class=\"m\">R = 1<span class=\"mtext\"> mm</span> = 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, number of droplets <span class=\"m\">N = 1000</span>, surface tension <span class=\"m\">S = 72 × 10<sup>-3</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.",
+            "By volume conservation, <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π R<sup>3</sup> = N · <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ⟹ r = <span class=\"frac\"><span class=\"num\">R</span><span class=\"den\">N<sup>1/3</sup></span></span> = <span class=\"frac\"><span class=\"num\">10<sup>-3</sup></span><span class=\"den\">1000<sup>1/3</sup></span></span> = 10<sup>-4</sup><span class=\"mtext\"> m</span></span>.",
+            "Increase in total surface area: <span class=\"m\">Δ A = N(4π r<sup>2</sup>) - 4π R<sup>2</sup> = 4π [1000(10<sup>-4</sup>)<sup>2</sup> - (10<sup>-3</sup>)<sup>2</sup>] = 4π (10 × 10<sup>-6</sup> - 1 × 10<sup>-6</sup>) = 36π × 10<sup>-6</sup><span class=\"mtext\"> m</span><sup>2</sup></span>.",
+            "Work done <span class=\"m\">W = S Δ A = (72 × 10<sup>-3</sup>) × (36π × 10<sup>-6</sup>) = 2592π × 10<sup>-9</sup><span class=\"mtext\"> J</span> ≈ 8.14 × 10<sup>-6</sup><span class=\"mtext\"> J</span></span>."
           ],
-          "finalAnswerHtml": "<p>The <strong>solid sphere</strong> reaches the bottom first (smallest <span class=\"m\">K<sup>2</sup>/R<sup>2</sup> = <span class=\"frac\"><span class=\"num\">2</span><span class=\"den\">5</span></span></span>, hence greatest rolling acceleration <span class=\"m\"><span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">7</span></span>g<span class=\"mop\">sin</span>θ</span>).</p>",
-          "boardTip": "Order of arrival down an incline from rest: solid sphere first, then disc, then ring last.",
-          "boardTipHtml": "Order of arrival down an incline from rest: solid sphere first, then disc, then ring last.",
+          "finalAnswerHtml": "<p><span class=\"m\">W = 2592π × 10<sup>-9</sup><span class=\"mtext\"> J</span> ≈ 8.14 × 10<sup>-6</sup><span class=\"mtext\"> J</span></span>.</p>",
+          "boardTip": "Find the small droplet radius first from $R^3 = N r^3$ ($r = R/10$), then compute $W = S\\,\\Delta A = S(4\\pi N r^2 - 4\\pi R^2)$.",
+          "boardTipHtml": "Find the small droplet radius first from <span class=\"m\">R<sup>3</sup> = N r<sup>3</sup></span> (<span class=\"m\">r = R/10</span>), then compute <span class=\"m\">W = S Δ A = S(4π N r<sup>2</sup> - 4π R<sup>2</sup>)</span>.",
           "figure": null,
           "figures": [],
-          "searchText": "a solid sphere, a ring and a circular disc of identical radii are rolling down an inclined plane without slipping from the same height, starting from rest. which will reach the bottom first? system of particles and rotational motion rolling motion on level and inclined planes march 2009 order of arrival down an incline from rest: solid sphere first, then disc, then ring last.",
+          "searchText": "calculate the work done in breaking a water drop of radius 1 mm to 1000 droplets. surface tension of water is 72 × 10-3 n m -1 . mechanical properties of fluids surface energy, detergents, and temperature improvement 2012 find the small droplet radius first from r3 = n r3 ( r = r/10 ), then compute w = s δ a = s(4π n r2 - 4π r2) .",
           "source": {
-            "chapter": 6,
-            "kind": "march",
-            "year": 2009,
-            "number": 39,
-            "part": "a",
-            "page": 47,
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2012,
+            "number": 41,
+            "part": "c",
+            "page": 68,
             "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q130",
+          "id": "ch09-q130",
           "number": 130,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
           "examTags": [
-            "March 2009"
+            "Improvement 2012"
           ],
           "topicIds": [
-            "ch06-t06"
+            "ch09-t08"
           ],
           "topics": [
             {
-              "id": "ch06-t06",
-              "name": "Parallel and perpendicular axes theorems",
-              "fullName": "Parallel and perpendicular axes theorems"
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>Is pressure in a liquid, scalar or vector?</p>",
+          "questionPlain": "Is pressure in a liquid, scalar or vector?",
+          "stepsHtml": [
+            "At a given point inside a fluid at rest, hydrostatic pressure has no specific direction—it acts equally in all directions normal to any submerged surface area element (<span class=\"m\">dF = P dA</span>).",
+            "Therefore, fluid pressure is a <strong>scalar</strong> quantity."
+          ],
+          "finalAnswerHtml": "<p>Scalar quantity.</p>",
+          "boardTip": "Remember: force is a vector, while pressure $P = dF/dA$ inside a static fluid is a scalar.",
+          "boardTipHtml": "Remember: force is a vector, while pressure <span class=\"m\">P = dF/dA</span> inside a static fluid is a scalar.",
+          "figure": null,
+          "figures": [],
+          "searchText": "is pressure in a liquid, scalar or vector? mechanical properties of fluids fluid pressure, depth variation, and paradox improvement 2012 remember: force is a vector, while pressure p = df/da inside a static fluid is a scalar.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2012,
+            "number": 42,
+            "part": "a",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q131",
+          "number": 131,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2012"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>State the law associated with liquid pressure [Pascal's law].</p>",
+          "questionPlain": "State the law associated with liquid pressure [Pascal's law].",
+          "stepsHtml": [
+            "The law governing the transmission of pressure in an enclosed liquid at rest is <strong>Pascal's law</strong>.",
+            "Statement: Pressure applied to any part of an enclosed, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid."
+          ],
+          "finalAnswerHtml": "<p><strong>Pascal's law:</strong> Pressure applied to an enclosed, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid.</p>",
+          "boardTip": "Write the full statement of Pascal's law (confirmed as `[Imp-2012]` via Saju Q13B).",
+          "boardTipHtml": "Write the full statement of Pascal's law (confirmed as `[Imp-2012]` via Saju Q13B).",
+          "figure": null,
+          "figures": [],
+          "searchText": "state the law associated with liquid pressure [pascal's law]. mechanical properties of fluids pascal's law, hydraulic lift, and brakes improvement 2012 write the full statement of pascal's law (confirmed as `[imp-2012]` via saju q13b).",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2012,
+            "number": 42,
+            "part": "b",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q132",
+          "number": 132,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2012"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>Briefly explain the working of hydraulic lift.</p>",
+          "questionPlain": "Briefly explain the working of hydraulic lift.",
+          "stepsHtml": [
+            "A hydraulic lift consists of two cylinders of unequal cross-sectional areas <span class=\"m\">A<sub>1</sub></span> and <span class=\"m\">A<sub>2</sub></span> (<span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>) connected together and filled with an incompressible liquid.",
+            "When a small downward force <span class=\"m\">F<sub>1</sub></span> is applied on the small piston, it creates pressure <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span>. By Pascal's law, this pressure is transmitted undiminished to the large piston, exerting a magnified upward force <span class=\"m\">F<sub>2</sub> = (<span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span>) F<sub>1</sub></span> to lift heavy loads."
+          ],
+          "finalAnswerHtml": "<p>Pressure <span class=\"m\">P = <span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span></span> applied to the small piston is transmitted equally by Pascal's law to the large piston, yielding <span class=\"m\">F<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A<sub>2</sub></span><span class=\"den\">A<sub>1</sub></span></span> F<sub>1</sub></span>.</p>",
+          "boardTip": "Include a simple labelled diagram and the equation $\\frac{F_1}{A_1} = \\frac{F_2}{A_2}$.",
+          "boardTipHtml": "Include a simple labelled diagram and the equation <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+            "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2025-q29b-hydraulic-ans.png",
+              "alt": "Hydraulic lift lifting a car on large piston A2 when force F1 is applied to small piston A1.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "briefly explain the working of hydraulic lift. mechanical properties of fluids pascal's law, hydraulic lift, and brakes improvement 2012 include a simple labelled diagram and the equation f1 a1 = f2 a2 .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2012,
+            "number": 42,
+            "part": "c",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q133",
+          "number": 133,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2012"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Reynolds number</td><td>Equation of continuity</td></tr><tr><td>(b) Magnus effect</td><td>Surface tension</td></tr><tr><td>(c) Action of detergent</td><td>Archimedes principle</td></tr><tr><td>(d) <span class=\"m\">a<sub>1</sub> v<sub>1</sub> = a<sub>2</sub> v<sub>2</sub></span></td><td>Viscosity</td></tr><tr><td></td><td>Bernoulli's principle</td></tr><tr><td></td><td>Pressure</td></tr></tbody></table>",
+          "questionPlain": "Match the following: A B (a) Reynolds number Equation of continuity (b) Magnus effect Surface tension (c) Action of detergent Archimedes principle (d) a1 v1 = a2 v2 Viscosity Bernoulli's principle Pressure",
+          "stepsHtml": [
+            "Reynolds number <span class=\"m\">R<sub>e</sub> = <span class=\"frac\"><span class=\"num\">ρ v d</span><span class=\"den\">η</span></span></span> depends directly on the coefficient of viscosity <span class=\"m\">η</span> (ratio of inertial to viscous forces) — matches <em>Viscosity</em>.",
+            "Magnus effect (dynamic lift on a spinning ball due to unequal air speeds on opposite sides) is a direct application of <em>Bernoulli's principle</em>.",
+            "Action of detergent works by lowering the <em>Surface tension</em> of water.",
+            "<span class=\"m\">a<sub>1</sub> v<sub>1</sub> = a<sub>2</sub> v<sub>2</sub></span> is the <em>Equation of continuity</em> for incompressible fluid flow."
+          ],
+          "finalAnswerHtml": "<table class=\"data-table\"><thead><tr><th>Column A</th><th>Matched Column B</th></tr></thead><tbody><tr><td>(a) Reynolds number</td><td>Viscosity</td></tr><tr><td>(b) Magnus effect</td><td>Bernoulli's principle</td></tr><tr><td>(c) Action of detergent</td><td>Surface tension</td></tr><tr><td>(d) <span class=\"m\">a<sub>1</sub> v<sub>1</sub> = a<sub>2</sub> v<sub>2</sub></span></td><td>Equation of continuity</td></tr></tbody></table>",
+          "boardTip": "Column B has two distractors (<em>Archimedes principle</em> and <em>Pressure</em>); match the four items in A by their exact physical law or property.",
+          "boardTipHtml": "Column B has two distractors (<em>Archimedes principle</em> and <em>Pressure</em>); match the four items in A by their exact physical law or property.",
+          "figure": null,
+          "figures": [],
+          "searchText": "match the following: a b (a) reynolds number equation of continuity (b) magnus effect surface tension (c) action of detergent archimedes principle (d) a1 v1 = a2 v2 viscosity bernoulli's principle pressure mechanical properties of fluids applications of bernoulli's principle and efflux march 2012 column b has two distractors ( archimedes principle and pressure ); match the four items in a by their exact physical law or property.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2012,
+            "number": 43,
+            "part": "",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q134",
+          "number": 134,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2012"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>Raindrops falling due to gravity do not acquire high velocity. Define the velocity of the raindrop when unbalanced force on it is zero.</p>",
+          "questionPlain": "Raindrops falling due to gravity do not acquire high velocity. Define the velocity of the raindrop when unbalanced force on it is zero.",
+          "stepsHtml": [
+            "As a raindrop falls, upward viscous drag increases until it balances the downward weight (plus small upthrust), making the net unbalanced force zero.",
+            "This constant maximum velocity acquired by a body falling through a viscous fluid when the net force on it is zero is called <strong>terminal velocity</strong> (<span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>)."
+          ],
+          "finalAnswerHtml": "<p><strong>Terminal velocity:</strong> The constant maximum velocity attained by a body falling through a viscous medium when the net unbalanced force acting on it becomes zero.</p>",
+          "boardTip": "Name <em>terminal velocity</em> and state that it is the constant velocity once net force becomes zero.",
+          "boardTipHtml": "Name <em>terminal velocity</em> and state that it is the constant velocity once net force becomes zero.",
+          "figure": null,
+          "figures": [],
+          "searchText": "raindrops falling due to gravity do not acquire high velocity. define the velocity of the raindrop when unbalanced force on it is zero. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2012 name terminal velocity and state that it is the constant velocity once net force becomes zero.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2012,
+            "number": 44,
+            "part": "a",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q135",
+          "number": 135,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2012"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>Why do bubbles of air rise up through water?</p>",
+          "questionPlain": "Why do bubbles of air rise up through water?",
+          "stepsHtml": [
+            "An air bubble of volume <span class=\"m\">V</span> submerged in water experiences downward weight <span class=\"m\">V ρ<sub><span class=\"mtext\">air</span></sub> g</span> and upward buoyant force (upthrust) <span class=\"m\">V ρ<sub><span class=\"mtext\">water</span></sub> g</span>.",
+            "Since the density of air is much smaller than the density of water (<span class=\"m\">ρ<sub><span class=\"mtext\">air</span></sub> ≪ ρ<sub><span class=\"mtext\">water</span></sub></span>), the upward buoyant force is much greater than the weight of the bubble, giving a net upward force (equivalently, its terminal velocity formula gives an upward rise)."
+          ],
+          "finalAnswerHtml": "<p>Because the density of air is much less than that of water, the upward buoyant force exceeds the weight of the air bubble, producing a net upward thrust that pushes the bubble up.</p>",
+          "boardTip": "State clearly that $\\rho_{\\text{air}} < \\rho_{\\text{water}}$, so buoyant force $>$ weight.",
+          "boardTipHtml": "State clearly that <span class=\"m\">ρ<sub><span class=\"mtext\">air</span></sub> &lt; ρ<sub><span class=\"mtext\">water</span></sub></span>, so buoyant force <span class=\"m\">&gt;</span> weight.",
+          "figure": null,
+          "figures": [],
+          "searchText": "why do bubbles of air rise up through water? mechanical properties of fluids fluid pressure, depth variation, and paradox march 2012 state clearly that ρ air < ρ water , so buoyant force > weight.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2012,
+            "number": 44,
+            "part": "b",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q136",
+          "number": 136,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2012"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>The terminal velocity of a copper ball of radius <span class=\"m\">2.0<span class=\"mtext\"> mm</span></span> falling through a tank of oil at <span class=\"m\">20<sup>°</sup><span class=\"mop\">C</span></span> is <span class=\"m\">6.5<span class=\"mtext\"> cm</span> <span class=\"mop\">s</span><sup>-1</sup></span>. Compute the viscosity of the oil at <span class=\"m\">20<sup>°</sup><span class=\"mop\">C</span></span>. Density of oil is <span class=\"m\">1.5 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, density of copper is <span class=\"m\">8.9 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>.</p>",
+          "questionPlain": "The terminal velocity of a copper ball of radius 2.0 mm falling through a tank of oil at 20° C is 6.5 cm s -1 . Compute the viscosity of the oil at 20° C . Density of oil is 1.5 × 103 kg m -3 , density of copper is 8.9 × 103 kg m -3 .",
+          "stepsHtml": [
+            "Convert to SI units: <span class=\"m\">r = 2.0 × 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">v<sub>t</sub> = 6.5 × 10<sup>-2</sup><span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, <span class=\"m\">σ = 1.5 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, <span class=\"m\">ρ = 8.9 × 10<sup>3</sup><span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-3</sup></span>, <span class=\"m\">g = 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup></span>.",
+            "Using <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>, rearrange for <span class=\"m\">η</span>: <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9 v<sub>t</sub></span></span></span>.",
+            "Substitute: <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 × (2.0 × 10<sup>-3</sup>)<sup>2</sup> × (8.9 - 1.5) × 10<sup>3</sup> × 9.8</span><span class=\"den\">9 × 6.5 × 10<sup>-2</sup></span></span> = <span class=\"frac\"><span class=\"num\">0.58016</span><span class=\"den\">0.585</span></span> ≈ 0.992<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span> ≈ 0.99<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">η ≈ 0.99<span class=\"mtext\"> Pa</span> <span class=\"mop\">s</span></span> (or <span class=\"m\">0.99<span class=\"mtext\"> kg</span> <span class=\"mop\">m</span><sup>-1</sup> <span class=\"mop\">s</span><sup>-1</sup></span>).</p>",
+          "boardTip": "Same NCERT numerical as March 2018 Q13 and Imp 2019 Q7(b); convert $\\text{mm}$ and $\\text{cm}\\,\\mathrm{s}^{-1}$ to SI first.",
+          "boardTipHtml": "Same NCERT numerical as March 2018 Q13 and Imp 2019 Q7(b); convert <span class=\"m\"><span class=\"mtext\">mm</span></span> and <span class=\"m\"><span class=\"mtext\">cm</span> <span class=\"mop\">s</span><sup>-1</sup></span> to SI first.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the terminal velocity of a copper ball of radius 2.0 mm falling through a tank of oil at 20° c is 6.5 cm s -1 . compute the viscosity of the oil at 20° c . density of oil is 1.5 × 103 kg m -3 , density of copper is 8.9 × 103 kg m -3 . mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2012 same ncert numerical as march 2018 q13 and imp 2019 q7(b); convert mm and cm s -1 to si first.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2012,
+            "number": 44,
+            "part": "c",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q137",
+          "number": 137,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2012"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2012
+          ],
+          "questionHtml": "<p>Viscosity of gases ______ with temperature, whereas viscosity of liquids ______ with temperature. (increases / decreases)</p>",
+          "questionPlain": "Viscosity of gases ______ with temperature, whereas viscosity of liquids ______ with temperature. (increases / decreases)",
+          "stepsHtml": [
+            "In gases, viscosity is caused by molecular diffusion/momentum transfer between layers, which increases as molecular speeds rise with temperature.",
+            "In liquids, viscosity is caused by intermolecular cohesive forces, which weaken as temperature rises; hence liquid viscosity decreases."
+          ],
+          "finalAnswerHtml": "<p>Viscosity of gases <strong>increases</strong> with temperature, whereas viscosity of liquids <strong>decreases</strong> with temperature.</p>",
+          "boardTip": "Opposite trends: gases $\\to$ increases; liquids $\\to$ decreases.",
+          "boardTipHtml": "Opposite trends: gases <span class=\"m\">→</span> increases; liquids <span class=\"m\">→</span> decreases.",
+          "figure": null,
+          "figures": [],
+          "searchText": "viscosity of gases ______ with temperature, whereas viscosity of liquids ______ with temperature. (increases / decreases) mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2012 opposite trends: gases → increases; liquids → decreases.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2012,
+            "number": 44,
+            "part": "d",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q138",
+          "number": 138,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2011"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>The rise or fall of a liquid against gravitational force through fine tubes is known as capillarity. Give an example for capillarity from practical life.</p>",
+          "questionPlain": "The rise or fall of a liquid against gravitational force through fine tubes is known as capillarity. Give an example for capillarity from practical life.",
+          "stepsHtml": [
+            "Everyday absorbent and porous materials contain networks of microscopic capillary channels.",
+            "Common practical examples include: blotting paper absorbing ink, oil rising through the cotton wick of a lamp, a towel soaking up water from the body, or ascent of water/sap in plant xylem."
+          ],
+          "finalAnswerHtml": "<p>Oil rising up a cotton wick in a lamp (or blotting paper absorbing ink / towel soaking water).</p>",
+          "boardTip": "One clear real-life example (e.g., oil rising in a lamp wick) suffices for 1 mark.",
+          "boardTipHtml": "One clear real-life example (e.g., oil rising in a lamp wick) suffices for 1 mark.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the rise or fall of a liquid against gravitational force through fine tubes is known as capillarity. give an example for capillarity from practical life. mechanical properties of fluids angle of contact and capillary rise improvement 2011 one clear real-life example (e.g., oil rising in a lamp wick) suffices for 1 mark.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2011,
+            "number": 45,
+            "part": "a",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q139",
+          "number": 139,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "Improvement 2011"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>Derive an expression for the capillary rise through a capillary tube.</p>",
+          "questionPlain": "Derive an expression for the capillary rise through a capillary tube.",
+          "stepsHtml": [
+            "Consider a capillary tube of radius <span class=\"m\">a</span> dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and contact angle <span class=\"m\">θ</span>. Let the liquid rise to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "Pressure just below the meniscus is <span class=\"m\">P<sub>0</sub> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, while hydrostatic balance at the outside free surface gives <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>.",
+            "Equating yields <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Sketch the meniscus diagram and show $r = a/\\cos\\theta$ clearly.",
+          "boardTipHtml": "Sketch the meniscus diagram and show <span class=\"m\">r = a/<span class=\"mop\">cos</span>θ</span> clearly.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive an expression for the capillary rise through a capillary tube. mechanical properties of fluids angle of contact and capillary rise improvement 2011 sketch the meniscus diagram and show r = a/ cos θ clearly.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2011,
+            "number": 45,
+            "part": "b",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q140",
+          "number": 140,
+          "marks": "1",
+          "marksLabel": "1 mark",
+          "marksValue": 1,
+          "examTags": [
+            "Improvement 2011"
+          ],
+          "topicIds": [
+            "ch09-t01"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t01",
+              "name": "Bernoulli's principle",
+              "fullName": "Bernoulli's principle: statement and proof"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>When we blow between two light balls suspended nearby they approach each other. Why? State the principle that can explain your observation.</p>",
+          "questionPlain": "When we blow between two light balls suspended nearby they approach each other. Why? State the principle that can explain your observation.",
+          "stepsHtml": [
+            "Blowing air between the two balls raises the air velocity in the gap between them; by Bernoulli's principle, the pressure between the balls drops below the surrounding atmospheric pressure, so the higher outer pressure pushes them together.",
+            "<strong>Principle (Bernoulli's principle):</strong> Along a streamline of steady, incompressible, non-viscous fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>."
+          ],
+          "finalAnswerHtml": "<p>High air speed between the balls lowers pressure there, so outer atmospheric pressure pushes them together. This is explained by <strong>Bernoulli's principle</strong>: <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.</p>",
+          "boardTip": "Answer both parts: why they approach each other and the statement of Bernoulli's principle.",
+          "boardTipHtml": "Answer both parts: why they approach each other and the statement of Bernoulli's principle.",
+          "figure": null,
+          "figures": [],
+          "searchText": "when we blow between two light balls suspended nearby they approach each other. why? state the principle that can explain your observation. mechanical properties of fluids bernoulli's principle: statement and proof improvement 2011 answer both parts: why they approach each other and the statement of bernoulli's principle.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2011,
+            "number": 46,
+            "part": "a",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q141",
+          "number": 141,
+          "marks": "2",
+          "marksLabel": "2 marks",
+          "marksValue": 2,
+          "examTags": [
+            "Improvement 2011"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>Use this principle [Bernoulli's principle] to arrive at Torricelli's equation. (Velocity of Efflux)</p>",
+          "questionPlain": "Use this principle [Bernoulli's principle] to arrive at Torricelli's equation. (Velocity of Efflux)",
+          "stepsHtml": [
+            "Consider an open tank of large cross-sectional area <span class=\"m\">A<sub>2</sub></span> filled to height <span class=\"m\">y<sub>2</sub></span> with a small side orifice of area <span class=\"m\">A<sub>1</sub> ≪ A<sub>2</sub></span> at height <span class=\"m\">y<sub>1</sub></span> (depth <span class=\"m\">h = y<sub>2</sub> - y<sub>1</sub></span> below the free surface).",
+            "Since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>, <span class=\"m\">v<sub>2</sub> ≈ 0</span>, and both the free surface and exiting jet are open to atmospheric pressure <span class=\"m\">P<sub>a</sub></span>.",
+            "Applying Bernoulli's principle: <span class=\"m\">P<sub>a</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ g y<sub>1</sub> = P<sub>a</sub> + 0 + ρ g y<sub>2</sub> ⟹ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>v<sub>1</sub><sup>2</sup> = g(y<sub>2</sub> - y<sub>1</sub>) = gh ⟹ v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></div>",
+          "boardTip": "Note explicitly that $v_2 \\approx 0$ and $P_1 = P_2 = P_a$.",
+          "boardTipHtml": "Note explicitly that <span class=\"m\">v<sub>2</sub> ≈ 0</span> and <span class=\"m\">P<sub>1</sub> = P<sub>2</sub> = P<sub>a</sub></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+            "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+            "caption": "Source: HSSLive (HSPTA Malappuram)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+              "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+              "caption": "Source: HSSLive (HSPTA Malappuram)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "use this principle [bernoulli's principle] to arrive at torricelli's equation. (velocity of efflux) mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2011 note explicitly that v2 ≈ 0 and p1 = p2 = pa .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2011,
+            "number": 46,
+            "part": "b",
+            "page": 68,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q142",
+          "number": 142,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2011"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>A solid sphere falling through a viscous medium attains a constant velocity called terminal velocity after some time of its fall. What are the different forces acting on the sphere? Derive an expression for terminal velocity in terms of the coefficient of viscosity of the medium.</p>",
+          "questionPlain": "A solid sphere falling through a viscous medium attains a constant velocity called terminal velocity after some time of its fall. What are the different forces acting on the sphere? Derive an expression for terminal velocity in terms of the coefficient of viscosity of the medium.",
+          "stepsHtml": [
+            "For a solid sphere of radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the diagram) and density <span class=\"m\">ρ</span> falling through a viscous medium of density <span class=\"m\">σ</span> and viscosity <span class=\"m\">η</span>, three forces act: downward weight <span class=\"m\">F<sub>G</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span>, upward buoyant force <span class=\"m\">F<sub>B</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span>, and upward viscous drag <span class=\"m\">F<sub>v</sub> = 6πη r v</span>.",
+            "When the sphere reaches constant terminal velocity <span class=\"m\">v<sub>t</sub></span>, net force is zero: <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g + 6πη r v<sub>t</sub></span>.",
+            "Rearranging gives <span class=\"m\">6πη r v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> (ρ - σ) g ⟹ v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></span>."
+          ],
+          "finalAnswerHtml": "<p>Forces: downward weight <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ρ g</span>, upward buoyancy <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> σ g</span>, and upward viscous force <span class=\"m\">6πη r v</span>.</p><div class=\"eq\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span></div>",
+          "boardTip": "List the three forces with their directions before deriving $v_t$.",
+          "boardTipHtml": "List the three forces with their directions before deriving <span class=\"m\">v<sub>t</sub></span>.",
+          "figure": {
+            "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+            "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+              "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "a solid sphere falling through a viscous medium attains a constant velocity called terminal velocity after some time of its fall. what are the different forces acting on the sphere? derive an expression for terminal velocity in terms of the coefficient of viscosity of the medium. mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2011 list the three forces with their directions before deriving vt .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2011,
+            "number": 47,
+            "part": "",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q143",
+          "number": 143,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2011"
+          ],
+          "topicIds": [
+            "ch09-t04"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t04",
+              "name": "Pascal's law, hydraulic lift, and brakes",
+              "fullName": "Pascal's law, hydraulic lift, and brakes"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>Hydraulic lift is a device used to lift heavy loads. State the principle behind the working of this device.</p>",
+          "questionPlain": "Hydraulic lift is a device used to lift heavy loads. State the principle behind the working of this device.",
+          "stepsHtml": [
+            "A hydraulic lift works on <strong>Pascal's law</strong>.",
+            "Statement: Whenever external pressure is applied on any part of an enclosed, incompressible fluid in equilibrium, it is transmitted equally and undiminished in all directions throughout the fluid."
+          ],
+          "finalAnswerHtml": "<p><strong>Pascal's law:</strong> Pressure applied to an enclosed, incompressible fluid in equilibrium is transmitted equally and undiminished in all directions throughout the fluid.</p>",
+          "boardTip": "Name Pascal's law and state it completely.",
+          "boardTipHtml": "Name Pascal's law and state it completely.",
+          "figure": null,
+          "figures": [],
+          "searchText": "hydraulic lift is a device used to lift heavy loads. state the principle behind the working of this device. mechanical properties of fluids pascal's law, hydraulic lift, and brakes march 2011 name pascal's law and state it completely.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2011,
+            "number": 48,
+            "part": "a",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q144",
+          "number": 144,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2011"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>The velocity of outflow of a liquid from an open tank is identical to that of a freely falling body. Name this law and the principle behind this law.</p>",
+          "questionPlain": "The velocity of outflow of a liquid from an open tank is identical to that of a freely falling body. Name this law and the principle behind this law.",
+          "stepsHtml": [
+            "The law stating that efflux speed from an orifice at depth <span class=\"m\">h</span> equals the free-fall speed <span class=\"m\"><span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span> is <strong>Torricelli's law</strong>.",
+            "It is derived directly from <strong>Bernoulli's principle</strong> (conservation of energy for steady ideal fluid flow)."
+          ],
+          "finalAnswerHtml": "<p>Law: <strong>Torricelli's law</strong>; Underlying principle: <strong>Bernoulli's principle</strong>.</p>",
+          "boardTip": "Name both clearly—Torricelli's law and Bernoulli's principle.",
+          "boardTipHtml": "Name both clearly—Torricelli's law and Bernoulli's principle.",
+          "figure": null,
+          "figures": [],
+          "searchText": "the velocity of outflow of a liquid from an open tank is identical to that of a freely falling body. name this law and the principle behind this law. mechanical properties of fluids applications of bernoulli's principle and efflux march 2011 name both clearly—torricelli's law and bernoulli's principle.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2011,
+            "number": 48,
+            "part": "bi",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q145",
+          "number": 145,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2011"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2011
+          ],
+          "questionHtml": "<p>Derive this law [Torricelli's law] based on this principle [Bernoulli's principle].</p>",
+          "questionPlain": "Derive this law [Torricelli's law] based on this principle [Bernoulli's principle].",
+          "stepsHtml": [
+            "Consider an open tank of large cross-sectional area <span class=\"m\">A<sub>2</sub></span> filled to level <span class=\"m\">y<sub>2</sub></span> with a small side orifice of area <span class=\"m\">A<sub>1</sub> ≪ A<sub>2</sub></span> at height <span class=\"m\">y<sub>1</sub></span> (depth <span class=\"m\">h = y<sub>2</sub> - y<sub>1</sub></span> below the top surface).",
+            "By continuity, <span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A<sub>1</sub></span><span class=\"den\">A<sub>2</sub></span></span> v<sub>1</sub> ≈ 0</span> since <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>. Both the top liquid surface and the emerging jet are at atmospheric pressure <span class=\"m\">P<sub>a</sub></span>.",
+            "Applying Bernoulli's principle: <span class=\"m\">P<sub>a</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ g y<sub>1</sub> = P<sub>a</sub> + 0 + ρ g y<sub>2</sub> ⟹ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>v<sub>1</sub><sup>2</sup> = g(y<sub>2</sub> - y<sub>1</sub>) = gh ⟹ v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></div>",
+          "boardTip": "Draw the tank with height levels $y_1$, $y_2$, and $h = y_2 - y_1$, and justify $v_2 \\approx 0$.",
+          "boardTipHtml": "Draw the tank with height levels <span class=\"m\">y<sub>1</sub></span>, <span class=\"m\">y<sub>2</sub></span>, and <span class=\"m\">h = y<sub>2</sub> - y<sub>1</sub></span>, and justify <span class=\"m\">v<sub>2</sub> ≈ 0</span>.",
+          "figure": {
+            "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+            "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+            "caption": "Source: HSSLive (HSPTA Malappuram)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+              "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+              "caption": "Source: HSSLive (HSPTA Malappuram)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive this law [torricelli's law] based on this principle [bernoulli's principle]. mechanical properties of fluids applications of bernoulli's principle and efflux march 2011 draw the tank with height levels y1 , y2 , and h = y2 - y1 , and justify v2 ≈ 0 .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2011,
+            "number": 48,
+            "part": "bii",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q146",
+          "number": 146,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2010"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>Water does not wet the feathers of ducks. A physical quantity called angle of contact determines whether a liquid will spread on the surface of a solid or it will form droplets on it. Define angle of contact.</p>",
+          "questionPlain": "Water does not wet the feathers of ducks. A physical quantity called angle of contact determines whether a liquid will spread on the surface of a solid or it will form droplets on it. Define angle of contact.",
+          "stepsHtml": [
+            "When a liquid surface meets a solid surface, the liquid surface curves near the line of contact.",
+            "The <strong>angle of contact (<span class=\"m\">θ</span>)</strong> is defined as the angle between the tangent drawn to the liquid surface at the point of contact and the solid surface <em>inside the liquid</em>."
+          ],
+          "finalAnswerHtml": "<p>The angle between the tangent to the liquid surface at the point of contact and the solid surface <strong>inside the liquid</strong> (obtuse for non-wetting surfaces such as duck feathers with water).</p>",
+          "boardTip": "Include <em>inside the liquid</em>; duck feathers have natural oils making $\\theta > 90^\\circ$ (obtuse).",
+          "boardTipHtml": "Include <em>inside the liquid</em>; duck feathers have natural oils making <span class=\"m\">θ &gt; 90<sup>°</sup></span> (obtuse).",
+          "figure": null,
+          "figures": [],
+          "searchText": "water does not wet the feathers of ducks. a physical quantity called angle of contact determines whether a liquid will spread on the surface of a solid or it will form droplets on it. define angle of contact. mechanical properties of fluids angle of contact and capillary rise improvement 2010 include inside the liquid ; duck feathers have natural oils making θ > 90° (obtuse).",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2010,
+            "number": 49,
+            "part": "a",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q147",
+          "number": 147,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2010"
+          ],
+          "topicIds": [
+            "ch09-t03"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>A wire ring of internal radius <span class=\"m\">3<span class=\"mtext\"> cm</span></span> is rested on the surface of a liquid and is then raised. An extra pulling force equivalent to the weight of <span class=\"m\">3.03<span class=\"mtext\"> g</span></span> is required before the film breaks than it is after. Calculate the surface tension of the liquid.</p>",
+          "questionPlain": "A wire ring of internal radius 3 cm is rested on the surface of a liquid and is then raised. An extra pulling force equivalent to the weight of 3.03 g is required before the film breaks than it is after. Calculate the surface tension of the liquid.",
+          "stepsHtml": [
+            "When a circular wire ring is pulled from a liquid surface, the liquid film forms on both the inner and outer boundaries of the ring, so two circular contact lines resist the pull.",
+            "For a thin ring of radius <span class=\"m\">r = 3<span class=\"mtext\"> cm</span> = 3 × 10<sup>-2</sup><span class=\"mtext\"> m</span></span> (with negligible wire thickness, <span class=\"m\">r<sub>1</sub> ≈ r<sub>2</sub> = 3<span class=\"mtext\"> cm</span></span>), total boundary length is <span class=\"m\">L = 2(2π r) = 4π r = 4π (3 × 10<sup>-2</sup>) = 0.12π<span class=\"mtext\"> m</span> ≈ 0.3770<span class=\"mtext\"> m</span></span>.",
+            "Extra pulling force <span class=\"m\">F = mg = (3.03 × 10<sup>-3</sup><span class=\"mtext\"> kg</span>) × 9.8<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-2</sup> = 2.9694 × 10<sup>-2</sup><span class=\"mtext\"> N</span></span>.",
+            "Surface tension <span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">L</span></span> = <span class=\"frac\"><span class=\"num\">2.9694 × 10<sup>-2</sup></span><span class=\"den\">0.12π</span></span> ≈ 7.88 × 10<sup>-2</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>. (Note: in the textbook version where external radius <span class=\"m\">r<sub>2</sub> = 3.2<span class=\"mtext\"> cm</span></span> is also stated, <span class=\"m\">L = 2π(r<sub>1</sub> + r<sub>2</sub>) = 2π(6.2 × 10<sup>-2</sup>)<span class=\"mtext\"> m</span></span>, giving <span class=\"m\">S ≈ 7.62 × 10<sup>-2</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.)"
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">S ≈ 7.88 × 10<sup>-2</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span> for a thin ring of radius <span class=\"m\">3<span class=\"mtext\"> cm</span></span> (or <span class=\"m\">7.62 × 10<sup>-2</sup><span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span> if external radius <span class=\"m\">r<sub>2</sub> = 3.2<span class=\"mtext\"> cm</span></span> is included).</p>",
+          "boardTip": "Crucial factor of 2: a ring touches the liquid film along <em>both</em> its inner and outer rims, so $L = 2\\pi(r_1 + r_2) \\approx 4\\pi r$.",
+          "boardTipHtml": "Crucial factor of 2: a ring touches the liquid film along <em>both</em> its inner and outer rims, so <span class=\"m\">L = 2π(r<sub>1</sub> + r<sub>2</sub>) ≈ 4π r</span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "a wire ring of internal radius 3 cm is rested on the surface of a liquid and is then raised. an extra pulling force equivalent to the weight of 3.03 g is required before the film breaks than it is after. calculate the surface tension of the liquid. mechanical properties of fluids surface tension and excess pressure in drops improvement 2010 crucial factor of 2: a ring touches the liquid film along both its inner and outer rims, so l = 2π(r1 + r2) ≈ 4π r .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2010,
+            "number": 49,
+            "part": "b",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q148",
+          "number": 148,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2010"
+          ],
+          "topicIds": [
+            "ch09-t05"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t05",
+              "name": "Angle of contact and capillary rise",
+              "fullName": "Angle of contact and capillary rise"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>Derive an expression for the capillary height of a liquid in a narrow tube.</p>",
+          "questionPlain": "Derive an expression for the capillary height of a liquid in a narrow tube.",
+          "stepsHtml": [
+            "Consider a vertical capillary tube of radius <span class=\"m\">a</span> dipped in a liquid of surface tension <span class=\"m\">S</span>, density <span class=\"m\">ρ</span>, and angle of contact <span class=\"m\">θ</span>, rising to height <span class=\"m\">h</span> with a concave meniscus of radius of curvature <span class=\"m\">r = <span class=\"frac\"><span class=\"num\">a</span><span class=\"den\"><span class=\"mop\">cos</span>θ</span></span></span>.",
+            "Pressure just below the meniscus is <span class=\"m\">P<sub>0</sub> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = P<sub>i</sub> - <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span></span>, while at the outside surface level <span class=\"m\">P<sub>i</sub> = P<sub>0</sub> + hρ g</span>.",
+            "Equating gives <span class=\"m\">hρ g = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">a</span></span> ⟹ h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">h = <span class=\"frac\"><span class=\"num\">2S<span class=\"mop\">cos</span>θ</span><span class=\"den\">aρ g</span></span></div>",
+          "boardTip": "Sketch the meniscus and equate pressures at points $A$ and $B$ on the same horizontal plane.",
+          "boardTipHtml": "Sketch the meniscus and equate pressures at points <span class=\"m\">A</span> and <span class=\"m\">B</span> on the same horizontal plane.",
+          "figure": {
+            "src": "assets/figures/ch09-march2023-capillary-ans.png",
+            "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2023-capillary-ans.png",
+              "alt": "Capillary rise diagram showing liquid rising to height h in a tube of radius a with concave meniscus of radius r and contact angle θ.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "derive an expression for the capillary height of a liquid in a narrow tube. mechanical properties of fluids angle of contact and capillary rise improvement 2010 sketch the meniscus and equate pressures at points a and b on the same horizontal plane.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2010,
+            "number": 49,
+            "part": "c",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q149",
+          "number": 149,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2010"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>If air is blown through the space between two discs BC and DE shown in the figure, the lower disc DE instead of being blown off from BC, will move towards BC. State the principle which is used to explain this phenomenon.</p>",
+          "questionPlain": "If air is blown through the space between two discs BC and DE shown in the figure, the lower disc DE instead of being blown off from BC, will move towards BC. State the principle which is used to explain this phenomenon.",
+          "stepsHtml": [
+            "When air is blown between the fixed upper disc <span class=\"m\">BC</span> and lower disc <span class=\"m\">DE</span>, the air moves radially outward at high speed through the narrow gap, whereas air below <span class=\"m\">DE</span> is nearly stationary at atmospheric pressure.",
+            "By <strong>Bernoulli's principle</strong> (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>), higher velocity in the gap produces lower pressure between the discs, so the greater atmospheric pressure underneath pushes <span class=\"m\">DE</span> upward towards <span class=\"m\">BC</span>."
+          ],
+          "finalAnswerHtml": "<p><strong>Bernoulli's principle:</strong> Along a streamline of steady ideal fluid flow, <span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> + ρ gh = <span class=\"mtext\">constant</span></span>.</p>",
+          "boardTip": "Name Bernoulli's principle and explain how fast air in the gap lowers the pressure between the discs.",
+          "boardTipHtml": "Name Bernoulli's principle and explain how fast air in the gap lowers the pressure between the discs.",
+          "figure": {
+            "src": "assets/figures/ch09-march2011-q50-two-discs.png",
+            "alt": "Two parallel horizontal discs BC (upper, fixed) and DE (lower) with air blown downward through a central hole in BC.",
+            "caption": "Source: HSSLive (Aneesh G)",
+            "placement": "question"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-march2011-q50-two-discs.png",
+              "alt": "Two parallel horizontal discs BC (upper, fixed) and DE (lower) with air blown downward through a central hole in BC.",
+              "caption": "Source: HSSLive (Aneesh G)",
+              "placement": "question"
+            }
+          ],
+          "searchText": "if air is blown through the space between two discs bc and de shown in the figure, the lower disc de instead of being blown off from bc, will move towards bc. state the principle which is used to explain this phenomenon. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2010 name bernoulli's principle and explain how fast air in the gap lowers the pressure between the discs.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2010,
+            "number": 50,
+            "part": "a",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q150",
+          "number": 150,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2010"
+          ],
+          "topicIds": [
+            "ch09-t06"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>A garden hose having an internal diameter of <span class=\"m\">2<span class=\"mtext\"> cm</span></span> is connected to a lawn sprinkler that consists of an enclosure with <span class=\"m\">12</span> holes, each <span class=\"m\">0.2<span class=\"mtext\"> cm</span></span> in diameter. If the water in the hose has a speed [of <span class=\"m\">1.2<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, at what speed] does it leave the sprinkler holes?</p>",
+          "questionPlain": "A garden hose having an internal diameter of 2 cm is connected to a lawn sprinkler that consists of an enclosure with 12 holes, each 0.2 cm in diameter. If the water in the hose has a speed [of 1.2 m s -1 , at what speed] does it leave the sprinkler holes?",
+          "stepsHtml": [
+            "Given: hose diameter <span class=\"m\">D = 2<span class=\"mtext\"> cm</span> ⟹ R = 1<span class=\"mtext\"> cm</span> = 10<sup>-2</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">12</span> sprinkler holes each of diameter <span class=\"m\">d = 0.2<span class=\"mtext\"> cm</span> ⟹ r = 0.1<span class=\"mtext\"> cm</span> = 10<sup>-3</sup><span class=\"mtext\"> m</span></span> (note: the compiled reprints omit the hose speed value <span class=\"m\">v<sub>1</sub> = 1.2<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> from this NCERT problem).",
+            "By the equation of continuity, volume flow rate in the hose equals the total volume flow rate out of all <span class=\"m\">12</span> holes: <span class=\"m\">A<sub>1</sub> v<sub>1</sub> = 12 A<sub>2</sub> v<sub>2</sub> ⟹ π R<sup>2</sup> v<sub>1</sub> = 12 π r<sup>2</sup> v<sub>2</sub></span>.",
+            "Solve for <span class=\"m\">v<sub>2</sub></span>: <span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">R<sup>2</sup></span><span class=\"den\">12 r<sup>2</sup></span></span> v<sub>1</sub> = <span class=\"frac\"><span class=\"num\">(10<sup>-2</sup>)<sup>2</sup></span><span class=\"den\">12 (10<sup>-3</sup>)<sup>2</sup></span></span> v<sub>1</sub> = <span class=\"frac\"><span class=\"num\">100</span><span class=\"den\">12</span></span> v<sub>1</sub> = <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">3</span></span> v<sub>1</sub></span>.",
+            "Substituting the NCERT hose speed <span class=\"m\">v<sub>1</sub> = 1.2<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> gives <span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">3</span></span> × 1.2 = 10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">25</span><span class=\"den\">3</span></span> v<sub>1</sub> = 10<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span> (for <span class=\"m\">v<sub>1</sub> = 1.2<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>).</p>",
+          "boardTip": "Write $A_1 v_1 = N A_2 v_2$ with $N = 12$; note that the radii ratio $R/r = 10$ gives $v_2 = \\frac{100}{12} v_1$.",
+          "boardTipHtml": "Write <span class=\"m\">A<sub>1</sub> v<sub>1</sub> = N A<sub>2</sub> v<sub>2</sub></span> with <span class=\"m\">N = 12</span>; note that the radii ratio <span class=\"m\">R/r = 10</span> gives <span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">100</span><span class=\"den\">12</span></span> v<sub>1</sub></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "a garden hose having an internal diameter of 2 cm is connected to a lawn sprinkler that consists of an enclosure with 12 holes, each 0.2 cm in diameter. if the water in the hose has a speed [of 1.2 m s -1 , at what speed] does it leave the sprinkler holes? mechanical properties of fluids streamline flow and equation of continuity improvement 2010 write a1 v1 = n a2 v2 with n = 12 ; note that the radii ratio r/r = 10 gives v2 = 100 12 v1 .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2010,
+            "number": 50,
+            "part": "b",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q151",
+          "number": 151,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2010"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>Show that the speed of liquid flowing out of a small hole in a tank filled with liquid will be <span class=\"m\"><span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span> where <span class=\"m\">h</span> is the height of liquid above the hole and <span class=\"m\">g</span> is the acceleration due to gravity.</p>",
+          "questionPlain": "Show that the speed of liquid flowing out of a small hole in a tank filled with liquid will be √ 2gh where h is the height of liquid above the hole and g is the acceleration due to gravity.",
+          "stepsHtml": [
+            "Consider an open tank of large cross-sectional area <span class=\"m\">A<sub>2</sub></span> filled to level <span class=\"m\">y<sub>2</sub></span> with a small hole of area <span class=\"m\">A<sub>1</sub> ≪ A<sub>2</sub></span> at height <span class=\"m\">y<sub>1</sub></span> (depth <span class=\"m\">h = y<sub>2</sub> - y<sub>1</sub></span> below the free surface).",
+            "By continuity, <span class=\"m\">v<sub>2</sub> = <span class=\"frac\"><span class=\"num\">A<sub>1</sub></span><span class=\"den\">A<sub>2</sub></span></span> v<sub>1</sub> ≈ 0</span> because <span class=\"m\">A<sub>2</sub> ≫ A<sub>1</sub></span>. Both the top liquid surface and the emerging jet experience atmospheric pressure <span class=\"m\">P<sub>a</sub></span>.",
+            "Applying Bernoulli's principle between orifice (<span class=\"m\">1</span>) and top surface (<span class=\"m\">2</span>): <span class=\"m\">P<sub>a</sub> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sub>1</sub><sup>2</sup> + ρ g y<sub>1</sub> = P<sub>a</sub> + 0 + ρ g y<sub>2</sub></span>.",
+            "Therefore, <span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>v<sub>1</sub><sup>2</sup> = g(y<sub>2</sub> - y<sub>1</sub>) = gh ⟹ v<sub>1</sub> = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">v = <span class=\"sqrt\"><span class=\"radical\">√</span><span class=\"radicand\">2gh</span></span></div>",
+          "boardTip": "State $v_2 \\approx 0$ and $P_1 = P_2 = P_a$ explicitly when applying Bernoulli's equation.",
+          "boardTipHtml": "State <span class=\"m\">v<sub>2</sub> ≈ 0</span> and <span class=\"m\">P<sub>1</sub> = P<sub>2</sub> = P<sub>a</sub></span> explicitly when applying Bernoulli's equation.",
+          "figure": {
+            "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+            "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+            "caption": "Source: HSSLive (HSPTA Malappuram)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-hspta-q07-torricelli-ans.png",
+              "alt": "Open tank of fluid cross-section A2 filled to level y2 with a small side orifice of area A1 at height y1 (depth h = y2 - y1) and efflux speed v1.",
+              "caption": "Source: HSSLive (HSPTA Malappuram)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "show that the speed of liquid flowing out of a small hole in a tank filled with liquid will be √ 2gh where h is the height of liquid above the hole and g is the acceleration due to gravity. mechanical properties of fluids applications of bernoulli's principle and efflux improvement 2010 state v2 ≈ 0 and p1 = p2 = pa explicitly when applying bernoulli's equation.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2010,
+            "number": 50,
+            "part": "c",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q152",
+          "number": 152,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2010"
+          ],
+          "topicIds": [
+            "ch09-t06"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t06",
+              "name": "Streamline flow and equation of continuity",
+              "fullName": "Streamline flow and equation of continuity"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>Column I</th><th>Column II</th><th>Column III</th></tr></thead><tbody><tr><td>Equation of continuity</td><td><span class=\"m\">F = ma</span></td><td>Hydraulic lift</td></tr><tr><td>Pascal's law</td><td><span class=\"m\">A<sub>1</sub> U<sub>1</sub> = A<sub>2</sub> U<sub>2</sub></span></td><td>Rocket propulsion</td></tr><tr><td>Newton's law of motion</td><td><span class=\"m\">P<sub>1</sub> V<sub>1</sub> = P<sub>2</sub> V<sub>2</sub></span></td><td>Quill tube</td></tr><tr><td>Boyle's law</td><td><span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span></td><td>Venturimeter</td></tr></tbody></table>",
+          "questionPlain": "Match the following: Column I Column II Column III Equation of continuity F = ma Hydraulic lift Pascal's law A1 U1 = A2 U2 Rocket propulsion Newton's law of motion P1 V1 = P2 V2 Quill tube Boyle's law F1 A1 = F2 A2 Venturimeter",
+          "stepsHtml": [
+            "Equation of continuity is <span class=\"m\">A<sub>1</sub> U<sub>1</sub> = A<sub>2</sub> U<sub>2</sub></span> (using <span class=\"m\">U</span> for flow speed), applied together with Bernoulli's principle in a <em>Venturimeter</em>.",
+            "Pascal's law gives <span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span>, which is the working principle of a <em>Hydraulic lift</em>.",
+            "Newton's law of motion (<span class=\"m\">F = ma</span> / momentum rate) explains <em>Rocket propulsion</em>.",
+            "Boyle's law (<span class=\"m\">P<sub>1</sub> V<sub>1</sub> = P<sub>2</sub> V<sub>2</sub></span> at constant temperature) is verified using a <em>Quill tube</em>."
+          ],
+          "finalAnswerHtml": "<table class=\"data-table\"><thead><tr><th>Law / Principle</th><th>Equation</th><th>Application / Apparatus</th></tr></thead><tbody><tr><td>Equation of continuity</td><td><span class=\"m\">A<sub>1</sub> U<sub>1</sub> = A<sub>2</sub> U<sub>2</sub></span></td><td>Venturimeter</td></tr><tr><td>Pascal's law</td><td><span class=\"m\"><span class=\"frac\"><span class=\"num\">F<sub>1</sub></span><span class=\"den\">A<sub>1</sub></span></span> = <span class=\"frac\"><span class=\"num\">F<sub>2</sub></span><span class=\"den\">A<sub>2</sub></span></span></span></td><td>Hydraulic lift</td></tr><tr><td>Newton's law of motion</td><td><span class=\"m\">F = ma</span></td><td>Rocket propulsion</td></tr><tr><td>Boyle's law</td><td><span class=\"m\">P<sub>1</sub> V<sub>1</sub> = P<sub>2</sub> V<sub>2</sub></span></td><td>Quill tube</td></tr></tbody></table>",
+          "boardTip": "Match each row across all three columns cleanly as a three-column table.",
+          "boardTipHtml": "Match each row across all three columns cleanly as a three-column table.",
+          "figure": null,
+          "figures": [],
+          "searchText": "match the following: column i column ii column iii equation of continuity f = ma hydraulic lift pascal's law a1 u1 = a2 u2 rocket propulsion newton's law of motion p1 v1 = p2 v2 quill tube boyle's law f1 a1 = f2 a2 venturimeter mechanical properties of fluids streamline flow and equation of continuity march 2010 match each row across all three columns cleanly as a three-column table.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2010,
+            "number": 51,
+            "part": "",
+            "page": 69,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q153",
+          "number": 153,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2010"
+          ],
+          "topicIds": [
+            "ch09-t09"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>Washing with water doesn't remove grease stains from clothes but addition of detergent removes the molecules of greasy substances. Which property of a liquid causes the above effect?</p>",
+          "questionPlain": "Washing with water doesn't remove grease stains from clothes but addition of detergent removes the molecules of greasy substances. Which property of a liquid causes the above effect?",
+          "stepsHtml": [
+            "Pure water has high surface tension and high interfacial tension with oil/grease, so it cannot wet greasy stains.",
+            "Adding detergent lowers the <strong>surface tension</strong> of water (and the water–oil interfacial tension), allowing water to wet and emulsify the grease molecules so they rinse away."
+          ],
+          "finalAnswerHtml": "<p>Surface tension.</p>",
+          "boardTip": "Name <em>surface tension</em> and briefly note that detergents lower it to wet and emulsify grease.",
+          "boardTipHtml": "Name <em>surface tension</em> and briefly note that detergents lower it to wet and emulsify grease.",
+          "figure": null,
+          "figures": [],
+          "searchText": "washing with water doesn't remove grease stains from clothes but addition of detergent removes the molecules of greasy substances. which property of a liquid causes the above effect? mechanical properties of fluids surface energy, detergents, and temperature march 2010 name surface tension and briefly note that detergents lower it to wet and emulsify grease.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2010,
+            "number": 52,
+            "part": "a",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q154",
+          "number": 154,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2010"
+          ],
+          "topicIds": [
+            "ch09-t03"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>A single drop of liquid is split into <span class=\"m\">8</span> identical drops. What will be the excess pressure in each drop?</p>",
+          "questionPlain": "A single drop of liquid is split into 8 identical drops. What will be the excess pressure in each drop?",
+          "stepsHtml": [
+            "Let the original drop have radius <span class=\"m\">R</span> and each of the <span class=\"m\">8</span> identical smaller drops have radius <span class=\"m\">r</span>.",
+            "By volume conservation: <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π R<sup>3</sup> = 8 · <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ⟹ R<sup>3</sup> = 8 r<sup>3</sup> ⟹ r = <span class=\"frac\"><span class=\"num\">R</span><span class=\"den\">2</span></span></span>.",
+            "Initial excess pressure inside the single drop is <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>.",
+            "Excess pressure inside each small drop is <span class=\"m\">Δ P' = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">r</span></span> = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R/2</span></span> = 2(<span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span>) = 2 Δ P</span>."
+          ],
+          "finalAnswerHtml": "<p>The excess pressure in each small drop becomes <strong>double</strong> the excess pressure of the original drop (<span class=\"m\">Δ P' = <span class=\"frac\"><span class=\"num\">4S</span><span class=\"den\">R</span></span> = 2 Δ P</span>).</p>",
+          "boardTip": "First use volume conservation ($r = R / N^{1/3} = R/2$), then apply $\\Delta P \\propto \\frac{1}{r}$.",
+          "boardTipHtml": "First use volume conservation (<span class=\"m\">r = R / N<sup>1/3</sup> = R/2</span>), then apply <span class=\"m\">Δ P ∝ <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">r</span></span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "a single drop of liquid is split into 8 identical drops. what will be the excess pressure in each drop? mechanical properties of fluids surface tension and excess pressure in drops march 2010 first use volume conservation ( r = r / n1/3 = r/2 ), then apply δ p ∝ 1 r .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2010,
+            "number": 52,
+            "part": "b",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q155",
+          "number": 155,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2010"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2010
+          ],
+          "questionHtml": "<p>How can the coefficient of viscosity of a highly viscous liquid be determined by Stokes' method?</p>",
+          "questionPlain": "How can the coefficient of viscosity of a highly viscous liquid be determined by Stokes' method?",
+          "stepsHtml": [
+            "Take the highly viscous liquid (of known density <span class=\"m\">σ</span>) in a tall, wide transparent glass cylinder, and mark two reference levels near the lower half separated by a known vertical distance <span class=\"m\">d</span>.",
+            "Drop a small smooth spherical steel ball of known radius <span class=\"m\">r</span> (labelled <span class=\"m\">a</span> in the diagram) and density <span class=\"m\">ρ</span> gently into the liquid along the axis. After falling a short distance, the ball attains a constant terminal velocity.",
+            "Measure the time <span class=\"m\">t</span> taken by the ball to travel between the two marks with a stopwatch, giving terminal velocity <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">d</span><span class=\"den\">t</span></span></span>.",
+            "Calculate the coefficient of viscosity from Stokes' terminal-velocity formula: <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9 v<sub>t</sub></span></span></span>."
+          ],
+          "finalAnswerHtml": "<p>Drop a small sphere of known radius <span class=\"m\">r</span> and density <span class=\"m\">ρ</span> into a tall jar of the liquid (density <span class=\"m\">σ</span>), measure its constant terminal speed <span class=\"m\">v<sub>t</sub> = d/t</span> between two lower marks, and compute <span class=\"m\">η = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9 v<sub>t</sub></span></span></span>.</p>",
+          "boardTip": "Note why timing is done in the lower half of the tall jar: the ball needs an initial descent to reach steady terminal velocity.",
+          "boardTipHtml": "Note why timing is done in the lower half of the tall jar: the ball needs an initial descent to reach steady terminal velocity.",
+          "figure": {
+            "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+            "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+            "caption": "Source: HSSLive (APT Kozhikode)",
+            "placement": "answer"
+          },
+          "figures": [
+            {
+              "src": "assets/figures/ch09-terminal-vel-sphere-ans.png",
+              "alt": "Free-body diagram of a sphere of radius a falling in a viscous fluid showing upward buoyant force FB and viscous drag Fv = 6πηνa balancing downward weight FG.",
+              "caption": "Source: HSSLive (APT Kozhikode)",
+              "placement": "answer"
+            }
+          ],
+          "searchText": "how can the coefficient of viscosity of a highly viscous liquid be determined by stokes' method? mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2010 note why timing is done in the lower half of the tall jar: the ball needs an initial descent to reach steady terminal velocity.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2010,
+            "number": 52,
+            "part": "c",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q156",
+          "number": 156,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2009"
+          ],
+          "topicIds": [
+            "ch09-t09"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
             }
           ],
           "topicYears": [
             2009
           ],
-          "questionHtml": "<p>The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span></span>. Find its moment of inertia about an axis passing through its edge and parallel to its diameter.</p>",
-          "questionPlain": "The moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is MR2 2 . Find its moment of inertia about an axis passing through its edge and parallel to its diameter.",
+          "questionHtml": "<p>Explain the terms surface tension and surface energy.</p>",
+          "questionPlain": "Explain the terms surface tension and surface energy.",
           "stepsHtml": [
-            "First find the moment of inertia about a diameter using the perpendicular axes theorem (<span class=\"m\">I<sub>z</sub> = I<sub>x</sub> + I<sub>y</sub></span>): <span class=\"m\"><span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">2</span></span> = 2I<sub>d</sub> ⟹ I<sub>d</sub> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span></span>.",
-            "An axis passing through the edge of the disc and parallel to a diameter lies in the plane of the disc at perpendicular distance <span class=\"m\">d = R</span> from the diameter.",
-            "By the parallel axes theorem: <div class=\"eq\">I<sub><span class=\"mtext\">edge</span></sub> = I<sub>d</sub> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">MR<sup>2</sup></span><span class=\"den\">4</span></span> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup>.</div>"
+            "<strong>Surface tension (<span class=\"m\">S</span>):</strong> The tangential force per unit length acting perpendicularly on an imaginary line drawn on the free surface of a liquid at rest (<span class=\"m\">S = <span class=\"frac\"><span class=\"num\">F</span><span class=\"den\">l</span></span></span>, SI unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>), due to which the surface tends to contract to minimum area.",
+            "<strong>Surface energy (<span class=\"m\">σ</span> or <span class=\"m\">E<sub>s</sub></span>):</strong> The extra potential energy possessed by the molecules in the free surface of a liquid per unit surface area compared with molecules in the bulk, equal to the work done isothermally in increasing the surface area by unity (<span class=\"m\">E<sub>s</sub> = <span class=\"frac\"><span class=\"num\">W</span><span class=\"den\">Δ A</span></span></span>, SI unit <span class=\"m\"><span class=\"mop\">J</span> <span class=\"mop\">m</span><sup>-2</sup></span>)."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">I<sub><span class=\"mtext\">edge</span></sub> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup></div>",
-          "boardTip": "This is a two-theorem problem: perpendicular axes theorem first ($\\frac{1}{2}MR^2 \\to \\frac{1}{4}MR^2$), then parallel axes theorem ($\\frac{1}{4}MR^2 + MR^2 = \\frac{5}{4}MR^2$).",
-          "boardTipHtml": "This is a two-theorem problem: perpendicular axes theorem first (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>MR<sup>2</sup> → <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>MR<sup>2</sup></span>), then parallel axes theorem (<span class=\"m\"><span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">4</span></span>MR<sup>2</sup> + MR<sup>2</sup> = <span class=\"frac\"><span class=\"num\">5</span><span class=\"den\">4</span></span>MR<sup>2</sup></span>).",
+          "finalAnswerHtml": "<p><strong>Surface tension</strong> is force per unit length on a surface line (<span class=\"m\">S = F/l</span>, unit <span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span>). <strong>Surface energy</strong> is the extra potential energy per unit surface area (<span class=\"m\">W/Δ A</span>, unit <span class=\"m\"><span class=\"mop\">J</span> <span class=\"mop\">m</span><sup>-2</sup></span>).</p>",
+          "boardTip": "Give both definitions with their respective formulas and SI units ($\\mathrm{N}\\,\\mathrm{m}^{-1}$ and $\\mathrm{J}\\,\\mathrm{m}^{-2}$).",
+          "boardTipHtml": "Give both definitions with their respective formulas and SI units (<span class=\"m\"><span class=\"mop\">N</span> <span class=\"mop\">m</span><sup>-1</sup></span> and <span class=\"m\"><span class=\"mop\">J</span> <span class=\"mop\">m</span><sup>-2</sup></span>).",
           "figure": null,
           "figures": [],
-          "searchText": "the moment of inertia of a disc about an axis passing through its centre and perpendicular to its plane is mr2 2 . find its moment of inertia about an axis passing through its edge and parallel to its diameter. system of particles and rotational motion parallel and perpendicular axes theorems march 2009 this is a two-theorem problem: perpendicular axes theorem first ( 1 2 mr2 → 1 4 mr2 ), then parallel axes theorem ( 1 4 mr2 + mr2 = 5 4 mr2 ).",
+          "searchText": "explain the terms surface tension and surface energy. mechanical properties of fluids surface energy, detergents, and temperature improvement 2009 give both definitions with their respective formulas and si units ( n m -1 and j m -2 ).",
           "source": {
-            "chapter": 6,
-            "kind": "march",
+            "chapter": 9,
+            "kind": "improvement",
             "year": 2009,
-            "number": 39,
-            "part": "b",
-            "page": 47,
-            "keyStatus": "key"
+            "number": 53,
+            "part": "a",
+            "page": 70,
+            "keyStatus": "authored"
           }
         },
         {
-          "id": "ch06-q131",
-          "number": 131,
+          "id": "ch09-q157",
+          "number": 157,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2009"
+          ],
+          "topicIds": [
+            "ch09-t09"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Show that surface tension is numerically equal to surface energy.</p>",
+          "questionPlain": "Show that surface tension is numerically equal to surface energy.",
+          "stepsHtml": [
+            "Consider a rectangular wire frame with a movable frictionless wire <span class=\"m\">PQ</span> of length <span class=\"m\">l</span> holding a soap film (which has two free liquid–air surfaces).",
+            "Because of surface tension <span class=\"m\">S</span>, each surface pulls <span class=\"m\">PQ</span> inward with force <span class=\"m\">Sl</span>, so the total inward force on <span class=\"m\">PQ</span> is <span class=\"m\">F = 2Sl</span>.",
+            "To pull the wire <span class=\"m\">PQ</span> outward slowly (isothermally) by a small distance <span class=\"m\">Δ x</span>, the external work done is <span class=\"m\">W = F Δ x = (2Sl) Δ x = S (2 l Δ x)</span>.",
+            "Since the increase in total free surface area of the two-sided film is <span class=\"m\">Δ A = 2 l Δ x</span>, the surface energy per unit area is <span class=\"m\"><span class=\"frac\"><span class=\"num\">W</span><span class=\"den\">Δ A</span></span> = S</span>. Thus surface tension is numerically equal to surface energy per unit area."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\"><span class=\"mtext\">Surface energy per unit area</span> = <span class=\"frac\"><span class=\"num\">W</span><span class=\"den\">Δ A</span></span> = <span class=\"frac\"><span class=\"num\">2 S l Δ x</span><span class=\"den\">2 l Δ x</span></span> = S</div>",
+          "boardTip": "Do not forget the factor of $2$ for the two faces of a soap film on a wire frame; it cancels in $\\frac{W}{\\Delta A}$!",
+          "boardTipHtml": "Do not forget the factor of <span class=\"m\">2</span> for the two faces of a soap film on a wire frame; it cancels in <span class=\"m\"><span class=\"frac\"><span class=\"num\">W</span><span class=\"den\">Δ A</span></span></span>!",
+          "figure": null,
+          "figures": [],
+          "searchText": "show that surface tension is numerically equal to surface energy. mechanical properties of fluids surface energy, detergents, and temperature improvement 2009 do not forget the factor of 2 for the two faces of a soap film on a wire frame; it cancels in w δ a !",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2009,
+            "number": 53,
+            "part": "b",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q158",
+          "number": 158,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2009"
+          ],
+          "topicIds": [
+            "ch09-t09"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t09",
+              "name": "Surface energy, detergents, and temperature",
+              "fullName": "Surface energy, detergents, and temperature"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Calculate the amount of energy evolved when eight drops of mercury of radius <span class=\"m\">1<span class=\"mtext\"> mm</span></span> each, combine to form one drop (surface tension of mercury is <span class=\"m\">0.55<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>).</p>",
+          "questionPlain": "Calculate the amount of energy evolved when eight drops of mercury of radius 1 mm each, combine to form one drop (surface tension of mercury is 0.55 N m -1 ).",
+          "stepsHtml": [
+            "Given: <span class=\"m\">N = 8</span>, radius of each small drop <span class=\"m\">r = 1<span class=\"mtext\"> mm</span> = 10<sup>-3</sup><span class=\"mtext\"> m</span></span>, <span class=\"m\">S = 0.55<span class=\"mtext\"> N</span> <span class=\"mop\">m</span><sup>-1</sup></span>.",
+            "By volume conservation, <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π R<sup>3</sup> = 8 · <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ⟹ R = 2r = 2 × 10<sup>-3</sup><span class=\"mtext\"> m</span></span>.",
+            "Decrease in surface area: <span class=\"m\">Δ A = 8(4π r<sup>2</sup>) - 4π R<sup>2</sup> = 4π [8 r<sup>2</sup> - (2r)<sup>2</sup>] = 16π r<sup>2</sup> = 16π × 10<sup>-6</sup><span class=\"mtext\"> m</span><sup>2</sup></span>.",
+            "Energy evolved <span class=\"m\">E = S Δ A = 0.55 × 16π × 10<sup>-6</sup> = 8.8π × 10<sup>-6</sup><span class=\"mtext\"> J</span> ≈ 2.765 × 10<sup>-5</sup><span class=\"mtext\"> J</span></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">E = 8.8π × 10<sup>-6</sup><span class=\"mtext\"> J</span> ≈ 2.765 × 10<sup>-5</sup><span class=\"mtext\"> J</span></span>.</p>",
+          "boardTip": "Coalescing drops <em>release</em> energy because total surface area decreases ($8 r^2 > R^2 = 4r^2$).",
+          "boardTipHtml": "Coalescing drops <em>release</em> energy because total surface area decreases (<span class=\"m\">8 r<sup>2</sup> &gt; R<sup>2</sup> = 4r<sup>2</sup></span>).",
+          "figure": null,
+          "figures": [],
+          "searchText": "calculate the amount of energy evolved when eight drops of mercury of radius 1 mm each, combine to form one drop (surface tension of mercury is 0.55 n m -1 ). mechanical properties of fluids surface energy, detergents, and temperature improvement 2009 coalescing drops release energy because total surface area decreases ( 8 r2 > r2 = 4r2 ).",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2009,
+            "number": 53,
+            "part": "c",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q159",
+          "number": 159,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2009"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Mercury barometer is a device used to measure the atmospheric pressure. If a student places the barometer in a lift, falling freely under gravity, how will the barometer reading change?</p>",
+          "questionPlain": "Mercury barometer is a device used to measure the atmospheric pressure. If a student places the barometer in a lift, falling freely under gravity, how will the barometer reading change?",
+          "stepsHtml": [
+            "In a freely falling lift, the effective acceleration due to gravity inside the lift becomes zero (<span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = g - g = 0</span>).",
+            "The mercury column therefore has zero apparent weight and cannot exert any hydrostatic pressure (<span class=\"m\">h ρ g<sub><span class=\"mtext\">eff</span></sub> = 0</span>) to balance the atmospheric pressure <span class=\"m\">P<sub>a</sub></span> acting on the mercury surface in the dish.",
+            "As a result, atmospheric pressure pushes mercury all the way up to <strong>fill the entire tube</strong> (the barometer ceases to give a finite height reading)."
+          ],
+          "finalAnswerHtml": "<p>Because <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = 0</span> in free fall, mercury has no apparent weight to balance atmospheric pressure, so mercury rises and <strong>fills the entire barometer tube</strong>.</p>",
+          "boardTip": "Explain carefully: $g_{\\text{eff}} = 0$ means mercury weighs nothing while $P_a > 0$ still pushes at the dish, forcing mercury to the top of the tube.",
+          "boardTipHtml": "Explain carefully: <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = 0</span> means mercury weighs nothing while <span class=\"m\">P<sub>a</sub> &gt; 0</span> still pushes at the dish, forcing mercury to the top of the tube.",
+          "figure": null,
+          "figures": [],
+          "searchText": "mercury barometer is a device used to measure the atmospheric pressure. if a student places the barometer in a lift, falling freely under gravity, how will the barometer reading change? mechanical properties of fluids fluid pressure, depth variation, and paradox improvement 2009 explain carefully: g eff = 0 means mercury weighs nothing while pa > 0 still pushes at the dish, forcing mercury to the top of the tube.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2009,
+            "number": 54,
+            "part": "a",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q160",
+          "number": 160,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2009"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>If the same barometer is placed in a lift that is ascending with an acceleration <span class=\"m\">f</span>, how will the barometer reading change?</p>",
+          "questionPlain": "If the same barometer is placed in a lift that is ascending with an acceleration f , how will the barometer reading change?",
+          "stepsHtml": [
+            "When the lift ascends with upward acceleration <span class=\"m\">f</span>, the effective gravity increases to <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = g + f</span>.",
+            "Since the mercury column balances atmospheric pressure <span class=\"m\">P<sub>a</sub> = h' ρ (g + f)</span>, the new column height is <span class=\"m\">h' = <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ (g + f)</span></span> &lt; <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ g</span></span></span>, so the barometer reading <strong>decreases</strong>."
+          ],
+          "finalAnswerHtml": "<p>The barometer reading (height of mercury column) <strong>decreases</strong>, since <span class=\"m\">h' = <span class=\"frac\"><span class=\"num\">P<sub>a</sub></span><span class=\"den\">ρ(g + f)</span></span> &lt; h</span>.</p>",
+          "boardTip": "Upward acceleration increases $g_{\\text{eff}} = g + f$, so a shorter mercury column balances $P_a$.",
+          "boardTipHtml": "Upward acceleration increases <span class=\"m\">g<sub><span class=\"mtext\">eff</span></sub> = g + f</span>, so a shorter mercury column balances <span class=\"m\">P<sub>a</sub></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "if the same barometer is placed in a lift that is ascending with an acceleration f , how will the barometer reading change? mechanical properties of fluids fluid pressure, depth variation, and paradox improvement 2009 upward acceleration increases g eff = g + f , so a shorter mercury column balances pa .",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2009,
+            "number": 54,
+            "part": "b",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q161",
+          "number": 161,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "Improvement 2009"
+          ],
+          "topicIds": [
+            "ch09-t08"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t08",
+              "name": "Fluid pressure, depth variation, and paradox",
+              "fullName": "Fluid pressure, depth variation, and paradox"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Find an expression for pressure <span class=\"m\">P</span> at a depth <span class=\"m\">h</span> below the surface of a liquid of density <span class=\"m\">ρ</span> in a container moving vertically upwards with an acceleration <span class=\"m\">f</span>? What happens to pressure for a free fall of the container?</p>",
+          "questionPlain": "Find an expression for pressure P at a depth h below the surface of a liquid of density ρ in a container moving vertically upwards with an acceleration f ? What happens to pressure for a free fall of the container?",
+          "stepsHtml": [
+            "Consider a vertical cylindrical column of liquid of cross-sectional area <span class=\"m\">A</span> and height <span class=\"m\">h</span> extending from the open surface (pressure <span class=\"m\">P<sub>a</sub></span>) down to depth <span class=\"m\">h</span> (pressure <span class=\"m\">P</span>).",
+            "The forces on this liquid column of mass <span class=\"m\">m = ρ A h</span> are upward pressure force <span class=\"m\">PA</span>, downward atmospheric force <span class=\"m\">P<sub>a</sub> A</span>, and downward weight <span class=\"m\">ρ A h g</span>.",
+            "For upward acceleration <span class=\"m\">f</span>, Newton's second law gives <span class=\"m\">PA - P<sub>a</sub> A - ρ A h g = (ρ A h) f ⟹ P = P<sub>a</sub> + ρ h (g + f)</span> (gauge pressure <span class=\"m\">ρ h(g + f)</span>).",
+            "In free fall, the container accelerates downward at <span class=\"m\">g</span> (i.e., <span class=\"m\">f = -g</span>), so <span class=\"m\">P = P<sub>a</sub> + ρ h (g - g) = P<sub>a</sub></span>: the gauge pressure vanishes and pressure throughout the liquid equals the external atmospheric pressure <span class=\"m\">P<sub>a</sub></span>."
+          ],
+          "finalAnswerHtml": "<p>Upward acceleration <span class=\"m\">f</span>:</p><div class=\"eq\">P = P<sub>a</sub> + ρ h (g + f)</div><p>In free fall (<span class=\"m\">f = -g</span>): <span class=\"m\">P = P<sub>a</sub></span> (gauge pressure becomes zero).</p>",
+          "boardTip": "Derive from Newton's second law on a liquid cylinder of area $A$ and height $h$, then set $f = -g$ for free fall.",
+          "boardTipHtml": "Derive from Newton's second law on a liquid cylinder of area <span class=\"m\">A</span> and height <span class=\"m\">h</span>, then set <span class=\"m\">f = -g</span> for free fall.",
+          "figure": null,
+          "figures": [],
+          "searchText": "find an expression for pressure p at a depth h below the surface of a liquid of density ρ in a container moving vertically upwards with an acceleration f ? what happens to pressure for a free fall of the container? mechanical properties of fluids fluid pressure, depth variation, and paradox improvement 2009 derive from newton's second law on a liquid cylinder of area a and height h , then set f = -g for free fall.",
+          "source": {
+            "chapter": 9,
+            "kind": "improvement",
+            "year": 2009,
+            "number": 54,
+            "part": "c",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q162",
+          "number": 162,
           "marks": "Unprinted",
           "marksLabel": "Marks unprinted",
           "marksValue": null,
@@ -6197,38 +8170,175 @@ window.PYQLAB_DATA = {
             "March 2009"
           ],
           "topicIds": [
-            "ch06-t08"
+            "ch09-t02"
           ],
           "topics": [
             {
-              "id": "ch06-t08",
-              "name": "Rolling motion on level and inclined planes",
-              "fullName": "Rolling motion on level and inclined planes"
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
             }
           ],
           "topicYears": [
             2009
           ],
-          "questionHtml": "<p>A ring of radius <span class=\"m\">2&nbsp;<span class=\"mop\">m</span></span> weighs <span class=\"m\">100&nbsp;<span class=\"mop\">kg</span></span>. It rolls along a horizontal floor so that its centre of mass has a speed of <span class=\"m\">20&nbsp;<span class=\"mop\">cm\\,s</span><sup>-1</sup></span>. What is its total kinetic energy?</p>",
-          "questionPlain": "A ring of radius 2 m weighs 100 kg . It rolls along a horizontal floor so that its centre of mass has a speed of 20 cm\\,s -1 . What is its total kinetic energy?",
+          "questionHtml": "<p>Rain drops are being accelerated while falling through the atmosphere. But they reach at the surface of the earth with a uniform velocity. What is this velocity called?</p>",
+          "questionPlain": "Rain drops are being accelerated while falling through the atmosphere. But they reach at the surface of the earth with a uniform velocity. What is this velocity called?",
           "stepsHtml": [
-            "Given: mass <span class=\"m\">M = 100&nbsp;<span class=\"mop\">kg</span></span>, radius <span class=\"m\">R = 2&nbsp;<span class=\"mop\">m</span></span>, speed of centre of mass <span class=\"m\">v = 20&nbsp;<span class=\"mop\">cm\\,s</span><sup>-1</sup> = 0.2&nbsp;<span class=\"mop\">m\\,s</span><sup>-1</sup></span>.",
-            "For a ring rolling without slipping, <span class=\"m\">I = MR<sup>2</sup></span> and <span class=\"m\">ω = <span class=\"frac\"><span class=\"num\">v</span><span class=\"den\">R</span></span></span>: <div class=\"eq\">K<sub><span class=\"mtext\">total</span></sub> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Iω<sup>2</sup> = <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>Mv<sup>2</sup> + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>(MR<sup>2</sup>)<span class=\"frac\"><span class=\"num\">v<sup>2</sup></span><span class=\"den\">R<sup>2</sup></span></span> = Mv<sup>2</sup>.</div>",
-            "Substituting <span class=\"m\">M = 100&nbsp;<span class=\"mop\">kg</span></span> and <span class=\"m\">v = 0.2&nbsp;<span class=\"mop\">m\\,s</span><sup>-1</sup></span>: <div class=\"eq\">K<sub><span class=\"mtext\">total</span></sub> = 100 × (0.2)<sup>2</sup> = 100 × 0.04 = 4&nbsp;<span class=\"mop\">J</span>.</div>"
+            "As a raindrop accelerates downward, viscous drag from the air grows until it balances the drop's weight.",
+            "The constant uniform velocity then attained is called <strong>terminal velocity</strong>."
           ],
-          "finalAnswerHtml": "<div class=\"eq\">K<sub><span class=\"mtext\">total</span></sub> = 4&nbsp;<span class=\"mop\">J</span></div>",
-          "boardTip": "Convert $20\\ \\mathrm{cm\\,s}^{-1} = 0.2\\ \\mathrm{m\\,s}^{-1}$ first; notice $R = 2\\ \\mathrm{m}$ cancels out of $K_{\\text{total}} = Mv^2$ for a ring.",
-          "boardTipHtml": "Convert <span class=\"m\">20&nbsp;<span class=\"mop\">cm\\,s</span><sup>-1</sup> = 0.2&nbsp;<span class=\"mop\">m\\,s</span><sup>-1</sup></span> first; notice <span class=\"m\">R = 2&nbsp;<span class=\"mop\">m</span></span> cancels out of <span class=\"m\">K<sub><span class=\"mtext\">total</span></sub> = Mv<sup>2</sup></span> for a ring.",
+          "finalAnswerHtml": "<p>Terminal velocity.</p>",
+          "boardTip": "Answer directly: <em>Terminal velocity</em>.",
+          "boardTipHtml": "Answer directly: <em>Terminal velocity</em>.",
           "figure": null,
           "figures": [],
-          "searchText": "a ring of radius 2 m weighs 100 kg . it rolls along a horizontal floor so that its centre of mass has a speed of 20 cm\\,s -1 . what is its total kinetic energy? system of particles and rotational motion rolling motion on level and inclined planes march 2009 convert 20 cm\\,s -1 = 0.2 m\\,s -1 first; notice r = 2 m cancels out of k total = mv2 for a ring.",
+          "searchText": "rain drops are being accelerated while falling through the atmosphere. but they reach at the surface of the earth with a uniform velocity. what is this velocity called? mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2009 answer directly: terminal velocity .",
           "source": {
-            "chapter": 6,
+            "chapter": 9,
             "kind": "march",
             "year": 2009,
-            "number": 39,
+            "number": 55,
+            "part": "a",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q163",
+          "number": 163,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2009"
+          ],
+          "topicIds": [
+            "ch09-t03"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t03",
+              "name": "Surface tension and excess pressure in drops",
+              "fullName": "Surface tension and excess pressure in drops"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Obtain an expression for the excess pressure inside a rain drop.</p>",
+          "questionPlain": "Obtain an expression for the excess pressure inside a rain drop.",
+          "stepsHtml": [
+            "Consider a spherical raindrop of radius <span class=\"m\">R</span> and surface tension <span class=\"m\">S</span> in equilibrium, divided into two hemispheres by a diametral plane.",
+            "The excess internal pressure <span class=\"m\">Δ P = P<sub>i</sub> - P<sub>o</sub></span> pushes the hemisphere outward across area <span class=\"m\">π R<sup>2</sup></span> with force <span class=\"m\">Δ P · π R<sup>2</sup></span>.",
+            "Surface tension pulls the hemisphere inward along the circular rim of length <span class=\"m\">2π R</span> with force <span class=\"m\">S · 2π R</span>.",
+            "In equilibrium, <span class=\"m\">Δ P · π R<sup>2</sup> = 2π R S ⟹ Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>."
+          ],
+          "finalAnswerHtml": "<div class=\"eq\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></div>",
+          "boardTip": "A raindrop is a liquid drop with one surface, so $\\Delta P = \\frac{2S}{R}$.",
+          "boardTipHtml": "A raindrop is a liquid drop with one surface, so <span class=\"m\">Δ P = <span class=\"frac\"><span class=\"num\">2S</span><span class=\"den\">R</span></span></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "obtain an expression for the excess pressure inside a rain drop. mechanical properties of fluids surface tension and excess pressure in drops march 2009 a raindrop is a liquid drop with one surface, so δ p = 2s r .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2009,
+            "number": 55,
+            "part": "b",
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q164",
+          "number": 164,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2009"
+          ],
+          "topicIds": [
+            "ch09-t07"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t07",
+              "name": "Applications of Bernoulli's principle and efflux",
+              "fullName": "Applications of Bernoulli's principle and efflux"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Draw a neat diagram of an atomiser (spray gun) and explain the principle involved in its working.</p>",
+          "questionPlain": "Draw a neat diagram of an atomiser (spray gun) and explain the principle involved in its working.",
+          "stepsHtml": [
+            "<strong>Schematic structure:</strong> An atomiser consists of a horizontal air tube fitted with a squeeze rubber bulb at one end and a narrow constriction/nozzle at the other, positioned just above the open top of a vertical dip tube whose lower end is immersed in the liquid inside a container.",
+            "<strong>Principle (Bernoulli's principle):</strong> When the rubber bulb is squeezed, air rushes at high speed through the horizontal nozzle right above the vertical tube.",
+            "By Bernoulli's principle (<span class=\"m\">P + <span class=\"frac\"><span class=\"num\">1</span><span class=\"den\">2</span></span>ρ v<sup>2</sup> = <span class=\"mtext\">constant</span></span>), the high air speed creates a low-pressure region above the vertical tube, while normal atmospheric pressure acts on the free surface of the liquid in the bottle.",
+            "This pressure difference forces the liquid up the vertical tube into the fast air stream, breaking it into a fine spray (mist)."
+          ],
+          "finalAnswerHtml": "<p>An atomiser works on <strong>Bernoulli's principle</strong>: fast air blown over a vertical dip tube creates low pressure at the nozzle, so atmospheric pressure inside the bottle pushes liquid up the tube to form a fine spray.</p>",
+          "boardTip": "Draw the rubber bulb, horizontal constricted air tube, vertical dip tube in the liquid jar, and label high speed / low pressure at the nozzle.",
+          "boardTipHtml": "Draw the rubber bulb, horizontal constricted air tube, vertical dip tube in the liquid jar, and label high speed / low pressure at the nozzle.",
+          "figure": null,
+          "figures": [],
+          "searchText": "draw a neat diagram of an atomiser (spray gun) and explain the principle involved in its working. mechanical properties of fluids applications of bernoulli's principle and efflux march 2009 draw the rubber bulb, horizontal constricted air tube, vertical dip tube in the liquid jar, and label high speed / low pressure at the nozzle.",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2009,
+            "number": 55,
             "part": "c",
-            "page": 47,
+            "page": 70,
+            "keyStatus": "authored"
+          }
+        },
+        {
+          "id": "ch09-q165",
+          "number": 165,
+          "marks": "Unprinted",
+          "marksLabel": "Marks unprinted",
+          "marksValue": null,
+          "examTags": [
+            "March 2009"
+          ],
+          "topicIds": [
+            "ch09-t02"
+          ],
+          "topics": [
+            {
+              "id": "ch09-t02",
+              "name": "Viscosity, Stokes' law, and terminal velocity",
+              "fullName": "Viscosity, Stokes' law, and terminal velocity"
+            }
+          ],
+          "topicYears": [
+            2009
+          ],
+          "questionHtml": "<p>Eight spherical rain drops of equal size are falling vertically through air with a uniform speed of <span class=\"m\">1<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>. What would be the uniform speed if these drops were to combine to form one large spherical drop?</p>",
+          "questionPlain": "Eight spherical rain drops of equal size are falling vertically through air with a uniform speed of 1 m s -1 . What would be the uniform speed if these drops were to combine to form one large spherical drop?",
+          "stepsHtml": [
+            "Let each small raindrop have radius <span class=\"m\">r</span> and terminal velocity <span class=\"m\">v<sub>t</sub> = 1<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>, and let the combined large drop have radius <span class=\"m\">R</span> and terminal velocity <span class=\"m\">v<sub>t</sub>'</span>.",
+            "By volume conservation, <span class=\"m\"><span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π R<sup>3</sup> = 8 · <span class=\"frac\"><span class=\"num\">4</span><span class=\"den\">3</span></span>π r<sup>3</sup> ⟹ R = 2r</span>.",
+            "Since terminal velocity is <span class=\"m\">v<sub>t</sub> = <span class=\"frac\"><span class=\"num\">2 r<sup>2</sup> (ρ - σ) g</span><span class=\"den\">9η</span></span> ∝ r<sup>2</sup></span> for the same liquid and medium, <span class=\"m\"><span class=\"frac\"><span class=\"num\">v<sub>t</sub>'</span><span class=\"den\">v<sub>t</sub></span></span> = (<span class=\"frac\"><span class=\"num\">R</span><span class=\"den\">r</span></span>)<sup>2</sup> = 2<sup>2</sup> = 4</span>.",
+            "Therefore, <span class=\"m\">v<sub>t</sub>' = 4 × 1<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup> = 4<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>."
+          ],
+          "finalAnswerHtml": "<p><span class=\"m\">v<sub>t</sub>' = 4<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span></p>",
+          "boardTip": "Combine $R = N^{1/3} r$ (volume conservation) with $v_t \\propto r^2$, giving $v_t' = N^{2/3} v_t = 8^{2/3}(1) = 4\\text{ m}\\,\\mathrm{s}^{-1}$.",
+          "boardTipHtml": "Combine <span class=\"m\">R = N<sup>1/3</sup> r</span> (volume conservation) with <span class=\"m\">v<sub>t</sub> ∝ r<sup>2</sup></span>, giving <span class=\"m\">v<sub>t</sub>' = N<sup>2/3</sup> v<sub>t</sub> = 8<sup>2/3</sup>(1) = 4<span class=\"mtext\"> m</span> <span class=\"mop\">s</span><sup>-1</sup></span>.",
+          "figure": null,
+          "figures": [],
+          "searchText": "eight spherical rain drops of equal size are falling vertically through air with a uniform speed of 1 m s -1 . what would be the uniform speed if these drops were to combine to form one large spherical drop? mechanical properties of fluids viscosity, stokes' law, and terminal velocity march 2009 combine r = n1/3 r (volume conservation) with vt ∝ r2 , giving vt' = n2/3 vt = 82/3(1) = 4 m s -1 .",
+          "source": {
+            "chapter": 9,
+            "kind": "march",
+            "year": 2009,
+            "number": 55,
+            "part": "d",
+            "page": 70,
             "keyStatus": "authored"
           }
         }
