@@ -85,7 +85,7 @@ Every numerical calculation, dimensional formula, vector expression, and concept
 3. **March 2010 Q35(a) (`ch06-q117`, `authored`):** HSPTA forgot to square $r$ ($16 \times 0.5 = 8$); recomputed $I = 16 \times (0.5)^2 = 4\ \mathrm{kg\,m}^2$.
 4. **March 2016 Q22(b) (`ch06-q082`):** Corrected HSPTA's unit `2 J` for torque to `2 N m`.
 5. **March 2013 Q29(c) (`ch06-q101`) & March 2010 Q36(a) (`ch06-q120`):** Corrected HSPTA's inverted claims (hard-boiled egg spins longer than raw egg; folding hands back **decreases** moment of inertia).
-6. **Table markup fix (`ch06-q044`, `ch06-q058`):** both match-the-following tables shipped with an over-escaped `class` attribute (`class=\"data-table\"`), which silently disabled every `.data-table` style on screen and in print; corrected to `class="data-table"`, and `tools/validate.py` now rejects a stray `\"` escape in rendered HTML.
+6. **Table markup fix (`ch06-q044`, `ch06-q058`):** both tables (a fill-in-the-blanks grid and a match-the-following grid) shipped with an over-escaped `class` attribute (`class=\"data-table\"`), which silently disabled every `.data-table` style on screen and in print; corrected to `class="data-table"`, and `tools/validate.py` now rejects a stray `\"` escape in rendered HTML.
 
 ### Unit 7 — Gravitation (`ch07.json`)
 1. **Improvement 2019 Q6(b) (`ch07-q052`, `authored`):** `aneesh` (and APT Numerical Q2) misprints Earth–Sun distance as $1.5 \times 10^9\ \mathrm{km}$ (typo for $1.5 \times 10^8\ \mathrm{km}$), and APT Numerical Q2 substitutes $1.9 \times 10^9$. Preserved printed $1.5 \times 10^9\ \mathrm{km}$ ($\to 1.43 \times 10^{10}\ \mathrm{km}$) and documented the true astronomical value ($1.5 \times 10^8\ \mathrm{km} \to 1.43 \times 10^9\ \mathrm{km}$).
@@ -123,7 +123,7 @@ Every numerical calculation, dimensional formula, vector expression, and concept
 
 - **Xref-extracted diagram PNGs (`138` unique figure assets, `249` card attachments):**
   - All new figures in Units 1–9 (`132` unique assets across `243` attachments, plus `6` unique / `6` attachments in Ch 10–14) are extracted **by PDF `xref`** via `tools/crop_figures.py` (with `/SMask` transparency composited onto white where present) so the shared `1080×1080` HSSLive page watermark never enters any figure.
-  - Every shipped figure carries physics-specific `alt` text and a truthful source `caption` (`Source: HSSLive (...)` for xref-extracted diagrams; the 13 redrawn/rebuilt figures instead carry `Model answer: ...`, `Question figure: ...`, or a descriptive sentence). Unused/practice entries in `content/figures.json` (`153` total entries vs `138` shipped) are excluded from card attachments.
+  - Every shipped figure carries physics-specific `alt` text and a truthful source `caption`: `Source: HSSLive (...)` for xref-extracted diagrams, while 13 attachments (8 unique assets) carry descriptive captions instead (`Model answer: ...`, `Question figure: ...`, or a descriptive sentence). Unused/practice entries in `content/figures.json` (`153` total entries vs `138` shipped) are excluded from card attachments.
 - **HTML `<table class="data-table">` rebuilds (`33` tables across `27` cards):**
   - Match-the-following grids, fill-in-the-blank tables, and telemetry/comparison tables in Units 1-9 (Ch 1: 4, Ch 2: 4, Ch 3: 1, Ch 4: 2 on 1 card, Ch 5: 6, Ch 6: 4 on 2 cards, Ch 7: 2, Ch 8: 2, Ch 9: 8 on 5 cards) are rebuilt as accessible, searchable `<table class="data-table">` HTML instead of shipping table screenshots.
 - **Offline & deployment compliance:**
