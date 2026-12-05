@@ -10,7 +10,7 @@ A static, offline practice site for **Kerala State Board +1 (Class XI)** previou
 
 | Subject | Scope | Chapters / Units | Questions | Syllabus topics | Figures | Mock Exam |
 |---|---|---:|---:|---:|---:|---|
-| **+1 Physics** | Ch 1–9 all-years PYQs (2009–2026) · Ch 10–14 curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025) | 14 | 1,163 | 120 | 249 | `#/exam` |
+| **+1 Physics** | Ch 1–9 all-years PYQs (2009–2026) · Ch 10–14 curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025; cards carry printed tags, mostly 2021–2025, some undated) | 14 | 1,163 | 120 | 249 | `#/exam` |
 | **+1 Mathematics** | Ch 1–12 PYQs (2008–2026) | 12 | 1,030 | 109 | 81 | — |
 | **+1 Chemistry** | Units 1–7 PYQs (2008–2025, through Redox Reactions) | 7 | 778 | 65 | 59 | `#/chem/exam` |
 

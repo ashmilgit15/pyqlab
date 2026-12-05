@@ -28,7 +28,7 @@ window.PYQLAB_DATA = {
       2025,
       2026
     ],
-    "sourceNote": "Questions and solutions adapted from HSSLIVE +1 Physics resources: Chapters 1–9 all-years PYQs (2009–2026) and Chapters 10–14 curated set (2018–2025, HSSLive compilers)."
+    "sourceNote": "Questions and solutions adapted from HSSLIVE +1 Physics resources: Chapters 1–9 all-years PYQs (2009–2026) and Chapters 10–14 curated selection (2018, 2019, 2020, 2022, 2023, 2025; HSSLive compilers); card exam tags are printed values, mostly 2021–2025, some undated."
   },
   "chapters": [
     {
