@@ -1,7 +1,7 @@
 # Chapter 3 — Trigonometric Functions: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch03 Trigonometry - PYQ.pdf` (pages 1–9; Q1–Q55 across 34 papers, March 2008 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch03 Trigonometry - PYQ.pdf` (pages 1–9; Q1–Q55 across 34 exam sessions (March + Improvement), March 2008 – March 2026)
 - Key: `math_pyq_until_limits_and_derivatives/Ch03 Trigonometry - Answer Key.pdf` (pages 1–13)
 
 Summary:

@@ -1,8 +1,8 @@
 # Chapter 2 — Relations and Functions: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch02 Relations & Functions - PYQ.pdf` (pages 1–11; Q1–Q52 across 33 papers, March 2009 – March 2026)
-- Key: `math_pyq_until_limits_and_derivatives/Ch02 Relations & Functions - Answer Key.pdf` (pages 1–17)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch02 Relations and Functions - PYQ.pdf` (pages 1–11; Q1–Q52 across 33 exam sessions (March + Improvement), March 2009 – March 2026)
+- Key: `math_pyq_until_limits_and_derivatives/Ch02 Relations and Functions - Answer Key.pdf` (pages 1–17)
 
 Summary:
 - **122 active questions/sub-parts** authored (`m02-q001` – `m02-q122`), covering all 9 topics (`m02-t01` – `m02-t09`).

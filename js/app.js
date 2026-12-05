@@ -582,7 +582,7 @@
 
     var physTag = physicsBankTag(ch);
     var physNotice = (SUBJECT.key === "physics" && ch.number >= 10)
-      ? '<div class="notice"><strong>Ch 10–14: Curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025).</strong> These chapters keep the curated selection (2021, 2024 and 2026 are not part of it); individual cards carry printed exam tags, mostly 2021–2025, and some are undated, while Chapters 1–9 are an all-years PYQ bank (2009–2026).</div>'
+      ? '<div class="notice"><strong>Ch 10–14: Curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025).</strong> These chapters keep the curated selection (2021, 2024 and 2026 are not part of that six-paper topic selection); individual cards carry printed exam tags, mostly 2021–2025, and some are undated, while Chapters 1–9 are an all-years PYQ bank (2009–2026).</div>'
       : "";
 
     main.innerHTML =

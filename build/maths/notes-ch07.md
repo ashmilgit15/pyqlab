@@ -1,7 +1,7 @@
 # Chapter 7 — Binomial Theorem: Authoring & Verification Notes
 
 Source PDF:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch07 Binomial Theorem - PYQ.pdf` (pages 1–4; Q1–Q28 across 17 papers, March 2008 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch07 Binomial Theorem - PYQ.pdf` (pages 1–4; Q1–Q28 across 17 March papers, March 2008 – March 2026)
 - Key: **None published by HSSLive.** Every solution in `content/maths/ch07.json` is independently authored (`keyStatus: "authored"`).
 
 Summary:

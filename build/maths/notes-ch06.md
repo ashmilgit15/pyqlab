@@ -4,7 +4,7 @@ Working notes for `content/maths/ch06.json` (`build/maths/pages/ch06/`).
 
 ## Summary
 
-- **Papers covered:** 18 papers (`March 2025` down to `February 2008`, Q1–Q38 across 10 PYQ pages and 5 Answer Key pages).
+- **Papers covered:** 18 March papers (`March 2025` down to `February 2008`, Q1–Q38 across 10 PYQ pages and 5 Answer Key pages).
 - **Questions authored:** **150 active items** (`m06-q001`–`m06-q150`), covering all 9 syllabus topics (`m06-t01`–`m06-t09`).
 - **Deleted / placeholders:** `0` deleted items, `0` placeholders.
 - **Figures:** `0` diagrams (`figures: []`).
