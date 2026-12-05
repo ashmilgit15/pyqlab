@@ -163,6 +163,10 @@ def validate_subject(
             if qid in seen_ids:
                 errors.append(f"{prefix}duplicate question id {qid}")
             seen_ids.add(qid)
+            for alias in q.get("aliases") or []:
+                if alias in seen_ids:
+                    errors.append(f"{prefix}{qid}: duplicate alias id {alias}")
+                seen_ids.add(alias)
 
             if not q.get("topicIds"):
                 errors.append(f"{prefix}{qid}: no topic ids")

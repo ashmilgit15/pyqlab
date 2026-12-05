@@ -64,7 +64,7 @@ Physics is the only subject that still uses the original single-subject machiner
 | --- | --- | --- |
 | `base` | `""` | root URLs: `#/`, `#/chapter/N`, `#/exam`, `#/about` |
 | `source_shape` | `"pdf2"` | identity is `(chapter, question)` — wrong once numbering restarts per paper |
-| `min_per_topic` / `max_per_topic` | `2` / `4` | an all-years bank puts 6–12 questions on a hot topic → **build fails** |
+| `min_per_topic` / `max_per_topic` | `1` / `None` *(was `2` / `4` before Ch 1–10 rebuild)* | all-years banks put 6–38 questions on a hot topic and may have 1 on a narrow topic; relaxed to `min 1 / max None` |
 | `has_topic_freq` | `True` | the chapter page renders the PDF-1 six-paper frequency table |
 | `require_marks` | `False` | marks fall back to topic weight, labelled "(topic weight)" |
 | `default_figure_caption` | `"Source: HSSLIVE"` | figures can ship with no explicit caption |
@@ -75,7 +75,7 @@ Its questions use `pdf2: {chapter, question, page}`. Mathematics and Chemistry u
 ### 1.3 Hard constraints in `tools/build.py` that will reject an all-years bank
 
 - **`chapter_count` is per subject** (physics 14, maths 12, chem 7). Every `content/…/chNN.json` `number` must match its filename.
-- **The 2–4 rule applies per topic**: every topic a chapter draws from must contribute 2–4 questions. Physics is the *only* subject still under this rule; Mathematics and Chemistry already run `min 1 / max None`.
+- **Per-topic rule (`min 1 / max None`):** `tools/build.py` now sets `min_per_topic=1` and `max_per_topic=None` for Physics (matching Mathematics and Chemistry), replacing the earlier 2–4 per-topic cap so all-years chapters (now Chapters 1–10) can hold any count ≥ 1 per covered topic.
 - **Exactly one topic per question** (`len(distinct) != 1` raises); `topicIds` must resolve; `min_topics_per_chapter` = 2.
 - Required per question: `id`, `topicIds`, `question`, `steps`, `finalAnswer`, `boardTip`; `examTags` must be a list.
 - Unique ids site-wide; **`source_identity()`** de-duplicates source keys and branches on `cfg.source_shape`.

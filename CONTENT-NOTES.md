@@ -10,9 +10,11 @@ left out. The site itself shows the cleaned model answers; this file records the
 
 ## Selection decisions
 
-1. **All PDF 2 questions are used.** The 2026 rebuild imports the full 215-question PDF 2 set,
+1. **All PDF 2 questions are used.** The 2026 rebuild initially imported the 215-question PDF 2 set,
    except one page-credit line (`(14, 12)` — the answer reads “SREESHAIJU, GVHSS Koyilandi…” and is
-   not a question). Questions are grouped by PDF 1 topic, with 2–4 per covered topic.
+   not a question). Originally grouped at 2–4 questions per covered topic, `tools/build.py` now uses
+   `min_per_topic = 1` and `max_per_topic = None` (`min 1 / max None`) to accommodate the all-years
+   2009–2026 bank in Chapters 1–10 (Chapters 11–14 still keep the curated 2–4 selection).
 2. **Ch 8 — Young's modulus numerical.** PDF 2 page 34, Q12 has an empty `Ans:` block and the next
    line begins the answer to a different question. The question is used with the standard NCERT
    loads (4 kg at the steel/brass junction, 6 kg at the bottom), which reproduce PDF 2's printed
@@ -31,8 +33,10 @@ left out. The site itself shows the cleaned model answers; this file records the
 
 ## 2026 per-topic rebuild
 
-- The bank now holds **215 questions** (the full PDF 2 set minus the page-credit line). Every
-  question carries exactly one `topicIds` entry, and every covered topic carries 2–4 questions.
+- That initial rebuild held **215 questions** (the full PDF 2 set minus the page-credit line) with
+  2–4 questions per covered topic; subsequent all-years expansions in Chapters 1–10 relax the
+  per-topic bound in `tools/build.py` to `min 1 / max None` (`min_per_topic=1, max_per_topic=None`),
+  while every question still carries exactly one `topicIds` entry.
 - Existing question ids were kept; new questions were appended with the next free id in each
   chapter. Questions are sorted by their PDF 2 question number.
 - Questions whose source depended on a printed figure or data table were rewritten to be

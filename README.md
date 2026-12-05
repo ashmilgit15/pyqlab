@@ -1,6 +1,6 @@
 # PYQ Lab — Kerala +1 Physics, Mathematics & Chemistry
 
-A static, fully offline practice site for **Kerala State Board +1 (Class XI)** previous-year questions across **Physics**, **Mathematics**, and **Chemistry**. Questions are organised chapter-wise, grouped by exam year, and tagged to NCERT/SCERT syllabus topics with numbered step-by-step solutions, boxed final answers, and board tips. No server, no install, no internet required.
+A static, fully offline practice site for **Kerala State Board +1 (Class XI)** previous-year questions across **Physics**, **Mathematics**, and **Chemistry**. Questions are organised chapter-wise, grouped by exam year, and tagged to NCERT/SCERT syllabus topics (`min 1 / max None` per covered topic, one topic per question) with numbered step-by-step solutions, boxed final answers, and board tips. No server, no install, no internet required.
 
 - **Live site:** https://pyqlab-lyart.vercel.app
 - **Repository:** https://github.com/ashmilgit15/pyqlab
@@ -12,13 +12,13 @@ A static, fully offline practice site for **Kerala State Board +1 (Class XI)** p
 
 | Subject | Scope | Chapters / Units | Questions | Syllabus topics | Figures | Mock Exam |
 |---|---|---:|---:|---:|---:|---|
-| **+1 Physics** | Ch 1–9 all-years PYQs (2009–2026) · Ch 10–14 curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025; cards carry printed tags, mostly 2021–2025, some undated) | 14 | 1,163 | 120 | 249 | `#/exam` |
+| **+1 Physics** | Ch 1–10 all-years PYQs (2009–2026) · Ch 11–14 curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025; cards carry printed tags, mostly 2021–2025, some undated) | 14 | 1,218 | 120 | 253 | `#/exam` |
 | **+1 Mathematics** | Ch 1–12 PYQs (2008–2026) | 12 | 1,030 | 109 | 81 | — |
 | **+1 Chemistry** | Units 1–7 PYQs (2008–2025, through Redox Reactions) | 7 | 778 | 65 | 59 | `#/chem/exam` |
 
 - Reveal-only model answers with numbered steps, boxed final answers, and board tips; printed marks shown (or `Marks unprinted`).
-- **Physics is hybrid:** Chapters 1–9 form an all-years PYQ bank (2009–2026); Chapters 10–14 remain a curated six-paper selection. **Chemistry** covers Units 1–7 only; organic units are not in this bank. **Mathematics** has no mock-exam route.
-- **Topic coverage:** Physics 106 of 120 syllabus topics, Mathematics 99 of 109, Chemistry all 65. Uncovered topics stay listed (no questions) rather than being dropped.
+- **Physics is hybrid:** Chapters 1–10 form an all-years PYQ bank (2009–2026); Chapters 11–14 remain a curated six-paper selection. **Chemistry** covers Units 1–7 only; organic units are not in this bank. **Mathematics** has no mock-exam route.
+- **Topic coverage:** Physics 110 of 120 syllabus topics, Mathematics 99 of 109, Chemistry all 65. Uncovered topics stay listed (no questions) rather than being dropped.
 - Solutions follow published HSSLive answer keys where available; uncovered papers/parts carry a badged **PYQ Lab-authored** solution (`source.keyStatus`, badge `Solution authored by PYQ Lab — HSSLive publishes no key`). No exam years or marks are invented; `examTags` reflect only what the source prints.
 - **Search** by keyword, chapter, printed marks, or exam year.
 - **Printable A4 practice sheets** (answers hidden) and separate **answer keys** per chapter and per mock exam.
@@ -86,7 +86,7 @@ Source-PDF authoring folders are kept but never shipped: `phy_pyq_until_mech_pro
 - Per question: `id`, `topicIds` (exactly **one** topic id from `topics.json`), `question`, `steps`, `finalAnswer`, `boardTip`, `marks`, `examTags` (list), `source`, optional `figure(s)`.
 - `source.keyStatus` ∈ `key` | `authored` | `none`. `key` = solution follows a published HSSLive key; `authored` = PYQ Lab-authored / corrected solution.
 - `marks` is required; `Unprinted` is allowed. Labels render `Marks unprinted`; numbers sum (plus `½`); `1`/`½` stay singular. No invented marks.
-- **Question-id formats are not uniform:** Physics `chNN-qNNN` for Ch 1–9 and `chNN-qNN` for Ch 10–14, Mathematics `mNN-qNNN`, Chemistry `cNN-qNNN`. Ids are unique site-wide.
+- **Question-id formats are not uniform:** Physics `chNN-qNNN` for Ch 1–10 and `chNN-qNN` for Ch 11–14 (with `aliases` preserving legacy links), Mathematics `mNN-qNNN`, Chemistry `cNN-qNNN`. Ids and aliases are unique site-wide.
 - Figures: `src` under `assets/`, file must exist, `alt` + `caption` required, `placement` `question`|`answer`, a singular `figure` normalises into `figures`.
 - `meta.generatedAt` is stamped with today's date on rebuild; a rebuild is otherwise byte-identical.
 
@@ -111,7 +111,7 @@ python tools/selftest_math.py               # math renderer + CSS self-tests
 node --check js/app.js                      # JS syntax check
 ```
 
-`validate.py` accepts `--subject physics|maths|chem|all`, `--partial`, `--chapters N …`. Build first; validate reads the generated files.
+`build.py` fails loudly if any covered topic has fewer than 1 question (`min_per_topic=1, max_per_topic=None`), a question maps to more than one topic, a topic id is wrong, a figure file is missing, ids/aliases are duplicated, a source key is reused, or mini-math syntax is unknown. `validate.py` accepts `--subject physics|maths|chem|all`, `--partial`, `--chapters N …`. Build first; validate reads the generated files.
 
 **Offline is enforced:** no `http(s)://` URLs in shipped files except `www.w3.org` (SVG namespaces) and two allow-listed credit links in `index.html`/`js/app.js`. Display math renders to `<div class="eq">`; `$$…$$` inside a `<p>` fails; unknown math commands fail `build.py`. See `AGENTS.md`.
 
@@ -141,7 +141,7 @@ Static; deploy `index.html`, `css/`, `js/`, `data/`, `assets/`. Vercel project `
 
 All question papers, compilations, and published answer keys are adapted from **HSSLIVE** source PDFs strictly for personal study; no exam years or marks have been invented:
 
-- **+1 Physics:** Aneesh G, Kamil Katil Veetil, APT Kozhikode / SUMITH P, HSPTA Malappuram, Saju K. John, and Muhammed Siyad MP (Ch 10–14 selection pairs Muhammed Siyad MP / APT Kozhikode).
+- **+1 Physics:** Aneesh G, Kamil Katil Veetil, APT Kozhikode / SUMITH P, HSPTA Malappuram, Saju K. John, and Muhammed Siyad MP (Ch 11–14 selection pairs Muhammed Siyad MP / APT Kozhikode).
 - **+1 Mathematics:** Remesh Chennessery (keyless chapters and uncovered years authored by PYQ Lab).
 - **+1 Chemistry:** Anil Kumar K L (PHSS Vandiperiyar, Idukki; uncovered sub-parts authored by PYQ Lab).
 

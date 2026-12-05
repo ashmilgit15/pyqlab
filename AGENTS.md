@@ -10,13 +10,13 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 - `python tools/validate.py` — reads the **generated** files, so build first. Checks counts, coverage, figures, HTML fragments, offline-ness. Same `--subject` flag, plus `--partial` / `--chapters`.
 - `python tools/selftest_math.py` — math renderer and CSS self-tests.
 - `node --check js/app.js` — optional JS syntax check.
-- Baseline: **Physics** 14 chapters / 1,163 questions / 120 topics / 249 figure attachments; **Mathematics** 12 / 1,030 / 109 / 81; **Chemistry** 7 / 778 / 65 / 59. All four checks pass with 0 errors / 0 warnings.
+- Baseline: **Physics** 14 chapters / 1,218 questions / 120 topics / 253 figure attachments; **Mathematics** 12 / 1,030 / 109 / 81; **Chemistry** 7 / 778 / 65 / 59. All four checks pass with 0 errors / 0 warnings.
 
 ## Data flow (edit sources, never the generated files)
 - `index.html` loads the three generated data scripts, then `js/app.js`, as classic scripts — no bundler. `app.js` is one IIFE with a hash router. Physics routes have no prefix; Mathematics uses `#/maths/…` and Chemistry `#/chem/…`: `#/`, `#/chapter/N`, `#/chapter/N/q/ID`, `#/search?…`, `#/print/N[/key]`, `#/exam`, `#/exam/print[/key]?preset&total&time&seed`, `#/about`.
 - The mock-exam generator is purely client-side in `app.js` (seeded shuffle of the existing bank; no content or build changes). It is enabled for Physics and Chemistry and disabled for Mathematics (`examEnabled` in `SUBJECTS`).
 - Sources of truth: Physics `content/topics.json` + `content/ch01.json` … `content/ch14.json` + `content/figures.json`; Mathematics `content/maths/*`; Chemistry `content/chem/*`. Build writes `window.PYQLAB_DATA` / `PYQLAB_MATHS` / `PYQLAB_CHEM`; editing a generated file is pointless.
-- Physics is hybrid: Chapters 1–9 are the all-years PYQ bank (2009–2026); Chapters 10–14 are a curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025); individual cards carry printed exam tags, mostly 2021–2025, and some are undated.
+- Physics is hybrid: Chapters 1–10 are the all-years PYQ bank (2009–2026); Chapters 11–14 are a curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025); individual cards carry printed exam tags, mostly 2021–2025, and some are undated.
 
 ## Authoring aids (never shipping steps)
 - `tools/parse_pdf1.py` → `content/topics.json`; `tools/parse_pdf2.py` → `build/questions.raw.json` + `build/question-index.txt`.
@@ -26,7 +26,7 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 
 ## build.py constraints that will reject an edit
 - Fixed chapter count per subject (Physics 14, Mathematics 12, Chemistry 7); each chapter file's `number` must match its position; at least one question per chapter and at least 2 distinct topics per chapter.
-- Question ids unique site-wide; `topicIds` must reference ids in `topics.json` and contain exactly **one** topic; every topic used needs at least 1 question (`min_per_topic=1`, no maximum). Id format is per subject and not uniform: Physics `chNN-qNNN` for Ch 1–9 but `chNN-qNN` for Ch 10–14, Mathematics `mNN-qNNN`, Chemistry `cNN-qNNN`.
+- Question ids unique site-wide (including optional `aliases` lists); `topicIds` must reference ids in `topics.json` and contain exactly **one** topic; every topic used needs at least 1 question (`min_per_topic=1`, `max_per_topic=None`, no maximum). Id format is per subject and not uniform: Physics `chNN-qNNN` for Ch 1–10 but `chNN-qNN` for Ch 11–14, Mathematics `mNN-qNNN`, Chemistry `cNN-qNNN`.
 - Duplicate source identity is rejected. No shipped subject uses `source_shape: "pdf2"`; Physics uses `"source"`, Mathematics and Chemistry `"paper"`, and `q.source` is what is read. Identity is `(chapter, kind, year, number, part)`, or `(chapter, question)` from `q.pdf2` when `source_shape` is `pdf2`. `build.py` alone only checks `keyStatus` when `source` is non-empty and tolerates incomplete `source`; **`validate.py` additionally requires complete `source` metadata** (`chapter`, `kind`, `year`, `number`, optional `part`, `keyStatus` ∈ `key`/`authored`/`none`, `year: 0` allowed for undated items) and `kind`-based de-duplication, so a full `build` + `validate` rejects an edit that `build.py` alone would let through.
 - Required per question: `id`, `topicIds`, `question`, `steps`, `finalAnswer`, `boardTip`, `marks`, and `source.keyStatus` (`key`, `authored` or `none`); `examTags` must be a list.
 - `marks` is required for all three subjects (`require_marks=True`), so the old topic-weight fallback is unreachable in practice; `Unprinted` is accepted as a value. A label lacking "mark" gets " mark"/" marks" appended ("1" and "½" stay singular).
