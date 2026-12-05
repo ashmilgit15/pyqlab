@@ -2617,5 +2617,47 @@
     "caption": "Source: HSSLive (HSPTA Malappuram)",
     "sourceQuestion": "HSPTA Ch10 Q7 Ans",
     "smask": 1146
+  },
+  {
+    "id": "ch10-march2017-q12-anomalous",
+    "chapter": 10,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/01_seema_elizabeth_solved_qb.pdf",
+    "page": 70,
+    "xref": 266,
+    "out": "assets/figures/ch10-march2017-q12-anomalous.png",
+    "src": "assets/figures/ch10-march2017-q12-anomalous.png",
+    "placement": "question",
+    "alt": "Graph of volume of 1 kg of water (in 10^-3 m^3) versus temperature (°C), showing a minimum volume of 1.00000 x 10^-3 m^3 at 4°C.",
+    "caption": "Source: HSSLive (Seema Elizabeth / DHSE March 2017)",
+    "examTag": "March 2017",
+    "sourceQuestion": "March 2017 Q12"
+  },
+  {
+    "id": "ch10-imp2015-q03-heating-curve",
+    "chapter": 10,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/04_saju_k_john_pyqs.pdf",
+    "page": 32,
+    "xref": 551,
+    "out": "assets/figures/ch10-imp2015-q03-heating-curve.png",
+    "src": "assets/figures/ch10-imp2015-q03-heating-curve.png",
+    "placement": "question",
+    "alt": "Heating curve of water at 1 atm pressure plotting temperature versus heat energy: solid warming AB, melting plateau BC at 0°C, liquid warming CD, boiling plateau DE at 100°C, and steam warming EF.",
+    "caption": "Source: HSSLive (Saju K John)",
+    "examTag": "Improvement 2015",
+    "sourceQuestion": "Saju K John Ch11 Q3"
+  },
+  {
+    "id": "ch10-imp2009-q27b-cooling-curves",
+    "chapter": 10,
+    "pdf": "phy_pyq_until_mech_properties_of_fluids/02_hspta_malappuram_solved_qb.pdf",
+    "page": 147,
+    "xref": 1254,
+    "out": "assets/figures/ch10-imp2009-q27b-cooling-curves.png",
+    "src": "assets/figures/ch10-imp2009-q27b-cooling-curves.png",
+    "placement": "question",
+    "alt": "Four temperature-versus-time curves labelled (a) concave downward decreasing, (b) linear increasing, (c) linear decreasing, and (d) exponential-decay decreasing.",
+    "caption": "Source: HSSLive (HSPTA Malappuram)",
+    "examTag": "Improvement 2009",
+    "sourceQuestion": "HSPTA Ch11 Q6(b)"
   }
 ]
