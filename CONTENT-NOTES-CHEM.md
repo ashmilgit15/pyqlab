@@ -98,7 +98,7 @@ Every numerical calculation, oxidation state, balanced equation, bond order, equ
 ## 3. Authored Item, Unprinted Marks & Source Resolutions
 
 - **PYQ Lab-authored solution (`keyStatus: "authored"`, 1 item):**
-  - **Ch01 July 2017 Q18(c) (`c01-q048`):** *"What is molality?"* — the printed key mistakenly defines *molarity*, so PYQ Lab authored the definition of molality (`source.keyStatus: "authored"`, shown with the `"Solution authored by PYQ Lab"` badge).
+  - **Ch01 July 2017 Q18(c) (`c01-q048`):** *"What is molality?"* — the printed key mistakenly defines *molarity*, so PYQ Lab authored the definition of molality (`source.keyStatus: "authored"`, shown with the `"Solution authored by PYQ Lab - HSSLive publishes no key"` badge).
   - All other **777** cards carry `keyStatus: "key"`, including cross-referenced (`Refer the answer of Question no. ...`) and shared-answer items expanded directly on each card (Ch01: 5 cross-refs + 6 shared; Ch03: 15 cross-refs, noting key cross-ref typos in Q35(ii) `c03-q070` and Q41(ii) `c03-q084`; Ch04: 28 cross-refs/shared; Ch06: 17 cross-refs + 2 shared; Ch07: 8 cross-refs), as well as parser `[needs_authoring]` false positives verified directly on the Answer Key PNGs (Ch01 `c01-q032`/`c01-q035`, Ch02 Q42, Ch03 Q9(a)(ii), Ch04 Q2(a)/Q8(a)(iii)/Q10(a), Ch05 Q8(b)/Q44(i), Ch06 Q13(b)/Q18(a)(ii)).
 - **Unprinted marks (`"Unprinted"`, 4 items — never guessed):**
   - **Ch02 Q44 (`c02-q085`):** No mark printed in either Questions PDF or Answer Key PDF $\to$ `"Unprinted"`.

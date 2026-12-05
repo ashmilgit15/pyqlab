@@ -5,7 +5,7 @@ window.PYQLAB_MATHS = {
     "board": "Kerala State Board +1 Mathematics",
     "subject": "maths",
     "chapterCount": 12,
-    "generatedAt": "2026-12-04",
+    "generatedAt": "2026-12-05",
     "totalQuestions": 1030,
     "totalTopics": 109,
     "years": [

@@ -107,7 +107,7 @@ Every numerical calculation, dimensional formula, vector expression, and concept
 ## 3. Authored Solutions, Unprinted Marks & Exclusions
 
 - **`authored` solutions policy (`392` cards in Units 1–9; `0` in Ch 10–14):**
-  - Any card lacking an official DHSE 2017–2026 Answer Key, APT Kozhikode worked solution, or verified HSPTA/APT Numerical solution — as well as any card where a published compiler solution contained a mathematical or physical error that was overridden — carries `source.keyStatus: "authored"` (surfaced in the UI with `"Solution authored by PYQ Lab"`).
+  - Any card lacking an official DHSE 2017–2026 Answer Key, APT Kozhikode worked solution, or verified HSPTA/APT Numerical solution — as well as any card where a published compiler solution contained a mathematical or physical error that was overridden — carries `source.keyStatus: "authored"` (surfaced in the UI with `"Solution authored by PYQ Lab - HSSLive publishes no key"`).
   - All other **771** cards (`711` in Units 1–9 + `60` curated Ch 10–14 cards) carry `source.keyStatus: "key"`.
 - **`Unprinted` marks policy (`362` cards total — never invented):**
   - Marks are taken strictly from the printed question paper (or official key where the QP omits them). Where no mark is printed per sub-part (primarily March/Imp 2009–March 2013 in Aneesh, APT Model 2022–2026 in Ch 6, combined multi-part totals such as Imp 2017 Q16–Q17 in Ch 9 or Imp 2021 Q15–Q16 in Ch 4, and 18 curated cards in Ch 12 & Ch 14), `marks` is set to **`"Unprinted"`**.

@@ -2,7 +2,7 @@
 
 Static, fully offline study site for Kerala State Board **+1 (Class XI)** previous-year questions in Physics, Mathematics and Chemistry. No runtime build step, no package manager, no bundler, no test/lint/CI config.
 
-- **Git repo:** `origin` = `https://github.com/ashmilgit15/pyqlab`, default branch `main`.
+- **Git repo:** `origin` = `https://github.com/ashmilgit15/pyqlab.git`, default branch `main`.
 - **Live site:** `https://pyqlab-lyart.vercel.app` (Vercel project `pyqlab`, linked via `.vercel/project.json`).
 
 ## Verification (from repo root, in this order)
@@ -20,23 +20,23 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 
 ## Authoring aids (never shipping steps)
 - `tools/parse_pdf1.py` → `content/topics.json`; `tools/parse_pdf2.py` → `build/questions.raw.json` + `build/question-index.txt`.
-- `tools/parse_phys.py`, `tools/parse_maths.py`, `tools/parse_chem.py` → per-subject inventories under `build/<subject>/`; `tools/export_*_pages.py` renders PDF pages there for the parsers.
+- `tools/parse_phys.py`, `tools/parse_maths.py`, `tools/parse_chem.py` → per-subject inventories under `build/phys/`, `build/maths/`, `build/chem/`; `tools/export_*_pages.py` renders PDF pages there for the parsers.
 - `tools/crop_figures.py` (pymupdf + Pillow) extracts or re-crops figures per `content/**/figures.json`. Most scripts default to hard-coded absolute PDF paths under `C:\Users\ashmi\Downloads`; pass `--pdf` / argv where the script offers it.
 - Their output is hand-reviewed. `build/*` is reference only, regenerable from the source PDFs, and never runtime data.
 
 ## build.py constraints that will reject an edit
 - Fixed chapter count per subject (Physics 14, Mathematics 12, Chemistry 7); each chapter file's `number` must match its position; at least one question per chapter and at least 2 distinct topics per chapter.
-- Question ids unique site-wide; `topicIds` must reference ids in `topics.json` and contain exactly **one** topic; every topic used needs at least 1 question (`min_per_topic=1`, no maximum).
-- Duplicate source identity is rejected: `(chapter, kind, year, number, part)` from `source`, or `(chapter, question)` when `source_shape` is `pdf2`.
+- Question ids unique site-wide; `topicIds` must reference ids in `topics.json` and contain exactly **one** topic; every topic used needs at least 1 question (`min_per_topic=1`, no maximum). Id format is per subject and not uniform: Physics `chNN-qNNN` for Ch 1–9 but `chNN-qNN` for Ch 10–14, Mathematics `mNN-qNNN`, Chemistry `cNN-qNNN`.
+- Duplicate source identity is rejected. No shipped subject uses `source_shape: "pdf2"`; Physics uses `"source"`, Mathematics and Chemistry `"paper"`, and `q.source` is what is read. Identity is `(chapter, kind, year, number, part)`, or `(chapter, question)` from `q.pdf2` when `source_shape` is `pdf2`. `build.py` alone only checks `keyStatus` when `source` is non-empty and tolerates incomplete `source`; **`validate.py` additionally requires complete `source` metadata** (`chapter`, `kind`, `year`, `number`, optional `part`, `keyStatus` ∈ `key`/`authored`/`none`, `year: 0` allowed for undated items) and `kind`-based de-duplication, so a full `build` + `validate` rejects an edit that `build.py` alone would let through.
 - Required per question: `id`, `topicIds`, `question`, `steps`, `finalAnswer`, `boardTip`, `marks`, and `source.keyStatus` (`key`, `authored` or `none`); `examTags` must be a list.
 - `marks` is required for all three subjects (`require_marks=True`), so the old topic-weight fallback is unreachable in practice; `Unprinted` is accepted as a value. A label lacking "mark" gets " mark"/" marks" appended ("1" and "½" stay singular).
-- `figure.src` must start with `assets/` and the file must exist; a singular `figure` key is normalised into `figures`; `placement` defaults to `question` and must be `question` or `answer`; `alt` and `caption` are both required.
+- `figure.src` must start with `assets/` and the file must exist; a singular `figure` key is normalised into `figures`; `placement` defaults to `question` and must be `question` or `answer`; `alt` and `caption` are both required and `default_figure_caption` is `None` for every subject (nothing invents a caption).
 - Math (`tools/mathmini.py`): `$…$` inline, `$$…$$` display; plain HTML passes through as trusted. Unknown commands raise at build time.
 
 ## validate.py gotchas
-- Offline is enforced: any `http(s)://` URL in `index.html`, `css/*`, `js/app.js` or a generated data file fails validation. `www.w3.org` (SVG namespaces) is exempt, as are the two intentional credit links in `ALLOWED_EXTERNAL_LINKS` (`instagram.com/4_shmil`, `github.com/ashmilgit15/pyqlab`), and only in `index.html` / `js/app.js` — no CDN links, web fonts or other external URLs, even in comments.
+- Offline is enforced: any `http(s)://` URL in `index.html`, `css/*`, `js/app.js` or a generated data file fails validation. `www.w3.org` (SVG namespaces) is exempt, as are the two intentional credit links in `ALLOWED_EXTERNAL_LINKS` (`https://www.instagram.com/4_shmil/`, `https://github.com/ashmilgit15/pyqlab`), and only in `index.html` / `js/app.js` — no CDN links, web fonts or other external URLs, even in comments.
 - Display math renders to `<div class="eq">`; `$$…$$` inside a `<p>` in content HTML fails ("block equation inside <p>"). Unrendered math commands — and stray `\"` escapes in rendered HTML — fail; a literal `$` in rendered output warns.
-- Warns on fewer than 2 solution steps and figures without `alt`/`caption`; the baseline is 0 warnings.
+- **Warns** on fewer than 2 solution steps, a literal `$` in rendered output, a topic holding more than `max(12, floor(0.45 × chapter size))` questions, a topic with no years, and `figure without alt/caption` when `default_figure_caption` is set (no shipped subject sets it, so in practice alt/caption problems **fail**); the baseline is 0 warnings, 0 errors.
 
 ## Deployment
 - `.vercelignore` ships only runtime files. Excluded: `build/`, `content/`, `tools/`, `.vercel/`, `.env*`, `.gitignore`, `*.md`, and the four source-PDF folders (`phy_pyq_until_mech_properties_of_fluids/`, `chem_until_redox/`, `Chem_pyq_until_redox/`, `math_pyq_until_limits_and_derivatives/`). Anything the site needs at runtime must live outside those paths.
@@ -44,4 +44,4 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 ## Content conventions
 - Material is adapted from HSSLIVE PDFs for personal study; keep the credit/footer wording and never invent exam years or marks (`examTags` only from the source PDF).
 - Substantive answer corrections are logged per subject in `CONTENT-NOTES-PHYSICS.md`, `CONTENT-NOTES-MATHS.md` and `CONTENT-NOTES-CHEM.md` (all referenced by the About pages). `CONTENT-NOTES.md` is the original curated-Physics record, kept for history.
-- Detailed per-chapter audit logs live in `build/<subject>/notes-chNN.md` (excluded from the deploy).
+- Detailed per-chapter audit logs live in `build/phys/notes-chNN.md` (Physics: `notes-ch01.md`…`notes-ch09.md`, Units 1–9 only), `build/maths/notes-ch01.md`…`notes-ch12.md`, `build/chem/notes-ch01.md`…`notes-ch07.md`; all excluded from the deploy.

@@ -5,7 +5,7 @@ window.PYQLAB_DATA = {
     "board": "Kerala State Board +1 Physics",
     "subject": "physics",
     "chapterCount": 14,
-    "generatedAt": "2026-12-04",
+    "generatedAt": "2026-12-05",
     "totalQuestions": 1163,
     "totalTopics": 120,
     "years": [
