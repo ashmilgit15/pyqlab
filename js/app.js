@@ -15,15 +15,15 @@
       eyebrow: "Kerala State Board · +1 Physics",
       heroTitleHtml: "Master +1 Physics through <em>previous-year papers.</em>",
       heroLede:
-        "Chapter-wise Kerala +1 Physics previous-year questions: Units 1–9 cover an all-years PYQ bank (2009–2026) " +
-        "grouped by exam year and split by sub-part, while Chapters 10–14 keep the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025). " +
+        "Chapter-wise Kerala +1 Physics previous-year questions: Chapters 1–10 cover an all-years PYQ bank (2009–2026) " +
+        "grouped by exam year and split by sub-part, while Chapters 11–14 keep the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025). " +
         "Attempt each question on paper, then reveal the model answer and board tip.",
       topicStatLabel: "syllabus topics",
       cardTopicUnit: "topic",
       heroNotes: [
         {
-          title: "Hybrid bank (Ch 1–9 vs Ch 10–14)",
-          body: "Units 1–9 (Units and Measurements through Mechanical Properties of Fluids) form an all-years PYQ bank (2009–2026). Chapters 10–14 remain the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025)."
+          title: "Hybrid bank (Ch 1–10 vs Ch 11–14)",
+          body: "Chapters 1–10 (Units and Measurements through Thermal Properties of Matter) form an all-years PYQ bank (2009–2026). Chapters 11–14 remain the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025)."
         },
         {
           title: "Answer keys & marks",
@@ -34,7 +34,7 @@
       searchLede: "Filter by chapter, printed marks, or exam year.",
       searchYearLabel: "Exam year",
       searchMarks: ["1", "1.5", "2", "2.5", "3", "4", "5"],
-      chaptersSub: function (n) { return "NCERT Class XI · " + n + " chapters (Ch 1–9 all-years PYQs · Ch 10–14 curated set)"; },
+      chaptersSub: function (n) { return "NCERT Class XI · " + n + " chapters (Ch 1–10 all-years PYQs · Ch 11–14 curated set)"; },
       sheetSubPrefix: "Kerala State Board · +1 Physics",
       sheetFooter: "Questions and solutions adapted from HSSLIVE Kerala +1 Physics resources · personal study use",
       footerCreditHtml:
@@ -172,6 +172,7 @@
   function getQuestion(id) {
     for (var i = 0; i < flat.length; i++) {
       if (flat[i].id === id) return flat[i];
+      if (flat[i].aliases && flat[i].aliases.indexOf(id) !== -1) return flat[i];
     }
     return null;
   }
@@ -357,10 +358,10 @@
 
   function physicsBankTag(ch) {
     if (SUBJECT.key !== "physics") return "";
-    if (ch.number <= 9) {
-      return '<span class="badge badge-exam">Ch 1–9: All-years PYQs (2009–2026)</span>';
+    if (ch.number <= 10) {
+      return '<span class="badge badge-exam">Ch 1–10: All-years PYQs (2009–2026)</span>';
     }
-    return '<span class="badge badge-authored">Ch 10–14: Curated 6-paper set</span>';
+    return '<span class="badge badge-authored">Ch 11–14: Curated 6-paper set</span>';
   }
 
   function chapterCard(ch) {
@@ -581,8 +582,8 @@
     }
 
     var physTag = physicsBankTag(ch);
-    var physNotice = (SUBJECT.key === "physics" && ch.number >= 10)
-      ? '<div class="notice"><strong>Ch 10–14: Curated 6-paper set (2018, 2019, 2020, 2022, 2023, 2025).</strong> These chapters keep the curated six-paper selection (2021, 2024 and 2026 were unavailable in that source), while Chapters 1–9 are an all-years PYQ bank (2009–2026).</div>'
+    var physNotice = (SUBJECT.key === "physics" && ch.number >= 11)
+      ? '<div class="notice"><strong>Ch 11–14: Curated 6-paper set (2018, 2019, 2020, 2022, 2023, 2025).</strong> These chapters keep the curated six-paper selection (2021, 2024 and 2026 were unavailable in that source), while Chapters 1–10 are an all-years PYQ bank (2009–2026).</div>'
       : "";
 
     main.innerHTML =
@@ -610,6 +611,15 @@
 
     if (qid) {
       var target = document.getElementById(qid);
+      if (!target) {
+        for (var qi = 0; qi < ch.questions.length; qi++) {
+          var qAliases = ch.questions[qi].aliases;
+          if (qAliases && qAliases.indexOf(qid) !== -1) {
+            target = document.getElementById(ch.questions[qi].id);
+            break;
+          }
+        }
+      }
       if (target) {
         target.classList.add("is-target");
         requestAnimationFrame(function () {
@@ -1482,14 +1492,14 @@
         '<div class="about-grid">' +
           '<section class="about-card"><h2>Sources</h2>' +
             "<ul>" +
-              "<li><strong>Chapters 1–9 — All-years PYQ bank (2009–2026).</strong> Built from Kerala +1 Physics previous-year question compilations and March/Model/SAY session papers &amp; answer keys distributed via HSSLive, drawing on resources compiled by <strong>Aneesh G</strong> (2009–2020), <strong>Saju K. John</strong> (2009–2016), <strong>Kamil Katil Veetil</strong> (2020–2026), <strong>APT Kozhikode / SUMITH P</strong> (2021–2025 solved compilation &amp; 2026 numericals), and <strong>HSPTA Malappuram</strong> (solved question bank).</li>" +
-              "<li><strong>Chapters 10–14 — Curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025).</strong> Kept on the curated repeated-question selection pairing the topic list compiled by <strong>Muhammed Siyad MP</strong> (GHSS Chundambatta) with solved questions from the HSSLive / APT Kozhikode compilation (2021, 2024 and 2026 papers were unavailable in that source).</li>" +
+              "<li><strong>Chapters 1–10 — All-years PYQ bank (2009–2026).</strong> Built from Kerala +1 Physics previous-year question compilations and March/Model/SAY session papers &amp; answer keys distributed via HSSLive, drawing on resources compiled by <strong>Aneesh G</strong> (2009–2020), <strong>Saju K. John</strong> (2009–2016), <strong>Kamil Katil Veetil</strong> (2020–2026), <strong>APT Kozhikode / SUMITH P</strong> (2021–2025 solved compilation &amp; 2026 numericals), and <strong>HSPTA Malappuram</strong> (solved question bank).</li>" +
+              "<li><strong>Chapters 11–14 — Curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025).</strong> Kept on the curated repeated-question selection pairing the topic list compiled by <strong>Muhammed Siyad MP</strong> (GHSS Chundambatta) with solved questions from the HSSLive / APT Kozhikode compilation (2021, 2024 and 2026 papers were unavailable in that source).</li>" +
             "</ul>" +
             '<p class="small">Source PDFs carry HSSLIVE attribution and are credited to their respective compilers and HSSLIVE. This site is for personal study use and is not affiliated with HSSLIVE.</p>' +
           "</section>" +
           '<section class="about-card"><h2>How solutions were prepared</h2>' +
             "<ul>" +
-              "<li>In Chapters 1–9, questions are split into one card per sub-part, grouped by exam year, and tagged to NCERT/SCERT +1 Physics syllabus topics.</li>" +
+              "<li>In Chapters 1–10, questions are split into one card per sub-part, grouped by exam year, and tagged to NCERT/SCERT +1 Physics syllabus topics.</li>" +
               "<li>Printed marks and exam tags reflect only what appears in the source papers and compilations; questions without printed marks show &ldquo;Marks unprinted&rdquo; rather than invented marks.</li>" +
               "<li>Solutions follow published HSSLive answer keys and solved compilations with steps completed and numericals recomputed independently; where no published key is available, solutions are authored by PYQ Lab, cross-checked against the NCERT/SCERT textbook, and badged on each card.</li>" +
               "<li>The mock-exam section deals shuffled practice papers from this bank (Sections A–E, 1–5 marks); these papers are study aids, not official board papers.</li>" +
@@ -1497,7 +1507,7 @@
           "</section>" +
           '<section class="about-card"><h2>Limits to keep in mind</h2>' +
             "<ul>" +
-              "<li><strong>Hybrid coverage:</strong> Chapters 1–9 form the all-years PYQ bank (2009–2026), while Chapters 10–14 remain the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025), so Chapters 10–14 have fewer questions and some undated entries.</li>" +
+              "<li><strong>Hybrid coverage:</strong> Chapters 1–10 form the all-years PYQ bank (2009–2026), while Chapters 11–14 remain the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025), so Chapters 11–14 have fewer questions and some undated entries.</li>" +
               "<li>Exam tags and printed marks reflect only what appears in the source PDFs; no exam years or marks have been invented.</li>" +
               "<li>Deleted-syllabus questions (Physical World, rolling motion, parallax, geostationary/polar satellites, detergents) are excluded.</li>" +
               "<li>Authored solutions for uncovered papers or parts are study aids — treat the NCERT/SCERT +1 Physics textbook and your teacher as the final authority.</li>" +

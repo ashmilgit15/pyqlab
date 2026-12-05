@@ -279,6 +279,7 @@ def build_subject(
 
     chapters = []
     question_ids: set[str] = set()
+    alias_ids: set[str] = set()
     source_keys: set[tuple] = set()
     used_topics_all: list[dict] = []
 
@@ -313,11 +314,24 @@ def build_subject(
             qid = q.get("id")
             if not qid:
                 raise BuildError(f"Ch {number}: question {index} has no id")
-            if qid in question_ids or (seen_ids_global is not None and qid in seen_ids_global):
+            if qid in question_ids or qid in alias_ids or (seen_ids_global is not None and qid in seen_ids_global):
                 raise BuildError(f"duplicate question id: {qid}")
             question_ids.add(qid)
             if seen_ids_global is not None:
                 seen_ids_global.add(qid)
+
+            raw_aliases = q.get("aliases")
+            aliases: list[str] = []
+            if raw_aliases is not None:
+                if not isinstance(raw_aliases, list) or any(not isinstance(a, str) or not a.strip() for a in raw_aliases):
+                    raise BuildError(f"{qid}: aliases must be a list of non-empty strings")
+                aliases = [a.strip() for a in raw_aliases]
+                for alias in aliases:
+                    if alias in question_ids or alias in alias_ids or (seen_ids_global is not None and alias in seen_ids_global):
+                        raise BuildError(f"{qid}: duplicate alias id {alias!r}")
+                    alias_ids.add(alias)
+                    if seen_ids_global is not None:
+                        seen_ids_global.add(alias)
 
             topic_ids = q.get("topicIds") or []
             if not topic_ids:
@@ -435,29 +449,30 @@ def build_subject(
                 topic_years = extract_years(exam_tags, source)
                 built_source = source
 
-            built_questions.append(
-                {
-                    "id": qid,
-                    "number": index,
-                    "marks": q.get("marks"),
-                    "marksLabel": label,
-                    "marksValue": value,
-                    "examTags": exam_tags,
-                    "topicIds": topic_ids,
-                    "topics": built_topics,
-                    "topicYears": topic_years,
-                    "questionHtml": question_html,
-                    "questionPlain": plain,
-                    "stepsHtml": steps_html,
-                    "finalAnswerHtml": final_html,
-                    "boardTip": q["boardTip"],
-                    "boardTipHtml": tip_html,
-                    "figure": figures[0] if figures else None,
-                    "figures": figures,
-                    "searchText": search_text,
-                    "source": built_source,
-                }
-            )
+            built_q = {
+                "id": qid,
+                "number": index,
+                "marks": q.get("marks"),
+                "marksLabel": label,
+                "marksValue": value,
+                "examTags": exam_tags,
+                "topicIds": topic_ids,
+                "topics": built_topics,
+                "topicYears": topic_years,
+                "questionHtml": question_html,
+                "questionPlain": plain,
+                "stepsHtml": steps_html,
+                "finalAnswerHtml": final_html,
+                "boardTip": q["boardTip"],
+                "boardTipHtml": tip_html,
+                "figure": figures[0] if figures else None,
+                "figures": figures,
+                "searchText": search_text,
+                "source": built_source,
+            }
+            if aliases:
+                built_q["aliases"] = aliases
+            built_questions.append(built_q)
 
         per_topic: dict[str, int] = {}
         for built in built_questions:

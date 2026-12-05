@@ -53969,7 +53969,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 2,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q11"
+          ]
         },
         {
           "id": "ch10-q004",
@@ -54013,7 +54016,10 @@ window.PYQLAB_DATA = {
             "part": "a",
             "page": 7,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q01"
+          ]
         },
         {
           "id": "ch10-q005",
@@ -54158,7 +54164,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 4,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q12"
+          ]
         },
         {
           "id": "ch10-q008",
@@ -54202,7 +54211,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 4,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q02"
+          ]
         },
         {
           "id": "ch10-q009",
@@ -54229,15 +54241,15 @@ window.PYQLAB_DATA = {
           "questionHtml": "<p>The change of state from liquid to solid is called _________.</p>",
           "questionPlain": "The change of state from liquid to solid is called _________.",
           "stepsHtml": [
-            "A change of state from the liquid phase to the solid phase with the release of latent heat of fusion is called freezing (or solidification / fusion).",
+            "A change of state from the liquid phase to the solid phase with the release of latent heat of fusion is called freezing (or solidification).",
             "At standard atmospheric pressure, this occurs at the freezing point (e.g. <span class=\"m\">0<sup>°</sup><span class=\"mtext\">C</span></span> for pure water)."
           ],
-          "finalAnswerHtml": "<p>Freezing (or solidification / fusion).</p>",
-          "boardTip": "The DHSE answer key accepts 'Freezing', 'Solidification', or 'Fusion'.",
-          "boardTipHtml": "The DHSE answer key accepts 'Freezing', 'Solidification', or 'Fusion'.",
+          "finalAnswerHtml": "<p>Freezing (or solidification).</p>",
+          "boardTip": "Standard physics defines solid-to-liquid as fusion (melting) and liquid-to-solid as freezing (or solidification); note that the DHSE March 2023 answer key erroneously also lists 'Fusion' alongside 'Freezing' and 'Solidification'.",
+          "boardTipHtml": "Standard physics defines solid-to-liquid as fusion (melting) and liquid-to-solid as freezing (or solidification); note that the DHSE March 2023 answer key erroneously also lists 'Fusion' alongside 'Freezing' and 'Solidification'.",
           "figure": null,
           "figures": [],
-          "searchText": "the change of state from liquid to solid is called _________. thermal properties of matter the change of state from liquid to solid is called _________. march 2023 the dhse answer key accepts 'freezing', 'solidification', or 'fusion'.",
+          "searchText": "the change of state from liquid to solid is called _________. thermal properties of matter the change of state from liquid to solid is called _________. march 2023 standard physics defines solid-to-liquid as fusion (melting) and liquid-to-solid as freezing (or solidification); note that the dhse march 2023 answer key erroneously also lists 'fusion' alongside 'freezing' and 'solidification'.",
           "source": {
             "chapter": 10,
             "kind": "march",
@@ -54246,7 +54258,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 2,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q07"
+          ]
         },
         {
           "id": "ch10-q010",
@@ -54302,7 +54317,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 6,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q04"
+          ]
         },
         {
           "id": "ch10-q011",
@@ -54346,7 +54364,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 44,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q13"
+          ]
         },
         {
           "id": "ch10-q012",
@@ -54390,7 +54411,10 @@ window.PYQLAB_DATA = {
             "part": "a",
             "page": 44,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q05"
+          ]
         },
         {
           "id": "ch10-q013",
@@ -54479,7 +54503,10 @@ window.PYQLAB_DATA = {
             "part": "a",
             "page": 8,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q03"
+          ]
         },
         {
           "id": "ch10-q015",
@@ -54569,7 +54596,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 44,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q09"
+          ]
         },
         {
           "id": "ch10-q017",
@@ -54613,7 +54643,10 @@ window.PYQLAB_DATA = {
             "part": "",
             "page": 45,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q06"
+          ]
         },
         {
           "id": "ch10-q018",
@@ -54658,7 +54691,10 @@ window.PYQLAB_DATA = {
             "part": "a",
             "page": 10,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q08"
+          ]
         },
         {
           "id": "ch10-q019",
@@ -54746,7 +54782,10 @@ window.PYQLAB_DATA = {
             "part": "a",
             "page": 45,
             "keyStatus": "key"
-          }
+          },
+          "aliases": [
+            "ch10-q10"
+          ]
         },
         {
           "id": "ch10-q021",
@@ -55963,8 +56002,8 @@ window.PYQLAB_DATA = {
           "topicYears": [
             2014
           ],
-          "questionHtml": "<p>Complete the table:</p><table class=\"data-table\"><thead><tr><th>Temperature</th><th>Kelvin scale</th><th>Celsius scale</th><th>Fahrenheit scale</th></tr></thead><tbody><tr><td>Steam point</td><td><span class=\"m\">373.15<span class=\"mtext\"> K</span></span></td><td><span class=\"m\">……</span></td><td><span class=\"m\">212.00<sup>°</sup><span class=\"mtext\">F</span></span></td></tr><tr><td>Ice point</td><td><span class=\"m\">……</span></td><td><span class=\"m\">0.00<sup>°</sup><span class=\"mtext\">C</span></span></td><td><span class=\"m\">……</span></td></tr><tr><td>Absolute zero</td><td><span class=\"m\">0.00<span class=\"mtext\"> K</span></span></td><td><span class=\"m\">……</span></td><td><span class=\"m\">-459.69<sup>°</sup><span class=\"mtext\">F</span></span></td></tr></tbody></table>",
-          "questionPlain": "Complete the table: Temperature Kelvin scale Celsius scale Fahrenheit scale Steam point 373.15 K …… 212.00° F Ice point …… 0.00° C …… Absolute zero 0.00 K …… -459.69° F",
+          "questionHtml": "<p>Complete the table:</p><table class=\"data-table\"><thead><tr><th>Temperature</th><th>Kelvin scale</th><th>Celsius scale</th><th>Fahrenheit scale</th></tr></thead><tbody><tr><td>Steam point</td><td><span class=\"m\">373.15<span class=\"mtext\"> K</span></span></td><td><span class=\"m\">……</span></td><td><span class=\"m\">212.00<sup>°</sup><span class=\"mtext\">F</span></span></td></tr><tr><td>Ice point</td><td><span class=\"m\">……</span></td><td><span class=\"m\">0.00<sup>°</sup><span class=\"mtext\">C</span></span></td><td><span class=\"m\">……</span></td></tr><tr><td>Absolute zero</td><td><span class=\"m\">0.00<span class=\"mtext\"> K</span></span></td><td><span class=\"m\">……</span></td><td><span class=\"m\">-459.67<sup>°</sup><span class=\"mtext\">F</span></span></td></tr></tbody></table>",
+          "questionPlain": "Complete the table: Temperature Kelvin scale Celsius scale Fahrenheit scale Steam point 373.15 K …… 212.00° F Ice point …… 0.00° C …… Absolute zero 0.00 K …… -459.67° F",
           "stepsHtml": [
             "Steam point: <span class=\"m\">T = 373.15<span class=\"mtext\"> K</span> ⇒ C = 373.15 - 273.15 = 100.00<sup>°</sup><span class=\"mtext\">C</span></span>.",
             "Ice point: <span class=\"m\">C = 0.00<sup>°</sup><span class=\"mtext\">C</span> ⇒ T = 273.15<span class=\"mtext\"> K</span></span> and <span class=\"m\">F = <span class=\"frac\"><span class=\"num\">9</span><span class=\"den\">5</span></span>(0) + 32 = 32.00<sup>°</sup><span class=\"mtext\">F</span></span>.",
@@ -55975,7 +56014,7 @@ window.PYQLAB_DATA = {
           "boardTipHtml": "Keep two decimal places (<span class=\"m\">100.00<sup>°</sup><span class=\"mtext\">C</span></span>, <span class=\"m\">273.15<span class=\"mtext\"> K</span></span>, <span class=\"m\">32.00<sup>°</sup><span class=\"mtext\">F</span></span>, <span class=\"m\">-273.15<sup>°</sup><span class=\"mtext\">C</span></span>) to match the precision printed in the table.",
           "figure": null,
           "figures": [],
-          "searchText": "complete the table: temperature kelvin scale celsius scale fahrenheit scale steam point 373.15 k …… 212.00° f ice point …… 0.00° c …… absolute zero 0.00 k …… -459.69° f thermal properties of matter the absolute zero is ......... (-273.15 c, -273.15 k, -273.15 f, 0 c) march 2014 keep two decimal places ( 100.00° c , 273.15 k , 32.00° f , -273.15° c ) to match the precision printed in the table.",
+          "searchText": "complete the table: temperature kelvin scale celsius scale fahrenheit scale steam point 373.15 k …… 212.00° f ice point …… 0.00° c …… absolute zero 0.00 k …… -459.67° f thermal properties of matter the absolute zero is ......... (-273.15 c, -273.15 k, -273.15 f, 0 c) march 2014 keep two decimal places ( 100.00° c , 273.15 k , 32.00° f , -273.15° c ) to match the precision printed in the table.",
           "source": {
             "chapter": 10,
             "kind": "march",

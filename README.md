@@ -2,14 +2,14 @@
 
 A static, offline practice site for **Kerala State Board +1 Physics** (NCERT Class XI, 14 chapters).
 Each chapter pairs the repeated-question topics from the HSSLIVE repeated-question bank (PDF 1)
-with solved previous-year questions from the HSSLIVE solved-PYQ compilation (PDF 2), organised
-**per topic: each covered topic carries 2–4 questions, and every question belongs to one topic**.
+with solved previous-year questions from HSSLIVE session papers and solved-PYQ compilations, organised
+**per topic: each covered topic carries at least 1 question (`min 1 / max None`), and every question belongs to one topic**.
 
 **Open `index.html` in a browser — no server, no install, no internet required.**
 
 ## What is inside
 
-- 14 chapters, **215 questions** (2–4 per covered topic), **127 repeated topics** and **10 figures**.
+- 14 chapters, **1,218 questions** (`min 1 / max None` per covered topic; Chapters 1–10 all-years PYQs 2009–2026, Chapters 11–14 curated 2–4 per topic), **120 syllabus topics** and **253 figures**.
 - Every chapter shows the PDF 1 topic table (frequency, marks, years) and marks which topics the
   chapter's questions cover.
 - Each question has a reveal-only model answer, numbered steps, a boxed final answer and a board tip.
@@ -72,9 +72,9 @@ python tools/parse_pdf2.py "C:\path\to\solved-pyq.pdf"
 python tools/crop_figures.py
 ```
 
-`build.py` will **fail loudly** if any covered topic has fewer than 2 or more than 4 questions, a
+`build.py` will **fail loudly** if any covered topic has fewer than 1 question (`min_per_topic=1, max_per_topic=None`), a
 question maps to more than one topic, a topic id is wrong, a figure file is missing, ids are
-duplicated, a PDF 2 source is reused, or the mini-math syntax is unknown. `validate.py` additionally
+duplicated, a source key is reused, or the mini-math syntax is unknown. `validate.py` additionally
 checks HTML fragments, coverage flags and external URLs.
 
 ## Editing questions

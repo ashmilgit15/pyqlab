@@ -85,7 +85,10 @@
         "page": 2,
         "keyStatus": "key"
       },
-      "id": "ch10-q003"
+      "id": "ch10-q003",
+      "aliases": [
+        "ch10-q11"
+      ]
     },
     {
       "marks": "1",
@@ -112,7 +115,10 @@
         "page": 7,
         "keyStatus": "key"
       },
-      "id": "ch10-q004"
+      "id": "ch10-q004",
+      "aliases": [
+        "ch10-q01"
+      ]
     },
     {
       "marks": "1",
@@ -201,7 +207,10 @@
         "page": 4,
         "keyStatus": "key"
       },
-      "id": "ch10-q007"
+      "id": "ch10-q007",
+      "aliases": [
+        "ch10-q12"
+      ]
     },
     {
       "marks": "2",
@@ -228,7 +237,10 @@
         "page": 4,
         "keyStatus": "key"
       },
-      "id": "ch10-q008"
+      "id": "ch10-q008",
+      "aliases": [
+        "ch10-q02"
+      ]
     },
     {
       "marks": "1",
@@ -240,11 +252,11 @@
       ],
       "question": "<p>The change of state from liquid to solid is called _________.</p>",
       "steps": [
-        "A change of state from the liquid phase to the solid phase with the release of latent heat of fusion is called freezing (or solidification / fusion).",
+        "A change of state from the liquid phase to the solid phase with the release of latent heat of fusion is called freezing (or solidification).",
         "At standard atmospheric pressure, this occurs at the freezing point (e.g. $0^\\circ\\text{C}$ for pure water)."
       ],
-      "finalAnswer": "<p>Freezing (or solidification / fusion).</p>",
-      "boardTip": "The DHSE answer key accepts 'Freezing', 'Solidification', or 'Fusion'.",
+      "finalAnswer": "<p>Freezing (or solidification).</p>",
+      "boardTip": "Standard physics defines solid-to-liquid as fusion (melting) and liquid-to-solid as freezing (or solidification); note that the DHSE March 2023 answer key erroneously also lists 'Fusion' alongside 'Freezing' and 'Solidification'.",
       "figures": [],
       "source": {
         "chapter": 10,
@@ -255,7 +267,10 @@
         "page": 2,
         "keyStatus": "key"
       },
-      "id": "ch10-q009"
+      "id": "ch10-q009",
+      "aliases": [
+        "ch10-q07"
+      ]
     },
     {
       "marks": "2",
@@ -289,7 +304,10 @@
         "page": 6,
         "keyStatus": "key"
       },
-      "id": "ch10-q010"
+      "id": "ch10-q010",
+      "aliases": [
+        "ch10-q04"
+      ]
     },
     {
       "marks": "1",
@@ -316,7 +334,10 @@
         "page": 44,
         "keyStatus": "key"
       },
-      "id": "ch10-q011"
+      "id": "ch10-q011",
+      "aliases": [
+        "ch10-q13"
+      ]
     },
     {
       "marks": "1",
@@ -343,7 +364,10 @@
         "page": 44,
         "keyStatus": "key"
       },
-      "id": "ch10-q012"
+      "id": "ch10-q012",
+      "aliases": [
+        "ch10-q05"
+      ]
     },
     {
       "marks": "2",
@@ -398,7 +422,10 @@
         "page": 8,
         "keyStatus": "key"
       },
-      "id": "ch10-q014"
+      "id": "ch10-q014",
+      "aliases": [
+        "ch10-q03"
+      ]
     },
     {
       "marks": "2",
@@ -454,7 +481,10 @@
         "page": 44,
         "keyStatus": "key"
       },
-      "id": "ch10-q016"
+      "id": "ch10-q016",
+      "aliases": [
+        "ch10-q09"
+      ]
     },
     {
       "marks": "2",
@@ -481,7 +511,10 @@
         "page": 45,
         "keyStatus": "key"
       },
-      "id": "ch10-q017"
+      "id": "ch10-q017",
+      "aliases": [
+        "ch10-q06"
+      ]
     },
     {
       "marks": "3",
@@ -509,7 +542,10 @@
         "page": 10,
         "keyStatus": "key"
       },
-      "id": "ch10-q018"
+      "id": "ch10-q018",
+      "aliases": [
+        "ch10-q08"
+      ]
     },
     {
       "marks": "1",
@@ -563,7 +599,10 @@
         "page": 45,
         "keyStatus": "key"
       },
-      "id": "ch10-q020"
+      "id": "ch10-q020",
+      "aliases": [
+        "ch10-q10"
+      ]
     },
     {
       "marks": "1",
@@ -1309,7 +1348,7 @@
       "topicIds": [
         "ch10-t06"
       ],
-      "question": "<p>Complete the table:</p><table class=\"data-table\"><thead><tr><th>Temperature</th><th>Kelvin scale</th><th>Celsius scale</th><th>Fahrenheit scale</th></tr></thead><tbody><tr><td>Steam point</td><td>$373.15\\text{ K}$</td><td>$\\ldots\\ldots$</td><td>$212.00^\\circ\\text{F}$</td></tr><tr><td>Ice point</td><td>$\\ldots\\ldots$</td><td>$0.00^\\circ\\text{C}$</td><td>$\\ldots\\ldots$</td></tr><tr><td>Absolute zero</td><td>$0.00\\text{ K}$</td><td>$\\ldots\\ldots$</td><td>$-459.69^\\circ\\text{F}$</td></tr></tbody></table>",
+      "question": "<p>Complete the table:</p><table class=\"data-table\"><thead><tr><th>Temperature</th><th>Kelvin scale</th><th>Celsius scale</th><th>Fahrenheit scale</th></tr></thead><tbody><tr><td>Steam point</td><td>$373.15\\text{ K}$</td><td>$\\ldots\\ldots$</td><td>$212.00^\\circ\\text{F}$</td></tr><tr><td>Ice point</td><td>$\\ldots\\ldots$</td><td>$0.00^\\circ\\text{C}$</td><td>$\\ldots\\ldots$</td></tr><tr><td>Absolute zero</td><td>$0.00\\text{ K}$</td><td>$\\ldots\\ldots$</td><td>$-459.67^\\circ\\text{F}$</td></tr></tbody></table>",
       "steps": [
         "Steam point: $T = 373.15\\text{ K} \\Rightarrow C = 373.15 - 273.15 = 100.00^\\circ\\text{C}$.",
         "Ice point: $C = 0.00^\\circ\\text{C} \\Rightarrow T = 273.15\\text{ K}$ and $F = \\frac{9}{5}(0) + 32 = 32.00^\\circ\\text{F}$.",
