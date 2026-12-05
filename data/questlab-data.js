@@ -5,7 +5,7 @@ window.PYQLAB_DATA = {
     "board": "Kerala State Board +1 Physics",
     "subject": "physics",
     "chapterCount": 14,
-    "generatedAt": "2026-12-05",
+    "generatedAt": "2026-12-06",
     "totalQuestions": 1218,
     "totalTopics": 120,
     "years": [
@@ -37613,20 +37613,19 @@ window.PYQLAB_DATA = {
           "topicYears": [
             2019
           ],
-          "questionHtml": "<p>Kepler formulated three laws of planetary motion.</p><p>A Saturn year is <span class=\"m\">29.5</span> times the earth year. How far is the Saturn from the sun if the earth is <span class=\"m\">1.5 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span> away from the sun?</p>",
-          "questionPlain": "Kepler formulated three laws of planetary motion. A Saturn year is 29.5 times the earth year. How far is the Saturn from the sun if the earth is 1.5 × 109 km away from the sun?",
+          "questionHtml": "<p>Kepler formulated three laws of planetary motion.</p><p>A Saturn year is <span class=\"m\">29.5</span> times the earth year. How far is the Saturn from the sun if the earth is <span class=\"m\">1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span></span> away from the sun?</p>",
+          "questionPlain": "Kepler formulated three laws of planetary motion. A Saturn year is 29.5 times the earth year. How far is the Saturn from the sun if the earth is 1.5 × 108 km away from the sun?",
           "stepsHtml": [
             "By Kepler's third law, <span class=\"m\">T<sup>2</sup> ∝ r<sup>3</sup></span>, so <span class=\"m\">(<span class=\"frac\"><span class=\"num\">T<sub>S</sub></span><span class=\"den\">T<sub>E</sub></span></span>)<sup>2</sup> = (<span class=\"frac\"><span class=\"num\">r<sub>S</sub></span><span class=\"den\">r<sub>E</sub></span></span>)<sup>3</sup> ⟹ r<sub>S</sub> = r<sub>E</sub>(<span class=\"frac\"><span class=\"num\">T<sub>S</sub></span><span class=\"den\">T<sub>E</sub></span></span>)<sup>2/3</sup></span>.",
-            "Given <span class=\"m\"><span class=\"frac\"><span class=\"num\">T<sub>S</sub></span><span class=\"den\">T<sub>E</sub></span></span> = 29.5</span>, the factor is <span class=\"m\">(29.5)<sup>2/3</sup> = (870.25)<sup>1/3</sup> ≈ 9.547</span>.",
-            "Using the printed value <span class=\"m\">r<sub>E</sub> = 1.5 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span>: <span class=\"m\">r<sub>S</sub> = 1.5 × 10<sup>9</sup> × 9.547 ≈ 1.43 × 10<sup>10</sup>&nbsp;<span class=\"mop\">km</span></span>.",
-            "Note: The actual Earth–Sun distance is <span class=\"m\">1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span></span> (<span class=\"m\">1.5 × 10<sup>11</sup>&nbsp;<span class=\"mop\">m</span></span>), which gives Saturn's true distance <span class=\"m\">r<sub>S</sub> = 1.5 × 10<sup>8</sup> × 9.547 ≈ 1.43 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span> (<span class=\"m\">1.43 × 10<sup>12</sup>&nbsp;<span class=\"mop\">m</span></span>); the printed <span class=\"m\">10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span> is a paper misprint of <span class=\"m\">10<sup>8</sup>&nbsp;<span class=\"mop\">km</span></span>."
+            "Given <span class=\"m\"><span class=\"frac\"><span class=\"num\">T<sub>S</sub></span><span class=\"den\">T<sub>E</sub></span></span> = 29.5</span> and <span class=\"m\">r<sub>E</sub> = 1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span></span> (<span class=\"m\">1.5 × 10<sup>11</sup>&nbsp;<span class=\"mop\">m</span></span>), the ratio factor is <span class=\"m\">(29.5)<sup>2/3</sup> = (870.25)<sup>1/3</sup> ≈ 9.547</span>.",
+            "Substituting <span class=\"m\">r<sub>E</sub></span>: <span class=\"m\">r<sub>S</sub> = 1.5 × 10<sup>8</sup> × 9.547 ≈ 1.43 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span> (<span class=\"m\">1.43 × 10<sup>12</sup>&nbsp;<span class=\"mop\">m</span></span>)."
           ],
-          "finalAnswerHtml": "<p>For the printed <span class=\"m\">1.5 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span>: <span class=\"m\">r<sub>S</sub> ≈ 1.43 × 10<sup>10</sup>&nbsp;<span class=\"mop\">km</span></span> (with the true Earth–Sun distance <span class=\"m\">1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span></span>, <span class=\"m\">r<sub>S</sub> ≈ 1.43 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span>).</p>",
-          "boardTip": "Always check powers of ten against $1\\ \\mathrm{AU} = 1.5 \\times 10^8\\ \\mathrm{km} = 1.5 \\times 10^{11}\\ \\mathrm{m}$; show the printed calculation cleanly and note the standard NCERT value $1.43 \\times 10^9\\ \\mathrm{km}$.",
-          "boardTipHtml": "Always check powers of ten against <span class=\"m\">1&nbsp;<span class=\"mop\">AU</span> = 1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span> = 1.5 × 10<sup>11</sup>&nbsp;<span class=\"mop\">m</span></span>; show the printed calculation cleanly and note the standard NCERT value <span class=\"m\">1.43 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span>.",
+          "finalAnswerHtml": "<p><span class=\"m\">r<sub>S</sub> ≈ 1.43 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span> (<span class=\"m\">1.43 × 10<sup>12</sup>&nbsp;<span class=\"mop\">m</span></span>).</p>",
+          "boardTip": "Always check powers of ten against $1\\ \\mathrm{AU} = 1.5 \\times 10^8\\ \\mathrm{km} = 1.5 \\times 10^{11}\\ \\mathrm{m}$ (some HSSLive compilations misprint $1.5 \\times 10^9\\ \\mathrm{km}$, which is a typo for $1.5 \\times 10^8\\ \\mathrm{km}$).",
+          "boardTipHtml": "Always check powers of ten against <span class=\"m\">1&nbsp;<span class=\"mop\">AU</span> = 1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span> = 1.5 × 10<sup>11</sup>&nbsp;<span class=\"mop\">m</span></span> (some HSSLive compilations misprint <span class=\"m\">1.5 × 10<sup>9</sup>&nbsp;<span class=\"mop\">km</span></span>, which is a typo for <span class=\"m\">1.5 × 10<sup>8</sup>&nbsp;<span class=\"mop\">km</span></span>).",
           "figure": null,
           "figures": [],
-          "searchText": "kepler formulated three laws of planetary motion. a saturn year is 29.5 times the earth year. how far is the saturn from the sun if the earth is 1.5 × 109 km away from the sun? gravitation kepler's laws numericals and orbit comparisons improvement 2019 always check powers of ten against 1 au = 1.5 × 108 km = 1.5 × 1011 m ; show the printed calculation cleanly and note the standard ncert value 1.43 × 109 km .",
+          "searchText": "kepler formulated three laws of planetary motion. a saturn year is 29.5 times the earth year. how far is the saturn from the sun if the earth is 1.5 × 108 km away from the sun? gravitation kepler's laws numericals and orbit comparisons improvement 2019 always check powers of ten against 1 au = 1.5 × 108 km = 1.5 × 1011 m (some hsslive compilations misprint 1.5 × 109 km , which is a typo for 1.5 × 108 km ).",
           "source": {
             "chapter": 7,
             "kind": "improvement",
