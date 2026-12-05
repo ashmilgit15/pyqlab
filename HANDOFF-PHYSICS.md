@@ -1,5 +1,9 @@
 # Handoff — Rebuilding +1 Physics as an all-years PYQ bank (Units 1–9)
 
+> **Historical record — this work shipped (2026-12-04).** Kept for the record; the current state is in
+> [`README.md`](README.md), [`AGENTS.md`](AGENTS.md) and [`CONTENT-NOTES-PHYSICS.md`](CONTENT-NOTES-PHYSICS.md).
+> The "not a git repo; no git history" line below is no longer true: the repo is on GitHub and `main` is deployed.
+
 **Purpose.** Everything needed to pick this work up with no memory of the previous session. Written for another AI agent. If anything here conflicts with the repo on disk, trust the repo and note the discrepancy.
 
 **Generated:** 2026-12-03. **Repo:** C:\Users\ashmi\oc\pyqlab (Windows; NOT a git repo; no git history).

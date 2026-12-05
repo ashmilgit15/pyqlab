@@ -1,7 +1,7 @@
 # Chapter 11 — Three Dimensional Geometry: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch11 Three Dimensional Geometry - PYQ.pdf` (pages 1–5; Q1–Q27 across 17 papers, March 2010 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch11 Three Dimensional Geometry - PYQ.pdf` (pages 1–5; Q1–Q27 across 17 March papers, March 2010 – March 2026)
 - Key: `math_pyq_until_limits_and_derivatives/Ch11 Three Dimensional Geometry - Answer Key.pdf` (pages 1–7; partial key covering 2024 March – March 2014, numbered 1–19 with duplicate Q13–Q14 restart at Improvement 2017)
 
 Summary:

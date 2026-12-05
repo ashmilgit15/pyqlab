@@ -114,8 +114,8 @@ def check_fragment(label: str, value: str) -> None:
         errors.append(f"{label}: {problem}")
     if "<p><div" in value.replace(" ", ""):
         errors.append(f"{label}: block equation inside <p>")
-    if re.search(r"\\(?:[A-Za-z]+|[{}|])", value):
-        errors.append(f"{label}: unrendered math command")
+    if re.search(r"\\(?:[A-Za-z]+|[{}|\"])", value):
+        errors.append(f"{label}: unrendered math command or stray backslash escape")
     if "$" in value:
         warnings.append(f"{label}: contains a literal $")
 
@@ -289,7 +289,7 @@ def check_offline(configs: list[build_mod.SubjectConfig], *, partial: bool = Fal
             url = match.group(0)
             if "www.w3.org" in url:
                 continue
-            if path == ROOT / "index.html" and url in ALLOWED_EXTERNAL_LINKS:
+            if path in (ROOT / "index.html", ROOT / "js" / "app.js") and url in ALLOWED_EXTERNAL_LINKS:
                 continue
             errors.append(f"{path.relative_to(ROOT)}: external URL {url}")
 

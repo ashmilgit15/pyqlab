@@ -1,7 +1,7 @@
 # Chapter 8 — Sequences and Series: Authoring & Verification Notes
 
 Source PDF:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch08 Sequences and Series - PYQ.pdf` (pages 1–6; Q1–Q32 across 15 active papers + 3 deleted paper entries, March 2009 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch08 Sequences and Series - PYQ.pdf` (pages 1–6; Q1–Q32 across 15 active March papers + 3 deleted entries, March 2009 – March 2026)
 - Key: **None published by HSSLive** (`keyPdf: null`). Every solution is authored from first principles (`source.keyStatus: "authored"`) and verified independently against NCERT/SCERT Class XI Mathematics standards.
 
 ## Summary

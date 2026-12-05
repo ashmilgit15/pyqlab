@@ -1,5 +1,9 @@
 # Plan: add +1 Chemistry PYQs to PYQ Lab
 
+> **Historical record — implemented and shipped (2026-12-04).** The live state is described in
+> [`README.md`](README.md), [`AGENTS.md`](AGENTS.md) and [`CONTENT-NOTES-CHEM.md`](CONTENT-NOTES-CHEM.md).
+> The status and "not a git repo" lines below describe the repo when this plan was written.
+
 Status: proposal, not yet implemented. Every number below was measured from the
 14 source PDFs and the repo on disk — none are estimated. Produced by one agent
 with execution-checked evidence rather than by a model council; see the appendix

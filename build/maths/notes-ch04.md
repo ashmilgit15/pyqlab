@@ -1,8 +1,8 @@
 # Chapter 4 — Complex Numbers and Quadratic Equations: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch04 Complex Numbers - PYQ.pdf` (pages 1–5; Q1–Q27, March 2009 – March 2026)
-- Key: `math_pyq_until_limits_and_derivatives/Ch04 Complex Numbers - Answer Key.pdf` (pages 1–6; March 2009 – March 2024)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch04 Complex Numbers and Quadratic Equations - PYQ.pdf` (pages 1–5; Q1–Q27, March 2009 – March 2026)
+- Key: `math_pyq_until_limits_and_derivatives/Ch04 Complex Numbers and Quadratic Equations - Answer Key.pdf` (pages 1–6; March 2009 – March 2024)
 
 Summary:
 - **35 active questions/sub-parts** authored (`m04-q001` – `m04-q035`), with `0` figures.

@@ -5,7 +5,7 @@ window.PYQLAB_CHEM = {
     "board": "Kerala State Board +1 Chemistry",
     "subject": "chem",
     "chapterCount": 7,
-    "generatedAt": "2026-12-03",
+    "generatedAt": "2026-12-05",
     "totalQuestions": 778,
     "totalTopics": 65,
     "years": [

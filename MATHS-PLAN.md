@@ -1,5 +1,9 @@
 # Plan: add +1 Mathematics PYQs to PYQ Lab
 
+> **Historical record — implemented and shipped (2026-12-04).** The live state is described in
+> [`README.md`](README.md), [`AGENTS.md`](AGENTS.md) and [`CONTENT-NOTES-MATHS.md`](CONTENT-NOTES-MATHS.md).
+> The status and "not a git repo" lines below describe the repo when this plan was written.
+
 Status: proposal, not yet implemented. Produced by a three-model council
 (DeepSeek V4.1 Flash Free, Hy4 Flash Free, Seaglass Alpha Free) and checked
 against the repo and the 20 source PDFs.
