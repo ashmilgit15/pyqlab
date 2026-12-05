@@ -5,7 +5,7 @@ Source PDF:
 - Key: **None published by HSSLive.** Every solution in `content/maths/ch07.json` is independently authored (`keyStatus: "authored"`).
 
 Summary:
-- **35 active questions/sub-parts** authored (`m07-q001` – `m07-q035`), with `0` figures.
+- **39 active questions/sub-parts** authored (`m07-q001` – `m07-q039`), with `0` figures.
 - **Deleted sections/items excluded** (marked `Deleted` in PYQ PDF):
   - Improvement 2022 Q6(b)
   - March 2022 Q7(a)(ii), Q7(a)(iii)
@@ -29,7 +29,7 @@ Summary:
 4. **March 2008 Q28(a) (`m07-q034`) — Exponent printed as `a`**
    - PYQ p. 4 prints `(1 + x)^a` (likely scan typo for `n`); solved cleanly in terms of positive integer $a$.
 
-## Verification Log of All 35 Authored Solutions
+## Verification Log of All 39 Authored Solutions
 - `m07-q001` (March 2026 Q1, 4m): $np=24, \frac{n(n-1)}{2}p^2 = 26 \implies p=\frac{131}{6}, n=\frac{144}{131}$ (notes `264` $\implies p=2, n=12$).
 - `m07-q002` (March 2025 Q2i, 1m): $(a+b)^n$ has $n+1$ terms (d).
 - `m07-q003` (March 2025 Q2ii, 3m): $\left(\frac{x}{3}-\frac{1}{x}\right)^5 = \frac{x^5}{243}-\frac{5x^3}{81}+\frac{10x}{27}-\frac{10}{9x}+\frac{5}{3x^3}-\frac{1}{x^5}$.
@@ -69,5 +69,3 @@ Summary:
 - `m07-q037` (March 2011 Q27, 1m): $(\frac{x}{9}+9y)^{2n}$ has $2n+1$ terms (c).
 - `m07-q038` (March 2008 Q28a, 1m): $(1+x)^a = 1 + \binom{a}{1}x + \binom{a}{2}x^2 + \dots + \binom{a}{a}x^a$.
 - `m07-q039` (March 2008 Q28b, 2m): $(x^2+\frac{2}{x})^4 = x^8+8x^5+24x^2+\frac{32}{x}+\frac{16}{x^4}$.
-
-*(Actual total in `ch07.json`: 39 active questions/sub-parts `m07-q001`–`m07-q039`!)*

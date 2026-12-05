@@ -3,7 +3,7 @@
 Static, fully offline study site for Kerala State Board **+1 (Class XI)** previous-year questions in Physics, Mathematics and Chemistry. No runtime build step, no package manager, no bundler, no test/lint/CI config.
 
 - **Git repo:** `origin` = `https://github.com/ashmilgit15/pyqlab.git`, default branch `main`.
-- **Live site:** `https://pyqlab-lyart.vercel.app` (Vercel project `pyqlab`, linked via `.vercel/project.json`).
+- **Live site:** `https://pyqlab-lyart.vercel.app` (Vercel project `pyqlab`; locally linked via `.vercel/project.json`, which is gitignored, not shipped).
 
 ## Verification (from repo root, in this order)
 - `python tools/build.py` — regenerates `data/questlab-data.js`, `data/maths-data.js`, `data/chem-data.js`; fails loudly on any constraint below. Flags: `--subject physics|maths|chem|all`, `--partial`, `--chapters N [N…]`, `--dry-run`.
@@ -21,7 +21,7 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 ## Authoring aids (never shipping steps)
 - `tools/parse_pdf1.py` → `content/topics.json`; `tools/parse_pdf2.py` → `build/questions.raw.json` + `build/question-index.txt`.
 - `tools/parse_phys.py`, `tools/parse_maths.py`, `tools/parse_chem.py` → per-subject inventories under `build/phys/`, `build/maths/`, `build/chem/`; `tools/export_*_pages.py` renders PDF pages there for the parsers.
-- `tools/crop_figures.py` (pymupdf + Pillow) extracts or re-crops figures per `content/**/figures.json`. Most scripts default to hard-coded absolute PDF paths under `C:\Users\ashmi\Downloads`; pass `--pdf` / argv where the script offers it.
+- `tools/crop_figures.py` (pymupdf + Pillow) extracts or re-crops figures per `content/**/figures.json`. `tools/parse_pdf1.py`, `tools/parse_pdf2.py` and `tools/crop_figures.py` default to hard-coded absolute PDF paths under `C:\Users\ashmi\Downloads`; the `parse_phys` / `parse_maths` / `parse_chem` and `export_*_pages` scripts default to the repo-local source-PDF folders. Pass `--pdf` / argv where the script offers it.
 - Their output is hand-reviewed. `build/*` is reference only, regenerable from the source PDFs, and never runtime data.
 
 ## build.py constraints that will reject an edit
@@ -36,7 +36,7 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 ## validate.py gotchas
 - Offline is enforced: any `http(s)://` URL in `index.html`, `css/*`, `js/app.js` or a generated data file fails validation. `www.w3.org` (SVG namespaces) is exempt, as are the two intentional credit links in `ALLOWED_EXTERNAL_LINKS` (`https://www.instagram.com/4_shmil/`, `https://github.com/ashmilgit15/pyqlab`), and only in `index.html` / `js/app.js` — no CDN links, web fonts or other external URLs, even in comments.
 - Display math renders to `<div class="eq">`; `$$…$$` inside a `<p>` in content HTML fails ("block equation inside <p>"). Unrendered math commands — and stray `\"` escapes in rendered HTML — fail; a literal `$` in rendered output warns.
-- **Warns** on fewer than 2 solution steps, a literal `$` in rendered output, a topic holding more than `max(12, floor(0.45 × chapter size))` questions, a topic with no years, and `figure without alt/caption` when `default_figure_caption` is set (no shipped subject sets it, so in practice alt/caption problems **fail**); the baseline is 0 warnings, 0 errors.
+- **Warns** on fewer than 2 solution steps, a literal `$` in rendered output, a topic holding more than `max(12, floor(0.45 × chapter size))` questions, a topic with no years (only when `has_topic_freq` is set; no shipped subject sets it, so this is unreachable in practice), and `figure without alt/caption` when `default_figure_caption` is set (no shipped subject sets it, so in practice alt/caption problems **fail**); the baseline is 0 warnings, 0 errors.
 
 ## Deployment
 - `.vercelignore` ships only runtime files. Excluded: `build/`, `content/`, `tools/`, `.vercel/`, `.env*`, `.gitignore`, `*.md`, and the four source-PDF folders (`phy_pyq_until_mech_properties_of_fluids/`, `chem_until_redox/`, `Chem_pyq_until_redox/`, `math_pyq_until_limits_and_derivatives/`). Anything the site needs at runtime must live outside those paths.
