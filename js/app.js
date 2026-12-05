@@ -16,14 +16,14 @@
       heroTitleHtml: "Master +1 Physics through <em>previous-year papers.</em>",
       heroLede:
         "Chapter-wise Kerala +1 Physics previous-year questions: Units 1–9 cover an all-years PYQ bank (2009–2026) " +
-        "grouped by exam year and split by sub-part, while Chapters 10–14 keep the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025). " +
+        "grouped by exam year and split by sub-part, while Chapters 10–14 keep a curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025); individual cards carry printed exam tags, mostly 2021–2025, and some are undated. " +
         "Attempt each question on paper, then reveal the model answer and board tip.",
       topicStatLabel: "syllabus topics",
       cardTopicUnit: "topic",
       heroNotes: [
         {
           title: "Hybrid bank (Ch 1–9 vs Ch 10–14)",
-          body: "Units 1–9 (Units and Measurements through Mechanical Properties of Fluids) form an all-years PYQ bank (2009–2026). Chapters 10–14 remain the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025)."
+          body: "Units 1–9 (Units and Measurements through Mechanical Properties of Fluids) form an all-years PYQ bank (2009–2026). Chapters 10–14 remain a curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025); card exam tags are printed values, mostly 2021–2025, some undated."
         },
         {
           title: "Answer keys & marks",
@@ -360,7 +360,7 @@
     if (ch.number <= 9) {
       return '<span class="badge badge-exam">Ch 1–9: All-years PYQs (2009–2026)</span>';
     }
-    return '<span class="badge badge-authored">Ch 10–14: Curated 6-paper set</span>';
+    return '<span class="badge badge-authored">Ch 10–14: Curated six-paper selection</span>';
   }
 
   function chapterCard(ch) {
@@ -582,7 +582,7 @@
 
     var physTag = physicsBankTag(ch);
     var physNotice = (SUBJECT.key === "physics" && ch.number >= 10)
-      ? '<div class="notice"><strong>Ch 10–14: Curated 6-paper set (2018, 2019, 2020, 2022, 2023, 2025).</strong> These chapters keep the curated six-paper selection (2021, 2024 and 2026 were unavailable in that source), while Chapters 1–9 are an all-years PYQ bank (2009–2026).</div>'
+      ? '<div class="notice"><strong>Ch 10–14: Curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025).</strong> These chapters keep the curated selection (2021, 2024 and 2026 are not part of that six-paper topic selection); individual cards carry printed exam tags, mostly 2021–2025, and some are undated, while Chapters 1–9 are an all-years PYQ bank (2009–2026).</div>'
       : "";
 
     main.innerHTML =
@@ -1396,6 +1396,18 @@
 
   /* ---------------- about ---------------- */
 
+  function creatorAboutCard() {
+    return (
+      '<section class="about-card about-card-wide"><h2>Credits &amp; repository</h2>' +
+        "<p>Created by <strong>Ashmil P</strong> " +
+        '(Instagram: <a href="https://www.instagram.com/4_shmil/" target="_blank" rel="noopener noreferrer">@4_shmil</a>). ' +
+        'Source code and study-bank build scripts are on GitHub at ' +
+        '<a href="https://github.com/ashmilgit15/pyqlab" target="_blank" rel="noopener noreferrer">github.com/ashmilgit15/pyqlab</a>.</p>' +
+        '<p class="small">Site code licensed under the MIT License. Questions, compilations, and answer keys remain credited to HSSLIVE and their respective compilers for personal study use.</p>' +
+      "</section>"
+    );
+  }
+
   function renderAbout() {
     if (SUBJECT.key === "chem") {
       main.innerHTML =
@@ -1429,6 +1441,7 @@
               "<p>Every substantive correction to a published answer key and every PYQ Lab-authored solution is logged in <code>CONTENT-NOTES-CHEM.md</code> in the project folder, with the source page and verification notes. If you spot a chemistry error, treat the NCERT/SCERT textbook as the authority and note it for the next update.</p>" +
               '<p class="small">Built as a static, offline site: no tracking, no accounts, no network requests.</p>' +
             "</section>" +
+            creatorAboutCard() +
           "</div>" +
         "</div>";
       setTitle("About");
@@ -1468,6 +1481,7 @@
               "<p>Every substantive correction to a published answer key and every PYQ Lab-authored solution is logged in <code>CONTENT-NOTES-MATHS.md</code> in the project folder, with the source page and verification notes. If you spot a mathematical error, treat the textbook as the authority and note it for the next update.</p>" +
               '<p class="small">Built as a static, offline site: no tracking, no accounts, no network requests.</p>' +
             "</section>" +
+            creatorAboutCard() +
           "</div>" +
         "</div>";
       setTitle("About");
@@ -1483,7 +1497,7 @@
           '<section class="about-card"><h2>Sources</h2>' +
             "<ul>" +
               "<li><strong>Chapters 1–9 — All-years PYQ bank (2009–2026).</strong> Built from Kerala +1 Physics previous-year question compilations and March/Model/SAY session papers &amp; answer keys distributed via HSSLive, drawing on resources compiled by <strong>Aneesh G</strong> (2009–2020), <strong>Saju K. John</strong> (2009–2016), <strong>Kamil Katil Veetil</strong> (2020–2026), <strong>APT Kozhikode / SUMITH P</strong> (2021–2025 solved compilation &amp; 2026 numericals), and <strong>HSPTA Malappuram</strong> (solved question bank).</li>" +
-              "<li><strong>Chapters 10–14 — Curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025).</strong> Kept on the curated repeated-question selection pairing the topic list compiled by <strong>Muhammed Siyad MP</strong> (GHSS Chundambatta) with solved questions from the HSSLive / APT Kozhikode compilation (2021, 2024 and 2026 papers were unavailable in that source).</li>" +
+              "<li><strong>Chapters 10–14 — Curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025).</strong> Kept on the curated repeated-question selection pairing the topic list compiled by <strong>Muhammed Siyad MP</strong> (GHSS Chundambatta) with solved questions from the HSSLive / APT Kozhikode compilation; individual cards carry printed exam tags, mostly 2021–2025, and some are undated.</li>" +
             "</ul>" +
             '<p class="small">Source PDFs carry HSSLIVE attribution and are credited to their respective compilers and HSSLIVE. This site is for personal study use and is not affiliated with HSSLIVE.</p>' +
           "</section>" +
@@ -1497,7 +1511,7 @@
           "</section>" +
           '<section class="about-card"><h2>Limits to keep in mind</h2>' +
             "<ul>" +
-              "<li><strong>Hybrid coverage:</strong> Chapters 1–9 form the all-years PYQ bank (2009–2026), while Chapters 10–14 remain the curated six-paper set (2018, 2019, 2020, 2022, 2023, 2025), so Chapters 10–14 have fewer questions and some undated entries.</li>" +
+              "<li><strong>Hybrid coverage:</strong> Chapters 1–9 form the all-years PYQ bank (2009–2026), while Chapters 10–14 remain a curated six-paper selection (2018, 2019, 2020, 2022, 2023, 2025), so Chapters 10–14 have fewer questions; individual cards carry printed exam tags, mostly 2021–2025, and some are undated.</li>" +
               "<li>Exam tags and printed marks reflect only what appears in the source PDFs; no exam years or marks have been invented.</li>" +
               "<li>Deleted-syllabus questions (Physical World, rolling motion, parallax, geostationary/polar satellites, detergents) are excluded.</li>" +
               "<li>Authored solutions for uncovered papers or parts are study aids — treat the NCERT/SCERT +1 Physics textbook and your teacher as the final authority.</li>" +
@@ -1507,6 +1521,7 @@
             "<p>Substantive corrections to source answers and PYQ Lab-authored solutions are logged in <code>CONTENT-NOTES.md</code> and <code>CONTENT-NOTES-PHYSICS.md</code> in the project folder, with the source page and reason. If you spot a physics error, treat the NCERT/SCERT textbook as the authority and note it for the next update.</p>" +
             '<p class="small">Built as a static, offline site: no tracking, no accounts, no network requests.</p>' +
           "</section>" +
+          creatorAboutCard() +
         "</div>" +
       "</div>";
     setTitle("About");

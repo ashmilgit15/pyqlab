@@ -1,7 +1,7 @@
 # Chapter 10 — Conic Sections: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch10 Conic Sections - PYQ.pdf` (pages 1–8; Q1–Q49 across 19 papers, March 2008 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch10 Conic Sections - PYQ.pdf` (pages 1–8; Q1–Q49 across 19 March papers, March 2008 – March 2026)
 - Key: `math_pyq_until_limits_and_derivatives/Ch10 Conic Sections - Answer Key.pdf` (pages 1–7; partial key covering March 2024 Q5 – Improvement 2018 Q26, numbered 1–22)
 
 Summary:

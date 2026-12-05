@@ -1,7 +1,7 @@
 # Chapter 1 — Sets: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch01 Sets - PYQ.pdf` (pages 1–9; Q1–Q48 across 19 papers, March 2008 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch01 Sets - PYQ.pdf` (pages 1–9; Q1–Q48 across 19 March papers, March 2008 – March 2026)
 - Key: `math_pyq_until_limits_and_derivatives/Ch01 Sets - Answer Key.pdf` (pages 1–11)
 
 Summary:

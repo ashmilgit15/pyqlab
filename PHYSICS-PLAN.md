@@ -1,5 +1,9 @@
 # Plan: rebuild the +1 Physics bank as all-years PYQs (Units 1–9)
 
+> **Historical record — implemented and shipped (2026-12-04).** The live state is described in
+> [`README.md`](README.md), [`AGENTS.md`](AGENTS.md) and [`CONTENT-NOTES-PHYSICS.md`](CONTENT-NOTES-PHYSICS.md).
+> The status and "not a git repo" lines below describe the repo when this plan was written.
+
 Status: proposal, not yet implemented. Every number below was measured from the
 repo, the attached PDF and the two existing subject banks — none are estimated.
 

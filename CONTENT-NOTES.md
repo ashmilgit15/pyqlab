@@ -1,5 +1,10 @@
 # Content notes
 
+> **Status (2026-12-04): historical.** These notes cover the original curated Physics set (215 questions
+> from PDF 1 / PDF 2). Units 1–9 have since been rebuilt as an all-years PYQ bank, so the current record is
+> [`CONTENT-NOTES-PHYSICS.md`](CONTENT-NOTES-PHYSICS.md); statements below such as "the bank now holds 215
+> questions" and the 2–4-per-topic rule no longer describe the site.
+
 Working notes for the curated question set: what was adapted, what was corrected, and what was
 left out. The site itself shows the cleaned model answers; this file records the judgement calls.
 

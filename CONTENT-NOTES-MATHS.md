@@ -134,5 +134,5 @@ All solutions without a published HSSLive key are solved from first principles, 
 
 ## 5. Figures & Offline Policy
 
-- **81 total figure attachments** across 39 assets (`22` original SVGs under `assets/maths/` with caption `"Diagram by PYQ Lab"`, and `17` cropped PDF diagrams under `assets/figures-maths/` with caption `"Source: HSSLIVE"`).
+- **81 total figure attachments** across **38 unique shipped assets**: `21` SVGs under `assets/maths/` with caption `"Diagram by PYQ Lab"` (`40` attachments; the directory holds `22` SVGs but `assets/maths/venn-a-intersect-b.svg` is unused), plus `17` cropped PDF diagrams under `assets/figures-maths/` with caption `"Source: HSSLIVE"` (`41` attachments).
 - Every cropped PNG was inspected visually to confirm zero HSSLive watermarks, URLs, or page furniture; watermarked/blurry Ch01 Venn diagrams, Ch02 standard function graphs, Ch03 `sin 2x` graph, Ch05 number lines, and Ch11 3D axes were authored as clean, offline-compliant SVGs.

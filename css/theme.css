@@ -447,6 +447,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 2rem 0; }
 
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 26px; }
 .about-card { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 22px 24px; }
+.about-card-wide { grid-column: 1 / -1; }
 .about-card h2 { font-size: 20px; }
 .about-card p, .about-card li { font-size: 14.5px; color: var(--ink-soft); }
 .about-card ul { margin: 0; padding-left: 1.2em; }

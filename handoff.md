@@ -1,5 +1,9 @@
 # Handoff — Adding +1 Mathematics PYQs to PYQ Lab
 
+> **Historical record — this work shipped (2026-12-04).** Kept for the record; the current state is in
+> [`README.md`](README.md), [`AGENTS.md`](AGENTS.md) and [`CONTENT-NOTES-MATHS.md`](CONTENT-NOTES-MATHS.md).
+> The "not a git repo; no git history" line below is no longer true: the repo is on GitHub and `main` is deployed.
+
 **Purpose.** Everything you need to pick up this work with no memory of the previous session. Written for another AI agent. If anything here conflicts with the repo on disk, trust the repo and note the discrepancy.
 
 **Generated:** 2026-11-29. **Repo:** C:\Users\ashmi\oc\pyqlab (Windows; NOT a git repo; no git history).

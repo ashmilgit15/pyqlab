@@ -1,7 +1,7 @@
 # Chapter 12 — Limits and Derivatives: Authoring & Verification Notes
 
 Source PDFs:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch12 Limits and Derivatives - PYQ.pdf` (pages 1–10; Q1–Q56 across 33 papers, March 2009 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch12 Limits and Derivatives - PYQ.pdf` (pages 1–10; Q1–Q56 across 33 exam sessions (March + Improvement), March 2009 – March 2026)
 - Key: `math_pyq_until_limits_and_derivatives/Ch12 Limits and Derivatives - Answer Key.pdf` (pages 1–17; covers March 2014 – March 2024 as Q1–Q37)
 
 Summary:

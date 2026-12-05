@@ -1,7 +1,7 @@
 # Chapter 5 — Linear Inequalities: Authoring & Verification Notes
 
 Source PDF:
-- PYQ: `math_pyq_until_limits_and_derivatives/Ch05 Linear Inequalities - PYQ.pdf` (pages 1–4; Q1–Q32 across 18 active papers + 2 deleted paper entries, March 2009 – March 2026)
+- PYQ: `math_pyq_until_limits_and_derivatives/Ch05 Linear Inequalities - PYQ.pdf` (pages 1–4; Q1–Q32 across 18 active March papers + 2 deleted entries, March 2009 – March 2026)
 - Key: **None published by HSSLive** (`keyPdf: null`). Every solution is authored from first principles (`source.keyStatus: "authored"`) and verified independently against NCERT/SCERT Class XI Mathematics standards.
 
 ## Summary

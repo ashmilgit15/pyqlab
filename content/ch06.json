@@ -1213,14 +1213,14 @@
       "topicIds": [
         "ch06-t01"
       ],
-      "question": "<p>Fill in the blanks:</p><table class=\\\"data-table\\\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius $R$</td><td>Perpendicular to disc at centre</td><td>............</td></tr><tr><td>Thin circular ring, radius $R$</td><td>............</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin rod, length $L$</td><td>Perpendicular to rod, at mid-point</td><td>............</td></tr><tr><td>............</td><td>Perpendicular to plane, at centre</td><td>$MR^2$</td></tr></tbody></table>",
+      "question": "<p>Fill in the blanks:</p><table class=\"data-table\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius $R$</td><td>Perpendicular to disc at centre</td><td>............</td></tr><tr><td>Thin circular ring, radius $R$</td><td>............</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin rod, length $L$</td><td>Perpendicular to rod, at mid-point</td><td>............</td></tr><tr><td>............</td><td>Perpendicular to plane, at centre</td><td>$MR^2$</td></tr></tbody></table>",
       "steps": [
         "Row 1 (Circular disc, perpendicular at centre): $I = \\frac{MR^2}{2}$.",
         "Row 2 (Thin circular ring, $I = \\frac{MR^2}{2}$): Since $I_{\\text{perp}} = MR^2$, by perpendicular axes theorem $I_{\\text{diameter}} = \\frac{MR^2}{2}$, so the axis is <strong>About diameter</strong> (any diameter in its plane).",
         "Row 3 (Thin rod of length $L$, perpendicular at mid-point): $I = \\frac{ML^2}{12}$.",
         "Row 4 ($I = MR^2$ about an axis perpendicular to plane at centre): <strong>Thin circular ring of radius $R$</strong>."
       ],
-      "finalAnswer": "<table class=\\\"data-table\\\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius $R$</td><td>Perpendicular to disc at centre</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin circular ring, radius $R$</td><td>About diameter</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin rod, length $L$</td><td>Perpendicular to rod, at mid-point</td><td>$\\frac{ML^2}{12}$</td></tr><tr><td>Thin circular ring, radius $R$</td><td>Perpendicular to plane, at centre</td><td>$MR^2$</td></tr></tbody></table>",
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>Body</th><th>Axis</th><th>Moment of inertia</th></tr></thead><tbody><tr><td>Circular disc, radius $R$</td><td>Perpendicular to disc at centre</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin circular ring, radius $R$</td><td>About diameter</td><td>$\\frac{MR^2}{2}$</td></tr><tr><td>Thin rod, length $L$</td><td>Perpendicular to rod, at mid-point</td><td>$\\frac{ML^2}{12}$</td></tr><tr><td>Thin circular ring, radius $R$</td><td>Perpendicular to plane, at centre</td><td>$MR^2$</td></tr></tbody></table>",
       "boardTip": "Check each blank ($\\frac{1}{2}$ mark each): ring vs disc perpendicular axes ($MR^2$ vs $\\frac{1}{2}MR^2$), ring diameter ($\\frac{1}{2}MR^2$), and rod at mid-point ($\\frac{1}{12}ML^2$).",
       "figures": [],
       "source": {
@@ -1614,14 +1614,14 @@
       "topicIds": [
         "ch06-t09"
       ],
-      "question": "<p>Match the following:</p><table class=\\\"data-table\\\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque ($\\vec{\\tau}$)</td><td>(i) Perpendicular to $\\vec{r}$ and $\\vec{p}$</td></tr><tr><td>(b) Angular Momentum ($\\vec{L}$)</td><td>(ii) $\\sum\\vec{F} = 0$</td></tr><tr><td>(c) Rotational equilibrium</td><td>(iii) $\\vec{\\omega} \\times \\vec{r}$</td></tr><tr><td>(d) Linear velocity ($\\vec{v}$)</td><td>(iv) $\\vec{r} \\times \\vec{F}$</td></tr><tr><td></td><td>(v) $\\sum\\vec{\\tau} = 0$</td></tr></tbody></table>",
+      "question": "<p>Match the following:</p><table class=\"data-table\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque ($\\vec{\\tau}$)</td><td>(i) Perpendicular to $\\vec{r}$ and $\\vec{p}$</td></tr><tr><td>(b) Angular Momentum ($\\vec{L}$)</td><td>(ii) $\\sum\\vec{F} = 0$</td></tr><tr><td>(c) Rotational equilibrium</td><td>(iii) $\\vec{\\omega} \\times \\vec{r}$</td></tr><tr><td>(d) Linear velocity ($\\vec{v}$)</td><td>(iv) $\\vec{r} \\times \\vec{F}$</td></tr><tr><td></td><td>(v) $\\sum\\vec{\\tau} = 0$</td></tr></tbody></table>",
       "steps": [
         "(a) Torque $\\vec{\\tau} = \\vec{r} \\times \\vec{F}$ $\\to$ (iv).",
         "(b) Angular momentum $\\vec{L} = \\vec{r} \\times \\vec{p}$ is a cross product, so it is perpendicular to both $\\vec{r}$ and $\\vec{p}$ $\\to$ (i).",
         "(c) Rotational equilibrium requires zero net torque, $\\sum\\vec{\\tau} = 0$ $\\to$ (v) (whereas $\\sum\\vec{F} = 0$ is translational equilibrium).",
         "(d) Linear velocity of a particle in rigid-body rotation is $\\vec{v} = \\vec{\\omega} \\times \\vec{r}$ $\\to$ (iii)."
       ],
-      "finalAnswer": "<table class=\\\"data-table\\\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque ($\\vec{\\tau}$)</td><td>(iv) $\\vec{r} \\times \\vec{F}$</td></tr><tr><td>(b) Angular Momentum ($\\vec{L}$)</td><td>(i) Perpendicular to $\\vec{r}$ and $\\vec{p}$</td></tr><tr><td>(c) Rotational equilibrium</td><td>(v) $\\sum\\vec{\\tau} = 0$</td></tr><tr><td>(d) Linear velocity ($\\vec{v}$)</td><td>(iii) $\\vec{\\omega} \\times \\vec{r}$</td></tr></tbody></table>",
+      "finalAnswer": "<table class=\"data-table\"><thead><tr><th>A</th><th>B</th></tr></thead><tbody><tr><td>(a) Torque ($\\vec{\\tau}$)</td><td>(iv) $\\vec{r} \\times \\vec{F}$</td></tr><tr><td>(b) Angular Momentum ($\\vec{L}$)</td><td>(i) Perpendicular to $\\vec{r}$ and $\\vec{p}$</td></tr><tr><td>(c) Rotational equilibrium</td><td>(v) $\\sum\\vec{\\tau} = 0$</td></tr><tr><td>(d) Linear velocity ($\\vec{v}$)</td><td>(iii) $\\vec{\\omega} \\times \\vec{r}$</td></tr></tbody></table>",
       "boardTip": "Watch the distractor $\\sum\\vec{F} = 0$ (translational equilibrium); rotational equilibrium specifically means $\\sum\\vec{\\tau} = 0$.",
       "figures": [],
       "source": {
