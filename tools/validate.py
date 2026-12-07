@@ -33,6 +33,9 @@ ALLOWED_EXTERNAL_LINKS = {
     "https://www.instagram.com/4_shmil/",
     "https://github.com/ashmilgit15/pyqlab",
 }
+ALLOWED_EXTERNAL_SCRIPTS = {
+    "https://www.googletagmanager.com/gtm.js?id=GTM-P2XN4TZS",
+}
 
 errors: list[str] = []
 warnings: list[str] = []
@@ -291,6 +294,8 @@ def check_offline(configs: list[build_mod.SubjectConfig], *, partial: bool = Fal
                 continue
             if path in (ROOT / "index.html", ROOT / "js" / "app.js") and url in ALLOWED_EXTERNAL_LINKS:
                 continue
+            if path == ROOT / "index.html" and url in ALLOWED_EXTERNAL_SCRIPTS:
+                continue
             errors.append(f"{path.relative_to(ROOT)}: external URL {url}")
 
     subject_refs = {
@@ -305,6 +310,8 @@ def check_offline(configs: list[build_mod.SubjectConfig], *, partial: bool = Fal
         if ref.startswith("#"):
             continue
         if tag == "a" and attr == "href" and ref in ALLOWED_EXTERNAL_LINKS:
+            continue
+        if tag == "script" and attr == "src" and ref in ALLOWED_EXTERNAL_SCRIPTS:
             continue
         target = ROOT / ref
         if ref in subject_refs:

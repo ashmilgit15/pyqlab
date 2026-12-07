@@ -2,9 +2,9 @@
 
 A static, fully offline practice site for **Kerala State Board +1 (Class XI)** previous-year questions across **Physics**, **Mathematics**, and **Chemistry**. Questions are organised chapter-wise, grouped by exam year, and tagged to NCERT/SCERT syllabus topics (`min 1 / max None` per covered topic, one topic per question) with numbered step-by-step solutions, boxed final answers, and board tips. No server, no install, no internet required.
 
-- **Live site:** https://pyqlab-lyart.vercel.app
+- **Live site:** https://pyqhss.vercel.app
 - **Repository:** https://github.com/ashmilgit15/pyqlab
-- **Offline use:** Open `index.html` directly in a browser. No CDN, no web fonts, no runtime network requests, no accounts, no tracking.
+- **Offline use:** Open `index.html` directly in a browser. Works offline with no CDN, no web fonts, and no accounts (loads the Google tag asynchronously when online).
 
 ---
 

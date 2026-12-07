@@ -1648,23 +1648,55 @@
     }
   });
 
-  /* ---------------- router ---------------- */
+  /* ---------------- analytics ---------------- */
 
-  function route() {
-    stopExamTimer();
-    var parsed = parseHash();
-    var segs = parsed.segs;
+  var lastTrackedUrl = null;
+  var lastTrackedSearchUrl = null;
 
-    if (segs[0] === "maths") {
-      setSubject("maths");
-      segs = segs.slice(1);
-    } else if (segs[0] === "chem") {
-      setSubject("chem");
-      segs = segs.slice(1);
-    } else {
-      setSubject("physics");
+  function currentPagePath() {
+    return location.pathname + location.search + location.hash;
+  }
+
+  function syncTagLocation() {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("set", {
+      page_location: location.href,
+      page_path: currentPagePath(),
+      page_title: document.title
+    });
+  }
+
+  function trackRouteAnalytics(parsed, segs, isInitial) {
+    if (typeof window.gtag !== "function") return;
+    var url = location.href;
+    if (isInitial) {
+      lastTrackedUrl = url;
+      syncTagLocation();
+    } else if (url !== lastTrackedUrl) {
+      lastTrackedUrl = url;
+      syncTagLocation();
+      window.gtag("event", "page_view", {
+        page_location: url,
+        page_path: currentPagePath(),
+        page_title: document.title
+      });
     }
 
+    if (segs[0] === "search" && url !== lastTrackedSearchUrl) {
+      var q = (parsed.params.get("q") || "").trim();
+      if (q) {
+        lastTrackedSearchUrl = url;
+        window.gtag("event", "view_search_results", {
+          search_term: q,
+          subject: SUBJECT.key
+        });
+      }
+    }
+  }
+
+  /* ---------------- router ---------------- */
+
+  function dispatchRoute(parsed, segs) {
     if (!segs.length) {
       renderHome();
       return;
@@ -1708,10 +1740,29 @@
     renderNotFound();
   }
 
+  function route(isInitial) {
+    stopExamTimer();
+    var parsed = parseHash();
+    var segs = parsed.segs;
+
+    if (segs[0] === "maths") {
+      setSubject("maths");
+      segs = segs.slice(1);
+    } else if (segs[0] === "chem") {
+      setSubject("chem");
+      segs = segs.slice(1);
+    } else {
+      setSubject("physics");
+    }
+
+    dispatchRoute(parsed, segs);
+    trackRouteAnalytics(parsed, segs, Boolean(isInitial));
+  }
+
   window.addEventListener("hashchange", function () {
-    route();
+    route(false);
     if (!location.hash.includes("/q/")) window.scrollTo({ top: 0, behavior: "auto" });
   });
 
-  route();
+  route(true);
 })();

@@ -3,7 +3,7 @@
 Static, fully offline study site for Kerala State Board **+1 (Class XI)** previous-year questions in Physics, Mathematics and Chemistry. No runtime build step, no package manager, no bundler, no test/lint/CI config.
 
 - **Git repo:** `origin` = `https://github.com/ashmilgit15/pyqlab.git`, default branch `main`.
-- **Live site:** `https://pyqlab-lyart.vercel.app` (Vercel project `pyqlab`; locally linked via `.vercel/project.json`, which is gitignored, not shipped).
+- **Live site:** `https://pyqhss.vercel.app` (Vercel project `pyqlab`; locally linked via `.vercel/project.json`, which is gitignored, not shipped).
 
 ## Verification (from repo root, in this order)
 - `python tools/build.py` — regenerates `data/questlab-data.js`, `data/maths-data.js`, `data/chem-data.js`; fails loudly on any constraint below. Flags: `--subject physics|maths|chem|all`, `--partial`, `--chapters N [N…]`, `--dry-run`.
@@ -34,7 +34,7 @@ Static, fully offline study site for Kerala State Board **+1 (Class XI)** previo
 - Math (`tools/mathmini.py`): `$…$` inline, `$$…$$` display; plain HTML passes through as trusted. Unknown commands raise at build time.
 
 ## validate.py gotchas
-- Offline is enforced: any `http(s)://` URL in `index.html`, `css/*`, `js/app.js` or a generated data file fails validation. `www.w3.org` (SVG namespaces) is exempt, as are the two intentional credit links in `ALLOWED_EXTERNAL_LINKS` (`https://www.instagram.com/4_shmil/`, `https://github.com/ashmilgit15/pyqlab`), and only in `index.html` / `js/app.js` — no CDN links, web fonts or other external URLs, even in comments.
+- Offline is enforced: any `http(s)://` URL in `index.html`, `css/*`, `js/app.js` or a generated data file fails validation. `www.w3.org` (SVG namespaces) is exempt, as are the two intentional credit links in `ALLOWED_EXTERNAL_LINKS` (`https://www.instagram.com/4_shmil/`, `https://github.com/ashmilgit15/pyqlab`) in `index.html` / `js/app.js` and the Google tag script in `ALLOWED_EXTERNAL_SCRIPTS` (`https://www.googletagmanager.com/gtm.js?id=GTM-P2XN4TZS`) in `index.html` — no CDN links, web fonts or other external URLs, even in comments.
 - Display math renders to `<div class="eq">`; `$$…$$` inside a `<p>` in content HTML fails ("block equation inside <p>"). Unrendered math commands — and stray `\"` escapes in rendered HTML — fail; a literal `$` in rendered output warns.
 - **Warns** on fewer than 2 solution steps, a literal `$` in rendered output, a topic holding more than `max(12, floor(0.45 × chapter size))` questions in a chapter of ≥10 with no `max_per_topic`, a topic with no years (only when `has_topic_freq` is set; no shipped subject sets it, so this is unreachable in practice), and `figure without alt/caption` when `default_figure_caption` is set (no shipped subject sets it, so in practice alt/caption problems **fail**); the baseline is 0 warnings, 0 errors.
 
